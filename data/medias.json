@@ -1,0 +1,33 @@
+{
+  "images": {
+    "ragnarok-doepler": {
+      "fichier": "img/ragnarok-doepler.jpg",
+      "titre": "Le Ragnarök, par Carl Emil Doepler (1905)",
+      "auteur": "Emil Doepler",
+      "licence": "Domaine public",
+      "source": "https://commons.wikimedia.org/wiki/File:Ragnarök_by_Doepler.jpg",
+      "alt": "Le Walhall en flammes et le monde qui s'effondre, scène du Ragnarök"
+    },
+    "ragnarok-gehrts": {
+      "fichier": "img/ragnarok-gehrts.jpg",
+      "titre": "Le dernier combat, par Johannes Gehrts",
+      "auteur": "Johannes Gehrts (1855–1921)",
+      "licence": "Domaine public",
+      "source": "https://commons.wikimedia.org/wiki/File:Der_letzte_Kampf.png",
+      "alt": "Dieux, géants et monstres s'affrontent lors de la bataille finale du Ragnarök"
+    },
+    "yggdrasil-bagge": {
+      "fichier": "img/yggdrasil-bagge.jpg",
+      "titre": "Yggdrasil, l'arbre-monde, par Oluf Olufsen Bagge (1847)",
+      "auteur": "Oluf Bagge",
+      "licence": "Domaine public",
+      "source": "https://commons.wikimedia.org/wiki/File:Yggdrasil.jpg",
+      "alt": "L'arbre cosmique Yggdrasil portant les mondes, dessiné dans un globe"
+    }
+  },
+  "liens": {
+    "accueil": "ragnarok-doepler",
+    "lecon:ragnarok": "ragnarok-gehrts",
+    "lecon:yggdrasil": "yggdrasil-bagge"
+  }
+}

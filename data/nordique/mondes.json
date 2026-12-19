@@ -1,0 +1,169 @@
+[
+  {
+    "id": "asgard",
+    "nom": "Ásgard",
+    "nom_norrois": "Ásgarðr",
+    "niveau": "haut",
+    "habitants": "Les dieux Ases, les Valkyries, les einherjar",
+    "description": "Ásgard est la demeure des Ases, tout en haut, au-dessus de Midgard. On y accède par Bifröst, le pont arc-en-ciel gardé par Heimdall. Les dieux y ont leurs salles : Valhalla d'Odin, Bilskirnir de Thor, Fensalir de Frigg. Les murs ont été bâtis par un géant, qui n'a pas pu finir à temps. C'est le centre de la vie des dieux.",
+    "personnages": [
+      "odin",
+      "frigg",
+      "thor",
+      "sif",
+      "baldr",
+      "heimdall",
+      "tyr",
+      "bragi",
+      "idunn",
+      "valkyries"
+    ],
+    "lieux": [
+      "Valhalla",
+      "Bifröst",
+      "Hlidskjálf",
+      "Fensalir",
+      "Himinbjörg",
+      "Glitnir"
+    ]
+  },
+  {
+    "id": "vanaheim",
+    "nom": "Vanaheim",
+    "nom_norrois": "Vanaheimr",
+    "niveau": "haut",
+    "habitants": "Les Vanes",
+    "description": "Vanaheim est le pays des Vanes, une famille de dieux liée à la fertilité et à la richesse. Les textes en disent très peu. Ils racontent surtout la guerre contre les Ases, puis la paix : Njörd et Freyr quittent Vanaheim pour vivre chez les Ases. Freyja les rejoint ensuite et leur enseigne la magie du seiðr.",
+    "personnages": [
+      "njord",
+      "freyr",
+      "freyja"
+    ],
+    "lieux": []
+  },
+  {
+    "id": "alfheim",
+    "nom": "Álfheim",
+    "nom_norrois": "Álfheimr",
+    "niveau": "haut",
+    "habitants": "Les elfes de lumière",
+    "description": "Álfheim est le pays des elfes de lumière, qui sont plus beaux que le soleil, d'après l'Edda de Snorri. Les dieux l'ont donné à Freyr comme cadeau de dentition, quand il a eu sa première dent. Les poèmes en disent très peu de plus. On n'y raconte aucune grande histoire.",
+    "personnages": [
+      "freyr"
+    ],
+    "lieux": [
+      "Álfheim"
+    ]
+  },
+  {
+    "id": "midgard",
+    "nom": "Midgard",
+    "nom_norrois": "Miðgarðr",
+    "niveau": "milieu",
+    "habitants": "Les humains",
+    "description": "Midgard est le monde des humains, entouré par une enceinte faite avec les cils et sourcils d'Ymir. Autour, la mer est tenue par le serpent Jörmungand. Les dieux l'ont créé avec le corps du géant. Ask et Embla en sont les premiers habitants. On relie Midgard à Ásgard par Bifröst, le pont arc-en-ciel.",
+    "personnages": [
+      "ask-embla",
+      "jormungand",
+      "ratatosk"
+    ],
+    "lieux": [
+      "Bifröst",
+      "La mer entourant le monde"
+    ]
+  },
+  {
+    "id": "jotunheim",
+    "nom": "Jötunheim",
+    "nom_norrois": "Jötunheimr",
+    "niveau": "milieu",
+    "habitants": "Les géants",
+    "description": "Jötunheim est le pays des géants, au-delà de la mer. Les géants sont les ennemis des dieux, mais aussi leurs parents : des dieux épousent des géantes. Ils habitent des forteresses comme Útgard. Le puits de Mímir, à la racine d'Yggdrasil, se trouve chez eux. Skadi vit dans ses montagnes, à Thrymheim.",
+    "personnages": [
+      "ymir",
+      "skadi",
+      "gerd",
+      "thjazi",
+      "thrym",
+      "utgarda-loki",
+      "aegir",
+      "ran",
+      "mimir",
+      "angrboda",
+      "farbauti",
+      "laufey",
+      "bestla",
+      "skoll-hati"
+    ],
+    "lieux": [
+      "Útgard",
+      "Thrymheim",
+      "Le puits de Mímir",
+      "Járnvid"
+    ]
+  },
+  {
+    "id": "svartalfheim",
+    "nom": "Svartálfheim",
+    "nom_norrois": "Svartálfaheimr",
+    "niveau": "bas",
+    "habitants": "Les nains",
+    "description": "Svartálfheim est le monde où vivent les nains, sous la terre. D'après l'Edda de Snorri, ils sont nés dans la chair d'Ymir, comme des vers. Ils sont de grands forgerons : ils ont fait Mjölnir, Draupnir, Gungnir et Gleipnir. Dans l'appli, ils habitent ici : Snorri confond les elfes noirs et les nains.",
+    "personnages": [
+      "brokk-eitri"
+    ],
+    "lieux": [
+      "Les forges des nains"
+    ]
+  },
+  {
+    "id": "niflheim",
+    "nom": "Niflheim",
+    "nom_norrois": "Niflheimr",
+    "niveau": "bas",
+    "habitants": "Le froid, les serpents, le dragon Nídhögg",
+    "description": "Niflheim est un monde très ancien, froid et sombre, au nord. Il existait avant la terre. Au milieu, la source Hvergelmir donne naissance à onze fleuves. Le dragon Nídhögg ronge une racine d'Yggdrasil. Les gouttes de glace qui touchent le feu de Muspellheim donnent naissance à Ymir. Les géants de givre en sont issus. Une des racines d'Yggdrasil descend jusque-là, d'après l'Edda de Snorri.",
+    "personnages": [
+      "nidhogg",
+      "audhumla",
+      "buri",
+      "ymir"
+    ],
+    "lieux": [
+      "Hvergelmir",
+      "Les Élivágar"
+    ]
+  },
+  {
+    "id": "muspellheim",
+    "nom": "Muspellheim",
+    "nom_norrois": "Múspellsheimr",
+    "niveau": "bas",
+    "habitants": "Le géant Surt et les fils de Muspell",
+    "description": "Muspellheim est le monde du feu, au sud. Il est si chaud que seuls ceux qui y sont nés peuvent le supporter. Surt le garde avec une épée de flammes. Ses étincelles ont fait les étoiles, d'après Snorri. À la fin du monde, Surt et ses guerriers sortent, brisent Bifröst et brûlent le monde.",
+    "personnages": [
+      "surt"
+    ],
+    "lieux": [
+      "Ginnungagap (à sa frontière)"
+    ]
+  },
+  {
+    "id": "hel",
+    "nom": "Hel",
+    "nom_norrois": "Hel",
+    "niveau": "bas",
+    "habitants": "Les morts de maladie ou de vieillesse",
+    "description": "Hel est à la fois le royaume des morts et le nom de sa reine. Odin l'a envoyée dans Niflheim, et c'est là que s'étend son royaume. On y va quand on meurt de maladie ou de vieillesse. Un pont couvert d'or, Gjallarbrú, mène à ses portes, et le chien Garm garde l'entrée. La salle de Hel s'appelle Éljúdnir. Baldr y est retenu après sa mort.",
+    "personnages": [
+      "hel",
+      "garm",
+      "nanna"
+    ],
+    "lieux": [
+      "Éljúdnir",
+      "Gjallarbrú",
+      "Gnipahellir"
+    ]
+  }
+]

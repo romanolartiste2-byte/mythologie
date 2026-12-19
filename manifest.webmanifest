@@ -1,0 +1,14 @@
+{
+  "name": "Le Puits de Mímir",
+  "short_name": "Mímir",
+  "description": "Apprendre la mythologie nordique",
+  "lang": "fr",
+  "start_url": "./#accueil",
+  "display": "standalone",
+  "background_color": "#16191d",
+  "theme_color": "#16191d",
+  "icons": [
+    {"src": "img/icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

@@ -1,0 +1,1895 @@
+[
+  {
+    "id": "creation",
+    "chapitre": 1,
+    "titre": "Au commencement : Ymir et le Ginnungagap",
+    "accroche": "Avant les dieux, il y avait un gouffre, du feu, de la glace et une vache. Voici comment le monde est né.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Le grand vide",
+        "texte": "Au tout début, il n'y avait ni terre, ni mer, ni ciel. Il y avait seulement un gouffre béant : le **Ginnungagap**. Au sud brûlait le Muspellheim, un pays de feu gardé par le géant Surt, son épée flamboyante à la main. Au nord s'étendait le Niflheim, un monde de brume et de glace d'où coulaient des rivières glacées. En s'éloignant de leur source, ces rivières gelaient et remplissaient peu à peu le gouffre. Alors le souffle chaud venu du sud rencontra le givre venu du nord. Le givre fondit, et de ses gouttes jaillit la vie. D'après l'Edda de Snorri, c'est ainsi que tout a commencé."
+      },
+      {
+        "titre": "Ymir et la vache Audhumla",
+        "texte": "Des gouttes de givre naquit **Ymir**, un géant immense, ancêtre de tous les géants. Pour le nourrir, une vache apparut aussi : **Audhumla**. Quatre rivières de lait coulaient de ses pis, et Ymir s'en nourrissait. Elle, de son côté, léchait des blocs de glace salée. Le premier jour, des cheveux sortirent de la glace. Le deuxième jour, une tête. Le troisième jour, un homme entier, grand et beau : **Búri**. Il eut un fils, **Borr**. Celui-ci épousa **Bestla**, une géante. Ensemble, ils eurent trois fils : **Odin, Vili et Vé**. Voilà les premiers dieux."
+      },
+      {
+        "titre": "La mort d'Ymir",
+        "texte": "Un jour, les trois frères tuèrent Ymir. Son sang jaillit en tel flot qu'il noya presque tous les géants. Un seul couple en réchappa : Bergelmir et sa femme, qui se sauvèrent sur une sorte de barque. De ce couple descendent les géants d'aujourd'hui. Odin, Vili et Vé portèrent ensuite le corps d'Ymir au milieu du Ginnungagap et s'en servirent pour bâtir le monde. Sa chair devint la terre. Son sang devint la mer et les lacs. Ses os devinrent les montagnes, ses dents et ses éclats d'os, les rochers et les cailloux."
+      },
+      {
+        "titre": "Un monde fait d'un géant",
+        "texte": "Le crâne d'Ymir devint le ciel. Les dieux le posèrent au-dessus de la terre, et quatre nains le soutiennent aux quatre coins : Nordri, Sudri, Austri et Vestri. Son cerveau, jeté en l'air, devint les nuages. Avec ses cils, les dieux dressèrent une enceinte autour de la terre : **Midgard**, la maison des hommes. Un jour, en marchant au bord de la mer, les trois frères trouvèrent deux troncs d'arbre. Odin leur donna le souffle et la vie. Vili leur donna l'esprit et le mouvement. Vé leur donna le visage, la parole, l'ouïe et la vue. Ainsi naquirent **Ask et Embla**, les premiers humains."
+      }
+    ],
+    "a_retenir": [
+      "Le monde naît entre le feu du Muspellheim et la glace du Niflheim, dans le Ginnungagap.",
+      "Ymir, le premier géant, est nourri par la vache Audhumla.",
+      "Odin, Vili et Vé, fils de Borr et de Bestla, tuent Ymir et façonnent le monde avec son corps.",
+      "Ask et Embla, les premiers humains, sont faits de deux troncs d'arbre."
+    ],
+    "personnages": [
+      "ymir",
+      "audhumla",
+      "buri",
+      "borr",
+      "bestla",
+      "odin",
+      "surt",
+      "ask-embla"
+    ],
+    "histoires": [
+      "ask-embla"
+    ],
+    "quiz": [
+      {
+        "q": "Comment s'appelle le grand gouffre vide du début du monde ?",
+        "choix": [
+          "Midgard",
+          "Ásgard",
+          "Ginnungagap",
+          "Bifröst"
+        ],
+        "bonne": 2,
+        "explication": "Le Ginnungagap sépare le Muspellheim, pays de feu, du Niflheim, pays de glace."
+      },
+      {
+        "q": "Qui nourrit le géant Ymir avec son lait ?",
+        "choix": [
+          "La vache Audhumla",
+          "La géante Bestla",
+          "La déesse Hel",
+          "La chèvre Heidrún"
+        ],
+        "bonne": 0,
+        "explication": "La vache Audhumla donne quatre rivières de lait à Ymir."
+      },
+      {
+        "q": "Qui sont les trois fils de Borr et de Bestla ?",
+        "choix": [
+          "Odin, Thor et Loki",
+          "Odin, Vili et Vé",
+          "Odin, Freyr et Tyr",
+          "Búri, Ymir et Surt"
+        ],
+        "bonne": 1,
+        "explication": "Selon Snorri, Odin, Vili et Vé sont les trois fils de Borr et de Bestla."
+      },
+      {
+        "q": "Avec quelle partie du corps d'Ymir le ciel est-il fait ?",
+        "choix": [
+          "Ses os",
+          "Son sang",
+          "Sa chair",
+          "Son crâne"
+        ],
+        "bonne": 3,
+        "explication": "Le crâne d'Ymir devient le ciel, soutenu par quatre nains."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 4-9",
+      "Edda poétique, Völuspá, str. 3"
+    ]
+  },
+  {
+    "id": "yggdrasil",
+    "chapitre": 1,
+    "titre": "Yggdrasil, l'arbre qui porte les mondes",
+    "accroche": "Un frêne géant, trois puits, un dragon et un écureuil bavard : l'arbre au centre de tout.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Un frêne immense",
+        "texte": "Au centre de tout se dresse **Yggdrasil**, un frêne gigantesque. D'après l'Edda de Snorri, c'est le plus grand et le meilleur des arbres. Ses branches s'étendent sur le monde entier et montent plus haut que le ciel. Trois racines le tiennent debout. L'une plonge du côté des Ases, la deuxième chez les géants, la troisième au-dessus du Niflheim. Chaque jour, les dieux traversent le pont Bifröst pour aller tenir leur tribunal au pied de l'arbre. Seul Thor y va à pied, en traversant des rivières à gué, car le pont Bifröst brûle sous les pas."
+      },
+      {
+        "titre": "Les Nornes et le puits d'Urd",
+        "texte": "Sous la racine des Ases se trouve un puits très sacré : le puits d'Urd. Trois femmes y vivent, les **Nornes** : Urd, Verdandi et Skuld. Ce sont elles qui fixent la durée de la vie et le destin des humains. Chaque jour, elles puisent l'eau du puits et la répandent sur l'arbre, mêlée à de la boue, pour qu'il ne se dessèche pas. Cette eau est si pure que tout ce qu'elle touche devient blanc comme la peau fine d'un œuf. De l'arbre tombe une rosée que les hommes appellent la rosée de miel. Deux cygnes boivent dans ce puits."
+      },
+      {
+        "titre": "Le puits de Mímir",
+        "texte": "Sous la racine des géants se trouve un autre puits : celui de **Mímir**. Il contient la sagesse et l'intelligence. Mímir y boit chaque matin, et il en tire un savoir immense. Odin voulait cette sagesse. Il vint demander une gorgée. Mais l'eau se paie : Odin laissa son œil en gage. La Völuspá dit que cet œil reste caché dans le puits de Mímir. Voilà pourquoi on représente souvent Odin avec un seul œil. La sagesse a un prix, et Odin accepte de le payer. Depuis, Odin consulte Mímir quand il a besoin d'un conseil."
+      },
+      {
+        "titre": "Ceux qui rongent l'arbre",
+        "texte": "Yggdrasil n'a pas la vie facile. Quatre cerfs broutent ses jeunes pousses. Sous l'arbre, le dragon **Nídhögg** ronge les racines, avec bien d'autres serpents. Tout en haut est perché un aigle. Entre les deux court l'écureuil **Ratatosk**. Il monte et descend le tronc, et rapporte les paroles injurieuses de l'aigle au dragon, puis celles du dragon à l'aigle. Il sème la dispute, comme un messager qui déformerait tout. D'après Snorri, le frêne souffre plus que les hommes ne le croient. Pourtant, grâce aux soins des Nornes, il reste vert."
+      }
+    ],
+    "a_retenir": [
+      "Yggdrasil est un frêne géant dont les branches couvrent tous les mondes.",
+      "Trois racines plongent vers les Ases, les géants et le Niflheim.",
+      "Les Nornes Urd, Verdandi et Skuld arrosent l'arbre et fixent le destin des humains.",
+      "Odin a laissé son œil au puits de Mímir pour boire la sagesse.",
+      "Le dragon Nídhögg ronge l'arbre et l'écureuil Ratatosk porte les insultes."
+    ],
+    "personnages": [
+      "nornes",
+      "mimir",
+      "odin",
+      "nidhogg",
+      "ratatosk"
+    ],
+    "histoires": [
+      "ratatosk",
+      "oeil-odin"
+    ],
+    "quiz": [
+      {
+        "q": "Quelle sorte d'arbre est Yggdrasil ?",
+        "choix": [
+          "Un chêne",
+          "Un frêne",
+          "Un if",
+          "Un bouleau"
+        ],
+        "bonne": 1,
+        "explication": "Yggdrasil est un frêne géant."
+      },
+      {
+        "q": "Comment s'appellent les trois Nornes ?",
+        "choix": [
+          "Urd, Verdandi et Skuld",
+          "Fulla, Hlín et Gná",
+          "Sól, Máni et Hel",
+          "Ask, Embla et Líf"
+        ],
+        "bonne": 0,
+        "explication": "Urd, Verdandi et Skuld vivent près du puits d'Urd."
+      },
+      {
+        "q": "Que laisse Odin au puits de Mímir pour boire sa sagesse ?",
+        "choix": [
+          "Sa lance",
+          "Son cheval",
+          "Son œil",
+          "Sa main"
+        ],
+        "bonne": 2,
+        "explication": "Odin laisse son œil en gage au puits de Mímir."
+      },
+      {
+        "q": "Qui porte les insultes entre l'aigle et le dragon ?",
+        "choix": [
+          "Un cerf",
+          "Un corbeau",
+          "Un loup",
+          "L'écureuil Ratatosk"
+        ],
+        "bonne": 3,
+        "explication": "Ratatosk monte et descend l'arbre en rapportant les paroles injurieuses."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 15-16",
+      "Edda poétique, Völuspá, str. 19-20 et 28",
+      "Edda poétique, Grímnismál, str. 29-35"
+    ]
+  },
+  {
+    "id": "ases-vanes",
+    "chapitre": 1,
+    "titre": "La guerre entre Ases et Vanes",
+    "accroche": "Deux familles de dieux, une femme brûlée trois fois, des otages et une tête qui parle.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Deux familles de dieux",
+        "texte": "Il existe deux grandes familles de dieux. Les **Ases** vivent à Ásgard : Odin, Frigg, Thor et Tyr en font partie. Les **Vanes** vivent à Vanaheim : Njörd, Freyr et Freyja sont des Vanes. Njörd règne sur le vent et la mer. Freyr donne la pluie, le soleil et les récoltes. Les Vanes passent pour des dieux de la richesse et de la magie. Mais les deux familles ne se sont pas toujours entendues. Les textes gardent le souvenir d'une guerre qui mit les Ases en grand danger."
+      },
+      {
+        "titre": "Gullveig et la première guerre",
+        "texte": "La Völuspá raconte comment tout a commencé. Une femme nommée **Gullveig** vint chez les Ases. Ils la percèrent de leurs lances et la brûlèrent dans la halle d'Hár, l'un des noms d'Odin. Trois fois ils la brûlèrent, trois fois elle renaquit. Le poème ne dit pas pourquoi. Aussitôt, la guerre éclata. Odin lança sa lance sur l'armée ennemie : c'est la première guerre du monde. Les Vanes, habiles en magie, abattirent la muraille des Ases et foulèrent la plaine. Les deux camps se battirent longtemps, sans que personne ne gagne vraiment."
+      },
+      {
+        "titre": "La paix et les otages",
+        "texte": "Fatigués de se ravager les terres, les deux camps firent la paix. D'après la saga des Ynglingar, chacun donna deux otages. Les Vanes envoyèrent Njörd, un homme riche, et son fils Freyr. Les Ases envoyèrent Hœnir, grand et beau, et Mímir, un homme très sage. Pour sceller la trêve, tous les dieux crachèrent aussi dans une cuve. De cette salive, ils firent un être nommé **Kvasir**. Il était si sage qu'aucune question ne le laissait sans réponse. Plus tard, deux nains le tuèrent. De son sang naquit l'hydromel de la poésie."
+      },
+      {
+        "titre": "La tête de Mímir",
+        "texte": "Chez les Vanes, Hœnir ne savait rien décider sans Mímir. Quand Mímir était absent, il répondait seulement : que d'autres choisissent. Les Vanes se sentirent trompés. Furieux, ils coupèrent la tête de Mímir et l'envoyèrent aux Ases. Odin la prit. Il l'enduisit d'herbes pour qu'elle ne pourrisse pas et prononça des incantations sur elle. La tête se remit alors à parler. Elle révélait à Odin bien des choses cachées. Ainsi, même après la guerre, la sagesse de Mímir continua de servir les dieux."
+      }
+    ],
+    "a_retenir": [
+      "Les Ases vivent à Ásgard, les Vanes à Vanaheim.",
+      "La guerre éclate après que Gullveig a été brûlée trois fois.",
+      "La paix est scellée par un échange d'otages : Njörd et Freyr chez les Ases, Hœnir et Mímir chez les Vanes.",
+      "Les Vanes coupent la tête de Mímir ; Odin la conserve avec des herbes et la consulte."
+    ],
+    "personnages": [
+      "odin",
+      "njord",
+      "freyr",
+      "mimir",
+      "kvasir"
+    ],
+    "histoires": [
+      "tete-mimir",
+      "hydromel-poesie"
+    ],
+    "quiz": [
+      {
+        "q": "Lequel de ces dieux est un Vane ?",
+        "choix": [
+          "Tyr",
+          "Njörd",
+          "Thor",
+          "Odin"
+        ],
+        "bonne": 1,
+        "explication": "Njörd, Freyr et Freyja sont des Vanes ; les trois autres sont des Ases."
+      },
+      {
+        "q": "Combien de fois Gullveig est-elle brûlée ?",
+        "choix": [
+          "Une fois",
+          "Deux fois",
+          "Trois fois",
+          "Neuf fois"
+        ],
+        "bonne": 2,
+        "explication": "La Völuspá dit qu'elle est brûlée trois fois et renaît trois fois."
+      },
+      {
+        "q": "Quels otages les Vanes donnent-ils aux Ases ?",
+        "choix": [
+          "Njörd et Freyr",
+          "Hœnir et Mímir",
+          "Odin et Frigg",
+          "Loki et Sigyn"
+        ],
+        "bonne": 0,
+        "explication": "Les Vanes envoient Njörd et son fils Freyr ; les Ases envoient Hœnir et Mímir."
+      },
+      {
+        "q": "Que devient la tête de Mímir ?",
+        "choix": [
+          "Elle est brûlée",
+          "Elle est jetée à la mer",
+          "Elle est cachée sous Yggdrasil",
+          "Odin la conserve avec des herbes et la consulte"
+        ],
+        "bonne": 3,
+        "explication": "D'après la saga des Ynglingar, Odin la garde et elle lui révèle des secrets."
+      }
+    ],
+    "sources": [
+      "Edda poétique, Völuspá, str. 21-24",
+      "Snorri Sturluson, Saga des Ynglingar, ch. 4",
+      "Edda de Snorri, Skáldskaparmál, récit de la naissance de Kvasir"
+    ]
+  },
+  {
+    "id": "odin",
+    "chapitre": 2,
+    "titre": "Odin, le Père de tout",
+    "accroche": "Il a donné un œil pour la sagesse et s'est pendu neuf nuits pour les runes : voici le chef des dieux.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Le chef des dieux",
+        "texte": "Odin est le plus ancien et le plus grand des dieux. On l'appelle le **Père de tout**, car il est le père des dieux et des hommes. D'après Snorri, il est le fils de Borr et de la géante Bestla, et le frère de Vili et de Vé. Il vit à Ásgard, dans le **Valhalla**, la grande halle où il reçoit la moitié des guerriers morts au combat. Depuis son siège, Hlidskjálf, il peut regarder tous les mondes. Sa femme est Frigg. Il porte la lance Gungnir. Son cheval, Sleipnir, a huit jambes et file plus vite que tout autre."
+      },
+      {
+        "titre": "Deux corbeaux et deux loups",
+        "texte": "Odin a deux corbeaux, **Huginn et Muninn**. À l'aube, il les envoie voler sur le monde entier. Ils reviennent à l'heure du repas, se posent sur ses épaules et lui racontent tout ce qu'ils ont vu et entendu. C'est ainsi qu'il apprend les nouvelles. Dans la Grímnismál, Odin avoue qu'il craint de ne pas revoir Huginn, mais plus encore Muninn. Il a aussi deux loups, Geri et Freki. Il leur donne toute la viande de sa table, car il n'a pas besoin de manger. Le vin est pour lui nourriture et boisson."
+      },
+      {
+        "titre": "Le prix de la sagesse",
+        "texte": "Odin veut toujours savoir plus. Il alla au puits de Mímir et demanda une gorgée. Pour l'obtenir, il donna son œil en gage. Dans le Hávamál, il raconte une autre épreuve. Il resta pendu neuf nuits à l'arbre battu par le vent, blessé d'une lance, offert à lui-même. Personne ne lui donna ni pain ni corne à boire. Puis il se pencha vers le sol, saisit les **runes** en criant, et retomba. Ensuite, il apprit des chants puissants. Odin paie son savoir de sa propre personne."
+      },
+      {
+        "titre": "Un dieu aux mille visages",
+        "texte": "Odin voyage souvent déguisé. Il prend le nom de Grímnir, le Masqué, quand il met Geirröd à l'épreuve. Il prend celui de Bölverk quand il va voler l'hydromel de la poésie : c'est pourquoi on le dit dieu des poètes. Il est aussi le dieu de la guerre, qui donne la victoire à qui il veut et accueille les morts au Valhalla. Mais Odin sait aussi ce qui l'attend. Il sait que le Ragnarök viendra, et que le loup Fenrir le tuera. Il rassemble les meilleurs guerriers au Valhalla pour ce jour-là."
+      }
+    ],
+    "a_retenir": [
+      "Odin, le Père de tout, est fils de Borr et de Bestla, époux de Frigg.",
+      "Il a donné un œil au puits de Mímir pour boire la sagesse.",
+      "Il est resté neuf nuits pendu à l'arbre pour saisir les runes.",
+      "Huginn et Muninn, ses corbeaux, lui rapportent les nouvelles du monde.",
+      "Il voyage sous des noms d'emprunt, comme Grímnir ou Bölverk."
+    ],
+    "personnages": [
+      "odin",
+      "frigg",
+      "huginn-muninn",
+      "sleipnir",
+      "mimir",
+      "fenrir",
+      "borr",
+      "bestla"
+    ],
+    "histoires": [
+      "oeil-odin",
+      "odin-runes",
+      "corbeaux-odin",
+      "hydromel-poesie",
+      "pari-frigg-odin",
+      "tete-mimir"
+    ],
+    "quiz": [
+      {
+        "q": "Quel est le nom de l'un des deux corbeaux d'Odin ?",
+        "choix": [
+          "Sleipnir",
+          "Gungnir",
+          "Huginn",
+          "Sköll"
+        ],
+        "bonne": 2,
+        "explication": "Huginn et Muninn sont les deux corbeaux d'Odin."
+      },
+      {
+        "q": "Combien de nuits Odin reste-t-il pendu à l'arbre pour saisir les runes ?",
+        "choix": [
+          "Neuf",
+          "Trois",
+          "Sept",
+          "Quarante"
+        ],
+        "bonne": 0,
+        "explication": "Le Hávamál parle de neuf nuits entières."
+      },
+      {
+        "q": "Que donne Odin pour boire au puits de Mímir ?",
+        "choix": [
+          "Sa main",
+          "Son œil",
+          "Sa lance",
+          "Son cheval"
+        ],
+        "bonne": 1,
+        "explication": "Il laisse son œil en gage au puits."
+      },
+      {
+        "q": "Que prend Odin pour toute nourriture et boisson ?",
+        "choix": [
+          "Du lait d'Audhumla",
+          "De l'hydromel de la chèvre Heidrún",
+          "De l'eau du puits d'Urd",
+          "Du vin"
+        ],
+        "bonne": 3,
+        "explication": "Snorri dit que le vin est pour lui nourriture et boisson ; il donne sa viande à ses loups."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 6-8, 38 et 42",
+      "Edda poétique, Hávamál, str. 138-139",
+      "Edda poétique, Völuspá, str. 28",
+      "Edda poétique, Grímnismál, prose d'introduction et str. 20"
+    ]
+  },
+  {
+    "id": "frigg",
+    "chapitre": 2,
+    "titre": "Frigg, la reine des Ases",
+    "accroche": "Elle connaît le destin de chacun mais ne dit rien. Voici l'épouse d'Odin et mère de Baldr.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "La première des déesses",
+        "texte": "Frigg est l'épouse d'Odin et la plus haute des déesses ases. Elle vit à **Fensalir**, une demeure que Snorri dit très belle. Elle est la mère de Baldr, le dieu le plus aimé. On raconte qu'elle connaît le destin de tous les êtres, mais qu'elle ne le dit jamais. Dans la Lokasenna, c'est la déesse Freyja qui le rappelle à Loki : Frigg connaît tous les destins, même si elle ne les dit pas. Frigg reste silencieuse sur l'avenir. Pour elle, savoir n'est pas la même chose que parler. Cette réserve fait d'elle une reine sage et un peu mystérieuse."
+      },
+      {
+        "titre": "Fulla, Hlín et Gná",
+        "texte": "Frigg ne vit pas seule : des servantes l'entourent. **Fulla** porte sa cassette en bois de frêne, garde ses chaussures et partage ses secrets. **Hlín** protège les gens que Frigg veut garder du danger. **Gná** est envoyée par Frigg dans tous les mondes pour ses affaires. Elle monte un cheval, Hófvarpnir, qui court dans les airs et sur la mer. Ces trois servantes sont ses mains et ses yeux. Quand Frigg a besoin qu'on porte un message ou qu'on veille sur quelqu'un, elle les appelle."
+      },
+      {
+        "titre": "Le pari d'Odin et de Frigg",
+        "texte": "Un jour, Odin et Frigg s'assoient sur Hlidskjálf. Chacun a élevé un garçon, Agnar pour elle, Geirröd pour lui. Agnar vit dans une grotte avec une géante, Geirröd est devenu roi. Odin vante son protégé. Frigg répond que ce roi est avare avec ses invités. Un pari est lancé. Frigg envoie Fulla prévenir Geirröd qu'un sorcier va venir, qu'il reconnaîtra parce que les chiens ne l'attaquent pas. Odin, déguisé en Grímnir, est jeté entre deux feux pendant huit nuits. Seul un jeune garçon, le fils du roi, nommé lui aussi Agnar, lui apporte à boire. Geirröd, lui, tombe sur sa propre épée."
+      },
+      {
+        "titre": "Les larmes pour Baldr",
+        "texte": "Frigg est surtout connue pour son fils. Baldr fit un jour des rêves qui annonçaient sa mort. Frigg alla trouver le feu et l'eau, le fer et tous les métaux, les pierres, la terre, les arbres, les maladies, les bêtes, les oiseaux et les serpents. Tous jurèrent de ne pas faire de mal à Baldr. Seul le gui lui parut trop jeune pour qu'on lui demande un serment. La suite est triste. La Völuspá montre Frigg en train de pleurer à Fensalir, après la mort de son fils. Cette histoire sera racontée plus loin."
+      }
+    ],
+    "a_retenir": [
+      "Frigg est l'épouse d'Odin et la mère de Baldr ; elle vit à Fensalir.",
+      "Elle connaît le destin de tous mais ne le dit pas.",
+      "Ses servantes sont Fulla, Hlín et Gná.",
+      "Elle fait jurer à toutes choses de ne pas blesser Baldr.",
+      "Elle pleure son fils à Fensalir."
+    ],
+    "personnages": [
+      "frigg",
+      "odin",
+      "baldr"
+    ],
+    "histoires": [
+      "pari-frigg-odin"
+    ],
+    "quiz": [
+      {
+        "q": "Comment s'appelle la demeure de Frigg ?",
+        "choix": [
+          "Fensalir",
+          "Valhalla",
+          "Sessrúmnir",
+          "Nóatún"
+        ],
+        "bonne": 0,
+        "explication": "Frigg vit à Fensalir."
+      },
+      {
+        "q": "Qui est le fils de Frigg ?",
+        "choix": [
+          "Thor",
+          "Tyr",
+          "Baldr",
+          "Heimdall"
+        ],
+        "bonne": 2,
+        "explication": "Baldr est le fils de Frigg et d'Odin."
+      },
+      {
+        "q": "Quelle servante porte la cassette de Frigg et partage ses secrets ?",
+        "choix": [
+          "Gná",
+          "Hlín",
+          "Idunn",
+          "Fulla"
+        ],
+        "bonne": 3,
+        "explication": "C'est Fulla, selon Snorri."
+      },
+      {
+        "q": "Que fait Frigg dans l'histoire de Geirröd et d'Agnar ?",
+        "choix": [
+          "Elle appelle Thor à l'aide",
+          "Elle envoie Fulla prévenir le roi Geirröd",
+          "Elle vole l'épée du roi",
+          "Elle change Odin en loup"
+        ],
+        "bonne": 1,
+        "explication": "Frigg envoie Fulla avertir Geirröd qu'un sorcier va venir."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 35 et 49",
+      "Edda poétique, Grímnismál, prose d'introduction",
+      "Edda poétique, Lokasenna (réplique de Freyja à Loki)",
+      "Edda poétique, Völuspá (strophe sur Frigg pleurant à Fensalir)"
+    ]
+  },
+  {
+    "id": "thor",
+    "chapitre": 2,
+    "titre": "Thor, le dieu au marteau",
+    "accroche": "Il est le plus fort des dieux. Son marteau Mjölnir fait trembler les géants.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Le plus fort des dieux",
+        "texte": "Thor est le fils d'Odin et le plus fort des dieux et des hommes. Il vit à Þrúðvangr, dans la halle Bilskirnir, qui compte cinq cent quarante salles. Son char est tiré par deux boucs, **Tanngnjóstr et Tanngrisnir**. Quand il roule, le tonnerre gronde. Thor possède trois objets précieux : le marteau **Mjölnir**, la ceinture Megingjörð qui double sa force et des gants de fer. Sa femme est Sif, aux cheveux d'or. Il a deux fils, Magni et Módi. Les dieux comptent sur lui pour défendre Ásgard contre les géants."
+      },
+      {
+        "titre": "Mjölnir et les trésors des nains",
+        "texte": "Un jour, Loki coupa les cheveux de Sif par malice. Thor, furieux, menaça de lui briser les os. Loki promit de faire refaire des cheveux d'or par les nains. Les fils d'Ivaldi les forgèrent, et firent aussi le bateau Skídbladnir et la lance Gungnir. Puis Loki paria sa tête avec le nain Brokk : son frère Eitri ferait de plus beaux trésors. Eitri forgea Gullinbursti, Draupnir et Mjölnir. Loki, changé en mouche, piqua Brokk pour gâcher l'ouvrage. Mjölnir en garda un manche trop court. Les dieux le jugèrent pourtant le meilleur des trésors."
+      },
+      {
+        "titre": "Thor et les géants",
+        "texte": "Thor passe sa vie à combattre les géants. Quand le géant bâtisseur n'acheva pas la muraille d'Ásgard, c'est lui qui le tua. Quand le géant Thrym vola Mjölnir, Thor se déguisa en mariée pour le reprendre. Il a affronté le géant Hrungnir dans un duel : un éclat de pierre resta planté dans son front. Il est aussi parti pêcher avec le géant Hymir. Thor accrocha une tête de bœuf à sa ligne, et le serpent Jörmungand mordit. Hymir, terrifié, coupa la ligne et le serpent replongea. Il survit : il reviendra au Ragnarök."
+      },
+      {
+        "titre": "Chez Útgarda-Loki",
+        "texte": "Un jour, Thor voyage avec Loki. Le soir, il tue ses deux boucs, les fait cuire, puis les ressuscite avec Mjölnir. Mais Thjálfi, fils du paysan qui les héberge, brise un os pour en sucer la moelle : un bouc boite. Thor se met en colère. Le paysan lui offre alors ses deux enfants, Thjálfi et Röskva, qui deviennent ses serviteurs. Plus loin, ils arrivent chez Útgarda-Loki. Thor échoue à toutes les épreuves : boire une corne, soulever un chat, lutter contre une vieille. Le géant révèle ensuite le secret. La corne était reliée à la mer, le chat était Jörmungand, la vieille était la vieillesse. Thor avait fait des exploits."
+      },
+      {
+        "titre": "La fin de Thor",
+        "texte": "Au Ragnarök, Thor affronte enfin le serpent Jörmungand. Il le tue. Mais le serpent a craché son venin. Thor fait neuf pas, puis tombe mort. Ses fils Módi et Magni survivront à la bataille et hériteront de Mjölnir. Thor reste donc le défenseur des dieux jusqu'au bout. Toute sa force, il l'emploie contre les géants et les monstres, depuis le premier jour jusqu'au dernier. Il est le protecteur des dieux et des hommes. Mais même le plus fort ne triomphe pas du destin."
+      }
+    ],
+    "a_retenir": [
+      "Thor est le fils d'Odin, le dieu le plus fort ; son char est tiré par deux boucs.",
+      "Mjölnir a été forgé par les nains Brokk et Eitri, avec un manche court à cause de Loki.",
+      "Thor tue des géants mais ne tue pas Jörmungand à la pêche : le serpent survit.",
+      "Chez Útgarda-Loki, ses épreuves cachaient des forces plus grandes que lui.",
+      "Au Ragnarök, il tue Jörmungand et meurt de son venin."
+    ],
+    "personnages": [
+      "thor",
+      "sif",
+      "loki",
+      "jormungand",
+      "magni",
+      "modi",
+      "utgarda-loki",
+      "brokk-eitri",
+      "thrym"
+    ],
+    "histoires": [
+      "tresors-nains",
+      "thor-mariee",
+      "peche-thor",
+      "thor-hrungnir",
+      "chevres-thor",
+      "thor-utgarda-loki",
+      "geirrod-thor",
+      "muraille-asgard"
+    ],
+    "quiz": [
+      {
+        "q": "Comment s'appellent les deux boucs qui tirent le char de Thor ?",
+        "choix": [
+          "Huginn et Muninn",
+          "Tanngnjóstr et Tanngrisnir",
+          "Sköll et Hati",
+          "Geri et Freki"
+        ],
+        "bonne": 1,
+        "explication": "Tanngnjóstr et Tanngrisnir tirent son char."
+      },
+      {
+        "q": "Qui coupe les cheveux de Sif ?",
+        "choix": [
+          "Loki",
+          "Heimdall",
+          "Thrym",
+          "Brokk"
+        ],
+        "bonne": 0,
+        "explication": "Loki les coupe, puis fait fabriquer des cheveux d'or par les nains."
+      },
+      {
+        "q": "Que devient Jörmungand après la pêche de Thor ?",
+        "choix": [
+          "Thor lui coupe la tête",
+          "Il s'enfuit dans le ciel",
+          "Il replonge dans la mer et survit",
+          "Il est enchaîné sous Midgard"
+        ],
+        "bonne": 2,
+        "explication": "Hymir coupe la ligne et le serpent replonge ; il reviendra au Ragnarök."
+      },
+      {
+        "q": "Comment Thor meurt-il au Ragnarök ?",
+        "choix": [
+          "Dévoré par Fenrir",
+          "Tué par Surt",
+          "Écrasé par Útgarda-Loki",
+          "Du venin de Jörmungand, après neuf pas"
+        ],
+        "bonne": 3,
+        "explication": "Il tue le serpent, fait neuf pas et meurt de son venin."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 21, 42, 44-48 et 51",
+      "Edda de Snorri, Skáldskaparmál, récits des trésors des dieux, de Hrungnir et de Geirröd",
+      "Edda poétique, Þrymskviða"
+    ]
+  },
+  {
+    "id": "loki",
+    "chapitre": 2,
+    "titre": "Loki, le rusé qui change de forme",
+    "accroche": "Beau, malin, changeant : Loki tire les dieux d'affaire et les met en danger.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Un géant parmi les dieux",
+        "texte": "Loki est le fils du géant Fárbauti et de Laufey. Pourtant, il vit parmi les Ases. D'après Snorri, il est beau à voir, mais de mauvais caractère, et très changeant. Il est le frère de sang d'Odin : dans la Lokasenna, Loki lui rappelle qu'ils ont jadis mêlé leur sang. Il a épousé **Sigyn**, avec qui il a deux fils, Narfi et Váli. Snorri dit aussi qu'il est plus rusé que les autres dieux et qu'il sait toujours trouver une astuce. Mais cette astuce a souvent un prix."
+      },
+      {
+        "titre": "Père de monstres, mère de Sleipnir",
+        "texte": "Avec la géante **Angrboda**, Loki a trois enfants : le loup Fenrir, le serpent Jörmungand et Hel. Les dieux les prirent chez eux. Le serpent fut jeté dans la mer, où il grandit jusqu'à entourer la terre. Hel fut envoyée au royaume des morts. Loki est aussi la mère de **Sleipnir**. Pendant la construction de la muraille d'Ásgard, il se changea en jument pour attirer l'étalon du géant bâtisseur. Pour finir, il donna naissance à Sleipnir, le cheval gris à huit jambes. Odin le reçut en cadeau."
+      },
+      {
+        "titre": "Trésors, pommes et problèmes",
+        "texte": "Les histoires de Loki mêlent bêtises et sauvetages. Il coupe les cheveux de Sif, puis obtient des nains les plus beaux trésors des dieux. Avec Odin et Hœnir, il tue la loutre Otr, et les dieux doivent payer une rançon d'or. Il livre Idunn au géant Thjazi, puis la ramène, sous l'apparence d'un faucon. Il vole le collier de Freyja, fait rire Skadi avec une chèvre et suit Thor chez le géant Thrym. À chaque fois, il crée un problème, puis trouve une solution. C'est pour cela que les dieux le gardent près d'eux, tout en s'en méfiant."
+      },
+      {
+        "titre": "Le maître des métamorphoses",
+        "texte": "Loki change de forme avec une grande facilité. Il devient jument, mouche, faucon, saumon et même phoque. Il peut aussi prendre l'apparence d'une femme. À chaque fois, il se sert de ce don pour tromper un géant, voler un objet ou s'enfuir. Mais ses ruses finissent par se retourner contre lui. À la fin, il fera un geste que les dieux ne lui pardonneront pas. Nous le verrons plus loin, dans les histoires de la mort de Baldr et du châtiment de Loki."
+      }
+    ],
+    "a_retenir": [
+      "Loki est le fils des géants Fárbauti et Laufey, et le frère de sang d'Odin.",
+      "Son épouse est Sigyn ; avec Angrboda, il a Fenrir, Jörmungand et Hel.",
+      "Il est la mère de Sleipnir, né quand Loki était jument.",
+      "Il peut devenir jument, mouche, faucon, saumon ou phoque.",
+      "Il aide souvent les dieux, mais il les met aussi en danger."
+    ],
+    "personnages": [
+      "loki",
+      "odin",
+      "thor",
+      "sif",
+      "sigyn",
+      "angrboda",
+      "farbauti",
+      "laufey",
+      "fenrir",
+      "jormungand",
+      "hel",
+      "sleipnir",
+      "brokk-eitri",
+      "idunn",
+      "thjazi"
+    ],
+    "histoires": [
+      "tresors-nains",
+      "pommes-idunn",
+      "muraille-asgard",
+      "rancon-otr",
+      "lokasenna",
+      "thor-mariee",
+      "skadi-pieds",
+      "brisingamen"
+    ],
+    "quiz": [
+      {
+        "q": "Qui est l'épouse de Loki ?",
+        "choix": [
+          "Frigg",
+          "Sigyn",
+          "Sif",
+          "Skadi"
+        ],
+        "bonne": 1,
+        "explication": "Sigyn est l'épouse de Loki, mère de Narfi et de Váli."
+      },
+      {
+        "q": "Quels sont les enfants de Loki et d'Angrboda ?",
+        "choix": [
+          "Fenrir, Jörmungand et Hel",
+          "Magni, Módi et Thrúd",
+          "Ask, Embla et Líf",
+          "Sleipnir, Gullinbursti et Draupnir"
+        ],
+        "bonne": 0,
+        "explication": "Le loup, le serpent et Hel sont les enfants d'Angrboda et de Loki."
+      },
+      {
+        "q": "Sous quelle forme Loki met-il Sleipnir au monde ?",
+        "choix": [
+          "Un aigle",
+          "Un saumon",
+          "Une jument",
+          "Un phoque"
+        ],
+        "bonne": 2,
+        "explication": "Loki, changé en jument, donne naissance à Sleipnir."
+      },
+      {
+        "q": "Selon la Lokasenna, quel lien unit Odin et Loki ?",
+        "choix": [
+          "Père et fils",
+          "Oncle et neveu",
+          "Maître et serviteur",
+          "Frères de sang"
+        ],
+        "bonne": 3,
+        "explication": "Loki rappelle à Odin qu'ils ont mêlé leur sang."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 33, 34 et 42",
+      "Edda poétique, Lokasenna, str. 9",
+      "Edda de Snorri, Skáldskaparmál, récits d'Idunn et de Thjazi, des trésors des dieux et d'Otr"
+    ]
+  },
+  {
+    "id": "freyja",
+    "chapitre": 2,
+    "titre": "Freyja, la dame aux larmes d'or",
+    "accroche": "Déesse vane au char de chats, elle pleure son mari en larmes d'or rouge et refuse d'épouser un géant.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Une déesse vane",
+        "texte": "Freyja est l'une des déesses les plus célèbres. Elle est une **Vane**, la fille de Njörd, et la sœur de Freyr. Elle est l'épouse d'Ód. On la prie pour l'amour. À sa halle, **Sessrúmnir**, dans le Fólkvang, elle reçoit la moitié des guerriers morts au combat. L'autre moitié va chez Odin. Quand elle va au combat, elle s'y rend dans un char tiré par deux chats. Dans la Grímnismál, Odin dit que Freyja choisit chaque jour la moitié des morts, et qu'il garde l'autre moitié pour lui."
+      },
+      {
+        "titre": "Les larmes d'or rouge",
+        "texte": "Ód, l'époux de Freyja, partit un jour pour des pays lointains. Freyja resta seule et se mit à pleurer. Ses larmes devinrent de l'or rouge. Elle partit alors à sa recherche, sous bien des noms, à travers tous les peuples. Snorri note qu'on appelle encore l'or « larmes de Freyja ». Elle eut une fille, Hnoss, si belle que tout ce qui est beau et précieux est appelé d'après elle. Les textes ne disent pas si Ód est revenu. Ils retiennent seulement le chagrin de Freyja et ces larmes précieuses."
+      },
+      {
+        "titre": "Un collier, un manteau, de la magie",
+        "texte": "Freyja possède le collier **Brísingamen**. Un jour, Loki le vola. Heimdall le reprit après un combat où tous deux avaient pris la forme de phoques. Elle possède aussi un manteau de plumes de faucon, qui permet de voler. Elle le prête à Loki, qui s'en sert pour retrouver le marteau de Thor. Enfin, la saga des Ynglingar dit que Freyja a enseigné aux Ases la magie du **seiðr**. Cette magie permet de connaître l'avenir et d'agir sur le sort des gens. Les Ases ne la pratiquaient pas avant elle : c'est Freyja qui la leur a apportée de chez les Vanes."
+      },
+      {
+        "titre": "Freyja refuse d'être mariée",
+        "texte": "Plusieurs fois, des géants veulent Freyja pour épouse. Quand un bâtisseur proposa de relever la muraille d'Ásgard, il réclama Freyja, le Soleil et la Lune en paiement. Les dieux acceptèrent, mais à des conditions presque impossibles, et le marché échoua. Plus tard, le géant Thrym vola Mjölnir et exigea Freyja en échange. Quand on lui proposa cet échange, Freyja entra dans une telle colère que les halles des Ases tremblèrent et que son collier Brísingamen se brisa. Elle refusa net. C'est Thor, déguisé en mariée, qui alla à sa place. Pour les géants, Freyja reste hors de portée."
+      }
+    ],
+    "a_retenir": [
+      "Freyja est une Vane, fille de Njörd, sœur de Freyr, épouse d'Ód.",
+      "Elle reçoit la moitié des morts au combat à Fólkvang, dans la salle Sessrúmnir.",
+      "Elle voyage en char tiré par deux chats.",
+      "Ses larmes d'or rouge disent sa tristesse du départ d'Ód.",
+      "Elle a enseigné la magie du seiðr aux Ases et refuse d'épouser les géants."
+    ],
+    "personnages": [
+      "freyja",
+      "njord",
+      "freyr",
+      "loki",
+      "heimdall",
+      "thrym",
+      "odin"
+    ],
+    "histoires": [
+      "larmes-freyja",
+      "brisingamen",
+      "thor-mariee",
+      "muraille-asgard",
+      "pommes-idunn"
+    ],
+    "quiz": [
+      {
+        "q": "De quelle famille de dieux est Freyja ?",
+        "choix": [
+          "Ases",
+          "Vanes",
+          "Géants",
+          "Nains"
+        ],
+        "bonne": 1,
+        "explication": "Freyja est une Vane, fille de Njörd."
+      },
+      {
+        "q": "Comment s'appelle sa salle dans le Fólkvang ?",
+        "choix": [
+          "Sessrúmnir",
+          "Fensalir",
+          "Bilskirnir",
+          "Himinbjörg"
+        ],
+        "bonne": 0,
+        "explication": "La salle de Freyja s'appelle Sessrúmnir."
+      },
+      {
+        "q": "Quels animaux tirent le char de Freyja ?",
+        "choix": [
+          "Deux boucs",
+          "Deux loups",
+          "Deux chats",
+          "Deux corbeaux"
+        ],
+        "bonne": 2,
+        "explication": "Deux chats tirent son char."
+      },
+      {
+        "q": "En quoi se changent les larmes de Freyja ?",
+        "choix": [
+          "En sang",
+          "En argent",
+          "En hydromel",
+          "En or rouge"
+        ],
+        "bonne": 3,
+        "explication": "Ses larmes deviennent de l'or rouge."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 24, 35 et 42",
+      "Edda poétique, Grímnismál, str. 14",
+      "Edda poétique, Þrymskviða (prêt du manteau de plumes ; str. 13 pour la colère de Freyja)",
+      "Edda de Snorri, Skáldskaparmál, épisode du Brísingamen (d'après la Húsdrápa)",
+      "Snorri Sturluson, Saga des Ynglingar, ch. 4"
+    ]
+  },
+  {
+    "id": "freyr-njord",
+    "chapitre": 2,
+    "titre": "Freyr et Njörd, dieux de la mer et des récoltes",
+    "accroche": "Un père qui aime la mer, un fils qui tombe amoureux d'une géante : les dieux vanes chez les Ases.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Njörd, le dieu de la mer",
+        "texte": "Njörd est un Vane. Il a été élevé à Vanaheim, puis donné en otage aux Ases à la fin de la guerre. Snorri dit qu'il règne sur le vent, calme la mer et le feu. On le prie pour la navigation et la pêche. Il est très riche : il peut donner la fortune à qui l'invoque. Il vit à **Nóatún**, au bord de la mer. Ses enfants sont Freyr et Freyja. Njörd aime le bruit des vagues et le chant des cygnes. Mais on le marie à une déesse qui n'aime que la montagne."
+      },
+      {
+        "titre": "Njörd et Skadi",
+        "texte": "Skadi, fille du géant Thjazi, vint à Ásgard réclamer réparation pour son père. Les dieux lui offrirent de choisir un époux, en ne voyant que les pieds. Skadi espérait Baldr, mais elle choisit Njörd. Le couple ne put s'entendre. Ils passèrent neuf nuits à Thrymheim, la montagne de Skadi. Njörd détestait les loups qui hurlaient. Puis neuf nuits à Nóatún, au bord de la mer. Skadi ne supportait pas le cri des oiseaux. Ils se séparèrent : elle retourna à la montagne, lui à la mer."
+      },
+      {
+        "titre": "Freyr, dieu de la pluie et des récoltes",
+        "texte": "Freyr, fils de Njörd, est l'un des plus grands dieux. Snorri dit qu'il commande à la pluie, au soleil et aux récoltes. On le prie pour la paix et l'abondance. Les dieux lui offrirent **Álfheim** comme cadeau de première dent. Il possède le bateau Skídbladnir, qui peut se plier comme un mouchoir, et le sanglier Gullinbursti, aux soies d'or. Ces trésors viennent des nains. Freyr est un dieu doux, qui aime la paix. Mais la passion va le mettre à l'épreuve."
+      },
+      {
+        "titre": "Freyr et Gerd",
+        "texte": "Un jour, Freyr s'assit sur le trône Hlidskjálf, d'où l'on voit tous les mondes. Il aperçut au loin la belle Gerd, une géante du Jötunheim. Il tomba amoureux. Il resta malade de désir, sans parler ni manger. Son serviteur **Skírnir** accepta d'aller la demander en mariage. En échange, Freyr lui donna son épée. Gerd finit par accepter, au bout de neuf nuits. Mais Freyr s'est ainsi privé de son arme. Au Ragnarök, il combattra sans épée contre Surt, et il y mourra. L'amour a un prix."
+      }
+    ],
+    "a_retenir": [
+      "Njörd est un Vane qui règne sur le vent et la mer et vit à Nóatún.",
+      "Son mariage avec Skadi échoue : lui aime la mer, elle la montagne.",
+      "Freyr, son fils, commande à la pluie, au soleil et aux récoltes.",
+      "Freyr possède Skídbladnir et le sanglier Gullinbursti.",
+      "Il donne son épée à Skírnir pour obtenir Gerd, et combat sans épée au Ragnarök."
+    ],
+    "personnages": [
+      "njord",
+      "freyr",
+      "skadi",
+      "gerd",
+      "freyja",
+      "surt",
+      "thjazi"
+    ],
+    "histoires": [
+      "njord-skadi-mariage",
+      "skadi-pieds",
+      "freyr-gerd",
+      "tresors-nains"
+    ],
+    "quiz": [
+      {
+        "q": "Où vit Njörd ?",
+        "choix": [
+          "Thrymheim",
+          "Nóatún",
+          "Ásgard",
+          "Muspellheim"
+        ],
+        "bonne": 1,
+        "explication": "Njörd vit à Nóatún, près de la mer."
+      },
+      {
+        "q": "Qui Freyr envoie-t-il demander la main de Gerd ?",
+        "choix": [
+          "Skírnir",
+          "Heimdall",
+          "Loki",
+          "Tyr"
+        ],
+        "bonne": 0,
+        "explication": "Freyr envoie son serviteur Skírnir et lui donne son épée."
+      },
+      {
+        "q": "Combien de nuits Njörd et Skadi passent-ils d'abord à la montagne ?",
+        "choix": [
+          "Trois",
+          "Sept",
+          "Neuf",
+          "Douze"
+        ],
+        "bonne": 2,
+        "explication": "Ils passent neuf nuits à la montagne, puis neuf à la mer."
+      },
+      {
+        "q": "Pourquoi Freyr combat-il sans épée au Ragnarök ?",
+        "choix": [
+          "Il l'a perdue au combat",
+          "Elle a fondu dans le feu de Surt",
+          "Odin la lui a prise",
+          "Il l'a donnée à Skírnir"
+        ],
+        "bonne": 3,
+        "explication": "Il a donné son épée à Skírnir pour obtenir Gerd."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 23, 24, 37 et 51",
+      "Edda poétique, Skírnismál",
+      "Edda poétique, Grímnismál, str. 5",
+      "Edda poétique, Vafþrúðnismál, str. 39"
+    ]
+  },
+  {
+    "id": "tyr",
+    "chapitre": 2,
+    "titre": "Tyr, le dieu qui donna sa main",
+    "accroche": "Le plus brave des dieux a posé sa main dans la gueule d'un loup géant, en sachant qu'il la perdrait.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Le plus brave",
+        "texte": "Tyr est le fils d'Odin. Snorri dit qu'il est le plus audacieux et le plus courageux des dieux. C'est de lui que dépend la victoire dans les combats. Pour cela, les guerriers l'invoquent. On dit d'un homme très brave qu'il est « vaillant comme Tyr ». Mais Snorri ajoute une précision : on ne l'appelle pas faiseur de paix. Il est dieu de la guerre et du courage. C'est un dieu à une seule main, et nous allons voir pourquoi."
+      },
+      {
+        "titre": "Le loup grandit",
+        "texte": "Les dieux ont recueilli le loup **Fenrir**, fils de Loki, et l'ont élevé à Ásgard. Mais personne n'osait lui donner à manger, sauf Tyr. Le loup grandit à vue d'œil. Les dieux apprirent que le destin le destinait à leur nuire. Ils décidèrent de l'enchaîner. Ils lui proposèrent un premier jeu de force avec une chaîne, Lœðingr. Il la brisa. Une deuxième, Drómi, plus forte. Il la brisa aussi, d'un seul mouvement. Les dieux commencèrent à craindre qu'on ne puisse plus jamais le lier."
+      },
+      {
+        "titre": "Gleipnir, le lien magique",
+        "texte": "Les dieux envoyèrent Skírnir chez les nains. Ceux-ci fabriquèrent **Gleipnir**, un lien fin comme un ruban de soie, mais plus solide que le fer. Il était fait de six choses : le bruit des pas d'un chat, la barbe d'une femme, les racines d'une montagne, les tendons d'un ours, le souffle d'un poisson et la salive d'un oiseau. Fenrir se méfia. Il accepta d'être lié à une condition : qu'un dieu mette sa main dans sa gueule, en gage de bonne foi. Les dieux se turent. Seul Tyr avança."
+      },
+      {
+        "titre": "La main perdue",
+        "texte": "Tyr plaça sa main droite dans la gueule du loup. Les dieux lièrent Fenrir avec Gleipnir. Plus il tirait, plus le lien se resserrait. Les dieux éclatèrent de rire, tous sauf Tyr, car il perdit sa main : le loup la mordit. Depuis, Tyr n'a plus qu'une main. Au Ragnarök, il se battra contre le chien Garm, et tous deux s'entretueront. Il a payé de sa main la sécurité des dieux. C'est pour cela qu'on le tient pour le plus brave."
+      }
+    ],
+    "a_retenir": [
+      "Tyr est le fils d'Odin, dieu du courage et de la victoire au combat.",
+      "Il est le seul à oser nourrir le loup Fenrir.",
+      "Gleipnir est fait de six choses impossibles, comme la barbe d'une femme.",
+      "Tyr met sa main dans la gueule de Fenrir en gage et la perd.",
+      "Au Ragnarök, Tyr et le chien Garm s'entretuent."
+    ],
+    "personnages": [
+      "tyr",
+      "odin",
+      "fenrir",
+      "garm",
+      "loki"
+    ],
+    "histoires": [
+      "fenrir-enchaine"
+    ],
+    "quiz": [
+      {
+        "q": "Que met Tyr dans la gueule de Fenrir en gage ?",
+        "choix": [
+          "Sa lance",
+          "Sa main",
+          "Sa langue",
+          "Son œil"
+        ],
+        "bonne": 1,
+        "explication": "Tyr met sa main droite dans la gueule du loup, qui la mord."
+      },
+      {
+        "q": "Qui est le père de Tyr selon Snorri ?",
+        "choix": [
+          "Thor",
+          "Loki",
+          "Odin",
+          "Njörd"
+        ],
+        "bonne": 2,
+        "explication": "Dans l'Edda de Snorri, Tyr est le fils d'Odin."
+      },
+      {
+        "q": "Comment s'appelle le lien magique qui retient Fenrir ?",
+        "choix": [
+          "Gleipnir",
+          "Mjölnir",
+          "Draupnir",
+          "Gungnir"
+        ],
+        "bonne": 0,
+        "explication": "Gleipnir est fabriqué par les nains avec six choses introuvables."
+      },
+      {
+        "q": "Contre qui Tyr s'entretue-t-il au Ragnarök ?",
+        "choix": [
+          "Surt",
+          "Fenrir",
+          "Nídhögg",
+          "Le chien Garm"
+        ],
+        "bonne": 3,
+        "explication": "Tyr et le chien Garm se tuent mutuellement."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 25, 34 et 51",
+      "Edda de Snorri, Skáldskaparmál, section sur les noms de Tyr"
+    ]
+  },
+  {
+    "id": "heimdall",
+    "chapitre": 2,
+    "titre": "Heimdall, le gardien du pont Bifröst",
+    "accroche": "Il entend l'herbe pousser et voit à cent lieues. Mais il est aussi, dit-on, le père des trois peuples.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Le gardien",
+        "texte": "Heimdall est le gardien des dieux. Il monte la garde au bout du pont **Bifröst**, l'arc-en-ciel qui relie Ásgard au reste du monde, pour empêcher les géants de le franchir. Il vit à Himinbjörg, près du pont. On l'appelle « l'Ase blanc ». Selon Snorri, il est le fils de neuf mères. Il est grand et saint, et si bon guetteur que rien ne lui échappe. Les dieux lui ont confié leur défense, et il ne trahit jamais leur confiance. C'est un rôle de veilleur, calme et vigilant."
+      },
+      {
+        "titre": "Des sens hors du commun",
+        "texte": "Heimdall a besoin de moins de sommeil qu'un oiseau. Il voit à cent lieues, de jour comme de nuit. Il entend l'herbe pousser sur la terre et la laine sur le dos des moutons. Rien ne lui échappe. Il possède aussi un cor, le **Gjallarhorn**. Quand il souffle dedans, on l'entend dans tous les mondes. Il ne s'en servira qu'une fois, au Ragnarök, pour avertir les dieux que la fin du monde approche. Tant que ce jour n'est pas venu, Heimdall veille sans relâche, à son poste, jour et nuit."
+      },
+      {
+        "titre": "Heimdall à l'œuvre",
+        "texte": "Heimdall intervient dans plusieurs histoires. Quand Loki vola le collier de Freyja, c'est Heimdall qui le reprit, après un combat où tous deux avaient pris la forme de phoques. Quand Thrym vola le marteau de Thor, c'est Heimdall qui proposa de déguiser Thor en mariée. Le poème dit qu'il savait l'avenir, comme les Vanes. Un guetteur n'est pas un guerrier ordinaire : sa force est de comprendre avant les autres ce qui va se passer. C'est lui que les dieux appellent quand un danger les menace, et son conseil est toujours écouté."
+      },
+      {
+        "titre": "Heimdall et les trois peuples",
+        "texte": "Un poème, la Rígsþula, raconte que Heimdall parcourut la terre sous le nom de **Ríg**. Il alla de maison en maison. Il fut reçu d'abord dans une pauvre cabane, puis chez un couple de paysans, puis chez un couple riche, et il dormit chaque fois entre les deux hôtes. Neuf mois plus tard, des enfants naquirent. Du premier couple vint le peuple des serfs. Du deuxième, celui des paysans libres. Du troisième, celui des nobles. Selon la prose qui ouvre le poème, Ríg est bien Heimdall. Dans l'Edda, on retient donc qu'il est l'ancêtre des trois classes."
+      },
+      {
+        "titre": "La dernière sonnerie",
+        "texte": "Au Ragnarök, Heimdall souffle dans le Gjallarhorn. La Völuspá le dit : le cor résonne haut. Les dieux se réunissent, et Odin va consulter la tête de Mímir. Dans la bataille, Heimdall affronte Loki. Les deux ennemis de toujours se tuent l'un l'autre. Le veilleur n'a pas quitté son poste, et il tombe en le tenant. Cette fin donne tout son sens à son rôle. Un gardien se juge à la fidélité avec laquelle il veille, même quand il est certain d'être vaincu."
+      }
+    ],
+    "a_retenir": [
+      "Heimdall garde le pont Bifröst et vit à Himinbjörg.",
+      "Il est le fils de neuf mères.",
+      "Il voit à cent lieues et entend l'herbe pousser.",
+      "Il souffle dans le Gjallarhorn au Ragnarök.",
+      "On retient qu'il est Ríg, l'ancêtre des trois classes dans la Rígsþula."
+    ],
+    "personnages": [
+      "heimdall",
+      "loki",
+      "freyja",
+      "thor",
+      "thrym"
+    ],
+    "histoires": [
+      "rig-trois-peuples",
+      "brisingamen",
+      "thor-mariee"
+    ],
+    "quiz": [
+      {
+        "q": "Que garde Heimdall ?",
+        "choix": [
+          "Le puits de Mímir",
+          "Le pont Bifröst",
+          "Le Valhalla",
+          "La muraille de Midgard"
+        ],
+        "bonne": 1,
+        "explication": "Heimdall surveille Bifröst, le pont d'Ásgard."
+      },
+      {
+        "q": "Combien de mères a Heimdall selon Snorri ?",
+        "choix": [
+          "Trois",
+          "Sept",
+          "Neuf",
+          "Douze"
+        ],
+        "bonne": 2,
+        "explication": "Il est le fils de neuf mères."
+      },
+      {
+        "q": "Comment s'appelle le cor de Heimdall ?",
+        "choix": [
+          "Gjallarhorn",
+          "Skídbladnir",
+          "Brísingamen",
+          "Hlidskjálf"
+        ],
+        "bonne": 0,
+        "explication": "Il souffle dans le Gjallarhorn au Ragnarök."
+      },
+      {
+        "q": "Quels trois groupes de gens Ríg engendre-t-il dans la Rígsþula ?",
+        "choix": [
+          "Les nains, les elfes et les géants",
+          "Les Ases, les Vanes et les géants",
+          "Les guerriers, les poètes et les prêtres",
+          "Les serfs, les paysans libres et les nobles"
+        ],
+        "bonne": 3,
+        "explication": "Les serfs, les paysans libres et les nobles descendent de Ríg."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning (passage sur Heimdall) et ch. 51",
+      "Edda poétique, Rígsþula, prose d'introduction",
+      "Edda poétique, Þrymskviða, str. 15",
+      "Edda poétique, Völuspá, str. 46",
+      "Edda de Snorri, Skáldskaparmál, épisode du Brísingamen (d'après la Húsdrápa)"
+    ]
+  },
+  {
+    "id": "geants-nains-elfes",
+    "chapitre": 3,
+    "titre": "Géants, nains et elfes : les voisins des dieux",
+    "accroche": "Les dieux ne vivent pas seuls : géants, nains et elfes les entourent, les servent, les trompent ou les menacent.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Les géants, vieux voisins",
+        "texte": "Au début, il y a Ymir, un géant. Les dieux le tuent et fabriquent le monde avec son corps. Pourtant, les géants ne disparaissent pas. Un seul couple survit au déluge de sang : Bergelmir et sa femme. Leurs enfants peuplent **Jötunheim**, le pays des géants, au bord du monde.\n\nLes géants ne sont pas tous des brutes. Certains sont très sages. D'autres sont de grands bâtisseurs, de grands voleurs ou de belles promises. Et les dieux ont de la famille chez eux. La mère d'Odin, Bestla, est une géante. Le père de Loki, Fárbauti, est un géant. Skadi et Gerd sont des géantes, et elles épousent des dieux. Entre les deux camps, c'est un mélange de mariages, de ruses et de coups de marteau."
+      },
+      {
+        "titre": "Les nains, forgerons sous la terre",
+        "texte": "Les nains naissent de la chair d'Ymir. D'après l'Edda de Snorri, ils grouillent d'abord comme des vers dans la terre. Les dieux leur donnent alors de l'intelligence et une forme humaine. Ils vivent dans le sol et les rochers, à **Svartálfheim**.\n\nQuatre d'entre eux, Nordri, Sudri, Austri et Vestri, tiennent le ciel aux quatre coins du monde. Surtout, ce sont les meilleurs forgerons qui existent. Les nains Brokk et Eitri forgent le marteau Mjölnir. D'autres nains fabriquent la chaîne Gleipnir, qui retient Fenrir. Mais un trésor de nain n'est jamais tout à fait gratuit. Il y a toujours un pari, une rançon ou une vengeance au bout du marché."
+      },
+      {
+        "titre": "Les elfes, les plus discrets",
+        "texte": "Les elfes sont cités partout, mais décrits à peine. Dans les poèmes, « les Ases et les elfes » veut dire à peu près « tous les êtres divins ». Le dieu Freyr reçoit **Álfheim**, le monde des elfes, en cadeau pour sa première dent.\n\nSnorri parle de deux sortes d'elfes. Les elfes de lumière vivent à Álfheim et sont plus beaux que le soleil. Les elfes noirs vivent sous la terre et sont plus noirs que la poix. Snorri les mélange souvent avec les nains. C'est pour cela qu'on place les nains à Svartálfheim, le monde des elfes noirs.\n\nSoyons honnêtes : les textes en disent très peu. Tout ce qu'on raconte de plus ne vient pas des Eddas."
+      },
+      {
+        "titre": "Alliés, rivaux, voisins",
+        "texte": "Chaque camp a besoin de l'autre. Les dieux ont besoin des nains pour leurs armes et leurs bijoux. Ils ont aussi besoin des géants : pour leurs épouses, et parfois pour leur savoir. Odin se déguise pour aller défier le géant Vafthrúdnir dans un concours de sagesse.\n\nMais les géants sont aussi la grande menace. Thor passe sa vie à les combattre. Et à la fin des temps, ils marcheront contre Ásgard.\n\nIl n'y a donc pas de gentils d'un côté et de méchants de l'autre. Il y a des voisins qui se craignent, se marient, se volent et se trompent. C'est ce mélange qui fait vivre les mythes nordiques."
+      }
+    ],
+    "a_retenir": [
+      "Les géants descendent d'Ymir et vivent à Jötunheim ; les dieux ont des géants dans leur famille.",
+      "Les nains naissent de la chair d'Ymir, vivent sous terre et forgent les plus grands trésors.",
+      "Les elfes sont peu décrits : elfes de lumière à Álfheim, elfes noirs sous la terre.",
+      "Les géants sont à la fois des voisins, des épouses, des maîtres de savoir et la grande menace finale."
+    ],
+    "personnages": [
+      "ymir",
+      "thjazi",
+      "thrym",
+      "skadi",
+      "utgarda-loki",
+      "brokk-eitri",
+      "surt",
+      "freyr"
+    ],
+    "histoires": [
+      "muraille-asgard",
+      "tresors-nains",
+      "thor-utgarda-loki",
+      "thor-hrungnir",
+      "hydromel-poesie",
+      "rancon-otr"
+    ],
+    "quiz": [
+      {
+        "q": "De quoi naissent les nains, d'après l'Edda de Snorri ?",
+        "choix": [
+          "Des larmes de Freyja",
+          "De la chair d'Ymir, comme des vers dans la terre",
+          "Du sang de Baldr",
+          "Des os des valkyries"
+        ],
+        "bonne": 1,
+        "explication": "Ils naissent dans la chair d'Ymir, puis les dieux leur donnent raison et forme humaine."
+      },
+      {
+        "q": "Quelle géante est la mère d'Odin ?",
+        "choix": [
+          "Skadi",
+          "Hel",
+          "Bestla",
+          "Sigyn"
+        ],
+        "bonne": 2,
+        "explication": "Bestla, fille de géant, est la mère d'Odin, de Vili et de Vé."
+      },
+      {
+        "q": "Quel dieu reçoit Álfheim, le monde des elfes ?",
+        "choix": [
+          "Freyr",
+          "Thor",
+          "Tyr",
+          "Heimdall"
+        ],
+        "bonne": 0,
+        "explication": "Freyr reçoit Álfheim en cadeau pour sa première dent."
+      },
+      {
+        "q": "Où vivent les nains dans cette version des mythes ?",
+        "choix": [
+          "À Muspellheim",
+          "À Ásgard",
+          "À Vanaheim",
+          "À Svartálfheim"
+        ],
+        "bonne": 3,
+        "explication": "Snorri mélange elfes noirs et nains : les nains vivent à Svartálfheim."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 5-8, 14 et 17",
+      "Edda poétique, Völuspá, str. 9-16",
+      "Edda poétique, Grímnismál, str. 5",
+      "Edda poétique, Vafþrúðnismál"
+    ]
+  },
+  {
+    "id": "enfants-loki",
+    "chapitre": 3,
+    "titre": "Les enfants de Loki : un loup, un serpent et une reine des morts",
+    "accroche": "Loki a des enfants terrifiants, et un cheval à huit jambes. Les dieux vont tous essayer de s'en débarrasser.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Trois enfants inquiétants",
+        "texte": "Loki est marié à Sigyn, avec qui il a deux fils, Narfi et Váli. Mais ses enfants les plus célèbres viennent d'une autre femme : la géante **Angrboda**. Elle lui donne trois enfants : le loup **Fenrir**, le serpent **Jörmungand** et une fille, **Hel**.\n\nD'après l'Edda de Snorri, les dieux savent par des prophéties que ces trois-là leur apporteront de grands malheurs. Ils sont fils et fille de Loki, et leur mère est une géante. On s'attend au pire. Odin les fait donc venir. Chacun va recevoir un sort différent."
+      },
+      {
+        "titre": "Fenrir, le loup qu'on enchaîne",
+        "texte": "Le loup grandit chez les dieux. Seul Tyr ose lui donner à manger. Mais il devient si énorme que les dieux prennent peur. Ils lui proposent un jeu : briser des chaînes pour montrer sa force. Il les casse l'une après l'autre.\n\nAlors un messager va chercher chez les nains un lien nommé **Gleipnir**. Il est fin et doux comme un ruban de soie. Il est fait de six choses qui n'existent pas : le bruit des pas du chat, la barbe d'une femme, les racines d'une montagne, les tendons d'un ours, le souffle d'un poisson et la salive d'un oiseau.\n\nFenrir se méfie. Il demande qu'un dieu mette la main dans sa gueule en gage. Seul Tyr le fait. Le lien tient. Les dieux rient, et Tyr perd sa main."
+      },
+      {
+        "titre": "Jörmungand, le serpent de Midgard",
+        "texte": "Odin jette le serpent dans la mer profonde qui entoure Midgard. Mais le serpent grandit, grandit, jusqu'à faire le tour de la terre entière et à se mordre la queue. On l'appelle le serpent de Midgard.\n\nIl a un ennemi juré : Thor. Un jour, le dieu part pêcher avec le géant Hymir. Il prend une tête de bœuf pour appât et ferre le serpent. Le monstre se débat si fort que la barque tremble. Hymir, terrifié, coupe la ligne, et le serpent replonge. Il n'est pas mort. Thor et lui se retrouveront au Ragnarök."
+      },
+      {
+        "titre": "Hel, la fille mi-vivante",
+        "texte": "Hel est facile à reconnaître. Une moitié de son corps a la couleur d'une personne vivante. L'autre moitié est bleu-noir, comme celle d'un cadavre.\n\nOdin la jette dans Niflheim et lui donne un royaume : **Hel**, qui porte son nom. Elle y reçoit ceux qui meurent de maladie ou de vieillesse. Snorri décrit sa demeure avec un humour sombre. Elle s'appelle Éljúdnir. Son assiette se nomme Faim. Son couteau se nomme Famine.\n\nHel n'est pas une guerrière. C'est une reine qui garde ses morts. On le verra quand un messager viendra lui réclamer Baldr."
+      },
+      {
+        "titre": "Sleipnir, l'enfant que Loki a porté",
+        "texte": "Loki a un dernier enfant, bien plus aimable. Les dieux font construire la muraille d'Ásgard par un géant. Son étalon, Svadilfari, fait le plus gros du travail. Loki, pour l'arrêter, se change en jument. L'étalon la suit, et le chantier prend du retard.\n\nQuelque temps plus tard, Loki met au monde un poulain gris à huit jambes : **Sleipnir**. Il le donne à Odin. Snorri dit que c'est le meilleur de tous les chevaux. Plus tard, Hermód l'empruntera pour aller jusqu'à Hel. Loki est donc père de trois monstres, et mère d'un cheval fabuleux."
+      }
+    ],
+    "a_retenir": [
+      "Avec la géante Angrboda, Loki a trois enfants : Fenrir, Jörmungand et Hel.",
+      "Fenrir est lié par Gleipnir, et Tyr y perd sa main.",
+      "Jörmungand grandit dans la mer jusqu'à encercler Midgard ; il survit à la pêche de Thor.",
+      "Hel règne sur le royaume des morts de maladie ou de vieillesse.",
+      "Sleipnir, cheval à huit jambes, est un autre enfant de Loki."
+    ],
+    "personnages": [
+      "loki",
+      "angrboda",
+      "fenrir",
+      "jormungand",
+      "hel",
+      "sleipnir",
+      "sigyn",
+      "tyr",
+      "odin",
+      "thor"
+    ],
+    "histoires": [
+      "fenrir-enchaine",
+      "peche-thor",
+      "muraille-asgard",
+      "hermod-chez-hel"
+    ],
+    "quiz": [
+      {
+        "q": "Quelle géante est la mère de Fenrir, de Jörmungand et de Hel ?",
+        "choix": [
+          "Skadi",
+          "Gerd",
+          "Angrboda",
+          "Bestla"
+        ],
+        "bonne": 2,
+        "explication": "Loki a ces trois enfants avec la géante Angrboda."
+      },
+      {
+        "q": "De quoi est fait le lien Gleipnir ?",
+        "choix": [
+          "De six choses impossibles, comme le bruit des pas du chat",
+          "De fer pur martelé par Thor",
+          "De cheveux d'or de Sif",
+          "D'une corde tressée par les valkyries"
+        ],
+        "bonne": 0,
+        "explication": "Gleipnir est fait de six choses qui n'existent pas, comme la barbe d'une femme."
+      },
+      {
+        "q": "Que perd Tyr quand les dieux lient Fenrir ?",
+        "choix": [
+          "Son œil",
+          "Sa main",
+          "Sa lance",
+          "Son cheval"
+        ],
+        "bonne": 1,
+        "explication": "Tyr met la main dans la gueule du loup en gage, et il la perd."
+      },
+      {
+        "q": "Où Odin envoie-t-il Hel ?",
+        "choix": [
+          "À Muspellheim",
+          "À Ásgard",
+          "À Álfheim",
+          "À Niflheim"
+        ],
+        "bonne": 3,
+        "explication": "Odin jette Hel dans Niflheim et lui confie un royaume des morts."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 34 et 42",
+      "Edda de Snorri, Gylfaginning, ch. 48 (pêche de Thor)",
+      "Edda poétique, Lokasenna, str. 38"
+    ]
+  },
+  {
+    "id": "valkyries-valhalla",
+    "chapitre": 3,
+    "titre": "Les valkyries et le Valhalla : les morts qu'Odin attend",
+    "accroche": "Des guerrières à cheval choisissent les morts ; ils se battent le jour et festoient la nuit, en attendant la dernière bataille.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Celles qui choisissent les tués",
+        "texte": "Les valkyries sont les servantes d'Odin. Leur nom veut dire « celles qui choisissent les tués ». Elles chevauchent avec casque, bouclier et lance.\n\nD'après l'Edda de Snorri, Odin les envoie dans chaque bataille. Leur travail est double : choisir qui va mourir et décider qui va gagner. Les poèmes en nomment plusieurs : Hrist, Mist, Skögul, Hild, Göndul, Reginleif.\n\nPour les guerriers nordiques, être choisi n'est pas une malédiction. C'est un honneur. Celui que la valkyrie désigne sera accueilli par un dieu, dans une salle immense. Et les valkyries, une fois la bataille finie, ramènent ces morts choisis."
+      },
+      {
+        "titre": "Valhalla, la salle d'Odin",
+        "texte": "Le **Valhalla**, « la salle des tués », est la demeure d'Odin à Ásgard. Elle est immense. Les poutres sont des lances. Le toit est couvert de boucliers. Un loup rôde devant la porte de l'ouest, et un aigle plane au-dessus.\n\nLa salle compte **540 portes**. Le poème Grímnismál dit que huit cents guerriers peuvent passer de front par chacune. Ils sortiront tous ensemble le jour où il faudra combattre le loup, c'est-à-dire Fenrir, au Ragnarök.\n\nOdin y reçoit la moitié des morts au combat. On appelle ces guerriers les **einherjar**, « les combattants seuls ». Ils sont là pour une raison très précise : préparer la fin du monde."
+      },
+      {
+        "titre": "Combattre le jour, festoyer le soir",
+        "texte": "Chaque matin, les einherjar s'arment et sortent dans la cour. Ils se battent et s'entretuent. Puis, comme par magie, ils sont guéris, et ils rentrent à la salle pour boire et manger.\n\nLe repas est toujours prêt. Le sanglier **Sæhrímnir** est cuit tous les jours, et il est entier de nouveau chaque soir. Pour boire, il y a l'hydromel qui coule du pis de la chèvre **Heidrún**. Elle broute les feuilles d'un arbre sur le toit. Les valkyries servent les cornes.\n\nOdin, lui, ne mange pas. Il donne sa viande à ses deux loups, Geri et Freki. Pour lui, le vin suffit."
+      },
+      {
+        "titre": "L'autre moitié, chez Freyja",
+        "texte": "Tous les morts au combat ne vont pas chez Odin. L'autre moitié revient à **Freyja**. Elle a sa propre demeure, au pays de **Fólkvang**, et sa salle s'appelle Sessrúmnir. Selon le poème Grímnismál, chaque jour, elle choisit la moitié des morts, et Odin garde le reste.\n\nCe n'est donc pas Hel qui accueille les guerriers. Hel reçoit ceux qui meurent de maladie ou de vieillesse. Les héros morts au combat, eux, sont partagés entre les deux grandes salles : celle d'Odin, le Valhalla, et celle de Freyja, Fólkvang.\n\nLes sources disent peu de choses sur la vie à Fólkvang. Le Valhalla, lui, est très bien décrit."
+      }
+    ],
+    "a_retenir": [
+      "Les valkyries sont les servantes d'Odin ; elles choisissent les morts et décident de la victoire.",
+      "Le Valhalla a 540 portes ; Odin y reçoit la moitié des morts au combat, les einherjar.",
+      "Les einherjar se battent chaque jour, guérissent, et mangent le sanglier Sæhrímnir.",
+      "Freyja reçoit l'autre moitié des morts à Fólkvang, dans sa salle Sessrúmnir.",
+      "Hel reçoit ceux qui meurent de maladie ou de vieillesse."
+    ],
+    "personnages": [
+      "valkyries",
+      "odin",
+      "freyja",
+      "huginn-muninn",
+      "hel"
+    ],
+    "histoires": [
+      "corbeaux-odin"
+    ],
+    "quiz": [
+      {
+        "q": "Que veut dire le nom des valkyries ?",
+        "choix": [
+          "Celles qui filent le destin",
+          "Les gardiennes du pont",
+          "Celles qui choisissent les tués",
+          "Les filles des géants"
+        ],
+        "bonne": 2,
+        "explication": "Le mot veut dire « celles qui choisissent les tués »."
+      },
+      {
+        "q": "Combien de portes le Valhalla possède-t-il ?",
+        "choix": [
+          "540",
+          "9",
+          "12",
+          "1000"
+        ],
+        "bonne": 0,
+        "explication": "Le Grímnismál donne 540 portes."
+      },
+      {
+        "q": "Que mangent les einherjar chaque soir ?",
+        "choix": [
+          "Les pommes d'Idunn",
+          "Le sanglier Sæhrímnir",
+          "Du pain forgé par les nains",
+          "Le poisson de Thor"
+        ],
+        "bonne": 1,
+        "explication": "Le sanglier Sæhrímnir est cuit chaque jour et revient entier chaque soir."
+      },
+      {
+        "q": "Qui reçoit l'autre moitié des morts au combat ?",
+        "choix": [
+          "Frigg",
+          "Hel",
+          "Thor",
+          "Freyja"
+        ],
+        "bonne": 3,
+        "explication": "Freyja reçoit la moitié des morts à Fólkvang, dans sa salle Sessrúmnir."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 36 et 38-41",
+      "Edda poétique, Grímnismál, str. 8-10, 14, 18-19, 23, 25 et 36",
+      "Edda poétique, Völuspá, str. 30"
+    ]
+  },
+  {
+    "id": "nornes-destin",
+    "chapitre": 3,
+    "titre": "Les nornes et le destin : même les dieux y sont soumis",
+    "accroche": "Au pied d'Yggdrasil, trois femmes décident des vies. Les dieux eux-mêmes ne peuvent pas leur échapper.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Au pied de l'arbre",
+        "texte": "Yggdrasil, le grand frêne, a trois racines. Sous la racine qui s'étend chez les Ases, il y a un puits sacré : le **puits d'Urd**. D'après l'Edda de Snorri, c'est là que les dieux tiennent leur tribunal chaque jour. Ils y vont en traversant le pont Bifröst.\n\nLe lieu est très ancien et très calme. L'eau y est si pure que tout ce qu'on y plonge devient blanc. Deux cygnes y vivent, et d'eux viennent tous les cygnes du monde.\n\nMais le puits n'est pas seul. À côté, trois femmes veillent, et ce sont elles qui rendent ce lieu si important."
+      },
+      {
+        "titre": "Urd, Verdandi, Skuld",
+        "texte": "Les trois grandes nornes s'appellent **Urd**, **Verdandi** et **Skuld**. Le poème Völuspá les présente comme trois jeunes filles qui sortent du puits. Elles font plusieurs choses : elles fixent des lois, elles choisissent la vie des enfants des hommes, elles disent le destin.\n\nCertains chercheurs rapprochent leurs noms de trois idées : ce qui a été, ce qui devient, ce qui doit être. C'est une interprétation des savants, pas une phrase des textes. Ce qui est sûr, c'est que ces trois femmes ne sont ni des déesses de la guerre ni des dieux de la mort. Elles sont le destin lui-même, et elles sont assises au pied de l'arbre du monde."
+      },
+      {
+        "titre": "Elles soignent l'arbre",
+        "texte": "Chaque jour, les nornes prennent de l'eau du puits et un peu d'argile blanche. Elles les répandent sur Yggdrasil, pour que ses branches ne pourrissent pas et ne se dessèchent pas.\n\nL'arbre en a besoin. Un dragon, Nídhögg, ronge ses racines. Des cerfs mangent ses feuilles. Un écureuil, Ratatosk, court tout le long du tronc pour colporter des insultes entre l'aigle du sommet et le dragon du bas. Les nornes sont donc des jardinières obstinées. Leur travail ne finit jamais, mais il garde le monde debout, au moins jusqu'au Ragnarök."
+      },
+      {
+        "titre": "Une norne pour chaque naissance",
+        "texte": "Snorri ajoute un détail. Il n'y a pas que trois nornes. D'autres viennent à chaque enfant qui naît, pour fixer la durée de sa vie. Certaines sont de la famille des dieux, d'autres de celle des elfes, d'autres encore sont filles de nains.\n\nSelon Snorri, c'est de là que viennent les bons et les mauvais destins. Les bonnes nornes donnent une vie heureuse. Quand un homme connaît le malheur, ce sont les mauvaises nornes qui l'ont voulu. Chaque personne a donc sa norne, qui arrive à sa naissance et décide de sa part de chance."
+      },
+      {
+        "titre": "Même les dieux",
+        "texte": "Les dieux sont forts, mais ils sont aussi soumis au destin. Baldr fait des rêves qui annoncent sa mort, et il meurt. Le Ragnarök est annoncé depuis longtemps, et rien ne l'arrête.\n\nUne déesse sait tout cela : Frigg. D'après la Lokasenna, elle connaît le destin de tous les êtres, mais elle ne le dit pas. Elle sait, mais elle ne dit rien.\n\nLes dieux nordiques ne sont ni tout-puissants ni éternels. Ils le savent. C'est pour cela qu'ils réunissent des héros au Valhalla : ils préparent la bataille qu'ils ne pourront pas éviter."
+      }
+    ],
+    "a_retenir": [
+      "Le puits d'Urd se trouve sous une racine d'Yggdrasil, là où les dieux tiennent leur tribunal.",
+      "Les trois grandes nornes sont Urd, Verdandi et Skuld.",
+      "Chaque jour, elles arrosent l'arbre d'eau et d'argile blanche pour qu'il ne pourrisse pas.",
+      "D'autres nornes viennent à chaque naissance et fixent la durée de la vie.",
+      "Frigg connaît le destin de tous, mais ne le révèle pas."
+    ],
+    "personnages": [
+      "nornes",
+      "frigg",
+      "odin",
+      "nidhogg",
+      "ratatosk",
+      "baldr"
+    ],
+    "histoires": [
+      "ratatosk"
+    ],
+    "quiz": [
+      {
+        "q": "Lequel de ces noms est celui d'une des trois grandes nornes ?",
+        "choix": [
+          "Gná",
+          "Hlín",
+          "Verdandi",
+          "Fulla"
+        ],
+        "bonne": 2,
+        "explication": "Les trois nornes sont Urd, Verdandi et Skuld. Gná, Hlín et Fulla servent Frigg."
+      },
+      {
+        "q": "Où se trouve le puits d'Urd ?",
+        "choix": [
+          "Sous une racine d'Yggdrasil",
+          "Au sommet du Valhalla",
+          "Au fond de la mer de Midgard",
+          "Dans le royaume de Muspellheim"
+        ],
+        "bonne": 0,
+        "explication": "Le puits d'Urd est sous la racine d'Yggdrasil qui s'étend chez les Ases."
+      },
+      {
+        "q": "Que font les nornes chaque jour avec l'eau et l'argile du puits ?",
+        "choix": [
+          "Elles forgent des armes",
+          "Elles lavent les morts du Valhalla",
+          "Elles arrosent Yggdrasil",
+          "Elles les offrent à Odin"
+        ],
+        "bonne": 2,
+        "explication": "Elles arrosent le frêne pour qu'il ne pourrisse pas."
+      },
+      {
+        "q": "Quelle déesse connaît le destin de tous, mais ne le dit pas ?",
+        "choix": [
+          "Sif",
+          "Frigg",
+          "Skadi",
+          "Idunn"
+        ],
+        "bonne": 1,
+        "explication": "La Lokasenna dit que Frigg connaît le destin de tous mais qu'elle se tait."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 15-16",
+      "Edda poétique, Völuspá, str. 19-20",
+      "Edda poétique, Lokasenna, str. 29"
+    ]
+  },
+  {
+    "id": "mort-baldr",
+    "chapitre": 4,
+    "titre": "La mort de Baldr : le plus grand malheur des dieux",
+    "accroche": "Tout a juré de ne pas blesser Baldr. Tout, sauf une petite plante. Loki le sait, et Höd est aveugle.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Des rêves menaçants",
+        "texte": "Baldr est le fils d'Odin et de Frigg. Il est beau, sage et doux. Tout le monde l'aime. Un jour, il fait des rêves lourds de menace : sa vie est en danger. Il en parle aux dieux, qui s'inquiètent.\n\nIls décident de le protéger. Frigg, sa mère, va voir toutes les choses du monde. Elle leur demande un serment : ne jamais blesser Baldr. Elle fait jurer le feu, l'eau, le fer et tous les métaux, les pierres, la terre, les arbres, les maladies, les bêtes, les oiseaux, les poisons et les serpents.\n\nTout jure. Les dieux pensent leur ami en sécurité. D'après l'Edda de Snorri, ils se mettent alors à jouer."
+      },
+      {
+        "titre": "Un jeu qui tourne mal",
+        "texte": "Le jeu est simple. Baldr se tient debout au milieu de l'assemblée. Les autres lui lancent des pierres, des flèches, des coups d'épée. Rien ne le blesse. Les dieux rient. Ils trouvent cela merveilleux.\n\nSeul Loki est de mauvaise humeur. Il se change en vieille femme et se rend à Fensalir, la demeure de Frigg. Il demande à la déesse ce que font les dieux. Elle répond que rien ne peut faire de mal à Baldr. Tous ont juré. Tous, sauf un petit arbuste, à l'ouest du Valhalla : le gui. Il lui avait paru trop jeune pour qu'on lui demande un serment.\n\nLoki n'en demande pas plus. Il s'en va."
+      },
+      {
+        "titre": "Le gui et l'aveugle",
+        "texte": "Loki arrache le gui. Il le taille en forme de trait et retourne à l'assemblée.\n\nLà, un dieu reste à l'écart, au bord du cercle : **Höd**, qui est aveugle. Loki lui demande pourquoi il ne tire pas sur Baldr. Höd répond qu'il ne voit pas, et qu'il n'a pas d'arme. Loki lui tend le gui et lui dit qu'il guidera son bras.\n\nHöd tire. Le trait traverse Baldr, qui tombe mort. Les dieux restent muets. Aucun ne peut se venger sur place, car le lieu de l'assemblée est sacré. Snorri dit que ce fut le plus grand malheur chez les dieux et chez les hommes."
+      },
+      {
+        "titre": "Hermód chez Hel",
+        "texte": "Frigg demande qui veut aller chez Hel pour proposer une rançon et ramener Baldr. **Hermód** accepte. Odin lui prête **Sleipnir**. Il chevauche neuf nuits dans des vallées sombres, passe le pont sur le fleuve Gjöll, puis saute la grille de Hel. Il retrouve Baldr à la place d'honneur.\n\nHel pose une condition : si tout, dans le monde, pleure Baldr, il pourra revenir. Les dieux envoient des messagers partout. Tout pleure : les hommes, les bêtes, les pierres, les arbres. Mais dans une grotte, une géante, **Thökk**, refuse de verser une larme. « Que Hel garde ce qu'elle a », dit-elle. On a dit que c'était Loki, déguisé."
+      },
+      {
+        "titre": "Le bûcher et la vengeance",
+        "texte": "Les dieux font des funérailles royales. Baldr est posé sur son navire, Hringhorni, le plus grand de tous. Nanna, sa femme, meurt de chagrin. On la couche près de lui. Thor bénit le bûcher avec Mjölnir. Odin y dépose l'anneau Draupnir.\n\nOdin a aussi un autre fils, **Váli**, né pour venger Baldr. Selon la Völuspá, il n'a qu'une nuit quand il tue Höd. Il ne se lave pas les mains et ne se peigne pas avant d'avoir porté le meurtrier de Baldr sur le bûcher.\n\nLoki, lui, n'est pas encore puni. Mais les dieux ont une longue mémoire."
+      }
+    ],
+    "a_retenir": [
+      "Frigg fait jurer toutes les choses de ne pas blesser Baldr, sauf le gui, trop jeune.",
+      "Loki guide la main de Höd, le dieu aveugle, et Baldr meurt.",
+      "Hermód chevauche Sleipnir jusqu'à Hel ; la géante Thökk refuse de pleurer, et Baldr reste mort.",
+      "Nanna meurt de chagrin ; Váli, fils d'Odin, venge Baldr en tuant Höd."
+    ],
+    "personnages": [
+      "baldr",
+      "frigg",
+      "odin",
+      "loki",
+      "hod",
+      "hermod",
+      "hel",
+      "nanna",
+      "vali",
+      "thor",
+      "sleipnir"
+    ],
+    "histoires": [
+      "hermod-chez-hel"
+    ],
+    "quiz": [
+      {
+        "q": "Quelle chose Frigg oublie-t-elle de faire jurer ?",
+        "choix": [
+          "Le feu",
+          "Le gui",
+          "Le fer",
+          "L'eau"
+        ],
+        "bonne": 1,
+        "explication": "Le gui lui avait paru trop jeune pour qu'on lui demande un serment."
+      },
+      {
+        "q": "Qui guide la main de Höd ?",
+        "choix": [
+          "Loki",
+          "Thor",
+          "Heimdall",
+          "Tyr"
+        ],
+        "bonne": 0,
+        "explication": "Loki donne le gui à Höd, qui est aveugle, et guide son bras."
+      },
+      {
+        "q": "Sur quel cheval Hermód va-t-il chez Hel ?",
+        "choix": [
+          "Svadilfari",
+          "Un cheval de valkyrie",
+          "Sleipnir",
+          "Un loup nommé Garm"
+        ],
+        "bonne": 2,
+        "explication": "Odin lui prête Sleipnir, son cheval à huit jambes."
+      },
+      {
+        "q": "Qui refuse de pleurer Baldr ?",
+        "choix": [
+          "Skadi",
+          "Angrboda",
+          "Hel",
+          "La géante Thökk"
+        ],
+        "bonne": 3,
+        "explication": "Thökk, dans sa grotte, refuse de pleurer. Baldr reste donc chez Hel."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 49",
+      "Edda poétique, Völuspá, str. 31-34"
+    ]
+  },
+  {
+    "id": "chatiment-loki",
+    "chapitre": 4,
+    "titre": "Le châtiment de Loki : lié jusqu'à la fin du monde",
+    "accroche": "Après le banquet d'Ægir et la mort de Baldr, les dieux rattrapent Loki. Sa punition durera jusqu'au Ragnarök.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Le banquet d'Ægir",
+        "texte": "Ægir, un géant de la mer, invite les dieux à un grand festin. La bière coule toute seule. Loki, jaloux, tue le serviteur Fimafeng, que tout le monde félicitait. Les dieux le chassent. Il revient.\n\nC'est le début de la **Lokasenna**, « la dispute de Loki ». Loki fait le tour de la salle. À chaque dieu, il rappelle ses fautes, ses hontes, ses défauts. Il se moque de Tyr, qui a perdu une main. Il rappelle à Odin qu'ils sont frères de sang, depuis les temps anciens. Odin lui laisse donc une place. Mais les insultes ne s'arrêtent pas."
+      },
+      {
+        "titre": "Thor arrive",
+        "texte": "Un par un, les dieux et les déesses essaient de le faire taire. Sif lui tend une corne d'hydromel. Skadi lui annonce qu'il sera bientôt lié. Loki répond à tous, sans reculer.\n\nPuis arrive Thor. Il rentre d'un voyage chez les géants. Il menace Loki avec son marteau. Loki tient quelques répliques. Puis il comprend que Thor est sérieux, et il quitte la salle. Mais avant de partir, il jette une malédiction : que le feu brûle bientôt tout ce que possède Ægir.\n\nLes dieux savent désormais qu'il ne leur laissera aucun repos. Sa fuite commence."
+      },
+      {
+        "titre": "Le saumon de la cascade",
+        "texte": "Loki s'enfuit dans la montagne. Il construit une maison avec quatre portes, pour tout voir. Le jour, il se change en saumon et se cache dans la cascade de **Fránang**.\n\nSnorri raconte qu'il invente alors le filet, en tressant du fil. Mais les dieux arrivent. Loki jette son filet au feu et plonge dans la rivière, en saumon. Les dieux reconnaissent la forme du filet dans les cendres et en refont un. Ils pêchent la rivière. Loki saute par-dessus le filet, et **Thor** l'attrape par la queue. C'est pour cela, dit-on, que les saumons ont la queue fine."
+      },
+      {
+        "titre": "Les liens et le serpent",
+        "texte": "Les dieux emmènent Loki dans une grotte. Ils dressent trois grandes pierres. Ils prennent ses fils : l'un d'eux, Váli, est changé en loup et déchire son frère Narfi. (Il s'agit de l'un des fils de Loki, à ne pas confondre avec le fils d'Odin qui porte le même nom.)\n\nAvec les entrailles de Narfi, les dieux lient Loki sur les pierres. Les liens deviennent du fer. **Skadi** fixe un serpent au-dessus de son visage. Le venin goutte.\n\nMais Loki n'est pas seul. Sa femme **Sigyn** reste près de lui. Elle tient un bol pour recueillir le venin. Quand le bol est plein, elle va le vider. Pendant ce temps, le venin tombe sur Loki, qui se tord de douleur."
+      },
+      {
+        "titre": "Jusqu'au Ragnarök",
+        "texte": "Quand Loki se débat, la terre entière tremble. C'est ce que les gens appellent les tremblements de terre. Voilà comment les Nordiques expliquent ces secousses.\n\nIl restera attaché ainsi jusqu'au Ragnarök. La Völuspá le voit déjà, couché sous une source chaude, avec Sigyn assise près de lui, sans joie. Quand la fin du monde viendra, ses liens se briseront. Il rejoindra les ennemis des dieux.\n\nLoki est donc à la fois proche des dieux et leur pire ennemi. Il est frère de sang d'Odin, et il tue Baldr. Il est puni, et il se libère. Sa fin reste inscrite dans le destin."
+      }
+    ],
+    "a_retenir": [
+      "Dans la Lokasenna, Loki insulte tous les dieux au banquet d'Ægir, puis fuit devant Thor.",
+      "Il se cache en saumon dans la cascade de Fránang ; les dieux le prennent au filet et Thor l'attrape par la queue.",
+      "Il est lié avec les entrailles de son fils Narfi, et Skadi suspend un serpent au-dessus de lui.",
+      "Sigyn tient un bol ; quand elle le vide, le venin tombe et ses secousses font trembler la terre."
+    ],
+    "personnages": [
+      "loki",
+      "sigyn",
+      "skadi",
+      "thor",
+      "aegir",
+      "odin",
+      "tyr",
+      "sif",
+      "fenrir"
+    ],
+    "histoires": [
+      "lokasenna"
+    ],
+    "quiz": [
+      {
+        "q": "Sous quelle forme Loki se cache-t-il dans la cascade de Fránang ?",
+        "choix": [
+          "Un aigle",
+          "Une jument",
+          "Un saumon",
+          "Une mouche"
+        ],
+        "bonne": 2,
+        "explication": "Loki se change en saumon pour se cacher dans la cascade."
+      },
+      {
+        "q": "Avec quoi les dieux lient-ils Loki ?",
+        "choix": [
+          "Avec les entrailles de son fils Narfi",
+          "Avec la chaîne Gleipnir",
+          "Avec des cheveux de Sif",
+          "Avec des racines d'Yggdrasil"
+        ],
+        "bonne": 0,
+        "explication": "Les dieux se servent des entrailles de Narfi, qui deviennent du fer."
+      },
+      {
+        "q": "Qui suspend le serpent au-dessus de Loki ?",
+        "choix": [
+          "Sigyn",
+          "Frigg",
+          "Skadi",
+          "Hel"
+        ],
+        "bonne": 2,
+        "explication": "Skadi fixe le serpent. Sigyn, elle, tient un bol pour recueillir le venin."
+      },
+      {
+        "q": "Que provoquent les secousses de Loki, selon ce mythe ?",
+        "choix": [
+          "Les orages",
+          "Les tremblements de terre",
+          "Les marées",
+          "Les éclipses"
+        ],
+        "bonne": 1,
+        "explication": "Quand le venin tombe, il se tord, et la terre tremble."
+      }
+    ],
+    "sources": [
+      "Edda poétique, Lokasenna, str. 9 et prose finale",
+      "Edda de Snorri, Gylfaginning, ch. 50",
+      "Edda poétique, Völuspá, str. 35"
+    ]
+  },
+  {
+    "id": "ragnarok",
+    "chapitre": 4,
+    "titre": "Le Ragnarök : la bataille de la fin des temps",
+    "accroche": "Trois hivers sans été, des loups qui avalent le ciel, des géants qui marchent : la dernière bataille des dieux.",
+    "duree": 6,
+    "sections": [
+      {
+        "titre": "Les signes",
+        "texte": "Tout commence par trois hivers de suite, sans été. On les appelle le **Fimbulvetr**. Les hommes se battent. Les frères se tuent entre eux. Le monde perd ses règles.\n\nPuis les loups attrapent leurs proies. **Sköll** avale le soleil, et **Hati** avale la lune. Les étoiles disparaissent. La terre tremble, les arbres tombent, les montagnes s'écroulent. Tous les liens se brisent : **Fenrir** est libre, et **Loki** aussi.\n\nD'après l'Edda de Snorri, qui suit ici la Völuspá, ce n'est pas un accident. C'est la suite que le destin avait annoncée."
+      },
+      {
+        "titre": "Les armées arrivent",
+        "texte": "Fenrir avance, la gueule ouverte : sa mâchoire du haut touche le ciel, celle du bas touche la terre. **Jörmungand** sort de la mer en crachant du venin, et les flots inondent la terre. Un navire fait avec les ongles des morts, **Naglfar**, se détache.\n\nDu sud arrivent **Surt** et les fils de Muspell, avec une épée plus brillante que le soleil. Ils chevauchent sur Bifröst, et le pont se brise sous eux. Les géants arrivent aussi, avec Loki.\n\nTous se rassemblent sur la plaine de Vígríd. Elle s'étend sur cent lieues dans chaque direction. Le champ de bataille est prêt."
+      },
+      {
+        "titre": "Heimdall sonne l'alarme",
+        "texte": "**Heimdall** se lève et souffle dans **Gjallarhorn**. Tous les dieux l'entendent. Ils se réunissent et s'arment. Les einherjar du Valhalla sortent par les 540 portes.\n\nOdin avance le premier, avec son casque d'or et sa lance Gungnir. Il va droit sur Fenrir. Thor est à côté de lui, mais il est occupé : il doit affronter Jörmungand.\n\nFreyr s'avance contre Surt. Il combat sans sa bonne épée, qu'il avait donnée à Skírnir pour conquérir Gerd. Tyr, lui, affronte le chien Garm. La bataille est générale, et personne ne recule."
+      },
+      {
+        "titre": "Les grandes chutes",
+        "texte": "Thor tue Jörmungand. Il fait neuf pas, puis tombe mort, empoisonné par le venin du serpent. Freyr est tué par Surt. Tyr et Garm se tuent l'un l'autre.\n\nFenrir avale Odin. Mais son fils **Vídar** s'avance. Il pose son pied, chaussé d'une épaisse chaussure, sur la mâchoire du bas. Il attrape la mâchoire du haut et déchire la gueule du loup. Fenrir meurt. Odin est vengé.\n\nLoki et Heimdall s'affrontent, et chacun tue l'autre.\n\nEnfin, Surt lance son feu sur la terre. Tout brûle. Le monde s'enfonce dans la mer."
+      },
+      {
+        "titre": "Une fin, pas une fin",
+        "texte": "Pourquoi raconter une histoire pareille ? Parce que les dieux nordiques ne sont pas éternels. Ils le savent, et ils se battent quand même. C'est la leçon de ce récit : on ne gagne pas toujours, mais on peut tenir debout.\n\nLe Ragnarök n'est pourtant pas la fin de tout. Quelques dieux survivent. Un nouveau monde sort de la mer. On le verra dans la dernière leçon.\n\nLes sources principales sont la Völuspá, un poème prophétique, et l'Edda de Snorri, qui la résume en prose. L'essentiel de cette leçon vient de ces deux textes."
+      }
+    ],
+    "a_retenir": [
+      "Le Fimbulvetr, trois hivers sans été, annonce le Ragnarök ; Sköll et Hati avalent le soleil et la lune.",
+      "Fenrir et Loki sont libres, et Surt brise Bifröst à la tête des fils de Muspell.",
+      "Odin est tué par Fenrir, vengé par Vídar ; Thor tue Jörmungand puis meurt de son venin.",
+      "Freyr tombe devant Surt, Tyr et Garm s'entretuent, Loki et Heimdall aussi.",
+      "Surt brûle le monde, qui s'enfonce dans la mer."
+    ],
+    "personnages": [
+      "odin",
+      "thor",
+      "tyr",
+      "freyr",
+      "heimdall",
+      "loki",
+      "fenrir",
+      "jormungand",
+      "surt",
+      "garm",
+      "vidar",
+      "skoll-hati"
+    ],
+    "histoires": [
+      "soleil-lune-loups",
+      "fenrir-enchaine",
+      "peche-thor",
+      "freyr-gerd"
+    ],
+    "quiz": [
+      {
+        "q": "Combien d'hivers de suite annoncent le Ragnarök ?",
+        "choix": [
+          "Sept",
+          "Neuf",
+          "Trois",
+          "Cent"
+        ],
+        "bonne": 2,
+        "explication": "Le Fimbulvetr, c'est trois hivers sans été."
+      },
+      {
+        "q": "Qui tue Fenrir ?",
+        "choix": [
+          "Vídar",
+          "Thor",
+          "Tyr",
+          "Heimdall"
+        ],
+        "bonne": 0,
+        "explication": "Vídar, fils d'Odin, déchire la gueule du loup."
+      },
+      {
+        "q": "Que devient Thor après avoir tué Jörmungand ?",
+        "choix": [
+          "Il rentre à Ásgard",
+          "Il fait neuf pas et meurt du venin",
+          "Il est avalé par Fenrir",
+          "Il lie Loki"
+        ],
+        "bonne": 1,
+        "explication": "Le venin du serpent le tue après neuf pas."
+      },
+      {
+        "q": "Qui souffle dans Gjallarhorn pour avertir les dieux ?",
+        "choix": [
+          "Odin",
+          "Tyr",
+          "Surt",
+          "Heimdall"
+        ],
+        "bonne": 3,
+        "explication": "Heimdall, gardien de Bifröst, souffle dans Gjallarhorn."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 51",
+      "Edda poétique, Völuspá, str. 40-58"
+    ]
+  },
+  {
+    "id": "monde-apres",
+    "chapitre": 4,
+    "titre": "Le monde d'après : la terre verte et les survivants",
+    "accroche": "Après le feu et la mer, la terre revient. Quelques dieux, deux humains et un nouveau soleil recommencent.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "La terre ressort de la mer",
+        "texte": "Quand le feu de Surt s'éteint, la terre émerge de nouveau de la mer. Elle est verte et belle. Des cascades coulent, et un aigle plane au-dessus, en attrapant du poisson. Les champs donnent du grain sans que personne les ait semés.\n\nLa Völuspá, qui est le poème source de cette scène, parle d'un monde réparé, où les malheurs guérissent. Snorri la résume dans le chapitre 53 de la Gylfaginning. Le Ragnarök a tout détruit, mais il laisse la place à une seconde création. Le monde nordique ne finit pas dans le vide."
+      },
+      {
+        "titre": "Les dieux qui restent",
+        "texte": "Quelques dieux ont survécu. **Vídar** et **Váli** ne sont touchés ni par la mer ni par le feu de Surt. Ils s'installent à Idavöll, là où se trouvait Ásgard. Les fils de Thor, **Módi** et **Magni**, les rejoignent. Ils ont récupéré le marteau Mjölnir.\n\nPuis arrive un miracle. **Baldr** et **Höd** reviennent de Hel. Ils s'assoient avec les autres. Ils parlent des anciennes histoires et se rappellent les runes d'Odin. Dans l'herbe, ils trouvent les pièces d'or d'un jeu de plateau, que les dieux avaient laissées autrefois. Le mort revient, et l'ennemi devient ami."
+      },
+      {
+        "titre": "Líf et Lífthrasir",
+        "texte": "Les humains ont aussi survécu, mais seulement deux. Pendant le Ragnarök, un homme et une femme se sont cachés dans le bois de **Hoddmímir** : **Líf** et **Lífthrasir**. Leurs noms veulent dire « vie » et « celui qui s'accroche à la vie ».\n\nIls se nourrissent de la rosée du matin. De leurs enfants naîtront tous les humains du monde nouveau. Comme Ask et Embla autrefois, ils repartent de presque rien. La Vafþrúðnismál les cite aussi : ils sont un nouveau commencement. Ce qui était un couple devient un peuple."
+      },
+      {
+        "titre": "Un nouveau soleil",
+        "texte": "Le loup Sköll avait avalé le soleil. Mais le soleil n'est pas mort sans enfant. Avant d'être dévorée, elle a eu une fille, aussi belle que sa mère.\n\nLa fille du soleil suit alors le chemin de sa mère. Elle conduit le char dans le ciel, et la lumière revient. La Vafþrúðnismál et Snorri le disent tous les deux.\n\nLe monde nordique se renouvelle donc d'une façon très simple : la vie continue par les enfants. Les dieux meurent, mais le ciel est repeuplé, et la lumière passe à une nouvelle génération."
+      },
+      {
+        "titre": "Gimlé et Náströnd",
+        "texte": "Il y a aussi une réponse à la grande question : et après la mort ? Snorri décrit **Gimlé**, une salle plus belle que le soleil, couverte d'or. Les gens bons y vivront pour toujours.\n\nLa Völuspá décrit aussi **Náströnd**, la « rive des cadavres », une salle de poison où vivent les menteurs, les meurtriers et ceux qui trahissent leurs serments. Le dragon **Nídhögg** y suce les corps des morts.\n\nCes deux salles closent le récit. Elles montrent que le monde nouveau a une morale : il y a de la place pour les justes, et pas pour les traîtres."
+      }
+    ],
+    "a_retenir": [
+      "Après Surt, la terre sort de la mer, verte, et les champs donnent sans être semés.",
+      "Vídar, Váli, Módi et Magni survivent ; Baldr et Höd reviennent de Hel.",
+      "Líf et Lífthrasir, cachés dans le bois de Hoddmímir, repeuplent le monde.",
+      "La fille du soleil prend la place de sa mère dans le ciel.",
+      "Gimlé accueille les justes ; Náströnd punit les parjures et les meurtriers."
+    ],
+    "personnages": [
+      "vidar",
+      "vali",
+      "modi",
+      "magni",
+      "baldr",
+      "hod",
+      "hel",
+      "nidhogg",
+      "skoll-hati",
+      "surt"
+    ],
+    "histoires": [
+      "soleil-lune-loups",
+      "hermod-chez-hel"
+    ],
+    "quiz": [
+      {
+        "q": "Où se cachent Líf et Lífthrasir pendant le Ragnarök ?",
+        "choix": [
+          "Dans la grotte de Thökk",
+          "Au fond du puits d'Urd",
+          "Sous le pont Bifröst",
+          "Dans le bois de Hoddmímir"
+        ],
+        "bonne": 3,
+        "explication": "Ils se cachent dans le bois de Hoddmímir et se nourrissent de rosée."
+      },
+      {
+        "q": "Qui revient de Hel après le Ragnarök ?",
+        "choix": [
+          "Baldr et Höd",
+          "Loki et Sigyn",
+          "Odin et Frigg",
+          "Tyr et Garm"
+        ],
+        "bonne": 0,
+        "explication": "Baldr et Höd reviennent de Hel et s'assoient avec les survivants."
+      },
+      {
+        "q": "Qui a le marteau Mjölnir dans le monde nouveau ?",
+        "choix": [
+          "Vídar",
+          "Heimdall",
+          "Módi et Magni",
+          "Surt"
+        ],
+        "bonne": 2,
+        "explication": "Les fils de Thor, Módi et Magni, héritent de Mjölnir."
+      },
+      {
+        "q": "Qui conduit le nouveau soleil ?",
+        "choix": [
+          "Sól, la même qu'avant",
+          "La fille de l'ancien soleil",
+          "Freyja sur son char",
+          "Hel, la reine des morts"
+        ],
+        "bonne": 1,
+        "explication": "Avant d'être avalé, le soleil a eu une fille, qui suit le chemin de sa mère."
+      }
+    ],
+    "sources": [
+      "Edda de Snorri, Gylfaginning, ch. 52-53",
+      "Edda poétique, Völuspá, str. 38-39 et 57-66",
+      "Edda poétique, Vafþrúðnismál, str. 44-47"
+    ]
+  }
+]

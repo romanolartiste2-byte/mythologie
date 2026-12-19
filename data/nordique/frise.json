@@ -1,0 +1,104 @@
+[
+  {
+    "id": "vide",
+    "titre": "Le Grand Vide",
+    "texte": "Au début, rien ne vit. Le Ginnungagap, un grand vide, s'étend entre Niflheim, le monde de glace, et Muspellheim, le monde de feu. Là où la chaleur rencontre le givre, les gouttes se mettent à vivre.",
+    "lecon": "creation"
+  },
+  {
+    "id": "ymir-audhumla",
+    "titre": "Ymir et la vache",
+    "texte": "Des gouttes naît le géant Ymir. La vache Audhumla le nourrit de son lait, et lèche des pierres salées. Au bout de trois jours en sort Búri, ancêtre des dieux. Ymir, lui, engendre la race des géants.",
+    "lecon": "creation"
+  },
+  {
+    "id": "fils-borr",
+    "titre": "Les fils de Borr",
+    "texte": "Borr, fils de Búri, épouse la géante Bestla. Ils ont trois fils : Odin, Vili et Vé. Ces trois frères vont se retourner contre les géants et changer l'ordre du monde pour toujours.",
+    "lecon": "creation"
+  },
+  {
+    "id": "mort-ymir",
+    "titre": "La mort d'Ymir",
+    "texte": "Odin, Vili et Vé tuent Ymir. Son sang noie presque tous les géants, sauf Bergelmir et sa femme. Avec le corps du géant, les trois frères fabriquent le monde : chair en terre, sang en mer, os en montagnes.",
+    "lecon": "creation"
+  },
+  {
+    "id": "ask-embla",
+    "titre": "Ask et Embla",
+    "texte": "Sur un rivage, les trois fils de Borr trouvent deux troncs d'arbre. Ils leur donnent le souffle et la vie, l'esprit et le mouvement, le visage, la parole, l'ouïe et la vue. Voilà Ask et Embla, premiers humains.",
+    "lecon": "creation"
+  },
+  {
+    "id": "yggdrasil",
+    "titre": "Yggdrasil et les Nornes",
+    "texte": "Au centre de l'univers pousse le frêne Yggdrasil, qui relie les mondes. Sous lui, au puits d'Urd, les trois Nornes arrosent l'arbre et décident du destin de chacun. Il est menacé par Nídhögg, qui ronge sa racine.",
+    "lecon": "yggdrasil"
+  },
+  {
+    "id": "guerre-vanes",
+    "titre": "La guerre entre Ases et Vanes",
+    "texte": "Les Ases brûlent Gullveig trois fois : une guerre éclate. Puis vient la trêve. Chacun échange des otages : Njörd et Freyr chez les Ases, Hœnir et Mímir chez les Vanes. Les Vanes coupent la tête de Mímir.",
+    "lecon": "ases-vanes"
+  },
+  {
+    "id": "sagesse-odin",
+    "titre": "Odin cherche la sagesse",
+    "texte": "Odin donne un œil au puits de Mímir, puis se pend neuf nuits à l'arbre, blessé d'une lance. Il saisit les runes. Sa quête de savoir l'a fait payer cher, mais il en sait désormais plus que tous.",
+    "lecon": "odin"
+  },
+  {
+    "id": "muraille",
+    "titre": "La muraille et Sleipnir",
+    "texte": "Un géant bâtit la muraille d'Ásgard avec son étalon Svadilfari. Il réclame Freyja, le Soleil et la Lune. Loki se change en jument et le retarde. Loki donne naissance à Sleipnir.",
+    "lecon": "loki"
+  },
+  {
+    "id": "tresors",
+    "titre": "Les trésors des nains",
+    "texte": "Loki parie sa tête contre les nains Brokk et Eitri. Ils forgent le marteau Mjölnir, l'anneau Draupnir et le sanglier Gullinbursti. Les dieux reçoivent aussi Gungnir, les cheveux de Sif et le bateau Skídbladnir.",
+    "lecon": "geants-nains-elfes"
+  },
+  {
+    "id": "enfants-loki",
+    "titre": "Les enfants de Loki",
+    "texte": "Loki et la géante Angrboda ont trois enfants : le loup Fenrir, le serpent Jörmungand et Hel. Les dieux craignent la prophétie. Odin jette le serpent dans la mer et envoie Hel régner sur les morts.",
+    "lecon": "enfants-loki"
+  },
+  {
+    "id": "fenrir-lie",
+    "titre": "Fenrir enchaîné",
+    "texte": "Les dieux veulent attacher Fenrir avec le ruban Gleipnir. Le loup accepte seulement si l'un d'eux met la main dans sa gueule. Tyr le fait. Le piège se referme : Fenrir est lié et Tyr perd sa main.",
+    "lecon": "tyr"
+  },
+  {
+    "id": "mort-baldr",
+    "titre": "La mort de Baldr",
+    "texte": "Baldr rêve de mort. Frigg fait jurer toutes choses, sauf le gui. Loki guide Höd, qui lance la branche. Baldr meurt. Hermód va chez Hel, mais la géante Thökk refuse de pleurer. Váli venge Baldr en tuant Höd.",
+    "lecon": "mort-baldr"
+  },
+  {
+    "id": "chatiment",
+    "titre": "Le châtiment de Loki",
+    "texte": "Loki insulte les dieux dans la salle d'Ægir. Il se cache en saumon, mais on l'attrape. Les dieux l'attachent avec les entrailles de son fils Narfi. Un serpent goutte du venin sur son visage.",
+    "lecon": "chatiment-loki"
+  },
+  {
+    "id": "fimbulvetr",
+    "titre": "Fimbulvetr, l'hiver sans fin",
+    "texte": "Trois hivers se suivent sans été. Les loups avalent soleil et lune, les étoiles tombent, la terre tremble. Les liens se brisent : Fenrir et Loki sont libres. Heimdall souffle dans Gjallarhorn.",
+    "lecon": "ragnarok"
+  },
+  {
+    "id": "ragnarok",
+    "titre": "Le Ragnarök",
+    "texte": "Surt et ses fils brisent Bifröst. Fenrir tue Odin, et Vídar le venge. Thor tue Jörmungand puis meurt du venin. Freyr tombe sous Surt. Tyr et Garm s'entretuent, Loki et Heimdall aussi. Surt brûle le monde.",
+    "lecon": "ragnarok"
+  },
+  {
+    "id": "renouveau",
+    "titre": "Un monde nouveau",
+    "texte": "La terre ressort de la mer, verte et fertile. Le soleil, fille de l'ancien, se lève de nouveau. Vídar, Váli, Módi et Magni survivent. Baldr et Höd reviennent de Hel. Líf et Lífthrasir repeuplent le monde.",
+    "lecon": "monde-apres"
+  }
+]

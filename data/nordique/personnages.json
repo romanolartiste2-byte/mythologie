@@ -1,0 +1,1618 @@
+[
+  {
+    "id": "odin",
+    "nom": "Odin",
+    "autres_noms": [
+      "Le Père de tout",
+      "Grímnir",
+      "Bölverk"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu de la sagesse, de la guerre, de la poésie et des morts",
+    "resume": "Odin est le chef des Ases. Fils de Borr et de la géante Bestla, il tue Ymir avec ses frères Vili et Vé. Il donne un œil au puits de Mímir pour gagner la sagesse et se pend neuf nuits à l'arbre pour saisir les runes. Il reçoit la moitié des morts au combat à Valhalla. Au Ragnarök, le loup Fenrir le tue.",
+    "attributs": [
+      "Gungnir, sa lance",
+      "Sleipnir, cheval à huit jambes",
+      "Huginn et Muninn, ses corbeaux",
+      "Draupnir, son anneau",
+      "Un seul œil"
+    ],
+    "pere": "borr",
+    "mere": "bestla",
+    "conjoints": [
+      "frigg"
+    ],
+    "enfants": [
+      "baldr",
+      "hod",
+      "thor",
+      "tyr",
+      "vidar",
+      "vali",
+      "hermod"
+    ],
+    "monde": "asgard",
+    "indices": [
+      "Il a donné quelque chose de lui pour devenir plus sage.",
+      "Deux corbeaux lui rapportent les nouvelles du monde chaque jour.",
+      "Il est le chef des Ases, borgne, et sa lance ne rate jamais sa cible."
+    ],
+    "lecon": "odin",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 3, 6-9, 20",
+      "Edda poétique, Völuspá str. 28",
+      "Edda poétique, Hávamál str. 138-139"
+    ]
+  },
+  {
+    "id": "frigg",
+    "nom": "Frigg",
+    "autres_noms": [],
+    "groupe": "Ase",
+    "role": "Déesse du foyer, épouse d'Odin",
+    "resume": "Frigg est l'épouse d'Odin et la mère de Baldr. Elle vit à Fensalir. D'après l'Edda de Snorri, elle connaît le destin de tous, mais elle ne le dit jamais. Ses servantes sont Fulla, Hlín et Gná. Quand Baldr fait des rêves de mort, elle fait jurer à toutes choses de ne pas le blesser, mais elle oublie le gui. Elle est une déesse bien à elle, différente de Freyja.",
+    "attributs": [
+      "Fensalir, sa demeure",
+      "Fulla, Hlín et Gná, ses servantes",
+      "Le serment fait par toutes choses"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "odin"
+    ],
+    "enfants": [
+      "baldr",
+      "hod"
+    ],
+    "monde": "asgard",
+    "indices": [
+      "Elle sait ce qui va arriver, mais garde le silence.",
+      "Elle a fait jurer au feu, à l'eau et aux pierres de ne pas blesser son fils.",
+      "Épouse d'Odin et mère de Baldr, elle a oublié de demander un serment au gui."
+    ],
+    "lecon": "frigg",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 9, 20, 35, 49",
+      "Edda poétique, Grímnismál, prose d'introduction",
+      "Edda poétique, Lokasenna str. 29"
+    ]
+  },
+  {
+    "id": "thor",
+    "nom": "Thor",
+    "autres_noms": [
+      "Ása-Thor",
+      "Fils de Jörd"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu du tonnerre, protecteur des dieux et des humains",
+    "resume": "Thor est le fils d'Odin et de Jörd, la Terre. Il est le plus fort des dieux. Son marteau Mjölnir, forgé par les nains, écrase les géants. Il se déplace dans un char tiré par deux boucs. Il pêche Jörmungand, affronte Hrungnir et visite Útgarda-Loki. Au Ragnarök, il tue Jörmungand, fait neuf pas, puis meurt du venin du serpent.",
+    "attributs": [
+      "Mjölnir, son marteau",
+      "Un char tiré par les boucs Tanngnjóstr et Tanngrisnir",
+      "La ceinture de force Megingjörd",
+      "Les gants de fer"
+    ],
+    "pere": "odin",
+    "mere": null,
+    "conjoints": [
+      "sif"
+    ],
+    "enfants": [
+      "magni",
+      "modi"
+    ],
+    "monde": "asgard",
+    "indices": [
+      "Quand il est en colère, le ciel gronde.",
+      "Deux boucs tirent son char, et il peut les manger puis les faire revivre.",
+      "Son marteau revient toujours dans sa main : c'est le dieu du tonnerre."
+    ],
+    "lecon": "thor",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 21, 44-47, 51",
+      "Edda de Snorri, Skáldskaparmál (Hrungnir)",
+      "Edda poétique, Þrymskviða"
+    ]
+  },
+  {
+    "id": "sif",
+    "nom": "Sif",
+    "autres_noms": [
+      "Sif aux cheveux d'or"
+    ],
+    "groupe": "Ase",
+    "role": "Déesse, épouse de Thor, aux cheveux d'or",
+    "resume": "Sif est l'épouse de Thor. Elle est célèbre pour ses longs cheveux d'or. Un jour, Loki les lui coupe par jeu méchant. Thor menace de le briser, alors Loki promet de les remplacer. Il demande aux fils d'Ivaldi de forger des cheveux d'or véritable, qui poussent comme des cheveux vivants. D'après l'Edda de Snorri, Sif est aussi la mère de l'archer Ull, qu'elle a eu avec un autre père.",
+    "attributs": [
+      "Des cheveux d'or forgés par les nains"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "thor"
+    ],
+    "enfants": [
+      "ull"
+    ],
+    "monde": "asgard",
+    "indices": [
+      "Un jour, elle s'est réveillée sans ses plus beaux atouts.",
+      "Loki lui a joué un vilain tour, puis a dû réparer avec l'aide des nains.",
+      "Ses cheveux sont en or, et c'est l'épouse de Thor."
+    ],
+    "lecon": "thor",
+    "sources": [
+      "Edda de Snorri, Skáldskaparmál (Ull, fils de Sif)",
+      "Edda de Snorri, Skáldskaparmál (cheveux de Sif)"
+    ]
+  },
+  {
+    "id": "loki",
+    "nom": "Loki",
+    "autres_noms": [
+      "Loptr",
+      "Lopt"
+    ],
+    "groupe": "Géant",
+    "role": "Rusé et farceur, parfois ami, parfois ennemi des dieux",
+    "resume": "Loki est le fils du géant Fárbauti et de Laufey. Il est frère de sang d'Odin. Il vit chez les dieux, les aide par ses ruses, mais les met aussi en danger. Il épouse Sigyn et a avec la géante Angrboda Fenrir, Jörmungand et Hel. Changé en jument, il met au monde Sleipnir. Il cause la mort de Baldr. Les dieux le punissent, et il revient libre au Ragnarök.",
+    "attributs": [
+      "Il change de forme : jument, mouche, saumon, faucon",
+      "Des lèvres cousues par Brokk"
+    ],
+    "pere": "farbauti",
+    "mere": "laufey",
+    "conjoints": [
+      "sigyn",
+      "angrboda"
+    ],
+    "enfants": [
+      "fenrir",
+      "jormungand",
+      "hel",
+      "sleipnir"
+    ],
+    "monde": "asgard",
+    "indices": [
+      "Il se transforme en toutes sortes d'animaux.",
+      "Il a mis au monde un cheval à huit jambes.",
+      "Frère de sang d'Odin, il a guidé la main de l'aveugle qui a tué Baldr."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 33, 42, 49-50",
+      "Edda poétique, Lokasenna",
+      "Edda de Snorri, Skáldskaparmál (le pari de Loki)"
+    ]
+  },
+  {
+    "id": "sigyn",
+    "nom": "Sigyn",
+    "autres_noms": [],
+    "groupe": "Ase",
+    "role": "Épouse fidèle de Loki",
+    "resume": "Sigyn est l'épouse de Loki. Ils ont deux fils, Narfi et Váli (à ne pas confondre avec Váli, fils d'Odin). Après la mort de Baldr, les dieux punissent Loki. Ils le lient avec les entrailles de son fils Narfi, et un serpent goutte du venin sur son visage. Sigyn reste à ses côtés et tient un bol pour recueillir le venin. Quand elle va le vider, le venin tombe sur Loki, qui se tord : la terre tremble.",
+    "attributs": [
+      "Un bol pour recueillir le venin"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "loki"
+    ],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Elle est restée près de lui quand tout le monde l'avait abandonné.",
+      "Elle tient un bol au-dessus du visage de son mari enchaîné.",
+      "Quand elle va vider son bol, la terre tremble : c'est la femme de Loki."
+    ],
+    "lecon": "chatiment-loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 50",
+      "Edda poétique, Völuspá str. 35"
+    ]
+  },
+  {
+    "id": "baldr",
+    "nom": "Baldr",
+    "autres_noms": [
+      "Baldur",
+      "Le Bon"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu de la lumière et de la beauté, fils d'Odin et de Frigg",
+    "resume": "Baldr est le fils d'Odin et de Frigg. Il est si beau qu'il brille, et si juste que tout le monde l'aime. Il épouse Nanna. Il fait des rêves de mort, alors Frigg fait jurer à toutes choses de ne pas le blesser. Loki découvre que le gui n'a pas juré et guide Höd, qui tue Baldr. Il descend chez Hel. Après le Ragnarök, il revient de Hel.",
+    "attributs": [
+      "Le gui, qui lui est fatal",
+      "Le bateau Hringhorni, pour son bûcher"
+    ],
+    "pere": "odin",
+    "mere": "frigg",
+    "conjoints": [
+      "nanna"
+    ],
+    "enfants": [
+      "forseti"
+    ],
+    "monde": "asgard",
+    "indices": [
+      "Tout le monde l'aime, sauf un seul.",
+      "Une plante, la seule oubliée, a causé sa perte.",
+      "Fils d'Odin et de Frigg, il est mort tué par une branche de gui."
+    ],
+    "lecon": "mort-baldr",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 22, 49",
+      "Edda poétique, Völuspá str. 31-32"
+    ]
+  },
+  {
+    "id": "nanna",
+    "nom": "Nanna",
+    "autres_noms": [],
+    "groupe": "Ase",
+    "role": "Épouse de Baldr",
+    "resume": "Nanna est l'épouse de Baldr et la mère de Forseti. Elle est la fille de Nep. Quand Baldr meurt, elle ne supporte pas la douleur : son cœur se brise de chagrin. Elle est brûlée avec Baldr sur le même bûcher, dans le bateau Hringhorni. Elle se trouve ensuite avec lui chez Hel, où Hermód la voit. Elle envoie des cadeaux à Frigg et à Fulla.",
+    "attributs": [
+      "Des cadeaux envoyés à Frigg et à Fulla"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "baldr"
+    ],
+    "enfants": [
+      "forseti"
+    ],
+    "monde": "hel",
+    "indices": [
+      "Elle n'a pas survécu à la mort de son mari.",
+      "Elle est montée sur le même bûcher que lui.",
+      "Épouse de Baldr, elle est morte de chagrin."
+    ],
+    "lecon": "mort-baldr",
+    "sources": [
+      "Edda de Snorri, Gylfaginning (Forseti et mort de Baldr)",
+      "Edda de Snorri, Gylfaginning ch. 49"
+    ]
+  },
+  {
+    "id": "hod",
+    "nom": "Höd",
+    "autres_noms": [
+      "Höðr",
+      "Le Dieu aveugle"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu aveugle, meurtrier involontaire de Baldr",
+    "resume": "Höd est un dieu aveugle, fils d'Odin et de Frigg. Il est très fort, mais il ne voit rien. Les dieux s'amusent à lancer des objets sur Baldr, qui ne craint rien. Loki met dans la main de Höd une branche de gui et guide son geste. Baldr tombe mort. Váli, né pour cela, venge Baldr en tuant Höd. Après le Ragnarök, Höd revient de Hel avec Baldr.",
+    "attributs": [
+      "Une branche de gui lancée sans le savoir"
+    ],
+    "pere": "odin",
+    "mere": "frigg",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il n'a rien vu de ce qu'il a fait.",
+      "Il a lancé quelque chose qui a tué un dieu, sans le savoir.",
+      "Dieu aveugle, il a tué son frère Baldr avec le gui."
+    ],
+    "lecon": "mort-baldr",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 28, 49",
+      "Edda poétique, Völuspá str. 32-33"
+    ]
+  },
+  {
+    "id": "tyr",
+    "nom": "Tyr",
+    "autres_noms": [
+      "Týr"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu de la guerre et de la justice, gardien du serment",
+    "resume": "Tyr est un dieu courageux, fils d'Odin d'après l'Edda de Snorri. Il est le seul à oser nourrir le loup Fenrir. Quand les dieux veulent le lier avec le ruban Gleipnir, Fenrir exige un gage. Tyr met sa main droite dans sa gueule. Le loup ne peut pas se libérer et mord la main. Tyr n'a plus qu'une main. Au Ragnarök, il tue le chien Garm et meurt.",
+    "attributs": [
+      "Une seule main",
+      "Le gage dans la gueule de Fenrir"
+    ],
+    "pere": "odin",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Un geste de courage lui a coûté très cher.",
+      "Il a mis sa main dans la gueule d'un loup pour tromper celui-ci.",
+      "Il n'a qu'une main depuis que Fenrir l'a mordue : c'est le dieu manchot."
+    ],
+    "lecon": "tyr",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 25, 34, 51",
+      "Edda de Snorri, Skáldskaparmál (Tyr)"
+    ]
+  },
+  {
+    "id": "heimdall",
+    "nom": "Heimdall",
+    "autres_noms": [
+      "Hallinskídi",
+      "Ríg"
+    ],
+    "groupe": "Ase",
+    "role": "Gardien de Bifröst, le pont arc-en-ciel",
+    "resume": "Heimdall est le gardien de Bifröst. Il est né de neuf mères. Il dort moins qu'un oiseau, voit à cent lieues jour et nuit et entend l'herbe pousser sur la terre. Il possède le cor Gjallarhorn, dont il soufflera au Ragnarök. Il récupère le collier Brísingamen volé par Loki. La prose de la Rígsþula le nomme Ríg, qui crée les trois peuples humains. Il meurt en se battant contre Loki.",
+    "attributs": [
+      "Gjallarhorn, un cor",
+      "Un cheval aux crins d'or, Gulltoppr",
+      "Sa demeure Himinbjörg"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il ne dort presque jamais.",
+      "Il peut entendre la laine pousser sur le dos des moutons.",
+      "Il garde le pont arc-en-ciel et soufflera dans un cor pour avertir tous les dieux."
+    ],
+    "lecon": "heimdall",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 27, 51",
+      "Edda de Snorri, Skáldskaparmál (Brísingamen)",
+      "Edda poétique, Rígsþula, prose d'introduction"
+    ]
+  },
+  {
+    "id": "bragi",
+    "nom": "Bragi",
+    "autres_noms": [],
+    "groupe": "Ase",
+    "role": "Dieu de la poésie",
+    "resume": "Bragi est le dieu de la poésie et de l'éloquence. Il est très sage et très habile avec les mots. D'après l'Edda de Snorri, il est célèbre pour sa sagesse et son art de bien parler. Il est l'époux d'Idunn. Dans la Lokasenna, il essaie d'apaiser la dispute avec Loki, qui l'insulte à son tour.",
+    "attributs": [
+      "Une parole habile"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "idunn"
+    ],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il a toujours le mot juste.",
+      "Il a tenté de calmer un banquet qui tournait mal.",
+      "Époux d'Idunn, il est le dieu des poètes."
+    ],
+    "lecon": "odin",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 26",
+      "Edda poétique, Lokasenna"
+    ]
+  },
+  {
+    "id": "idunn",
+    "nom": "Idunn",
+    "autres_noms": [
+      "Iðunn"
+    ],
+    "groupe": "Ase",
+    "role": "Gardienne des pommes de jeunesse des dieux",
+    "resume": "Idunn garde les pommes qui rendent les dieux éternellement jeunes. Elle est l'épouse de Bragi. Loki est capturé par le géant Thjazi, qui exige qu'il lui livre Idunn et ses pommes en échange de sa liberté. Loki l'attire hors d'Ásgard. Sans les pommes, les dieux vieillissent. Loki emprunte le manteau de faucon de Freyja, ramène Idunn changée en noix, et Thjazi meurt brûlé.",
+    "attributs": [
+      "Des pommes de jeunesse",
+      "Un coffre en bois de frêne"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "bragi"
+    ],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Sans elle, personne ne reste jeune.",
+      "Un géant l'a enlevée en prenant la forme d'un aigle.",
+      "Elle garde les pommes qui empêchent les dieux de vieillir."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 26",
+      "Edda de Snorri, Skáldskaparmál (rapt d'Idunn)"
+    ]
+  },
+  {
+    "id": "vidar",
+    "nom": "Vídar",
+    "autres_noms": [
+      "Le Silencieux"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu silencieux, vengeur d'Odin",
+    "resume": "Vídar est un fils d'Odin et de la géante Gríd. On l'appelle le Silencieux. Il est presque aussi fort que Thor. Il habite Landvidi, un pays de hautes herbes. Au Ragnarök, il venge son père : il pose un pied sur la mâchoire inférieure de Fenrir, qui porte une épaisse chaussure de cuir, et déchire la gueule du loup. Il compte parmi les survivants du Ragnarök.",
+    "attributs": [
+      "Une chaussure épaisse, faite de morceaux de cuir",
+      "Landvidi, sa demeure"
+    ],
+    "pere": "odin",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il parle très peu.",
+      "Il porte une chaussure spéciale, faite pour un seul combat.",
+      "Il venge Odin en déchirant la gueule d'un loup, puis survit au Ragnarök."
+    ],
+    "lecon": "ragnarok",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 29, 51, 53",
+      "Edda poétique, Völuspá str. 54-55"
+    ]
+  },
+  {
+    "id": "vali",
+    "nom": "Váli",
+    "autres_noms": [
+      "Váli, fils d'Odin"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu vengeur, fils d'Odin et de Rind",
+    "resume": "Váli est un fils d'Odin et de la géante Rind. Il naît pour venger Baldr. Il ne se lave pas les mains et ne se coiffe pas avant d'avoir brûlé le meurtrier de Baldr sur le bûcher. Il tue Höd un jour après sa naissance. Il compte parmi les survivants du Ragnarök. Il ne faut pas le confondre avec l'autre Váli, fils de Loki et de Sigyn.",
+    "attributs": [
+      "Un arc, d'après Snorri (grand archer)"
+    ],
+    "pere": "odin",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il n'a pas eu le temps de grandir avant de commencer sa mission.",
+      "Né pour venger quelqu'un, il a tué Höd.",
+      "Fils d'Odin, il venge Baldr, puis survit au Ragnarök."
+    ],
+    "lecon": "mort-baldr",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 30, 53",
+      "Edda poétique, Völuspá str. 32-33",
+      "Edda poétique, Baldrs draumar str. 11"
+    ]
+  },
+  {
+    "id": "forseti",
+    "nom": "Forseti",
+    "autres_noms": [],
+    "groupe": "Ase",
+    "role": "Dieu de la justice et de la paix",
+    "resume": "Forseti est le fils de Baldr et de Nanna. Il vit dans la salle Glitnir, dont les piliers sont d'or et le toit d'argent. D'après l'Edda de Snorri, tous ceux qui viennent à lui avec un conflit repartent réconciliés. C'est le meilleur juge de tous les dieux et des hommes.",
+    "attributs": [
+      "Glitnir, sa salle d'or et d'argent"
+    ],
+    "pere": "baldr",
+    "mere": "nanna",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Les disputes se terminent quand on vient le voir.",
+      "Il siège dans une salle d'or et d'argent.",
+      "Fils de Baldr, c'est le dieu qui juge et réconcilie."
+    ],
+    "lecon": "odin",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 32",
+      "Edda poétique, Grímnismál str. 15"
+    ]
+  },
+  {
+    "id": "ull",
+    "nom": "Ull",
+    "autres_noms": [
+      "Ullr"
+    ],
+    "groupe": "Ase",
+    "role": "Dieu archer, habile à la chasse et au ski",
+    "resume": "Ull est un dieu archer. Il est le fils de Sif et le beau-fils de Thor. D'après l'Edda de Snorri, il tire à l'arc et chausse des skis mieux que personne. Il est beau et courageux comme un guerrier, et il faut l'invoquer en duel. Son père n'est pas nommé dans les sources que nous gardons.",
+    "attributs": [
+      "Un arc",
+      "Des skis"
+    ],
+    "pere": null,
+    "mere": "sif",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il se déplace sur la neige mieux que quiconque.",
+      "Un dieu de la chasse, fils de la femme d'un autre dieu.",
+      "C'est l'archer, fils de Sif et beau-fils de Thor."
+    ],
+    "lecon": "thor",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 31",
+      "Edda de Snorri, Skáldskaparmál (Ull)"
+    ]
+  },
+  {
+    "id": "hermod",
+    "nom": "Hermód",
+    "autres_noms": [
+      "Hermóðr le Brave"
+    ],
+    "groupe": "Ase",
+    "role": "Messager des dieux, cavalier courageux",
+    "resume": "Hermód est un fils d'Odin. Il est surnommé le Brave. Après la mort de Baldr, les dieux lui demandent de partir chez Hel pour la supplier de laisser revenir son frère. Odin lui prête Sleipnir. Il chevauche neuf nuits dans des vallées sombres, passe le pont Gjallarbrú et saute la grille de Hel. Hel accepte si tout pleure Baldr, mais la géante Thökk refuse.",
+    "attributs": [
+      "Sleipnir, prêté par Odin"
+    ],
+    "pere": "odin",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il a fait un long voyage sombre pour sauver quelqu'un.",
+      "Il a monté le cheval d'un autre pour traverser un pont gardé.",
+      "Fils d'Odin, il est allé demander à Hel de rendre Baldr."
+    ],
+    "lecon": "mort-baldr",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 49"
+    ]
+  },
+  {
+    "id": "njord",
+    "nom": "Njörd",
+    "autres_noms": [
+      "Njörðr"
+    ],
+    "groupe": "Vane",
+    "role": "Dieu de la mer, du vent et de la richesse",
+    "resume": "Njörd est un Vane. Il vit à Nóatún, près de la mer. Après la guerre Ases-Vanes, il part chez les Ases comme otage. Il est le père de Freyr et de Freyja. Il épouse Skadi, qui l'a choisi à ses pieds en espérant Baldr. Le mariage est raté : il n'aime pas les montagnes ni elle la mer.",
+    "attributs": [
+      "Nóatún, sa demeure près de la mer",
+      "Des pieds très beaux"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "skadi"
+    ],
+    "enfants": [
+      "freyr",
+      "freyja"
+    ],
+    "monde": "vanaheim",
+    "indices": [
+      "Il aime la mer et déteste la montagne.",
+      "Une géante l'a choisi à cause de ses pieds.",
+      "Père de Freyr et Freyja, il est le dieu vane de la mer."
+    ],
+    "lecon": "freyr-njord",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 23",
+      "Edda de Snorri, Skáldskaparmál (Thjazi, Skadi)",
+      "Edda poétique, Vafþrúðnismál str. 39"
+    ]
+  },
+  {
+    "id": "freyr",
+    "nom": "Freyr",
+    "autres_noms": [
+      "Yngvi-Freyr"
+    ],
+    "groupe": "Vane",
+    "role": "Dieu de la fertilité, de la paix et de la pluie",
+    "resume": "Freyr est le fils de Njörd et le frère de Freyja. Il est l'un des dieux les plus aimés. Il décide de la pluie, du soleil et des récoltes. Il possède Skídbladnir et le sanglier Gullinbursti. Il tombe amoureux de la géante Gerd et envoie Skírnir la chercher avec son épée. Sans épée, il est tué par Surt au Ragnarök.",
+    "attributs": [
+      "Skídbladnir, un bateau",
+      "Gullinbursti, un sanglier d'or",
+      "Une épée donnée à Skírnir"
+    ],
+    "pere": "njord",
+    "mere": null,
+    "conjoints": [
+      "gerd"
+    ],
+    "enfants": [],
+    "monde": "alfheim",
+    "indices": [
+      "Il a échangé quelque chose de précieux par amour.",
+      "Un sanglier aux soies d'or lui appartient.",
+      "Frère jumeau de Freyja, il est tué par Surt faute d'avoir encore son épée."
+    ],
+    "lecon": "freyr-njord",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 24, 37, 51",
+      "Edda poétique, Skírnismál"
+    ]
+  },
+  {
+    "id": "freyja",
+    "nom": "Freyja",
+    "autres_noms": [
+      "Vanadís"
+    ],
+    "groupe": "Vane",
+    "role": "Déesse de l'amour, de la magie et des morts au combat",
+    "resume": "Freyja est une Vane, fille de Njörd et sœur jumelle de Freyr. Elle est la plus célèbre des déesses. Son mari Ód part au loin et elle pleure des larmes d'or rouge. Elle roule dans un char tiré par deux chats et possède le collier Brísingamen. Elle enseigne le seiðr, la magie, aux Ases. Elle reçoit la moitié des morts au combat dans Fólkvang.",
+    "attributs": [
+      "Brísingamen, un collier",
+      "Un char tiré par deux chats",
+      "Un manteau de plumes de faucon"
+    ],
+    "pere": "njord",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "vanaheim",
+    "indices": [
+      "Ses larmes sont faites d'or.",
+      "Elle a un char tiré par des chats.",
+      "Elle partage les morts au combat avec Odin et refuse d'épouser Thrym."
+    ],
+    "lecon": "freyja",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 24, 35",
+      "Edda de Snorri, Skáldskaparmál (Brísingamen)",
+      "Edda poétique, Þrymskviða",
+      "Saga des Ynglingar, ch. 4"
+    ]
+  },
+  {
+    "id": "skadi",
+    "nom": "Skadi",
+    "autres_noms": [
+      "Skaði",
+      "Öndurdís"
+    ],
+    "groupe": "Géant",
+    "role": "Géante des montagnes, de la chasse et du ski",
+    "resume": "Skadi est la fille du géant Thjazi. Quand les dieux tuent son père, elle vient réclamer réparation, armée de pied en cap. Les dieux lui offrent un mari choisi aux pieds : elle prend Njörd en croyant que c'est Baldr. Elle vit à Thrymheim, dans les montagnes, chasse à l'arc et glisse sur les skis. Elle suspend le serpent au-dessus de Loki.",
+    "attributs": [
+      "Un arc",
+      "Des skis",
+      "Thrymheim, son domaine"
+    ],
+    "pere": "thjazi",
+    "mere": null,
+    "conjoints": [
+      "njord"
+    ],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Elle est venue venger son père, et les dieux l'ont fait rire.",
+      "Elle a choisi son mari en regardant seulement ses pieds.",
+      "Géante des montagnes, elle a épousé Njörd, le dieu de la mer."
+    ],
+    "lecon": "freyr-njord",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 23",
+      "Edda de Snorri, Skáldskaparmál (Thjazi, Skadi)"
+    ]
+  },
+  {
+    "id": "gerd",
+    "nom": "Gerd",
+    "autres_noms": [
+      "Gerðr"
+    ],
+    "groupe": "Géant",
+    "role": "Géante, épouse de Freyr",
+    "resume": "Gerd est une géante d'une beauté éclatante : quand elle lève les bras, l'éclat de sa peau illumine l'air et la mer. Freyr l'aperçoit depuis Hlidskjálf et tombe malade d'amour. Son serviteur Skírnir l'approche avec des cadeaux et des menaces. Elle accepte de le rencontrer neuf nuits plus tard à Barri. Elle épouse Freyr.",
+    "attributs": [
+      "Sa peau qui illumine l'air et la mer"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "freyr"
+    ],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Elle est restée longtemps cachée avant de céder.",
+      "Un messager a dû la convaincre avec des menaces et des cadeaux.",
+      "Géante, elle est l'épouse de Freyr."
+    ],
+    "lecon": "freyr-njord",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 37",
+      "Edda poétique, Skírnismál"
+    ]
+  },
+  {
+    "id": "hel",
+    "nom": "Hel",
+    "autres_noms": [
+      "Héla"
+    ],
+    "groupe": "Autre",
+    "role": "Déesse des morts, fille de Loki et d'Angrboda",
+    "resume": "Hel est la fille de Loki et d'Angrboda. Odin la jette dans Niflheim et lui donne un royaume, qui porte son nom. Elle reçoit tous ceux qui meurent de maladie ou de vieillesse. Son corps est moitié vivant, moitié couleur de cadavre. Sa demeure s'appelle Éljúdnir. Elle refuse de rendre Baldr tant que tout ne l'aura pas pleuré.",
+    "attributs": [
+      "Éljúdnir, sa salle",
+      "Un visage moitié vivant, moitié bleu-noir"
+    ],
+    "pere": "loki",
+    "mere": "angrboda",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "hel",
+    "indices": [
+      "Elle règne sur ceux qui ne sont pas morts au combat.",
+      "Elle est moitié vivante, moitié semblable à un cadavre.",
+      "Fille de Loki, elle garde Baldr dans le royaume des morts."
+    ],
+    "lecon": "enfants-loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 34, 49"
+    ]
+  },
+  {
+    "id": "fenrir",
+    "nom": "Fenrir",
+    "autres_noms": [
+      "Fenrisúlfr"
+    ],
+    "groupe": "Créature",
+    "role": "Loup monstrueux, fils de Loki et d'Angrboda",
+    "resume": "Fenrir est un loup, fils de Loki et d'Angrboda. Les dieux voient qu'il grandit trop vite. Ils veulent l'enchaîner. Il brise deux chaînes, puis les dieux demandent aux nains un lien magique, Gleipnir. Il ne se laisse attacher que si un dieu met la main dans sa gueule. Tyr y consent. Fenrir se retrouve lié. Au Ragnarök, il tue Odin, puis Vídar le tue.",
+    "attributs": [
+      "Gleipnir, le lien",
+      "Une gueule qui touche le ciel et la terre"
+    ],
+    "pere": "loki",
+    "mere": "angrboda",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il grandit si vite que les dieux commencent à avoir peur.",
+      "Il a brisé des chaînes de fer, mais pas un ruban fin comme de la soie.",
+      "Ce loup a mordu la main de Tyr et avalera Odin."
+    ],
+    "lecon": "enfants-loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 34, 51"
+    ]
+  },
+  {
+    "id": "jormungand",
+    "nom": "Jörmungand",
+    "autres_noms": [
+      "Le serpent de Midgard",
+      "Midgardsormr"
+    ],
+    "groupe": "Créature",
+    "role": "Serpent géant qui entoure le monde",
+    "resume": "Jörmungand est le serpent de Midgard, fils de Loki et d'Angrboda. Odin le jette dans la mer, où il grandit tellement qu'il entoure tous les pays et se mord la queue. Thor le pêche avec le géant Hymir, mais Hymir coupe la ligne et le serpent s'enfuit. Au Ragnarök, il sort de la mer, et Thor et lui s'entretuent.",
+    "attributs": [
+      "Un corps qui entoure Midgard",
+      "Du venin"
+    ],
+    "pere": "loki",
+    "mere": "angrboda",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "Il est si long qu'il se mord la queue.",
+      "Il vit dans la mer et entoure le monde des hommes.",
+      "Thor l'a presque pris à l'hameçon avec une tête de bœuf."
+    ],
+    "lecon": "enfants-loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 34, 48, 51"
+    ]
+  },
+  {
+    "id": "sleipnir",
+    "nom": "Sleipnir",
+    "autres_noms": [],
+    "groupe": "Créature",
+    "role": "Cheval d'Odin à huit jambes",
+    "resume": "Sleipnir est le cheval d'Odin, le meilleur de tous les chevaux. Il a huit jambes. Il est né de l'étalon Svadilfari et de Loki, changé en jument pour retarder le géant bâtisseur de la muraille d'Ásgard. Odin le monte pour voyager. Hermód le monte aussi pour aller chez Hel chercher Baldr.",
+    "attributs": [
+      "Huit jambes"
+    ],
+    "pere": null,
+    "mere": "loki",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il court plus vite que n'importe quel autre cheval.",
+      "Il est né d'une ruse qui a mal tourné pour un géant.",
+      "Le cheval d'Odin a huit jambes et pour mère... Loki."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 42",
+      "Edda poétique, Grímnismál str. 44"
+    ]
+  },
+  {
+    "id": "huginn-muninn",
+    "nom": "Huginn et Muninn",
+    "autres_noms": [
+      "La Pensée et la Mémoire"
+    ],
+    "groupe": "Créature",
+    "role": "Les deux corbeaux d'Odin",
+    "resume": "Huginn (la Pensée) et Muninn (la Mémoire) sont deux corbeaux d'Odin. Chaque jour, ils volent à travers le monde et reviennent lui dire ce qu'ils ont vu et entendu. Dans le poème Grímnismál, Odin craint pour Huginn et plus encore pour Muninn : il a peur qu'ils ne reviennent pas. Ils se posent sur ses épaules.",
+    "attributs": [
+      "Des plumes noires",
+      "Un vol quotidien autour du monde"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Ils partent chaque matin et reviennent chaque soir.",
+      "L'un représente ce que l'on pense, l'autre ce que l'on se rappelle.",
+      "Deux corbeaux sont les yeux et les oreilles d'Odin."
+    ],
+    "lecon": "odin",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 38",
+      "Edda poétique, Grímnismál str. 20"
+    ]
+  },
+  {
+    "id": "ymir",
+    "nom": "Ymir",
+    "autres_noms": [
+      "Aurgelmir"
+    ],
+    "groupe": "Géant",
+    "role": "Premier géant, dont le corps a servi à faire le monde",
+    "resume": "Ymir est le premier géant. Il naît de gouttes de glace fondue à Ginnungagap, entre le feu de Muspellheim et la glace de Niflheim. La vache Audhumla le nourrit de son lait. Odin, Vili et Vé le tuent. Son sang noie presque tous les géants. De son corps, ils font la terre, la mer, les montagnes, le ciel et les nuages.",
+    "attributs": [
+      "Son corps devient la terre",
+      "Son sang devient la mer"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "niflheim",
+    "indices": [
+      "Il est né avant tous les autres.",
+      "Le monde a été fait avec son corps.",
+      "Le premier géant, tué par trois frères dieux : sa chair fait la terre."
+    ],
+    "lecon": "creation",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 5-8",
+      "Edda poétique, Vafþrúðnismál str. 21"
+    ]
+  },
+  {
+    "id": "audhumla",
+    "nom": "Audhumla",
+    "autres_noms": [
+      "Auðumbla"
+    ],
+    "groupe": "Créature",
+    "role": "Vache primitive qui a nourri Ymir",
+    "resume": "Audhumla est la vache née des gouttes de glace fondue. Elle nourrit Ymir de son lait, qui coule en quatre rivières. Elle lèche des pierres couvertes de sel et de givre. Le premier jour apparaissent des cheveux, le deuxième une tête, le troisième un homme entier : Búri, le grand-père d'Odin.",
+    "attributs": [
+      "Quatre rivières de lait",
+      "Une langue qui lèche la glace"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "niflheim",
+    "indices": [
+      "Elle a sculpté quelqu'un avec sa langue.",
+      "Elle a nourri le premier géant avec son lait.",
+      "Cette vache a fait sortir Búri de la glace."
+    ],
+    "lecon": "creation",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 6"
+    ]
+  },
+  {
+    "id": "buri",
+    "nom": "Búri",
+    "autres_noms": [],
+    "groupe": "Ase",
+    "role": "Premier ancêtre des dieux, sorti de la glace",
+    "resume": "Búri est le premier des dieux. La vache Audhumla le fait apparaître en léchant la glace salée pendant trois jours. D'après l'Edda de Snorri, il est grand, beau et fort. Il a un fils, Borr, qui épouse la géante Bestla. Ils sont les parents d'Odin, Vili et Vé.",
+    "attributs": [
+      "Une origine dans la glace"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "borr"
+    ],
+    "monde": "niflheim",
+    "indices": [
+      "Il est apparu avant tous les dieux.",
+      "Il est sorti de la glace sous la langue d'une vache.",
+      "Grand-père d'Odin, il est né de la glace léchée par Audhumla."
+    ],
+    "lecon": "creation",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 6"
+    ]
+  },
+  {
+    "id": "borr",
+    "nom": "Borr",
+    "autres_noms": [
+      "Burr"
+    ],
+    "groupe": "Ase",
+    "role": "Père d'Odin, Vili et Vé",
+    "resume": "Borr est le fils de Búri. Il épouse la géante Bestla, fille de Bölthorn. Ils ont trois fils : Odin, Vili et Vé. Ces trois frères tuent le géant Ymir et font la terre de son corps. Ce sont eux qui gouvernent les cieux et la terre. Borr n'apparaît presque jamais dans les récits.",
+    "attributs": [
+      "Il a donné naissance à trois frères dieux"
+    ],
+    "pere": "buri",
+    "mere": null,
+    "conjoints": [
+      "bestla"
+    ],
+    "enfants": [
+      "odin"
+    ],
+    "monde": "asgard",
+    "indices": [
+      "Il n'a presque pas de légende, mais ses fils ont changé le monde.",
+      "Il a épousé une géante.",
+      "Père d'Odin, Vili et Vé."
+    ],
+    "lecon": "creation",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 6"
+    ]
+  },
+  {
+    "id": "bestla",
+    "nom": "Bestla",
+    "autres_noms": [],
+    "groupe": "Géant",
+    "role": "Géante, mère d'Odin, Vili et Vé",
+    "resume": "Bestla est une géante, fille de Bölthorn. Elle épouse Borr, fils de Búri. Elle est la mère d'Odin, Vili et Vé. On ne raconte presque aucune histoire sur elle. Elle montre que les dieux ont du sang de géants : les deux peuples sont plus proches qu'ils ne le disent. Elle vit sans doute à Jötunheim, mais les textes ne le précisent pas.",
+    "attributs": [
+      "Une origine géante"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "borr"
+    ],
+    "enfants": [
+      "odin"
+    ],
+    "monde": "jotunheim",
+    "indices": [
+      "Elle fait le lien entre deux peuples ennemis.",
+      "Elle est géante mais ses fils sont dieux.",
+      "Mère d'Odin et de ses deux frères."
+    ],
+    "lecon": "creation",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 6"
+    ]
+  },
+  {
+    "id": "surt",
+    "nom": "Surt",
+    "autres_noms": [
+      "Surtr"
+    ],
+    "groupe": "Géant",
+    "role": "Géant de feu, gardien de Muspellheim",
+    "resume": "Surt est le géant de feu qui garde Muspellheim, le pays du feu, avec une épée flamboyante. Il attend le Ragnarök. Alors, à la tête des fils de Muspell, il traverse Bifröst, qui se brise sous leur poids. Il tue Freyr, puis jette le feu sur le monde entier et le brûle.",
+    "attributs": [
+      "Une épée de flamme",
+      "Un domaine de feu au sud"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "muspellheim",
+    "indices": [
+      "Il attend depuis le début du monde.",
+      "Il brûle tout ce qui reste à la fin.",
+      "Le géant de feu qui détruit le monde au Ragnarök."
+    ],
+    "lecon": "ragnarok",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 4, 51",
+      "Edda poétique, Völuspá str. 52"
+    ]
+  },
+  {
+    "id": "mimir",
+    "nom": "Mímir",
+    "autres_noms": [
+      "Mímr"
+    ],
+    "groupe": "Autre",
+    "role": "Gardien du puits de la sagesse",
+    "resume": "Mímir garde le puits de la sagesse, sous une racine d'Yggdrasil. Odin y laisse un œil pour boire une gorgée. Pendant la guerre Ases-Vanes, Mímir est envoyé chez les Vanes comme otage, et ceux-ci lui coupent la tête. Odin la garde avec des herbes et des formules magiques. La tête lui parle et lui révèle des secrets. D'après la Saga des Ynglingar.",
+    "attributs": [
+      "Le puits de la sagesse",
+      "Une tête conservée qui parle"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Il sait presque tout, mais a perdu son corps.",
+      "Celui qui boit à son puits ne voit plus tout de la même façon.",
+      "Sa tête coupée donne encore des conseils à Odin."
+    ],
+    "lecon": "odin",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 15",
+      "Edda poétique, Völuspá str. 28",
+      "Saga des Ynglingar, ch. 4"
+    ]
+  },
+  {
+    "id": "thjazi",
+    "nom": "Thjazi",
+    "autres_noms": [
+      "Þjazi"
+    ],
+    "groupe": "Géant",
+    "role": "Géant qui prend la forme d'un aigle",
+    "resume": "Thjazi est un géant, père de Skadi. Il prend la forme d'un aigle et force Loki à lui livrer Idunn et ses pommes. Sans elles, les dieux vieillissent. Les dieux obligent Loki à ramener Idunn. Thjazi la poursuit et meurt brûlé aux portes d'Ásgard. Odin met ses yeux dans le ciel, où ils deviennent deux étoiles.",
+    "attributs": [
+      "Un manteau d'aigle",
+      "Ses yeux, devenus étoiles"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "skadi"
+    ],
+    "monde": "jotunheim",
+    "indices": [
+      "Il a mis tous les dieux en danger de vieillir.",
+      "Il vole sous la forme d'un grand oiseau.",
+      "Père de Skadi, il a enlevé Idunn."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Skáldskaparmál (Thjazi, Skadi)"
+    ]
+  },
+  {
+    "id": "thrym",
+    "nom": "Thrym",
+    "autres_noms": [
+      "Þrymr"
+    ],
+    "groupe": "Géant",
+    "role": "Géant qui vole le marteau de Thor",
+    "resume": "Thrym est un géant qui vole Mjölnir, le marteau de Thor. Il le cache huit lieues sous terre. Il ne le rendra que si les dieux lui donnent Freyja pour épouse. Elle refuse. Thor se déguise en mariée, avec Loki en servante. Au festin, Thrym pose le marteau sur les genoux de la fiancée. Thor le saisit et tue tous les géants.",
+    "attributs": [
+      "Mjölnir, caché sous terre"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Il a profité d'un moment de sommeil.",
+      "Il a trouvé sa fiancée bien étrange : grand appétit, regard de feu.",
+      "Il a volé le marteau de Thor pour obtenir Freyja."
+    ],
+    "lecon": "thor",
+    "sources": [
+      "Edda poétique, Þrymskviða"
+    ]
+  },
+  {
+    "id": "utgarda-loki",
+    "nom": "Útgarda-Loki",
+    "autres_noms": [
+      "Skrýmir"
+    ],
+    "groupe": "Géant",
+    "role": "Roi géant rusé qui trompe Thor",
+    "resume": "Útgarda-Loki est un roi des géants. Il reçoit Thor, Loki et leurs compagnons dans sa forteresse. Il les met à l'épreuve par des épreuves truquées. Thor doit vider une corne, soulever un chat et lutter contre une vieille. Plus tard, le roi avoue que tout était illusion : la corne était la mer, le chat Jörmungand et la vieille la vieillesse.",
+    "attributs": [
+      "Des illusions"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Il a dit à ses invités que rien n'était ce qu'il paraissait.",
+      "Il a fait croire à Thor qu'il était faible.",
+      "Roi des géants, il a fait vaincre Thor par une vieille femme."
+    ],
+    "lecon": "thor",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 44-47"
+    ]
+  },
+  {
+    "id": "aegir",
+    "nom": "Ægir",
+    "autres_noms": [
+      "Hlér"
+    ],
+    "groupe": "Géant",
+    "role": "Maître de la mer, organisateur de festins",
+    "resume": "Ægir est le maître de la mer. Il est l'époux de Rán. Il prépare de grands festins pour les dieux dans son palais sous les flots. La Lokasenna se déroule pendant l'un de ces repas. Ægir a neuf filles, les vagues. D'après l'Edda de Snorri, il brasse la bière dans un grand chaudron obtenu de Thor et de Tyr.",
+    "attributs": [
+      "Un chaudron géant",
+      "Des festins sous la mer"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "ran"
+    ],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Il invite les dieux à boire à sa table.",
+      "Sa salle est si grande qu'on y brasse toute la bière des dieux.",
+      "Il est le maître de la mer, et sa femme Rán prend les marins."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Skáldskaparmál (Ægir et Rán)",
+      "Edda poétique, Hymiskviða, Lokasenna"
+    ]
+  },
+  {
+    "id": "ran",
+    "nom": "Rán",
+    "autres_noms": [],
+    "groupe": "Géant",
+    "role": "Déesse de la mer, qui prend les noyés",
+    "resume": "Rán est l'épouse d'Ægir. Elle possède un filet avec lequel elle attrape ceux qui tombent en mer. Elle accueille les noyés. Dans l'Edda de Snorri, Rán et Ægir ont neuf filles, qui sont les vagues. Les marins disent qu'une personne qui tombe à l'eau « va chez Rán ».",
+    "attributs": [
+      "Un filet pour attraper les noyés"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "aegir"
+    ],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Elle attend ceux qui tombent à l'eau.",
+      "Elle pêche avec un filet, mais pas des poissons.",
+      "L'épouse d'Ægir attrape les marins noyés."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Skáldskaparmál (Ægir et Rán)"
+    ]
+  },
+  {
+    "id": "nornes",
+    "nom": "Les Nornes",
+    "autres_noms": [
+      "Urd, Verdandi et Skuld"
+    ],
+    "groupe": "Norne",
+    "role": "Les trois déesses du destin",
+    "resume": "Les trois Nornes sont Urd (le passé), Verdandi (le présent) et Skuld (l'avenir). Elles vivent près du puits d'Urd, sous Yggdrasil. Chaque jour, elles arrosent l'arbre avec l'eau du puits et de la glaise blanche, pour qu'il ne pourrisse pas. Elles fixent la durée de la vie des hommes et décident de leur destin.",
+    "attributs": [
+      "Le puits d'Urd",
+      "Une glaise blanche pour soigner l'arbre"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Elles sont trois sœurs qui s'occupent d'un arbre.",
+      "Leurs noms signifient quelque chose comme passé, présent et à venir.",
+      "Elles décident du destin de chacun près du puits d'Urd."
+    ],
+    "lecon": "nornes-destin",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 15-16",
+      "Edda poétique, Völuspá str. 20"
+    ]
+  },
+  {
+    "id": "valkyries",
+    "nom": "Les Valkyries",
+    "autres_noms": [
+      "Valkyrjur"
+    ],
+    "groupe": "Autre",
+    "role": "Guerrières qui choisissent les morts au combat",
+    "resume": "Les Valkyries sont des guerrières envoyées par Odin. Elles choisissent ceux qui meurent au combat et les emmènent à Valhalla. Là, elles servent l'hydromel et la nourriture aux guerriers morts, les einherjar. Leurs noms sont Gunnr, Róta, Skuld, Skögul, Hildr et d'autres. Skuld est aussi le nom d'une Norne.",
+    "attributs": [
+      "Un cheval",
+      "Une lance et un casque"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Elles décident qui doit mourir.",
+      "Elles servent à boire dans la salle des guerriers.",
+      "Les guerrières d'Odin conduisent les morts à Valhalla."
+    ],
+    "lecon": "valkyries-valhalla",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 36",
+      "Edda poétique, Völuspá str. 30, Grímnismál str. 36"
+    ]
+  },
+  {
+    "id": "nidhogg",
+    "nom": "Nídhögg",
+    "autres_noms": [
+      "Níðhöggr"
+    ],
+    "groupe": "Créature",
+    "role": "Dragon qui ronge la racine d'Yggdrasil",
+    "resume": "Nídhögg est un dragon qui vit dans Hvergelmir, au pied d'Yggdrasil, avec beaucoup d'autres serpents. Il ronge la racine de l'arbre et suce les corps des morts. Il échange des insultes avec l'aigle du sommet par l'intermédiaire de l'écureuil Ratatosk. La Völuspá le montre volant sur le champ de bataille après le Ragnarök.",
+    "attributs": [
+      "Des crocs qui rongent une racine"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "niflheim",
+    "indices": [
+      "Il vit tout en bas, dans le froid.",
+      "Il grignote sans cesse la même chose.",
+      "Ce dragon ronge la racine de l'arbre du monde."
+    ],
+    "lecon": "yggdrasil",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 15-16",
+      "Edda poétique, Grímnismál str. 32, Völuspá str. 39, 66"
+    ]
+  },
+  {
+    "id": "ratatosk",
+    "nom": "Ratatosk",
+    "autres_noms": [
+      "Ratatoskr"
+    ],
+    "groupe": "Créature",
+    "role": "Écureuil messager d'Yggdrasil",
+    "resume": "Ratatosk est l'écureuil qui monte et descend le long d'Yggdrasil. Il porte des paroles de haine entre l'aigle, tout en haut, et le dragon Nídhögg, tout en bas. Il met de la querelle entre eux, en répétant ce que chacun dit de l'autre. Il ne s'arrête jamais, car Yggdrasil est un arbre immense. C'est un petit personnage, mais il rappelle que tout est lié dans l'arbre du monde.",
+    "attributs": [
+      "Une queue touffue",
+      "Des insultes à transporter"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "Il court toute la journée dans la même direction.",
+      "Il transporte des mots méchants entre deux ennemis.",
+      "L'écureuil qui monte et descend l'arbre du monde."
+    ],
+    "lecon": "yggdrasil",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 16",
+      "Edda poétique, Grímnismál str. 32"
+    ]
+  },
+  {
+    "id": "kvasir",
+    "nom": "Kvasir",
+    "autres_noms": [],
+    "groupe": "Autre",
+    "role": "Être très sage, né de la trêve entre Ases et Vanes",
+    "resume": "Kvasir naît quand les Ases et les Vanes font la paix : chacun crache dans un récipient et les dieux en font un homme. Il est si sage qu'il répond à toutes les questions. Deux nains, Fjalar et Galar, le tuent et mêlent son sang à du miel. Cela donne l'hydromel de la poésie. Quiconque en boit devient poète.",
+    "attributs": [
+      "Un sang devenu hydromel"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il est né d'un crachat.",
+      "Il savait tout, mais deux nains l'ont tué.",
+      "Son sang est devenu la boisson des poètes."
+    ],
+    "lecon": "ases-vanes",
+    "sources": [
+      "Edda de Snorri, Skáldskaparmál (Kvasir)"
+    ]
+  },
+  {
+    "id": "brokk-eitri",
+    "nom": "Brokk et Eitri",
+    "autres_noms": [
+      "Brokkr et Sindri"
+    ],
+    "groupe": "Nain",
+    "role": "Les nains forgerons de Mjölnir",
+    "resume": "Brokk et Eitri (aussi appelé Sindri) sont deux nains forgerons. Loki parie sa tête qu'ils ne feront pas de meilleurs trésors que les fils d'Ivaldi. Ils forgent Gullinbursti, Draupnir et Mjölnir. Loki, changé en mouche, pique Brokk pour gâcher l'œuvre : le manche du marteau reste trop court. Brokk ne peut pas couper la tête de Loki, car le cou n'était pas dans le pari. Il lui coud les lèvres.",
+    "attributs": [
+      "Une forge",
+      "Mjölnir, Draupnir, Gullinbursti"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "svartalfheim",
+    "indices": [
+      "Ils ont gagné un pari contre un menteur.",
+      "Ils fabriquent des merveilles dans leur forge.",
+      "Ces deux nains sont les créateurs du marteau de Thor."
+    ],
+    "lecon": "geants-nains-elfes",
+    "sources": [
+      "Edda de Snorri, Skáldskaparmál (le pari de Loki)"
+    ]
+  },
+  {
+    "id": "angrboda",
+    "nom": "Angrboda",
+    "autres_noms": [
+      "Angrboða"
+    ],
+    "groupe": "Géant",
+    "role": "Géante, mère de Fenrir, Jörmungand et Hel",
+    "resume": "Angrboda est une géante de Jötunheim. Avec Loki, elle a trois enfants monstrueux : le loup Fenrir, le serpent Jörmungand et Hel. Son nom signifie « celle qui apporte le chagrin ». Les dieux savent par prophétie que ces enfants feront du mal. Ils les éloignent.",
+    "attributs": [
+      "Trois enfants monstrueux"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "loki"
+    ],
+    "enfants": [
+      "fenrir",
+      "jormungand",
+      "hel"
+    ],
+    "monde": "jotunheim",
+    "indices": [
+      "Elle a trois enfants avec un dieu.",
+      "Aucun de ses enfants n'a une forme humaine normale.",
+      "La géante qui a donné un loup, un serpent et une reine des morts à Loki."
+    ],
+    "lecon": "enfants-loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 34"
+    ]
+  },
+  {
+    "id": "farbauti",
+    "nom": "Fárbauti",
+    "autres_noms": [],
+    "groupe": "Géant",
+    "role": "Géant, père de Loki",
+    "resume": "Fárbauti est un géant, père de Loki. Son nom signifie « celui qui frappe cruellement ». Sa femme est Laufey. D'après l'Edda de Snorri, Loki est parfois appelé « fils de Fárbauti ». Il n'y a presque aucune autre histoire sur lui.",
+    "attributs": [
+      "Un nom qui veut dire « frappeur cruel »"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "laufey"
+    ],
+    "enfants": [
+      "loki"
+    ],
+    "monde": "jotunheim",
+    "indices": [
+      "On ne le connaît que par son fils.",
+      "Il est géant, mais son fils vit chez les dieux.",
+      "Père de Loki, époux de Laufey."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 33"
+    ]
+  },
+  {
+    "id": "laufey",
+    "nom": "Laufey",
+    "autres_noms": [
+      "Nál"
+    ],
+    "groupe": "Géant",
+    "role": "Mère de Loki",
+    "resume": "Laufey est la mère de Loki. Son mari est le géant Fárbauti. Loki est parfois appelé « fils de Laufey » dans les poèmes. Son second nom est Nál. On ne raconte presque rien d'autre sur elle, mais on sait qu'elle a donné au monde l'un de ses plus grands trublions, qui vit chez les dieux alors qu'elle est géante.",
+    "attributs": [
+      "Un second nom : Nál"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "farbauti"
+    ],
+    "enfants": [
+      "loki"
+    ],
+    "monde": "jotunheim",
+    "indices": [
+      "Elle est célèbre uniquement pour son enfant.",
+      "Son fils est le dieu le plus rusé.",
+      "Mère de Loki, épouse de Fárbauti."
+    ],
+    "lecon": "loki",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 33"
+    ]
+  },
+  {
+    "id": "magni",
+    "nom": "Magni",
+    "autres_noms": [],
+    "groupe": "Ase",
+    "role": "Fils de Thor, très fort dès l'enfance",
+    "resume": "Magni est le fils de Thor et de la géante Járnsaxa. À trois ans, il soulève la jambe du géant Hrungnir, tué par Thor, que même les dieux n'arrivaient pas à bouger. Thor lui donne alors le cheval Gullfaxi. Il survit au Ragnarök, avec Módi. Ils héritent de Mjölnir.",
+    "attributs": [
+      "Une force prodigieuse",
+      "Le cheval Gullfaxi"
+    ],
+    "pere": "thor",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Il n'avait que trois ans quand il a fait quelque chose d'incroyable.",
+      "Il a soulevé un géant mort que tous croyaient trop lourd.",
+      "Fils de Thor, il hérite du marteau après le Ragnarök."
+    ],
+    "lecon": "thor",
+    "sources": [
+      "Edda de Snorri, Skáldskaparmál (Hrungnir)",
+      "Edda de Snorri, Gylfaginning ch. 53"
+    ]
+  },
+  {
+    "id": "modi",
+    "nom": "Módi",
+    "autres_noms": [
+      "Móði"
+    ],
+    "groupe": "Ase",
+    "role": "Fils de Thor, dont le nom signifie « courage »",
+    "resume": "Módi est un fils de Thor. Son nom veut dire « courage » ou « colère ». Il survit au Ragnarök avec son frère Magni. Ils héritent de Mjölnir, le marteau de leur père, et vivent dans le monde renouvelé.",
+    "attributs": [
+      "Mjölnir hérité"
+    ],
+    "pere": "thor",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "Son nom évoque la colère.",
+      "Il survit à la fin du monde.",
+      "Fils de Thor, il hérite du marteau avec Magni."
+    ],
+    "lecon": "monde-apres",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 53",
+      "Edda poétique, Vafþrúðnismál str. 51"
+    ]
+  },
+  {
+    "id": "garm",
+    "nom": "Garm",
+    "autres_noms": [
+      "Garmr"
+    ],
+    "groupe": "Créature",
+    "role": "Chien monstrueux, gardien de Hel",
+    "resume": "Garm est un chien monstrueux qui hurle devant la grotte Gnipahellir, à l'entrée de Hel. Il est lié, et sa chaîne rompra au Ragnarök. Il se bat alors contre Tyr. Les deux se tuent. Les sources disent aussi que ses mâchoires sont rouges de sang.",
+    "attributs": [
+      "Un hurlement terrible",
+      "Un poitrail sanglant"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "hel",
+    "indices": [
+      "Il aboie devant une grotte, et son cri annonce un grand danger.",
+      "Il est enchaîné, mais pas pour toujours.",
+      "Le chien de Hel tue Tyr, et Tyr le tue."
+    ],
+    "lecon": "ragnarok",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 51",
+      "Edda poétique, Völuspá str. 44, 58"
+    ]
+  },
+  {
+    "id": "ask-embla",
+    "nom": "Ask et Embla",
+    "autres_noms": [
+      "Ask et Embla"
+    ],
+    "groupe": "Humain",
+    "role": "Le premier homme et la première femme",
+    "resume": "Ask et Embla sont les premiers humains. Les trois fils de Borr les trouvent sur le rivage, sous forme de deux troncs, sans destin. Le premier fils leur donne le souffle et la vie. Le deuxième leur donne l'esprit et le mouvement. Le troisième leur donne le visage, la parole, l'ouïe et la vue. Ils vivent à Midgard. Tous les humains descendent d'eux.",
+    "attributs": [
+      "Deux troncs d'arbre trouvés sur le rivage"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "Ils sont nés de quelque chose qui poussait.",
+      "Les dieux leur ont donné la vie avec trois cadeaux.",
+      "Premier homme et première femme, faits de deux arbres."
+    ],
+    "lecon": "creation",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 9"
+    ]
+  },
+  {
+    "id": "skoll-hati",
+    "nom": "Sköll et Hati",
+    "autres_noms": [
+      "Sköll et Hati Hróðvitnisson"
+    ],
+    "groupe": "Créature",
+    "role": "Les deux loups qui poursuivent le soleil et la lune",
+    "resume": "Sköll et Hati sont deux loups. Sköll poursuit Sól, le soleil, et Hati poursuit Máni, la lune. Ils veulent les dévorer. Au Ragnarök, ils les attrapent et avalent soleil et lune. Les étoiles tombent, et le ciel devient sombre. Le monde commence à trembler, et la grande bataille peut commencer. Ces loups sont des créatures de la faim et de la nuit, qui jamais ne se fatiguent de leur poursuite.",
+    "attributs": [
+      "Une course infinie dans le ciel"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "Ils courent toujours, jamais ils ne s'arrêtent.",
+      "Ils ont faim de lumière.",
+      "Les loups qui chassent le soleil et la lune."
+    ],
+    "lecon": "ragnarok",
+    "sources": [
+      "Edda de Snorri, Gylfaginning ch. 11-12, 51",
+      "Edda poétique, Grímnismál str. 39"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Puits de Mímir</title>
+<meta name="claude:search" content="Application pour apprendre la mythologie nordique : parcours de leçons illustrées avec vidéos et quiz, petites histoires annexes, carte interactive d'Yggdrasil et des neuf mondes, arbre des dieux, jeu Qui suis-je, cartes de révision et runes à débloquer. Ressemble à une appli d'apprentissage façon Duolingo pour les mythes.">
+<meta name="description" content="Apprendre la mythologie nordique : leçons illustrées, histoires, carte d'Yggdrasil, quiz et runes.">
+<meta name="theme-color" content="#16191d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icone-192.png">
+<link rel="apple-touch-icon" href="img/icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#accueil"><span class="rune" aria-hidden="true">ᛗ</span> Le Puits de Mímir</a>
+  <nav class="scroll" aria-label="Navigation principale">
+    <a href="#parcours">Parcours</a>
+    <a href="#histoires">Histoires</a>
+    <a href="#carte">Yggdrasil</a>
+    <a href="#personnages">Dieux et créatures</a>
+    <a href="#jeux">Jeux</a>
+    <a href="#runes">Runes</a>
+  </nav>
+</header>
+<main id="app" tabindex="-1"><p class="chargement">Chargement des neuf mondes…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<footer class="pied">
+  <p>Textes d'après l'Edda de Snorri et l'Edda poétique · Images : Wikimedia Commons, crédits sous chaque image · <a href="#sources">Sources et choix de version</a></p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+[
+  {
+    "rune": "ᚠ",
+    "nom": "fehu",
+    "son": "f",
+    "sens": "bétail, richesse"
+  },
+  {
+    "rune": "ᚢ",
+    "nom": "uruz",
+    "son": "u",
+    "sens": "aurochs, force sauvage"
+  },
+  {
+    "rune": "ᚦ",
+    "nom": "thurisaz",
+    "son": "th",
+    "sens": "géant, épine"
+  },
+  {
+    "rune": "ᚨ",
+    "nom": "ansuz",
+    "son": "a",
+    "sens": "un dieu, la parole"
+  },
+  {
+    "rune": "ᚱ",
+    "nom": "raido",
+    "son": "r",
+    "sens": "chevauchée, voyage"
+  },
+  {
+    "rune": "ᚲ",
+    "nom": "kaunan",
+    "son": "k",
+    "sens": "torche (ou, en norrois, ulcère)"
+  },
+  {
+    "rune": "ᚷ",
+    "nom": "gebo",
+    "son": "g",
+    "sens": "don, cadeau"
+  },
+  {
+    "rune": "ᚹ",
+    "nom": "wunjo",
+    "son": "w",
+    "sens": "joie"
+  },
+  {
+    "rune": "ᚺ",
+    "nom": "hagalaz",
+    "son": "h",
+    "sens": "grêle"
+  },
+  {
+    "rune": "ᚾ",
+    "nom": "naudiz",
+    "son": "n",
+    "sens": "besoin, contrainte"
+  },
+  {
+    "rune": "ᛁ",
+    "nom": "isaz",
+    "son": "i",
+    "sens": "glace"
+  },
+  {
+    "rune": "ᛃ",
+    "nom": "jera",
+    "son": "j",
+    "sens": "année, bonne récolte"
+  },
+  {
+    "rune": "ᛇ",
+    "nom": "eihwaz",
+    "son": "ï",
+    "sens": "if, arbre"
+  },
+  {
+    "rune": "ᛈ",
+    "nom": "perthro",
+    "son": "p",
+    "sens": "sens incertain (peut-être : un jeu de dés)"
+  },
+  {
+    "rune": "ᛉ",
+    "nom": "algiz",
+    "son": "z",
+    "sens": "élan, protection"
+  },
+  {
+    "rune": "ᛊ",
+    "nom": "sowilo",
+    "son": "s",
+    "sens": "soleil"
+  },
+  {
+    "rune": "ᛏ",
+    "nom": "tiwaz",
+    "son": "t",
+    "sens": "le dieu Tyr, la victoire"
+  },
+  {
+    "rune": "ᛒ",
+    "nom": "berkanan",
+    "son": "b",
+    "sens": "bouleau"
+  },
+  {
+    "rune": "ᛖ",
+    "nom": "ehwaz",
+    "son": "e",
+    "sens": "cheval"
+  },
+  {
+    "rune": "ᛗ",
+    "nom": "mannaz",
+    "son": "m",
+    "sens": "humain"
+  },
+  {
+    "rune": "ᛚ",
+    "nom": "laguz",
+    "son": "l",
+    "sens": "eau, lac"
+  },
+  {
+    "rune": "ᛜ",
+    "nom": "ingwaz",
+    "son": "ng",
+    "sens": "le dieu Ing, fertilité"
+  },
+  {
+    "rune": "ᛞ",
+    "nom": "dagaz",
+    "son": "d",
+    "sens": "jour"
+  },
+  {
+    "rune": "ᛟ",
+    "nom": "othala",
+    "son": "o",
+    "sens": "héritage, terre des ancêtres"
+  }
+]
