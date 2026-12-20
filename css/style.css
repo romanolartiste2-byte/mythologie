@@ -290,3 +290,6 @@ th{color:var(--gold);font-family:var(--serif);font-size:14px}
 #toast b{color:var(--gold2);font-size:24px;font-family:serif;margin-right:6px;text-shadow:0 0 12px rgba(217,174,79,.7)}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Gravures noir et blanc : mise en couleur douce (nuit bleue, rouille, parchemin). L'image agrandie reste l'originale. */
+img.nb{filter:url(#teinte)}

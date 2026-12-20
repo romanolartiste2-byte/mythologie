@@ -6,3 +6,4 @@
 - **Formes** : rayon 14 px, pilules pour boutons et puces, cibles tactiles de 44 px minimum.
 - **Composants clés** : bannière d'image plein cadre avec titre par-dessus (leçons, histoires), cartes à image plein cadre avec dégradé, lettrine dorée au début des histoires, icônes en trait fin (style lucide), pas d'emoji.
 - **Téléphone** : barre d'onglets fixe en bas, images en version 800 px, zoom plein écran sur toute image.
+- **Gravures noir et blanc** : teintées par un filtre doux (encre bleu-nuit, rouille, parchemin) pour s'accorder aux tableaux en couleur ; l'image agrandie reste l'originale.

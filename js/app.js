@@ -27,16 +27,16 @@ const ph = seed => `<div class="ph" aria-hidden="true">${RUNE_PH[[...String(seed
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
 const petit = m => m.petit || m.fichier;
-function thumb(key) { const m = media(key); return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async">` : ph(key); }
+function thumb(key) { const m = media(key); return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${m.nb ? ' class="nb"' : ''}>` : ph(key); }
 function figure(key, cls = '') {
   const m = media(key); if (!m) return '';
-  return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Agrandir l'image : ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
+  return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Agrandir l'image : ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${m.nb ? ' class="nb"' : ''}${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
   <figcaption>${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a></figcaption></figure>`;
 }
 function banniere(key, tete) {
   const m = media(key);
   if (!m) return `<header class="banniere nue"><div class="ban-txt">${tete}</div></header>`;
-  return `<header class="banniere"><button class="zoom ban-img" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Agrandir l'image : ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"></button>
+  return `<header class="banniere"><button class="zoom ban-img" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Agrandir l'image : ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"${m.nb ? ' class="nb"' : ''}></button>
   <div class="ban-txt">${tete}</div></header>
   <p class="credit">${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a> · touche l'image pour l'agrandir</p>`;
 }

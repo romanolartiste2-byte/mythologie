@@ -9,7 +9,8 @@
    "auteur": "Nicolai Abildgaard",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Nicolai_Abildgaard,_Ymer_dier_koen_Ødhumbla,_KMS3397,_Statens_Museum_for_Kunst.jpg",
-   "alt": "Le géant Ymir allongé boit le lait de la vache Audhumla, qui lèche un bloc de glace"
+   "alt": "Le géant Ymir allongé boit le lait de la vache Audhumla, qui lèche un bloc de glace",
+   "nb": false
   },
   "yggdrasil-heine": {
    "fichier": "img/yggdrasil-heine.jpg",
@@ -20,7 +21,8 @@
    "auteur": "Friedrich Wilhelm Heine",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:The_Ash_Yggdrasil_by_Friedrich_Wilhelm_Heine.jpg",
-   "alt": "L'immense frêne Yggdrasil, avec les créatures qui vivent dans ses branches et ses racines"
+   "alt": "L'immense frêne Yggdrasil, avec les créatures qui vivent dans ses branches et ses racines",
+   "nb": true
   },
   "ases-frolich": {
    "fichier": "img/ases-frolich.jpg",
@@ -31,7 +33,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Æsir_games_by_Frølich.jpg",
-   "alt": "Les dieux réunis s'amusent ensemble à Ásgard"
+   "alt": "Les dieux réunis s'amusent ensemble à Ásgard",
+   "nb": true
   },
   "odin-pietsch": {
    "fichier": "img/odin-pietsch.jpg",
@@ -42,7 +45,8 @@
    "auteur": "Ludwig Pietsch",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin_(Manual_of_Mythology).jpg",
-   "alt": "Odin barbu, avec sa lance et ses corbeaux"
+   "alt": "Odin barbu, avec sa lance et ses corbeaux",
+   "nb": true
   },
   "frigg-spinning2": {
    "fichier": "img/frigg-spinning2.jpg",
@@ -53,7 +57,8 @@
    "auteur": "John Charles Dollman",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:FriggSpinning.jpg",
-   "alt": "La déesse Frigg assise à son rouet, filant les nuages"
+   "alt": "La déesse Frigg assise à son rouet, filant les nuages",
+   "nb": true
   },
   "thor-midgard2": {
    "fichier": "img/thor-midgard2.jpg",
@@ -64,7 +69,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Thor_und_die_Midgardsschlange.jpg",
-   "alt": "Thor brandit son marteau face au grand serpent Jörmungand"
+   "alt": "Thor brandit son marteau face au grand serpent Jörmungand",
+   "nb": false
   },
   "loki-flight": {
    "fichier": "img/loki-flight.jpg",
@@ -75,7 +81,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loki's_flight_to_Jötunheim.jpg",
-   "alt": "Loki s'enfuit en volant vers le pays des géants"
+   "alt": "Loki s'enfuit en volant vers le pays des géants",
+   "nb": true
   },
   "freyja-bauer": {
    "fichier": "img/freyja-bauer.jpg",
@@ -86,7 +93,8 @@
    "auteur": "John Bauer",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:John_Bauer-Freja.jpg",
-   "alt": "La déesse Freyja, couronnée, entourée de ses chats"
+   "alt": "La déesse Freyja, couronnée, entourée de ses chats",
+   "nb": false
   },
   "frey-lovesick2": {
    "fichier": "img/frey-lovesick2.jpg",
@@ -97,7 +105,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:The_Lovesickness_of_Frey.jpg",
-   "alt": "Freyr assis, abattu, pensant à la géante Gerd"
+   "alt": "Freyr assis, abattu, pensant à la géante Gerd",
+   "nb": true
   },
   "tyr-aagaard": {
    "fichier": "img/tyr-aagaard.jpg",
@@ -108,7 +117,8 @@
    "auteur": "Johan Aagaard",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Johan_Aagaard,_TYR_,_,_KKSgb11461,_Statens_Museum_for_Kunst.jpg",
-   "alt": "Le dieu Tyr, à qui il manque une main"
+   "alt": "Le dieu Tyr, à qui il manque une main",
+   "nb": true
   },
   "heimdall-bruecke": {
    "fichier": "img/heimdall-bruecke.jpg",
@@ -119,7 +129,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Heimdall_an_der_Himmelsbrücke_by_E._Doepler.jpg",
-   "alt": "Heimdall garde le pont arc-en-ciel avec son cor"
+   "alt": "Heimdall garde le pont arc-en-ciel avec son cor",
+   "nb": false
   },
   "skrymir-huard2": {
    "fichier": "img/skrymir-huard2.jpg",
@@ -130,7 +141,8 @@
    "auteur": "Louis Huard",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Louis_Huard_-_Giant_Skrymir_and_Thor.jpg",
-   "alt": "Thor, minuscule, à côté du gigantesque Skrymir endormi"
+   "alt": "Thor, minuscule, à côté du gigantesque Skrymir endormi",
+   "nb": true
   },
   "lokis-gezucht2": {
    "fichier": "img/lokis-gezucht2.jpg",
@@ -141,7 +153,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Lokis_Gezücht.jpg",
-   "alt": "Fenrir, Jörmungand et Hel, les trois enfants monstrueux de Loki"
+   "alt": "Fenrir, Jörmungand et Hel, les trois enfants monstrueux de Loki",
+   "nb": false
   },
   "walkyrien2": {
    "fichier": "img/walkyrien2.jpg",
@@ -152,7 +165,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Walkyrien_by_Emil_Doepler.jpg",
-   "alt": "Des Valkyries à cheval chevauchent dans le ciel"
+   "alt": "Des Valkyries à cheval chevauchent dans le ciel",
+   "nb": false
   },
   "nornes-gehrts2": {
    "fichier": "img/nornes-gehrts2.jpg",
@@ -163,7 +177,8 @@
    "auteur": "Johannes Gehrts",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Die_Nornen.png",
-   "alt": "Les trois Nornes au pied de l'arbre du monde"
+   "alt": "Les trois Nornes au pied de l'arbre du monde",
+   "nb": true
   },
   "baldr-eckersberg2": {
    "fichier": "img/baldr-eckersberg2.jpg",
@@ -174,7 +189,8 @@
    "auteur": "Christoffer Wilhelm Eckersberg",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Baldr_dead_by_Eckersberg.jpg",
-   "alt": "Le corps de Baldr pleuré par les dieux"
+   "alt": "Le corps de Baldr pleuré par les dieux",
+   "nb": false
   },
   "loki-sigyn2": {
    "fichier": "img/loki-sigyn2.jpg",
@@ -185,7 +201,8 @@
    "auteur": "Johannes Gehrts",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loki_und_Sigyn.png",
-   "alt": "Loki enchaîné ; Sigyn tient une coupe au-dessus de lui pour recueillir le venin"
+   "alt": "Loki enchaîné ; Sigyn tient une coupe au-dessus de lui pour recueillir le venin",
+   "nb": true
   },
   "ragnarok-gehrts": {
    "fichier": "img/ragnarok-gehrts.jpg",
@@ -196,7 +213,8 @@
    "auteur": "Johannes Gehrts",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Der_letzte_Kampf.png",
-   "alt": "Dieux, géants et monstres s'affrontent lors du Ragnarök"
+   "alt": "Dieux, géants et monstres s'affrontent lors du Ragnarök",
+   "nb": true
   },
   "apres-doepler2": {
    "fichier": "img/apres-doepler2.jpg",
@@ -207,7 +225,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:After_Ragnarök_by_Doepler.jpg",
-   "alt": "Un monde neuf et verdoyant renaît après la bataille"
+   "alt": "Un monde neuf et verdoyant renaît après la bataille",
+   "nb": false
   },
   "mimir-engels": {
    "fichier": "img/mimir-engels.jpg",
@@ -218,7 +237,8 @@
    "auteur": "Robert Engels",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin_am_Brunnen_der_Weisheit.jpg",
-   "alt": "Odin se penche vers le puits de Mímir"
+   "alt": "Odin se penche vers le puits de Mímir",
+   "nb": false
   },
   "odin-sacrifice-coll": {
    "fichier": "img/odin-sacrifice-coll.jpg",
@@ -229,7 +249,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin's_Self-sacrifice_by_Collingwood.jpg",
-   "alt": "Odin pendu à l'arbre pendant neuf nuits pour obtenir les runes"
+   "alt": "Odin pendu à l'arbre pendant neuf nuits pour obtenir les runes",
+   "nb": true
   },
   "mead-pogany": {
    "fichier": "img/mead-pogany.jpg",
@@ -240,7 +261,8 @@
    "auteur": "Willy Pogany.",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin_wins_for_men_the_magic_mead_by_Willy_Pogany.png",
-   "alt": "Odin en aigle emporte l'hydromel de la poésie"
+   "alt": "Odin en aigle emporte l'hydromel de la poésie",
+   "nb": true
   },
   "svadilfari2": {
    "fichier": "img/svadilfari2.jpg",
@@ -251,7 +273,8 @@
    "auteur": "Dorothy Hardy",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loki_and_Svadilfari_by_Hardy.jpg",
-   "alt": "Loki, changé en jument, attire l'étalon du bâtisseur"
+   "alt": "Loki, changé en jument, attire l'étalon du bâtisseur",
+   "nb": true
   },
   "loki-dvalin": {
    "fichier": "img/loki-dvalin.jpg",
@@ -262,7 +285,8 @@
    "auteur": "Klugh, Maria Catherine",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loki_and_Dvalin.jpg",
-   "alt": "Loki discute avec un nain dans sa forge"
+   "alt": "Loki discute avec un nain dans sa forge",
+   "nb": false
   },
   "thor-skrymir2": {
    "fichier": "img/thor-skrymir2.jpg",
@@ -273,7 +297,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Thor_bei_Skrymir.jpg",
-   "alt": "Thor lève son marteau sur le géant Skrymir endormi"
+   "alt": "Thor lève son marteau sur le géant Skrymir endormi",
+   "nb": false
   },
   "thor-bride2": {
    "fichier": "img/thor-bride2.jpg",
@@ -284,7 +309,8 @@
    "auteur": "Mårten Eskil Winge",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Hammar-hämtningen_II._Thor_klädes_till_brud.jpg",
-   "alt": "Les déesses habillent Thor en mariée avec un voile"
+   "alt": "Les déesses habillent Thor en mariée avec un voile",
+   "nb": true
   },
   "altuna": {
    "fichier": "img/altuna.jpg",
@@ -295,7 +321,8 @@
    "auteur": "Gunnar Creutz",
    "licence": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:U1161_Altunastenen_Tors_fiskafänge.jpg",
-   "alt": "Pierre runique gravée : Thor dans une barque pêche le serpent du monde"
+   "alt": "Pierre runique gravée : Thor dans une barque pêche le serpent du monde",
+   "nb": false
   },
   "hrungnir-pietsch": {
    "fichier": "img/hrungnir-pietsch.jpg",
@@ -306,7 +333,8 @@
    "auteur": "Ludwig Pietsch",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Thor_und_Hrungnir.jpg",
-   "alt": "Thor affronte le géant Hrungnir"
+   "alt": "Thor affronte le géant Hrungnir",
+   "nb": true
   },
   "goats-frolich": {
    "fichier": "img/goats-frolich.jpg",
@@ -317,7 +345,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Tanngrisnir_and_Tanngnjóstr_by_Frølich.jpg",
-   "alt": "Les deux boucs qui tirent le char de Thor"
+   "alt": "Les deux boucs qui tirent le char de Thor",
+   "nb": true
   },
   "fenrir-wright2": {
    "fichier": "img/fenrir-wright2.jpg",
@@ -328,7 +357,8 @@
    "auteur": "George Wright",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:The_binding_of_Fenrir_by_George_Wright.jpg",
-   "alt": "Le loup Fenrir lié par le lien magique Gleipnir"
+   "alt": "Le loup Fenrir lié par le lien magique Gleipnir",
+   "nb": false
   },
   "idunn-penrose2": {
    "fichier": "img/idunn-penrose2.jpg",
@@ -339,7 +369,8 @@
    "auteur": "James Doyle Penrose",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Idun_and_the_Apples_by_James_Doyle_Penrose,_1890.jpg",
-   "alt": "Idunn tient un panier de pommes qui gardent les dieux jeunes"
+   "alt": "Idunn tient un panier de pommes qui gardent les dieux jeunes",
+   "nb": false
   },
   "skadi-huard2": {
    "fichier": "img/skadi-huard2.jpg",
@@ -350,7 +381,8 @@
    "auteur": "Louis Huard",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Skadi_choosing_her_husband.jpg",
-   "alt": "Skadi choisit un dieu en ne voyant que ses pieds"
+   "alt": "Skadi choisit un dieu en ne voyant que ses pieds",
+   "nb": true
   },
   "njord-sea": {
    "fichier": "img/njord-sea.jpg",
@@ -361,7 +393,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Njörd's_desire_of_the_Sea.jpg",
-   "alt": "Njörd regrette la mer, loin des montagnes de Skadi"
+   "alt": "Njörd regrette la mer, loin des montagnes de Skadi",
+   "nb": true
   },
   "skirnir-gerd": {
    "fichier": "img/skirnir-gerd.jpg",
@@ -372,7 +405,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Skirnir's_message_to_Gerd.jpg",
-   "alt": "Skirnir parle à la géante Gerd de la part de Freyr"
+   "alt": "Skirnir parle à la géante Gerd de la part de Freyr",
+   "nb": true
   },
   "brisingamen2": {
    "fichier": "img/brisingamen2.jpg",
@@ -383,7 +417,8 @@
    "auteur": "Nils Blommér",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Freya_and_Heimdall_by_Blommer.jpg",
-   "alt": "Heimdall rapporte le collier Brísingamen à Freyja"
+   "alt": "Heimdall rapporte le collier Brísingamen à Freyja",
+   "nb": false
   },
   "frigg-odin-grimnismal": {
    "fichier": "img/frigg-odin-grimnismal.jpg",
@@ -394,7 +429,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Frigg_and_Odin_in_Grímnismál_by_Frølich.jpg",
-   "alt": "Frigg et Odin regardent le monde depuis leur trône"
+   "alt": "Frigg et Odin regardent le monde depuis leur trône",
+   "nb": true
   },
   "freyja-doepler2": {
    "fichier": "img/freyja-doepler2.jpg",
@@ -405,7 +441,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Freyja_by_Emil_Doepler.JPG",
-   "alt": "La déesse Freyja dans son char"
+   "alt": "La déesse Freyja dans son char",
+   "nb": false
   },
   "mimir-brindley": {
    "fichier": "img/mimir-brindley.jpg",
@@ -416,7 +453,8 @@
    "auteur": "John Angell James Brindley",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin_at_the_Brook_Mimir.jpg",
-   "alt": "Odin vient boire à la source de Mímir"
+   "alt": "Odin vient boire à la source de Mímir",
+   "nb": true
   },
   "loki-bragi": {
    "fichier": "img/loki-bragi.jpg",
@@ -427,7 +465,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loki_taunts_Bragi.jpg",
-   "alt": "Au banquet d'Ægir, Loki provoque le dieu Bragi"
+   "alt": "Au banquet d'Ægir, Loki provoque le dieu Bragi",
+   "nb": true
   },
   "hermod-dollman2": {
    "fichier": "img/hermod-dollman2.jpg",
@@ -438,7 +477,8 @@
    "auteur": "John Charles Dollman",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Hermod_before_Hela.jpg",
-   "alt": "Hermod supplie Hel de laisser repartir Baldr"
+   "alt": "Hermod supplie Hel de laisser repartir Baldr",
+   "nb": true
   },
   "mani-sol-frolich": {
    "fichier": "img/mani-sol-frolich.jpg",
@@ -449,7 +489,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Máni_and_Sól_by_Lorenz_Frølich.jpg",
-   "alt": "La Lune et le Soleil poursuivis par des loups dans le ciel"
+   "alt": "La Lune et le Soleil poursuivis par des loups dans le ciel",
+   "nb": true
   },
   "rig-coll": {
    "fichier": "img/rig-coll.jpg",
@@ -460,7 +501,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Rig_in_Great-grandfather's_Cottage.jpg",
-   "alt": "Ríg rend visite à un couple dans une humble maison"
+   "alt": "Ríg rend visite à un couple dans une humble maison",
+   "nb": true
   },
   "ask-embla-frolich": {
    "fichier": "img/ask-embla-frolich.jpg",
@@ -471,7 +513,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin,_Lodur,_Hoenir_skabe_Ask_og_Embla_by_Frølich.jpg",
-   "alt": "Trois dieux donnent la vie aux deux premiers humains, nés de deux troncs"
+   "alt": "Trois dieux donnent la vie aux deux premiers humains, nés de deux troncs",
+   "nb": true
   },
   "odin-hrafnar": {
    "fichier": "img/odin-hrafnar.jpg",
@@ -482,7 +525,8 @@
    "auteur": "user:Ranveig",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin_hrafnar.jpg",
-   "alt": "Odin avec ses deux corbeaux, Huginn et Muninn"
+   "alt": "Odin avec ses deux corbeaux, Huginn et Muninn",
+   "nb": false
   },
   "odin-hel-coll": {
    "fichier": "img/odin-hel-coll.jpg",
@@ -493,7 +537,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin_rides_to_Hel.jpg",
-   "alt": "Odin sur son cheval à huit jambes, Sleipnir"
+   "alt": "Odin sur son cheval à huit jambes, Sleipnir",
+   "nb": true
   },
   "frigg-fulla": {
    "fichier": "img/frigg-fulla.jpg",
@@ -504,7 +549,8 @@
    "auteur": "Ludwig Pietsch",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Frigg_and_Fulla_1874.jpg",
-   "alt": "Frigg et sa servante Fulla"
+   "alt": "Frigg et sa servante Fulla",
+   "nb": true
   },
   "thor-winge3b": {
    "fichier": "img/thor-winge3b.jpg",
@@ -515,7 +561,8 @@
    "auteur": "Mårten Eskil Winge",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Hammar-hämtningen_III._Thor_återfår_hammaren.jpg",
-   "alt": "Thor, encore en robe de mariée, reprend Mjöllnir"
+   "alt": "Thor, encore en robe de mariée, reprend Mjöllnir",
+   "nb": true
   },
   "sif-dollman2": {
    "fichier": "img/sif-dollman2.jpg",
@@ -526,7 +573,8 @@
    "auteur": "John Charles Dollman",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Sif_by_Dollman.jpg",
-   "alt": "Sif et ses longs cheveux d'or"
+   "alt": "Sif et ses longs cheveux d'or",
+   "nb": true
   },
   "loki-zahrtmann": {
    "fichier": "img/loki-zahrtmann.jpg",
@@ -537,7 +585,8 @@
    "auteur": "Kristian Zahrtmann",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loke_(Zahrtmann).jpg",
-   "alt": "Portrait de Loki, au sourire rusé"
+   "alt": "Portrait de Loki, au sourire rusé",
+   "nb": false
   },
   "baldr-coll2": {
    "fichier": "img/baldr-coll2.jpg",
@@ -548,7 +597,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:The_Death_of_Baldr_by_Collingwood.jpg",
-   "alt": "Höd, guidé par Loki, lance la branche de gui sur Baldr"
+   "alt": "Höd, guidé par Loki, lance la branche de gui sur Baldr",
+   "nb": true
   },
   "tyr-feeding": {
    "fichier": "img/tyr-feeding.jpg",
@@ -559,7 +609,8 @@
    "auteur": "Louis Huard",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Tyr_feeding_Fenrir.jpg",
-   "alt": "Tyr, le seul dieu qui ose nourrir le jeune loup Fenrir"
+   "alt": "Tyr, le seul dieu qui ose nourrir le jeune loup Fenrir",
+   "nb": true
   },
   "heimdall-hardy2": {
    "fichier": "img/heimdall-hardy2.jpg",
@@ -570,7 +621,8 @@
    "auteur": "Dorothy Hardy",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Heimdallr_and_Gulltoppr_by_Dorothy_Hardy,_1908.jpg",
-   "alt": "Heimdall sur son cheval à crinière d'or"
+   "alt": "Heimdall sur son cheval à crinière d'or",
+   "nb": false
   },
   "idun-brage": {
    "fichier": "img/idun-brage.jpg",
@@ -581,7 +633,8 @@
    "auteur": "Nils Blommér",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Nils_Jakob_Blommér_-_Idun_and_Brage_-_Google_Art_Project.jpg",
-   "alt": "Idunn et son époux Bragi, le dieu de la poésie"
+   "alt": "Idunn et son époux Bragi, le dieu de la poésie",
+   "nb": false
   },
   "idun-ward": {
    "fichier": "img/idun-ward.jpg",
@@ -592,7 +645,8 @@
    "auteur": "Bernard Evans Ward",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Idun_by_Ward.jpg",
-   "alt": "Idunn avec ses pommes de jeunesse"
+   "alt": "Idunn avec ses pommes de jeunesse",
+   "nb": true
   },
   "vidar-coll": {
    "fichier": "img/vidar-coll.jpg",
@@ -603,7 +657,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Vidar_by_Collingwood.jpg",
-   "alt": "Vidar, le dieu silencieux qui vengera Odin"
+   "alt": "Vidar, le dieu silencieux qui vengera Odin",
+   "nb": true
   },
   "ull-heine": {
    "fichier": "img/ull-heine.jpg",
@@ -614,7 +669,8 @@
    "auteur": "Friedrich Wilhelm Heine",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Uller_by_W._Heine.jpg",
-   "alt": "Ull, le dieu archer à skis"
+   "alt": "Ull, le dieu archer à skis",
+   "nb": true
   },
   "freyr-walhall": {
    "fichier": "img/freyr-walhall.jpg",
@@ -625,7 +681,8 @@
    "auteur": "Johannes Gehrts",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Freyr_(Walhall).png",
-   "alt": "Freyr avec son sanglier aux soies d'or"
+   "alt": "Freyr avec son sanglier aux soies d'or",
+   "nb": true
   },
   "freyja-cats": {
    "fichier": "img/freyja-cats.jpg",
@@ -636,7 +693,8 @@
    "auteur": "Ludwig Pietsch",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Freyja_riding_with_her_cats_(1874).jpg",
-   "alt": "Freyja dans son char tiré par deux chats"
+   "alt": "Freyja dans son char tiré par deux chats",
+   "nb": true
   },
   "skadi-coll2": {
    "fichier": "img/skadi-coll2.jpg",
@@ -647,7 +705,8 @@
    "auteur": "W.G. Collingwood",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Skadi's_longing_for_the_Mountains.jpg",
-   "alt": "Skadi s'ennuie au bord de la mer et pense à ses montagnes"
+   "alt": "Skadi s'ennuie au bord de la mer et pense à ses montagnes",
+   "nb": true
   },
   "hel-walhall": {
    "fichier": "img/hel-walhall.jpg",
@@ -658,7 +717,8 @@
    "auteur": "Johannes Gehrts",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Hel_(the_personification_of_Hel).png",
-   "alt": "Hel, la gardienne du royaume des morts"
+   "alt": "Hel, la gardienne du royaume des morts",
+   "nb": true
   },
   "odin-fenris-hardy": {
    "fichier": "img/odin-fenris-hardy.jpg",
@@ -669,7 +729,8 @@
    "auteur": "Mabel Dorothy Hardy",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Odin_and_Fenris_-_Dorothy_Hardy.png",
-   "alt": "Odin face au loup Fenrir lors du Ragnarök"
+   "alt": "Odin face au loup Fenrir lors du Ragnarök",
+   "nb": true
   },
   "hymir-line": {
    "fichier": "img/hymir-line.jpg",
@@ -680,7 +741,8 @@
    "auteur": "Arthur Rackham",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Hymir_rushed_forward_and_cut_through_the_line.jpg",
-   "alt": "Le géant Hymir tranche la ligne de pêche pendant que Thor tire le serpent"
+   "alt": "Le géant Hymir tranche la ligne de pêche pendant que Thor tire le serpent",
+   "nb": true
   },
   "surt-dollman2": {
    "fichier": "img/surt-dollman2.jpg",
@@ -691,7 +753,8 @@
    "auteur": "John Charles Dollman",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:The_giant_with_the_flaming_sword_by_Dollman.jpg",
-   "alt": "Le géant Surt avec son épée enflammée"
+   "alt": "Le géant Surt avec son épée enflammée",
+   "nb": true
   },
   "thjazi2": {
    "fichier": "img/thjazi2.jpg",
@@ -702,7 +765,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loki_and_Þjazi_by_Frølich.jpg",
-   "alt": "Le géant Thjazi, en aigle, emporte Loki"
+   "alt": "Le géant Thjazi, en aigle, emporte Loki",
+   "nb": true
   },
   "thrym-frolich2": {
    "fichier": "img/thrym-frolich2.jpg",
@@ -713,7 +777,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Thor_Destroys_the_Giant_Thrym.jpg",
-   "alt": "Thor reprend son marteau et frappe le géant Thrym"
+   "alt": "Thor reprend son marteau et frappe le géant Thrym",
+   "nb": true
   },
   "aegir-heine": {
    "fichier": "img/aegir-heine.jpg",
@@ -724,7 +789,8 @@
    "auteur": "Friedrich Wilhelm Heine after an original by Friedrich Wilhelm Engel",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Ögir_und_Ran_by_F._W._Heine.jpg",
-   "alt": "Le géant de la mer Ægir et son épouse Rán"
+   "alt": "Le géant de la mer Ægir et son épouse Rán",
+   "nb": true
   },
   "ran2": {
    "fichier": "img/ran2.jpg",
@@ -735,7 +801,8 @@
    "auteur": "Johannes Gehrts",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Rán_(godess).png",
-   "alt": "Rán et son filet qui attrape les noyés"
+   "alt": "Rán et son filet qui attrape les noyés",
+   "nb": true
   },
   "loki-children2": {
    "fichier": "img/loki-children2.jpg",
@@ -746,7 +813,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Loki's_children_by_Frølich.jpg",
-   "alt": "Loki avec Angrboda et leurs enfants monstrueux"
+   "alt": "Loki avec Angrboda et leurs enfants monstrueux",
+   "nb": true
   },
   "volva-helhound-frolich": {
    "fichier": "img/volva-helhound-frolich.jpg",
@@ -757,7 +825,8 @@
    "auteur": "Lorenz Frølich",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Völva,_Odin,_Sleipnir_and_Helhound_by_Frølich.jpg",
-   "alt": "Odin à cheval rencontre le chien des enfers devant la tombe d'une voyante"
+   "alt": "Odin à cheval rencontre le chien des enfers devant la tombe d'une voyante",
+   "nb": true
   },
   "walhall-doepler2": {
    "fichier": "img/walhall-doepler2.jpg",
@@ -768,7 +837,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Walhall_by_Emil_Doepler.jpg",
-   "alt": "La grande halle d'Odin, où festoient les guerriers morts"
+   "alt": "La grande halle d'Odin, où festoient les guerriers morts",
+   "nb": false
   },
   "frostgiants-king": {
    "fichier": "img/frostgiants-king.jpg",
@@ -779,7 +849,8 @@
    "auteur": "George Pearson / W. J. Wiegand",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:The_King_of_the_Frost-Giants.jpg",
-   "alt": "Un immense géant du givre dans un paysage de glace"
+   "alt": "Un immense géant du givre dans un paysage de glace",
+   "nb": true
   },
   "freyr-rallinge": {
    "fichier": "img/freyr-rallinge.jpg",
@@ -790,7 +861,8 @@
    "auteur": "Historiska museet",
    "licence": "CC BY 2.5",
    "source": "https://commons.wikimedia.org/wiki/File:Frej_Rällinge.jpg",
-   "alt": "Petite statuette de bronze assise, souvent identifiée au dieu Freyr"
+   "alt": "Petite statuette de bronze assise, souvent identifiée au dieu Freyr",
+   "nb": false
   },
   "ragnarok-doepler": {
    "fichier": "img/ragnarok-doepler.jpg",
@@ -801,7 +873,8 @@
    "auteur": "Emil Doepler",
    "licence": "Domaine public",
    "source": "https://commons.wikimedia.org/wiki/File:Ragnarök_by_Doepler.jpg",
-   "alt": "Le Walhall en flammes et le monde qui s'effondre"
+   "alt": "Le Walhall en flammes et le monde qui s'effondre",
+   "nb": false
   }
  },
  "liens": {
