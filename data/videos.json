@@ -197,6 +197,18 @@
       "titre": "L'emprisonnement de Fenrir - Mythologie Scandinave",
       "chaine": "Gautier de Bilskirnir",
       "langue": "fr"
+    },
+    {
+      "id": "cg_NLOQxFuo",
+      "titre": "The myth of Loki’s monstrous children - Iseult Gillespie",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    },
+    {
+      "id": "Cg7deC88DAM",
+      "titre": "Norse Mythology Explained: How Týr Lost His Hand",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
     }
   ],
   "histoire:muraille-asgard": [
@@ -205,6 +217,12 @@
       "titre": "Loki: La Construction des Murs d'Asgard - Mythologie Nordique - Histoire et Mythologie en BD",
       "chaine": "Histoire et Mythologie en BD",
       "langue": "fr"
+    },
+    {
+      "id": "MTz2f9yjmK8",
+      "titre": "The myth of Loki and the master builder - Alex Gendler",
+      "chaine": "TED-Ed",
+      "langue": "en"
     }
   ],
   "histoire:thor-mariee": [
@@ -212,6 +230,12 @@
       "id": "dZ5Mgg07GUU",
       "titre": "Le vol du marteau de Thor - Mythes et Légendes #2.1",
       "chaine": "Nota Bene",
+      "langue": "fr"
+    },
+    {
+      "id": "9YGoON-NdnA",
+      "titre": "Thor et le Vol du Marteau de Mjolnir - Mythologie Nordique - Histoire et Mythologie en BD",
+      "chaine": "Histoire et Mythologie en BD",
       "langue": "fr"
     }
   ],
@@ -221,6 +245,12 @@
       "titre": "Odin, alcool et poésie - Mythes et Légendes #2.4",
       "chaine": "Nota Bene",
       "langue": "fr"
+    },
+    {
+      "id": "53LZkc-aOUU",
+      "titre": "Óðrerir: The Norse Mead of Poetry",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
     }
   ],
   "histoire:oeil-odin": [
@@ -229,6 +259,12 @@
       "titre": "Comment ODIN a perdu son oeil... - Mythe de MIMIR, dieu nordique de la sagesse et de la connaissance",
       "chaine": "L'Histoire vous appartient",
       "langue": "fr"
+    },
+    {
+      "id": "mBwySA8r3RY",
+      "titre": "Mímir: A Head Full of Wisdom",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
     }
   ],
   "histoire:pommes-idunn": [
@@ -237,6 +273,12 @@
       "titre": "Iduna (Idunn) et les Pommes de l'Immortalité - Mythologie Nordique - Histoire et Mythologie en BD",
       "chaine": "Histoire et Mythologie en BD",
       "langue": "fr"
+    },
+    {
+      "id": "2rGGcguzvWM",
+      "titre": "Idunn and the Apples of Youth – A Norse Myth from the Prose Edda",
+      "chaine": "Skjalden",
+      "langue": "en"
     }
   ],
   "histoire:peche-thor": [
@@ -245,6 +287,12 @@
       "titre": "Thor tries to catch  Jormungand (The World Serpent) - Norse Mythology in Comics - See U in History",
       "chaine": "See U in History / Mythology",
       "langue": "en"
+    },
+    {
+      "id": "AVOspp35Eko",
+      "titre": "Thor Essaie d'Attraper le Serpent du Monde - Jormungand - Mythologie Nordique",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
     }
   ],
   "histoire:odin-runes": [
@@ -252,6 +300,186 @@
       "id": "zOlokR4jETk",
       "titre": "Odin Hangs Himself",
       "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "lecon:tyr": [
+    {
+      "id": "kCA6cggxhCs",
+      "titre": "Qui est Týr? L'ancien Dieu de la Guerre de la Mythologie Nordique - Histoire et Mythologie en BD",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
+    },
+    {
+      "id": "Cg7deC88DAM",
+      "titre": "Norse Mythology Explained: How Týr Lost His Hand",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:tresors-nains": [
+    {
+      "id": "L9VKpufmGKY",
+      "titre": "Comment Thor a gagné son marteau - Scott A. Mellor",
+      "chaine": "Restons Curieux — TED-Ed",
+      "langue": "fr"
+    },
+    {
+      "id": "Qytj-DbXMKQ",
+      "titre": "How Thor got his hammer - Scott A. Mellor",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    }
+  ],
+  "histoire:thor-utgarda-loki": [
+    {
+      "id": "JOzWpwa72DM",
+      "titre": "Le mythe du voyage de Thor au pays des géants - Scott A. Mellor",
+      "chaine": "Restons Curieux — TED-Ed",
+      "langue": "fr"
+    },
+    {
+      "id": "muY5iQZGVQI",
+      "titre": "Thor et Loki Explorent le Royaume des Géants - Les Aventures de Thor #2",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
+    },
+    {
+      "id": "MFe0z5Su3rA",
+      "titre": "Thor et le Défi Insurmontable des Géants - Les Aventures de Thor #3 - Histoire et Mythologie en BD",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
+    }
+  ],
+  "histoire:thor-hrungnir": [
+    {
+      "id": "MhorNxPjrZg",
+      "titre": "Virtual Vikings: Thor's Duel with Hrungnir",
+      "chaine": "JORVIK Viking Centre",
+      "langue": "en"
+    },
+    {
+      "id": "HRpFZ1M6PAA",
+      "titre": "The Giant Hrungnir | Norse Mythology",
+      "chaine": "Skjalden",
+      "langue": "en"
+    }
+  ],
+  "histoire:freyr-gerd": [
+    {
+      "id": "Fhe49dfsqg4",
+      "titre": "Fǫr Skírnis/Skírnismál in Old Norse and English",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "PvnFD-6SLjA",
+      "titre": "Skirnismal - The Controversial Love Story of Freyr and Gerdr - Northern Myths Podcast 12",
+      "chaine": "Northern Myths Podcast",
+      "langue": "en"
+    }
+  ],
+  "histoire:pari-frigg-odin": [
+    {
+      "id": "ovHH14pTBRQ",
+      "titre": "Grimnismal Part 1 - Odin and Frigg Compete for Influence - Northern Myths Podcast 7",
+      "chaine": "Northern Myths Podcast",
+      "langue": "en"
+    }
+  ],
+  "histoire:tete-mimir": [
+    {
+      "id": "mBwySA8r3RY",
+      "titre": "Mímir: A Head Full of Wisdom",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:lokasenna": [
+    {
+      "id": "TP4NuHaE_Xs",
+      "titre": "Lokasenna: The Norse Poem of Loki's Locker Talk",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:hermod-chez-hel": [
+    {
+      "id": "0SVPx1Vd4pE",
+      "titre": "La Mort Tragique de Baldr (Mythologie Nordique)",
+      "chaine": "La Minute d'Histoire et Mythologie",
+      "langue": "fr"
+    },
+    {
+      "id": "8Poklx9Ifz4",
+      "titre": "The myth of Loki and the deadly mistletoe - Iseult Gillespie",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    }
+  ],
+  "histoire:soleil-lune-loups": [
+    {
+      "id": "msWoMpyENGA",
+      "titre": "[Old] The Sun, the Moon, and Stars in Norse Myth",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "7K16KaktVwY",
+      "titre": "The Moon in Norse Myth",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:rig-trois-peuples": [
+    {
+      "id": "xNsj1EW1JtM",
+      "titre": "Rígsþula (Rigsthula): Heimdallr Fathers the Human Classes",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:rancon-otr": [
+    {
+      "id": "unMCr-4d7qk",
+      "titre": "Norse Mythology – Otter’s Ransom and the Curse of the Rhinegold | Part 1",
+      "chaine": "Skjalden",
+      "langue": "en"
+    }
+  ],
+  "histoire:ask-embla": [
+    {
+      "id": "3Yhvi8UOrGg",
+      "titre": "The Norse Creation Myth",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:corbeaux-odin": [
+    {
+      "id": "LzY1cXFr7fU",
+      "titre": "Ravens in Norse Mythology",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "7NrQpEn61n0",
+      "titre": "The Names of Odin's Ravens",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:geirrod-thor": [
+    {
+      "id": "vAESA3oGuNQ",
+      "titre": "Norse Mythology: Thor’s Journey to Geirröd’s Court (Skáldskaparmál)",
+      "chaine": "Skjalden",
+      "langue": "en"
+    },
+    {
+      "id": "wsRAV9BNRwo",
+      "titre": "Loki and Thor goes to the giant Geirrod - Norse Mythology 13",
+      "chaine": "TheSwedishLad",
       "langue": "en"
     }
   ]
