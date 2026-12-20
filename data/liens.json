@@ -1,2382 +1,2707 @@
 {
   "lecon:creation": [
     {
-      "titre": "Wikipédia : Ymir",
-      "url": "https://fr.wikipedia.org/wiki/Ymir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Ginnungagap",
-      "url": "https://fr.wikipedia.org/wiki/Ginnungagap",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ymir",
+      "titre": "Wikipedia: Ymir",
       "url": "https://en.wikipedia.org/wiki/Ymir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
-      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
+      "titre": "Wikipedia: Ginnungagap",
+      "url": "https://en.wikipedia.org/wiki/Ginnungagap",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Voluspa (Bellows translation)",
+      "url": "https://sacred-texts.com/neu/poe/poe03.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Völuspá (trad. anglaise Bellows)",
-      "url": "https://sacred-texts.com/neu/poe/poe03.htm",
+      "titre": "Wikipedia (French): Ymir",
+      "url": "https://fr.wikipedia.org/wiki/Ymir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Ginnungagap",
+      "url": "https://fr.wikipedia.org/wiki/Ginnungagap",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
+      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "lecon:yggdrasil": [
     {
-      "titre": "Wikipédia : Yggdrasil",
-      "url": "https://fr.wikipedia.org/wiki/Yggdrasil",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Yggdrasil",
+      "titre": "Wikipedia: Yggdrasil",
       "url": "https://en.wikipedia.org/wiki/Yggdrasil",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia (anglais) : cosmologie nordique",
+      "titre": "Wikipedia: Norse cosmology",
       "url": "https://en.wikipedia.org/wiki/Norse_cosmology",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
     },
     {
-      "titre": "Musée d'histoire de Suède : le monde mythologique des Vikings (anglais)",
+      "titre": "Swedish History Museum: The mythological world of the Vikings",
       "url": "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/",
       "type": "musee"
+    },
+    {
+      "titre": "Wikipedia (French): Yggdrasil",
+      "url": "https://fr.wikipedia.org/wiki/Yggdrasil",
+      "type": "wiki"
     }
   ],
   "lecon:ases-vanes": [
     {
-      "titre": "Wikipédia : Ases",
-      "url": "https://fr.wikipedia.org/wiki/Ases",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Vanes",
-      "url": "https://fr.wikipedia.org/wiki/Vanes",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : la guerre des Ases et des Vanes",
+      "titre": "Wikipedia: Æsir–Vanir War",
       "url": "https://en.wikipedia.org/wiki/%C3%86sir%E2%80%93Vanir_War",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Saga des Ynglingar (trad. anglaise Laing)",
+      "titre": "Wikipedia: Æsir",
+      "url": "https://en.wikipedia.org/wiki/%C3%86sir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Vanir",
+      "url": "https://en.wikipedia.org/wiki/Vanir",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ynglinga saga (Laing translation)",
       "url": "https://sacred-texts.com/neu/heim/02ynglga.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Völuspá, « La Prédiction de Wola » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Aesir",
+      "url": "https://fr.wikipedia.org/wiki/Ases",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Vanir",
+      "url": "https://fr.wikipedia.org/wiki/Vanes",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Voluspa (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/La_Pr%C3%A9diction_de_Wola-la-Savante",
       "type": "texte"
     }
   ],
   "lecon:odin": [
     {
-      "titre": "Wikipédia : Odin",
-      "url": "https://fr.wikipedia.org/wiki/Odin",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Odin",
+      "titre": "Wikipedia: Odin",
       "url": "https://en.wikipedia.org/wiki/Odin",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Hávamál (trad. anglaise Bellows)",
+      "titre": "The text: Havamal (Bellows translation)",
       "url": "https://sacred-texts.com/book/the-poetic-edda/hovamol",
       "type": "texte"
     },
     {
-      "titre": "Musée national du Danemark : les dieux vikings (anglais)",
+      "titre": "National Museum of Denmark: The Viking gods",
       "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-viking-gods/",
       "type": "musee"
     },
     {
-      "titre": "World History Encyclopedia : la mythologie nordique (anglais)",
+      "titre": "World History Encyclopedia: Norse mythology",
       "url": "https://www.worldhistory.org/Norse_Mythology/",
       "type": "article"
+    },
+    {
+      "titre": "Wikipedia (French): Odin",
+      "url": "https://fr.wikipedia.org/wiki/Odin",
+      "type": "wiki"
     }
   ],
   "lecon:frigg": [
     {
-      "titre": "Wikipédia : Frigg",
-      "url": "https://fr.wikipedia.org/wiki/Frigg",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Frigg",
+      "titre": "Wikipedia: Frigg",
       "url": "https://en.wikipedia.org/wiki/Frigg",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Fensalir",
-      "url": "https://fr.wikipedia.org/wiki/Fensalir",
+      "titre": "Wikipedia: Fensalir",
+      "url": "https://en.wikipedia.org/wiki/Fensalir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Frigg",
+      "url": "https://fr.wikipedia.org/wiki/Frigg",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Fensalir",
+      "url": "https://fr.wikipedia.org/wiki/Fensalir",
+      "type": "wiki"
     }
   ],
   "lecon:thor": [
     {
-      "titre": "Wikipédia : Thor",
-      "url": "https://fr.wikipedia.org/wiki/Thor",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Thor",
+      "titre": "Wikipedia: Thor",
       "url": "https://en.wikipedia.org/wiki/Thor",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Mjöllnir",
-      "url": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir",
+      "titre": "Wikipedia: Mjölnir",
+      "url": "https://en.wikipedia.org/wiki/Mj%C3%B6lnir",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Thor (anglais)",
+      "titre": "World History Encyclopedia: Thor",
       "url": "https://www.worldhistory.org/Thor/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Þrymskviða (trad. anglaise Bellows)",
+      "titre": "The text: Thrymskvida (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe11.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Thor",
+      "url": "https://fr.wikipedia.org/wiki/Thor",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Mjöllnir",
+      "url": "https://fr.wikipedia.org/wiki/Mj%C3%B6llnir",
+      "type": "wiki"
     }
   ],
   "lecon:loki": [
     {
-      "titre": "Wikipédia : Loki",
-      "url": "https://fr.wikipedia.org/wiki/Loki",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Loki",
+      "titre": "Wikipedia: Loki",
       "url": "https://en.wikipedia.org/wiki/Loki",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Loki (en français)",
-      "url": "https://www.worldhistory.org/trans/fr/1-16424/loki/",
-      "type": "article"
-    },
-    {
-      "titre": "Le texte : Lokasenna (trad. anglaise Bellows)",
+      "titre": "The text: Lokasenna (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe10.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Loki",
+      "url": "https://fr.wikipedia.org/wiki/Loki",
+      "type": "wiki"
+    },
+    {
+      "titre": "World History Encyclopedia: Loki (French)",
+      "url": "https://www.worldhistory.org/trans/fr/1-16424/loki/",
+      "type": "article"
     }
   ],
   "lecon:freyja": [
     {
-      "titre": "Wikipédia : Freyja",
-      "url": "https://fr.wikipedia.org/wiki/Freyja",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Freyja",
+      "titre": "Wikipedia: Freyja",
       "url": "https://en.wikipedia.org/wiki/Freyja",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Fólkvangr",
-      "url": "https://fr.wikipedia.org/wiki/F%C3%B3lkvangr",
+      "titre": "Wikipedia: Fólkvangr",
+      "url": "https://en.wikipedia.org/wiki/F%C3%B3lkvangr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Þrymskviða (trad. anglaise Bellows)",
+      "titre": "The text: Thrymskvida (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe11.htm",
       "type": "texte"
     },
     {
-      "titre": "Musée national du Danemark : les dieux vikings (anglais)",
+      "titre": "National Museum of Denmark: The Viking gods",
       "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-viking-gods/",
       "type": "musee"
+    },
+    {
+      "titre": "Wikipedia (French): Freyja",
+      "url": "https://fr.wikipedia.org/wiki/Freyja",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Fólkvangr",
+      "url": "https://fr.wikipedia.org/wiki/F%C3%B3lkvangr",
+      "type": "wiki"
     }
   ],
   "lecon:freyr-njord": [
     {
-      "titre": "Wikipédia : Freyr",
-      "url": "https://fr.wikipedia.org/wiki/Freyr",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Njörd",
-      "url": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Freyr",
+      "titre": "Wikipedia: Freyr",
       "url": "https://en.wikipedia.org/wiki/Freyr",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Freyr (anglais)",
+      "titre": "Wikipedia: Njörðr",
+      "url": "https://en.wikipedia.org/wiki/Nj%C3%B6r%C3%B0r",
+      "type": "wiki"
+    },
+    {
+      "titre": "World History Encyclopedia: Freyr",
       "url": "https://www.worldhistory.org/Freyr/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Skírnismál, « Le Voyage de Skirner » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Freyr",
+      "url": "https://fr.wikipedia.org/wiki/Freyr",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Njörd",
+      "url": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Skirnismal (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Voyage_de_Skirner",
       "type": "texte"
     }
   ],
   "lecon:tyr": [
     {
-      "titre": "Wikipédia : Týr",
-      "url": "https://fr.wikipedia.org/wiki/T%C3%BDr",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Týr",
+      "titre": "Wikipedia: Týr",
       "url": "https://en.wikipedia.org/wiki/T%C3%BDr",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Tyr (en français)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
+      "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
+      "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Týr",
+      "url": "https://fr.wikipedia.org/wiki/T%C3%BDr",
+      "type": "wiki"
+    },
+    {
+      "titre": "World History Encyclopedia: Tyr (French)",
       "url": "https://www.worldhistory.org/trans/fr/1-19670/tyr/",
       "type": "article"
     },
     {
-      "titre": "Encyclopædia Universalis : Tyr",
+      "titre": "Encyclopædia Universalis: Tyr (French)",
       "url": "https://www.universalis.fr/encyclopedie/tyr-mythologie-nord-germanique/",
       "type": "article"
-    },
-    {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
-      "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
-      "type": "texte"
     }
   ],
   "lecon:heimdall": [
     {
-      "titre": "Wikipédia : Heimdall",
-      "url": "https://fr.wikipedia.org/wiki/Heimdall",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Heimdall",
+      "titre": "Wikipedia: Heimdall",
       "url": "https://en.wikipedia.org/wiki/Heimdall",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Bifröst",
+      "titre": "Wikipedia: Bifröst",
+      "url": "https://en.wikipedia.org/wiki/Bifr%C3%B6st",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Gjallarhorn",
+      "url": "https://en.wikipedia.org/wiki/Gjallarhorn",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Rigsthula (Bellows translation)",
+      "url": "https://sacred-texts.com/neu/poe/poe14.htm",
+      "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Heimdall",
+      "url": "https://fr.wikipedia.org/wiki/Heimdall",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Bifröst",
       "url": "https://fr.wikipedia.org/wiki/Bifr%C3%B6st",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Gjallarhorn",
+      "titre": "Wikipedia (French): Gjallarhorn",
       "url": "https://fr.wikipedia.org/wiki/Gjallarhorn",
       "type": "wiki"
-    },
-    {
-      "titre": "Le texte : Rígsþula (trad. anglaise Bellows)",
-      "url": "https://sacred-texts.com/neu/poe/poe14.htm",
-      "type": "texte"
     }
   ],
   "lecon:geants-nains-elfes": [
     {
-      "titre": "Wikipédia : jötunn, les géants",
-      "url": "https://fr.wikipedia.org/wiki/J%C3%B6tunn",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : les nains",
-      "url": "https://fr.wikipedia.org/wiki/Nain_(mythologie_nordique)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Elfe",
-      "url": "https://fr.wikipedia.org/wiki/Elfe",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Jötunn",
+      "titre": "Wikipedia: Jötunn",
       "url": "https://en.wikipedia.org/wiki/J%C3%B6tunn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Dwarves (folklore)",
+      "url": "https://en.wikipedia.org/wiki/Dwarf_(folklore)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Elf",
+      "url": "https://en.wikipedia.org/wiki/Elf",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Jötunn (giants)",
+      "url": "https://fr.wikipedia.org/wiki/J%C3%B6tunn",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Dwarves",
+      "url": "https://fr.wikipedia.org/wiki/Nain_(mythologie_nordique)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Elves",
+      "url": "https://fr.wikipedia.org/wiki/Elfe",
+      "type": "wiki"
     }
   ],
   "lecon:enfants-loki": [
     {
-      "titre": "Wikipédia : Fenrir",
-      "url": "https://fr.wikipedia.org/wiki/Fenrir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Jörmungand",
-      "url": "https://fr.wikipedia.org/wiki/J%C3%B6rmungand",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Hel",
-      "url": "https://fr.wikipedia.org/wiki/Hel_(d%C3%A9esse)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Angrboða",
+      "titre": "Wikipedia: Angrboða",
       "url": "https://en.wikipedia.org/wiki/Angrbo%C3%B0a",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Fenrir",
+      "url": "https://en.wikipedia.org/wiki/Fenrir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Jörmungandr",
+      "url": "https://en.wikipedia.org/wiki/J%C3%B6rmungandr",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hel (the goddess)",
+      "url": "https://en.wikipedia.org/wiki/Hel_(mythological_being)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Fenrir",
+      "url": "https://fr.wikipedia.org/wiki/Fenrir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Jörmungand",
+      "url": "https://fr.wikipedia.org/wiki/J%C3%B6rmungand",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Hel (the goddess)",
+      "url": "https://fr.wikipedia.org/wiki/Hel_(d%C3%A9esse)",
+      "type": "wiki"
     }
   ],
   "lecon:valkyries-valhalla": [
     {
-      "titre": "Wikipédia : Valkyrie",
-      "url": "https://fr.wikipedia.org/wiki/Valkyrie",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Valhalla",
-      "url": "https://fr.wikipedia.org/wiki/Valhalla",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Valhalla",
+      "titre": "Wikipedia: Valhalla",
       "url": "https://en.wikipedia.org/wiki/Valhalla",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Einherjar",
-      "url": "https://fr.wikipedia.org/wiki/Einherjar",
+      "titre": "Wikipedia: Valkyrie",
+      "url": "https://en.wikipedia.org/wiki/Valkyrie",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "Wikipedia: Einherjar",
+      "url": "https://en.wikipedia.org/wiki/Einherjar",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Valkyrie",
+      "url": "https://fr.wikipedia.org/wiki/Valkyrie",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Valhalla",
+      "url": "https://fr.wikipedia.org/wiki/Valhalla",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Einherjar",
+      "url": "https://fr.wikipedia.org/wiki/Einherjar",
+      "type": "wiki"
     }
   ],
   "lecon:nornes-destin": [
     {
-      "titre": "Wikipédia : Nornes",
-      "url": "https://fr.wikipedia.org/wiki/Nornes",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Norns",
+      "titre": "Wikipedia: Norns",
       "url": "https://en.wikipedia.org/wiki/Norns",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Urd",
-      "url": "https://fr.wikipedia.org/wiki/Urd",
+      "titre": "Wikipedia: Urðr",
+      "url": "https://en.wikipedia.org/wiki/Ur%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : les Nornes (anglais)",
+      "titre": "World History Encyclopedia: The Norns",
       "url": "https://www.worldhistory.org/Norns/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Völuspá (trad. anglaise Bellows)",
+      "titre": "The text: Voluspa (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe03.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Norns",
+      "url": "https://fr.wikipedia.org/wiki/Nornes",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Urd",
+      "url": "https://fr.wikipedia.org/wiki/Urd",
+      "type": "wiki"
     }
   ],
   "lecon:mort-baldr": [
     {
-      "titre": "Wikipédia : Baldr",
-      "url": "https://fr.wikipedia.org/wiki/Baldr",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Baldr",
+      "titre": "Wikipedia: Baldr",
       "url": "https://en.wikipedia.org/wiki/Baldr",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Baldr (anglais)",
+      "titre": "World History Encyclopedia: Baldr",
       "url": "https://www.worldhistory.org/Baldr/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Baldrs draumar (trad. anglaise Bellows)",
+      "titre": "The text: Baldrs draumar (Bellows translation)",
       "url": "https://sacred-texts.com/book/the-poetic-edda/baldrs-draumar",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Baldr",
+      "url": "https://fr.wikipedia.org/wiki/Baldr",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "lecon:chatiment-loki": [
     {
-      "titre": "Wikipédia : Loki",
-      "url": "https://fr.wikipedia.org/wiki/Loki",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Sigyn",
-      "url": "https://fr.wikipedia.org/wiki/Sigyn",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Sigyn",
+      "titre": "Wikipedia: Sigyn",
       "url": "https://en.wikipedia.org/wiki/Sigyn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Lokasenna, « Le Festin d’Æger » (trad. française, 1865)",
-      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Festin_d%E2%80%99%C3%86ger",
+      "titre": "Wikipedia: Loki",
+      "url": "https://en.wikipedia.org/wiki/Loki",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Lokasenna (Bellows translation)",
+      "url": "https://sacred-texts.com/neu/poe/poe10.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Lokasenna (trad. anglaise Bellows)",
-      "url": "https://sacred-texts.com/neu/poe/poe10.htm",
+      "titre": "Wikipedia (French): Loki",
+      "url": "https://fr.wikipedia.org/wiki/Loki",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Sigyn",
+      "url": "https://fr.wikipedia.org/wiki/Sigyn",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Lokasenna (French translation, 1865)",
+      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Festin_d%E2%80%99%C3%86ger",
       "type": "texte"
     }
   ],
   "lecon:ragnarok": [
     {
-      "titre": "Wikipédia : Ragnarök",
-      "url": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ragnarök",
+      "titre": "Wikipedia: Ragnarök",
       "url": "https://en.wikipedia.org/wiki/Ragnar%C3%B6k",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Fimbulvetr",
-      "url": "https://fr.wikipedia.org/wiki/Fimbulvetr",
+      "titre": "Wikipedia: Fimbulwinter",
+      "url": "https://en.wikipedia.org/wiki/Fimbulwinter",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Ragnarök (anglais)",
+      "titre": "World History Encyclopedia: Ragnarok",
       "url": "https://www.worldhistory.org/Ragnarok/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Völuspá, « La Prédiction de Wola » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Ragnarök",
+      "url": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Fimbulvetr",
+      "url": "https://fr.wikipedia.org/wiki/Fimbulvetr",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Voluspa (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/La_Pr%C3%A9diction_de_Wola-la-Savante",
       "type": "texte"
     }
   ],
   "lecon:monde-apres": [
     {
-      "titre": "Wikipédia : Ragnarök",
-      "url": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Líf et Lífþrasir",
-      "url": "https://fr.wikipedia.org/wiki/L%C3%ADf_et_L%C3%ADf%C3%BErasir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Líf and Lífþrasir",
+      "titre": "Wikipedia: Líf and Lífþrasir",
       "url": "https://en.wikipedia.org/wiki/L%C3%ADf_and_L%C3%ADf%C3%BErasir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Vafþrúðnismál (trad. anglaise Bellows)",
+      "titre": "Wikipedia: Ragnarök",
+      "url": "https://en.wikipedia.org/wiki/Ragnar%C3%B6k",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Vafthrudnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe05.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Völuspá (trad. anglaise Bellows)",
+      "titre": "The text: Voluspa (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe03.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Ragnarök",
+      "url": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Líf and Lífþrasir",
+      "url": "https://fr.wikipedia.org/wiki/L%C3%ADf_et_L%C3%ADf%C3%BErasir",
+      "type": "wiki"
     }
   ],
   "histoire:oeil-odin": [
     {
-      "titre": "Wikipédia : Mímir",
-      "url": "https://fr.wikipedia.org/wiki/M%C3%ADmir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : le puits de Mímir",
+      "titre": "Wikipedia: Mímisbrunnr",
       "url": "https://en.wikipedia.org/wiki/M%C3%ADmisbrunnr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Völuspá, « La Prédiction de Wola » (trad. française, 1865)",
-      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/La_Pr%C3%A9diction_de_Wola-la-Savante",
+      "titre": "Wikipedia: Mímir",
+      "url": "https://en.wikipedia.org/wiki/M%C3%ADmir",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
+      "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
-      "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
+      "titre": "Wikipedia (French): Mímir",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%ADmir",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Voluspa (French translation, 1865)",
+      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/La_Pr%C3%A9diction_de_Wola-la-Savante",
       "type": "texte"
     }
   ],
   "histoire:odin-runes": [
     {
-      "titre": "Wikipédia : Hávamál",
-      "url": "https://fr.wikipedia.org/wiki/H%C3%A1vam%C3%A1l",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hávamál",
+      "titre": "Wikipedia: Hávamál",
       "url": "https://en.wikipedia.org/wiki/H%C3%A1vam%C3%A1l",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : les runes",
-      "url": "https://fr.wikipedia.org/wiki/Rune",
+      "titre": "Wikipedia: Runes",
+      "url": "https://en.wikipedia.org/wiki/Runes",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Hávamál (trad. anglaise Bellows)",
+      "titre": "The text: Havamal (Bellows translation)",
       "url": "https://sacred-texts.com/book/the-poetic-edda/hovamol",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hávamál",
+      "url": "https://fr.wikipedia.org/wiki/H%C3%A1vam%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Runes",
+      "url": "https://fr.wikipedia.org/wiki/Rune",
+      "type": "wiki"
     }
   ],
   "histoire:hydromel-poesie": [
     {
-      "titre": "Wikipédia : Hydromel poétique",
-      "url": "https://fr.wikipedia.org/wiki/Hydromel_po%C3%A9tique",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : l'hydromel de la poésie",
+      "titre": "Wikipedia: Mead of poetry",
       "url": "https://en.wikipedia.org/wiki/Mead_of_poetry",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Kvasir",
+      "titre": "Wikipedia: Kvasir",
+      "url": "https://en.wikipedia.org/wiki/Kvasir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Gunnlöð",
+      "url": "https://en.wikipedia.org/wiki/Gunnl%C3%B6%C3%B0",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
+      "url": "https://sacred-texts.com/neu/pre/pre05.htm",
+      "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Mead of poetry",
+      "url": "https://fr.wikipedia.org/wiki/Hydromel_po%C3%A9tique",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Kvasir",
       "url": "https://fr.wikipedia.org/wiki/Kvasir",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Gunnlöð",
+      "titre": "Wikipedia (French): Gunnlöð",
       "url": "https://fr.wikipedia.org/wiki/Gunnl%C3%B6%C3%B0",
       "type": "wiki"
-    },
-    {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
-      "url": "https://sacred-texts.com/neu/pre/pre05.htm",
-      "type": "texte"
     }
   ],
   "histoire:muraille-asgard": [
     {
-      "titre": "Wikipédia : Svadilfari",
-      "url": "https://fr.wikipedia.org/wiki/Svadilfari",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Svaðilfari",
+      "titre": "Wikipedia: Svaðilfari",
       "url": "https://en.wikipedia.org/wiki/Sva%C3%B0ilfari",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Sleipnir",
-      "url": "https://fr.wikipedia.org/wiki/Sleipnir",
+      "titre": "Wikipedia: Sleipnir",
+      "url": "https://en.wikipedia.org/wiki/Sleipnir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Svadilfari",
+      "url": "https://fr.wikipedia.org/wiki/Svadilfari",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Sleipnir",
+      "url": "https://fr.wikipedia.org/wiki/Sleipnir",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "histoire:tresors-nains": [
     {
-      "titre": "Wikipédia : Brokk",
-      "url": "https://fr.wikipedia.org/wiki/Brokk",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Sindri",
-      "url": "https://fr.wikipedia.org/wiki/Sindri",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : les fils d'Ivaldi",
+      "titre": "Wikipedia: Sons of Ivaldi",
       "url": "https://en.wikipedia.org/wiki/Sons_of_Ivaldi",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Gullinbursti",
-      "url": "https://fr.wikipedia.org/wiki/Gullinbursti",
+      "titre": "Wikipedia: Brokkr",
+      "url": "https://en.wikipedia.org/wiki/Brokkr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Sindri",
+      "url": "https://en.wikipedia.org/wiki/Sindri_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Gullinbursti",
+      "url": "https://en.wikipedia.org/wiki/Gullinbursti",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Brokk",
+      "url": "https://fr.wikipedia.org/wiki/Brokk",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Sindri",
+      "url": "https://fr.wikipedia.org/wiki/Sindri",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Gullinbursti",
+      "url": "https://fr.wikipedia.org/wiki/Gullinbursti",
+      "type": "wiki"
     }
   ],
   "histoire:thor-utgarda-loki": [
     {
-      "titre": "Wikipédia : Útgarða-Loki",
-      "url": "https://fr.wikipedia.org/wiki/%C3%9Atgar%C3%B0a-Loki",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Útgarða-Loki",
+      "titre": "Wikipedia: Útgarða-Loki",
       "url": "https://en.wikipedia.org/wiki/%C3%9Atgar%C3%B0a-Loki",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Thjálfi",
-      "url": "https://fr.wikipedia.org/wiki/Thj%C3%A1lfi",
+      "titre": "Wikipedia: Þjálfi and Röskva",
+      "url": "https://en.wikipedia.org/wiki/%C3%9Ej%C3%A1lfi_and_R%C3%B6skva",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Útgarða-Loki",
+      "url": "https://fr.wikipedia.org/wiki/%C3%9Atgar%C3%B0a-Loki",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Thjálfi",
+      "url": "https://fr.wikipedia.org/wiki/Thj%C3%A1lfi",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "histoire:thor-mariee": [
     {
-      "titre": "Wikipédia : Þrymskviða",
-      "url": "https://fr.wikipedia.org/wiki/%C3%9Erymskvi%C3%B0a",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Þrymskviða",
+      "titre": "Wikipedia: Þrymskviða",
       "url": "https://en.wikipedia.org/wiki/%C3%9Erymskvi%C3%B0a",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Thrym",
-      "url": "https://fr.wikipedia.org/wiki/%C3%9Erymr",
+      "titre": "Wikipedia: Þrymr",
+      "url": "https://en.wikipedia.org/wiki/%C3%9Erymr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Þrymskviða (trad. anglaise Bellows)",
+      "titre": "The text: Thrymskvida (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe11.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Þrymskviða",
+      "url": "https://fr.wikipedia.org/wiki/%C3%9Erymskvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Thrym",
+      "url": "https://fr.wikipedia.org/wiki/%C3%9Erymr",
+      "type": "wiki"
     }
   ],
   "histoire:peche-thor": [
     {
-      "titre": "Wikipédia : Hymiskviða",
-      "url": "https://fr.wikipedia.org/wiki/Hymiskvi%C3%B0a",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hymiskviða",
+      "titre": "Wikipedia: Hymiskviða",
       "url": "https://en.wikipedia.org/wiki/Hymiskvi%C3%B0a",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia (anglais) : la pierre runique d'Altuna",
+      "titre": "Wikipedia: Altuna Runestone",
       "url": "https://en.wikipedia.org/wiki/Altuna_Runestone",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Hymiskviða (trad. anglaise Bellows)",
+      "titre": "The text: Hymiskvida (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe09.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hymiskviða",
+      "url": "https://fr.wikipedia.org/wiki/Hymiskvi%C3%B0a",
+      "type": "wiki"
     }
   ],
   "histoire:thor-hrungnir": [
     {
-      "titre": "Wikipédia : Hrungnir",
-      "url": "https://fr.wikipedia.org/wiki/Hrungnir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hrungnir",
+      "titre": "Wikipedia: Hrungnir",
       "url": "https://en.wikipedia.org/wiki/Hrungnir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hrungnir",
+      "url": "https://fr.wikipedia.org/wiki/Hrungnir",
+      "type": "wiki"
     }
   ],
   "histoire:chevres-thor": [
     {
-      "titre": "Wikipédia : Tanngrisnir et Tanngnjóstr",
-      "url": "https://fr.wikipedia.org/wiki/Tanngrisnir_et_Tanngnj%C3%B3str",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Tanngrisnir and Tanngnjóstr",
+      "titre": "Wikipedia: Tanngrisnir and Tanngnjóstr",
       "url": "https://en.wikipedia.org/wiki/Tanngrisnir_and_Tanngnj%C3%B3str",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia (anglais) : Thjálfi et Röskva",
+      "titre": "Wikipedia: Þjálfi and Röskva",
       "url": "https://en.wikipedia.org/wiki/%C3%9Ej%C3%A1lfi_and_R%C3%B6skva",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Tanngrisnir and Tanngnjóstr",
+      "url": "https://fr.wikipedia.org/wiki/Tanngrisnir_et_Tanngnj%C3%B3str",
+      "type": "wiki"
     }
   ],
   "histoire:fenrir-enchaine": [
     {
-      "titre": "Wikipédia : Gleipnir",
-      "url": "https://fr.wikipedia.org/wiki/Gleipnir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Gleipnir",
+      "titre": "Wikipedia: Gleipnir",
       "url": "https://en.wikipedia.org/wiki/Gleipnir",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Fenrir",
+      "titre": "Wikipedia: Fenrir",
+      "url": "https://en.wikipedia.org/wiki/Fenrir",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
+      "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
+      "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Gleipnir",
+      "url": "https://fr.wikipedia.org/wiki/Gleipnir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Fenrir",
       "url": "https://fr.wikipedia.org/wiki/Fenrir",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Fenrir (en français)",
+      "titre": "World History Encyclopedia: Fenrir (French)",
       "url": "https://www.worldhistory.org/trans/fr/1-19171/fenrir/",
       "type": "article"
-    },
-    {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
-      "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
-      "type": "texte"
     }
   ],
   "histoire:pommes-idunn": [
     {
-      "titre": "Wikipédia : Idunn",
-      "url": "https://fr.wikipedia.org/wiki/Idunn",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Iðunn",
+      "titre": "Wikipedia: Iðunn",
       "url": "https://en.wikipedia.org/wiki/I%C3%B0unn",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Thjazi",
-      "url": "https://fr.wikipedia.org/wiki/Thjazi",
+      "titre": "Wikipedia: Þjazi",
+      "url": "https://en.wikipedia.org/wiki/%C3%9Ejazi",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Idunn",
+      "url": "https://fr.wikipedia.org/wiki/Idunn",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Thjazi",
+      "url": "https://fr.wikipedia.org/wiki/Thjazi",
+      "type": "wiki"
     }
   ],
   "histoire:skadi-pieds": [
     {
-      "titre": "Wikipédia : Skadi",
-      "url": "https://fr.wikipedia.org/wiki/Skadi",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Skaði",
+      "titre": "Wikipedia: Skaði",
       "url": "https://en.wikipedia.org/wiki/Ska%C3%B0i",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Skadi",
+      "url": "https://fr.wikipedia.org/wiki/Skadi",
+      "type": "wiki"
     }
   ],
   "histoire:njord-skadi-mariage": [
     {
-      "titre": "Wikipédia : Njörd",
-      "url": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Skadi",
-      "url": "https://fr.wikipedia.org/wiki/Skadi",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Njörðr",
+      "titre": "Wikipedia: Njörðr",
       "url": "https://en.wikipedia.org/wiki/Nj%C3%B6r%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Nóatún",
-      "url": "https://fr.wikipedia.org/wiki/N%C3%B3at%C3%BAn",
+      "titre": "Wikipedia: Skaði",
+      "url": "https://en.wikipedia.org/wiki/Ska%C3%B0i",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Nóatún",
+      "url": "https://en.wikipedia.org/wiki/N%C3%B3at%C3%BAn_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Njörd",
+      "url": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Skadi",
+      "url": "https://fr.wikipedia.org/wiki/Skadi",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Nóatún",
+      "url": "https://fr.wikipedia.org/wiki/N%C3%B3at%C3%BAn",
+      "type": "wiki"
     }
   ],
   "histoire:freyr-gerd": [
     {
-      "titre": "Wikipédia : Skírnismál",
-      "url": "https://fr.wikipedia.org/wiki/Sk%C3%ADrnism%C3%A1l",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Skírnismál",
+      "titre": "Wikipedia: Skírnismál",
       "url": "https://en.wikipedia.org/wiki/Sk%C3%ADrnism%C3%A1l",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Gerd",
+      "titre": "Wikipedia: Gerðr",
+      "url": "https://en.wikipedia.org/wiki/Ger%C3%B0r",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Skirnismal (Bellows translation)",
+      "url": "https://sacred-texts.com/neu/poe/poe07.htm",
+      "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Skírnismál",
+      "url": "https://fr.wikipedia.org/wiki/Sk%C3%ADrnism%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Gerd",
       "url": "https://fr.wikipedia.org/wiki/Gerd",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skírnismál, « Le Voyage de Skirner » (trad. française, 1865)",
+      "titre": "The text: Skirnismal (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Voyage_de_Skirner",
-      "type": "texte"
-    },
-    {
-      "titre": "Le texte : Skírnismál (trad. anglaise Bellows)",
-      "url": "https://sacred-texts.com/neu/poe/poe07.htm",
       "type": "texte"
     }
   ],
   "histoire:brisingamen": [
     {
-      "titre": "Wikipédia : Brísingamen",
-      "url": "https://fr.wikipedia.org/wiki/Collier_des_Br%C3%ADsingar",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Brísingamen",
+      "titre": "Wikipedia: Brísingamen",
       "url": "https://en.wikipedia.org/wiki/Br%C3%ADsingamen",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia (anglais) : Húsdrápa",
+      "titre": "Wikipedia: Húsdrápa",
       "url": "https://en.wikipedia.org/wiki/H%C3%BAsdr%C3%A1pa",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Brísingamen",
+      "url": "https://fr.wikipedia.org/wiki/Collier_des_Br%C3%ADsingar",
+      "type": "wiki"
     }
   ],
   "histoire:pari-frigg-odin": [
     {
-      "titre": "Wikipédia : Grímnismál",
-      "url": "https://fr.wikipedia.org/wiki/Gr%C3%ADmnism%C3%A1l",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Grímnismál",
+      "titre": "Wikipedia: Grímnismál",
       "url": "https://en.wikipedia.org/wiki/Gr%C3%ADmnism%C3%A1l",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Geirröd",
-      "url": "https://fr.wikipedia.org/wiki/Geirr%C3%B6d",
+      "titre": "Wikipedia: Geirröðr",
+      "url": "https://en.wikipedia.org/wiki/Geirr%C3%B6%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Grímnismál",
+      "url": "https://fr.wikipedia.org/wiki/Gr%C3%ADmnism%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Geirröd",
+      "url": "https://fr.wikipedia.org/wiki/Geirr%C3%B6d",
+      "type": "wiki"
     }
   ],
   "histoire:larmes-freyja": [
     {
-      "titre": "Wikipédia : Freyja",
-      "url": "https://fr.wikipedia.org/wiki/Freyja",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Ód",
-      "url": "https://fr.wikipedia.org/wiki/%C3%93d",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Freyja",
+      "titre": "Wikipedia: Freyja",
       "url": "https://en.wikipedia.org/wiki/Freyja",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Óðr",
+      "url": "https://en.wikipedia.org/wiki/%C3%93%C3%B0r",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Freyja",
+      "url": "https://fr.wikipedia.org/wiki/Freyja",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Ód",
+      "url": "https://fr.wikipedia.org/wiki/%C3%93d",
+      "type": "wiki"
     }
   ],
   "histoire:tete-mimir": [
     {
-      "titre": "Wikipédia : Mímir",
-      "url": "https://fr.wikipedia.org/wiki/M%C3%ADmir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Mímir",
+      "titre": "Wikipedia: Mímir",
       "url": "https://en.wikipedia.org/wiki/M%C3%ADmir",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Saga des Ynglingar",
-      "url": "https://fr.wikipedia.org/wiki/Saga_des_Ynglingar",
+      "titre": "Wikipedia: Ynglinga saga",
+      "url": "https://en.wikipedia.org/wiki/Ynglinga_saga",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Saga des Ynglingar (trad. anglaise Laing)",
+      "titre": "The text: Ynglinga saga (Laing translation)",
       "url": "https://sacred-texts.com/neu/heim/02ynglga.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Mímir",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%ADmir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Ynglinga saga",
+      "url": "https://fr.wikipedia.org/wiki/Saga_des_Ynglingar",
+      "type": "wiki"
     }
   ],
   "histoire:lokasenna": [
     {
-      "titre": "Wikipédia : Lokasenna",
-      "url": "https://fr.wikipedia.org/wiki/Lokasenna",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Lokasenna",
+      "titre": "Wikipedia: Lokasenna",
       "url": "https://en.wikipedia.org/wiki/Lokasenna",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Ægir",
+      "titre": "Wikipedia: Ægir",
+      "url": "https://en.wikipedia.org/wiki/%C3%86gir",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Lokasenna (Bellows translation)",
+      "url": "https://sacred-texts.com/neu/poe/poe10.htm",
+      "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Lokasenna",
+      "url": "https://fr.wikipedia.org/wiki/Lokasenna",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Ægir",
       "url": "https://fr.wikipedia.org/wiki/%C3%86gir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Lokasenna, « Le Festin d’Æger » (trad. française, 1865)",
+      "titre": "The text: Lokasenna (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Festin_d%E2%80%99%C3%86ger",
-      "type": "texte"
-    },
-    {
-      "titre": "Le texte : Lokasenna (trad. anglaise Bellows)",
-      "url": "https://sacred-texts.com/neu/poe/poe10.htm",
       "type": "texte"
     }
   ],
   "histoire:hermod-chez-hel": [
     {
-      "titre": "Wikipédia : Hermód",
-      "url": "https://fr.wikipedia.org/wiki/Hermod",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hermóðr",
+      "titre": "Wikipedia: Hermóðr",
       "url": "https://en.wikipedia.org/wiki/Herm%C3%B3%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Þökk",
-      "url": "https://fr.wikipedia.org/wiki/%C3%9E%C3%B6kk",
+      "titre": "Wikipedia: Þökk",
+      "url": "https://en.wikipedia.org/wiki/%C3%9E%C3%B6kk",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Hermód",
+      "url": "https://fr.wikipedia.org/wiki/Hermod",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Þökk",
+      "url": "https://fr.wikipedia.org/wiki/%C3%9E%C3%B6kk",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "histoire:soleil-lune-loups": [
     {
-      "titre": "Wikipédia : Sól",
-      "url": "https://fr.wikipedia.org/wiki/S%C3%B3l_(mythologie)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Máni",
-      "url": "https://fr.wikipedia.org/wiki/M%C3%A1ni",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Sköll",
-      "url": "https://fr.wikipedia.org/wiki/Sk%C3%B6ll",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hati Hróðvitnisson",
+      "titre": "Wikipedia: Hati Hróðvitnisson",
       "url": "https://en.wikipedia.org/wiki/Hati_Hr%C3%B3%C3%B0vitnisson",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Sól",
+      "url": "https://en.wikipedia.org/wiki/S%C3%B3l_(Germanic_mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Máni",
+      "url": "https://en.wikipedia.org/wiki/M%C3%A1ni",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sköll",
+      "url": "https://en.wikipedia.org/wiki/Sk%C3%B6ll",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Sól",
+      "url": "https://fr.wikipedia.org/wiki/S%C3%B3l_(mythologie)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Máni",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%A1ni",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Sköll",
+      "url": "https://fr.wikipedia.org/wiki/Sk%C3%B6ll",
+      "type": "wiki"
     }
   ],
   "histoire:rig-trois-peuples": [
     {
-      "titre": "Wikipédia : Rígsþula",
-      "url": "https://fr.wikipedia.org/wiki/R%C3%ADgs%C3%BEula",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Rígsþula",
+      "titre": "Wikipedia: Rígsþula",
       "url": "https://en.wikipedia.org/wiki/R%C3%ADgs%C3%BEula",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Rígsþula, « Le Poème sur Rig » (trad. française, 1865)",
-      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Po%C3%A8me_sur_Rig",
+      "titre": "The text: Rigsthula (Bellows translation)",
+      "url": "https://sacred-texts.com/neu/poe/poe14.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Rígsþula (trad. anglaise Bellows)",
-      "url": "https://sacred-texts.com/neu/poe/poe14.htm",
+      "titre": "Wikipedia (French): Rígsþula",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%ADgs%C3%BEula",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Rigsthula (French translation, 1865)",
+      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Po%C3%A8me_sur_Rig",
       "type": "texte"
     }
   ],
   "histoire:rancon-otr": [
     {
-      "titre": "Wikipédia : Andvari",
-      "url": "https://fr.wikipedia.org/wiki/Andvari",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Andvaranaut",
-      "url": "https://fr.wikipedia.org/wiki/Andvaranaut",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ótr",
+      "titre": "Wikipedia: Otr",
       "url": "https://en.wikipedia.org/wiki/Otr_(mythological_character)",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Reginsmál (trad. anglaise Bellows)",
+      "titre": "Wikipedia: Andvari",
+      "url": "https://en.wikipedia.org/wiki/Andvari",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Andvaranaut",
+      "url": "https://en.wikipedia.org/wiki/Andvaranaut",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Reginsmal (Bellows translation)",
       "url": "https://sacred-texts.com/book/the-poetic-edda/reginsmol",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Andvari",
+      "url": "https://fr.wikipedia.org/wiki/Andvari",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Andvaranaut",
+      "url": "https://fr.wikipedia.org/wiki/Andvaranaut",
+      "type": "wiki"
     }
   ],
   "histoire:ask-embla": [
     {
-      "titre": "Wikipédia : Ask et Embla",
-      "url": "https://fr.wikipedia.org/wiki/Ask_et_Embla",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ask and Embla",
+      "titre": "Wikipedia: Ask and Embla",
       "url": "https://en.wikipedia.org/wiki/Ask_and_Embla",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
-      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
+      "titre": "The text: Voluspa (Bellows translation)",
+      "url": "https://sacred-texts.com/neu/poe/poe03.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Völuspá (trad. anglaise Bellows)",
-      "url": "https://sacred-texts.com/neu/poe/poe03.htm",
+      "titre": "Wikipedia (French): Ask and Embla",
+      "url": "https://fr.wikipedia.org/wiki/Ask_et_Embla",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
+      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "histoire:corbeaux-odin": [
     {
-      "titre": "Wikipédia : Hugin et Munin",
-      "url": "https://fr.wikipedia.org/wiki/Hugin_et_Munin",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Huginn and Muninn",
+      "titre": "Wikipedia: Huginn and Muninn",
       "url": "https://en.wikipedia.org/wiki/Huginn_and_Muninn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hugin and Munin",
+      "url": "https://fr.wikipedia.org/wiki/Hugin_et_Munin",
+      "type": "wiki"
     }
   ],
   "histoire:ratatosk": [
     {
-      "titre": "Wikipédia : Ratatosk",
-      "url": "https://fr.wikipedia.org/wiki/Ratatosk",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ratatoskr",
+      "titre": "Wikipedia: Ratatoskr",
       "url": "https://en.wikipedia.org/wiki/Ratatoskr",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Nídhögg",
-      "url": "https://fr.wikipedia.org/wiki/N%C3%ADdh%C3%B6gg",
+      "titre": "Wikipedia: Nidhogg",
+      "url": "https://en.wikipedia.org/wiki/Nidhogg",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Ratatosk",
+      "url": "https://fr.wikipedia.org/wiki/Ratatosk",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Nídhögg",
+      "url": "https://fr.wikipedia.org/wiki/N%C3%ADdh%C3%B6gg",
+      "type": "wiki"
     }
   ],
   "histoire:geirrod-thor": [
     {
-      "titre": "Wikipédia : Geirröd",
-      "url": "https://fr.wikipedia.org/wiki/Geirr%C3%B6d",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Gríd",
+      "titre": "Wikipedia: Gríðr",
       "url": "https://en.wikipedia.org/wiki/Gr%C3%AD%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Gjálp et Greip",
+      "titre": "Wikipedia: Geirröðr",
+      "url": "https://en.wikipedia.org/wiki/Geirr%C3%B6%C3%B0r",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Gjálp and Greip",
+      "url": "https://en.wikipedia.org/wiki/Gj%C3%A1lp_and_Greip",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Þórsdrápa",
+      "url": "https://en.wikipedia.org/wiki/%C3%9E%C3%B3rsdr%C3%A1pa",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
+      "url": "https://sacred-texts.com/neu/pre/pre05.htm",
+      "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Geirröd",
+      "url": "https://fr.wikipedia.org/wiki/Geirr%C3%B6d",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Gjálp and Greip",
       "url": "https://fr.wikipedia.org/wiki/Gj%C3%A1lp_et_Greip",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Þórsdrápa",
+      "titre": "Wikipedia (French): Þórsdrápa",
       "url": "https://fr.wikipedia.org/wiki/%C3%9E%C3%B3rsdr%C3%A1pa",
       "type": "wiki"
-    },
-    {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
-      "url": "https://sacred-texts.com/neu/pre/pre05.htm",
-      "type": "texte"
     }
   ],
   "monde:asgard": [
     {
-      "titre": "Wikipédia : Ásgard",
-      "url": "https://fr.wikipedia.org/wiki/Asgard_(mythologie)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Asgard",
+      "titre": "Wikipedia: Asgard",
       "url": "https://en.wikipedia.org/wiki/Asgard",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Valhalla",
-      "url": "https://fr.wikipedia.org/wiki/Valhalla",
+      "titre": "Wikipedia: Valhalla",
+      "url": "https://en.wikipedia.org/wiki/Valhalla",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
     },
     {
-      "titre": "Musée d'histoire de Suède : le monde mythologique des Vikings (anglais)",
+      "titre": "Swedish History Museum: The mythological world of the Vikings",
       "url": "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/",
       "type": "musee"
+    },
+    {
+      "titre": "Wikipedia (French): Ásgard",
+      "url": "https://fr.wikipedia.org/wiki/Asgard_(mythologie)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Valhalla",
+      "url": "https://fr.wikipedia.org/wiki/Valhalla",
+      "type": "wiki"
     }
   ],
   "monde:vanaheim": [
     {
-      "titre": "Wikipédia : Vanaheim",
-      "url": "https://fr.wikipedia.org/wiki/Vanaheim",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Vanaheimr",
+      "titre": "Wikipedia: Vanaheimr",
       "url": "https://en.wikipedia.org/wiki/Vanaheimr",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Vanes",
-      "url": "https://fr.wikipedia.org/wiki/Vanes",
+      "titre": "Wikipedia: Vanir",
+      "url": "https://en.wikipedia.org/wiki/Vanir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Vafþrúðnismál (trad. anglaise Bellows)",
+      "titre": "The text: Vafthrudnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Vanaheim",
+      "url": "https://fr.wikipedia.org/wiki/Vanaheim",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Vanir",
+      "url": "https://fr.wikipedia.org/wiki/Vanes",
+      "type": "wiki"
     }
   ],
   "monde:alfheim": [
     {
-      "titre": "Wikipédia : Álfheim",
-      "url": "https://fr.wikipedia.org/wiki/%C3%81lfheim",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Álfheimr",
+      "titre": "Wikipedia: Álfheimr",
       "url": "https://en.wikipedia.org/wiki/%C3%81lfheimr",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Elfe",
-      "url": "https://fr.wikipedia.org/wiki/Elfe",
+      "titre": "Wikipedia: Elf",
+      "url": "https://en.wikipedia.org/wiki/Elf",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Álfheim",
+      "url": "https://fr.wikipedia.org/wiki/%C3%81lfheim",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Elves",
+      "url": "https://fr.wikipedia.org/wiki/Elfe",
+      "type": "wiki"
     }
   ],
   "monde:midgard": [
     {
-      "titre": "Wikipédia : Midgard",
-      "url": "https://fr.wikipedia.org/wiki/Midgard",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Midgard",
+      "titre": "Wikipedia: Midgard",
       "url": "https://en.wikipedia.org/wiki/Midgard",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Cosmogonie nordique",
-      "url": "https://fr.wikipedia.org/wiki/Cosmogonie_nordique",
+      "titre": "Wikipedia: Norse cosmology",
+      "url": "https://en.wikipedia.org/wiki/Norse_cosmology",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
     },
     {
-      "titre": "Musée d'histoire de Suède : le monde mythologique des Vikings (anglais)",
+      "titre": "Swedish History Museum: The mythological world of the Vikings",
       "url": "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/",
       "type": "musee"
+    },
+    {
+      "titre": "Wikipedia (French): Midgard",
+      "url": "https://fr.wikipedia.org/wiki/Midgard",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Norse cosmogony",
+      "url": "https://fr.wikipedia.org/wiki/Cosmogonie_nordique",
+      "type": "wiki"
     }
   ],
   "monde:jotunheim": [
     {
-      "titre": "Wikipédia : Jötunheim",
-      "url": "https://fr.wikipedia.org/wiki/J%C3%B6tunheim",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Jötunheimr",
+      "titre": "Wikipedia: Jötunheimr",
       "url": "https://en.wikipedia.org/wiki/J%C3%B6tunheimr",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : jötunn, les géants",
-      "url": "https://fr.wikipedia.org/wiki/J%C3%B6tunn",
+      "titre": "Wikipedia: Jötunn",
+      "url": "https://en.wikipedia.org/wiki/J%C3%B6tunn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Jötunheim",
+      "url": "https://fr.wikipedia.org/wiki/J%C3%B6tunheim",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Jötunn (giants)",
+      "url": "https://fr.wikipedia.org/wiki/J%C3%B6tunn",
+      "type": "wiki"
     }
   ],
   "monde:svartalfheim": [
     {
-      "titre": "Wikipédia : Svartálfheim",
-      "url": "https://fr.wikipedia.org/wiki/Svartalfheim",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : les elfes noirs",
+      "titre": "Wikipedia: Svartálfar",
       "url": "https://en.wikipedia.org/wiki/Svart%C3%A1lfar",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : les nains",
-      "url": "https://fr.wikipedia.org/wiki/Nain_(mythologie_nordique)",
+      "titre": "Wikipedia: Dwarves (folklore)",
+      "url": "https://en.wikipedia.org/wiki/Dwarf_(folklore)",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Svartálfheim",
+      "url": "https://fr.wikipedia.org/wiki/Svartalfheim",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Dwarves",
+      "url": "https://fr.wikipedia.org/wiki/Nain_(mythologie_nordique)",
+      "type": "wiki"
     }
   ],
   "monde:niflheim": [
     {
-      "titre": "Wikipédia : Niflheim",
-      "url": "https://fr.wikipedia.org/wiki/Niflheim",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Niflheim",
+      "titre": "Wikipedia: Niflheim",
       "url": "https://en.wikipedia.org/wiki/Niflheim",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Ginnungagap",
-      "url": "https://fr.wikipedia.org/wiki/Ginnungagap",
+      "titre": "Wikipedia: Ginnungagap",
+      "url": "https://en.wikipedia.org/wiki/Ginnungagap",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Niflheim",
+      "url": "https://fr.wikipedia.org/wiki/Niflheim",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Ginnungagap",
+      "url": "https://fr.wikipedia.org/wiki/Ginnungagap",
+      "type": "wiki"
     }
   ],
   "monde:muspellheim": [
     {
-      "titre": "Wikipédia : Muspellheim",
-      "url": "https://fr.wikipedia.org/wiki/Muspellheim",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Muspelheim",
+      "titre": "Wikipedia: Muspelheim",
       "url": "https://en.wikipedia.org/wiki/Muspelheim",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Surt",
-      "url": "https://fr.wikipedia.org/wiki/Surt",
+      "titre": "Wikipedia: Surtr",
+      "url": "https://en.wikipedia.org/wiki/Surtr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Muspellheim",
+      "url": "https://fr.wikipedia.org/wiki/Muspellheim",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Surt",
+      "url": "https://fr.wikipedia.org/wiki/Surt",
+      "type": "wiki"
     }
   ],
   "monde:hel": [
     {
-      "titre": "Wikipédia : Hel, le royaume des morts",
-      "url": "https://fr.wikipedia.org/wiki/Hel_(lieu_mythologique)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hel, le royaume",
+      "titre": "Wikipedia: Hel (the realm)",
       "url": "https://en.wikipedia.org/wiki/Hel_(location)",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Hel",
-      "url": "https://fr.wikipedia.org/wiki/Hel_(d%C3%A9esse)",
+      "titre": "Wikipedia: Hel (the goddess)",
+      "url": "https://en.wikipedia.org/wiki/Hel_(mythological_being)",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hel (realm of the dead)",
+      "url": "https://fr.wikipedia.org/wiki/Hel_(lieu_mythologique)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Hel (the goddess)",
+      "url": "https://fr.wikipedia.org/wiki/Hel_(d%C3%A9esse)",
+      "type": "wiki"
     }
   ],
   "perso:odin": [
     {
-      "titre": "Wikipédia : Odin",
-      "url": "https://fr.wikipedia.org/wiki/Odin",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Odin",
+      "titre": "Wikipedia: Odin",
       "url": "https://en.wikipedia.org/wiki/Odin",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Hávamál (trad. anglaise Bellows)",
+      "titre": "The text: Havamal (Bellows translation)",
       "url": "https://sacred-texts.com/book/the-poetic-edda/hovamol",
       "type": "texte"
     },
     {
-      "titre": "Musée national du Danemark : Odin, Thor et les autres dieux (anglais)",
+      "titre": "National Museum of Denmark: Odin, Thor and the other gods",
       "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-late-iron-age/iron-age-gods/odin-tor-and-the-other-norse-gods/",
       "type": "musee"
+    },
+    {
+      "titre": "Wikipedia (French): Odin",
+      "url": "https://fr.wikipedia.org/wiki/Odin",
+      "type": "wiki"
     }
   ],
   "perso:frigg": [
     {
-      "titre": "Wikipédia : Frigg",
-      "url": "https://fr.wikipedia.org/wiki/Frigg",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Frigg",
+      "titre": "Wikipedia: Frigg",
       "url": "https://en.wikipedia.org/wiki/Frigg",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Fensalir",
-      "url": "https://fr.wikipedia.org/wiki/Fensalir",
+      "titre": "Wikipedia: Fensalir",
+      "url": "https://en.wikipedia.org/wiki/Fensalir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Frigg",
+      "url": "https://fr.wikipedia.org/wiki/Frigg",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Fensalir",
+      "url": "https://fr.wikipedia.org/wiki/Fensalir",
+      "type": "wiki"
     }
   ],
   "perso:thor": [
     {
-      "titre": "Wikipédia : Thor",
-      "url": "https://fr.wikipedia.org/wiki/Thor",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Thor",
+      "titre": "Wikipedia: Thor",
       "url": "https://en.wikipedia.org/wiki/Thor",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Thor (anglais)",
+      "titre": "World History Encyclopedia: Thor",
       "url": "https://www.worldhistory.org/Thor/",
       "type": "article"
     },
     {
-      "titre": "Musée national du Danemark : Odin, Thor et les autres dieux (anglais)",
+      "titre": "National Museum of Denmark: Odin, Thor and the other gods",
       "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-late-iron-age/iron-age-gods/odin-tor-and-the-other-norse-gods/",
       "type": "musee"
+    },
+    {
+      "titre": "Wikipedia (French): Thor",
+      "url": "https://fr.wikipedia.org/wiki/Thor",
+      "type": "wiki"
     }
   ],
   "perso:sif": [
     {
-      "titre": "Wikipédia : Sif",
-      "url": "https://fr.wikipedia.org/wiki/Sif_(d%C3%A9esse)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Sif",
+      "titre": "Wikipedia: Sif",
       "url": "https://en.wikipedia.org/wiki/Sif",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Sif",
+      "url": "https://fr.wikipedia.org/wiki/Sif_(d%C3%A9esse)",
+      "type": "wiki"
     }
   ],
   "perso:loki": [
     {
-      "titre": "Wikipédia : Loki",
-      "url": "https://fr.wikipedia.org/wiki/Loki",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Loki",
+      "titre": "Wikipedia: Loki",
       "url": "https://en.wikipedia.org/wiki/Loki",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Loki (en français)",
-      "url": "https://www.worldhistory.org/trans/fr/1-16424/loki/",
-      "type": "article"
-    },
-    {
-      "titre": "Le texte : Lokasenna (trad. anglaise Bellows)",
+      "titre": "The text: Lokasenna (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe10.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Loki",
+      "url": "https://fr.wikipedia.org/wiki/Loki",
+      "type": "wiki"
+    },
+    {
+      "titre": "World History Encyclopedia: Loki (French)",
+      "url": "https://www.worldhistory.org/trans/fr/1-16424/loki/",
+      "type": "article"
     }
   ],
   "perso:sigyn": [
     {
-      "titre": "Wikipédia : Sigyn",
-      "url": "https://fr.wikipedia.org/wiki/Sigyn",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Sigyn",
+      "titre": "Wikipedia: Sigyn",
       "url": "https://en.wikipedia.org/wiki/Sigyn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Sigyn",
+      "url": "https://fr.wikipedia.org/wiki/Sigyn",
+      "type": "wiki"
     }
   ],
   "perso:baldr": [
     {
-      "titre": "Wikipédia : Baldr",
-      "url": "https://fr.wikipedia.org/wiki/Baldr",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Baldr",
+      "titre": "Wikipedia: Baldr",
       "url": "https://en.wikipedia.org/wiki/Baldr",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Breidablik",
-      "url": "https://fr.wikipedia.org/wiki/Breidablik",
+      "titre": "Wikipedia: Breidablik",
+      "url": "https://en.wikipedia.org/wiki/Breidablik",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Baldr (anglais)",
+      "titre": "World History Encyclopedia: Baldr",
       "url": "https://www.worldhistory.org/Baldr/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Baldrs draumar (trad. anglaise Bellows)",
+      "titre": "The text: Baldrs draumar (Bellows translation)",
       "url": "https://sacred-texts.com/book/the-poetic-edda/baldrs-draumar",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Baldr",
+      "url": "https://fr.wikipedia.org/wiki/Baldr",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Breidablik",
+      "url": "https://fr.wikipedia.org/wiki/Breidablik",
+      "type": "wiki"
     }
   ],
   "perso:nanna": [
     {
-      "titre": "Wikipédia : Nanna",
-      "url": "https://fr.wikipedia.org/wiki/Nanna_(d%C3%A9esse)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Nanna",
+      "titre": "Wikipedia: Nanna",
       "url": "https://en.wikipedia.org/wiki/Nanna_(Norse_deity)",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Nanna",
+      "url": "https://fr.wikipedia.org/wiki/Nanna_(d%C3%A9esse)",
+      "type": "wiki"
     }
   ],
   "perso:hod": [
     {
-      "titre": "Wikipédia : Höd",
-      "url": "https://fr.wikipedia.org/wiki/H%C3%B6d",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Höðr",
+      "titre": "Wikipedia: Höðr",
       "url": "https://en.wikipedia.org/wiki/H%C3%B6%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Höd",
+      "url": "https://fr.wikipedia.org/wiki/H%C3%B6d",
+      "type": "wiki"
     }
   ],
   "perso:tyr": [
     {
-      "titre": "Wikipédia : Týr",
-      "url": "https://fr.wikipedia.org/wiki/T%C3%BDr",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Týr",
+      "titre": "Wikipedia: Týr",
       "url": "https://en.wikipedia.org/wiki/T%C3%BDr",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Tyr (en français)",
-      "url": "https://www.worldhistory.org/trans/fr/1-19670/tyr/",
-      "type": "article"
-    },
-    {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Týr",
+      "url": "https://fr.wikipedia.org/wiki/T%C3%BDr",
+      "type": "wiki"
+    },
+    {
+      "titre": "World History Encyclopedia: Tyr (French)",
+      "url": "https://www.worldhistory.org/trans/fr/1-19670/tyr/",
+      "type": "article"
     }
   ],
   "perso:heimdall": [
     {
-      "titre": "Wikipédia : Heimdall",
-      "url": "https://fr.wikipedia.org/wiki/Heimdall",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Heimdall",
+      "titre": "Wikipedia: Heimdall",
       "url": "https://en.wikipedia.org/wiki/Heimdall",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Gjallarhorn",
-      "url": "https://fr.wikipedia.org/wiki/Gjallarhorn",
+      "titre": "Wikipedia: Gjallarhorn",
+      "url": "https://en.wikipedia.org/wiki/Gjallarhorn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Rígsþula (trad. anglaise Bellows)",
+      "titre": "The text: Rigsthula (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe14.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Heimdall",
+      "url": "https://fr.wikipedia.org/wiki/Heimdall",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Gjallarhorn",
+      "url": "https://fr.wikipedia.org/wiki/Gjallarhorn",
+      "type": "wiki"
     }
   ],
   "perso:bragi": [
     {
-      "titre": "Wikipédia : Bragi",
-      "url": "https://fr.wikipedia.org/wiki/Bragi",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Bragi",
+      "titre": "Wikipedia: Bragi",
       "url": "https://en.wikipedia.org/wiki/Bragi",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Bragi",
+      "url": "https://fr.wikipedia.org/wiki/Bragi",
+      "type": "wiki"
     }
   ],
   "perso:idunn": [
     {
-      "titre": "Wikipédia : Idunn",
-      "url": "https://fr.wikipedia.org/wiki/Idunn",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Iðunn",
+      "titre": "Wikipedia: Iðunn",
       "url": "https://en.wikipedia.org/wiki/I%C3%B0unn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Idunn",
+      "url": "https://fr.wikipedia.org/wiki/Idunn",
+      "type": "wiki"
     }
   ],
   "perso:vidar": [
     {
-      "titre": "Wikipédia : Vídar",
-      "url": "https://fr.wikipedia.org/wiki/Vidar",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Víðarr",
+      "titre": "Wikipedia: Víðarr",
       "url": "https://en.wikipedia.org/wiki/V%C3%AD%C3%B0arr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Vídar",
+      "url": "https://fr.wikipedia.org/wiki/Vidar",
+      "type": "wiki"
     }
   ],
   "perso:vali": [
     {
-      "titre": "Wikipédia : Váli",
-      "url": "https://fr.wikipedia.org/wiki/Vali_(fils_d'Odin)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Váli",
+      "titre": "Wikipedia: Váli",
       "url": "https://en.wikipedia.org/wiki/V%C3%A1li",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Baldrs draumar (trad. anglaise Bellows)",
+      "titre": "The text: Baldrs draumar (Bellows translation)",
       "url": "https://sacred-texts.com/book/the-poetic-edda/baldrs-draumar",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Váli",
+      "url": "https://fr.wikipedia.org/wiki/Vali_(fils_d'Odin)",
+      "type": "wiki"
     }
   ],
   "perso:forseti": [
     {
-      "titre": "Wikipédia : Forseti",
-      "url": "https://fr.wikipedia.org/wiki/Forseti_(dieu)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Forseti",
+      "titre": "Wikipedia: Forseti",
       "url": "https://en.wikipedia.org/wiki/Forseti",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Forseti",
+      "url": "https://fr.wikipedia.org/wiki/Forseti_(dieu)",
+      "type": "wiki"
     }
   ],
   "perso:ull": [
     {
-      "titre": "Wikipédia : Ull",
-      "url": "https://fr.wikipedia.org/wiki/Ull",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ullr",
+      "titre": "Wikipedia: Ullr",
       "url": "https://en.wikipedia.org/wiki/Ullr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Ull",
+      "url": "https://fr.wikipedia.org/wiki/Ull",
+      "type": "wiki"
     }
   ],
   "perso:hermod": [
     {
-      "titre": "Wikipédia : Hermód",
-      "url": "https://fr.wikipedia.org/wiki/Hermod",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hermóðr",
+      "titre": "Wikipedia: Hermóðr",
       "url": "https://en.wikipedia.org/wiki/Herm%C3%B3%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hermód",
+      "url": "https://fr.wikipedia.org/wiki/Hermod",
+      "type": "wiki"
     }
   ],
   "perso:njord": [
     {
-      "titre": "Wikipédia : Njörd",
-      "url": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Njörðr",
+      "titre": "Wikipedia: Njörðr",
       "url": "https://en.wikipedia.org/wiki/Nj%C3%B6r%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Nóatún",
-      "url": "https://fr.wikipedia.org/wiki/N%C3%B3at%C3%BAn",
+      "titre": "Wikipedia: Nóatún",
+      "url": "https://en.wikipedia.org/wiki/N%C3%B3at%C3%BAn_(mythology)",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Njörd",
+      "url": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Nóatún",
+      "url": "https://fr.wikipedia.org/wiki/N%C3%B3at%C3%BAn",
+      "type": "wiki"
     }
   ],
   "perso:freyr": [
     {
-      "titre": "Wikipédia : Freyr",
-      "url": "https://fr.wikipedia.org/wiki/Freyr",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Freyr",
+      "titre": "Wikipedia: Freyr",
       "url": "https://en.wikipedia.org/wiki/Freyr",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Freyr (anglais)",
+      "titre": "World History Encyclopedia: Freyr",
       "url": "https://www.worldhistory.org/Freyr/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Skírnismál (trad. anglaise Bellows)",
+      "titre": "The text: Skirnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe07.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Freyr",
+      "url": "https://fr.wikipedia.org/wiki/Freyr",
+      "type": "wiki"
     }
   ],
   "perso:freyja": [
     {
-      "titre": "Wikipédia : Freyja",
-      "url": "https://fr.wikipedia.org/wiki/Freyja",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Freyja",
+      "titre": "Wikipedia: Freyja",
       "url": "https://en.wikipedia.org/wiki/Freyja",
       "type": "wiki"
     },
     {
-      "titre": "Wikipédia : Fólkvangr",
-      "url": "https://fr.wikipedia.org/wiki/F%C3%B3lkvangr",
+      "titre": "Wikipedia: Fólkvangr",
+      "url": "https://en.wikipedia.org/wiki/F%C3%B3lkvangr",
       "type": "wiki"
     },
     {
-      "titre": "Musée national du Danemark : les dieux vikings (anglais)",
+      "titre": "National Museum of Denmark: The Viking gods",
       "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-viking-gods/",
       "type": "musee"
+    },
+    {
+      "titre": "Wikipedia (French): Freyja",
+      "url": "https://fr.wikipedia.org/wiki/Freyja",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Fólkvangr",
+      "url": "https://fr.wikipedia.org/wiki/F%C3%B3lkvangr",
+      "type": "wiki"
     }
   ],
   "perso:skadi": [
     {
-      "titre": "Wikipédia : Skadi",
-      "url": "https://fr.wikipedia.org/wiki/Skadi",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Skaði",
+      "titre": "Wikipedia: Skaði",
       "url": "https://en.wikipedia.org/wiki/Ska%C3%B0i",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Skadi",
+      "url": "https://fr.wikipedia.org/wiki/Skadi",
+      "type": "wiki"
     }
   ],
   "perso:gerd": [
     {
-      "titre": "Wikipédia : Gerd",
-      "url": "https://fr.wikipedia.org/wiki/Gerd",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Gerðr",
+      "titre": "Wikipedia: Gerðr",
       "url": "https://en.wikipedia.org/wiki/Ger%C3%B0r",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skírnismál, « Le Voyage de Skirner » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Gerd",
+      "url": "https://fr.wikipedia.org/wiki/Gerd",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Skirnismal (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_S%C3%A6mund-le-Sage/Le_Voyage_de_Skirner",
       "type": "texte"
     }
   ],
   "perso:hel": [
     {
-      "titre": "Wikipédia : Hel",
-      "url": "https://fr.wikipedia.org/wiki/Hel_(d%C3%A9esse)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Hel, la déesse",
+      "titre": "Wikipedia: Hel (the goddess)",
       "url": "https://en.wikipedia.org/wiki/Hel_(mythological_being)",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hel (the goddess)",
+      "url": "https://fr.wikipedia.org/wiki/Hel_(d%C3%A9esse)",
+      "type": "wiki"
     }
   ],
   "perso:fenrir": [
     {
-      "titre": "Wikipédia : Fenrir",
-      "url": "https://fr.wikipedia.org/wiki/Fenrir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Fenrir",
+      "titre": "Wikipedia: Fenrir",
       "url": "https://en.wikipedia.org/wiki/Fenrir",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : Fenrir (en français)",
-      "url": "https://www.worldhistory.org/trans/fr/1-19171/fenrir/",
-      "type": "article"
-    },
-    {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Fenrir",
+      "url": "https://fr.wikipedia.org/wiki/Fenrir",
+      "type": "wiki"
+    },
+    {
+      "titre": "World History Encyclopedia: Fenrir (French)",
+      "url": "https://www.worldhistory.org/trans/fr/1-19171/fenrir/",
+      "type": "article"
     }
   ],
   "perso:jormungand": [
     {
-      "titre": "Wikipédia : Jörmungand",
-      "url": "https://fr.wikipedia.org/wiki/J%C3%B6rmungand",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Jörmungandr",
+      "titre": "Wikipedia: Jörmungandr",
       "url": "https://en.wikipedia.org/wiki/J%C3%B6rmungandr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Hymiskviða (trad. anglaise Bellows)",
+      "titre": "The text: Hymiskvida (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe09.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Jörmungand",
+      "url": "https://fr.wikipedia.org/wiki/J%C3%B6rmungand",
+      "type": "wiki"
     }
   ],
   "perso:sleipnir": [
     {
-      "titre": "Wikipédia : Sleipnir",
-      "url": "https://fr.wikipedia.org/wiki/Sleipnir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Sleipnir",
+      "titre": "Wikipedia: Sleipnir",
       "url": "https://en.wikipedia.org/wiki/Sleipnir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Sleipnir",
+      "url": "https://fr.wikipedia.org/wiki/Sleipnir",
+      "type": "wiki"
     }
   ],
   "perso:huginn-muninn": [
     {
-      "titre": "Wikipédia : Hugin et Munin",
-      "url": "https://fr.wikipedia.org/wiki/Hugin_et_Munin",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Huginn and Muninn",
+      "titre": "Wikipedia: Huginn and Muninn",
       "url": "https://en.wikipedia.org/wiki/Huginn_and_Muninn",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Hugin and Munin",
+      "url": "https://fr.wikipedia.org/wiki/Hugin_et_Munin",
+      "type": "wiki"
     }
   ],
   "perso:ymir": [
     {
-      "titre": "Wikipédia : Ymir",
-      "url": "https://fr.wikipedia.org/wiki/Ymir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ymir",
+      "titre": "Wikipedia: Ymir",
       "url": "https://en.wikipedia.org/wiki/Ymir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Ymir",
+      "url": "https://fr.wikipedia.org/wiki/Ymir",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "perso:audhumla": [
     {
-      "titre": "Wikipédia : Audhumla",
-      "url": "https://fr.wikipedia.org/wiki/Audhumla",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Auðumbla",
+      "titre": "Wikipedia: Auðumbla",
       "url": "https://en.wikipedia.org/wiki/Au%C3%B0umbla",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Audhumla",
+      "url": "https://fr.wikipedia.org/wiki/Audhumla",
+      "type": "wiki"
     }
   ],
   "perso:buri": [
     {
-      "titre": "Wikipédia : Búri",
-      "url": "https://fr.wikipedia.org/wiki/B%C3%BAri",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Búri",
+      "titre": "Wikipedia: Búri",
       "url": "https://en.wikipedia.org/wiki/B%C3%BAri",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Búri",
+      "url": "https://fr.wikipedia.org/wiki/B%C3%BAri",
+      "type": "wiki"
     }
   ],
   "perso:borr": [
     {
-      "titre": "Wikipédia : Borr (Bur)",
-      "url": "https://fr.wikipedia.org/wiki/Bur_(mythologie_nordique)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Borr",
+      "titre": "Wikipedia: Borr",
       "url": "https://en.wikipedia.org/wiki/Borr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Borr (Bur)",
+      "url": "https://fr.wikipedia.org/wiki/Bur_(mythologie_nordique)",
+      "type": "wiki"
     }
   ],
   "perso:bestla": [
     {
-      "titre": "Wikipédia : liste des géants (Bestla)",
-      "url": "https://fr.wikipedia.org/wiki/Liste_des_j%C3%B6tnar",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Bestla",
+      "titre": "Wikipedia: Bestla",
       "url": "https://en.wikipedia.org/wiki/Bestla",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): List of giants (Bestla)",
+      "url": "https://fr.wikipedia.org/wiki/Liste_des_j%C3%B6tnar",
+      "type": "wiki"
     }
   ],
   "perso:surt": [
     {
-      "titre": "Wikipédia : Surt",
-      "url": "https://fr.wikipedia.org/wiki/Surt",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Surtr",
+      "titre": "Wikipedia: Surtr",
       "url": "https://en.wikipedia.org/wiki/Surtr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Völuspá (trad. anglaise Bellows)",
+      "titre": "The text: Voluspa (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe03.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Surt",
+      "url": "https://fr.wikipedia.org/wiki/Surt",
+      "type": "wiki"
     }
   ],
   "perso:mimir": [
     {
-      "titre": "Wikipédia : Mímir",
-      "url": "https://fr.wikipedia.org/wiki/M%C3%ADmir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Mímir",
+      "titre": "Wikipedia: Mímir",
       "url": "https://en.wikipedia.org/wiki/M%C3%ADmir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Saga des Ynglingar (trad. anglaise Laing)",
+      "titre": "The text: Ynglinga saga (Laing translation)",
       "url": "https://sacred-texts.com/neu/heim/02ynglga.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Mímir",
+      "url": "https://fr.wikipedia.org/wiki/M%C3%ADmir",
+      "type": "wiki"
     }
   ],
   "perso:thjazi": [
     {
-      "titre": "Wikipédia : Thjazi",
-      "url": "https://fr.wikipedia.org/wiki/Thjazi",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Thjazi",
+      "titre": "Wikipedia: Þjazi",
       "url": "https://en.wikipedia.org/wiki/%C3%9Ejazi",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Thjazi",
+      "url": "https://fr.wikipedia.org/wiki/Thjazi",
+      "type": "wiki"
     }
   ],
   "perso:thrym": [
     {
-      "titre": "Wikipédia : Thrym",
-      "url": "https://fr.wikipedia.org/wiki/%C3%9Erymr",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Thrym",
+      "titre": "Wikipedia: Þrymr",
       "url": "https://en.wikipedia.org/wiki/%C3%9Erymr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Þrymskviða (trad. anglaise Bellows)",
+      "titre": "The text: Thrymskvida (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe11.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Thrym",
+      "url": "https://fr.wikipedia.org/wiki/%C3%9Erymr",
+      "type": "wiki"
     }
   ],
   "perso:utgarda-loki": [
     {
-      "titre": "Wikipédia : Útgarða-Loki",
-      "url": "https://fr.wikipedia.org/wiki/%C3%9Atgar%C3%B0a-Loki",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Útgarða-Loki",
+      "titre": "Wikipedia: Útgarða-Loki",
       "url": "https://en.wikipedia.org/wiki/%C3%9Atgar%C3%B0a-Loki",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Útgarða-Loki",
+      "url": "https://fr.wikipedia.org/wiki/%C3%9Atgar%C3%B0a-Loki",
+      "type": "wiki"
     }
   ],
   "perso:aegir": [
     {
-      "titre": "Wikipédia : Ægir",
-      "url": "https://fr.wikipedia.org/wiki/%C3%86gir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ægir",
+      "titre": "Wikipedia: Ægir",
       "url": "https://en.wikipedia.org/wiki/%C3%86gir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Lokasenna (trad. anglaise Bellows)",
+      "titre": "The text: Lokasenna (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe10.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Ægir",
+      "url": "https://fr.wikipedia.org/wiki/%C3%86gir",
+      "type": "wiki"
     }
   ],
   "perso:ran": [
     {
-      "titre": "Wikipédia : Rán",
-      "url": "https://fr.wikipedia.org/wiki/R%C3%A1n",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Rán",
+      "titre": "Wikipedia: Rán",
       "url": "https://en.wikipedia.org/wiki/R%C3%A1n",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Rán",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A1n",
+      "type": "wiki"
     }
   ],
   "perso:nornes": [
     {
-      "titre": "Wikipédia : Nornes",
-      "url": "https://fr.wikipedia.org/wiki/Nornes",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Norns",
+      "titre": "Wikipedia: Norns",
       "url": "https://en.wikipedia.org/wiki/Norns",
       "type": "wiki"
     },
     {
-      "titre": "World History Encyclopedia : les Nornes (anglais)",
+      "titre": "World History Encyclopedia: The Norns",
       "url": "https://www.worldhistory.org/Norns/",
       "type": "article"
     },
     {
-      "titre": "Le texte : Völuspá (trad. anglaise Bellows)",
+      "titre": "The text: Voluspa (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe03.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Norns",
+      "url": "https://fr.wikipedia.org/wiki/Nornes",
+      "type": "wiki"
     }
   ],
   "perso:valkyries": [
     {
-      "titre": "Wikipédia : Valkyrie",
-      "url": "https://fr.wikipedia.org/wiki/Valkyrie",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Valkyrie",
+      "titre": "Wikipedia: Valkyrie",
       "url": "https://en.wikipedia.org/wiki/Valkyrie",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Valkyrie",
+      "url": "https://fr.wikipedia.org/wiki/Valkyrie",
+      "type": "wiki"
     }
   ],
   "perso:nidhogg": [
     {
-      "titre": "Wikipédia : Nídhögg",
-      "url": "https://fr.wikipedia.org/wiki/N%C3%ADdh%C3%B6gg",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Nídhögg",
+      "titre": "Wikipedia: Nidhogg",
       "url": "https://en.wikipedia.org/wiki/Nidhogg",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Nídhögg",
+      "url": "https://fr.wikipedia.org/wiki/N%C3%ADdh%C3%B6gg",
+      "type": "wiki"
     }
   ],
   "perso:ratatosk": [
     {
-      "titre": "Wikipédia : Ratatosk",
-      "url": "https://fr.wikipedia.org/wiki/Ratatosk",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ratatoskr",
+      "titre": "Wikipedia: Ratatoskr",
       "url": "https://en.wikipedia.org/wiki/Ratatoskr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Grímnismál (trad. anglaise Bellows)",
+      "titre": "The text: Grimnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe06.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Ratatosk",
+      "url": "https://fr.wikipedia.org/wiki/Ratatosk",
+      "type": "wiki"
     }
   ],
   "perso:kvasir": [
     {
-      "titre": "Wikipédia : Kvasir",
-      "url": "https://fr.wikipedia.org/wiki/Kvasir",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Kvasir",
+      "titre": "Wikipedia: Kvasir",
       "url": "https://en.wikipedia.org/wiki/Kvasir",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Kvasir",
+      "url": "https://fr.wikipedia.org/wiki/Kvasir",
+      "type": "wiki"
     }
   ],
   "perso:brokk-eitri": [
     {
-      "titre": "Wikipédia : Brokk",
-      "url": "https://fr.wikipedia.org/wiki/Brokk",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Sindri (Eitri)",
-      "url": "https://fr.wikipedia.org/wiki/Sindri",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Brokkr",
+      "titre": "Wikipedia: Brokkr",
       "url": "https://en.wikipedia.org/wiki/Brokkr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Sindri",
+      "url": "https://en.wikipedia.org/wiki/Sindri_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Brokk",
+      "url": "https://fr.wikipedia.org/wiki/Brokk",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Sindri (Eitri)",
+      "url": "https://fr.wikipedia.org/wiki/Sindri",
+      "type": "wiki"
     }
   ],
   "perso:angrboda": [
     {
-      "titre": "Wikipédia : Angrboda",
-      "url": "https://fr.wikipedia.org/wiki/Angrboda",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Angrboða",
+      "titre": "Wikipedia: Angrboða",
       "url": "https://en.wikipedia.org/wiki/Angrbo%C3%B0a",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Angrboda",
+      "url": "https://fr.wikipedia.org/wiki/Angrboda",
+      "type": "wiki"
     }
   ],
   "perso:farbauti": [
     {
-      "titre": "Wikipédia : liste des géants (Fárbauti)",
-      "url": "https://fr.wikipedia.org/wiki/Liste_des_j%C3%B6tnar",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Fárbauti",
+      "titre": "Wikipedia: Fárbauti",
       "url": "https://en.wikipedia.org/wiki/F%C3%A1rbauti",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): List of giants (Fárbauti)",
+      "url": "https://fr.wikipedia.org/wiki/Liste_des_j%C3%B6tnar",
+      "type": "wiki"
     }
   ],
   "perso:laufey": [
     {
-      "titre": "Wikipédia : Laufey",
-      "url": "https://fr.wikipedia.org/wiki/Laufey",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Laufey",
+      "titre": "Wikipedia: Laufey",
       "url": "https://en.wikipedia.org/wiki/Laufey_(mythology)",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Laufey",
+      "url": "https://fr.wikipedia.org/wiki/Laufey",
+      "type": "wiki"
     }
   ],
   "perso:magni": [
     {
-      "titre": "Wikipédia : Magni",
-      "url": "https://fr.wikipedia.org/wiki/Magni",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Módi et Magni",
+      "titre": "Wikipedia: Móði and Magni",
       "url": "https://en.wikipedia.org/wiki/M%C3%B3%C3%B0i_and_Magni",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Skáldskaparmál (trad. anglaise Brodeur)",
+      "titre": "The text: Skaldskaparmal (Brodeur translation)",
       "url": "https://sacred-texts.com/neu/pre/pre05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Magni",
+      "url": "https://fr.wikipedia.org/wiki/Magni",
+      "type": "wiki"
     }
   ],
   "perso:modi": [
     {
-      "titre": "Wikipédia : Módi",
-      "url": "https://fr.wikipedia.org/wiki/Modi_(dieu)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Módi et Magni",
+      "titre": "Wikipedia: Móði and Magni",
       "url": "https://en.wikipedia.org/wiki/M%C3%B3%C3%B0i_and_Magni",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Vafþrúðnismál (trad. anglaise Bellows)",
+      "titre": "The text: Vafthrudnismal (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe05.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Módi",
+      "url": "https://fr.wikipedia.org/wiki/Modi_(dieu)",
+      "type": "wiki"
     }
   ],
   "perso:garm": [
     {
-      "titre": "Wikipédia : Garm",
-      "url": "https://fr.wikipedia.org/wiki/Garm_(mythologie)",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Garmr",
+      "titre": "Wikipedia: Garmr",
       "url": "https://en.wikipedia.org/wiki/Garmr",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Völuspá (trad. anglaise Bellows)",
+      "titre": "The text: Voluspa (Bellows translation)",
       "url": "https://sacred-texts.com/neu/poe/poe03.htm",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Garm",
+      "url": "https://fr.wikipedia.org/wiki/Garm_(mythologie)",
+      "type": "wiki"
     }
   ],
   "perso:ask-embla": [
     {
-      "titre": "Wikipédia : Ask et Embla",
-      "url": "https://fr.wikipedia.org/wiki/Ask_et_Embla",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Ask and Embla",
+      "titre": "Wikipedia: Ask and Embla",
       "url": "https://en.wikipedia.org/wiki/Ask_and_Embla",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Edda de Snorri, « Le Voyage de Gylfe » (trad. française, 1865)",
+      "titre": "Wikipedia (French): Ask and Embla",
+      "url": "https://fr.wikipedia.org/wiki/Ask_et_Embla",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Snorri's Edda, Gylfaginning (French translation, 1865)",
       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Edda_de_Snorre_Sturleson/Le_Voyage_de_Gylfe",
       "type": "texte"
     }
   ],
   "perso:skoll-hati": [
     {
-      "titre": "Wikipédia : Sköll",
-      "url": "https://fr.wikipedia.org/wiki/Sk%C3%B6ll",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia : Hati",
-      "url": "https://fr.wikipedia.org/wiki/Hati",
-      "type": "wiki"
-    },
-    {
-      "titre": "Wikipédia (anglais) : Sköll",
+      "titre": "Wikipedia: Sköll",
       "url": "https://en.wikipedia.org/wiki/Sk%C3%B6ll",
       "type": "wiki"
     },
     {
-      "titre": "Le texte : Gylfaginning (trad. anglaise Brodeur)",
+      "titre": "Wikipedia: Hati Hróðvitnisson",
+      "url": "https://en.wikipedia.org/wiki/Hati_Hr%C3%B3%C3%B0vitnisson",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Gylfaginning (Brodeur translation)",
       "url": "https://sacred-texts.com/book/the-prose-edda/gylfaginning",
       "type": "texte"
+    },
+    {
+      "titre": "Wikipedia (French): Sköll",
+      "url": "https://fr.wikipedia.org/wiki/Sk%C3%B6ll",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia (French): Hati",
+      "url": "https://fr.wikipedia.org/wiki/Hati",
+      "type": "wiki"
     }
   ]
 }

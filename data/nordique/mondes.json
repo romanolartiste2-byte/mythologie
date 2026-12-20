@@ -1,11 +1,11 @@
 [
   {
     "id": "asgard",
-    "nom": "Ásgard",
+    "nom": "Asgard",
     "nom_norrois": "Ásgarðr",
     "niveau": "haut",
-    "habitants": "Les dieux Ases, les Valkyries, les einherjar",
-    "description": "Ásgard est la demeure des Ases, tout en haut, au-dessus de Midgard. On y accède par Bifröst, le pont arc-en-ciel gardé par Heimdall. Les dieux y ont leurs salles : Valhalla d'Odin, Bilskirnir de Thor, Fensalir de Frigg. Les murs ont été bâtis par un géant, qui n'a pas pu finir à temps. C'est le centre de la vie des dieux.",
+    "habitants": "The Aesir gods, the Valkyries, the einherjar",
+    "description": "**Asgard** is the home of the **Aesir**, high above **Midgard**. The way in is **Bifrost**, the rainbow bridge, watched day and night by **Heimdall**.\n\nEach god has a hall there: **Valhalla** for Odin, **Bilskirnir** for Thor, **Fensalir** for Frigg. Its walls were built by a giant who missed his deadline by a hair, thanks to Loki. This is the beating heart of the gods' world, and the place every giant would love to burn.",
     "personnages": [
       "odin",
       "frigg",
@@ -20,11 +20,23 @@
     ],
     "lieux": [
       "Valhalla",
-      "Bifröst",
-      "Hlidskjálf",
+      "Bifrost",
+      "Hlidskjalf",
       "Fensalir",
-      "Himinbjörg",
+      "Himinbjorg",
       "Glitnir"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Asgard is finally explorable, through Atreus's eyes: a walled city of the Aesir under Odin's paranoid rule. (spoiler) In the finale Surtr burns it down, which matches the sources' fire at Ragnarok, though there Surtr burns the whole world."
+      },
+      {
+        "work": "Thor: Ragnarok (2017)",
+        "type": "film",
+        "note": "Asgard is a floating golden city; Surtur destroys it and its people flee into space. The sources place Asgard in the World Tree's cosmos and end it with the whole world's burning."
+      }
     ]
   },
   {
@@ -32,27 +44,41 @@
     "nom": "Vanaheim",
     "nom_norrois": "Vanaheimr",
     "niveau": "haut",
-    "habitants": "Les Vanes",
-    "description": "Vanaheim est le pays des Vanes, une famille de dieux liée à la fertilité et à la richesse. Les textes en disent très peu. Ils racontent surtout la guerre contre les Ases, puis la paix : Njörd et Freyr quittent Vanaheim pour vivre chez les Ases. Freyja les rejoint ensuite et leur enseigne la magie du seiðr.",
+    "habitants": "The Vanir",
+    "description": "**Vanaheim** is the land of the **Vanir**, a family of gods tied to fertility and wealth. The sources say very little about the place itself.\n\nWhat they do tell is the war between Aesir and Vanir, and the peace that followed: **Njord** and **Freyr** leave Vanaheim to live among the Aesir as hostages. **Freyja** ends up there too, and teaches the Aesir **seidr**, the Vanir's magic.",
     "personnages": [
       "njord",
       "freyr",
       "freyja"
     ],
-    "lieux": []
+    "lieux": [],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Vanaheim is a lush, wild realm where Freyr leads a resistance against Odin's occupation. The game gives the Vanir a whole world to live in, something the sources barely sketch."
+      }
+    ]
   },
   {
     "id": "alfheim",
-    "nom": "Álfheim",
+    "nom": "Alfheim",
     "nom_norrois": "Álfheimr",
     "niveau": "haut",
-    "habitants": "Les elfes de lumière",
-    "description": "Álfheim est le pays des elfes de lumière, qui sont plus beaux que le soleil, d'après l'Edda de Snorri. Les dieux l'ont donné à Freyr comme cadeau de dentition, quand il a eu sa première dent. Les poèmes en disent très peu de plus. On n'y raconte aucune grande histoire.",
+    "habitants": "The light elves",
+    "description": "**Alfheim** is the land of the light elves, who according to Snorri are fairer to look at than the sun.\n\nThe gods gave it to **Freyr** as a tooth-gift, the traditional present for a baby's first tooth: quite a gift for a toddler. Beyond that, the poems say very little, and no great story takes place there.",
     "personnages": [
       "freyr"
     ],
     "lieux": [
-      "Álfheim"
+      "Alfheim"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Alfheim is caught in a war between light and dark elves over a source of magical light. The sources mention light and dark elves, but no such war."
+      }
     ]
   },
   {
@@ -60,25 +86,32 @@
     "nom": "Midgard",
     "nom_norrois": "Miðgarðr",
     "niveau": "milieu",
-    "habitants": "Les humains",
-    "description": "Midgard est le monde des humains, entouré par une enceinte faite avec les cils et sourcils d'Ymir. Autour, la mer est tenue par le serpent Jörmungand. Les dieux l'ont créé avec le corps du géant. Ask et Embla en sont les premiers habitants. On relie Midgard à Ásgard par Bifröst, le pont arc-en-ciel.",
+    "habitants": "Humans",
+    "description": "**Midgard** is the world of humans, protected by a fence the gods made from **Ymir's** eyebrows. Around it lies the ocean, where the serpent **Jormungandr** lies coiled, biting his own tail.\n\nThe gods built it from the giant's body, and its first inhabitants are **Ask** and **Embla**. The rainbow bridge **Bifrost** links Midgard to **Asgard**.",
     "personnages": [
       "ask-embla",
       "jormungand",
       "ratatosk"
     ],
     "lieux": [
-      "Bifröst",
-      "La mer entourant le monde"
+      "Bifrost",
+      "The ocean that rings the world"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Most of the story takes place in Midgard, around the Lake of the Nine, where Tyr's temple holds a root of Yggdrasil used to travel between realms and Jormungandr sleeps in the lake. In Ragnarök the realm is frozen by Fimbulwinter. The lake and temple are inventions of the game."
+      }
     ]
   },
   {
     "id": "jotunheim",
-    "nom": "Jötunheim",
+    "nom": "Jotunheim",
     "nom_norrois": "Jötunheimr",
     "niveau": "milieu",
-    "habitants": "Les géants",
-    "description": "Jötunheim est le pays des géants, au-delà de la mer. Les géants sont les ennemis des dieux, mais aussi leurs parents : des dieux épousent des géantes. Ils habitent des forteresses comme Útgard. Le puits de Mímir, à la racine d'Yggdrasil, se trouve chez eux. Skadi vit dans ses montagnes, à Thrymheim.",
+    "habitants": "The giants",
+    "description": "**Jotunheim** is the land of the giants, out beyond the ocean. The giants are the gods' enemies, but also their relatives: gods marry giantesses, and Odin himself has a giant mother.\n\nThey live in strongholds like **Utgard**. **Mimir's Well**, under one of **Yggdrasil's** roots, lies in their land. **Skadi** lives in its mountains, at **Thrymheim**.",
     "personnages": [
       "ymir",
       "skadi",
@@ -96,24 +129,53 @@
       "skoll-hati"
     ],
     "lieux": [
-      "Útgard",
+      "Utgard",
       "Thrymheim",
-      "Le puits de Mímir",
-      "Járnvid"
+      "Mimir's Well",
+      "Ironwood (Jarnvid)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Jotunheim is the goal of the whole journey: the highest peak in the realms, where Kratos and Atreus scatter Faye's ashes and discover a mural of prophecy. (spoiler) There they learn Atreus's giant name, Loki."
+      },
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Atreus visits the Ironwood, where the last giants hide, and meets Angrboda. The sources do place a giantess and her wolf brood in Ironwood (Jarnvid)."
+      },
+      {
+        "work": "Thor (2011)",
+        "type": "film",
+        "note": "Jotunheim is a dark, icy world of Frost Giants ruled by King Laufey, a long way from the varied giants of the sources."
+      }
     ]
   },
   {
     "id": "svartalfheim",
-    "nom": "Svartálfheim",
+    "nom": "Svartalfheim",
     "nom_norrois": "Svartálfaheimr",
     "niveau": "bas",
-    "habitants": "Les nains",
-    "description": "Svartálfheim est le monde où vivent les nains, sous la terre. D'après l'Edda de Snorri, ils sont nés dans la chair d'Ymir, comme des vers. Ils sont de grands forgerons : ils ont fait Mjölnir, Draupnir, Gungnir et Gleipnir. Dans l'appli, ils habitent ici : Snorri confond les elfes noirs et les nains.",
+    "habitants": "The dwarves",
+    "description": "**Svartalfheim** is the world where the dwarves live, underground. According to Snorri, they first took shape in **Ymir's** flesh, like maggots, before the gods gave them understanding.\n\nThey are master smiths: they made **Mjolnir**, **Draupnir**, **Gungnir** and **Gleipnir**. In this app they live here, because Snorri mixes up the dark elves and the dwarves.",
     "personnages": [
       "brokk-eitri"
     ],
     "lieux": [
-      "Les forges des nains"
+      "The dwarves' forges"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Svartalfheim is the dwarves' realm, a land of mines and workshops where Kratos and Atreus look for Tyr. Making it an industrial dwarf homeland is a fair extrapolation of Snorri's smiths."
+      },
+      {
+        "work": "Assassin's Creed Valhalla: Dawn of Ragnarök (2022)",
+        "type": "game",
+        "note": "The whole expansion takes place in Svartalfheim, home of the dwarves, occupied by Surtr's fire giants allied with frost giants: an invented war built on mythic names."
+      }
     ]
   },
   {
@@ -121,8 +183,8 @@
     "nom": "Niflheim",
     "nom_norrois": "Niflheimr",
     "niveau": "bas",
-    "habitants": "Le froid, les serpents, le dragon Nídhögg",
-    "description": "Niflheim est un monde très ancien, froid et sombre, au nord. Il existait avant la terre. Au milieu, la source Hvergelmir donne naissance à onze fleuves. Le dragon Nídhögg ronge une racine d'Yggdrasil. Les gouttes de glace qui touchent le feu de Muspellheim donnent naissance à Ymir. Les géants de givre en sont issus. Une des racines d'Yggdrasil descend jusque-là, d'après l'Edda de Snorri.",
+    "habitants": "Cold, serpents, the dragon Nidhogg",
+    "description": "**Niflheim** is an ancient world of cold and mist in the north. It existed long before the earth. At its centre the spring **Hvergelmir** gives birth to eleven rivers, and the dragon **Nidhogg** gnaws at one of **Yggdrasil's** roots there.\n\nWhen the rime from Niflheim met the heat of **Muspelheim** in the void, the drops gave life to **Ymir**, ancestor of the frost giants. According to Snorri, one of the World Tree's roots reaches down to it.",
     "personnages": [
       "nidhogg",
       "audhumla",
@@ -131,21 +193,40 @@
     ],
     "lieux": [
       "Hvergelmir",
-      "Les Élivágar"
+      "The Elivagar"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Niflheim is an optional realm of poisonous fog with a shifting maze full of rewards: a creative take on the 'mist-world' of the name."
+      }
     ]
   },
   {
     "id": "muspellheim",
-    "nom": "Muspellheim",
+    "nom": "Muspelheim",
     "nom_norrois": "Múspellsheimr",
     "niveau": "bas",
-    "habitants": "Le géant Surt et les fils de Muspell",
-    "description": "Muspellheim est le monde du feu, au sud. Il est si chaud que seuls ceux qui y sont nés peuvent le supporter. Surt le garde avec une épée de flammes. Ses étincelles ont fait les étoiles, d'après Snorri. À la fin du monde, Surt et ses guerriers sortent, brisent Bifröst et brûlent le monde.",
+    "habitants": "The giant Surtr and the sons of Muspell",
+    "description": "**Muspelheim** is the world of fire, in the south. It is so hot that only those born there can stand it. **Surtr** guards its border with a flaming sword.\n\nAccording to Snorri, the gods took its flying sparks to make the stars. At the end of the world, Surtr and his warriors ride out, break **Bifrost** and burn everything.",
     "personnages": [
       "surt"
     ],
     "lieux": [
-      "Ginnungagap (à sa frontière)"
+      "Ginnungagap (on its border)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Muspelheim hosts the six Trials of Muspelheim, combat challenges climbing a huge volcano to a Valkyrie at the top."
+      },
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Kratos and Atreus visit Surtr in Muspelheim to ask him to start Ragnarok. (spoiler) He becomes the fire that destroys Asgard."
+      }
     ]
   },
   {
@@ -153,17 +234,24 @@
     "nom": "Hel",
     "nom_norrois": "Hel",
     "niveau": "bas",
-    "habitants": "Les morts de maladie ou de vieillesse",
-    "description": "Hel est à la fois le royaume des morts et le nom de sa reine. Odin l'a envoyée dans Niflheim, et c'est là que s'étend son royaume. On y va quand on meurt de maladie ou de vieillesse. Un pont couvert d'or, Gjallarbrú, mène à ses portes, et le chien Garm garde l'entrée. La salle de Hel s'appelle Éljúdnir. Baldr y est retenu après sa mort.",
+    "habitants": "Those who die of sickness or old age",
+    "description": "**Hel** is both the realm of the dead and the name of its queen. **Odin** cast her down into **Niflheim**, and her kingdom lies there. Those who die of sickness or old age go to her.\n\nA bridge thatched with gold, **Gjallarbru**, leads towards her gates. The hound **Garm** howls, chained, before the cave **Gnipahellir**. Hel's hall is called **Eljudnir**, and it is there that **Baldr** is held after his death.",
     "personnages": [
       "hel",
       "garm",
       "nanna"
     ],
     "lieux": [
-      "Éljúdnir",
-      "Gjallarbrú",
+      "Eljudnir",
+      "Gjallarbru",
       "Gnipahellir"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Helheim is an icy realm of the dead, battered by freezing winds from the wings of Hraesvelgr, who currently holds the title of Hel. In the sources Hel is Loki's daughter, and Hraesvelgr is a separate eagle-shaped giant who makes the wind."
+      }
     ]
   }
 ]

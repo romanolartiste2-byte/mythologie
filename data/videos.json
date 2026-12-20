@@ -1,6 +1,12 @@
 {
   "lecon:creation": [
     {
+      "id": "3Yhvi8UOrGg",
+      "titre": "The Norse Creation Myth",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
       "id": "SWEPb5KJffk",
       "titre": "La mythologie nordique - Mythes et légendes #2",
       "chaine": "Nota Bene",
@@ -15,6 +21,12 @@
   ],
   "lecon:yggdrasil": [
     {
+      "id": "jjRjw65fL7s",
+      "titre": "Yggdrasill the Tree",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
       "id": "2mkjFL2cYpk",
       "titre": "Yggdrasil, L' Arbre des Mondes (Mythologie Nordique)",
       "chaine": "La Minute d'Histoire et Mythologie",
@@ -23,6 +35,12 @@
   ],
   "lecon:ases-vanes": [
     {
+      "id": "uWf-cw0_nGU",
+      "titre": "The Aesir and Vanir War - Norse Mythology 12",
+      "chaine": "TheSwedishLad",
+      "langue": "en"
+    },
+    {
       "id": "7hmnQpRkP24",
       "titre": "VANES et ASES, la guerre Divine | VIKING lore",
       "chaine": "TyranOzor",
@@ -30,6 +48,12 @@
     }
   ],
   "lecon:odin": [
+    {
+      "id": "b12NUpmcfw8",
+      "titre": "The God Óðinn (Odin)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
     {
       "id": "Fc86AF0E9LI",
       "titre": "Odin, un roi avant tout - Mythologie Scandinave",
@@ -47,6 +71,12 @@
   ],
   "lecon:thor": [
     {
+      "id": "208Jnd3yfCw",
+      "titre": "Who is Thor?",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
       "id": "N-4iFsBI7MU",
       "titre": "Connaissez-vous l'origine du marteau de Thor, Mjöllnir ?",
       "chaine": "Nota Bene",
@@ -60,6 +90,12 @@
     }
   ],
   "lecon:loki": [
+    {
+      "id": "lZL9Y8K_Nxc",
+      "titre": "Loki Laufeyjarson",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
     {
       "id": "QCaG8lO0-P4",
       "titre": "Loki, le Dieu espiègle (Mythologie Nordique)",
@@ -75,6 +111,12 @@
   ],
   "lecon:freyja": [
     {
+      "id": "03-BGXyGsAg",
+      "titre": "Freyja's cats",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
       "id": "oyAh0pf0hWU",
       "titre": "FREYJA, la Déesse Souveraine | VIKING Lore",
       "chaine": "TyranOzor",
@@ -83,19 +125,25 @@
   ],
   "lecon:freyr-njord": [
     {
-      "id": "nCErknpQ2LQ",
-      "titre": "Freyr - L'Histoire du Brave Dieu Vanir - Mythologie Nordique",
-      "chaine": "Histoire et Mythologie en BD",
-      "langue": "fr"
-    },
-    {
       "id": "6qDNTs3XG9o",
       "titre": "The Mysteries of Njord (Njörðr) | Father of the Vanir",
       "chaine": "Ocean Keltoi",
       "langue": "en"
+    },
+    {
+      "id": "nCErknpQ2LQ",
+      "titre": "Freyr - L'Histoire du Brave Dieu Vanir - Mythologie Nordique",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
     }
   ],
   "lecon:heimdall": [
+    {
+      "id": "CMYjZrlYnwM",
+      "titre": "Origins of Heimdall",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
     {
       "id": "ANRvW78HOxM",
       "titre": "Heimdall 🌉 Gardien du Bifröst | Dieu vigilant de la mythologie nordique | Podcast",
@@ -104,6 +152,12 @@
     }
   ],
   "lecon:geants-nains-elfes": [
+    {
+      "id": "qIvAqIg41sA",
+      "titre": "Gods and \"Giants\" in Norse Myth",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
     {
       "id": "w-V_y31KVWM",
       "titre": "Jötnar, les géants ennemis des dieux (Mythologie Nordique)",
@@ -119,6 +173,12 @@
   ],
   "lecon:enfants-loki": [
     {
+      "id": "cg_NLOQxFuo",
+      "titre": "The myth of Loki’s monstrous children - Iseult Gillespie",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    },
+    {
       "id": "GG02Tv9mxSs",
       "titre": "Les Effrayants Fils de Loki -  Mythologie Nordique -  Histoire et Mythologie en BD",
       "chaine": "Histoire et Mythologie en BD",
@@ -126,6 +186,12 @@
     }
   ],
   "lecon:valkyries-valhalla": [
+    {
+      "id": "s1sKmiGEWo0",
+      "titre": "The Word 'Valhalla' (Valhǫll)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
     {
       "id": "n1Yhc36GOdY",
       "titre": "Les Valkyries (Mythologie Nordique)",
@@ -135,19 +201,25 @@
   ],
   "lecon:nornes-destin": [
     {
-      "id": "dXyd5z9Oht4",
-      "titre": "Les Nornes, tisseuses du destin | VIKING Lore",
-      "chaine": "TyranOzor",
-      "langue": "fr"
-    },
-    {
       "id": "FtqRVg21Bl8",
       "titre": "The 3 Norns of Fate in Norse Mythology: Sources & Archeology",
       "chaine": "Uzlaga Tribe",
       "langue": "en"
+    },
+    {
+      "id": "dXyd5z9Oht4",
+      "titre": "Les Nornes, tisseuses du destin | VIKING Lore",
+      "chaine": "TyranOzor",
+      "langue": "fr"
     }
   ],
   "lecon:mort-baldr": [
+    {
+      "id": "8Poklx9Ifz4",
+      "titre": "The myth of Loki and the deadly mistletoe - Iseult Gillespie",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    },
     {
       "id": "0SVPx1Vd4pE",
       "titre": "La Mort Tragique de Baldr (Mythologie Nordique)",
@@ -163,6 +235,12 @@
   ],
   "lecon:chatiment-loki": [
     {
+      "id": "OCNM3Ha61xA",
+      "titre": "Loki's punishment",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
       "id": "wXZD0Gd6VQo",
       "titre": "Le Châtiment de Loki - Mythologie Nordique",
       "chaine": "Histoire et Mythologie en BD",
@@ -170,6 +248,12 @@
     }
   ],
   "lecon:ragnarok": [
+    {
+      "id": "jbhjey_J50A",
+      "titre": "Ragnarok: What the Old Norse Sources Say",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
     {
       "id": "EeLiSTuw4rE",
       "titre": "Le Ragnarök, la fin des dieux vikings !",
@@ -185,6 +269,12 @@
   ],
   "lecon:monde-apres": [
     {
+      "id": "6ogvJW24sFc",
+      "titre": "Wyoming Eclipse 2017 / Ragnarok and Rebirth",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
       "id": "XS54ocg_hoA",
       "titre": "Le Ragnarök, la fin des 9 mondes (mythologie nordique)",
       "chaine": "Post-Scriptum",
@@ -192,12 +282,6 @@
     }
   ],
   "histoire:fenrir-enchaine": [
-    {
-      "id": "zVyPtI0ZqQc",
-      "titre": "L'emprisonnement de Fenrir - Mythologie Scandinave",
-      "chaine": "Gautier de Bilskirnir",
-      "langue": "fr"
-    },
     {
       "id": "cg_NLOQxFuo",
       "titre": "The myth of Loki’s monstrous children - Iseult Gillespie",
@@ -209,23 +293,35 @@
       "titre": "Norse Mythology Explained: How Týr Lost His Hand",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "zVyPtI0ZqQc",
+      "titre": "L'emprisonnement de Fenrir - Mythologie Scandinave",
+      "chaine": "Gautier de Bilskirnir",
+      "langue": "fr"
     }
   ],
   "histoire:muraille-asgard": [
-    {
-      "id": "4m4LIdcCt5c",
-      "titre": "Loki: La Construction des Murs d'Asgard - Mythologie Nordique - Histoire et Mythologie en BD",
-      "chaine": "Histoire et Mythologie en BD",
-      "langue": "fr"
-    },
     {
       "id": "MTz2f9yjmK8",
       "titre": "The myth of Loki and the master builder - Alex Gendler",
       "chaine": "TED-Ed",
       "langue": "en"
+    },
+    {
+      "id": "4m4LIdcCt5c",
+      "titre": "Loki: La Construction des Murs d'Asgard - Mythologie Nordique - Histoire et Mythologie en BD",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
     }
   ],
   "histoire:thor-mariee": [
+    {
+      "id": "eIrHkfvD0ag",
+      "titre": "Thor and Loki - The Lay of Thrym - Norse - Extra Mythology",
+      "chaine": "Extra History",
+      "langue": "en"
+    },
     {
       "id": "dZ5Mgg07GUU",
       "titre": "Le vol du marteau de Thor - Mythes et Légendes #2.1",
@@ -241,44 +337,44 @@
   ],
   "histoire:hydromel-poesie": [
     {
-      "id": "PVQsfBvfNrg",
-      "titre": "Odin, alcool et poésie - Mythes et Légendes #2.4",
-      "chaine": "Nota Bene",
-      "langue": "fr"
-    },
-    {
       "id": "53LZkc-aOUU",
       "titre": "Óðrerir: The Norse Mead of Poetry",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "PVQsfBvfNrg",
+      "titre": "Odin, alcool et poésie - Mythes et Légendes #2.4",
+      "chaine": "Nota Bene",
+      "langue": "fr"
     }
   ],
   "histoire:oeil-odin": [
-    {
-      "id": "BGmOd0Lblyk",
-      "titre": "Comment ODIN a perdu son oeil... - Mythe de MIMIR, dieu nordique de la sagesse et de la connaissance",
-      "chaine": "L'Histoire vous appartient",
-      "langue": "fr"
-    },
     {
       "id": "mBwySA8r3RY",
       "titre": "Mímir: A Head Full of Wisdom",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "BGmOd0Lblyk",
+      "titre": "Comment ODIN a perdu son oeil... - Mythe de MIMIR, dieu nordique de la sagesse et de la connaissance",
+      "chaine": "L'Histoire vous appartient",
+      "langue": "fr"
     }
   ],
   "histoire:pommes-idunn": [
-    {
-      "id": "06OHfoqtoXA",
-      "titre": "Iduna (Idunn) et les Pommes de l'Immortalité - Mythologie Nordique - Histoire et Mythologie en BD",
-      "chaine": "Histoire et Mythologie en BD",
-      "langue": "fr"
-    },
     {
       "id": "2rGGcguzvWM",
       "titre": "Idunn and the Apples of Youth – A Norse Myth from the Prose Edda",
       "chaine": "Skjalden",
       "langue": "en"
+    },
+    {
+      "id": "06OHfoqtoXA",
+      "titre": "Iduna (Idunn) et les Pommes de l'Immortalité - Mythologie Nordique - Histoire et Mythologie en BD",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
     }
   ],
   "histoire:peche-thor": [
@@ -305,33 +401,39 @@
   ],
   "lecon:tyr": [
     {
-      "id": "kCA6cggxhCs",
-      "titre": "Qui est Týr? L'ancien Dieu de la Guerre de la Mythologie Nordique - Histoire et Mythologie en BD",
-      "chaine": "Histoire et Mythologie en BD",
-      "langue": "fr"
-    },
-    {
       "id": "Cg7deC88DAM",
       "titre": "Norse Mythology Explained: How Týr Lost His Hand",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "kCA6cggxhCs",
+      "titre": "Qui est Týr? L'ancien Dieu de la Guerre de la Mythologie Nordique - Histoire et Mythologie en BD",
+      "chaine": "Histoire et Mythologie en BD",
+      "langue": "fr"
     }
   ],
   "histoire:tresors-nains": [
-    {
-      "id": "L9VKpufmGKY",
-      "titre": "Comment Thor a gagné son marteau - Scott A. Mellor",
-      "chaine": "Restons Curieux — TED-Ed",
-      "langue": "fr"
-    },
     {
       "id": "Qytj-DbXMKQ",
       "titre": "How Thor got his hammer - Scott A. Mellor",
       "chaine": "TED-Ed",
       "langue": "en"
+    },
+    {
+      "id": "L9VKpufmGKY",
+      "titre": "Comment Thor a gagné son marteau - Scott A. Mellor",
+      "chaine": "Restons Curieux — TED-Ed",
+      "langue": "fr"
     }
   ],
   "histoire:thor-utgarda-loki": [
+    {
+      "id": "e6XeP9gQPmg",
+      "titre": "The myth of Thor's journey to the land of giants - Scott A. Mellor",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    },
     {
       "id": "JOzWpwa72DM",
       "titre": "Le mythe du voyage de Thor au pays des géants - Scott A. Mellor",
@@ -405,16 +507,16 @@
   ],
   "histoire:hermod-chez-hel": [
     {
-      "id": "0SVPx1Vd4pE",
-      "titre": "La Mort Tragique de Baldr (Mythologie Nordique)",
-      "chaine": "La Minute d'Histoire et Mythologie",
-      "langue": "fr"
-    },
-    {
       "id": "8Poklx9Ifz4",
       "titre": "The myth of Loki and the deadly mistletoe - Iseult Gillespie",
       "chaine": "TED-Ed",
       "langue": "en"
+    },
+    {
+      "id": "0SVPx1Vd4pE",
+      "titre": "La Mort Tragique de Baldr (Mythologie Nordique)",
+      "chaine": "La Minute d'Histoire et Mythologie",
+      "langue": "fr"
     }
   ],
   "histoire:soleil-lune-loups": [
@@ -480,6 +582,22 @@
       "id": "wsRAV9BNRwo",
       "titre": "Loki and Thor goes to the giant Geirrod - Norse Mythology 13",
       "chaine": "TheSwedishLad",
+      "langue": "en"
+    }
+  ],
+  "histoire:skadi-pieds": [
+    {
+      "id": "_IGNg773IE4",
+      "titre": "Skaði (Skadi / Skathi)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:njord-skadi-mariage": [
+    {
+      "id": "_IGNg773IE4",
+      "titre": "Skaði (Skadi / Skathi)",
+      "chaine": "Jackson Crawford",
       "langue": "en"
     }
   ]

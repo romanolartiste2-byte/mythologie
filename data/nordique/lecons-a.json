@@ -2,32 +2,32 @@
   {
     "id": "creation",
     "chapitre": 1,
-    "titre": "Au commencement : Ymir et le Ginnungagap",
-    "accroche": "Avant les dieux, il y avait un gouffre, du feu, de la glace et une vache. Voici comment le monde est né.",
+    "titre": "In the Beginning: Ymir and the Ginnungagap",
+    "accroche": "Before the gods there was a chasm, some fire, a lot of ice and one very important cow. This is how the world was born.",
     "duree": 5,
     "sections": [
       {
-        "titre": "Le grand vide",
-        "texte": "Au tout début, il n'y avait ni terre, ni mer, ni ciel. Il y avait seulement un gouffre béant : le **Ginnungagap**. Au sud brûlait le Muspellheim, un pays de feu gardé par le géant Surt, son épée flamboyante à la main. Au nord s'étendait le Niflheim, un monde de brume et de glace d'où coulaient des rivières glacées. En s'éloignant de leur source, ces rivières gelaient et remplissaient peu à peu le gouffre. Alors le souffle chaud venu du sud rencontra le givre venu du nord. Le givre fondit, et de ses gouttes jaillit la vie. D'après l'Edda de Snorri, c'est ainsi que tout a commencé."
+        "titre": "The Great Void",
+        "texte": "At the very start there was no earth, no sea and no sky. There was only a yawning chasm: the **Ginnungagap**.\n\nTo the south blazed **Muspelheim**, a land of fire guarded by the giant **Surtr**, a flaming sword in his hand. To the north lay **Niflheim**, a world of mist and ice, where freezing rivers poured out of the cold.\n\nAs those rivers ran far from their source, they froze and slowly filled the chasm. Then the warm breath of the south met the frost of the north. The rime melted, and from its drops came life. That, according to Snorri's Edda, is how everything began."
       },
       {
-        "titre": "Ymir et la vache Audhumla",
-        "texte": "Des gouttes de givre naquit **Ymir**, un géant immense, ancêtre de tous les géants. Pour le nourrir, une vache apparut aussi : **Audhumla**. Quatre rivières de lait coulaient de ses pis, et Ymir s'en nourrissait. Elle, de son côté, léchait des blocs de glace salée. Le premier jour, des cheveux sortirent de la glace. Le deuxième jour, une tête. Le troisième jour, un homme entier, grand et beau : **Búri**. Il eut un fils, **Borr**. Celui-ci épousa **Bestla**, une géante. Ensemble, ils eurent trois fils : **Odin, Vili et Vé**. Voilà les premiers dieux."
+        "titre": "Ymir and the Cow Audhumla",
+        "texte": "From the melting drops was born **Ymir**, a colossal giant and the ancestor of every giant to come. A cow appeared too: **Audhumla**. Four rivers of milk flowed from her udders, and Ymir drank his fill.\n\nThe cow, meanwhile, licked the salty blocks of ice. On the first day, hair came out of the ice. On the second, a head. On the third, a whole man, tall and handsome: **Buri**.\n\nBuri had a son, **Borr**, who married the giantess **Bestla**. Together they had three sons: **Odin, Vili and Ve**. These were the first gods."
       },
       {
-        "titre": "La mort d'Ymir",
-        "texte": "Un jour, les trois frères tuèrent Ymir. Son sang jaillit en tel flot qu'il noya presque tous les géants. Un seul couple en réchappa : Bergelmir et sa femme, qui se sauvèrent sur une sorte de barque. De ce couple descendent les géants d'aujourd'hui. Odin, Vili et Vé portèrent ensuite le corps d'Ymir au milieu du Ginnungagap et s'en servirent pour bâtir le monde. Sa chair devint la terre. Son sang devint la mer et les lacs. Ses os devinrent les montagnes, ses dents et ses éclats d'os, les rochers et les cailloux."
+        "titre": "The Death of Ymir",
+        "texte": "One day the three brothers killed Ymir. His blood gushed out in such a flood that it drowned almost all the giants. Only one couple escaped: **Bergelmir** and his wife, who saved themselves on a kind of boat. Every giant since descends from them.\n\nOdin, Vili and Ve then hauled Ymir's body into the middle of the Ginnungagap and used it as building material. His flesh became the earth. His blood became the sea and the lakes. His bones became the mountains, and his teeth and broken bits of bone became the rocks and pebbles."
       },
       {
-        "titre": "Un monde fait d'un géant",
-        "texte": "Le crâne d'Ymir devint le ciel. Les dieux le posèrent au-dessus de la terre, et quatre nains le soutiennent aux quatre coins : Nordri, Sudri, Austri et Vestri. Son cerveau, jeté en l'air, devint les nuages. Avec ses cils, les dieux dressèrent une enceinte autour de la terre : **Midgard**, la maison des hommes. Un jour, en marchant au bord de la mer, les trois frères trouvèrent deux troncs d'arbre. Odin leur donna le souffle et la vie. Vili leur donna l'esprit et le mouvement. Vé leur donna le visage, la parole, l'ouïe et la vue. Ainsi naquirent **Ask et Embla**, les premiers humains."
+        "titre": "A World Made from a Giant",
+        "texte": "Ymir's skull became the sky. The gods set it over the earth, and four dwarves hold it up at its four corners: Nordri, Sudri, Austri and Vestri. His brains, flung into the air, became the clouds. With his eyelashes the gods built a wall around the land of men: **Midgard**.\n\nOne day, walking along the seashore, the three brothers found two tree trunks. Odin gave them breath and life. Vili gave them wits and movement. Ve gave them a face, speech, hearing and sight.\n\nAnd so **Ask and Embla**, the first humans, were born. Humanity, in Norse myth, starts out as driftwood."
       }
     ],
     "a_retenir": [
-      "Le monde naît entre le feu du Muspellheim et la glace du Niflheim, dans le Ginnungagap.",
-      "Ymir, le premier géant, est nourri par la vache Audhumla.",
-      "Odin, Vili et Vé, fils de Borr et de Bestla, tuent Ymir et façonnent le monde avec son corps.",
-      "Ask et Embla, les premiers humains, sont faits de deux troncs d'arbre."
+      "The world is born in the Ginnungagap, between the fire of Muspelheim and the ice of Niflheim.",
+      "Ymir, the first giant, is fed by the cow Audhumla.",
+      "Odin, Vili and Ve, the sons of Borr and Bestla, kill Ymir and shape the world from his body.",
+      "Ask and Embla, the first humans, are made from two tree trunks."
     ],
     "personnages": [
       "ymir",
@@ -44,85 +44,97 @@
     ],
     "quiz": [
       {
-        "q": "Comment s'appelle le grand gouffre vide du début du monde ?",
+        "q": "What is the name of the great empty chasm at the beginning of the world?",
         "choix": [
           "Midgard",
-          "Ásgard",
+          "Asgard",
           "Ginnungagap",
-          "Bifröst"
+          "Bifrost"
         ],
         "bonne": 2,
-        "explication": "Le Ginnungagap sépare le Muspellheim, pays de feu, du Niflheim, pays de glace."
+        "explication": "The Ginnungagap lies between Muspelheim, the land of fire, and Niflheim, the land of ice."
       },
       {
-        "q": "Qui nourrit le géant Ymir avec son lait ?",
+        "q": "Who feeds the giant Ymir with her milk?",
         "choix": [
-          "La vache Audhumla",
-          "La géante Bestla",
-          "La déesse Hel",
-          "La chèvre Heidrún"
+          "The cow Audhumla",
+          "The giantess Bestla",
+          "The goddess Hel",
+          "The goat Heidrun"
         ],
         "bonne": 0,
-        "explication": "La vache Audhumla donne quatre rivières de lait à Ymir."
+        "explication": "The cow Audhumla gives Ymir four rivers of milk."
       },
       {
-        "q": "Qui sont les trois fils de Borr et de Bestla ?",
+        "q": "Who are the three sons of Borr and Bestla?",
         "choix": [
-          "Odin, Thor et Loki",
-          "Odin, Vili et Vé",
-          "Odin, Freyr et Tyr",
-          "Búri, Ymir et Surt"
+          "Odin, Thor and Loki",
+          "Odin, Vili and Ve",
+          "Odin, Freyr and Tyr",
+          "Buri, Ymir and Surtr"
         ],
         "bonne": 1,
-        "explication": "Selon Snorri, Odin, Vili et Vé sont les trois fils de Borr et de Bestla."
+        "explication": "According to Snorri, Odin, Vili and Ve are the three sons of Borr and Bestla."
       },
       {
-        "q": "Avec quelle partie du corps d'Ymir le ciel est-il fait ?",
+        "q": "Which part of Ymir's body becomes the sky?",
         "choix": [
-          "Ses os",
-          "Son sang",
-          "Sa chair",
-          "Son crâne"
+          "His bones",
+          "His blood",
+          "His flesh",
+          "His skull"
         ],
         "bonne": 3,
-        "explication": "Le crâne d'Ymir devient le ciel, soutenu par quatre nains."
+        "explication": "Ymir's skull becomes the sky, held up by four dwarves."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 4-9",
-      "Edda poétique, Völuspá, str. 3"
+      "Snorri's Edda, Gylfaginning, ch. 4-9",
+      "Poetic Edda, Voluspa, st. 3"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Mimir's stories and the game's lore tell how Odin killed Ymir, the first giant, and built the world from his corpse, including the flood of blood that only Bergelmir survived. The big shift is the point of view: the game sides with the giants, who are wise and persecuted, and makes the killing of Ymir the first crime of a tyrant Odin. In the myths it is simply how the world gets made."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "Gaiman's retelling opens with the same scene: the Ginnungagap between Niflheim and Muspelheim, Ymir fed by Audhumla, and Odin, Vili and Ve killing him. It follows Snorri closely, so it makes a good companion read for this lesson."
+      }
     ]
   },
   {
     "id": "yggdrasil",
     "chapitre": 1,
-    "titre": "Yggdrasil, l'arbre qui porte les mondes",
-    "accroche": "Un frêne géant, trois puits, un dragon et un écureuil bavard : l'arbre au centre de tout.",
+    "titre": "Yggdrasil, the Tree That Holds the Worlds",
+    "accroche": "A giant ash, three wells, a dragon and a squirrel who cannot keep his mouth shut: meet the tree at the centre of everything.",
     "duree": 5,
     "sections": [
       {
-        "titre": "Un frêne immense",
-        "texte": "Au centre de tout se dresse **Yggdrasil**, un frêne gigantesque. D'après l'Edda de Snorri, c'est le plus grand et le meilleur des arbres. Ses branches s'étendent sur le monde entier et montent plus haut que le ciel. Trois racines le tiennent debout. L'une plonge du côté des Ases, la deuxième chez les géants, la troisième au-dessus du Niflheim. Chaque jour, les dieux traversent le pont Bifröst pour aller tenir leur tribunal au pied de l'arbre. Seul Thor y va à pied, en traversant des rivières à gué, car le pont Bifröst brûle sous les pas."
+        "titre": "An Immense Ash",
+        "texte": "At the centre of everything stands **Yggdrasil**, a gigantic ash tree. Snorri's Edda calls it the biggest and best of all trees. Its branches spread over the whole world and reach higher than the sky.\n\nThree roots hold it up. One reaches towards the gods, the second towards the giants, the third over Niflheim.\n\nEvery day the gods ride across the Bifrost bridge to hold their court at the foot of the tree. Only Thor goes on foot, wading through rivers, because the Bifrost bridge is ablaze with fire."
       },
       {
-        "titre": "Les Nornes et le puits d'Urd",
-        "texte": "Sous la racine des Ases se trouve un puits très sacré : le puits d'Urd. Trois femmes y vivent, les **Nornes** : Urd, Verdandi et Skuld. Ce sont elles qui fixent la durée de la vie et le destin des humains. Chaque jour, elles puisent l'eau du puits et la répandent sur l'arbre, mêlée à de la boue, pour qu'il ne se dessèche pas. Cette eau est si pure que tout ce qu'elle touche devient blanc comme la peau fine d'un œuf. De l'arbre tombe une rosée que les hommes appellent la rosée de miel. Deux cygnes boivent dans ce puits."
+        "titre": "The Norns and the Well of Urd",
+        "texte": "Under the gods' root lies a very holy well: the Well of Urd. Three women live there, the **Norns**: Urd, Verdandi and Skuld. They decide how long people live and what their fate will be.\n\nEvery day they draw water from the well and pour it over the tree, mixed with mud, so that it does not dry out. The water is so pure that anything it touches turns white, like the thin skin inside an eggshell.\n\nA dew falls from the tree that people call honeydew. Two swans drink from the well."
       },
       {
-        "titre": "Le puits de Mímir",
-        "texte": "Sous la racine des géants se trouve un autre puits : celui de **Mímir**. Il contient la sagesse et l'intelligence. Mímir y boit chaque matin, et il en tire un savoir immense. Odin voulait cette sagesse. Il vint demander une gorgée. Mais l'eau se paie : Odin laissa son œil en gage. La Völuspá dit que cet œil reste caché dans le puits de Mímir. Voilà pourquoi on représente souvent Odin avec un seul œil. La sagesse a un prix, et Odin accepte de le payer. Depuis, Odin consulte Mímir quand il a besoin d'un conseil."
+        "titre": "Mimir's Well",
+        "texte": "Under the giants' root lies another well: the well of **Mimir**. Wisdom and understanding are hidden in its water. Mimir drinks from it every morning, and that is where his vast knowledge comes from.\n\nOdin wanted that wisdom. He came to ask for one drink. But the water has a price: Odin left his eye as a pledge. The Voluspa says the eye is still hidden in Mimir's well.\n\nThat is why Odin is so often shown with one eye. Wisdom costs something, and Odin is willing to pay. Ever since, he turns to Mimir when he needs advice."
       },
       {
-        "titre": "Ceux qui rongent l'arbre",
-        "texte": "Yggdrasil n'a pas la vie facile. Quatre cerfs broutent ses jeunes pousses. Sous l'arbre, le dragon **Nídhögg** ronge les racines, avec bien d'autres serpents. Tout en haut est perché un aigle. Entre les deux court l'écureuil **Ratatosk**. Il monte et descend le tronc, et rapporte les paroles injurieuses de l'aigle au dragon, puis celles du dragon à l'aigle. Il sème la dispute, comme un messager qui déformerait tout. D'après Snorri, le frêne souffre plus que les hommes ne le croient. Pourtant, grâce aux soins des Nornes, il reste vert."
+        "titre": "The Creatures That Gnaw the Tree",
+        "texte": "Yggdrasil does not have an easy life. Four stags nibble its young shoots. Below, the dragon **Nidhogg** gnaws at the roots, along with a crowd of other serpents. At the very top perches an eagle.\n\nBetween them runs the squirrel **Ratatoskr**. He scurries up and down the trunk, carrying the eagle's insults down to the dragon and the dragon's insults back up to the eagle. He is a one-squirrel rumour mill, and he keeps the feud going.\n\nSnorri says the ash suffers more than people know. Yet thanks to the Norns' care, it stays green."
       }
     ],
     "a_retenir": [
-      "Yggdrasil est un frêne géant dont les branches couvrent tous les mondes.",
-      "Trois racines plongent vers les Ases, les géants et le Niflheim.",
-      "Les Nornes Urd, Verdandi et Skuld arrosent l'arbre et fixent le destin des humains.",
-      "Odin a laissé son œil au puits de Mímir pour boire la sagesse.",
-      "Le dragon Nídhögg ronge l'arbre et l'écureuil Ratatosk porte les insultes."
+      "Yggdrasil is a giant ash whose branches spread over all the worlds.",
+      "Its three roots reach towards the gods, the giants and Niflheim.",
+      "The Norns Urd, Verdandi and Skuld water the tree and decide human fate.",
+      "Odin left his eye in Mimir's well to drink its wisdom.",
+      "The dragon Nidhogg gnaws the tree and the squirrel Ratatoskr carries insults."
     ],
     "personnages": [
       "nornes",
@@ -137,85 +149,102 @@
     ],
     "quiz": [
       {
-        "q": "Quelle sorte d'arbre est Yggdrasil ?",
+        "q": "What kind of tree is Yggdrasil?",
         "choix": [
-          "Un chêne",
-          "Un frêne",
-          "Un if",
-          "Un bouleau"
+          "An oak",
+          "An ash",
+          "A yew",
+          "A birch"
         ],
         "bonne": 1,
-        "explication": "Yggdrasil est un frêne géant."
+        "explication": "Yggdrasil is a giant ash tree."
       },
       {
-        "q": "Comment s'appellent les trois Nornes ?",
+        "q": "What are the names of the three Norns?",
         "choix": [
-          "Urd, Verdandi et Skuld",
-          "Fulla, Hlín et Gná",
-          "Sól, Máni et Hel",
-          "Ask, Embla et Líf"
+          "Urd, Verdandi and Skuld",
+          "Fulla, Hlin and Gna",
+          "Sol, Mani and Hel",
+          "Ask, Embla and Lif"
         ],
         "bonne": 0,
-        "explication": "Urd, Verdandi et Skuld vivent près du puits d'Urd."
+        "explication": "Urd, Verdandi and Skuld live by the Well of Urd."
       },
       {
-        "q": "Que laisse Odin au puits de Mímir pour boire sa sagesse ?",
+        "q": "What does Odin leave at Mimir's well to drink its wisdom?",
         "choix": [
-          "Sa lance",
-          "Son cheval",
-          "Son œil",
-          "Sa main"
+          "His spear",
+          "His horse",
+          "His eye",
+          "His hand"
         ],
         "bonne": 2,
-        "explication": "Odin laisse son œil en gage au puits de Mímir."
+        "explication": "Odin leaves his eye as a pledge in Mimir's well."
       },
       {
-        "q": "Qui porte les insultes entre l'aigle et le dragon ?",
+        "q": "Who carries insults between the eagle and the dragon?",
         "choix": [
-          "Un cerf",
-          "Un corbeau",
-          "Un loup",
-          "L'écureuil Ratatosk"
+          "A stag",
+          "A raven",
+          "A wolf",
+          "The squirrel Ratatoskr"
         ],
         "bonne": 3,
-        "explication": "Ratatosk monte et descend l'arbre en rapportant les paroles injurieuses."
+        "explication": "Ratatoskr runs up and down the tree carrying the insults."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 15-16",
-      "Edda poétique, Völuspá, str. 19-20 et 28",
-      "Edda poétique, Grímnismál, str. 29-35"
+      "Snorri's Edda, Gylfaginning, ch. 15-16",
+      "Poetic Edda, Voluspa, st. 19-20 and 28",
+      "Poetic Edda, Grimnismal, st. 29-35"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Ratatoskr becomes the foul-mouthed guardian of the World Tree, voiced by SungWon Cho (in the 2018 game he only appeared as a spectral helper Atreus could summon). The myths give him one job, carrying insults between the eagle and Nidhogg; the game turns him into a full character with his own quests."
+      },
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Kratos goes looking for the Norns Urd, Verdandi and Skuld at the Well of Urd to ask about his fate, and they answer with mockery and riddles. The game places their well in Midgard, while Snorri puts it under the gods' root of Yggdrasil."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "Late in the game Eivor finds an ancient temple holding a tree-shaped computer system, the series' science-fiction take on Yggdrasil. In the myths the World Tree is a living ash watered by the Norns, not a machine."
+      }
     ]
   },
   {
     "id": "ases-vanes",
     "chapitre": 1,
-    "titre": "La guerre entre Ases et Vanes",
-    "accroche": "Deux familles de dieux, une femme brûlée trois fois, des otages et une tête qui parle.",
+    "titre": "The War Between the Aesir and the Vanir",
+    "accroche": "Two families of gods, a woman burned three times, a swap of hostages and a head that keeps on talking.",
     "duree": 5,
     "sections": [
       {
-        "titre": "Deux familles de dieux",
-        "texte": "Il existe deux grandes familles de dieux. Les **Ases** vivent à Ásgard : Odin, Frigg, Thor et Tyr en font partie. Les **Vanes** vivent à Vanaheim : Njörd, Freyr et Freyja sont des Vanes. Njörd règne sur le vent et la mer. Freyr donne la pluie, le soleil et les récoltes. Les Vanes passent pour des dieux de la richesse et de la magie. Mais les deux familles ne se sont pas toujours entendues. Les textes gardent le souvenir d'une guerre qui mit les Ases en grand danger."
+        "titre": "Two Families of Gods",
+        "texte": "There are two great families of gods. The **Aesir** live in Asgard: Odin, Frigg, Thor and Tyr belong to them. The **Vanir** live in Vanaheim: Njord, Freyr and Freyja are Vanir.\n\nNjord rules the wind and the sea. Freyr brings rain, sunshine and good harvests. The Vanir are known as gods of wealth and magic.\n\nBut the two families did not always get along. The texts remember a war that brought the Aesir close to disaster."
       },
       {
-        "titre": "Gullveig et la première guerre",
-        "texte": "La Völuspá raconte comment tout a commencé. Une femme nommée **Gullveig** vint chez les Ases. Ils la percèrent de leurs lances et la brûlèrent dans la halle d'Hár, l'un des noms d'Odin. Trois fois ils la brûlèrent, trois fois elle renaquit. Le poème ne dit pas pourquoi. Aussitôt, la guerre éclata. Odin lança sa lance sur l'armée ennemie : c'est la première guerre du monde. Les Vanes, habiles en magie, abattirent la muraille des Ases et foulèrent la plaine. Les deux camps se battirent longtemps, sans que personne ne gagne vraiment."
+        "titre": "Gullveig and the First War",
+        "texte": "The Voluspa tells how it began. A woman named **Gullveig** came among the Aesir. They stabbed her with spears and burned her in the hall of Har, one of Odin's names. Three times they burned her, and three times she was reborn. The poem never says why.\n\nWar broke out at once. Odin hurled his spear over the enemy host: the first war in the world had begun.\n\nThe Vanir, skilled in magic, smashed the Aesir's wall and trampled their fields. The two sides fought for a long time, and neither really won."
       },
       {
-        "titre": "La paix et les otages",
-        "texte": "Fatigués de se ravager les terres, les deux camps firent la paix. D'après la saga des Ynglingar, chacun donna deux otages. Les Vanes envoyèrent Njörd, un homme riche, et son fils Freyr. Les Ases envoyèrent Hœnir, grand et beau, et Mímir, un homme très sage. Pour sceller la trêve, tous les dieux crachèrent aussi dans une cuve. De cette salive, ils firent un être nommé **Kvasir**. Il était si sage qu'aucune question ne le laissait sans réponse. Plus tard, deux nains le tuèrent. De son sang naquit l'hydromel de la poésie."
+        "titre": "Peace and Hostages",
+        "texte": "Tired of wrecking each other's lands, the two sides made peace. According to the Ynglinga saga, each gave two hostages. The Vanir sent Njord, a wealthy lord, and his son Freyr. The Aesir sent **Hoenir**, tall and handsome, and **Mimir**, a man of great wisdom.\n\nTo seal the truce, all the gods also spat into a vat. From that spittle they made a being called **Kvasir**. He was so wise that no question could stump him.\n\nLater, two dwarves murdered him. From his blood came the mead of poetry."
       },
       {
-        "titre": "La tête de Mímir",
-        "texte": "Chez les Vanes, Hœnir ne savait rien décider sans Mímir. Quand Mímir était absent, il répondait seulement : que d'autres choisissent. Les Vanes se sentirent trompés. Furieux, ils coupèrent la tête de Mímir et l'envoyèrent aux Ases. Odin la prit. Il l'enduisit d'herbes pour qu'elle ne pourrisse pas et prononça des incantations sur elle. La tête se remit alors à parler. Elle révélait à Odin bien des choses cachées. Ainsi, même après la guerre, la sagesse de Mímir continua de servir les dieux."
+        "titre": "The Head of Mimir",
+        "texte": "Among the Vanir, Hoenir could decide nothing without Mimir. Whenever Mimir was away, his only answer was: let others decide.\n\nThe Vanir felt cheated. Furious, they cut off Mimir's head and sent it back to the Aesir.\n\nOdin took it. He smeared it with herbs so it would not rot and chanted spells over it. The head began to speak again and revealed many hidden things to him. So even after the war, Mimir's wisdom kept serving the gods, one severed head at a time."
       }
     ],
     "a_retenir": [
-      "Les Ases vivent à Ásgard, les Vanes à Vanaheim.",
-      "La guerre éclate après que Gullveig a été brûlée trois fois.",
-      "La paix est scellée par un échange d'otages : Njörd et Freyr chez les Ases, Hœnir et Mímir chez les Vanes.",
-      "Les Vanes coupent la tête de Mímir ; Odin la conserve avec des herbes et la consulte."
+      "The Aesir live in Asgard, the Vanir in Vanaheim.",
+      "The war breaks out after Gullveig is burned three times.",
+      "Peace is sealed with an exchange of hostages: Njord and Freyr go to the Aesir, Hoenir and Mimir to the Vanir.",
+      "The Vanir cut off Mimir's head; Odin preserves it with herbs and consults it."
     ],
     "personnages": [
       "odin",
@@ -230,86 +259,103 @@
     ],
     "quiz": [
       {
-        "q": "Lequel de ces dieux est un Vane ?",
+        "q": "Which of these gods is one of the Vanir?",
         "choix": [
           "Tyr",
-          "Njörd",
+          "Njord",
           "Thor",
           "Odin"
         ],
         "bonne": 1,
-        "explication": "Njörd, Freyr et Freyja sont des Vanes ; les trois autres sont des Ases."
+        "explication": "Njord, Freyr and Freyja are Vanir; the other three are Aesir."
       },
       {
-        "q": "Combien de fois Gullveig est-elle brûlée ?",
+        "q": "How many times is Gullveig burned?",
         "choix": [
-          "Une fois",
-          "Deux fois",
-          "Trois fois",
-          "Neuf fois"
+          "Once",
+          "Twice",
+          "Three times",
+          "Nine times"
         ],
         "bonne": 2,
-        "explication": "La Völuspá dit qu'elle est brûlée trois fois et renaît trois fois."
+        "explication": "The Voluspa says she is burned three times and reborn three times."
       },
       {
-        "q": "Quels otages les Vanes donnent-ils aux Ases ?",
+        "q": "Which hostages do the Vanir give to the Aesir?",
         "choix": [
-          "Njörd et Freyr",
-          "Hœnir et Mímir",
-          "Odin et Frigg",
-          "Loki et Sigyn"
+          "Njord and Freyr",
+          "Hoenir and Mimir",
+          "Odin and Frigg",
+          "Loki and Sigyn"
         ],
         "bonne": 0,
-        "explication": "Les Vanes envoient Njörd et son fils Freyr ; les Ases envoient Hœnir et Mímir."
+        "explication": "The Vanir send Njord and his son Freyr; the Aesir send Hoenir and Mimir."
       },
       {
-        "q": "Que devient la tête de Mímir ?",
+        "q": "What happens to Mimir's head?",
         "choix": [
-          "Elle est brûlée",
-          "Elle est jetée à la mer",
-          "Elle est cachée sous Yggdrasil",
-          "Odin la conserve avec des herbes et la consulte"
+          "It is burned",
+          "It is thrown into the sea",
+          "It is hidden under Yggdrasil",
+          "Odin preserves it with herbs and consults it"
         ],
         "bonne": 3,
-        "explication": "D'après la saga des Ynglingar, Odin la garde et elle lui révèle des secrets."
+        "explication": "According to the Ynglinga saga, Odin keeps it and it tells him secrets."
       }
     ],
     "sources": [
-      "Edda poétique, Völuspá, str. 21-24",
-      "Snorri Sturluson, Saga des Ynglingar, ch. 4",
-      "Edda de Snorri, Skáldskaparmál, récit de la naissance de Kvasir"
+      "Poetic Edda, Voluspa, st. 21-24",
+      "Snorri Sturluson, Ynglinga saga, ch. 4",
+      "Snorri's Edda, Skaldskaparmal, the birth of Kvasir"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Mimir rides on Kratos's belt as a talking head, and he is the best storyteller in the series. But the game rewrites how he lost his body: Odin chained him to a tree for years, and Kratos cuts his head off at Mimir's own request so that Freya can bring it back to life. In the myths the Vanir behead him as a hostage, and Odin preserves the head with herbs and spells."
+      },
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "(spoiler) The old Aesir-Vanir conflict is still raging: Freyr leads a Vanir resistance against Odin in Vanaheim, and the story ends with the Aesir moving to Vanaheim and making peace with the Vanir. It is a modern echo of the mythical truce, though in the myths the peace comes long before Ragnarok."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "Gaiman retells the truce: the gods spit into a vat to create Kvasir, the Vanir kill Mimir and send his head back to Odin. A faithful, very readable version of the same sources."
+      }
     ]
   },
   {
     "id": "odin",
     "chapitre": 2,
-    "titre": "Odin, le Père de tout",
-    "accroche": "Il a donné un œil pour la sagesse et s'est pendu neuf nuits pour les runes : voici le chef des dieux.",
+    "titre": "Odin, the All-Father",
+    "accroche": "He gave an eye for wisdom and hanged himself for nine nights to win the runes. Meet the chief of the gods.",
     "duree": 6,
     "sections": [
       {
-        "titre": "Le chef des dieux",
-        "texte": "Odin est le plus ancien et le plus grand des dieux. On l'appelle le **Père de tout**, car il est le père des dieux et des hommes. D'après Snorri, il est le fils de Borr et de la géante Bestla, et le frère de Vili et de Vé. Il vit à Ásgard, dans le **Valhalla**, la grande halle où il reçoit la moitié des guerriers morts au combat. Depuis son siège, Hlidskjálf, il peut regarder tous les mondes. Sa femme est Frigg. Il porte la lance Gungnir. Son cheval, Sleipnir, a huit jambes et file plus vite que tout autre."
+        "titre": "Chief of the Gods",
+        "texte": "**Odin** is the oldest and greatest of the gods. He is called the **All-Father**, because he is the father of gods and men. According to Snorri, he is the son of Borr and the giantess Bestla, and the brother of Vili and Ve.\n\nHe lives in Asgard, in **Valhalla**, the great hall where he welcomes half of the warriors who die in battle. From his high seat, Hlidskjalf, he can look out over all the worlds.\n\nHis wife is Frigg. He carries the spear Gungnir. His horse, Sleipnir, has eight legs and outruns every other steed."
       },
       {
-        "titre": "Deux corbeaux et deux loups",
-        "texte": "Odin a deux corbeaux, **Huginn et Muninn**. À l'aube, il les envoie voler sur le monde entier. Ils reviennent à l'heure du repas, se posent sur ses épaules et lui racontent tout ce qu'ils ont vu et entendu. C'est ainsi qu'il apprend les nouvelles. Dans la Grímnismál, Odin avoue qu'il craint de ne pas revoir Huginn, mais plus encore Muninn. Il a aussi deux loups, Geri et Freki. Il leur donne toute la viande de sa table, car il n'a pas besoin de manger. Le vin est pour lui nourriture et boisson."
+        "titre": "Two Ravens and Two Wolves",
+        "texte": "Odin has two ravens, **Huginn and Muninn**, whose names mean Thought and Memory. At dawn he sends them flying over the whole world. They come back at mealtime, land on his shoulders and tell him everything they have seen and heard. That is how he gets the news.\n\nIn the Grimnismal, Odin admits he fears Huginn might not come back, but he fears even more for Muninn.\n\nHe also keeps two wolves, Geri and Freki. He gives them all the meat on his table, because he needs no food. Wine is both food and drink to him."
       },
       {
-        "titre": "Le prix de la sagesse",
-        "texte": "Odin veut toujours savoir plus. Il alla au puits de Mímir et demanda une gorgée. Pour l'obtenir, il donna son œil en gage. Dans le Hávamál, il raconte une autre épreuve. Il resta pendu neuf nuits à l'arbre battu par le vent, blessé d'une lance, offert à lui-même. Personne ne lui donna ni pain ni corne à boire. Puis il se pencha vers le sol, saisit les **runes** en criant, et retomba. Ensuite, il apprit des chants puissants. Odin paie son savoir de sa propre personne."
+        "titre": "The Price of Wisdom",
+        "texte": "Odin always wants to know more. He went to Mimir's well and asked for a drink. To get it, he gave his eye as a pledge.\n\nIn the Havamal, he describes an even harsher ordeal. He hung for nine nights on the wind-battered tree, wounded by a spear, given to himself, himself to himself. No one brought him bread or a drinking horn.\n\nThen he peered down, took up the **runes**, screaming as he took them, and fell back. After that he learned mighty songs of power. Odin pays for his knowledge with his own body."
       },
       {
-        "titre": "Un dieu aux mille visages",
-        "texte": "Odin voyage souvent déguisé. Il prend le nom de Grímnir, le Masqué, quand il met Geirröd à l'épreuve. Il prend celui de Bölverk quand il va voler l'hydromel de la poésie : c'est pourquoi on le dit dieu des poètes. Il est aussi le dieu de la guerre, qui donne la victoire à qui il veut et accueille les morts au Valhalla. Mais Odin sait aussi ce qui l'attend. Il sait que le Ragnarök viendra, et que le loup Fenrir le tuera. Il rassemble les meilleurs guerriers au Valhalla pour ce jour-là."
+        "titre": "A God of Many Faces",
+        "texte": "Odin often travels in disguise. He calls himself Grimnir, the Masked One, when he puts King Geirrod to the test. He becomes Bolverk when he goes to steal the mead of poetry, which is why he is the god of poets.\n\nHe is also the god of war, who grants victory to whomever he pleases and welcomes the fallen into Valhalla.\n\nBut Odin also knows what is coming. He knows Ragnarok will arrive and that the wolf Fenrir will kill him. So he gathers the best warriors in Valhalla for that day."
       }
     ],
     "a_retenir": [
-      "Odin, le Père de tout, est fils de Borr et de Bestla, époux de Frigg.",
-      "Il a donné un œil au puits de Mímir pour boire la sagesse.",
-      "Il est resté neuf nuits pendu à l'arbre pour saisir les runes.",
-      "Huginn et Muninn, ses corbeaux, lui rapportent les nouvelles du monde.",
-      "Il voyage sous des noms d'emprunt, comme Grímnir ou Bölverk."
+      "Odin, the All-Father, is the son of Borr and Bestla and the husband of Frigg.",
+      "He gave an eye at Mimir's well to drink wisdom.",
+      "He hung nine nights on the tree to win the runes.",
+      "His ravens Huginn and Muninn bring him news of the world.",
+      "He travels under false names, such as Grimnir or Bolverk."
     ],
     "personnages": [
       "odin",
@@ -331,87 +377,104 @@
     ],
     "quiz": [
       {
-        "q": "Quel est le nom de l'un des deux corbeaux d'Odin ?",
+        "q": "What is the name of one of Odin's two ravens?",
         "choix": [
           "Sleipnir",
           "Gungnir",
           "Huginn",
-          "Sköll"
+          "Skoll"
         ],
         "bonne": 2,
-        "explication": "Huginn et Muninn sont les deux corbeaux d'Odin."
+        "explication": "Huginn and Muninn are Odin's two ravens."
       },
       {
-        "q": "Combien de nuits Odin reste-t-il pendu à l'arbre pour saisir les runes ?",
+        "q": "For how many nights does Odin hang on the tree to win the runes?",
         "choix": [
-          "Neuf",
-          "Trois",
-          "Sept",
-          "Quarante"
+          "Nine",
+          "Three",
+          "Seven",
+          "Forty"
         ],
         "bonne": 0,
-        "explication": "Le Hávamál parle de neuf nuits entières."
+        "explication": "The Havamal speaks of nine full nights."
       },
       {
-        "q": "Que donne Odin pour boire au puits de Mímir ?",
+        "q": "What does Odin give to drink from Mimir's well?",
         "choix": [
-          "Sa main",
-          "Son œil",
-          "Sa lance",
-          "Son cheval"
+          "His hand",
+          "His eye",
+          "His spear",
+          "His horse"
         ],
         "bonne": 1,
-        "explication": "Il laisse son œil en gage au puits."
+        "explication": "He leaves his eye as a pledge at the well."
       },
       {
-        "q": "Que prend Odin pour toute nourriture et boisson ?",
+        "q": "What does Odin take as his only food and drink?",
         "choix": [
-          "Du lait d'Audhumla",
-          "De l'hydromel de la chèvre Heidrún",
-          "De l'eau du puits d'Urd",
-          "Du vin"
+          "Audhumla's milk",
+          "Mead from the goat Heidrun",
+          "Water from the Well of Urd",
+          "Wine"
         ],
         "bonne": 3,
-        "explication": "Snorri dit que le vin est pour lui nourriture et boisson ; il donne sa viande à ses loups."
+        "explication": "Snorri says wine is both food and drink to him; he gives his meat to his wolves."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 6-8, 38 et 42",
-      "Edda poétique, Hávamál, str. 138-139",
-      "Edda poétique, Völuspá, str. 28",
-      "Edda poétique, Grímnismál, prose d'introduction et str. 20"
+      "Snorri's Edda, Gylfaginning, ch. 6-8, 38 and 42",
+      "Poetic Edda, Havamal, st. 138-139",
+      "Poetic Edda, Voluspa, st. 28",
+      "Poetic Edda, Grimnismal, prose introduction and st. 20"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Odin (Richard Schiff) is the main villain: a charming, paranoid king obsessed with knowledge, whose ravens, Huginn and Muninn among them, act as his eyes across the realms. (spoiler) He is also a master of disguise, impersonating Tyr for much of the game, which nods to the Odin who wanders as Grimnir or Bolverk. But the myths never make him the cruel tyrant of Kratos's story, and his fated killer is Fenrir, not Kratos and Atreus."
+      },
+      {
+        "work": "American Gods (TV series, 2017-2021)",
+        "type": "series",
+        "note": "Based on Neil Gaiman's novel, Ian McShane plays Mr. Wednesday, a con artist who is secretly Odin, recruiting old gods for a war against the new ones. The name is a wink at Wednesday, Odin's day. The wandering, scheming, one-eyed Odin in disguise is very true to the sources; the modern America setting obviously is not."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "(spoiler) Eivor dreams of Asgard through Odin's eyes and turns out to be a reincarnation of Odin, who in this series is one of the Isu, an ancient advanced race. In those visions Odin imprisons Fenrir and seeks a mead from Jotunheim to cheat death at Ragnarok. The myths have no such plan: Odin knows his fate and prepares for it."
+      }
     ]
   },
   {
     "id": "frigg",
     "chapitre": 2,
-    "titre": "Frigg, la reine des Ases",
-    "accroche": "Elle connaît le destin de chacun mais ne dit rien. Voici l'épouse d'Odin et mère de Baldr.",
+    "titre": "Frigg, Queen of the Aesir",
+    "accroche": "She knows everyone's fate and never says a word. Meet Odin's wife and Baldr's mother.",
     "duree": 5,
     "sections": [
       {
-        "titre": "La première des déesses",
-        "texte": "Frigg est l'épouse d'Odin et la plus haute des déesses ases. Elle vit à **Fensalir**, une demeure que Snorri dit très belle. Elle est la mère de Baldr, le dieu le plus aimé. On raconte qu'elle connaît le destin de tous les êtres, mais qu'elle ne le dit jamais. Dans la Lokasenna, c'est la déesse Freyja qui le rappelle à Loki : Frigg connaît tous les destins, même si elle ne les dit pas. Frigg reste silencieuse sur l'avenir. Pour elle, savoir n'est pas la même chose que parler. Cette réserve fait d'elle une reine sage et un peu mystérieuse."
+        "titre": "First Among Goddesses",
+        "texte": "**Frigg** is Odin's wife and the highest of the Aesir goddesses. She lives in **Fensalir**, a hall Snorri describes as very splendid. She is the mother of Baldr, the most beloved of the gods.\n\nShe knows the fate of every being, but she never tells. In the Lokasenna, it is the goddess Freyja who reminds Loki of this: Frigg knows all fates, even if she keeps them to herself.\n\nFor Frigg, knowing is not the same as speaking. That restraint makes her a wise, slightly mysterious queen."
       },
       {
-        "titre": "Fulla, Hlín et Gná",
-        "texte": "Frigg ne vit pas seule : des servantes l'entourent. **Fulla** porte sa cassette en bois de frêne, garde ses chaussures et partage ses secrets. **Hlín** protège les gens que Frigg veut garder du danger. **Gná** est envoyée par Frigg dans tous les mondes pour ses affaires. Elle monte un cheval, Hófvarpnir, qui court dans les airs et sur la mer. Ces trois servantes sont ses mains et ses yeux. Quand Frigg a besoin qu'on porte un message ou qu'on veille sur quelqu'un, elle les appelle."
+        "titre": "Fulla, Hlin and Gna",
+        "texte": "Frigg does not live alone: her handmaids surround her. **Fulla** carries her box of ash wood, looks after her shoes and shares her secrets. **Hlin** protects the people Frigg wants to save from danger.\n\n**Gna** runs Frigg's errands across all the worlds. She rides a horse called Hofvarpnir, which gallops through the air and over the sea.\n\nThese three are Frigg's hands and eyes. When she needs a message carried or someone watched over, she calls on them."
       },
       {
-        "titre": "Le pari d'Odin et de Frigg",
-        "texte": "Un jour, Odin et Frigg s'assoient sur Hlidskjálf. Chacun a élevé un garçon, Agnar pour elle, Geirröd pour lui. Agnar vit dans une grotte avec une géante, Geirröd est devenu roi. Odin vante son protégé. Frigg répond que ce roi est avare avec ses invités. Un pari est lancé. Frigg envoie Fulla prévenir Geirröd qu'un sorcier va venir, qu'il reconnaîtra parce que les chiens ne l'attaquent pas. Odin, déguisé en Grímnir, est jeté entre deux feux pendant huit nuits. Seul un jeune garçon, le fils du roi, nommé lui aussi Agnar, lui apporte à boire. Geirröd, lui, tombe sur sa propre épée."
+        "titre": "Odin and Frigg's Wager",
+        "texte": "One day Odin and Frigg sit on Hlidskjalf. Each of them once fostered a boy: Agnar for her, Geirrod for him. Now Agnar lives in a cave with a giantess, while Geirrod has become a king. Odin gloats. Frigg replies that this king is so stingy he tortures his guests.\n\nA wager is made. Frigg sends Fulla to warn Geirrod that a sorcerer is coming, one he will recognise because no dog will attack him.\n\nOdin arrives disguised as Grimnir and is set between two fires for eight nights. Only the king's young son, also named Agnar, brings him a drink. Geirrod ends up falling on his own sword."
       },
       {
-        "titre": "Les larmes pour Baldr",
-        "texte": "Frigg est surtout connue pour son fils. Baldr fit un jour des rêves qui annonçaient sa mort. Frigg alla trouver le feu et l'eau, le fer et tous les métaux, les pierres, la terre, les arbres, les maladies, les bêtes, les oiseaux et les serpents. Tous jurèrent de ne pas faire de mal à Baldr. Seul le gui lui parut trop jeune pour qu'on lui demande un serment. La suite est triste. La Völuspá montre Frigg en train de pleurer à Fensalir, après la mort de son fils. Cette histoire sera racontée plus loin."
+        "titre": "Tears for Baldr",
+        "texte": "Frigg is best known for her son. One day Baldr had dreams that foretold his death. Frigg went to fire and water, iron and every metal, stones, earth, trees, diseases, beasts, birds and serpents. All of them swore not to harm Baldr.\n\nOnly the mistletoe seemed too young to be asked for an oath.\n\nWhat follows is a tragedy. The Voluspa shows Frigg weeping in Fensalir after her son's death. That story comes later."
       }
     ],
     "a_retenir": [
-      "Frigg est l'épouse d'Odin et la mère de Baldr ; elle vit à Fensalir.",
-      "Elle connaît le destin de tous mais ne le dit pas.",
-      "Ses servantes sont Fulla, Hlín et Gná.",
-      "Elle fait jurer à toutes choses de ne pas blesser Baldr.",
-      "Elle pleure son fils à Fensalir."
+      "Frigg is Odin's wife and Baldr's mother; she lives in Fensalir.",
+      "She knows everyone's fate but never tells it.",
+      "Her handmaids are Fulla, Hlin and Gna.",
+      "She makes all things swear not to harm Baldr.",
+      "She weeps for her son in Fensalir."
     ],
     "personnages": [
       "frigg",
@@ -423,18 +486,18 @@
     ],
     "quiz": [
       {
-        "q": "Comment s'appelle la demeure de Frigg ?",
+        "q": "What is the name of Frigg's hall?",
         "choix": [
           "Fensalir",
           "Valhalla",
-          "Sessrúmnir",
-          "Nóatún"
+          "Sessrumnir",
+          "Noatun"
         ],
         "bonne": 0,
-        "explication": "Frigg vit à Fensalir."
+        "explication": "Frigg lives in Fensalir."
       },
       {
-        "q": "Qui est le fils de Frigg ?",
+        "q": "Who is Frigg's son?",
         "choix": [
           "Thor",
           "Tyr",
@@ -442,72 +505,84 @@
           "Heimdall"
         ],
         "bonne": 2,
-        "explication": "Baldr est le fils de Frigg et d'Odin."
+        "explication": "Baldr is the son of Frigg and Odin."
       },
       {
-        "q": "Quelle servante porte la cassette de Frigg et partage ses secrets ?",
+        "q": "Which handmaid carries Frigg's box and shares her secrets?",
         "choix": [
-          "Gná",
-          "Hlín",
+          "Gna",
+          "Hlin",
           "Idunn",
           "Fulla"
         ],
         "bonne": 3,
-        "explication": "C'est Fulla, selon Snorri."
+        "explication": "It is Fulla, according to Snorri."
       },
       {
-        "q": "Que fait Frigg dans l'histoire de Geirröd et d'Agnar ?",
+        "q": "What does Frigg do in the story of Geirrod and Agnar?",
         "choix": [
-          "Elle appelle Thor à l'aide",
-          "Elle envoie Fulla prévenir le roi Geirröd",
-          "Elle vole l'épée du roi",
-          "Elle change Odin en loup"
+          "She calls Thor for help",
+          "She sends Fulla to warn King Geirrod",
+          "She steals the king's sword",
+          "She turns Odin into a wolf"
         ],
         "bonne": 1,
-        "explication": "Frigg envoie Fulla avertir Geirröd qu'un sorcier va venir."
+        "explication": "Frigg sends Fulla to warn Geirrod that a sorcerer is coming."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 35 et 49",
-      "Edda poétique, Grímnismál, prose d'introduction",
-      "Edda poétique, Lokasenna (réplique de Freyja à Loki)",
-      "Edda poétique, Völuspá (strophe sur Frigg pleurant à Fensalir)"
+      "Snorri's Edda, Gylfaginning, ch. 35 and 49",
+      "Poetic Edda, Grimnismal, prose introduction",
+      "Poetic Edda, Lokasenna (Freyja's reply to Loki)",
+      "Poetic Edda, Voluspa (stanza on Frigg weeping in Fensalir)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) and God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "There is no separate Frigg: the games merge her into Freya, who is Odin's estranged wife and Baldur's mother, and \"Frigg\" is the name Odin gave her as queen of Asgard. Her immortality spell on Baldur, which only mistletoe can break, is borrowed from Frigg's oaths. The medieval sources keep the two goddesses apart: Frigg is Odin's wife and Baldr's mother, Freyja is a Vanir goddess married to Od."
+      },
+      {
+        "work": "Marvel's Thor films (2011-2017)",
+        "type": "film",
+        "note": "Rene Russo plays Frigga, Odin's wife, Thor's mother and Loki's adoptive mother. In the myths Frigg is Baldr's mother; Thor's mother is the giantess Jord, and Loki is not her son at all."
+      }
     ]
   },
   {
     "id": "thor",
     "chapitre": 2,
-    "titre": "Thor, le dieu au marteau",
-    "accroche": "Il est le plus fort des dieux. Son marteau Mjölnir fait trembler les géants.",
+    "titre": "Thor, the God with the Hammer",
+    "accroche": "The strongest of the gods, and his hammer Mjolnir makes giants tremble.",
     "duree": 6,
     "sections": [
       {
-        "titre": "Le plus fort des dieux",
-        "texte": "Thor est le fils d'Odin et le plus fort des dieux et des hommes. Il vit à Þrúðvangr, dans la halle Bilskirnir, qui compte cinq cent quarante salles. Son char est tiré par deux boucs, **Tanngnjóstr et Tanngrisnir**. Quand il roule, le tonnerre gronde. Thor possède trois objets précieux : le marteau **Mjölnir**, la ceinture Megingjörð qui double sa force et des gants de fer. Sa femme est Sif, aux cheveux d'or. Il a deux fils, Magni et Módi. Les dieux comptent sur lui pour défendre Ásgard contre les géants."
+        "titre": "Strongest of the Gods",
+        "texte": "**Thor** is Odin's son and the strongest of gods and men. He lives in Thrudvangar, in the hall Bilskirnir, which has five hundred and forty rooms.\n\nHis chariot is pulled by two goats, **Tanngnjost and Tanngrisnir**. When it rolls, thunder rumbles.\n\nThor owns three treasures: the hammer **Mjolnir**, the belt Megingjord that doubles his strength, and a pair of iron gloves. His wife is golden-haired Sif, and he has two sons, Magni and Modi. The gods count on him to defend Asgard against the giants."
       },
       {
-        "titre": "Mjölnir et les trésors des nains",
-        "texte": "Un jour, Loki coupa les cheveux de Sif par malice. Thor, furieux, menaça de lui briser les os. Loki promit de faire refaire des cheveux d'or par les nains. Les fils d'Ivaldi les forgèrent, et firent aussi le bateau Skídbladnir et la lance Gungnir. Puis Loki paria sa tête avec le nain Brokk : son frère Eitri ferait de plus beaux trésors. Eitri forgea Gullinbursti, Draupnir et Mjölnir. Loki, changé en mouche, piqua Brokk pour gâcher l'ouvrage. Mjölnir en garda un manche trop court. Les dieux le jugèrent pourtant le meilleur des trésors."
+        "titre": "Mjolnir and the Dwarves' Treasures",
+        "texte": "One day Loki, out of sheer mischief, cut off Sif's hair. Thor, enraged, threatened to break every bone in his body. Loki promised to have the dwarves make her new hair of gold. The sons of Ivaldi forged it, along with the ship Skidbladnir and the spear Gungnir.\n\nThen Loki bet his head with the dwarf **Brokk** that Brokk's brother **Eitri** could never make three treasures as fine. Eitri forged the boar Gullinbursti, the ring Draupnir and Mjolnir.\n\nLoki, turned into a fly, stung Brokk to spoil the work. Mjolnir came out with a handle too short. The gods still judged it the best treasure of all."
       },
       {
-        "titre": "Thor et les géants",
-        "texte": "Thor passe sa vie à combattre les géants. Quand le géant bâtisseur n'acheva pas la muraille d'Ásgard, c'est lui qui le tua. Quand le géant Thrym vola Mjölnir, Thor se déguisa en mariée pour le reprendre. Il a affronté le géant Hrungnir dans un duel : un éclat de pierre resta planté dans son front. Il est aussi parti pêcher avec le géant Hymir. Thor accrocha une tête de bœuf à sa ligne, et le serpent Jörmungand mordit. Hymir, terrifié, coupa la ligne et le serpent replongea. Il survit : il reviendra au Ragnarök."
+        "titre": "Thor Against the Giants",
+        "texte": "Thor spends his life fighting giants. When the giant builder failed to finish Asgard's wall, Thor was the one who killed him. When the giant Thrym stole Mjolnir, Thor dressed up as a bride to get it back. He fought the giant Hrungnir in a duel, and a shard of whetstone stayed stuck in his forehead.\n\nHe also went fishing with the giant Hymir. Thor baited his line with an ox head, and the serpent **Jormungandr** bit.\n\nHymir, terrified, cut the line and the serpent sank back into the sea. It survives: it will return at Ragnarok."
       },
       {
-        "titre": "Chez Útgarda-Loki",
-        "texte": "Un jour, Thor voyage avec Loki. Le soir, il tue ses deux boucs, les fait cuire, puis les ressuscite avec Mjölnir. Mais Thjálfi, fils du paysan qui les héberge, brise un os pour en sucer la moelle : un bouc boite. Thor se met en colère. Le paysan lui offre alors ses deux enfants, Thjálfi et Röskva, qui deviennent ses serviteurs. Plus loin, ils arrivent chez Útgarda-Loki. Thor échoue à toutes les épreuves : boire une corne, soulever un chat, lutter contre une vieille. Le géant révèle ensuite le secret. La corne était reliée à la mer, le chat était Jörmungand, la vieille était la vieillesse. Thor avait fait des exploits."
+        "titre": "At the Hall of Utgarda-Loki",
+        "texte": "Thor once travelled with Loki. One evening he killed his two goats, cooked them, and brought them back to life with Mjolnir the next morning. But Thjalfi, the son of the farmer who hosted them, had split a bone to suck the marrow, and now one goat was lame.\n\nThor flew into a rage. The farmer offered him his two children, Thjalfi and Roskva, who became his servants.\n\nFurther on, they reached the hall of **Utgarda-Loki**. Thor failed every test: draining a horn, lifting a cat, wrestling an old woman. Then the giant revealed the trick. The horn was linked to the sea, the cat was Jormungandr, and the old woman was Old Age herself. Thor had performed wonders without knowing it."
       },
       {
-        "titre": "La fin de Thor",
-        "texte": "Au Ragnarök, Thor affronte enfin le serpent Jörmungand. Il le tue. Mais le serpent a craché son venin. Thor fait neuf pas, puis tombe mort. Ses fils Módi et Magni survivront à la bataille et hériteront de Mjölnir. Thor reste donc le défenseur des dieux jusqu'au bout. Toute sa force, il l'emploie contre les géants et les monstres, depuis le premier jour jusqu'au dernier. Il est le protecteur des dieux et des hommes. Mais même le plus fort ne triomphe pas du destin."
+        "titre": "Thor's End",
+        "texte": "At Ragnarok, Thor finally faces Jormungandr. He kills the serpent. But the serpent has spat its venom. Thor takes nine steps, then falls dead.\n\nHis sons Modi and Magni will survive the battle and inherit Mjolnir.\n\nThor remains the defender of the gods to the very end. From the first day to the last, he turns all his strength against giants and monsters. But even the strongest cannot beat fate."
       }
     ],
     "a_retenir": [
-      "Thor est le fils d'Odin, le dieu le plus fort ; son char est tiré par deux boucs.",
-      "Mjölnir a été forgé par les nains Brokk et Eitri, avec un manche court à cause de Loki.",
-      "Thor tue des géants mais ne tue pas Jörmungand à la pêche : le serpent survit.",
-      "Chez Útgarda-Loki, ses épreuves cachaient des forces plus grandes que lui.",
-      "Au Ragnarök, il tue Jörmungand et meurt de son venin."
+      "Thor is Odin's son and the strongest god; two goats pull his chariot.",
+      "Mjolnir was forged by the dwarves Brokk and Eitri, with a short handle because of Loki.",
+      "Thor kills many giants but not Jormungandr on his fishing trip: the serpent survives.",
+      "At Utgarda-Loki's hall, his tests hid forces greater than himself.",
+      "At Ragnarok he kills Jormungandr and dies of its venom."
     ],
     "personnages": [
       "thor",
@@ -532,18 +607,18 @@
     ],
     "quiz": [
       {
-        "q": "Comment s'appellent les deux boucs qui tirent le char de Thor ?",
+        "q": "What are the names of the two goats that pull Thor's chariot?",
         "choix": [
-          "Huginn et Muninn",
-          "Tanngnjóstr et Tanngrisnir",
-          "Sköll et Hati",
-          "Geri et Freki"
+          "Huginn and Muninn",
+          "Tanngnjost and Tanngrisnir",
+          "Skoll and Hati",
+          "Geri and Freki"
         ],
         "bonne": 1,
-        "explication": "Tanngnjóstr et Tanngrisnir tirent son char."
+        "explication": "Tanngnjost and Tanngrisnir pull his chariot."
       },
       {
-        "q": "Qui coupe les cheveux de Sif ?",
+        "q": "Who cuts off Sif's hair?",
         "choix": [
           "Loki",
           "Heimdall",
@@ -551,67 +626,84 @@
           "Brokk"
         ],
         "bonne": 0,
-        "explication": "Loki les coupe, puis fait fabriquer des cheveux d'or par les nains."
+        "explication": "Loki cuts it off, then has the dwarves make her new hair of gold."
       },
       {
-        "q": "Que devient Jörmungand après la pêche de Thor ?",
+        "q": "What happens to Jormungandr after Thor's fishing trip?",
         "choix": [
-          "Thor lui coupe la tête",
-          "Il s'enfuit dans le ciel",
-          "Il replonge dans la mer et survit",
-          "Il est enchaîné sous Midgard"
+          "Thor cuts off its head",
+          "It flees into the sky",
+          "It sinks back into the sea and survives",
+          "It is chained under Midgard"
         ],
         "bonne": 2,
-        "explication": "Hymir coupe la ligne et le serpent replonge ; il reviendra au Ragnarök."
+        "explication": "Hymir cuts the line and the serpent sinks back; it will return at Ragnarok."
       },
       {
-        "q": "Comment Thor meurt-il au Ragnarök ?",
+        "q": "How does Thor die at Ragnarok?",
         "choix": [
-          "Dévoré par Fenrir",
-          "Tué par Surt",
-          "Écrasé par Útgarda-Loki",
-          "Du venin de Jörmungand, après neuf pas"
+          "Devoured by Fenrir",
+          "Killed by Surtr",
+          "Crushed by Utgarda-Loki",
+          "From Jormungandr's venom, after nine steps"
         ],
         "bonne": 3,
-        "explication": "Il tue le serpent, fait neuf pas et meurt de son venin."
+        "explication": "He kills the serpent, takes nine steps and dies of its venom."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 21, 42, 44-48 et 51",
-      "Edda de Snorri, Skáldskaparmál, récits des trésors des dieux, de Hrungnir et de Geirröd",
-      "Edda poétique, Þrymskviða"
+      "Snorri's Edda, Gylfaginning, ch. 21, 42, 44-48 and 51",
+      "Snorri's Edda, Skaldskaparmal, the treasures of the gods, Hrungnir and Geirrod",
+      "Poetic Edda, Thrymskvida"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Thor (Ryan Hurst) is a hulking, hard-drinking brawler, married to Sif and father of Thrud, Magni and Modi. The games break the myth on purpose: Kratos and Atreus kill Magni and Modi in the 2018 game, and (spoiler) Odin kills Thor, after which Thrud takes up Mjolnir. In the sources, Thor dies fighting Jormungandr, and Magni and Modi survive Ragnarok to inherit the hammer."
+      },
+      {
+        "work": "Marvel's Thor films (2011-2022)",
+        "type": "film",
+        "note": "Chris Hemsworth's Thor is the son of Odin and Frigga, with Loki as his adopted brother. In the myths his mother is the giantess Jord, and Loki is Odin's blood-brother rather than Thor's brother."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "Gaiman retells the goats, Thjalfi and Roskva, and the humiliating contests at Utgarda-Loki's hall. One change: in his version Loki talks Thjalfi into breaking the goat's bone, while Snorri only says that Thjalfi did it."
+      }
     ]
   },
   {
     "id": "loki",
     "chapitre": 2,
-    "titre": "Loki, le rusé qui change de forme",
-    "accroche": "Beau, malin, changeant : Loki tire les dieux d'affaire et les met en danger.",
+    "titre": "Loki, the Shape-Shifting Trickster",
+    "accroche": "Handsome, clever and impossible to pin down: Loki gets the gods out of trouble, and into it.",
     "duree": 6,
     "sections": [
       {
-        "titre": "Un géant parmi les dieux",
-        "texte": "Loki est le fils du géant Fárbauti et de Laufey. Pourtant, il vit parmi les Ases. D'après Snorri, il est beau à voir, mais de mauvais caractère, et très changeant. Il est le frère de sang d'Odin : dans la Lokasenna, Loki lui rappelle qu'ils ont jadis mêlé leur sang. Il a épousé **Sigyn**, avec qui il a deux fils, Narfi et Váli. Snorri dit aussi qu'il est plus rusé que les autres dieux et qu'il sait toujours trouver une astuce. Mais cette astuce a souvent un prix."
+        "titre": "A Giant Among the Gods",
+        "texte": "**Loki** is the son of the giant Farbauti and of Laufey. Even so, he lives among the Aesir. According to Snorri, he is handsome to look at, but ill-natured and very fickle.\n\nHe is Odin's blood-brother: in the Lokasenna, Loki reminds him that long ago they mixed their blood.\n\nHe married **Sigyn**, and they had two sons, Narfi and Vali. Snorri adds that Loki is craftier than the other gods and always finds a trick. But his tricks usually come with a price tag."
       },
       {
-        "titre": "Père de monstres, mère de Sleipnir",
-        "texte": "Avec la géante **Angrboda**, Loki a trois enfants : le loup Fenrir, le serpent Jörmungand et Hel. Les dieux les prirent chez eux. Le serpent fut jeté dans la mer, où il grandit jusqu'à entourer la terre. Hel fut envoyée au royaume des morts. Loki est aussi la mère de **Sleipnir**. Pendant la construction de la muraille d'Ásgard, il se changea en jument pour attirer l'étalon du géant bâtisseur. Pour finir, il donna naissance à Sleipnir, le cheval gris à huit jambes. Odin le reçut en cadeau."
+        "titre": "Father of Monsters, Mother of Sleipnir",
+        "texte": "With the giantess **Angrboda**, Loki had three children: the wolf Fenrir, the serpent Jormungandr and Hel. The gods took them in hand. The serpent was thrown into the sea, where it grew until it circled the whole earth. Hel was sent to rule the land of the dead.\n\nLoki is also the mother of **Sleipnir**. While Asgard's wall was being built, he turned himself into a mare to lure away the giant builder's stallion.\n\nSome time later he gave birth to Sleipnir, the grey eight-legged horse, the best of all horses, who became Odin's mount."
       },
       {
-        "titre": "Trésors, pommes et problèmes",
-        "texte": "Les histoires de Loki mêlent bêtises et sauvetages. Il coupe les cheveux de Sif, puis obtient des nains les plus beaux trésors des dieux. Avec Odin et Hœnir, il tue la loutre Otr, et les dieux doivent payer une rançon d'or. Il livre Idunn au géant Thjazi, puis la ramène, sous l'apparence d'un faucon. Il vole le collier de Freyja, fait rire Skadi avec une chèvre et suit Thor chez le géant Thrym. À chaque fois, il crée un problème, puis trouve une solution. C'est pour cela que les dieux le gardent près d'eux, tout en s'en méfiant."
+        "titre": "Treasures, Apples and Trouble",
+        "texte": "Loki's stories mix blunders and rescues. He cuts off Sif's hair, then gets the dwarves to make the gods' finest treasures. With Odin and Hoenir he kills the otter Otr, and the gods must pay a ransom in gold.\n\nHe hands Idunn over to the giant Thjazi, then brings her back in the shape of a falcon. He steals Freyja's necklace, makes Skadi laugh with the help of a goat and goes with Thor to the giant Thrym's hall.\n\nEach time, he creates the problem and then finds the fix. That is why the gods keep him close, and never fully trust him."
       },
       {
-        "titre": "Le maître des métamorphoses",
-        "texte": "Loki change de forme avec une grande facilité. Il devient jument, mouche, faucon, saumon et même phoque. Il peut aussi prendre l'apparence d'une femme. À chaque fois, il se sert de ce don pour tromper un géant, voler un objet ou s'enfuir. Mais ses ruses finissent par se retourner contre lui. À la fin, il fera un geste que les dieux ne lui pardonneront pas. Nous le verrons plus loin, dans les histoires de la mort de Baldr et du châtiment de Loki."
+        "titre": "Master of Transformations",
+        "texte": "Loki changes shape with ease. He becomes a mare, a fly, a falcon, a salmon and even a seal. He can also take the form of a woman.\n\nEach time he uses this gift to fool a giant, steal an object or escape. But his tricks end up turning against him.\n\nIn the end he will do something the gods will never forgive. We will see it later, in the stories of Baldr's death and Loki's punishment."
       }
     ],
     "a_retenir": [
-      "Loki est le fils des géants Fárbauti et Laufey, et le frère de sang d'Odin.",
-      "Son épouse est Sigyn ; avec Angrboda, il a Fenrir, Jörmungand et Hel.",
-      "Il est la mère de Sleipnir, né quand Loki était jument.",
-      "Il peut devenir jument, mouche, faucon, saumon ou phoque.",
-      "Il aide souvent les dieux, mais il les met aussi en danger."
+      "Loki is the son of the giants Farbauti and Laufey, and Odin's blood-brother.",
+      "His wife is Sigyn; with Angrboda he fathers Fenrir, Jormungandr and Hel.",
+      "He is the mother of Sleipnir, born while Loki was a mare.",
+      "He can become a mare, a fly, a falcon, a salmon or a seal.",
+      "He often helps the gods, but he also puts them in danger."
     ],
     "personnages": [
       "loki",
@@ -642,7 +734,7 @@
     ],
     "quiz": [
       {
-        "q": "Qui est l'épouse de Loki ?",
+        "q": "Who is Loki's wife?",
         "choix": [
           "Frigg",
           "Sigyn",
@@ -650,78 +742,95 @@
           "Skadi"
         ],
         "bonne": 1,
-        "explication": "Sigyn est l'épouse de Loki, mère de Narfi et de Váli."
+        "explication": "Sigyn is Loki's wife and the mother of Narfi and Vali."
       },
       {
-        "q": "Quels sont les enfants de Loki et d'Angrboda ?",
+        "q": "Who are the children of Loki and Angrboda?",
         "choix": [
-          "Fenrir, Jörmungand et Hel",
-          "Magni, Módi et Thrúd",
-          "Ask, Embla et Líf",
-          "Sleipnir, Gullinbursti et Draupnir"
+          "Fenrir, Jormungandr and Hel",
+          "Magni, Modi and Thrud",
+          "Ask, Embla and Lif",
+          "Sleipnir, Gullinbursti and Draupnir"
         ],
         "bonne": 0,
-        "explication": "Le loup, le serpent et Hel sont les enfants d'Angrboda et de Loki."
+        "explication": "The wolf, the serpent and Hel are the children of Angrboda and Loki."
       },
       {
-        "q": "Sous quelle forme Loki met-il Sleipnir au monde ?",
+        "q": "In what shape does Loki give birth to Sleipnir?",
         "choix": [
-          "Un aigle",
-          "Un saumon",
-          "Une jument",
-          "Un phoque"
+          "An eagle",
+          "A salmon",
+          "A mare",
+          "A seal"
         ],
         "bonne": 2,
-        "explication": "Loki, changé en jument, donne naissance à Sleipnir."
+        "explication": "Loki, in the shape of a mare, gives birth to Sleipnir."
       },
       {
-        "q": "Selon la Lokasenna, quel lien unit Odin et Loki ?",
+        "q": "According to the Lokasenna, what bond unites Odin and Loki?",
         "choix": [
-          "Père et fils",
-          "Oncle et neveu",
-          "Maître et serviteur",
-          "Frères de sang"
+          "Father and son",
+          "Uncle and nephew",
+          "Master and servant",
+          "Blood-brothers"
         ],
         "bonne": 3,
-        "explication": "Loki rappelle à Odin qu'ils ont mêlé leur sang."
+        "explication": "Loki reminds Odin that they once mixed their blood."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 33, 34 et 42",
-      "Edda poétique, Lokasenna, str. 9",
-      "Edda de Snorri, Skáldskaparmál, récits d'Idunn et de Thjazi, des trésors des dieux et d'Otr"
+      "Snorri's Edda, Gylfaginning, ch. 33, 34 and 42",
+      "Poetic Edda, Lokasenna, st. 9",
+      "Snorri's Edda, Skaldskaparmal, the stories of Idunn and Thjazi, the treasures of the gods and Otr"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "(spoiler) The final twist reveals that Atreus is the one the giants call Loki. His mother Faye is Laufey, as in the myths, but his father is Kratos rather than the giant Farbauti, and he starts out as a sincere, loyal boy, not the trickster of the sources. In Ragnarök (2022) he befriends the young giantess Angrboda, and the family's wolf is named Fenrir."
+      },
+      {
+        "work": "Marvel's Thor films and Loki (2011-2023)",
+        "type": "film",
+        "note": "Tom Hiddleston's Loki is a Frost Giant baby abandoned by his father Laufey and adopted by Odin, which makes him Thor's adopted brother. The myths make Laufey Loki's mother, not his father, and Loki is Odin's blood-brother, not his son. Marvel also gives Odin a daughter named Hela, while the mythical Hel is Loki's daughter."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "(spoiler) Basim turns out to be a reincarnation of Loki and seeks revenge on Odin (Eivor) for the imprisonment of his son Fenrir. The anger over Fenrir echoes the myths, but the reincarnation plot and the Isu science fiction belong to the series."
+      }
     ]
   },
   {
     "id": "freyja",
     "chapitre": 2,
-    "titre": "Freyja, la dame aux larmes d'or",
-    "accroche": "Déesse vane au char de chats, elle pleure son mari en larmes d'or rouge et refuse d'épouser un géant.",
+    "titre": "Freyja, the Lady of Golden Tears",
+    "accroche": "A Vanir goddess with a chariot pulled by cats, she weeps tears of red gold for her husband and refuses to marry a giant.",
     "duree": 6,
     "sections": [
       {
-        "titre": "Une déesse vane",
-        "texte": "Freyja est l'une des déesses les plus célèbres. Elle est une **Vane**, la fille de Njörd, et la sœur de Freyr. Elle est l'épouse d'Ód. On la prie pour l'amour. À sa halle, **Sessrúmnir**, dans le Fólkvang, elle reçoit la moitié des guerriers morts au combat. L'autre moitié va chez Odin. Quand elle va au combat, elle s'y rend dans un char tiré par deux chats. Dans la Grímnismál, Odin dit que Freyja choisit chaque jour la moitié des morts, et qu'il garde l'autre moitié pour lui."
+        "titre": "A Vanir Goddess",
+        "texte": "**Freyja** is one of the most famous goddesses of all. She is one of the **Vanir**, the daughter of Njord and the sister of Freyr. She is married to Od. People pray to her for love.\n\nIn her hall, **Sessrumnir**, in the field of Folkvang, she receives half of the warriors who die in battle. The other half go to Odin.\n\nWhen she rides to war, she travels in a chariot pulled by two cats. In the Grimnismal, Odin says that Freyja chooses half the slain every day, and he keeps the other half."
       },
       {
-        "titre": "Les larmes d'or rouge",
-        "texte": "Ód, l'époux de Freyja, partit un jour pour des pays lointains. Freyja resta seule et se mit à pleurer. Ses larmes devinrent de l'or rouge. Elle partit alors à sa recherche, sous bien des noms, à travers tous les peuples. Snorri note qu'on appelle encore l'or « larmes de Freyja ». Elle eut une fille, Hnoss, si belle que tout ce qui est beau et précieux est appelé d'après elle. Les textes ne disent pas si Ód est revenu. Ils retiennent seulement le chagrin de Freyja et ces larmes précieuses."
+        "titre": "Tears of Red Gold",
+        "texte": "Od, Freyja's husband, once left for distant lands. Freyja stayed behind and wept, and her tears turned to red gold.\n\nShe then set out to find him, travelling among strange peoples under many different names. Snorri notes that gold is still called \"Freyja's tears\".\n\nShe had a daughter, Hnoss, so lovely that anything beautiful and precious is named after her. The texts never say whether Od came back. They only remember Freyja's grief and her golden tears."
       },
       {
-        "titre": "Un collier, un manteau, de la magie",
-        "texte": "Freyja possède le collier **Brísingamen**. Un jour, Loki le vola. Heimdall le reprit après un combat où tous deux avaient pris la forme de phoques. Elle possède aussi un manteau de plumes de faucon, qui permet de voler. Elle le prête à Loki, qui s'en sert pour retrouver le marteau de Thor. Enfin, la saga des Ynglingar dit que Freyja a enseigné aux Ases la magie du **seiðr**. Cette magie permet de connaître l'avenir et d'agir sur le sort des gens. Les Ases ne la pratiquaient pas avant elle : c'est Freyja qui la leur a apportée de chez les Vanes."
+        "titre": "A Necklace, a Cloak and Magic",
+        "texte": "Freyja owns the necklace **Brisingamen**. Loki once stole it, and Heimdall won it back after a fight in which both of them had taken the shape of seals.\n\nShe also owns a cloak of falcon feathers that lets its wearer fly. She lends it to Loki, who uses it to track down Thor's stolen hammer.\n\nFinally, the Ynglinga saga says Freyja taught the Aesir the magic called **seidr**, a sorcery for reading the future and bending people's fate. The Aesir did not practise it before her: Freyja brought it from the Vanir."
       },
       {
-        "titre": "Freyja refuse d'être mariée",
-        "texte": "Plusieurs fois, des géants veulent Freyja pour épouse. Quand un bâtisseur proposa de relever la muraille d'Ásgard, il réclama Freyja, le Soleil et la Lune en paiement. Les dieux acceptèrent, mais à des conditions presque impossibles, et le marché échoua. Plus tard, le géant Thrym vola Mjölnir et exigea Freyja en échange. Quand on lui proposa cet échange, Freyja entra dans une telle colère que les halles des Ases tremblèrent et que son collier Brísingamen se brisa. Elle refusa net. C'est Thor, déguisé en mariée, qui alla à sa place. Pour les géants, Freyja reste hors de portée."
+        "titre": "Freyja Refuses to Be Married Off",
+        "texte": "Again and again, giants want Freyja as a bride. When a builder offered to raise Asgard's wall, he demanded Freyja, the sun and the moon as payment. The gods agreed, but on nearly impossible terms, and the deal fell through.\n\nLater the giant Thrym stole Mjolnir and demanded Freyja in exchange. When the gods put the deal to her, she flew into such a rage that the halls of the Aesir shook and her necklace Brisingamen burst apart.\n\nShe flatly refused. It was Thor, dressed as a bride, who went in her place. For the giants, Freyja stays out of reach."
       }
     ],
     "a_retenir": [
-      "Freyja est une Vane, fille de Njörd, sœur de Freyr, épouse d'Ód.",
-      "Elle reçoit la moitié des morts au combat à Fólkvang, dans la salle Sessrúmnir.",
-      "Elle voyage en char tiré par deux chats.",
-      "Ses larmes d'or rouge disent sa tristesse du départ d'Ód.",
-      "Elle a enseigné la magie du seiðr aux Ases et refuse d'épouser les géants."
+      "Freyja is one of the Vanir, Njord's daughter, Freyr's sister and Od's wife.",
+      "She receives half of the battle dead at Folkvang, in the hall Sessrumnir.",
+      "She travels in a chariot pulled by two cats.",
+      "Her tears of red gold show her grief when Od leaves.",
+      "She taught seidr magic to the Aesir and refuses to marry giants."
     ],
     "personnages": [
       "freyja",
@@ -741,88 +850,100 @@
     ],
     "quiz": [
       {
-        "q": "De quelle famille de dieux est Freyja ?",
+        "q": "Which family of gods does Freyja belong to?",
         "choix": [
-          "Ases",
-          "Vanes",
-          "Géants",
-          "Nains"
+          "Aesir",
+          "Vanir",
+          "Giants",
+          "Dwarves"
         ],
         "bonne": 1,
-        "explication": "Freyja est une Vane, fille de Njörd."
+        "explication": "Freyja is one of the Vanir, the daughter of Njord."
       },
       {
-        "q": "Comment s'appelle sa salle dans le Fólkvang ?",
+        "q": "What is the name of her hall in Folkvang?",
         "choix": [
-          "Sessrúmnir",
+          "Sessrumnir",
           "Fensalir",
           "Bilskirnir",
-          "Himinbjörg"
+          "Himinbjorg"
         ],
         "bonne": 0,
-        "explication": "La salle de Freyja s'appelle Sessrúmnir."
+        "explication": "Freyja's hall is called Sessrumnir."
       },
       {
-        "q": "Quels animaux tirent le char de Freyja ?",
+        "q": "Which animals pull Freyja's chariot?",
         "choix": [
-          "Deux boucs",
-          "Deux loups",
-          "Deux chats",
-          "Deux corbeaux"
+          "Two goats",
+          "Two wolves",
+          "Two cats",
+          "Two ravens"
         ],
         "bonne": 2,
-        "explication": "Deux chats tirent son char."
+        "explication": "Two cats pull her chariot."
       },
       {
-        "q": "En quoi se changent les larmes de Freyja ?",
+        "q": "What do Freyja's tears turn into?",
         "choix": [
-          "En sang",
-          "En argent",
-          "En hydromel",
-          "En or rouge"
+          "Blood",
+          "Silver",
+          "Mead",
+          "Red gold"
         ],
         "bonne": 3,
-        "explication": "Ses larmes deviennent de l'or rouge."
+        "explication": "Her tears turn into red gold."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 24, 35 et 42",
-      "Edda poétique, Grímnismál, str. 14",
-      "Edda poétique, Þrymskviða (prêt du manteau de plumes ; str. 13 pour la colère de Freyja)",
-      "Edda de Snorri, Skáldskaparmál, épisode du Brísingamen (d'après la Húsdrápa)",
-      "Snorri Sturluson, Saga des Ynglingar, ch. 4"
+      "Snorri's Edda, Gylfaginning, ch. 24, 35 and 42",
+      "Poetic Edda, Grimnismal, st. 14",
+      "Poetic Edda, Thrymskvida (the loan of the feather cloak; st. 13 for Freyja's rage)",
+      "Snorri's Edda, Skaldskaparmal, the Brisingamen episode (after the Husdrapa)",
+      "Snorri Sturluson, Ynglinga saga, ch. 4"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) and God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Freya is a Vanir witch and former queen of the Valkyries, whose magic Odin tried to corrupt, which fits the Freyja who brought seidr to the gods. But the games make her Odin's ex-wife and Baldur's mother, which merges her with Frigg, and Ragnarök makes Freyr her twin. The sources keep Frigg and Freyja apart, give Freyja the husband Od, and never call her and Freyr twins."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "Freyja is at the centre of two of Gaiman's chapters: the builder who demands her, the sun and the moon for Asgard's wall, and Thrym, who steals Mjolnir to get her as a bride. Both follow the medieval sources closely."
+      }
     ]
   },
   {
     "id": "freyr-njord",
     "chapitre": 2,
-    "titre": "Freyr et Njörd, dieux de la mer et des récoltes",
-    "accroche": "Un père qui aime la mer, un fils qui tombe amoureux d'une géante : les dieux vanes chez les Ases.",
+    "titre": "Freyr and Njord, Gods of the Sea and the Harvest",
+    "accroche": "A father who loves the sea and a son who falls for a giantess: the Vanir gods among the Aesir.",
     "duree": 6,
     "sections": [
       {
-        "titre": "Njörd, le dieu de la mer",
-        "texte": "Njörd est un Vane. Il a été élevé à Vanaheim, puis donné en otage aux Ases à la fin de la guerre. Snorri dit qu'il règne sur le vent, calme la mer et le feu. On le prie pour la navigation et la pêche. Il est très riche : il peut donner la fortune à qui l'invoque. Il vit à **Nóatún**, au bord de la mer. Ses enfants sont Freyr et Freyja. Njörd aime le bruit des vagues et le chant des cygnes. Mais on le marie à une déesse qui n'aime que la montagne."
+        "titre": "Njord, God of the Sea",
+        "texte": "**Njord** is one of the Vanir. He grew up in Vanaheim and was handed over to the Aesir as a hostage at the end of the war. Snorri says he rules the wind and calms the sea and fire. Sailors and fishermen pray to him.\n\nHe is very rich and can grant wealth to anyone who calls on him. He lives in **Noatun**, by the sea. His children are Freyr and Freyja.\n\nNjord loves the sound of the waves and the song of the swans. Unfortunately, he ends up married to a goddess who loves nothing but the mountains."
       },
       {
-        "titre": "Njörd et Skadi",
-        "texte": "Skadi, fille du géant Thjazi, vint à Ásgard réclamer réparation pour son père. Les dieux lui offrirent de choisir un époux, en ne voyant que les pieds. Skadi espérait Baldr, mais elle choisit Njörd. Le couple ne put s'entendre. Ils passèrent neuf nuits à Thrymheim, la montagne de Skadi. Njörd détestait les loups qui hurlaient. Puis neuf nuits à Nóatún, au bord de la mer. Skadi ne supportait pas le cri des oiseaux. Ils se séparèrent : elle retourna à la montagne, lui à la mer."
+        "titre": "Njord and Skadi",
+        "texte": "Skadi, daughter of the giant Thjazi, came to Asgard to demand compensation for her father's death. The gods let her choose a husband, but she could see only the candidates' feet. Skadi hoped for Baldr, but she picked Njord.\n\nThe marriage did not work. They spent nine nights at Thrymheim, Skadi's mountain home, and Njord hated the howling of the wolves. Then nine nights at Noatun, by the sea, and Skadi could not stand the screaming of the birds.\n\nThey parted: she went back to her mountains, he to his sea."
       },
       {
-        "titre": "Freyr, dieu de la pluie et des récoltes",
-        "texte": "Freyr, fils de Njörd, est l'un des plus grands dieux. Snorri dit qu'il commande à la pluie, au soleil et aux récoltes. On le prie pour la paix et l'abondance. Les dieux lui offrirent **Álfheim** comme cadeau de première dent. Il possède le bateau Skídbladnir, qui peut se plier comme un mouchoir, et le sanglier Gullinbursti, aux soies d'or. Ces trésors viennent des nains. Freyr est un dieu doux, qui aime la paix. Mais la passion va le mettre à l'épreuve."
+        "titre": "Freyr, God of Rain and Harvest",
+        "texte": "**Freyr**, Njord's son, is one of the greatest gods. Snorri says he rules rain, sunshine and the fruits of the earth. People pray to him for peace and plenty.\n\nThe gods gave him **Alfheim** as a gift for cutting his first tooth. He owns the ship Skidbladnir, which can be folded up like a cloth, and the boar Gullinbursti with its golden bristles. Both treasures were made by dwarves.\n\nFreyr is a gentle, peace-loving god. But passion is about to put him to the test."
       },
       {
-        "titre": "Freyr et Gerd",
-        "texte": "Un jour, Freyr s'assit sur le trône Hlidskjálf, d'où l'on voit tous les mondes. Il aperçut au loin la belle Gerd, une géante du Jötunheim. Il tomba amoureux. Il resta malade de désir, sans parler ni manger. Son serviteur **Skírnir** accepta d'aller la demander en mariage. En échange, Freyr lui donna son épée. Gerd finit par accepter, au bout de neuf nuits. Mais Freyr s'est ainsi privé de son arme. Au Ragnarök, il combattra sans épée contre Surt, et il y mourra. L'amour a un prix."
+        "titre": "Freyr and Gerd",
+        "texte": "One day Freyr sat on Hlidskjalf, the high seat from which all the worlds can be seen. Far away he spotted the beautiful Gerd, a giantess of Jotunheim, and fell in love on the spot. He became sick with longing, unable to speak or eat.\n\nHis servant **Skirnir** agreed to go and ask for her hand. In return, Freyr gave him his sword. Gerd finally agreed to meet Freyr after nine nights.\n\nBut Freyr had given away his weapon. At Ragnarok he will fight Surtr without a sword, and he will die there. Love has its price."
       }
     ],
     "a_retenir": [
-      "Njörd est un Vane qui règne sur le vent et la mer et vit à Nóatún.",
-      "Son mariage avec Skadi échoue : lui aime la mer, elle la montagne.",
-      "Freyr, son fils, commande à la pluie, au soleil et aux récoltes.",
-      "Freyr possède Skídbladnir et le sanglier Gullinbursti.",
-      "Il donne son épée à Skírnir pour obtenir Gerd, et combat sans épée au Ragnarök."
+      "Njord is one of the Vanir; he rules the wind and sea and lives in Noatun.",
+      "His marriage to Skadi fails: he loves the sea, she loves the mountains.",
+      "His son Freyr rules rain, sunshine and harvests.",
+      "Freyr owns Skidbladnir and the boar Gullinbursti.",
+      "He gives his sword to Skirnir to win Gerd, and fights without a sword at Ragnarok."
     ],
     "personnages": [
       "njord",
@@ -841,87 +962,99 @@
     ],
     "quiz": [
       {
-        "q": "Où vit Njörd ?",
+        "q": "Where does Njord live?",
         "choix": [
           "Thrymheim",
-          "Nóatún",
-          "Ásgard",
-          "Muspellheim"
+          "Noatun",
+          "Asgard",
+          "Muspelheim"
         ],
         "bonne": 1,
-        "explication": "Njörd vit à Nóatún, près de la mer."
+        "explication": "Njord lives in Noatun, by the sea."
       },
       {
-        "q": "Qui Freyr envoie-t-il demander la main de Gerd ?",
+        "q": "Whom does Freyr send to ask for Gerd's hand?",
         "choix": [
-          "Skírnir",
+          "Skirnir",
           "Heimdall",
           "Loki",
           "Tyr"
         ],
         "bonne": 0,
-        "explication": "Freyr envoie son serviteur Skírnir et lui donne son épée."
+        "explication": "Freyr sends his servant Skirnir and gives him his sword."
       },
       {
-        "q": "Combien de nuits Njörd et Skadi passent-ils d'abord à la montagne ?",
+        "q": "How many nights do Njord and Skadi first spend in the mountains?",
         "choix": [
-          "Trois",
-          "Sept",
-          "Neuf",
-          "Douze"
+          "Three",
+          "Seven",
+          "Nine",
+          "Twelve"
         ],
         "bonne": 2,
-        "explication": "Ils passent neuf nuits à la montagne, puis neuf à la mer."
+        "explication": "They spend nine nights in the mountains, then nine by the sea."
       },
       {
-        "q": "Pourquoi Freyr combat-il sans épée au Ragnarök ?",
+        "q": "Why does Freyr fight without a sword at Ragnarok?",
         "choix": [
-          "Il l'a perdue au combat",
-          "Elle a fondu dans le feu de Surt",
-          "Odin la lui a prise",
-          "Il l'a donnée à Skírnir"
+          "He lost it in battle",
+          "It melted in Surtr's fire",
+          "Odin took it from him",
+          "He gave it to Skirnir"
         ],
         "bonne": 3,
-        "explication": "Il a donné son épée à Skírnir pour obtenir Gerd."
+        "explication": "He gave his sword to Skirnir to win Gerd."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 23, 24, 37 et 51",
-      "Edda poétique, Skírnismál",
-      "Edda poétique, Grímnismál, str. 5",
-      "Edda poétique, Vafþrúðnismál, str. 39"
+      "Snorri's Edda, Gylfaginning, ch. 23, 24, 37 and 51",
+      "Poetic Edda, Skirnismal",
+      "Poetic Edda, Grimnismal, st. 5",
+      "Poetic Edda, Vafthrudnismal, st. 39"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Freyr is Freya's twin brother (the sources never say they are twins) and leads a Vanir resistance against Odin in Vanaheim. (spoiler) In the final battle he sacrifices himself so the others can escape while Surtr destroys Asgard: a nod to his mythical death at Ragnarok, where Surtr kills him."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "Gaiman retells Freyr's love for Gerd: Skirnir goes to woo her in exchange for Freyr's sword, and she agrees to meet Freyr at Barri. A faithful version of the Skirnismal story behind this lesson."
+      }
     ]
   },
   {
     "id": "tyr",
     "chapitre": 2,
-    "titre": "Tyr, le dieu qui donna sa main",
-    "accroche": "Le plus brave des dieux a posé sa main dans la gueule d'un loup géant, en sachant qu'il la perdrait.",
+    "titre": "Tyr, the God Who Gave His Hand",
+    "accroche": "The bravest of the gods put his hand in a giant wolf's jaws, knowing full well he would lose it.",
     "duree": 5,
     "sections": [
       {
-        "titre": "Le plus brave",
-        "texte": "Tyr est le fils d'Odin. Snorri dit qu'il est le plus audacieux et le plus courageux des dieux. C'est de lui que dépend la victoire dans les combats. Pour cela, les guerriers l'invoquent. On dit d'un homme très brave qu'il est « vaillant comme Tyr ». Mais Snorri ajoute une précision : on ne l'appelle pas faiseur de paix. Il est dieu de la guerre et du courage. C'est un dieu à une seule main, et nous allons voir pourquoi."
+        "titre": "The Bravest",
+        "texte": "**Tyr** is Odin's son. Snorri calls him the boldest and bravest of the gods. Victory in battle depends on him, so warriors call on him. A truly fearless man is said to be \"Tyr-valiant\".\n\nBut Snorri adds a pointed detail: nobody calls Tyr a peacemaker. He is the god of war and courage.\n\nHe is also a god with only one hand. Here is why."
       },
       {
-        "titre": "Le loup grandit",
-        "texte": "Les dieux ont recueilli le loup **Fenrir**, fils de Loki, et l'ont élevé à Ásgard. Mais personne n'osait lui donner à manger, sauf Tyr. Le loup grandit à vue d'œil. Les dieux apprirent que le destin le destinait à leur nuire. Ils décidèrent de l'enchaîner. Ils lui proposèrent un premier jeu de force avec une chaîne, Lœðingr. Il la brisa. Une deuxième, Drómi, plus forte. Il la brisa aussi, d'un seul mouvement. Les dieux commencèrent à craindre qu'on ne puisse plus jamais le lier."
+        "titre": "The Wolf Grows",
+        "texte": "The gods took in the wolf **Fenrir**, Loki's son, and raised him in Asgard. Nobody dared to feed him except Tyr. The wolf grew at an alarming rate, and the gods learned from prophecies that he was destined to bring them harm. They decided to chain him.\n\nThey offered him a test of strength with a first chain, Loeding. He snapped it. Then a second, stronger one, Dromi. He broke that one too, with a single heave.\n\nThe gods began to fear that nothing could ever hold him."
       },
       {
-        "titre": "Gleipnir, le lien magique",
-        "texte": "Les dieux envoyèrent Skírnir chez les nains. Ceux-ci fabriquèrent **Gleipnir**, un lien fin comme un ruban de soie, mais plus solide que le fer. Il était fait de six choses : le bruit des pas d'un chat, la barbe d'une femme, les racines d'une montagne, les tendons d'un ours, le souffle d'un poisson et la salive d'un oiseau. Fenrir se méfia. Il accepta d'être lié à une condition : qu'un dieu mette sa main dans sa gueule, en gage de bonne foi. Les dieux se turent. Seul Tyr avança."
+        "titre": "Gleipnir, the Magic Fetter",
+        "texte": "The gods sent Skirnir to the dwarves. The dwarves made **Gleipnir**, a fetter as smooth and soft as a silk ribbon, yet stronger than iron. It was made of six things: the sound of a cat's footsteps, a woman's beard, the roots of a mountain, the sinews of a bear, the breath of a fish and the spit of a bird.\n\nFenrir smelled a trap. He agreed to be bound on one condition: that a god put a hand in his mouth as a pledge of good faith.\n\nThe gods fell silent. Only Tyr stepped forward."
       },
       {
-        "titre": "La main perdue",
-        "texte": "Tyr plaça sa main droite dans la gueule du loup. Les dieux lièrent Fenrir avec Gleipnir. Plus il tirait, plus le lien se resserrait. Les dieux éclatèrent de rire, tous sauf Tyr, car il perdit sa main : le loup la mordit. Depuis, Tyr n'a plus qu'une main. Au Ragnarök, il se battra contre le chien Garm, et tous deux s'entretueront. Il a payé de sa main la sécurité des dieux. C'est pour cela qu'on le tient pour le plus brave."
+        "titre": "The Lost Hand",
+        "texte": "Tyr placed his right hand in the wolf's jaws, and the gods bound Fenrir with Gleipnir. The harder he pulled, the tighter it got.\n\nAll the gods burst out laughing, except Tyr, because he lost his hand: the wolf bit it off. Ever since, Tyr has had only one hand.\n\nAt Ragnarok he will fight the hound Garm, and the two will kill each other. He paid for the gods' safety with his own hand. That is why he is counted the bravest of them all."
       }
     ],
     "a_retenir": [
-      "Tyr est le fils d'Odin, dieu du courage et de la victoire au combat.",
-      "Il est le seul à oser nourrir le loup Fenrir.",
-      "Gleipnir est fait de six choses impossibles, comme la barbe d'une femme.",
-      "Tyr met sa main dans la gueule de Fenrir en gage et la perd.",
-      "Au Ragnarök, Tyr et le chien Garm s'entretuent."
+      "Tyr is Odin's son, the god of courage and victory in battle.",
+      "He is the only one who dares to feed the wolf Fenrir.",
+      "Gleipnir is made of six impossible things, such as a woman's beard.",
+      "Tyr puts his hand in Fenrir's mouth as a pledge and loses it.",
+      "At Ragnarok, Tyr and the hound Garm kill each other."
     ],
     "personnages": [
       "tyr",
@@ -935,89 +1068,101 @@
     ],
     "quiz": [
       {
-        "q": "Que met Tyr dans la gueule de Fenrir en gage ?",
+        "q": "What does Tyr put in Fenrir's mouth as a pledge?",
         "choix": [
-          "Sa lance",
-          "Sa main",
-          "Sa langue",
-          "Son œil"
+          "His spear",
+          "His hand",
+          "His tongue",
+          "His eye"
         ],
         "bonne": 1,
-        "explication": "Tyr met sa main droite dans la gueule du loup, qui la mord."
+        "explication": "Tyr puts his right hand in the wolf's mouth, and the wolf bites it off."
       },
       {
-        "q": "Qui est le père de Tyr selon Snorri ?",
+        "q": "Who is Tyr's father according to Snorri?",
         "choix": [
           "Thor",
           "Loki",
           "Odin",
-          "Njörd"
+          "Njord"
         ],
         "bonne": 2,
-        "explication": "Dans l'Edda de Snorri, Tyr est le fils d'Odin."
+        "explication": "In Snorri's Edda, Tyr is Odin's son."
       },
       {
-        "q": "Comment s'appelle le lien magique qui retient Fenrir ?",
+        "q": "What is the name of the magic fetter that holds Fenrir?",
         "choix": [
           "Gleipnir",
-          "Mjölnir",
+          "Mjolnir",
           "Draupnir",
           "Gungnir"
         ],
         "bonne": 0,
-        "explication": "Gleipnir est fabriqué par les nains avec six choses introuvables."
+        "explication": "Gleipnir is made by the dwarves from six things that cannot be found."
       },
       {
-        "q": "Contre qui Tyr s'entretue-t-il au Ragnarök ?",
+        "q": "Whom does Tyr kill, and get killed by, at Ragnarok?",
         "choix": [
-          "Surt",
+          "Surtr",
           "Fenrir",
-          "Nídhögg",
-          "Le chien Garm"
+          "Nidhogg",
+          "The hound Garm"
         ],
         "bonne": 3,
-        "explication": "Tyr et le chien Garm se tuent mutuellement."
+        "explication": "Tyr and the hound Garm kill each other."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning, ch. 25, 34 et 51",
-      "Edda de Snorri, Skáldskaparmál, section sur les noms de Tyr"
+      "Snorri's Edda, Gylfaginning, ch. 25, 34 and 51",
+      "Snorri's Edda, Skaldskaparmal, the section on Tyr's names"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) and God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Tyr is a peaceful god of war who travelled the world and was thought dead, killed by Odin for helping the giants. (spoiler) In Ragnarök the Tyr who joins Kratos is Odin in disguise, while the real one is still missing. That peace-loving Tyr is the opposite of Snorri's, who says that nobody calls Tyr a peacemaker."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "(spoiler) Eivor's brother Sigurd turns out to be a reincarnation of Tyr, and early on the seeress Valka shows a vision of him losing an arm before a giant wolf devours him: a clear nod to Tyr's hand in Fenrir's jaws. In the myths Tyr loses only his hand, and he dies fighting the hound Garm, not the wolf."
+      }
     ]
   },
   {
     "id": "heimdall",
     "chapitre": 2,
-    "titre": "Heimdall, le gardien du pont Bifröst",
-    "accroche": "Il entend l'herbe pousser et voit à cent lieues. Mais il est aussi, dit-on, le père des trois peuples.",
+    "titre": "Heimdall, Guardian of the Bifrost",
+    "accroche": "He hears grass growing and sees a hundred leagues away. He is also, they say, the father of the three classes of people.",
     "duree": 6,
     "sections": [
       {
-        "titre": "Le gardien",
-        "texte": "Heimdall est le gardien des dieux. Il monte la garde au bout du pont **Bifröst**, l'arc-en-ciel qui relie Ásgard au reste du monde, pour empêcher les géants de le franchir. Il vit à Himinbjörg, près du pont. On l'appelle « l'Ase blanc ». Selon Snorri, il est le fils de neuf mères. Il est grand et saint, et si bon guetteur que rien ne lui échappe. Les dieux lui ont confié leur défense, et il ne trahit jamais leur confiance. C'est un rôle de veilleur, calme et vigilant."
+        "titre": "The Watchman",
+        "texte": "**Heimdall** is the watchman of the gods. He stands guard at the end of the **Bifrost**, the rainbow bridge between Asgard and the rest of the world, to stop the giants from crossing. He lives in Himinbjorg, next to the bridge.\n\nHe is called \"the White God\". According to Snorri, he is the son of nine mothers. He is tall and holy, and such a good lookout that nothing escapes him.\n\nThe gods have trusted him with their defence, and he never betrays that trust."
       },
       {
-        "titre": "Des sens hors du commun",
-        "texte": "Heimdall a besoin de moins de sommeil qu'un oiseau. Il voit à cent lieues, de jour comme de nuit. Il entend l'herbe pousser sur la terre et la laine sur le dos des moutons. Rien ne lui échappe. Il possède aussi un cor, le **Gjallarhorn**. Quand il souffle dedans, on l'entend dans tous les mondes. Il ne s'en servira qu'une fois, au Ragnarök, pour avertir les dieux que la fin du monde approche. Tant que ce jour n'est pas venu, Heimdall veille sans relâche, à son poste, jour et nuit."
+        "titre": "Senses Beyond Belief",
+        "texte": "Heimdall needs less sleep than a bird. He can see a hundred leagues away, by day and by night. He can hear grass growing in the ground and wool growing on a sheep's back.\n\nHe also owns a horn, the **Gjallarhorn**. When he blows it, it is heard in every world. Its most famous blast will come at Ragnarok, to warn the gods that the end is near.\n\nUntil that day comes, Heimdall keeps watch at his post, day and night, without rest."
       },
       {
-        "titre": "Heimdall à l'œuvre",
-        "texte": "Heimdall intervient dans plusieurs histoires. Quand Loki vola le collier de Freyja, c'est Heimdall qui le reprit, après un combat où tous deux avaient pris la forme de phoques. Quand Thrym vola le marteau de Thor, c'est Heimdall qui proposa de déguiser Thor en mariée. Le poème dit qu'il savait l'avenir, comme les Vanes. Un guetteur n'est pas un guerrier ordinaire : sa force est de comprendre avant les autres ce qui va se passer. C'est lui que les dieux appellent quand un danger les menace, et son conseil est toujours écouté."
+        "titre": "Heimdall in Action",
+        "texte": "Heimdall turns up in several stories. When Loki stole Freyja's necklace, Heimdall won it back after a fight in which both had taken the shape of seals.\n\nWhen Thrym stole Thor's hammer, it was Heimdall who suggested dressing Thor as a bride. The poem says he could see into the future, like the Vanir.\n\nA watchman is no ordinary warrior: his strength is seeing what will happen before anyone else. When danger threatens, the gods turn to him, and his advice is heeded."
       },
       {
-        "titre": "Heimdall et les trois peuples",
-        "texte": "Un poème, la Rígsþula, raconte que Heimdall parcourut la terre sous le nom de **Ríg**. Il alla de maison en maison. Il fut reçu d'abord dans une pauvre cabane, puis chez un couple de paysans, puis chez un couple riche, et il dormit chaque fois entre les deux hôtes. Neuf mois plus tard, des enfants naquirent. Du premier couple vint le peuple des serfs. Du deuxième, celui des paysans libres. Du troisième, celui des nobles. Selon la prose qui ouvre le poème, Ríg est bien Heimdall. Dans l'Edda, on retient donc qu'il est l'ancêtre des trois classes."
+        "titre": "Heimdall and the Three Classes",
+        "texte": "A poem, the Rigsthula, tells how Heimdall walked the earth under the name of **Rig**. He went from house to house. He was welcomed first in a poor hut, then by a farming couple, then by a wealthy couple, and each time he slept between the two hosts.\n\nNine months later, children were born. The first couple gave rise to the thralls, the second to the free farmers, the third to the nobles.\n\nThe prose introduction to the poem says Rig is Heimdall. So this app follows that reading: he is the ancestor of the three classes."
       },
       {
-        "titre": "La dernière sonnerie",
-        "texte": "Au Ragnarök, Heimdall souffle dans le Gjallarhorn. La Völuspá le dit : le cor résonne haut. Les dieux se réunissent, et Odin va consulter la tête de Mímir. Dans la bataille, Heimdall affronte Loki. Les deux ennemis de toujours se tuent l'un l'autre. Le veilleur n'a pas quitté son poste, et il tombe en le tenant. Cette fin donne tout son sens à son rôle. Un gardien se juge à la fidélité avec laquelle il veille, même quand il est certain d'être vaincu."
+        "titre": "The Last Blast",
+        "texte": "At Ragnarok, Heimdall blows the Gjallarhorn. The Voluspa says it: the horn rings out loud. The gods gather, and Odin goes to consult Mimir's head.\n\nIn the battle, Heimdall faces Loki, and the two old enemies kill each other. The watchman never left his post, and he dies holding it.\n\nThat ending gives his whole role its meaning. A guardian is judged by how faithfully he keeps watch, even when he knows he will lose."
       }
     ],
     "a_retenir": [
-      "Heimdall garde le pont Bifröst et vit à Himinbjörg.",
-      "Il est le fils de neuf mères.",
-      "Il voit à cent lieues et entend l'herbe pousser.",
-      "Il souffle dans le Gjallarhorn au Ragnarök.",
-      "On retient qu'il est Ríg, l'ancêtre des trois classes dans la Rígsþula."
+      "Heimdall guards the Bifrost bridge and lives in Himinbjorg.",
+      "He is the son of nine mothers.",
+      "He can see a hundred leagues away and hear grass growing.",
+      "He blows the Gjallarhorn at Ragnarok.",
+      "This app follows the reading that he is Rig, the ancestor of the three classes in the Rigsthula."
     ],
     "personnages": [
       "heimdall",
@@ -1033,56 +1178,68 @@
     ],
     "quiz": [
       {
-        "q": "Que garde Heimdall ?",
+        "q": "What does Heimdall guard?",
         "choix": [
-          "Le puits de Mímir",
-          "Le pont Bifröst",
-          "Le Valhalla",
-          "La muraille de Midgard"
+          "Mimir's well",
+          "The Bifrost bridge",
+          "Valhalla",
+          "The wall of Midgard"
         ],
         "bonne": 1,
-        "explication": "Heimdall surveille Bifröst, le pont d'Ásgard."
+        "explication": "Heimdall watches over the Bifrost, Asgard's bridge."
       },
       {
-        "q": "Combien de mères a Heimdall selon Snorri ?",
+        "q": "How many mothers does Heimdall have according to Snorri?",
         "choix": [
-          "Trois",
-          "Sept",
-          "Neuf",
-          "Douze"
+          "Three",
+          "Seven",
+          "Nine",
+          "Twelve"
         ],
         "bonne": 2,
-        "explication": "Il est le fils de neuf mères."
+        "explication": "He is the son of nine mothers."
       },
       {
-        "q": "Comment s'appelle le cor de Heimdall ?",
+        "q": "What is the name of Heimdall's horn?",
         "choix": [
           "Gjallarhorn",
-          "Skídbladnir",
-          "Brísingamen",
-          "Hlidskjálf"
+          "Skidbladnir",
+          "Brisingamen",
+          "Hlidskjalf"
         ],
         "bonne": 0,
-        "explication": "Il souffle dans le Gjallarhorn au Ragnarök."
+        "explication": "He blows the Gjallarhorn at Ragnarok."
       },
       {
-        "q": "Quels trois groupes de gens Ríg engendre-t-il dans la Rígsþula ?",
+        "q": "Which three groups of people does Rig father in the Rigsthula?",
         "choix": [
-          "Les nains, les elfes et les géants",
-          "Les Ases, les Vanes et les géants",
-          "Les guerriers, les poètes et les prêtres",
-          "Les serfs, les paysans libres et les nobles"
+          "Dwarves, elves and giants",
+          "Aesir, Vanir and giants",
+          "Warriors, poets and priests",
+          "Thralls, free farmers and nobles"
         ],
         "bonne": 3,
-        "explication": "Les serfs, les paysans libres et les nobles descendent de Ríg."
+        "explication": "The thralls, free farmers and nobles descend from Rig."
       }
     ],
     "sources": [
-      "Edda de Snorri, Gylfaginning (passage sur Heimdall) et ch. 51",
-      "Edda poétique, Rígsþula, prose d'introduction",
-      "Edda poétique, Þrymskviða, str. 15",
-      "Edda poétique, Völuspá, str. 46",
-      "Edda de Snorri, Skáldskaparmál, épisode du Brísingamen (d'après la Húsdrápa)"
+      "Snorri's Edda, Gylfaginning (passage on Heimdall) and ch. 51",
+      "Poetic Edda, Rigsthula, prose introduction",
+      "Poetic Edda, Thrymskvida, st. 15",
+      "Poetic Edda, Voluspa, st. 46",
+      "Snorri's Edda, Skaldskaparmal, the Brisingamen episode (after the Husdrapa)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Heimdall (Scott Porter) is a smug son of Odin whose foresight makes him feel untouchable. (spoiler) Kratos kills him in Vanaheim, takes the Gjallarhorn and later blows it himself to summon allies to Asgard. In the myths Heimdall blows his own horn at Ragnarok and dies fighting Loki."
+      },
+      {
+        "work": "Marvel's Thor films (2011-2017)",
+        "type": "film",
+        "note": "Idris Elba plays Heimdall, sole guardian of the Bifrost, who can see across all the worlds: very close to Snorri's all-seeing watchman. But this Heimdall gets no Ragnarok duel with Loki: he is killed by Thanos in Avengers: Infinity War (2018)."
+      }
     ]
   }
 ]

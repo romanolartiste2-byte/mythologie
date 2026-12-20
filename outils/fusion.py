@@ -31,6 +31,12 @@ for p in P:
     for k in ('conjoints', 'enfants'):
         for x in p.get(k) or []: chk(x, pid, 'perso ' + p['id'])
     chk(p.get('lecon'), lid, 'perso ' + p['id']); chk(p.get('monde'), mid, 'perso ' + p['id'])
+GR = {'Aesir', 'Vanir', 'Giant', 'Creature', 'Dwarf', 'Norn', 'Human', 'Other'}
+for p in P:
+    if p.get('groupe') not in GR: err.append(f"perso {p['id']} groupe {p.get('groupe')}")
+for x in L + H + P + M:
+    for f in x.get('fiction') or []:
+        if f.get('type') not in ('game', 'film', 'series', 'book', 'comic') or not f.get('work') or not f.get('note'): err.append(f"fiction {x['id']}")
 for m in M:
     for x in m.get('personnages', []): chk(x, pid, 'monde ' + m['id'])
 for f in F: chk(f.get('lecon'), lid, 'frise ' + f['id'])

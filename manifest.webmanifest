@@ -1,12 +1,12 @@
 {
-  "name": "Le Puits de Mímir",
-  "short_name": "Mímir",
-  "description": "Apprendre la mythologie nordique",
-  "lang": "fr",
+  "name": "Mimir's Well",
+  "short_name": "Mimir",
+  "description": "Learn Norse mythology",
+  "lang": "en",
   "start_url": "./#accueil",
   "display": "standalone",
-  "background_color": "#16191d",
-  "theme_color": "#16191d",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
   "icons": [
     {"src": "img/icone-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "img/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}

@@ -1,12 +1,12 @@
 [
-  {"sujet": "Frigg et Freyja", "retenu": "Deux déesses différentes, comme dans les deux Eddas. Frigg : Ase, épouse d'Odin, mère de Baldr. Freyja : Vane, fille de Njörd, sœur de Freyr.", "ecarte": "L'hypothèse qu'elles soient à l'origine une seule et même déesse."},
-  {"sujet": "Les neuf mondes", "retenu": "La liste usuelle : Ásgard, Vanaheim, Álfheim, Midgard, Jötunheim, Svartálfheim, Niflheim, Muspellheim, Hel. Les textes parlent de neuf mondes sans jamais en donner la liste : celle-ci est une reconstitution.", "ecarte": "Nidavellir comme monde séparé (les nains vivent à Svartálfheim, comme chez Snorri)."},
-  {"sujet": "Mort de Baldr", "retenu": "Le récit de Snorri : le gui, Höd l'aveugle guidé par Loki, Hermód chez Hel, la géante Thökk qui refuse de pleurer.", "ecarte": "La version de Saxo Grammaticus (Hotherus et la rivalité pour Nanna)."},
-  {"sujet": "Premiers humains", "retenu": "Ask et Embla, créés par les trois fils de Borr : Odin, Vili et Vé (Snorri).", "ecarte": "Le trio Odin, Hœnir et Lódur de la Völuspá."},
-  {"sujet": "Parents de Tyr", "retenu": "Fils d'Odin (Snorri).", "ecarte": "Fils du géant Hymir (Hymiskviða)."},
-  {"sujet": "Pêche de Thor", "retenu": "Hymir coupe la ligne : le serpent Jörmungand survit jusqu'au Ragnarök (Snorri).", "ecarte": "La variante où Thor lui tranche la tête."},
-  {"sujet": "Collier Brísingamen", "retenu": "Loki le vole, Heimdall le reprend après un combat où tous deux sont changés en phoques (Snorri, d'après la Húsdrápa).", "ecarte": "L'histoire des quatre nains (Sörla þáttr, texte tardif)."},
-  {"sujet": "Heimdall et Ríg", "retenu": "Heimdall est le Ríg du poème Rígsþula, comme le dit la prose qui l'introduit.", "ecarte": "—"},
-  {"sujet": "Ragnarök", "retenu": "Le récit de Snorri, fondé sur la Völuspá, avec ses survivants : Vídar, Váli, Módi, Magni, Baldr, Höd, et les humains Líf et Lífthrasir.", "ecarte": "Les réinterprétations modernes."},
-  {"sujet": "Runes", "retenu": "Futhark ancien à 24 runes, avec les noms proto-germaniques reconstruits.", "ecarte": "Les sens ésotériques modernes."}
+  {"sujet": "Frigg and Freyja", "retenu": "Two different goddesses, as in both Eddas. Frigg: one of the Aesir, Odin's wife, Baldr's mother. Freyja: one of the Vanir, Njord's daughter, Freyr's sister.", "ecarte": "The theory that they were originally one and the same goddess."},
+  {"sujet": "The Nine Worlds", "retenu": "The usual list: Asgard, Vanaheim, Alfheim, Midgard, Jotunheim, Svartalfheim, Niflheim, Muspelheim, Hel. The texts speak of nine worlds but never actually list them: this list is a reconstruction.", "ecarte": "Nidavellir as a separate world (the dwarves live in Svartalfheim, as in Snorri)."},
+  {"sujet": "The Death of Baldr", "retenu": "Snorri's account: the mistletoe, blind Hod guided by Loki, Hermod's ride to Hel, the giantess Thokk who refuses to weep.", "ecarte": "Saxo Grammaticus's version (Hotherus and the rivalry over Nanna)."},
+  {"sujet": "The First Humans", "retenu": "Ask and Embla, made by the three sons of Borr: Odin, Vili and Ve (Snorri).", "ecarte": "The trio of Odin, Hoenir and Lodur from the Voluspa."},
+  {"sujet": "Tyr's Parents", "retenu": "Son of Odin (Snorri).", "ecarte": "Son of the giant Hymir (Hymiskvida)."},
+  {"sujet": "Thor's Fishing Trip", "retenu": "Hymir cuts the line: the serpent Jormungandr survives until Ragnarok (Snorri).", "ecarte": "The variant in which Thor cuts off its head."},
+  {"sujet": "The Brisingamen Necklace", "retenu": "Loki steals it, and Heimdall wins it back after a fight in which both have taken the shape of seals (Snorri, drawing on the Husdrapa).", "ecarte": "The tale of the four dwarves (Sorla thattr, a late text)."},
+  {"sujet": "Heimdall and Rig", "retenu": "Heimdall is the Rig of the poem Rigsthula, as its prose introduction says.", "ecarte": "—"},
+  {"sujet": "Ragnarok", "retenu": "Snorri's account, based on the Voluspa, with its survivors: Vidar, Vali, Modi, Magni, Baldr, Hod, and the humans Lif and Lifthrasir.", "ecarte": "Modern reinterpretations."},
+  {"sujet": "Runes", "retenu": "The Elder Futhark of 24 runes, with their reconstructed Proto-Germanic names.", "ecarte": "Modern esoteric meanings."}
 ]

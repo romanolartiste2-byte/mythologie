@@ -3,144 +3,144 @@
     "rune": "ᚠ",
     "nom": "fehu",
     "son": "f",
-    "sens": "bétail, richesse"
+    "sens": "cattle, wealth"
   },
   {
     "rune": "ᚢ",
     "nom": "uruz",
     "son": "u",
-    "sens": "aurochs, force sauvage"
+    "sens": "aurochs, wild strength"
   },
   {
     "rune": "ᚦ",
     "nom": "thurisaz",
     "son": "th",
-    "sens": "géant, épine"
+    "sens": "giant, thorn"
   },
   {
     "rune": "ᚨ",
     "nom": "ansuz",
     "son": "a",
-    "sens": "un dieu, la parole"
+    "sens": "a god, speech"
   },
   {
     "rune": "ᚱ",
     "nom": "raido",
     "son": "r",
-    "sens": "chevauchée, voyage"
+    "sens": "riding, journey"
   },
   {
     "rune": "ᚲ",
     "nom": "kaunan",
     "son": "k",
-    "sens": "torche (ou, en norrois, ulcère)"
+    "sens": "torch (or, in Old Norse, sore)"
   },
   {
     "rune": "ᚷ",
     "nom": "gebo",
     "son": "g",
-    "sens": "don, cadeau"
+    "sens": "gift"
   },
   {
     "rune": "ᚹ",
     "nom": "wunjo",
     "son": "w",
-    "sens": "joie"
+    "sens": "joy"
   },
   {
     "rune": "ᚺ",
     "nom": "hagalaz",
     "son": "h",
-    "sens": "grêle"
+    "sens": "hail"
   },
   {
     "rune": "ᚾ",
     "nom": "naudiz",
     "son": "n",
-    "sens": "besoin, contrainte"
+    "sens": "need, hardship"
   },
   {
     "rune": "ᛁ",
     "nom": "isaz",
     "son": "i",
-    "sens": "glace"
+    "sens": "ice"
   },
   {
     "rune": "ᛃ",
     "nom": "jera",
     "son": "j",
-    "sens": "année, bonne récolte"
+    "sens": "year, good harvest"
   },
   {
     "rune": "ᛇ",
     "nom": "eihwaz",
     "son": "ï",
-    "sens": "if, arbre"
+    "sens": "yew, tree"
   },
   {
     "rune": "ᛈ",
     "nom": "perthro",
     "son": "p",
-    "sens": "sens incertain (peut-être : un jeu de dés)"
+    "sens": "meaning uncertain (perhaps a dice game)"
   },
   {
     "rune": "ᛉ",
     "nom": "algiz",
     "son": "z",
-    "sens": "élan, protection"
+    "sens": "elk, protection"
   },
   {
     "rune": "ᛊ",
     "nom": "sowilo",
     "son": "s",
-    "sens": "soleil"
+    "sens": "sun"
   },
   {
     "rune": "ᛏ",
     "nom": "tiwaz",
     "son": "t",
-    "sens": "le dieu Tyr, la victoire"
+    "sens": "the god Tyr, victory"
   },
   {
     "rune": "ᛒ",
     "nom": "berkanan",
     "son": "b",
-    "sens": "bouleau"
+    "sens": "birch"
   },
   {
     "rune": "ᛖ",
     "nom": "ehwaz",
     "son": "e",
-    "sens": "cheval"
+    "sens": "horse"
   },
   {
     "rune": "ᛗ",
     "nom": "mannaz",
     "son": "m",
-    "sens": "humain"
+    "sens": "human, man"
   },
   {
     "rune": "ᛚ",
     "nom": "laguz",
     "son": "l",
-    "sens": "eau, lac"
+    "sens": "water, lake"
   },
   {
     "rune": "ᛜ",
     "nom": "ingwaz",
     "son": "ng",
-    "sens": "le dieu Ing, fertilité"
+    "sens": "the god Ing, fertility"
   },
   {
     "rune": "ᛞ",
     "nom": "dagaz",
     "son": "d",
-    "sens": "jour"
+    "sens": "day"
   },
   {
     "rune": "ᛟ",
     "nom": "othala",
     "son": "o",
-    "sens": "héritage, terre des ancêtres"
+    "sens": "inheritance, ancestral land"
   }
 ]

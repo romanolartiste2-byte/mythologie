@@ -1,104 +1,104 @@
 [
   {
     "id": "vide",
-    "titre": "Le Grand Vide",
-    "texte": "Au début, rien ne vit. Le Ginnungagap, un grand vide, s'étend entre Niflheim, le monde de glace, et Muspellheim, le monde de feu. Là où la chaleur rencontre le givre, les gouttes se mettent à vivre.",
+    "titre": "The Great Void",
+    "texte": "In the beginning, nothing lives. **Ginnungagap**, a yawning void, stretches between Niflheim, the world of ice, and Muspelheim, the world of fire. Where the heat meets the frost, the melting drops quicken into life.",
     "lecon": "creation"
   },
   {
     "id": "ymir-audhumla",
-    "titre": "Ymir et la vache",
-    "texte": "Des gouttes naît le géant Ymir. La vache Audhumla le nourrit de son lait, et lèche des pierres salées. Au bout de trois jours en sort Búri, ancêtre des dieux. Ymir, lui, engendre la race des géants.",
+    "titre": "Ymir and the Cow",
+    "texte": "From those drops comes the giant **Ymir**. The cow **Audhumla** feeds him with her milk while she licks the salty blocks of ice. After three days of licking, out comes **Buri**, ancestor of the gods. Ymir, meanwhile, fathers the race of giants.",
     "lecon": "creation"
   },
   {
     "id": "fils-borr",
-    "titre": "Les fils de Borr",
-    "texte": "Borr, fils de Búri, épouse la géante Bestla. Ils ont trois fils : Odin, Vili et Vé. Ces trois frères vont se retourner contre les géants et changer l'ordre du monde pour toujours.",
+    "titre": "The Sons of Borr",
+    "texte": "**Borr**, son of Buri, marries the giantess **Bestla**. They have three sons: **Odin, Vili and Ve**. These three brothers will turn on the giants and remake the order of the world for good.",
     "lecon": "creation"
   },
   {
     "id": "mort-ymir",
-    "titre": "La mort d'Ymir",
-    "texte": "Odin, Vili et Vé tuent Ymir. Son sang noie presque tous les géants, sauf Bergelmir et sa femme. Avec le corps du géant, les trois frères fabriquent le monde : chair en terre, sang en mer, os en montagnes.",
+    "titre": "The Death of Ymir",
+    "texte": "Odin, Vili and Ve kill Ymir. His blood drowns almost every giant, except Bergelmir and his wife. Out of the giant's body the brothers build the world: flesh into earth, blood into sea, bones into mountains.",
     "lecon": "creation"
   },
   {
     "id": "ask-embla",
-    "titre": "Ask et Embla",
-    "texte": "Sur un rivage, les trois fils de Borr trouvent deux troncs d'arbre. Ils leur donnent le souffle et la vie, l'esprit et le mouvement, le visage, la parole, l'ouïe et la vue. Voilà Ask et Embla, premiers humains.",
+    "titre": "Ask and Embla",
+    "texte": "On a seashore, the three sons of Borr find two tree trunks. They give them breath and life, mind and movement, faces, speech, hearing and sight. Meet **Ask and Embla**, the first humans.",
     "lecon": "creation"
   },
   {
     "id": "yggdrasil",
-    "titre": "Yggdrasil et les Nornes",
-    "texte": "Au centre de l'univers pousse le frêne Yggdrasil, qui relie les mondes. Sous lui, au puits d'Urd, les trois Nornes arrosent l'arbre et décident du destin de chacun. Il est menacé par Nídhögg, qui ronge sa racine.",
+    "titre": "Yggdrasil and the Norns",
+    "texte": "At the center of everything grows the ash **Yggdrasil**, binding the worlds together. Beneath it, at the Well of Urd, the three **Norns** water the tree and shape everyone's fate. And down at its root, **Nidhogg** keeps gnawing.",
     "lecon": "yggdrasil"
   },
   {
     "id": "guerre-vanes",
-    "titre": "La guerre entre Ases et Vanes",
-    "texte": "Les Ases brûlent Gullveig trois fois : une guerre éclate. Puis vient la trêve. Chacun échange des otages : Njörd et Freyr chez les Ases, Hœnir et Mímir chez les Vanes. Les Vanes coupent la tête de Mímir.",
+    "titre": "The War of the Aesir and Vanir",
+    "texte": "The Aesir burn **Gullveig** three times, and war breaks out. Then comes the truce, sealed with hostages: Njord and Freyr go to the Aesir, Hoenir and Mimir to the Vanir. The Vanir end up cutting off Mimir's head.",
     "lecon": "ases-vanes"
   },
   {
     "id": "sagesse-odin",
-    "titre": "Odin cherche la sagesse",
-    "texte": "Odin donne un œil au puits de Mímir, puis se pend neuf nuits à l'arbre, blessé d'une lance. Il saisit les runes. Sa quête de savoir l'a fait payer cher, mais il en sait désormais plus que tous.",
+    "titre": "Odin's Quest for Wisdom",
+    "texte": "Odin gives an eye to **Mimir's well**, then hangs nine nights on the tree, wounded by a spear, and seizes the **runes**. Knowledge cost him dearly, but now he knows more than anyone.",
     "lecon": "odin"
   },
   {
     "id": "muraille",
-    "titre": "La muraille et Sleipnir",
-    "texte": "Un géant bâtit la muraille d'Ásgard avec son étalon Svadilfari. Il réclame Freyja, le Soleil et la Lune. Loki se change en jument et le retarde. Loki donne naissance à Sleipnir.",
+    "titre": "The Wall and Sleipnir",
+    "texte": "A giant builds Asgard's wall with his stallion **Svadilfari**, and asks for Freyja, the Sun and the Moon as his fee. Loki turns himself into a mare and lures the horse away. Loki later gives birth to **Sleipnir**.",
     "lecon": "loki"
   },
   {
     "id": "tresors",
-    "titre": "Les trésors des nains",
-    "texte": "Loki parie sa tête contre les nains Brokk et Eitri. Ils forgent le marteau Mjölnir, l'anneau Draupnir et le sanglier Gullinbursti. Les dieux reçoivent aussi Gungnir, les cheveux de Sif et le bateau Skídbladnir.",
+    "titre": "The Treasures of the Dwarves",
+    "texte": "Loki bets his head against the dwarves **Brokk and Eitri**. They forge the hammer **Mjolnir**, the ring **Draupnir** and the boar **Gullinbursti**. From the sons of Ivaldi, the gods also receive Gungnir, Sif's golden hair and the ship Skidbladnir.",
     "lecon": "geants-nains-elfes"
   },
   {
     "id": "enfants-loki",
-    "titre": "Les enfants de Loki",
-    "texte": "Loki et la géante Angrboda ont trois enfants : le loup Fenrir, le serpent Jörmungand et Hel. Les dieux craignent la prophétie. Odin jette le serpent dans la mer et envoie Hel régner sur les morts.",
+    "titre": "Loki's Children",
+    "texte": "Loki and the giantess **Angrboda** have three children: the wolf **Fenrir**, the serpent **Jormungandr** and **Hel**. The gods fear the prophecy. Odin throws the serpent into the sea and sends Hel to rule over the dead.",
     "lecon": "enfants-loki"
   },
   {
     "id": "fenrir-lie",
-    "titre": "Fenrir enchaîné",
-    "texte": "Les dieux veulent attacher Fenrir avec le ruban Gleipnir. Le loup accepte seulement si l'un d'eux met la main dans sa gueule. Tyr le fait. Le piège se referme : Fenrir est lié et Tyr perd sa main.",
+    "titre": "Fenrir Bound",
+    "texte": "The gods want to tie up Fenrir with the ribbon **Gleipnir**. The wolf agrees only if one of them puts a hand in his jaws. **Tyr** does. The trap snaps shut: Fenrir is bound, and Tyr loses his hand.",
     "lecon": "tyr"
   },
   {
     "id": "mort-baldr",
-    "titre": "La mort de Baldr",
-    "texte": "Baldr rêve de mort. Frigg fait jurer toutes choses, sauf le gui. Loki guide Höd, qui lance la branche. Baldr meurt. Hermód va chez Hel, mais la géante Thökk refuse de pleurer. Váli venge Baldr en tuant Höd.",
+    "titre": "The Death of Baldr",
+    "texte": "**Baldr** dreams of death. Frigg makes all things swear not to harm him, all except the mistletoe. Loki guides blind **Hod**, who throws the sprig. Baldr dies. Hermod rides to Hel, but the giantess Thokk refuses to weep. Vali avenges Baldr by killing Hod.",
     "lecon": "mort-baldr"
   },
   {
     "id": "chatiment",
-    "titre": "Le châtiment de Loki",
-    "texte": "Loki insulte les dieux dans la salle d'Ægir. Il se cache en saumon, mais on l'attrape. Les dieux l'attachent avec les entrailles de son fils Narfi. Un serpent goutte du venin sur son visage.",
+    "titre": "The Punishment of Loki",
+    "texte": "Loki insults the gods in Aegir's hall. He hides as a salmon, but they catch him. The gods bind him with the guts of his son Narfi, and a serpent drips venom onto his face.",
     "lecon": "chatiment-loki"
   },
   {
     "id": "fimbulvetr",
-    "titre": "Fimbulvetr, l'hiver sans fin",
-    "texte": "Trois hivers se suivent sans été. Les loups avalent soleil et lune, les étoiles tombent, la terre tremble. Les liens se brisent : Fenrir et Loki sont libres. Heimdall souffle dans Gjallarhorn.",
+    "titre": "Fimbulwinter, the Endless Winter",
+    "texte": "Three winters follow one another with no summer between. The wolves swallow sun and moon, the stars fall, the earth shakes. Every bond breaks: Fenrir and Loki run free. **Heimdall** blows the Gjallarhorn.",
     "lecon": "ragnarok"
   },
   {
     "id": "ragnarok",
-    "titre": "Le Ragnarök",
-    "texte": "Surt et ses fils brisent Bifröst. Fenrir tue Odin, et Vídar le venge. Thor tue Jörmungand puis meurt du venin. Freyr tombe sous Surt. Tyr et Garm s'entretuent, Loki et Heimdall aussi. Surt brûle le monde.",
+    "titre": "Ragnarok",
+    "texte": "**Surtr** and the sons of Muspell break Bifrost. Fenrir kills Odin, and Vidar avenges him. Thor kills Jormungandr, then dies of its venom. Freyr falls to Surtr. Tyr and Garm kill each other, and so do Loki and Heimdall. Surtr burns the world.",
     "lecon": "ragnarok"
   },
   {
     "id": "renouveau",
-    "titre": "Un monde nouveau",
-    "texte": "La terre ressort de la mer, verte et fertile. Le soleil, fille de l'ancien, se lève de nouveau. Vídar, Váli, Módi et Magni survivent. Baldr et Höd reviennent de Hel. Líf et Lífthrasir repeuplent le monde.",
+    "titre": "A New World",
+    "texte": "The earth rises again from the sea, green and fertile. A new sun, daughter of the old one, takes to the sky. Vidar, Vali, Modi and Magni survive. Baldr and Hod return from Hel. **Lif and Lifthrasir** repopulate the world.",
     "lecon": "monde-apres"
   }
 ]

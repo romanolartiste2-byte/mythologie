@@ -3,19 +3,19 @@
     "id": "odin",
     "nom": "Odin",
     "autres_noms": [
-      "Le Père de tout",
-      "Grímnir",
-      "Bölverk"
+      "The All-Father",
+      "Grimnir",
+      "Bolverk"
     ],
-    "groupe": "Ase",
-    "role": "Dieu de la sagesse, de la guerre, de la poésie et des morts",
-    "resume": "Odin est le chef des Ases. Fils de Borr et de la géante Bestla, il tue Ymir avec ses frères Vili et Vé. Il donne un œil au puits de Mímir pour gagner la sagesse et se pend neuf nuits à l'arbre pour saisir les runes. Il reçoit la moitié des morts au combat à Valhalla. Au Ragnarök, le loup Fenrir le tue.",
+    "groupe": "Aesir",
+    "role": "God of wisdom, war, poetry and the dead",
+    "resume": "**Odin** rules the **Aesir**, and almost everything he owns was paid for in blood or pain. Son of **Borr** and the giantess **Bestla**, he kills the primordial giant **Ymir** with his brothers Vili and Ve and builds the world out of the corpse.\n\nHe pledges an eye at **Mimir's** well for a drink of wisdom, and hangs nine nights on the windswept tree to seize the runes. Half of those who fall in battle come to him in **Valhalla**. For all that hard-won knowledge, he cannot dodge his end: at **Ragnarok**, the wolf **Fenrir** kills him.",
     "attributs": [
-      "Gungnir, sa lance",
-      "Sleipnir, cheval à huit jambes",
-      "Huginn et Muninn, ses corbeaux",
-      "Draupnir, son anneau",
-      "Un seul œil"
+      "Gungnir, his spear",
+      "Sleipnir, an eight-legged horse",
+      "Huginn and Muninn, his ravens",
+      "Draupnir, his ring",
+      "A single eye"
     ],
     "pere": "borr",
     "mere": "bestla",
@@ -33,28 +33,45 @@
     ],
     "monde": "asgard",
     "indices": [
-      "Il a donné quelque chose de lui pour devenir plus sage.",
-      "Deux corbeaux lui rapportent les nouvelles du monde chaque jour.",
-      "Il est le chef des Ases, borgne, et sa lance ne rate jamais sa cible."
+      "He gave up a piece of himself to become wiser.",
+      "Two ravens bring him news of the world every day.",
+      "One-eyed chief of the Aesir, his spear never misses its mark."
     ],
     "lecon": "odin",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 3, 6-9, 20",
-      "Edda poétique, Völuspá str. 28",
-      "Edda poétique, Hávamál str. 138-139"
+      "Snorri's Edda, Gylfaginning ch. 3, 6-9, 20",
+      "Poetic Edda, Voluspa st. 28",
+      "Poetic Edda, Havamal st. 138-139"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "(spoiler) The main villain: a charming, paranoid manipulator who spies through his ravens and will do anything to cheat Ragnarok, even posing as Tyr. In the myths he accepts his fate and dies in Fenrir's jaws; in the game he is defeated by Kratos, Atreus and Freya, and Sindri crushes the stone holding his soul."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "Eivor's visions of Asgard cast the player as Odin under the name Havi, fighting giants and binding Fenrir with Gleipnir. The game reframes the gods as reborn figures from an ancient civilisation, which is pure invention."
+      },
+      {
+        "work": "American Gods (Neil Gaiman novel, 2001; TV series, 2017)",
+        "type": "book",
+        "note": "Odin is Mr. Wednesday, a one-eyed con man (Ian McShane on screen) recruiting old gods for a war against new ones. The eye, the trickery and the hunger for sacrifice are straight from the sources; the American road trip is not."
+      }
     ]
   },
   {
     "id": "frigg",
     "nom": "Frigg",
     "autres_noms": [],
-    "groupe": "Ase",
-    "role": "Déesse du foyer, épouse d'Odin",
-    "resume": "Frigg est l'épouse d'Odin et la mère de Baldr. Elle vit à Fensalir. D'après l'Edda de Snorri, elle connaît le destin de tous, mais elle ne le dit jamais. Ses servantes sont Fulla, Hlín et Gná. Quand Baldr fait des rêves de mort, elle fait jurer à toutes choses de ne pas le blesser, mais elle oublie le gui. Elle est une déesse bien à elle, différente de Freyja.",
+    "groupe": "Aesir",
+    "role": "Queen of the Aesir, Odin's wife",
+    "resume": "**Frigg** is **Odin's** wife and **Baldr's** mother, and she lives in the hall of **Fensalir**. According to Snorri, she knows the fate of every being, yet she never says a word about it. Her attendants are **Fulla**, **Hlin** and **Gna**.\n\nWhen Baldr dreams of his own death, she makes fire, water, iron, stone, beasts and diseases swear never to harm him. She skips one small shoot of **mistletoe**, judging it too young to matter. That single oversight is all Loki needs. Frigg is her own goddess, quite distinct from **Freyja**.",
     "attributs": [
-      "Fensalir, sa demeure",
-      "Fulla, Hlín et Gná, ses servantes",
-      "Le serment fait par toutes choses"
+      "Fensalir, her hall",
+      "Fulla, Hlin and Gna, her attendants",
+      "The oath sworn by all things"
     ],
     "pere": null,
     "mere": null,
@@ -62,37 +79,48 @@
       "odin"
     ],
     "enfants": [
-      "baldr",
-      "hod"
+      "baldr"
     ],
     "monde": "asgard",
     "indices": [
-      "Elle sait ce qui va arriver, mais garde le silence.",
-      "Elle a fait jurer au feu, à l'eau et aux pierres de ne pas blesser son fils.",
-      "Épouse d'Odin et mère de Baldr, elle a oublié de demander un serment au gui."
+      "She knows what is coming, but keeps silent.",
+      "She made fire, water and stone swear not to hurt her son.",
+      "Odin's wife and Baldr's mother, she forgot to ask the mistletoe for an oath."
     ],
     "lecon": "frigg",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 9, 20, 35, 49",
-      "Edda poétique, Grímnismál, prose d'introduction",
-      "Edda poétique, Lokasenna str. 29"
+      "Snorri's Edda, Gylfaginning ch. 9, 20, 35, 49",
+      "Poetic Edda, Grimnismal, prose introduction",
+      "Poetic Edda, Lokasenna st. 29"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "There is no separate Frigg: the games say Odin mockingly called his wife Freya 'Frigg', and make Freya Baldur's mother. Both Eddas keep Frigg (Odin's wife, Baldr's mother) and Freyja (a Vanir goddess married to Od) apart."
+      },
+      {
+        "work": "Thor (2011) and the Marvel films",
+        "type": "film",
+        "note": "Frigga (Rene Russo) is Odin's queen and the mother of Thor, as well as Loki's adoptive mother. In the myths Thor's mother is Jord, the Earth; Frigg's son is Baldr."
+      }
     ]
   },
   {
     "id": "thor",
     "nom": "Thor",
     "autres_noms": [
-      "Ása-Thor",
-      "Fils de Jörd"
+      "Asa-Thor",
+      "Son of Jord"
     ],
-    "groupe": "Ase",
-    "role": "Dieu du tonnerre, protecteur des dieux et des humains",
-    "resume": "Thor est le fils d'Odin et de Jörd, la Terre. Il est le plus fort des dieux. Son marteau Mjölnir, forgé par les nains, écrase les géants. Il se déplace dans un char tiré par deux boucs. Il pêche Jörmungand, affronte Hrungnir et visite Útgarda-Loki. Au Ragnarök, il tue Jörmungand, fait neuf pas, puis meurt du venin du serpent.",
+    "groupe": "Aesir",
+    "role": "God of thunder, protector of gods and humans",
+    "resume": "**Thor** is the son of **Odin** and **Jord**, the Earth itself, and the strongest of the gods. His hammer **Mjolnir**, forged by dwarves, is the giants' worst nightmare. He rides a chariot pulled by two goats, which he can eat for dinner and bring back to life the next morning.\n\nHis résumé reads like an action film: he hooks **Jormungandr** on a fishing line, duels the stone-hearted giant **Hrungnir** and is humiliated at **Utgarda-Loki's** court. At **Ragnarok** he finally kills the serpent, takes nine steps, and drops dead from its venom.",
     "attributs": [
-      "Mjölnir, son marteau",
-      "Un char tiré par les boucs Tanngnjóstr et Tanngrisnir",
-      "La ceinture de force Megingjörd",
-      "Les gants de fer"
+      "Mjolnir, his hammer",
+      "A chariot drawn by the goats Tanngnjostr and Tanngrisnir",
+      "Megingjord, the belt of strength",
+      "Iron gloves"
     ],
     "pere": "odin",
     "mere": null,
@@ -105,28 +133,45 @@
     ],
     "monde": "asgard",
     "indices": [
-      "Quand il est en colère, le ciel gronde.",
-      "Deux boucs tirent son char, et il peut les manger puis les faire revivre.",
-      "Son marteau revient toujours dans sa main : c'est le dieu du tonnerre."
+      "When he is angry, the sky rumbles.",
+      "Two goats pull his chariot; he can eat them and raise them back to life.",
+      "His hammer always returns to his hand: he is the god of thunder."
     ],
     "lecon": "thor",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 21, 44-47, 51",
-      "Edda de Snorri, Skáldskaparmál (Hrungnir)",
-      "Edda poétique, Þrymskviða"
+      "Snorri's Edda, Gylfaginning ch. 21, 44-47, 51",
+      "Snorri's Edda, Skaldskaparmal (Hrungnir)",
+      "Poetic Edda, Thrymskvida"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "A huge, hard-drinking, broken Thor, beaten down by his father and grieving his sons Magni and Modi, who died in the 2018 game. (spoiler) He knocks Jormungandr back through time and is then killed by Odin; in the myths Thor and the serpent kill each other."
+      },
+      {
+        "work": "Thor (2011) and the Marvel films",
+        "type": "film",
+        "note": "Chris Hemsworth's Thor is the son of Odin and Frigga, and Loki's adoptive brother. In the myths Thor's mother is Jord, the Earth, and Loki is Odin's blood-brother, not his adopted son."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "Gaiman retells Thor's great adventures (the dwarves' treasures, Thrym's wedding, the trip to Utgard, the fishing trip with Hymir) closely following the Eddas, with a lot of humour."
+      }
     ]
   },
   {
     "id": "sif",
     "nom": "Sif",
     "autres_noms": [
-      "Sif aux cheveux d'or"
+      "Golden-haired Sif"
     ],
-    "groupe": "Ase",
-    "role": "Déesse, épouse de Thor, aux cheveux d'or",
-    "resume": "Sif est l'épouse de Thor. Elle est célèbre pour ses longs cheveux d'or. Un jour, Loki les lui coupe par jeu méchant. Thor menace de le briser, alors Loki promet de les remplacer. Il demande aux fils d'Ivaldi de forger des cheveux d'or véritable, qui poussent comme des cheveux vivants. D'après l'Edda de Snorri, Sif est aussi la mère de l'archer Ull, qu'elle a eu avec un autre père.",
+    "groupe": "Aesir",
+    "role": "Goddess, Thor's wife, famous for her golden hair",
+    "resume": "**Sif** is **Thor's** wife and the owner of the most famous hair in Norse myth. One day **Loki**, out of pure spite, shaves it all off. Thor threatens to break every bone in his body.\n\nTo save his skin, Loki goes to the **sons of Ivaldi**, dwarf smiths who forge her new hair from real gold that grows like the living thing. According to Snorri, Sif is also the mother of the archer **Ullr**, by an earlier husband.",
     "attributs": [
-      "Des cheveux d'or forgés par les nains"
+      "Golden hair forged by dwarves"
     ],
     "pere": null,
     "mere": null,
@@ -138,14 +183,26 @@
     ],
     "monde": "asgard",
     "indices": [
-      "Un jour, elle s'est réveillée sans ses plus beaux atouts.",
-      "Loki lui a joué un vilain tour, puis a dû réparer avec l'aide des nains.",
-      "Ses cheveux sont en or, et c'est l'épouse de Thor."
+      "One day she woke up without her finest feature.",
+      "Loki played a nasty trick on her, then had to fix it with the dwarves' help.",
+      "Her hair is made of gold, and she is Thor's wife."
     ],
     "lecon": "thor",
     "sources": [
-      "Edda de Snorri, Skáldskaparmál (Ull, fils de Sif)",
-      "Edda de Snorri, Skáldskaparmál (cheveux de Sif)"
+      "Snorri's Edda, Skaldskaparmal (Ullr, son of Sif)",
+      "Snorri's Edda, Skaldskaparmal (Sif's hair)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Sif is Thor's golden-haired wife and Thrud's mother, and she pushes Thor to avenge his dead sons Magni and Modi. In the myths Magni's mother is the giantess Jarnsaxa, and Sif's own son is Ullr."
+      },
+      {
+        "work": "Thor (2011) and the Marvel films",
+        "type": "film",
+        "note": "Jaimie Alexander's Sif is a dark-haired warrior and Thor's comrade in arms, not his wife: a near reversal of the golden-haired wife of the sources."
+      }
     ]
   },
   {
@@ -155,12 +212,12 @@
       "Loptr",
       "Lopt"
     ],
-    "groupe": "Géant",
-    "role": "Rusé et farceur, parfois ami, parfois ennemi des dieux",
-    "resume": "Loki est le fils du géant Fárbauti et de Laufey. Il est frère de sang d'Odin. Il vit chez les dieux, les aide par ses ruses, mais les met aussi en danger. Il épouse Sigyn et a avec la géante Angrboda Fenrir, Jörmungand et Hel. Changé en jument, il met au monde Sleipnir. Il cause la mort de Baldr. Les dieux le punissent, et il revient libre au Ragnarök.",
+    "groupe": "Giant",
+    "role": "Trickster, sometimes the gods' friend, sometimes their worst enemy",
+    "resume": "**Loki** is the son of the giant **Farbauti** and of **Laufey**, and **Odin's** blood-brother. He lives among the gods, gets them out of trouble with his tricks, and gets them into even worse trouble with the same tricks.\n\nWith his wife **Sigyn** he has two sons; with the giantess **Angrboda** he fathers **Fenrir**, **Jormungandr** and **Hel**. Turned into a mare, he even gives birth to **Sleipnir**. Then he engineers the death of **Baldr**. The gods bind him, but at **Ragnarok** he breaks free and joins their enemies.",
     "attributs": [
-      "Il change de forme : jument, mouche, saumon, faucon",
-      "Des lèvres cousues par Brokk"
+      "A shapeshifter: mare, fly, salmon, falcon",
+      "Lips sewn shut by Brokk"
     ],
     "pere": "farbauti",
     "mere": "laufey",
@@ -176,26 +233,43 @@
     ],
     "monde": "asgard",
     "indices": [
-      "Il se transforme en toutes sortes d'animaux.",
-      "Il a mis au monde un cheval à huit jambes.",
-      "Frère de sang d'Odin, il a guidé la main de l'aveugle qui a tué Baldr."
+      "He can turn into all kinds of animals.",
+      "He gave birth to an eight-legged horse.",
+      "Odin's blood-brother, he guided the blind god's hand that killed Baldr."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 33, 42, 49-50",
-      "Edda poétique, Lokasenna",
-      "Edda de Snorri, Skáldskaparmál (le pari de Loki)"
+      "Snorri's Edda, Gylfaginning ch. 33, 42, 49-50",
+      "Poetic Edda, Lokasenna",
+      "Snorri's Edda, Skaldskaparmal (Loki's wager)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "(spoiler) The 2018 ending reveals that Atreus, Kratos's son, was called Loki by his mother Faye, a giantess known as Laufey. Making Loki a boy raised by Kratos is new; the myths give Loki the giant Farbauti as father, a name the giants in the game give Kratos."
+      },
+      {
+        "work": "Thor (2011) and the Marvel films / Loki (2021 series)",
+        "type": "film",
+        "note": "Tom Hiddleston's Loki is the son of Laufey, here a male king of the Frost Giants, adopted by Odin. In the sources Laufey is Loki's mother and Odin is his blood-brother, not his father."
+      },
+      {
+        "work": "American Gods (Neil Gaiman novel, 2001)",
+        "type": "book",
+        "note": "Loki hides as Low Key Lyesmith, Shadow's prison buddy, and (spoiler) turns out to be Mr. Wednesday's partner in a grand con: a fitting job for the god of lies."
+      }
     ]
   },
   {
     "id": "sigyn",
     "nom": "Sigyn",
     "autres_noms": [],
-    "groupe": "Ase",
-    "role": "Épouse fidèle de Loki",
-    "resume": "Sigyn est l'épouse de Loki. Ils ont deux fils, Narfi et Váli (à ne pas confondre avec Váli, fils d'Odin). Après la mort de Baldr, les dieux punissent Loki. Ils le lient avec les entrailles de son fils Narfi, et un serpent goutte du venin sur son visage. Sigyn reste à ses côtés et tient un bol pour recueillir le venin. Quand elle va le vider, le venin tombe sur Loki, qui se tord : la terre tremble.",
+    "groupe": "Aesir",
+    "role": "Loki's faithful wife",
+    "resume": "**Sigyn** is **Loki's** wife and the mother of their two sons, **Narfi** and **Vali** (not to be confused with Odin's son Vali). After the death of **Baldr**, the gods take a horrible revenge: they bind Loki with the entrails of his own son Narfi, and hang a snake over his face to drip venom on him.\n\nSigyn stays. Through it all, she holds a bowl up to catch the venom. When the bowl is full she has to go and empty it, and the poison falls on Loki's face: he writhes so violently that the whole earth shakes. That, say the sources, is what earthquakes are.",
     "attributs": [
-      "Un bol pour recueillir le venin"
+      "A bowl to catch the venom"
     ],
     "pere": null,
     "mere": null,
@@ -205,14 +279,21 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Elle est restée près de lui quand tout le monde l'avait abandonné.",
-      "Elle tient un bol au-dessus du visage de son mari enchaîné.",
-      "Quand elle va vider son bol, la terre tremble : c'est la femme de Loki."
+      "She stayed by his side when everyone else had abandoned him.",
+      "She holds a bowl over the face of her chained husband.",
+      "When she goes to empty her bowl, the earth shakes: she is Loki's wife."
     ],
     "lecon": "chatiment-loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 50",
-      "Edda poétique, Völuspá str. 35"
+      "Snorri's Edda, Gylfaginning ch. 50",
+      "Poetic Edda, Voluspa st. 35"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "The chapter 'The Last Days of Loki' ends on the faithful Sigyn holding her bowl over her bound husband, exactly as in Snorri."
+      }
     ]
   },
   {
@@ -220,14 +301,14 @@
     "nom": "Baldr",
     "autres_noms": [
       "Baldur",
-      "Le Bon"
+      "The Good"
     ],
-    "groupe": "Ase",
-    "role": "Dieu de la lumière et de la beauté, fils d'Odin et de Frigg",
-    "resume": "Baldr est le fils d'Odin et de Frigg. Il est si beau qu'il brille, et si juste que tout le monde l'aime. Il épouse Nanna. Il fait des rêves de mort, alors Frigg fait jurer à toutes choses de ne pas le blesser. Loki découvre que le gui n'a pas juré et guide Höd, qui tue Baldr. Il descend chez Hel. Après le Ragnarök, il revient de Hel.",
+    "groupe": "Aesir",
+    "role": "God of light and beauty, son of Odin and Frigg",
+    "resume": "**Baldr**, son of **Odin** and **Frigg**, is so beautiful that light seems to shine from him, and so fair-minded that everyone loves him. He marries **Nanna**. Then he starts dreaming of his own death.\n\nFrigg makes all things swear not to harm him, and the gods turn it into a game, hurling spears and stones at him for fun. **Loki** discovers that the mistletoe never swore, and puts a dart of it in the hand of blind **Hod**. Baldr falls dead and goes down to **Hel**. Only after **Ragnarok** does he come back.",
     "attributs": [
-      "Le gui, qui lui est fatal",
-      "Le bateau Hringhorni, pour son bûcher"
+      "Mistletoe, which proves fatal to him",
+      "The ship Hringhorni, used for his pyre"
     ],
     "pere": "odin",
     "mere": "frigg",
@@ -239,25 +320,42 @@
     ],
     "monde": "asgard",
     "indices": [
-      "Tout le monde l'aime, sauf un seul.",
-      "Une plante, la seule oubliée, a causé sa perte.",
-      "Fils d'Odin et de Frigg, il est mort tué par une branche de gui."
+      "Everyone loves him, except one.",
+      "One plant, the only one forgotten, caused his downfall.",
+      "Son of Odin and Frigg, he was killed by a sprig of mistletoe."
     ],
     "lecon": "mort-baldr",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 22, 49",
-      "Edda poétique, Völuspá str. 31-32"
+      "Snorri's Edda, Gylfaginning ch. 22, 49",
+      "Poetic Edda, Voluspa st. 31-32"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Baldur is the first game's villain: Freya's spell makes him invulnerable but unable to feel anything, and he hates her for it. (spoiler) A mistletoe arrowhead breaks the spell and Kratos kills him. In the myths his mother is Frigg, the killer is Hod guided by Loki, and Baldr is gentle, not a brute."
+      },
+      {
+        "work": "Assassin's Creed Valhalla: Dawn of Ragnarök (2022)",
+        "type": "game",
+        "note": "Odin, as Havi, goes to Svartalfheim to rescue his son Baldr, held prisoner by the fire giant Surtr: an invented plot built from mythic names."
+      },
+      {
+        "work": "Too Human (2008)",
+        "type": "game",
+        "note": "Its hero is Baldur, reimagined as a cybernetically enhanced god in a science-fiction take on the Aesir."
+      }
     ]
   },
   {
     "id": "nanna",
     "nom": "Nanna",
     "autres_noms": [],
-    "groupe": "Ase",
-    "role": "Épouse de Baldr",
-    "resume": "Nanna est l'épouse de Baldr et la mère de Forseti. Elle est la fille de Nep. Quand Baldr meurt, elle ne supporte pas la douleur : son cœur se brise de chagrin. Elle est brûlée avec Baldr sur le même bûcher, dans le bateau Hringhorni. Elle se trouve ensuite avec lui chez Hel, où Hermód la voit. Elle envoie des cadeaux à Frigg et à Fulla.",
+    "groupe": "Aesir",
+    "role": "Baldr's wife",
+    "resume": "**Nanna**, daughter of **Nep**, is **Baldr's** wife and the mother of **Forseti**. When Baldr's body is carried onto his funeral ship, her heart simply gives out: she bursts with grief and dies on the spot.\n\nShe is laid beside him on the pyre aboard **Hringhorni**. Later, when **Hermod** rides down to **Hel**, he finds her there at Baldr's side. Before he leaves, she gives him gifts to take back: a linen robe for **Frigg** and a gold ring for **Fulla**.",
     "attributs": [
-      "Des cadeaux envoyés à Frigg et à Fulla"
+      "Gifts sent back to Frigg and Fulla"
     ],
     "pere": null,
     "mere": null,
@@ -269,44 +367,45 @@
     ],
     "monde": "hel",
     "indices": [
-      "Elle n'a pas survécu à la mort de son mari.",
-      "Elle est montée sur le même bûcher que lui.",
-      "Épouse de Baldr, elle est morte de chagrin."
+      "She did not survive her husband's death.",
+      "She shared his funeral pyre.",
+      "Baldr's wife, she died of grief."
     ],
     "lecon": "mort-baldr",
     "sources": [
-      "Edda de Snorri, Gylfaginning (Forseti et mort de Baldr)",
-      "Edda de Snorri, Gylfaginning ch. 49"
-    ]
+      "Snorri's Edda, Gylfaginning (Forseti; the death of Baldr)",
+      "Snorri's Edda, Gylfaginning ch. 49"
+    ],
+    "fiction": []
   },
   {
     "id": "hod",
-    "nom": "Höd",
+    "nom": "Hod",
     "autres_noms": [
-      "Höðr",
-      "Le Dieu aveugle"
+      "Hodr",
+      "The blind god"
     ],
-    "groupe": "Ase",
-    "role": "Dieu aveugle, meurtrier involontaire de Baldr",
-    "resume": "Höd est un dieu aveugle, fils d'Odin et de Frigg. Il est très fort, mais il ne voit rien. Les dieux s'amusent à lancer des objets sur Baldr, qui ne craint rien. Loki met dans la main de Höd une branche de gui et guide son geste. Baldr tombe mort. Váli, né pour cela, venge Baldr en tuant Höd. Après le Ragnarök, Höd revient de Hel avec Baldr.",
+    "groupe": "Aesir",
+    "role": "The blind god, Baldr's unwitting killer",
+    "resume": "**Hod** is a son of **Odin**: very strong, and completely blind. While the gods amuse themselves by throwing things at the invulnerable **Baldr**, Hod stands at the edge of the circle, since he has nothing to throw and cannot see where to aim.\n\n**Loki** helpfully offers to guide his arm and hands him a shoot of mistletoe. Baldr drops dead. **Vali**, born for this one purpose, avenges Baldr by killing Hod. The story does end with a reconciliation of sorts: after **Ragnarok**, Hod returns from Hel side by side with Baldr.",
     "attributs": [
-      "Une branche de gui lancée sans le savoir"
+      "A sprig of mistletoe, thrown without knowing"
     ],
     "pere": "odin",
-    "mere": "frigg",
     "conjoints": [],
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il n'a rien vu de ce qu'il a fait.",
-      "Il a lancé quelque chose qui a tué un dieu, sans le savoir.",
-      "Dieu aveugle, il a tué son frère Baldr avec le gui."
+      "He never saw what he did.",
+      "He threw something that killed a god, without knowing it.",
+      "The blind god, he killed his brother Baldr with mistletoe."
     ],
     "lecon": "mort-baldr",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 28, 49",
-      "Edda poétique, Völuspá str. 32-33"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 28, 49",
+      "Poetic Edda, Voluspa st. 32-33"
+    ],
+    "fiction": []
   },
   {
     "id": "tyr",
@@ -314,12 +413,12 @@
     "autres_noms": [
       "Týr"
     ],
-    "groupe": "Ase",
-    "role": "Dieu de la guerre et de la justice, gardien du serment",
-    "resume": "Tyr est un dieu courageux, fils d'Odin d'après l'Edda de Snorri. Il est le seul à oser nourrir le loup Fenrir. Quand les dieux veulent le lier avec le ruban Gleipnir, Fenrir exige un gage. Tyr met sa main droite dans sa gueule. Le loup ne peut pas se libérer et mord la main. Tyr n'a plus qu'une main. Au Ragnarök, il tue le chien Garm et meurt.",
+    "groupe": "Aesir",
+    "role": "God of war and justice, guarantor of oaths",
+    "resume": "**Tyr** is the bravest of the gods, and according to Snorri a son of **Odin**. He is the only one who dares to feed the wolf **Fenrir**. When the gods try to bind the beast with the magic ribbon **Gleipnir**, Fenrir smells a trap and demands a pledge: one of them must put a hand in his mouth.\n\nTyr places his right hand between the jaws. The wolf cannot break free, and bites. From then on Tyr has one hand, and the reputation of a god who keeps his word whatever it costs. At **Ragnarok** he and the hound **Garm** kill each other.",
     "attributs": [
-      "Une seule main",
-      "Le gage dans la gueule de Fenrir"
+      "A single hand",
+      "His pledge in Fenrir's jaws"
     ],
     "pere": "odin",
     "mere": null,
@@ -327,30 +426,47 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Un geste de courage lui a coûté très cher.",
-      "Il a mis sa main dans la gueule d'un loup pour tromper celui-ci.",
-      "Il n'a qu'une main depuis que Fenrir l'a mordue : c'est le dieu manchot."
+      "One act of courage cost him dearly.",
+      "He put his hand in a wolf's mouth to make the trick work.",
+      "He has had only one hand since Fenrir bit it off."
     ],
     "lecon": "tyr",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 25, 34, 51",
-      "Edda de Snorri, Skáldskaparmál (Tyr)"
+      "Snorri's Edda, Gylfaginning ch. 25, 34, 51",
+      "Snorri's Edda, Skaldskaparmal (Tyr)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Tyr is a peaceful god of war who travelled to other lands and built the temple at the heart of the Lake of the Nine. (spoiler) The Tyr freed in Ragnarök is Odin in disguise; the real one is found after the main story. Nothing in the sources makes Tyr a pacifist explorer."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "In the Asgard visions, Eivor's brother Sigurd is revealed as a rebirth of Tyr, while Eivor is Odin."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Tyr is one of the Norse minor gods a player can choose in the mythic age."
+      }
     ]
   },
   {
     "id": "heimdall",
     "nom": "Heimdall",
     "autres_noms": [
-      "Hallinskídi",
-      "Ríg"
+      "Hallinskidi",
+      "Rig"
     ],
-    "groupe": "Ase",
-    "role": "Gardien de Bifröst, le pont arc-en-ciel",
-    "resume": "Heimdall est le gardien de Bifröst. Il est né de neuf mères. Il dort moins qu'un oiseau, voit à cent lieues jour et nuit et entend l'herbe pousser sur la terre. Il possède le cor Gjallarhorn, dont il soufflera au Ragnarök. Il récupère le collier Brísingamen volé par Loki. La prose de la Rígsþula le nomme Ríg, qui crée les trois peuples humains. Il meurt en se battant contre Loki.",
+    "groupe": "Aesir",
+    "role": "Watchman of the gods, guardian of Bifrost",
+    "resume": "**Heimdall** guards **Bifrost**, the rainbow bridge, and is the perfect sentry. Born of nine mothers, he needs less sleep than a bird, sees a hundred leagues by day or night, and hears the grass growing in the fields and the wool growing on sheep.\n\nHe owns the horn **Gjallarhorn**, which he will blow at the start of **Ragnarok**. He wins back the necklace **Brisingamen** from **Loki** in a fight in which both take the shape of seals. The prose of the *Rigsthula* identifies him with **Rig**, father of the three classes of humans. At the end, he and Loki kill each other.",
     "attributs": [
-      "Gjallarhorn, un cor",
-      "Un cheval aux crins d'or, Gulltoppr",
-      "Sa demeure Himinbjörg"
+      "Gjallarhorn, a horn",
+      "Gulltoppr, a golden-maned horse",
+      "Himinbjorg, his hall"
     ],
     "pere": null,
     "mere": null,
@@ -358,26 +474,43 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il ne dort presque jamais.",
-      "Il peut entendre la laine pousser sur le dos des moutons.",
-      "Il garde le pont arc-en-ciel et soufflera dans un cor pour avertir tous les dieux."
+      "He hardly ever sleeps.",
+      "He can hear wool growing on a sheep's back.",
+      "He guards the rainbow bridge and will sound a horn to warn the gods."
     ],
     "lecon": "heimdall",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 27, 51",
-      "Edda de Snorri, Skáldskaparmál (Brísingamen)",
-      "Edda poétique, Rígsþula, prose d'introduction"
+      "Snorri's Edda, Gylfaginning ch. 27, 51",
+      "Snorri's Edda, Skaldskaparmal (Brisingamen)",
+      "Poetic Edda, Rigsthula, prose introduction"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "An arrogant Heimdall with foresight that lets him read his opponents, riding Gulltoppr and holding Gjallarhorn. (spoiler) Kratos kills him; in the myths Heimdall and Loki kill each other at Ragnarok."
+      },
+      {
+        "work": "Thor (2011) and the Marvel films",
+        "type": "film",
+        "note": "Idris Elba plays an all-seeing Heimdall who guards the Bifrost, very close to the sentry of the sources, if more solemn."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Heimdall is one of the Norse minor gods of the classical age."
+      }
     ]
   },
   {
     "id": "bragi",
     "nom": "Bragi",
     "autres_noms": [],
-    "groupe": "Ase",
-    "role": "Dieu de la poésie",
-    "resume": "Bragi est le dieu de la poésie et de l'éloquence. Il est très sage et très habile avec les mots. D'après l'Edda de Snorri, il est célèbre pour sa sagesse et son art de bien parler. Il est l'époux d'Idunn. Dans la Lokasenna, il essaie d'apaiser la dispute avec Loki, qui l'insulte à son tour.",
+    "groupe": "Aesir",
+    "role": "God of poetry",
+    "resume": "**Bragi** is the god of poetry and eloquence, and the patron of every skald who ever stood up in a hall to recite. Snorri praises him for his wisdom and, above all, for his way with words.\n\nHe is married to **Idunn**, keeper of the apples of youth. In the *Lokasenna*, when **Loki** gatecrashes a feast and starts insulting everyone, Bragi tries to calm things down by offering him gifts. Loki thanks him by calling him the biggest coward in the hall.",
     "attributs": [
-      "Une parole habile"
+      "A gift for words"
     ],
     "pere": null,
     "mere": null,
@@ -387,14 +520,21 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il a toujours le mot juste.",
-      "Il a tenté de calmer un banquet qui tournait mal.",
-      "Époux d'Idunn, il est le dieu des poètes."
+      "He always finds the right word.",
+      "He tried to calm a feast that was going badly wrong.",
+      "Idunn's husband, he is the god of poets."
     ],
     "lecon": "odin",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 26",
-      "Edda poétique, Lokasenna"
+      "Snorri's Edda, Gylfaginning ch. 26",
+      "Poetic Edda, Lokasenna"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Bragi is a Norse minor god of the heroic age, linked to boosting infantry: an odd choice for a poet, but a fun nod."
+      }
     ]
   },
   {
@@ -403,12 +543,12 @@
     "autres_noms": [
       "Iðunn"
     ],
-    "groupe": "Ase",
-    "role": "Gardienne des pommes de jeunesse des dieux",
-    "resume": "Idunn garde les pommes qui rendent les dieux éternellement jeunes. Elle est l'épouse de Bragi. Loki est capturé par le géant Thjazi, qui exige qu'il lui livre Idunn et ses pommes en échange de sa liberté. Loki l'attire hors d'Ásgard. Sans les pommes, les dieux vieillissent. Loki emprunte le manteau de faucon de Freyja, ramène Idunn changée en noix, et Thjazi meurt brûlé.",
+    "groupe": "Aesir",
+    "role": "Keeper of the gods' apples of youth",
+    "resume": "**Idunn** keeps the apples that keep the gods young: without her, Asgard is a retirement home. She is married to **Bragi**. One day **Loki** is caught by the giant **Thjazi**, who will only let him go if he delivers Idunn and her apples.\n\nLoki lures her out of **Asgard** into a forest, and Thjazi, in eagle shape, snatches her away. The gods start going grey and wrinkled. Furious, they force Loki to fix it: he borrows **Freyja's** falcon cloak, turns Idunn into a nut and flies her home. Thjazi gives chase and dies, scorched, at the walls of Asgard.",
     "attributs": [
-      "Des pommes de jeunesse",
-      "Un coffre en bois de frêne"
+      "Apples of youth",
+      "An ash-wood box"
     ],
     "pere": null,
     "mere": null,
@@ -418,28 +558,40 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Sans elle, personne ne reste jeune.",
-      "Un géant l'a enlevée en prenant la forme d'un aigle.",
-      "Elle garde les pommes qui empêchent les dieux de vieillir."
+      "Without her, nobody stays young.",
+      "A giant carried her off in the shape of an eagle.",
+      "She keeps the apples that stop the gods from ageing."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 26",
-      "Edda de Snorri, Skáldskaparmál (rapt d'Idunn)"
+      "Snorri's Edda, Gylfaginning ch. 26",
+      "Snorri's Edda, Skaldskaparmal (the abduction of Idunn)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "'Idunn Apples' are the collectibles that raise Kratos's maximum health. A nice nod to the apples of youth, though Idunn herself never appears."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'The Apples of Immortality' retells the kidnapping by Thjazi and the falcon rescue faithfully, Loki's bad faith included."
+      }
     ]
   },
   {
     "id": "vidar",
-    "nom": "Vídar",
+    "nom": "Vidar",
     "autres_noms": [
-      "Le Silencieux"
+      "The Silent God"
     ],
-    "groupe": "Ase",
-    "role": "Dieu silencieux, vengeur d'Odin",
-    "resume": "Vídar est un fils d'Odin et de la géante Gríd. On l'appelle le Silencieux. Il est presque aussi fort que Thor. Il habite Landvidi, un pays de hautes herbes. Au Ragnarök, il venge son père : il pose un pied sur la mâchoire inférieure de Fenrir, qui porte une épaisse chaussure de cuir, et déchire la gueule du loup. Il compte parmi les survivants du Ragnarök.",
+    "groupe": "Aesir",
+    "role": "The silent god, Odin's avenger",
+    "resume": "**Vidar** is a son of **Odin** and the giantess **Grid**. They call him the silent god, and he is almost as strong as **Thor**. He lives in **Landvidi**, a land of tall grass and brushwood.\n\nHe is saving himself for one fight. At **Ragnarok**, once **Fenrir** has swallowed Odin, Vidar plants one foot in the wolf's lower jaw. On that foot he wears a famously thick shoe, made from all the scraps of leather ever trimmed from shoes. He grabs the upper jaw and tears the wolf's mouth apart. He is one of the gods who survive.",
     "attributs": [
-      "Une chaussure épaisse, faite de morceaux de cuir",
-      "Landvidi, sa demeure"
+      "A thick shoe made of leather scraps",
+      "Landvidi, his home"
     ],
     "pere": "odin",
     "mere": null,
@@ -447,27 +599,34 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il parle très peu.",
-      "Il porte une chaussure spéciale, faite pour un seul combat.",
-      "Il venge Odin en déchirant la gueule d'un loup, puis survit au Ragnarök."
+      "He speaks very little.",
+      "He wears a special shoe, made for a single fight.",
+      "He avenges Odin by tearing apart a wolf's jaws, and survives Ragnarok."
     ],
     "lecon": "ragnarok",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 29, 51, 53",
-      "Edda poétique, Völuspá str. 54-55"
+      "Snorri's Edda, Gylfaginning ch. 29, 51, 53",
+      "Poetic Edda, Voluspa st. 54-55"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "The 'Ragnarok' chapter describes Vidar's famous shoe and his revenge on Fenrir, as in Snorri."
+      }
     ]
   },
   {
     "id": "vali",
-    "nom": "Váli",
+    "nom": "Vali",
     "autres_noms": [
-      "Váli, fils d'Odin"
+      "Vali, son of Odin"
     ],
-    "groupe": "Ase",
-    "role": "Dieu vengeur, fils d'Odin et de Rind",
-    "resume": "Váli est un fils d'Odin et de la géante Rind. Il naît pour venger Baldr. Il ne se lave pas les mains et ne se coiffe pas avant d'avoir brûlé le meurtrier de Baldr sur le bûcher. Il tue Höd un jour après sa naissance. Il compte parmi les survivants du Ragnarök. Il ne faut pas le confondre avec l'autre Váli, fils de Loki et de Sigyn.",
+    "groupe": "Aesir",
+    "role": "Avenger god, son of Odin and Rind",
+    "resume": "**Vali** is a son of **Odin** and the giantess **Rind**, and he exists for one reason: to avenge **Baldr**. He will neither wash his hands nor comb his hair until he has brought Baldr's killer to the pyre.\n\nHe does not wait long. When he is just one night old, he kills **Hod**. Snorri adds that he is bold in battle and an excellent shot. He survives **Ragnarok**. Not to be confused with the other Vali, son of Loki and Sigyn.",
     "attributs": [
-      "Un arc, d'après Snorri (grand archer)"
+      "A bow (Snorri calls him a fine shot)"
     ],
     "pere": "odin",
     "mere": null,
@@ -475,26 +634,27 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il n'a pas eu le temps de grandir avant de commencer sa mission.",
-      "Né pour venger quelqu'un, il a tué Höd.",
-      "Fils d'Odin, il venge Baldr, puis survit au Ragnarök."
+      "He did not have time to grow up before starting his mission.",
+      "Born to avenge someone, he killed Hod.",
+      "Son of Odin, he avenges Baldr and survives Ragnarok."
     ],
     "lecon": "mort-baldr",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 30, 53",
-      "Edda poétique, Völuspá str. 32-33",
-      "Edda poétique, Baldrs draumar str. 11"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 30, 53",
+      "Poetic Edda, Voluspa st. 32-33",
+      "Poetic Edda, Baldrs draumar st. 11"
+    ],
+    "fiction": []
   },
   {
     "id": "forseti",
     "nom": "Forseti",
     "autres_noms": [],
-    "groupe": "Ase",
-    "role": "Dieu de la justice et de la paix",
-    "resume": "Forseti est le fils de Baldr et de Nanna. Il vit dans la salle Glitnir, dont les piliers sont d'or et le toit d'argent. D'après l'Edda de Snorri, tous ceux qui viennent à lui avec un conflit repartent réconciliés. C'est le meilleur juge de tous les dieux et des hommes.",
+    "groupe": "Aesir",
+    "role": "God of justice and reconciliation",
+    "resume": "**Forseti** is the son of **Baldr** and **Nanna**. He sits in **Glitnir**, a hall with pillars of gold and a roof of silver.\n\nAccording to Snorri, everyone who comes to him with a dispute leaves reconciled. He is the best judge among gods and humans alike: a rare figure in a mythology full of feuds.",
     "attributs": [
-      "Glitnir, sa salle d'or et d'argent"
+      "Glitnir, his hall of gold and silver"
     ],
     "pere": "baldr",
     "mere": "nanna",
@@ -502,28 +662,35 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Les disputes se terminent quand on vient le voir.",
-      "Il siège dans une salle d'or et d'argent.",
-      "Fils de Baldr, c'est le dieu qui juge et réconcilie."
+      "Quarrels end when people come to see him.",
+      "He sits in a hall of gold and silver.",
+      "Baldr's son, he is the god who judges and reconciles."
     ],
     "lecon": "odin",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 32",
-      "Edda poétique, Grímnismál str. 15"
+      "Snorri's Edda, Gylfaginning ch. 32",
+      "Poetic Edda, Grimnismal st. 15"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Forseti is one of the Norse minor gods of the classical age, a rare appearance for this little-known god."
+      }
     ]
   },
   {
     "id": "ull",
-    "nom": "Ull",
+    "nom": "Ullr",
     "autres_noms": [
-      "Ullr"
+      "Ull"
     ],
-    "groupe": "Ase",
-    "role": "Dieu archer, habile à la chasse et au ski",
-    "resume": "Ull est un dieu archer. Il est le fils de Sif et le beau-fils de Thor. D'après l'Edda de Snorri, il tire à l'arc et chausse des skis mieux que personne. Il est beau et courageux comme un guerrier, et il faut l'invoquer en duel. Son père n'est pas nommé dans les sources que nous gardons.",
+    "groupe": "Aesir",
+    "role": "Archer god, master of hunting and skiing",
+    "resume": "**Ullr** is the archer of the gods, son of **Sif** and stepson of **Thor**. According to Snorri, nobody shoots a bow or skis better than he does.\n\nHe is handsome and has a true warrior's looks, and he is the god to call on before a duel. His father is never named in the sources this app follows.",
     "attributs": [
-      "Un arc",
-      "Des skis"
+      "A bow",
+      "Skis"
     ],
     "pere": null,
     "mere": "sif",
@@ -531,27 +698,34 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il se déplace sur la neige mieux que quiconque.",
-      "Un dieu de la chasse, fils de la femme d'un autre dieu.",
-      "C'est l'archer, fils de Sif et beau-fils de Thor."
+      "He travels across snow better than anyone.",
+      "A hunting god, son of another god's wife.",
+      "The archer, son of Sif and stepson of Thor."
     ],
     "lecon": "thor",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 31",
-      "Edda de Snorri, Skáldskaparmál (Ull)"
+      "Snorri's Edda, Gylfaginning ch. 31",
+      "Snorri's Edda, Skaldskaparmal (Ullr)"
+    ],
+    "fiction": [
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Ullr is a playable Norse god, a hunter built around his bow, in line with Snorri's master archer."
+      }
     ]
   },
   {
     "id": "hermod",
-    "nom": "Hermód",
+    "nom": "Hermod",
     "autres_noms": [
-      "Hermóðr le Brave"
+      "Hermod the Bold"
     ],
-    "groupe": "Ase",
-    "role": "Messager des dieux, cavalier courageux",
-    "resume": "Hermód est un fils d'Odin. Il est surnommé le Brave. Après la mort de Baldr, les dieux lui demandent de partir chez Hel pour la supplier de laisser revenir son frère. Odin lui prête Sleipnir. Il chevauche neuf nuits dans des vallées sombres, passe le pont Gjallarbrú et saute la grille de Hel. Hel accepte si tout pleure Baldr, mais la géante Thökk refuse.",
+    "groupe": "Aesir",
+    "role": "Messenger of the gods, a fearless rider",
+    "resume": "**Hermod**, nicknamed the Bold, is a son of **Odin**. After **Baldr's** death, Frigg asks who will ride to **Hel** to beg for his return, and Hermod volunteers. Odin lends him **Sleipnir**.\n\nHe rides nine nights through valleys so dark he can see nothing, crosses the golden bridge **Gjallarbru**, and jumps Sleipnir clean over Hel's gate. Hel agrees to release Baldr if everything in the world weeps for him. Everything does, except a giantess named **Thokk**, who refuses.",
     "attributs": [
-      "Sleipnir, prêté par Odin"
+      "Sleipnir, lent by Odin"
     ],
     "pere": "odin",
     "mere": null,
@@ -559,27 +733,34 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il a fait un long voyage sombre pour sauver quelqu'un.",
-      "Il a monté le cheval d'un autre pour traverser un pont gardé.",
-      "Fils d'Odin, il est allé demander à Hel de rendre Baldr."
+      "He made a long, dark journey to save someone.",
+      "He rode another's horse to cross a guarded bridge.",
+      "Son of Odin, he went to ask Hel to give back Baldr."
     ],
     "lecon": "mort-baldr",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 49"
+      "Snorri's Edda, Gylfaginning ch. 49"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "In 'The Death of Balder', Hermod's ride to Hel on Sleipnir is told faithfully, gate jump included."
+      }
     ]
   },
   {
     "id": "njord",
-    "nom": "Njörd",
+    "nom": "Njord",
     "autres_noms": [
       "Njörðr"
     ],
-    "groupe": "Vane",
-    "role": "Dieu de la mer, du vent et de la richesse",
-    "resume": "Njörd est un Vane. Il vit à Nóatún, près de la mer. Après la guerre Ases-Vanes, il part chez les Ases comme otage. Il est le père de Freyr et de Freyja. Il épouse Skadi, qui l'a choisi à ses pieds en espérant Baldr. Le mariage est raté : il n'aime pas les montagnes ni elle la mer.",
+    "groupe": "Vanir",
+    "role": "God of the sea, wind and wealth",
+    "resume": "**Njord** is one of the **Vanir**, and he lives at **Noatun**, by the sea. After the war between Aesir and Vanir, he goes to live with the Aesir as a hostage. He is the father of **Freyr** and **Freyja**.\n\nHe marries the giantess **Skadi**, who picked him by his feet alone, hoping they belonged to **Baldr**. The marriage is a disaster: nine nights in her mountains and he cannot stand the howling wolves; nine nights by his sea and she cannot stand the screeching gulls.",
     "attributs": [
-      "Nóatún, sa demeure près de la mer",
-      "Des pieds très beaux"
+      "Noatun, his home by the sea",
+      "Very handsome feet"
     ],
     "pere": null,
     "mere": null,
@@ -592,15 +773,22 @@
     ],
     "monde": "vanaheim",
     "indices": [
-      "Il aime la mer et déteste la montagne.",
-      "Une géante l'a choisi à cause de ses pieds.",
-      "Père de Freyr et Freyja, il est le dieu vane de la mer."
+      "He loves the sea and hates the mountains.",
+      "A giantess chose him because of his feet.",
+      "Father of Freyr and Freyja, he is the Vanir god of the sea."
     ],
     "lecon": "freyr-njord",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 23",
-      "Edda de Snorri, Skáldskaparmál (Thjazi, Skadi)",
-      "Edda poétique, Vafþrúðnismál str. 39"
+      "Snorri's Edda, Gylfaginning ch. 23",
+      "Snorri's Edda, Skaldskaparmal (Thjazi, Skadi)",
+      "Poetic Edda, Vafthrudnismal st. 39"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Njord is a Norse minor god of the heroic age."
+      }
     ]
   },
   {
@@ -609,13 +797,13 @@
     "autres_noms": [
       "Yngvi-Freyr"
     ],
-    "groupe": "Vane",
-    "role": "Dieu de la fertilité, de la paix et de la pluie",
-    "resume": "Freyr est le fils de Njörd et le frère de Freyja. Il est l'un des dieux les plus aimés. Il décide de la pluie, du soleil et des récoltes. Il possède Skídbladnir et le sanglier Gullinbursti. Il tombe amoureux de la géante Gerd et envoie Skírnir la chercher avec son épée. Sans épée, il est tué par Surt au Ragnarök.",
+    "groupe": "Vanir",
+    "role": "God of fertility, peace and rain",
+    "resume": "**Freyr**, son of **Njord** and brother of **Freyja**, is one of the best-loved gods. He rules rain, sunshine and harvests. He owns the ship **Skidbladnir**, which folds up to fit in a pocket, and the golden boar **Gullinbursti**.\n\nOne day he sits in Odin's high seat, spots the giantess **Gerd**, and falls helplessly in love. To win her, he sends his servant **Skirnir** and gives him his sword. He will miss it: at **Ragnarok**, swordless, he is killed by **Surtr**.",
     "attributs": [
-      "Skídbladnir, un bateau",
-      "Gullinbursti, un sanglier d'or",
-      "Une épée donnée à Skírnir"
+      "Skidbladnir, a ship",
+      "Gullinbursti, a golden boar",
+      "A sword given to Skirnir"
     ],
     "pere": "njord",
     "mere": null,
@@ -625,29 +813,41 @@
     "enfants": [],
     "monde": "alfheim",
     "indices": [
-      "Il a échangé quelque chose de précieux par amour.",
-      "Un sanglier aux soies d'or lui appartient.",
-      "Frère jumeau de Freyja, il est tué par Surt faute d'avoir encore son épée."
+      "He gave away something precious for love.",
+      "A boar with golden bristles belongs to him.",
+      "Freyja's brother, he dies at Surtr's hands because he no longer has his sword."
     ],
     "lecon": "freyr-njord",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 24, 37, 51",
-      "Edda poétique, Skírnismál"
+      "Snorri's Edda, Gylfaginning ch. 24, 37, 51",
+      "Poetic Edda, Skirnismal"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Freyr leads the resistance against Odin in Vanaheim and wields a floating sword, here named Ingrid. The game makes him Freya's twin, which the sources never say. (spoiler) He sacrifices himself during the escape from Asgard."
+      },
+      {
+        "work": "Magnus Chase and the Gods of Asgard by Rick Riordan (2015-2017)",
+        "type": "book",
+        "note": "The hero, Magnus, is a teenage son of Frey (Freyr), which ties him to the god's lost sword."
+      }
     ]
   },
   {
     "id": "freyja",
     "nom": "Freyja",
     "autres_noms": [
-      "Vanadís"
+      "Vanadis"
     ],
-    "groupe": "Vane",
-    "role": "Déesse de l'amour, de la magie et des morts au combat",
-    "resume": "Freyja est une Vane, fille de Njörd et sœur jumelle de Freyr. Elle est la plus célèbre des déesses. Son mari Ód part au loin et elle pleure des larmes d'or rouge. Elle roule dans un char tiré par deux chats et possède le collier Brísingamen. Elle enseigne le seiðr, la magie, aux Ases. Elle reçoit la moitié des morts au combat dans Fólkvang.",
+    "groupe": "Vanir",
+    "role": "Goddess of love, magic and the battle-slain",
+    "resume": "**Freyja** is one of the **Vanir**, daughter of **Njord** and sister of **Freyr**, and the most renowned of the goddesses. Her husband **Od** wanders far away, and she weeps tears of red gold for him.\n\nShe rides a chariot pulled by two cats, owns the necklace **Brisingamen** and a falcon-feather cloak, and taught the Aesir **seidr**, a powerful magic. She also takes half of the battle-slain to her hall in **Folkvang**. When the giant **Thrym** demands her as a bride, she gets so angry that her necklace bursts.",
     "attributs": [
-      "Brísingamen, un collier",
-      "Un char tiré par deux chats",
-      "Un manteau de plumes de faucon"
+      "Brisingamen, a necklace",
+      "A chariot pulled by two cats",
+      "A falcon-feather cloak"
     ],
     "pere": "njord",
     "mere": null,
@@ -655,16 +855,28 @@
     "enfants": [],
     "monde": "vanaheim",
     "indices": [
-      "Ses larmes sont faites d'or.",
-      "Elle a un char tiré par des chats.",
-      "Elle partage les morts au combat avec Odin et refuse d'épouser Thrym."
+      "Her tears are made of gold.",
+      "Her chariot is pulled by cats.",
+      "She shares the battle-slain with Odin and refuses to marry Thrym."
     ],
     "lecon": "freyja",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 24, 35",
-      "Edda de Snorri, Skáldskaparmál (Brísingamen)",
-      "Edda poétique, Þrymskviða",
-      "Saga des Ynglingar, ch. 4"
+      "Snorri's Edda, Gylfaginning ch. 24, 35",
+      "Snorri's Edda, Skaldskaparmal (Brisingamen)",
+      "Poetic Edda, Thrymskvida",
+      "Ynglinga saga, ch. 4"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Freya is the Witch of the Woods, Odin's estranged wife and Baldur's mother, cursed never to leave Midgard. That merges her with Frigg: in the Eddas, Frigg is Odin's wife and Baldr's mother, while Freyja is married to Od. Her magic and her Valkyrie link do echo the sources."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "Freyja is one of the Asgard gods Eivor meets in the visions, alongside Thor and Loki."
+      }
     ]
   },
   {
@@ -672,15 +884,15 @@
     "nom": "Skadi",
     "autres_noms": [
       "Skaði",
-      "Öndurdís"
+      "Ondurdis (the ski goddess)"
     ],
-    "groupe": "Géant",
-    "role": "Géante des montagnes, de la chasse et du ski",
-    "resume": "Skadi est la fille du géant Thjazi. Quand les dieux tuent son père, elle vient réclamer réparation, armée de pied en cap. Les dieux lui offrent un mari choisi aux pieds : elle prend Njörd en croyant que c'est Baldr. Elle vit à Thrymheim, dans les montagnes, chasse à l'arc et glisse sur les skis. Elle suspend le serpent au-dessus de Loki.",
+    "groupe": "Giant",
+    "role": "Giantess of mountains, hunting and skiing",
+    "resume": "**Skadi** is the daughter of the giant **Thjazi**. When the gods kill her father, she marches on **Asgard** in full armour to demand compensation. The gods offer her a husband, but she must choose him by looking only at the feet. She picks the handsomest pair, hoping for **Baldr**, and gets **Njord**.\n\nThey also owe her a laugh, which **Loki** provides by tying a goat to a very sensitive part of his body. She lives in **Thrymheim**, in the mountains, hunting with her bow on skis. It is she who hangs the venomous snake above the bound Loki.",
     "attributs": [
-      "Un arc",
-      "Des skis",
-      "Thrymheim, son domaine"
+      "A bow",
+      "Skis",
+      "Thrymheim, her domain"
     ],
     "pere": "thjazi",
     "mere": null,
@@ -690,14 +902,26 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Elle est venue venger son père, et les dieux l'ont fait rire.",
-      "Elle a choisi son mari en regardant seulement ses pieds.",
-      "Géante des montagnes, elle a épousé Njörd, le dieu de la mer."
+      "She came to avenge her father, and the gods made her laugh.",
+      "She chose her husband by looking only at his feet.",
+      "Mountain giantess, she married Njord, the sea god."
     ],
     "lecon": "freyr-njord",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 23",
-      "Edda de Snorri, Skáldskaparmál (Thjazi, Skadi)"
+      "Snorri's Edda, Gylfaginning ch. 23",
+      "Snorri's Edda, Skaldskaparmal (Thjazi, Skadi)"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Skadi is a Norse minor god of the heroic age, a rare case of a giantess counted among the gods, which matches the sources."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Skadi is a playable Norse goddess of winter and the hunt, fitting her skis-and-bow profile in Snorri."
+      }
     ]
   },
   {
@@ -706,11 +930,11 @@
     "autres_noms": [
       "Gerðr"
     ],
-    "groupe": "Géant",
-    "role": "Géante, épouse de Freyr",
-    "resume": "Gerd est une géante d'une beauté éclatante : quand elle lève les bras, l'éclat de sa peau illumine l'air et la mer. Freyr l'aperçoit depuis Hlidskjálf et tombe malade d'amour. Son serviteur Skírnir l'approche avec des cadeaux et des menaces. Elle accepte de le rencontrer neuf nuits plus tard à Barri. Elle épouse Freyr.",
+    "groupe": "Giant",
+    "role": "Giantess, Freyr's wife",
+    "resume": "**Gerd** is a giantess so dazzling that when she raises her arms to open a door, the light from her skin floods the sky and sea. **Freyr** glimpses her from **Hlidskjalf** and falls sick with love.\n\nHis servant **Skirnir** goes to woo her for him, first with treasures, then with threats and curses. She finally agrees to meet Freyr nine nights later in the grove of **Barri**, and becomes his wife.",
     "attributs": [
-      "Sa peau qui illumine l'air et la mer"
+      "Skin whose light fills the sky and sea"
     ],
     "pere": null,
     "mere": null,
@@ -720,28 +944,33 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Elle est restée longtemps cachée avant de céder.",
-      "Un messager a dû la convaincre avec des menaces et des cadeaux.",
-      "Géante, elle est l'épouse de Freyr."
+      "She refused at first, before giving in.",
+      "A messenger had to win her over with threats and gifts.",
+      "A giantess, she is Freyr's wife."
     ],
     "lecon": "freyr-njord",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 37",
-      "Edda poétique, Skírnismál"
+      "Snorri's Edda, Gylfaginning ch. 37",
+      "Poetic Edda, Skirnismal"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'The Story of Gerd and Frey' tells Skirnir's mission and keeps the uncomfortable threats from the Skirnismal."
+      }
     ]
   },
   {
     "id": "hel",
     "nom": "Hel",
-    "autres_noms": [
-      "Héla"
-    ],
-    "groupe": "Autre",
-    "role": "Déesse des morts, fille de Loki et d'Angrboda",
-    "resume": "Hel est la fille de Loki et d'Angrboda. Odin la jette dans Niflheim et lui donne un royaume, qui porte son nom. Elle reçoit tous ceux qui meurent de maladie ou de vieillesse. Son corps est moitié vivant, moitié couleur de cadavre. Sa demeure s'appelle Éljúdnir. Elle refuse de rendre Baldr tant que tout ne l'aura pas pleuré.",
+    "autres_noms": [],
+    "groupe": "Other",
+    "role": "Ruler of the dead, daughter of Loki and Angrboda",
+    "resume": "**Hel** is the daughter of **Loki** and the giantess **Angrboda**. **Odin** throws her into **Niflheim** and gives her rule over a realm that bears her name. Everyone who dies of sickness or old age ends up with her.\n\nShe is half living flesh, half the blue-black of a corpse, which makes her instantly recognisable. Her hall is called **Eljudnir**. When the gods beg her to release **Baldr**, she sets a condition: everything in the world must weep for him.",
     "attributs": [
-      "Éljúdnir, sa salle",
-      "Un visage moitié vivant, moitié bleu-noir"
+      "Eljudnir, her hall",
+      "A body half alive, half blue-black"
     ],
     "pere": "loki",
     "mere": "angrboda",
@@ -749,27 +978,44 @@
     "enfants": [],
     "monde": "hel",
     "indices": [
-      "Elle règne sur ceux qui ne sont pas morts au combat.",
-      "Elle est moitié vivante, moitié semblable à un cadavre.",
-      "Fille de Loki, elle garde Baldr dans le royaume des morts."
+      "She rules over those who did not die in battle.",
+      "She is half alive, half like a corpse.",
+      "Loki's daughter, she keeps Baldr in the realm of the dead."
     ],
     "lecon": "enfants-loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 34, 49"
+      "Snorri's Edda, Gylfaginning ch. 34, 49"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Helheim is an icy realm of the dead, and Ragnarök reveals that the title of 'Hel' is currently held by Hraesvelgr, a giant in eagle form. In the sources Hel is Loki's daughter and Hraesvelgr a separate eagle-shaped giant whose wings make the wind."
+      },
+      {
+        "work": "Thor: Ragnarok (2017)",
+        "type": "film",
+        "note": "Hela (Cate Blanchett) is Odin's firstborn and Thor's older sister. The sources make Hel Loki's daughter, not Odin's."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "Senua journeys into a Norse hell to confront the goddess Hela, the final enemy, to save her lover's soul."
+      }
     ]
   },
   {
     "id": "fenrir",
     "nom": "Fenrir",
     "autres_noms": [
-      "Fenrisúlfr"
+      "Fenrisulfr"
     ],
-    "groupe": "Créature",
-    "role": "Loup monstrueux, fils de Loki et d'Angrboda",
-    "resume": "Fenrir est un loup, fils de Loki et d'Angrboda. Les dieux voient qu'il grandit trop vite. Ils veulent l'enchaîner. Il brise deux chaînes, puis les dieux demandent aux nains un lien magique, Gleipnir. Il ne se laisse attacher que si un dieu met la main dans sa gueule. Tyr y consent. Fenrir se retrouve lié. Au Ragnarök, il tue Odin, puis Vídar le tue.",
+    "groupe": "Creature",
+    "role": "Monstrous wolf, son of Loki and Angrboda",
+    "resume": "**Fenrir** is a wolf, son of **Loki** and **Angrboda**, raised among the gods, and he grows alarmingly fast. The gods decide to chain him. He snaps two iron chains like twigs.\n\nSo the dwarves make **Gleipnir**, a ribbon as soft as silk, woven from impossible things: a cat's footsteps, a woman's beard, a mountain's roots and more. Suspicious, Fenrir agrees to be bound only if a god puts a hand in his mouth. **Tyr** does, and loses it. At **Ragnarok** Fenrir breaks free, swallows **Odin**, and is killed by **Vidar**.",
     "attributs": [
-      "Gleipnir, le lien",
-      "Une gueule qui touche le ciel et la terre"
+      "Gleipnir, his bond",
+      "Jaws stretching from earth to sky"
     ],
     "pere": "loki",
     "mere": "angrboda",
@@ -777,28 +1023,45 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il grandit si vite que les dieux commencent à avoir peur.",
-      "Il a brisé des chaînes de fer, mais pas un ruban fin comme de la soie.",
-      "Ce loup a mordu la main de Tyr et avalera Odin."
+      "He grew so fast that the gods became afraid.",
+      "He broke iron chains, but not a ribbon as thin as silk.",
+      "This wolf bit off Tyr's hand and will swallow Odin."
     ],
     "lecon": "enfants-loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 34, 51"
+      "Snorri's Edda, Gylfaginning ch. 34, 51"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Fenrir is Atreus's beloved pet wolf. (spoiler) He dies of old age, his soul is kept in Atreus's knife and later placed in the giant body of the wolf Garm. The myths make Fenrir Loki's monstrous son, not his pet."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "In the Asgard visions, Odin (Havi) defeats Fenrir and binds him with Gleipnir. The sources give the binding to the gods as a group, with Tyr's sacrifice at its heart."
+      },
+      {
+        "work": "Thor: Ragnarok (2017)",
+        "type": "film",
+        "note": "Fenris is Hela's giant wolf, here tied to Odin's daughter rather than being Loki's son."
+      }
     ]
   },
   {
     "id": "jormungand",
-    "nom": "Jörmungand",
+    "nom": "Jormungandr",
     "autres_noms": [
-      "Le serpent de Midgard",
+      "The Midgard Serpent",
       "Midgardsormr"
     ],
-    "groupe": "Créature",
-    "role": "Serpent géant qui entoure le monde",
-    "resume": "Jörmungand est le serpent de Midgard, fils de Loki et d'Angrboda. Odin le jette dans la mer, où il grandit tellement qu'il entoure tous les pays et se mord la queue. Thor le pêche avec le géant Hymir, mais Hymir coupe la ligne et le serpent s'enfuit. Au Ragnarök, il sort de la mer, et Thor et lui s'entretuent.",
+    "groupe": "Creature",
+    "role": "Giant serpent that encircles the world",
+    "resume": "**Jormungandr**, the Midgard Serpent, is a son of **Loki** and **Angrboda**. Odin throws him into the ocean, where he grows so long that he circles all the lands and bites his own tail.\n\n**Thor** goes fishing with the giant **Hymir**, baits his hook with an ox head, and hooks the serpent. Just as Thor is about to strike, terrified Hymir cuts the line and the serpent sinks back. They settle it at **Ragnarok**: the serpent rises from the sea, Thor kills it, and dies of its venom nine steps later.",
     "attributs": [
-      "Un corps qui entoure Midgard",
-      "Du venin"
+      "A body that encircles Midgard",
+      "Venom"
     ],
     "pere": "loki",
     "mere": "angrboda",
@@ -806,24 +1069,36 @@
     "enfants": [],
     "monde": "midgard",
     "indices": [
-      "Il est si long qu'il se mord la queue.",
-      "Il vit dans la mer et entoure le monde des hommes.",
-      "Thor l'a presque pris à l'hameçon avec une tête de bœuf."
+      "He is so long that he bites his own tail.",
+      "He lives in the sea and encircles the world of humans.",
+      "Thor hooked him using an ox head as bait."
     ],
     "lecon": "enfants-loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 34, 48, 51"
+      "Snorri's Edda, Gylfaginning ch. 34, 48, 51"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "The World Serpent is a friendly giant who speaks the giants' tongue and helps Kratos. (spoiler) Ragnarök reveals a time loop: a younger serpent, created by Atreus, is knocked back in time by Thor's hammer. The myths have a simple, hostile serpent born of Loki and Angrboda."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Jormungandr is a playable Norse god, an enormous serpent."
+      }
     ]
   },
   {
     "id": "sleipnir",
     "nom": "Sleipnir",
     "autres_noms": [],
-    "groupe": "Créature",
-    "role": "Cheval d'Odin à huit jambes",
-    "resume": "Sleipnir est le cheval d'Odin, le meilleur de tous les chevaux. Il a huit jambes. Il est né de l'étalon Svadilfari et de Loki, changé en jument pour retarder le géant bâtisseur de la muraille d'Ásgard. Odin le monte pour voyager. Hermód le monte aussi pour aller chez Hel chercher Baldr.",
+    "groupe": "Creature",
+    "role": "Odin's eight-legged horse",
+    "resume": "**Sleipnir** is **Odin's** horse, the best of all horses, with eight legs. His origin is one of the strangest stories in the myths. A giant builder is about to finish Asgard's wall on time, with the help of his stallion **Svadilfari**, and claim Freyja, the sun and the moon as payment.\n\n**Loki**, turned into a mare, lures the stallion away, and the work stops. Months later, Loki gives birth to a grey foal with eight legs. Odin rides him everywhere, and **Hermod** borrows him for the ride to Hel to fetch **Baldr**.",
     "attributs": [
-      "Huit jambes"
+      "Eight legs"
     ],
     "pere": null,
     "mere": "loki",
@@ -831,28 +1106,35 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il court plus vite que n'importe quel autre cheval.",
-      "Il est né d'une ruse qui a mal tourné pour un géant.",
-      "Le cheval d'Odin a huit jambes et pour mère... Loki."
+      "He runs faster than any other horse.",
+      "He was born from a trick that went badly for a giant.",
+      "Odin's eight-legged horse, whose mother is... Loki."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 42",
-      "Edda poétique, Grímnismál str. 44"
+      "Snorri's Edda, Gylfaginning ch. 42",
+      "Poetic Edda, Grimnismal st. 44"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'The Master Builder' tells the story of the wall, the stallion and Loki's very strange motherhood, close to Snorri."
+      }
     ]
   },
   {
     "id": "huginn-muninn",
-    "nom": "Huginn et Muninn",
+    "nom": "Huginn and Muninn",
     "autres_noms": [
-      "La Pensée et la Mémoire"
+      "Thought and Memory"
     ],
-    "groupe": "Créature",
-    "role": "Les deux corbeaux d'Odin",
-    "resume": "Huginn (la Pensée) et Muninn (la Mémoire) sont deux corbeaux d'Odin. Chaque jour, ils volent à travers le monde et reviennent lui dire ce qu'ils ont vu et entendu. Dans le poème Grímnismál, Odin craint pour Huginn et plus encore pour Muninn : il a peur qu'ils ne reviennent pas. Ils se posent sur ses épaules.",
+    "groupe": "Creature",
+    "role": "Odin's two ravens",
+    "resume": "**Huginn** (Thought) and **Muninn** (Memory) are **Odin's** ravens. They perch on his shoulders, and every morning they fly out over the whole world, coming back by breakfast to whisper in his ear everything they have seen and heard.\n\nIn the *Grimnismal*, Odin admits to a nagging fear: he worries that Huginn may not come back, but he worries more about Muninn.",
     "attributs": [
-      "Des plumes noires",
-      "Un vol quotidien autour du monde"
+      "Black feathers",
+      "A daily flight around the world"
     ],
     "pere": null,
     "mere": null,
@@ -860,14 +1142,26 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Ils partent chaque matin et reviennent chaque soir.",
-      "L'un représente ce que l'on pense, l'autre ce que l'on se rappelle.",
-      "Deux corbeaux sont les yeux et les oreilles d'Odin."
+      "They leave every morning and come back with news.",
+      "One stands for what you think, the other for what you remember.",
+      "Two ravens are Odin's eyes and ears."
     ],
     "lecon": "odin",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 38",
-      "Edda poétique, Grímnismál str. 20"
+      "Snorri's Edda, Gylfaginning ch. 38",
+      "Poetic Edda, Grimnismal st. 20"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Odin's ravens are hidden all over the realms as glowing spectral birds that Kratos can destroy. Making them a spy network everywhere is a fair reading of the sources, though there are dozens, not two."
+      },
+      {
+        "work": "Valheim (2021)",
+        "type": "game",
+        "note": "Hugin, a talking raven sent by Odin, is the tutorial guide who pops up with tips. A nice nod to the raven as Odin's messenger."
+      }
     ]
   },
   {
@@ -876,12 +1170,12 @@
     "autres_noms": [
       "Aurgelmir"
     ],
-    "groupe": "Géant",
-    "role": "Premier géant, dont le corps a servi à faire le monde",
-    "resume": "Ymir est le premier géant. Il naît de gouttes de glace fondue à Ginnungagap, entre le feu de Muspellheim et la glace de Niflheim. La vache Audhumla le nourrit de son lait. Odin, Vili et Vé le tuent. Son sang noie presque tous les géants. De son corps, ils font la terre, la mer, les montagnes, le ciel et les nuages.",
+    "groupe": "Giant",
+    "role": "The first giant, whose body became the world",
+    "resume": "**Ymir** is the very first giant. He is born from melting drops of rime in **Ginnungagap**, the yawning void between the fire of **Muspelheim** and the ice of **Niflheim**. The cow **Audhumla** feeds him with her milk.\n\n**Odin**, **Vili** and **Ve** kill him, and his blood drowns almost all the giants. Then the three brothers get to work: his flesh becomes the earth, his blood the sea, his bones the mountains, his skull the sky and his brains the clouds. The world is, quite literally, a dead giant.",
     "attributs": [
-      "Son corps devient la terre",
-      "Son sang devient la mer"
+      "His body becomes the earth",
+      "His blood becomes the sea"
     ],
     "pere": null,
     "mere": null,
@@ -889,14 +1183,21 @@
     "enfants": [],
     "monde": "niflheim",
     "indices": [
-      "Il est né avant tous les autres.",
-      "Le monde a été fait avec son corps.",
-      "Le premier géant, tué par trois frères dieux : sa chair fait la terre."
+      "He was born before everyone else.",
+      "The world was made from his body.",
+      "The first giant, killed by three divine brothers: his flesh is the earth."
     ],
     "lecon": "creation",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 5-8",
-      "Edda poétique, Vafþrúðnismál str. 21"
+      "Snorri's Edda, Gylfaginning ch. 5-8",
+      "Poetic Edda, Vafthrudnismal st. 21"
+    ],
+    "fiction": [
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Ymir is a playable Norse god, an ice giant, in keeping with his frost origins."
+      }
     ]
   },
   {
@@ -905,12 +1206,12 @@
     "autres_noms": [
       "Auðumbla"
     ],
-    "groupe": "Créature",
-    "role": "Vache primitive qui a nourri Ymir",
-    "resume": "Audhumla est la vache née des gouttes de glace fondue. Elle nourrit Ymir de son lait, qui coule en quatre rivières. Elle lèche des pierres couvertes de sel et de givre. Le premier jour apparaissent des cheveux, le deuxième une tête, le troisième un homme entier : Búri, le grand-père d'Odin.",
+    "groupe": "Creature",
+    "role": "The primeval cow who fed Ymir",
+    "resume": "**Audhumla** is a cow born, like Ymir, from the melting rime. Four rivers of milk flow from her udders, and they feed the giant **Ymir**.\n\nShe feeds herself by licking salty, frost-covered blocks of stone. On the first day, hair appears; on the second, a head; on the third, a whole man: **Buri**, Odin's grandfather. The ancestor of the gods was literally licked into existence.",
     "attributs": [
-      "Quatre rivières de lait",
-      "Une langue qui lèche la glace"
+      "Four rivers of milk",
+      "A tongue that licks the ice"
     ],
     "pere": null,
     "mere": null,
@@ -918,24 +1219,25 @@
     "enfants": [],
     "monde": "niflheim",
     "indices": [
-      "Elle a sculpté quelqu'un avec sa langue.",
-      "Elle a nourri le premier géant avec son lait.",
-      "Cette vache a fait sortir Búri de la glace."
+      "She sculpted someone with her tongue.",
+      "She fed the first giant with her milk.",
+      "This cow freed Buri from the ice."
     ],
     "lecon": "creation",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 6"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 6"
+    ],
+    "fiction": []
   },
   {
     "id": "buri",
-    "nom": "Búri",
+    "nom": "Buri",
     "autres_noms": [],
-    "groupe": "Ase",
-    "role": "Premier ancêtre des dieux, sorti de la glace",
-    "resume": "Búri est le premier des dieux. La vache Audhumla le fait apparaître en léchant la glace salée pendant trois jours. D'après l'Edda de Snorri, il est grand, beau et fort. Il a un fils, Borr, qui épouse la géante Bestla. Ils sont les parents d'Odin, Vili et Vé.",
+    "groupe": "Aesir",
+    "role": "First ancestor of the gods, freed from the ice",
+    "resume": "**Buri** is the first of the gods. The cow **Audhumla** brings him out by licking salty ice for three days. According to Snorri, he is tall, handsome and strong.\n\nHe has a son, **Borr**, who marries the giantess **Bestla**. Their children are **Odin**, **Vili** and **Ve**.",
     "attributs": [
-      "Une origine dans la glace"
+      "Born from the ice"
     ],
     "pere": null,
     "mere": null,
@@ -945,14 +1247,15 @@
     ],
     "monde": "niflheim",
     "indices": [
-      "Il est apparu avant tous les dieux.",
-      "Il est sorti de la glace sous la langue d'une vache.",
-      "Grand-père d'Odin, il est né de la glace léchée par Audhumla."
+      "He appeared before all the gods.",
+      "He came out of the ice under a cow's tongue.",
+      "Odin's grandfather, born from ice licked by Audhumla."
     ],
     "lecon": "creation",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 6"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 6"
+    ],
+    "fiction": []
   },
   {
     "id": "borr",
@@ -960,11 +1263,11 @@
     "autres_noms": [
       "Burr"
     ],
-    "groupe": "Ase",
-    "role": "Père d'Odin, Vili et Vé",
-    "resume": "Borr est le fils de Búri. Il épouse la géante Bestla, fille de Bölthorn. Ils ont trois fils : Odin, Vili et Vé. Ces trois frères tuent le géant Ymir et font la terre de son corps. Ce sont eux qui gouvernent les cieux et la terre. Borr n'apparaît presque jamais dans les récits.",
+    "groupe": "Aesir",
+    "role": "Father of Odin, Vili and Ve",
+    "resume": "**Borr** is the son of **Buri**. He marries the giantess **Bestla**, daughter of **Bolthorn**, and they have three sons: **Odin**, **Vili** and **Ve**.\n\nThose three kill the giant **Ymir** and build the earth from his body, then rule heaven and earth. Borr himself barely appears in the stories: his whole legacy is his sons.",
     "attributs": [
-      "Il a donné naissance à trois frères dieux"
+      "Father of three divine brothers"
     ],
     "pere": "buri",
     "mere": null,
@@ -976,24 +1279,25 @@
     ],
     "monde": "asgard",
     "indices": [
-      "Il n'a presque pas de légende, mais ses fils ont changé le monde.",
-      "Il a épousé une géante.",
-      "Père d'Odin, Vili et Vé."
+      "He has almost no legend, but his sons changed the world.",
+      "He married a giantess.",
+      "Father of Odin, Vili and Ve."
     ],
     "lecon": "creation",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 6"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 6"
+    ],
+    "fiction": []
   },
   {
     "id": "bestla",
     "nom": "Bestla",
     "autres_noms": [],
-    "groupe": "Géant",
-    "role": "Géante, mère d'Odin, Vili et Vé",
-    "resume": "Bestla est une géante, fille de Bölthorn. Elle épouse Borr, fils de Búri. Elle est la mère d'Odin, Vili et Vé. On ne raconte presque aucune histoire sur elle. Elle montre que les dieux ont du sang de géants : les deux peuples sont plus proches qu'ils ne le disent. Elle vit sans doute à Jötunheim, mais les textes ne le précisent pas.",
+    "groupe": "Giant",
+    "role": "Giantess, mother of Odin, Vili and Ve",
+    "resume": "**Bestla** is a giantess, daughter of **Bolthorn**. She marries **Borr**, son of **Buri**, and becomes the mother of **Odin**, **Vili** and **Ve**.\n\nNo stories are told about her. But her mere existence says a lot: the gods have giant blood in their veins, and the two peoples are much closer than the gods like to admit.",
     "attributs": [
-      "Une origine géante"
+      "Giant ancestry"
     ],
     "pere": null,
     "mere": null,
@@ -1005,27 +1309,28 @@
     ],
     "monde": "jotunheim",
     "indices": [
-      "Elle fait le lien entre deux peuples ennemis.",
-      "Elle est géante mais ses fils sont dieux.",
-      "Mère d'Odin et de ses deux frères."
+      "She links two enemy peoples.",
+      "She is a giantess, but her sons are gods.",
+      "Mother of Odin and his two brothers."
     ],
     "lecon": "creation",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 6"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 6"
+    ],
+    "fiction": []
   },
   {
     "id": "surt",
-    "nom": "Surt",
+    "nom": "Surtr",
     "autres_noms": [
-      "Surtr"
+      "Surt"
     ],
-    "groupe": "Géant",
-    "role": "Géant de feu, gardien de Muspellheim",
-    "resume": "Surt est le géant de feu qui garde Muspellheim, le pays du feu, avec une épée flamboyante. Il attend le Ragnarök. Alors, à la tête des fils de Muspell, il traverse Bifröst, qui se brise sous leur poids. Il tue Freyr, puis jette le feu sur le monde entier et le brûle.",
+    "groupe": "Giant",
+    "role": "Fire giant, guardian of Muspelheim",
+    "resume": "**Surtr** is the fire giant who guards the border of **Muspelheim**, the realm of fire, holding a flaming sword. He has been waiting since the beginning of the world.\n\nAt **Ragnarok** he rides out at the head of the sons of Muspell, and **Bifrost** breaks under them. He kills **Freyr**, who has no sword left, then flings fire over the whole world and burns it.",
     "attributs": [
-      "Une épée de flamme",
-      "Un domaine de feu au sud"
+      "A flaming sword",
+      "A realm of fire in the south"
     ],
     "pere": null,
     "mere": null,
@@ -1033,28 +1338,45 @@
     "enfants": [],
     "monde": "muspellheim",
     "indices": [
-      "Il attend depuis le début du monde.",
-      "Il brûle tout ce qui reste à la fin.",
-      "Le géant de feu qui détruit le monde au Ragnarök."
+      "He has been waiting since the beginning of the world.",
+      "He burns everything that is left at the end.",
+      "The fire giant who destroys the world at Ragnarok."
     ],
     "lecon": "ragnarok",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 4, 51",
-      "Edda poétique, Völuspá str. 52"
+      "Snorri's Edda, Gylfaginning ch. 4, 51",
+      "Poetic Edda, Voluspa st. 52"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Surtr is a gentle fire giant who loves his partner Sinmara and refuses to become the monster of the prophecy. (spoiler) Kratos's Blades of Chaos provide the spark, and Surtr becomes Ragnarok itself and burns Asgard. Sinmara comes from a late Eddic poem, not from Snorri."
+      },
+      {
+        "work": "Thor: Ragnarok (2017)",
+        "type": "film",
+        "note": "Surtur, a fire demon, is unleashed to destroy Asgard: close to the sources' world-burner, with a Marvel twist."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "Surtr is one of the first bosses, a god of fire Senua must face on her way to Hel."
+      }
     ]
   },
   {
     "id": "mimir",
-    "nom": "Mímir",
+    "nom": "Mimir",
     "autres_noms": [
       "Mímr"
     ],
-    "groupe": "Autre",
-    "role": "Gardien du puits de la sagesse",
-    "resume": "Mímir garde le puits de la sagesse, sous une racine d'Yggdrasil. Odin y laisse un œil pour boire une gorgée. Pendant la guerre Ases-Vanes, Mímir est envoyé chez les Vanes comme otage, et ceux-ci lui coupent la tête. Odin la garde avec des herbes et des formules magiques. La tête lui parle et lui révèle des secrets. D'après la Saga des Ynglingar.",
+    "groupe": "Other",
+    "role": "Keeper of the well of wisdom",
+    "resume": "**Mimir** guards the well of wisdom under one of the roots of **Yggdrasil**. **Odin** pledges one of his eyes there for a single drink.\n\nAfter the war between Aesir and Vanir, Mimir is sent to the Vanir as a hostage, and they cut off his head. Odin preserves it with herbs and spells, and from then on the head talks to him and tells him secrets, according to the *Ynglinga saga*.",
     "attributs": [
-      "Le puits de la sagesse",
-      "Une tête conservée qui parle"
+      "The well of wisdom",
+      "A preserved head that speaks"
     ],
     "pere": null,
     "mere": null,
@@ -1062,15 +1384,22 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Il sait presque tout, mais a perdu son corps.",
-      "Celui qui boit à son puits ne voit plus tout de la même façon.",
-      "Sa tête coupée donne encore des conseils à Odin."
+      "He knows almost everything, but lost his body.",
+      "Whoever drinks from his well sees the world differently.",
+      "His severed head still advises Odin."
     ],
     "lecon": "odin",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 15",
-      "Edda poétique, Völuspá str. 28",
-      "Saga des Ynglingar, ch. 4"
+      "Snorri's Edda, Gylfaginning ch. 15",
+      "Poetic Edda, Voluspa st. 28",
+      "Ynglinga saga, ch. 4"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Mimir, 'the smartest man alive', is a former adviser imprisoned in a tree by Odin. He asks Kratos to cut off his head so that Freya can revive it, and rides on Kratos's belt telling stories. In the myths, it is the Vanir who behead him and Odin who keeps the head."
+      }
     ]
   },
   {
@@ -1079,12 +1408,12 @@
     "autres_noms": [
       "Þjazi"
     ],
-    "groupe": "Géant",
-    "role": "Géant qui prend la forme d'un aigle",
-    "resume": "Thjazi est un géant, père de Skadi. Il prend la forme d'un aigle et force Loki à lui livrer Idunn et ses pommes. Sans elles, les dieux vieillissent. Les dieux obligent Loki à ramener Idunn. Thjazi la poursuit et meurt brûlé aux portes d'Ásgard. Odin met ses yeux dans le ciel, où ils deviennent deux étoiles.",
+    "groupe": "Giant",
+    "role": "Giant who takes the shape of an eagle",
+    "resume": "**Thjazi** is a giant and the father of **Skadi**. In eagle shape, he catches **Loki** and forces him to deliver **Idunn** and her apples. Without them, the gods begin to age.\n\nThe gods make Loki bring Idunn back. Thjazi chases them in eagle form, flies into the fire the gods have lit on the walls of **Asgard**, and is killed. As part of the compensation to Skadi, Odin throws his eyes into the sky, where they become two stars.",
     "attributs": [
-      "Un manteau d'aigle",
-      "Ses yeux, devenus étoiles"
+      "An eagle shape",
+      "His eyes, turned into stars"
     ],
     "pere": null,
     "mere": null,
@@ -1094,13 +1423,20 @@
     ],
     "monde": "jotunheim",
     "indices": [
-      "Il a mis tous les dieux en danger de vieillir.",
-      "Il vole sous la forme d'un grand oiseau.",
-      "Père de Skadi, il a enlevé Idunn."
+      "He put every god in danger of growing old.",
+      "He flies in the shape of a great bird.",
+      "Skadi's father, he kidnapped Idunn."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Skáldskaparmál (Thjazi, Skadi)"
+      "Snorri's Edda, Skaldskaparmal (Thjazi, Skadi)"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'The Apples of Immortality' follows Thjazi from his eagle ambush to his fiery end at Asgard's walls."
+      }
     ]
   },
   {
@@ -1109,11 +1445,11 @@
     "autres_noms": [
       "Þrymr"
     ],
-    "groupe": "Géant",
-    "role": "Géant qui vole le marteau de Thor",
-    "resume": "Thrym est un géant qui vole Mjölnir, le marteau de Thor. Il le cache huit lieues sous terre. Il ne le rendra que si les dieux lui donnent Freyja pour épouse. Elle refuse. Thor se déguise en mariée, avec Loki en servante. Au festin, Thrym pose le marteau sur les genoux de la fiancée. Thor le saisit et tue tous les géants.",
+    "groupe": "Giant",
+    "role": "Giant who steals Thor's hammer",
+    "resume": "**Thrym** is a giant who steals **Mjolnir** and buries it eight leagues underground. His ransom: **Freyja** as his bride. Freyja refuses so violently that her necklace bursts.\n\nSo **Thor** goes to the wedding in a veil, with **Loki** as his bridesmaid. At the feast the 'bride' eats an ox and eight salmon, and Loki explains that she has fasted for eight days out of longing. When Thrym lays the hammer in her lap to bless the marriage, Thor grabs it and kills the whole wedding party.",
     "attributs": [
-      "Mjölnir, caché sous terre"
+      "Mjolnir, buried underground"
     ],
     "pere": null,
     "mere": null,
@@ -1121,26 +1457,33 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Il a profité d'un moment de sommeil.",
-      "Il a trouvé sa fiancée bien étrange : grand appétit, regard de feu.",
-      "Il a volé le marteau de Thor pour obtenir Freyja."
+      "He struck while someone was asleep.",
+      "He found his bride very strange: huge appetite, burning eyes.",
+      "He stole Thor's hammer to get Freyja."
     ],
     "lecon": "thor",
     "sources": [
-      "Edda poétique, Þrymskviða"
+      "Poetic Edda, Thrymskvida"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'Freya's Unusual Wedding' plays the Thrymskvida for laughs, as the poem itself does."
+      }
     ]
   },
   {
     "id": "utgarda-loki",
-    "nom": "Útgarda-Loki",
+    "nom": "Utgarda-Loki",
     "autres_noms": [
-      "Skrýmir"
+      "Skrymir"
     ],
-    "groupe": "Géant",
-    "role": "Roi géant rusé qui trompe Thor",
-    "resume": "Útgarda-Loki est un roi des géants. Il reçoit Thor, Loki et leurs compagnons dans sa forteresse. Il les met à l'épreuve par des épreuves truquées. Thor doit vider une corne, soulever un chat et lutter contre une vieille. Plus tard, le roi avoue que tout était illusion : la corne était la mer, le chat Jörmungand et la vieille la vieillesse.",
+    "groupe": "Giant",
+    "role": "Cunning giant king who fools Thor",
+    "resume": "**Utgarda-Loki** is a giant king who welcomes **Thor**, **Loki** and their companions to his fortress of Utgard, then sets them a series of rigged contests. Loki loses an eating race, young Thjalfi a footrace, and Thor fails to drain a drinking horn, lift a cat, or win a wrestling match against an old woman.\n\nAs they leave, the king owns up: it was all illusion. Loki competed against fire, Thjalfi against thought, the horn was connected to the sea, the cat was **Jormungandr** and the old woman was old age itself. He was also the giant **Skrymir** they met on the road.",
     "attributs": [
-      "Des illusions"
+      "Illusions"
     ],
     "pere": null,
     "mere": null,
@@ -1148,27 +1491,34 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Il a dit à ses invités que rien n'était ce qu'il paraissait.",
-      "Il a fait croire à Thor qu'il était faible.",
-      "Roi des géants, il a fait vaincre Thor par une vieille femme."
+      "He told his guests that nothing was what it seemed.",
+      "He made Thor believe he was weak.",
+      "King of the giants, he had Thor beaten by an old woman."
     ],
     "lecon": "thor",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 44-47"
+      "Snorri's Edda, Gylfaginning ch. 44-47"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'Thor's Journey to the Land of the Giants' retells the trip to Utgard and the reveal of the illusions faithfully."
+      }
     ]
   },
   {
     "id": "aegir",
-    "nom": "Ægir",
+    "nom": "Aegir",
     "autres_noms": [
-      "Hlér"
+      "Hler"
     ],
-    "groupe": "Géant",
-    "role": "Maître de la mer, organisateur de festins",
-    "resume": "Ægir est le maître de la mer. Il est l'époux de Rán. Il prépare de grands festins pour les dieux dans son palais sous les flots. La Lokasenna se déroule pendant l'un de ces repas. Ægir a neuf filles, les vagues. D'après l'Edda de Snorri, il brasse la bière dans un grand chaudron obtenu de Thor et de Tyr.",
+    "groupe": "Giant",
+    "role": "Lord of the sea, host of the gods' feasts",
+    "resume": "**Aegir** personifies the sea, and he is married to **Ran**. He is famous as a host: the gods come to drink in his hall, and the *Lokasenna* takes place at one of his feasts.\n\nHe and Ran have nine daughters, who are the waves. To brew enough ale for all the gods he needs a gigantic cauldron, which **Thor** and **Tyr** fetch from the giant **Hymir**, according to the poem *Hymiskvida*.",
     "attributs": [
-      "Un chaudron géant",
-      "Des festins sous la mer"
+      "A giant cauldron",
+      "Feasts for the gods"
     ],
     "pere": null,
     "mere": null,
@@ -1178,25 +1528,32 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Il invite les dieux à boire à sa table.",
-      "Sa salle est si grande qu'on y brasse toute la bière des dieux.",
-      "Il est le maître de la mer, et sa femme Rán prend les marins."
+      "He invites the gods to drink at his table.",
+      "He brews ale for all the gods in a gigantic cauldron.",
+      "He is the lord of the sea, and his wife Ran takes sailors."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Skáldskaparmál (Ægir et Rán)",
-      "Edda poétique, Hymiskviða, Lokasenna"
+      "Snorri's Edda, Skaldskaparmal (Aegir and Ran)",
+      "Poetic Edda, Hymiskvida, Lokasenna"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "Aegir's feast and the search for a big enough cauldron are behind 'Hymir and Thor's Fishing Expedition' and 'The Last Days of Loki'."
+      }
     ]
   },
   {
     "id": "ran",
-    "nom": "Rán",
+    "nom": "Ran",
     "autres_noms": [],
-    "groupe": "Géant",
-    "role": "Déesse de la mer, qui prend les noyés",
-    "resume": "Rán est l'épouse d'Ægir. Elle possède un filet avec lequel elle attrape ceux qui tombent en mer. Elle accueille les noyés. Dans l'Edda de Snorri, Rán et Ægir ont neuf filles, qui sont les vagues. Les marins disent qu'une personne qui tombe à l'eau « va chez Rán ».",
+    "groupe": "Giant",
+    "role": "Sea goddess who takes the drowned",
+    "resume": "**Ran** is **Aegir's** wife. She owns a net in which she catches people who fall into the sea, and the drowned end up with her.\n\nSnorri gives her and Aegir nine daughters, the waves. In the sagas, to drown is to 'go to Ran': not a comforting thought for a Viking crew in a storm.",
     "attributs": [
-      "Un filet pour attraper les noyés"
+      "A net for catching the drowned"
     ],
     "pere": null,
     "mere": null,
@@ -1206,27 +1563,28 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Elle attend ceux qui tombent à l'eau.",
-      "Elle pêche avec un filet, mais pas des poissons.",
-      "L'épouse d'Ægir attrape les marins noyés."
+      "She waits for those who fall into the water.",
+      "She fishes with a net, but not for fish.",
+      "Aegir's wife catches drowned sailors."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Skáldskaparmál (Ægir et Rán)"
-    ]
+      "Snorri's Edda, Skaldskaparmal (Aegir and Ran)"
+    ],
+    "fiction": []
   },
   {
     "id": "nornes",
-    "nom": "Les Nornes",
+    "nom": "The Norns",
     "autres_noms": [
-      "Urd, Verdandi et Skuld"
+      "Urd, Verdandi and Skuld"
     ],
-    "groupe": "Norne",
-    "role": "Les trois déesses du destin",
-    "resume": "Les trois Nornes sont Urd (le passé), Verdandi (le présent) et Skuld (l'avenir). Elles vivent près du puits d'Urd, sous Yggdrasil. Chaque jour, elles arrosent l'arbre avec l'eau du puits et de la glaise blanche, pour qu'il ne pourrisse pas. Elles fixent la durée de la vie des hommes et décident de leur destin.",
+    "groupe": "Norn",
+    "role": "The three goddesses of fate",
+    "resume": "The three **Norns**, **Urd**, **Verdandi** and **Skuld**, live by **Urd's Well**, under **Yggdrasil**. Their names are usually read as something like 'what was', 'what is becoming' and 'what shall be'.\n\nEvery day they draw water from the well and pour it, with white clay, over the World Tree so that its branches do not rot. They also set the length of human lives and decide each person's fate.",
     "attributs": [
-      "Le puits d'Urd",
-      "Une glaise blanche pour soigner l'arbre"
+      "Urd's Well",
+      "White clay to heal the tree"
     ],
     "pere": null,
     "mere": null,
@@ -1234,28 +1592,35 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Elles sont trois sœurs qui s'occupent d'un arbre.",
-      "Leurs noms signifient quelque chose comme passé, présent et à venir.",
-      "Elles décident du destin de chacun près du puits d'Urd."
+      "They are three sisters who look after a tree.",
+      "Their names mean something like past, present and future.",
+      "They decide everyone's fate by Urd's Well."
     ],
     "lecon": "nornes-destin",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 15-16",
-      "Edda poétique, Völuspá str. 20"
+      "Snorri's Edda, Gylfaginning ch. 15-16",
+      "Poetic Edda, Voluspa st. 20"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Kratos and Freya visit the three Norns at the Well of Urd to ask about a prophecy. They insist that the prophecies are informed guesses and that choices matter, a modern twist on the goddesses of fate."
+      }
     ]
   },
   {
     "id": "valkyries",
-    "nom": "Les Valkyries",
+    "nom": "The Valkyries",
     "autres_noms": [
       "Valkyrjur"
     ],
-    "groupe": "Autre",
-    "role": "Guerrières qui choisissent les morts au combat",
-    "resume": "Les Valkyries sont des guerrières envoyées par Odin. Elles choisissent ceux qui meurent au combat et les emmènent à Valhalla. Là, elles servent l'hydromel et la nourriture aux guerriers morts, les einherjar. Leurs noms sont Gunnr, Róta, Skuld, Skögul, Hildr et d'autres. Skuld est aussi le nom d'une Norne.",
+    "groupe": "Other",
+    "role": "Warrior women who choose the battle-slain",
+    "resume": "The **Valkyries** are warrior women sent by **Odin** to the battlefield. They choose who dies and lead the chosen to **Valhalla**.\n\nThere they serve mead and food to the dead warriors, the **einherjar**. Their names sound like a battle cry: Gunnr, Rota, Skogul, Hildr and many others. The youngest Norn, **Skuld**, also rides with them.",
     "attributs": [
-      "Un cheval",
-      "Une lance et un casque"
+      "A horse",
+      "A spear and a helmet"
     ],
     "pere": null,
     "mere": null,
@@ -1263,27 +1628,44 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Elles décident qui doit mourir.",
-      "Elles servent à boire dans la salle des guerriers.",
-      "Les guerrières d'Odin conduisent les morts à Valhalla."
+      "They decide who must die.",
+      "They serve drinks in the warriors' hall.",
+      "Odin's warrior women lead the dead to Valhalla."
     ],
     "lecon": "valkyries-valhalla",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 36",
-      "Edda poétique, Völuspá str. 30, Grímnismál str. 36"
+      "Snorri's Edda, Gylfaginning ch. 36",
+      "Poetic Edda, Voluspa st. 30, Grimnismal st. 36"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "The Valkyries are optional super-bosses, cursed by Odin. In Ragnarök the new Valkyrie Queen is Gna, who in the sources is one of Frigg's attendants, not a Valkyrie, and Thor's daughter Thrud dreams of joining them (the sources list a Thrud among Valkyrie names)."
+      },
+      {
+        "work": "Thor: Ragnarok (2017)",
+        "type": "film",
+        "note": "Valkyrie (Tessa Thompson) is the last survivor of an elite corps of Asgardian warrior women, more mercenary than chooser of the slain."
+      },
+      {
+        "work": "The Northman (2022)",
+        "type": "film",
+        "note": "Amleth's vision of a Valkyrie riding to carry the worthy dead to Valhalla is one of the film's most striking images."
+      }
     ]
   },
   {
     "id": "nidhogg",
-    "nom": "Nídhögg",
+    "nom": "Nidhogg",
     "autres_noms": [
       "Níðhöggr"
     ],
-    "groupe": "Créature",
-    "role": "Dragon qui ronge la racine d'Yggdrasil",
-    "resume": "Nídhögg est un dragon qui vit dans Hvergelmir, au pied d'Yggdrasil, avec beaucoup d'autres serpents. Il ronge la racine de l'arbre et suce les corps des morts. Il échange des insultes avec l'aigle du sommet par l'intermédiaire de l'écureuil Ratatosk. La Völuspá le montre volant sur le champ de bataille après le Ragnarök.",
+    "groupe": "Creature",
+    "role": "Dragon that gnaws at Yggdrasil's root",
+    "resume": "**Nidhogg** is a dragon who lives in the spring **Hvergelmir**, at the foot of **Yggdrasil**, along with more snakes than anyone can count. He gnaws at the World Tree's root and sucks the corpses of the dead.\n\nHe keeps up a long-distance shouting match with the eagle at the top of the tree, thanks to the squirrel **Ratatoskr**, who carries the insults. The *Voluspa* shows him flying over the land after **Ragnarok**, corpses in his wings.",
     "attributs": [
-      "Des crocs qui rongent une racine"
+      "Teeth that gnaw at a root"
     ],
     "pere": null,
     "mere": null,
@@ -1291,28 +1673,29 @@
     "enfants": [],
     "monde": "niflheim",
     "indices": [
-      "Il vit tout en bas, dans le froid.",
-      "Il grignote sans cesse la même chose.",
-      "Ce dragon ronge la racine de l'arbre du monde."
+      "He lives at the very bottom, in the cold.",
+      "He never stops gnawing at the same thing.",
+      "This dragon gnaws at the root of the World Tree."
     ],
     "lecon": "yggdrasil",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 15-16",
-      "Edda poétique, Grímnismál str. 32, Völuspá str. 39, 66"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 15-16",
+      "Poetic Edda, Grimnismal st. 32, Voluspa st. 39, 66"
+    ],
+    "fiction": []
   },
   {
     "id": "ratatosk",
-    "nom": "Ratatosk",
+    "nom": "Ratatoskr",
     "autres_noms": [
-      "Ratatoskr"
+      "Ratatosk"
     ],
-    "groupe": "Créature",
-    "role": "Écureuil messager d'Yggdrasil",
-    "resume": "Ratatosk est l'écureuil qui monte et descend le long d'Yggdrasil. Il porte des paroles de haine entre l'aigle, tout en haut, et le dragon Nídhögg, tout en bas. Il met de la querelle entre eux, en répétant ce que chacun dit de l'autre. Il ne s'arrête jamais, car Yggdrasil est un arbre immense. C'est un petit personnage, mais il rappelle que tout est lié dans l'arbre du monde.",
+    "groupe": "Creature",
+    "role": "Messenger squirrel of Yggdrasil",
+    "resume": "**Ratatoskr** is a squirrel who runs up and down **Yggdrasil** all day. His job: carrying insults between the eagle at the top of the tree and the dragon **Nidhogg** at the bottom.\n\nHe stirs up trouble by repeating what each one says about the other, and in a tree that size, that is a full-time job. A tiny character, but a reminder that everything in the World Tree is connected, even the gossip.",
     "attributs": [
-      "Une queue touffue",
-      "Des insultes à transporter"
+      "A bushy tail",
+      "Insults to deliver"
     ],
     "pere": null,
     "mere": null,
@@ -1320,25 +1703,37 @@
     "enfants": [],
     "monde": "midgard",
     "indices": [
-      "Il court toute la journée dans la même direction.",
-      "Il transporte des mots méchants entre deux ennemis.",
-      "L'écureuil qui monte et descend l'arbre du monde."
+      "He runs all day long, up and down.",
+      "He carries nasty words between two enemies.",
+      "The squirrel who runs up and down the World Tree."
     ],
     "lecon": "yggdrasil",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 16",
-      "Edda poétique, Grímnismál str. 32"
+      "Snorri's Edda, Gylfaginning ch. 16",
+      "Poetic Edda, Grimnismal st. 32"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "A sarcastic talking squirrel who tends Yggdrasil and helps Kratos travel between realms. The game invents several spectral 'aspects' of him; the sources just make him an insult courier."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Ratatoskr is a playable Norse god: yes, the squirrel himself."
+      }
     ]
   },
   {
     "id": "kvasir",
     "nom": "Kvasir",
     "autres_noms": [],
-    "groupe": "Autre",
-    "role": "Être très sage, né de la trêve entre Ases et Vanes",
-    "resume": "Kvasir naît quand les Ases et les Vanes font la paix : chacun crache dans un récipient et les dieux en font un homme. Il est si sage qu'il répond à toutes les questions. Deux nains, Fjalar et Galar, le tuent et mêlent son sang à du miel. Cela donne l'hydromel de la poésie. Quiconque en boit devient poète.",
+    "groupe": "Other",
+    "role": "A being of great wisdom, born from the Aesir-Vanir truce",
+    "resume": "**Kvasir** is born when the Aesir and the Vanir make peace: to seal the truce, both sides spit into a vat, and the gods shape a man from it. He is so wise that no question can stump him.\n\nTwo dwarves, **Fjalar** and **Galar**, murder him and mix his blood with honey. The result is the **mead of poetry**: anyone who drinks it becomes a poet or a scholar. The dwarves tell the gods that Kvasir choked on his own intelligence.",
     "attributs": [
-      "Un sang devenu hydromel"
+      "Blood that became mead"
     ],
     "pere": null,
     "mere": null,
@@ -1346,27 +1741,34 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il est né d'un crachat.",
-      "Il savait tout, mais deux nains l'ont tué.",
-      "Son sang est devenu la boisson des poètes."
+      "He was born from spit.",
+      "He knew everything, but two dwarves killed him.",
+      "His blood became the drink of poets."
     ],
     "lecon": "ases-vanes",
     "sources": [
-      "Edda de Snorri, Skáldskaparmál (Kvasir)"
+      "Snorri's Edda, Skaldskaparmal (Kvasir)"
+    ],
+    "fiction": [
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'The Mead of Poets' tells the whole story, from the spit to Odin's flight as an eagle, with the dwarves' lie about Kvasir choking on his own intelligence."
+      }
     ]
   },
   {
     "id": "brokk-eitri",
-    "nom": "Brokk et Eitri",
+    "nom": "Brokk and Eitri",
     "autres_noms": [
-      "Brokkr et Sindri"
+      "Brokkr and Sindri"
     ],
-    "groupe": "Nain",
-    "role": "Les nains forgerons de Mjölnir",
-    "resume": "Brokk et Eitri (aussi appelé Sindri) sont deux nains forgerons. Loki parie sa tête qu'ils ne feront pas de meilleurs trésors que les fils d'Ivaldi. Ils forgent Gullinbursti, Draupnir et Mjölnir. Loki, changé en mouche, pique Brokk pour gâcher l'œuvre : le manche du marteau reste trop court. Brokk ne peut pas couper la tête de Loki, car le cou n'était pas dans le pari. Il lui coud les lèvres.",
+    "groupe": "Dwarf",
+    "role": "The dwarf smiths who forged Mjolnir",
+    "resume": "**Brokk** and **Eitri** (also called **Sindri**) are dwarf smiths. **Loki** bets his own head that they cannot outdo the treasures made by the sons of Ivaldi. They forge the golden boar **Gullinbursti**, the ring **Draupnir** and the hammer **Mjolnir**.\n\nLoki, turned into a fly, stings Brokk on the eyelid to ruin the work, which is why Mjolnir's handle came out a little short. The gods still declare the dwarves the winners. Brokk cannot take Loki's head, since the neck was not part of the bet, so he sews his lips shut instead.",
     "attributs": [
-      "Une forge",
-      "Mjölnir, Draupnir, Gullinbursti"
+      "A forge",
+      "Mjolnir, Draupnir, Gullinbursti"
     ],
     "pere": null,
     "mere": null,
@@ -1374,13 +1776,30 @@
     "enfants": [],
     "monde": "svartalfheim",
     "indices": [
-      "Ils ont gagné un pari contre un menteur.",
-      "Ils fabriquent des merveilles dans leur forge.",
-      "Ces deux nains sont les créateurs du marteau de Thor."
+      "They won a bet against a liar.",
+      "They make wonders in their forge.",
+      "These two dwarves made Thor's hammer."
     ],
     "lecon": "geants-nains-elfes",
     "sources": [
-      "Edda de Snorri, Skáldskaparmál (le pari de Loki)"
+      "Snorri's Edda, Skaldskaparmal (Loki's wager)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Brok and Sindri, the bickering 'Huldra Brothers', forged Mjolnir and Kratos's Leviathan Axe and upgrade his gear: rude Brok and germ-phobic Sindri. The Mjolnir credit matches the myth. (spoiler) In Ragnarök Brok is killed by Odin."
+      },
+      {
+        "work": "Avengers: Infinity War (2018)",
+        "type": "film",
+        "note": "Eitri (Peter Dinklage), a giant dwarf king, forges Thor's new weapon Stormbreaker. The sources' Eitri is a normal-sized dwarf, partner of Brokk."
+      },
+      {
+        "work": "Norse Mythology by Neil Gaiman (2017)",
+        "type": "book",
+        "note": "'The Treasures of the Gods' retells the bet, the fly and the sewn lips almost exactly as Snorri does."
+      }
     ]
   },
   {
@@ -1389,11 +1808,11 @@
     "autres_noms": [
       "Angrboða"
     ],
-    "groupe": "Géant",
-    "role": "Géante, mère de Fenrir, Jörmungand et Hel",
-    "resume": "Angrboda est une géante de Jötunheim. Avec Loki, elle a trois enfants monstrueux : le loup Fenrir, le serpent Jörmungand et Hel. Son nom signifie « celle qui apporte le chagrin ». Les dieux savent par prophétie que ces enfants feront du mal. Ils les éloignent.",
+    "groupe": "Giant",
+    "role": "Giantess, mother of Fenrir, Jormungandr and Hel",
+    "resume": "**Angrboda** is a giantess from **Jotunheim**. With **Loki**, she has three monstrous children: the wolf **Fenrir**, the serpent **Jormungandr** and **Hel**. Her name is usually translated 'she who brings grief', which proves accurate.\n\nThe gods learn from prophecies that these children will bring them great harm. So they take them away and deal with each one.",
     "attributs": [
-      "Trois enfants monstrueux"
+      "Three monstrous children"
     ],
     "pere": null,
     "mere": null,
@@ -1407,24 +1826,31 @@
     ],
     "monde": "jotunheim",
     "indices": [
-      "Elle a trois enfants avec un dieu.",
-      "Aucun de ses enfants n'a une forme humaine normale.",
-      "La géante qui a donné un loup, un serpent et une reine des morts à Loki."
+      "She had three children with a member of the gods' circle.",
+      "None of her children has a normal human shape.",
+      "The giantess who gave Loki a wolf, a serpent and a queen of the dead."
     ],
     "lecon": "enfants-loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 34"
+      "Snorri's Edda, Gylfaginning ch. 34"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Angrboda is a young giantess, one of the last of her people, who befriends Atreus in the Ironwood and teaches him about his destiny as Loki. In the sources she is Loki's partner and the mother of his monstrous children."
+      }
     ]
   },
   {
     "id": "farbauti",
-    "nom": "Fárbauti",
+    "nom": "Farbauti",
     "autres_noms": [],
-    "groupe": "Géant",
-    "role": "Géant, père de Loki",
-    "resume": "Fárbauti est un géant, père de Loki. Son nom signifie « celui qui frappe cruellement ». Sa femme est Laufey. D'après l'Edda de Snorri, Loki est parfois appelé « fils de Fárbauti ». Il n'y a presque aucune autre histoire sur lui.",
+    "groupe": "Giant",
+    "role": "Giant, Loki's father",
+    "resume": "**Farbauti** is a giant and **Loki's** father. His name is usually read as 'cruel striker'. His wife is **Laufey**.\n\nSnorri calls Loki 'son of Farbauti', and that is about all we know of him. He exists almost entirely as a name attached to his famous son.",
     "attributs": [
-      "Un nom qui veut dire « frappeur cruel »"
+      "A name meaning 'cruel striker'"
     ],
     "pere": null,
     "mere": null,
@@ -1436,26 +1862,33 @@
     ],
     "monde": "jotunheim",
     "indices": [
-      "On ne le connaît que par son fils.",
-      "Il est géant, mais son fils vit chez les dieux.",
-      "Père de Loki, époux de Laufey."
+      "We know him only through his son.",
+      "He is a giant, but his son lives among the gods.",
+      "Loki's father, Laufey's husband."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 33"
+      "Snorri's Edda, Gylfaginning ch. 33"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "(spoiler) The giants' name for Kratos is Farbauti, which makes him the father of Atreus/Loki, just as Farbauti is Loki's father in the sources."
+      }
     ]
   },
   {
     "id": "laufey",
     "nom": "Laufey",
     "autres_noms": [
-      "Nál"
+      "Nal"
     ],
-    "groupe": "Géant",
-    "role": "Mère de Loki",
-    "resume": "Laufey est la mère de Loki. Son mari est le géant Fárbauti. Loki est parfois appelé « fils de Laufey » dans les poèmes. Son second nom est Nál. On ne raconte presque rien d'autre sur elle, mais on sait qu'elle a donné au monde l'un de ses plus grands trublions, qui vit chez les dieux alors qu'elle est géante.",
+    "groupe": "Giant",
+    "role": "Loki's mother",
+    "resume": "**Laufey** is **Loki's** mother, and her husband is the giant **Farbauti**. The poets often call Loki 'son of Laufey'. Her other name is **Nal**.\n\nWe know almost nothing else about her, except that she brought into the world the most troublesome guest the gods ever had.",
     "attributs": [
-      "Un second nom : Nál"
+      "Another name: Nal"
     ],
     "pere": null,
     "mere": null,
@@ -1467,25 +1900,37 @@
     ],
     "monde": "jotunheim",
     "indices": [
-      "Elle est célèbre uniquement pour son enfant.",
-      "Son fils est le dieu le plus rusé.",
-      "Mère de Loki, épouse de Fárbauti."
+      "She is famous only for her child.",
+      "Her son is the most cunning of the gods' circle.",
+      "Loki's mother, Farbauti's wife."
     ],
     "lecon": "loki",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 33"
+      "Snorri's Edda, Gylfaginning ch. 33"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "(spoiler) Faye, Kratos's late wife and Atreus's mother, was a giantess known to her people as Laufey: so Atreus is Loki, as in the sources where Laufey is Loki's mother."
+      },
+      {
+        "work": "Thor (2011)",
+        "type": "film",
+        "note": "Laufey (Colm Feore) is the male king of the Frost Giants and Loki's biological father. The sources make Laufey Loki's mother."
+      }
     ]
   },
   {
     "id": "magni",
     "nom": "Magni",
     "autres_noms": [],
-    "groupe": "Ase",
-    "role": "Fils de Thor, très fort dès l'enfance",
-    "resume": "Magni est le fils de Thor et de la géante Járnsaxa. Âgé de seulement trois nuits, il soulève la jambe du géant Hrungnir, tué par Thor, que même les dieux n'arrivaient pas à bouger. Thor lui donne alors le cheval Gullfaxi. Il survit au Ragnarök, avec Módi. Ils héritent de Mjölnir.",
+    "groupe": "Aesir",
+    "role": "Thor's son, mighty from birth",
+    "resume": "**Magni** is the son of **Thor** and the giantess **Jarnsaxa**. After Thor kills the giant **Hrungnir**, the giant's huge leg lies across Thor's neck, and no god can shift it. Magni, just three nights old, lifts it off with ease.\n\nThor rewards him with the horse **Gullfaxi**. Magni survives **Ragnarok** with his brother **Modi**, and the two inherit **Mjolnir**.",
     "attributs": [
-      "Une force prodigieuse",
-      "Le cheval Gullfaxi"
+      "Prodigious strength",
+      "The horse Gullfaxi"
     ],
     "pere": "thor",
     "mere": null,
@@ -1493,27 +1938,34 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Il n'avait que trois nuits quand il a soulevé la jambe d'un géant.",
-      "Il a soulevé un géant mort que tous croyaient trop lourd.",
-      "Fils de Thor, il hérite du marteau après le Ragnarök."
+      "He was only three nights old when he lifted a giant's leg.",
+      "He moved a dead giant that everyone thought too heavy.",
+      "Thor's son, he inherits the hammer after Ragnarok."
     ],
     "lecon": "thor",
     "sources": [
-      "Edda de Snorri, Skáldskaparmál (Hrungnir)",
-      "Edda de Snorri, Gylfaginning ch. 53"
+      "Snorri's Edda, Skaldskaparmal (Hrungnir)",
+      "Snorri's Edda, Gylfaginning ch. 53"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Magni, a sword-wielding son of Thor, serves Baldur and is killed by Kratos. In the myths Magni survives Ragnarok and inherits Mjolnir."
+      }
     ]
   },
   {
     "id": "modi",
-    "nom": "Módi",
+    "nom": "Modi",
     "autres_noms": [
       "Móði"
     ],
-    "groupe": "Ase",
-    "role": "Fils de Thor, dont le nom signifie « courage »",
-    "resume": "Módi est un fils de Thor. Son nom veut dire « courage » ou « colère ». Il survit au Ragnarök avec son frère Magni. Ils héritent de Mjölnir, le marteau de leur père, et vivent dans le monde renouvelé.",
+    "groupe": "Aesir",
+    "role": "Thor's son, whose name means 'wrath' or 'courage'",
+    "resume": "**Modi** is a son of **Thor**. His name means something like 'wrath' or 'courage'.\n\nHe survives **Ragnarok** with his brother **Magni**. Together they inherit **Mjolnir**, their father's hammer, and live on in the renewed world.",
     "attributs": [
-      "Mjölnir hérité"
+      "Mjolnir, inherited"
     ],
     "pere": "thor",
     "mere": null,
@@ -1521,14 +1973,21 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "Son nom évoque la colère.",
-      "Il survit à la fin du monde.",
-      "Fils de Thor, il hérite du marteau avec Magni."
+      "His name suggests anger.",
+      "He survives the end of the world.",
+      "Thor's son, he inherits the hammer with Magni."
     ],
     "lecon": "monde-apres",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 53",
-      "Edda poétique, Vafþrúðnismál str. 51"
+      "Snorri's Edda, Gylfaginning ch. 53",
+      "Poetic Edda, Vafthrudnismal st. 51"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Modi, Thor's mace-wielding son, fights Kratos alongside Magni and is (spoiler) killed by Atreus. In the myths he survives Ragnarok and inherits Mjolnir."
+      }
     ]
   },
   {
@@ -1537,12 +1996,12 @@
     "autres_noms": [
       "Garmr"
     ],
-    "groupe": "Créature",
-    "role": "Chien monstrueux, gardien de Hel",
-    "resume": "Garm est un chien monstrueux qui hurle devant la grotte Gnipahellir, à l'entrée de Hel. Il est lié, et sa chaîne rompra au Ragnarök. Il se bat alors contre Tyr. Les deux se tuent. Les sources disent aussi que ses mâchoires sont rouges de sang.",
+    "groupe": "Creature",
+    "role": "Monstrous hound bound at Gnipahellir",
+    "resume": "**Garm** is a monstrous hound who howls before the cave **Gnipahellir**. He is chained, but at **Ragnarok** the chain snaps.\n\nThen he fights **Tyr**, and the two kill each other. Snorri calls him the worst of monsters, and a hound with a blood-soaked chest bays at Odin on his way to the underworld in *Baldrs draumar*.",
     "attributs": [
-      "Un hurlement terrible",
-      "Un poitrail sanglant"
+      "A terrible howl",
+      "A blood-stained chest"
     ],
     "pere": null,
     "mere": null,
@@ -1550,27 +2009,34 @@
     "enfants": [],
     "monde": "hel",
     "indices": [
-      "Il aboie devant une grotte, et son cri annonce un grand danger.",
-      "Il est enchaîné, mais pas pour toujours.",
-      "Le chien de Hel tue Tyr, et Tyr le tue."
+      "He barks in front of a cave, and his howl warns of great danger.",
+      "He is chained, but not forever.",
+      "This hound kills Tyr, and Tyr kills him."
     ],
     "lecon": "ragnarok",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 51",
-      "Edda poétique, Völuspá str. 44, 58"
+      "Snorri's Edda, Gylfaginning ch. 51",
+      "Poetic Edda, Voluspa st. 44, 58"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarök (2022)",
+        "type": "game",
+        "note": "Garm is a huge, soulless wolf whose rampage tears rifts between the realms after Atreus frees him. (spoiler) Atreus later puts Fenrir's soul into Garm's body."
+      }
     ]
   },
   {
     "id": "ask-embla",
-    "nom": "Ask et Embla",
+    "nom": "Ask and Embla",
     "autres_noms": [
-      "Ask et Embla"
+      "Askr and Embla"
     ],
-    "groupe": "Humain",
-    "role": "Le premier homme et la première femme",
-    "resume": "Ask et Embla sont les premiers humains. Les trois fils de Borr les trouvent sur le rivage, sous forme de deux troncs, sans destin. Le premier fils leur donne le souffle et la vie. Le deuxième leur donne l'esprit et le mouvement. Le troisième leur donne le visage, la parole, l'ouïe et la vue. Ils vivent à Midgard. Tous les humains descendent d'eux.",
+    "groupe": "Human",
+    "role": "The first man and the first woman",
+    "resume": "**Ask** and **Embla** are the first humans. The three sons of **Borr** find them on the seashore as two lifeless tree trunks, with no fate of their own.\n\nThe first brother gives them breath and life; the second, mind and movement; the third, a face, speech, hearing and sight. They are given **Midgard** to live in, and every human descends from them.",
     "attributs": [
-      "Deux troncs d'arbre trouvés sur le rivage"
+      "Two tree trunks found on the shore"
     ],
     "pere": null,
     "mere": null,
@@ -1578,26 +2044,27 @@
     "enfants": [],
     "monde": "midgard",
     "indices": [
-      "Ils sont nés de quelque chose qui poussait.",
-      "Les dieux leur ont donné la vie avec trois cadeaux.",
-      "Premier homme et première femme, faits de deux arbres."
+      "They were born from something that grew.",
+      "The gods gave them life with three gifts.",
+      "The first man and woman, made from two trees."
     ],
     "lecon": "creation",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 9"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 9"
+    ],
+    "fiction": []
   },
   {
     "id": "skoll-hati",
-    "nom": "Sköll et Hati",
+    "nom": "Skoll and Hati",
     "autres_noms": [
-      "Sköll et Hati Hróðvitnisson"
+      "Skoll and Hati Hrodvitnisson"
     ],
-    "groupe": "Créature",
-    "role": "Les deux loups qui poursuivent le soleil et la lune",
-    "resume": "Sköll et Hati sont deux loups. Sköll poursuit Sól, le soleil, et Hati poursuit Máni, la lune. Ils veulent les dévorer. Au Ragnarök, ils les attrapent et avalent soleil et lune. Les étoiles tombent, et le ciel devient sombre. Le monde commence à trembler, et la grande bataille peut commencer. Ces loups sont des créatures de la faim et de la nuit, qui jamais ne se fatiguent de leur poursuite.",
+    "groupe": "Creature",
+    "role": "The two wolves that chase the sun and moon",
+    "resume": "**Skoll** and **Hati** are two wolves. Skoll chases **Sol**, the sun, and Hati chases **Mani**, the moon, both hoping to devour them. That is why the sun and moon race across the sky.\n\nAt **Ragnarok** the wolves finally catch them and swallow sun and moon. The stars vanish from the sky, the earth shakes, and the great battle can begin.",
     "attributs": [
-      "Une course infinie dans le ciel"
+      "An endless chase across the sky"
     ],
     "pere": null,
     "mere": null,
@@ -1605,14 +2072,15 @@
     "enfants": [],
     "monde": "jotunheim",
     "indices": [
-      "Ils courent toujours, jamais ils ne s'arrêtent.",
-      "Ils ont faim de lumière.",
-      "Les loups qui chassent le soleil et la lune."
+      "They are always running, never stopping.",
+      "They are hungry for light.",
+      "The wolves that hunt the sun and moon."
     ],
     "lecon": "ragnarok",
     "sources": [
-      "Edda de Snorri, Gylfaginning ch. 11-12, 51",
-      "Edda poétique, Grímnismál str. 39"
-    ]
+      "Snorri's Edda, Gylfaginning ch. 11-12, 51",
+      "Poetic Edda, Grimnismal st. 39"
+    ],
+    "fiction": []
   }
 ]
