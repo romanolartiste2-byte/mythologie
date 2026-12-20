@@ -335,7 +335,7 @@ function vRunes() {
   return `<h1>Les runes</h1><p>Le Futhark ancien compte 24 runes. Chaque leçon terminée en débloque une, les cinq dernières récompensent les jeux. Tu en as <strong>${r.filter(x => x.ok).length}/${r.length}</strong>.</p>
   <div class="runes">${r.map(x => `<div class="rune-c ${x.ok ? 'ok' : ''}" title="${esc(x.cond)}"><b>${esc(x.rune)}</b><strong>${esc(x.nom)}</strong><small>« ${esc(x.son)} » · ${esc(x.sens)}</small>${x.ok ? '' : `<small>${esc(x.cond)}</small>`}</div>`).join('')}</div>
   <h2>Écris ton prénom en runes</h2><p>Translittération simple en Futhark ancien (les Vikings écrivaient plutôt avec le Futhark récent, à 16 runes).</p>
-  <label for="prenom" class="meta">Ton texte</label><br><input type="text" id="prenom" maxlength="40" autocomplete="off" placeholder="Romano"><p class="translit" id="sortie" aria-live="polite"></p>
+  <label for="prenom" class="meta">Ton texte</label><br><input type="text" id="prenom" maxlength="40" autocomplete="off" placeholder="Odin"><p class="translit" id="sortie" aria-live="polite"></p>
   <p class="sources">Noms des runes : formes proto-germaniques reconstruites par les linguistes.</p>`;
 }
 
