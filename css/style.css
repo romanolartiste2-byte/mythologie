@@ -187,3 +187,7 @@ th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-a
 .liens ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .liens a{display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 0;text-decoration:none}
 .liens a:hover{text-decoration:underline}
+
+.top nav{display:flex;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:0 0 auto}
