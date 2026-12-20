@@ -33,10 +33,18 @@ function figure(key, cls = '') {
   return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Agrandir l'image : ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
   <figcaption>${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a></figcaption></figure>`;
 }
-const ICO = { wiki: '📖', texte: '📜', musee: '🏛️', article: '🔎', video: '▶' };
+function banniere(key, tete) {
+  const m = media(key);
+  if (!m) return `<header class="banniere nue"><div class="ban-txt">${tete}</div></header>`;
+  return `<header class="banniere"><button class="zoom ban-img" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Agrandir l'image : ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"></button>
+  <div class="ban-txt">${tete}</div></header>
+  <p class="credit">${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a> · touche l'image pour l'agrandir</p>`;
+}
+const SVG = d => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ICO = { wiki: SVG('<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>'), texte: SVG('<path d="M6 3h11l3 3v15H6z"/><path d="M9 9h8M9 13h8M9 17h5"/>'), musee: SVG('<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-6 10 6z"/>'), article: SVG('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>') };
 function plusLoin(key, titre = 'Pour aller plus loin') {
   const ls = D.liens[key] || []; if (!ls.length) return '';
-  return `<div class="liens"><h3>${esc(titre)}</h3><ul>${ls.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener"><span aria-hidden="true">${ICO[l.type] || '🔗'}</span> ${esc(l.titre)}</a></li>`).join('')}</ul></div>`;
+  return `<div class="liens"><h3>${esc(titre)}</h3><ul>${ls.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${ICO[l.type] || ICO.article} ${esc(l.titre)}</a></li>`).join('')}</ul></div>`;
 }
 const PLAY = '<svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="37" fill="#a3221b"/><path d="M30 23 L56 38 L30 53 Z" fill="#fff"/></svg>';
 function videos(key) {
@@ -92,17 +100,18 @@ function vAccueil() {
     ['frise', 'La grande frise', 'Toute l\'histoire dans l\'ordre', 'lecon:creation'],
     ['ragnarok', 'Quiz du Ragnarök', '20 questions pour l\'épreuve finale', 'lecon:ragnarok']
   ];
-  return `<section class="une">
-    <div><h1>Apprends la mythologie nordique</h1>
+  const fond = media('accueil') || media('lecon:yggdrasil');
+  return `<section class="une"${fond ? ` style="background-image:image-set(url('${esc(petit(fond))}') 1x, url('${esc(fond.fichier)}') 2x)"` : ''}>
+    <div class="une-txt"><p class="sur">Mythologie nordique</p><h1>Apprends les mythes des Vikings</h1>
       <p class="lead">Des leçons courtes, des histoires, des images et des vidéos, d'après les deux Eddas. Chaque leçon terminée te donne une rune.</p>
       <div class="stats"><div class="stat"><b>${finies}/${D.lecons.length}</b><span>leçons</span></div><div class="stat"><b>${runes}/${D.runes.length}</b><span>runes</span></div><div class="stat"><b>${Object.keys(S.histoires).length}</b><span>histoires lues</span></div></div>
       <div class="barre" aria-hidden="true"><i style="width:${D.lecons.length ? finies / D.lecons.length * 100 : 0}%"></i></div>
       ${suivante ? `<a class="btn" href="#lecon-${esc(suivante.id)}">${finies ? 'Continuer' : 'Commencer'} : ${esc(suivante.titre)}</a>` : '<a class="btn" href="#ragnarok">Affronter le quiz du Ragnarök</a>'}
     </div>
-    ${figure('accueil', 'hero') || figure('lecon:yggdrasil', 'hero')}
+    ${fond ? `<p class="credit">${esc(fond.titre)} · <a href="${esc(fond.source)}" target="_blank" rel="noopener">${esc(fond.licence)}</a></p>` : ''}
   </section>
-  ${hj ? `<h2>L'histoire du jour</h2><div class="grille">${carteH(hj)}</div>` : ''}
-  <h2>Explorer</h2>
+  ${hj ? `<h2 class="orn">L'histoire du jour</h2><div class="vedette">${carteH(hj)}</div>` : ''}
+  <h2 class="orn">Explorer</h2>
   <div class="grille">${modules.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
@@ -122,10 +131,9 @@ function vLecon(id) {
   const i = D.lecons.indexOf(l), prev = D.lecons[i - 1], next = D.lecons[i + 1];
   const secs = l.sections || [];
   return `<article class="lecture">
-    <a class="retour" href="#parcours">← Parcours</a>
+    ${banniere('lecon:' + l.id, `<a class="retour" href="#parcours">← Parcours</a>
     <p class="meta">${esc(CHAPITRES[l.chapitre] || '')} · leçon ${i + 1} sur ${D.lecons.length} · ${esc(l.duree || 5)} min</p>
-    <h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p>
-    ${figure('lecon:' + l.id, 'hero')}
+    <h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p>`)}
     ${secs.map((s, k) => `<section><h2>${esc(s.titre)}</h2>${fmt(s.texte)}</section>${k === 0 ? videos('lecon:' + l.id) : ''}`).join('')}
     ${l.a_retenir?.length ? `<div class="encadre"><h3>À retenir</h3><ul>${l.a_retenir.map(x => `<li>${inl(x)}</li>`).join('')}</ul></div>` : ''}
     ${l.personnages?.length ? `<h3>Personnages</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
@@ -166,11 +174,10 @@ function vHistoires() {
 function vHistoire(id) {
   const h = H(id); if (!h) return v404();
   const i = D.histoires.indexOf(h), next = D.histoires[(i + 1) % D.histoires.length];
-  return `<article class="lecture"><a class="retour" href="#histoires">← Histoires</a>
-    <p class="meta">Histoire annexe · ${esc(h.temps || 2)} min de lecture</p>
-    <h1>${esc(h.titre)}</h1><p class="accroche">${esc(h.accroche)}</p>
-    ${figure('histoire:' + h.id, 'hero')}
-    ${fmt(h.texte)}
+  return `<article class="lecture">${banniere('histoire:' + h.id, `<a class="retour" href="#histoires">← Histoires</a>
+    <p class="meta">Histoire · ${esc(h.temps || 2)} min de lecture</p>
+    <h1>${esc(h.titre)}</h1><p class="accroche">${esc(h.accroche)}</p>`)}
+    <div class="recit">${fmt(h.texte)}</div><p class="fin" aria-hidden="true">ᛟ</p>
     ${videos('histoire:' + h.id)}
     ${h.le_savais_tu ? `<div class="encadre"><h3>Le savais-tu ?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
