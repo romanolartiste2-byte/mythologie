@@ -2,7 +2,7 @@
 /* Le Puits de Mímir : moteur de l'appli. Données dans data/<mythologie>/*.json */
 const MYTHO = 'nordique';
 const KEY = 'mytho-' + MYTHO + '-v1';
-const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {} };
+const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {}, liens: {} };
 const app = document.getElementById('app');
 const toastEl = document.getElementById('toast');
 
@@ -26,11 +26,17 @@ const RUNE_PH = 'ᚱᚢᚦᚨᚠᚲᚷᚹᚺᚾᛁᛃ';
 const ph = seed => `<div class="ph" aria-hidden="true">${RUNE_PH[[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % RUNE_PH.length]}</div>`;
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
-function thumb(key) { const m = media(key); return m ? `<img src="${esc(m.fichier)}" alt="" loading="lazy">` : ph(key); }
+const petit = m => m.petit || m.fichier;
+function thumb(key) { const m = media(key); return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async">` : ph(key); }
 function figure(key, cls = '') {
   const m = media(key); if (!m) return '';
-  return `<figure class="${cls}"><img src="${esc(m.fichier)}" alt="${esc(m.alt || m.titre)}" loading="lazy">
+  return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Agrandir l'image : ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
   <figcaption>${esc(m.titre)}${m.auteur ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a></figcaption></figure>`;
+}
+const ICO = { wiki: '📖', texte: '📜', musee: '🏛️', article: '🔎', video: '▶' };
+function plusLoin(key, titre = 'Pour aller plus loin') {
+  const ls = D.liens[key] || []; if (!ls.length) return '';
+  return `<div class="liens"><h3>${esc(titre)}</h3><ul>${ls.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener"><span aria-hidden="true">${ICO[l.type] || '🔗'}</span> ${esc(l.titre)}</a></li>`).join('')}</ul></div>`;
 }
 const PLAY = '<svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="37" fill="#a3221b"/><path d="M30 23 L56 38 L30 53 Z" fill="#fff"/></svg>';
 function videos(key) {
@@ -124,6 +130,7 @@ function vLecon(id) {
     ${l.a_retenir?.length ? `<div class="encadre"><h3>À retenir</h3><ul>${l.a_retenir.map(x => `<li>${inl(x)}</li>`).join('')}</ul></div>` : ''}
     ${l.personnages?.length ? `<h3>Personnages</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
     ${l.histoires?.length ? `<h2>Pour aller plus loin</h2><div class="grille">${l.histoires.map(H).filter(Boolean).map(carteH).join('')}</div>` : ''}
+    ${plusLoin('lecon:' + l.id, 'Liens et textes')}
     <div class="quiz" id="quiz"></div>
     ${l.sources?.length ? `<p class="sources">Sources : ${l.sources.map(esc).join(' ; ')}</p>` : ''}
     <div class="suite">${prev ? `<a class="btn sec" href="#lecon-${esc(prev.id)}">← ${esc(prev.titre)}</a>` : '<span></span>'}${next ? `<a class="btn sec" href="#lecon-${esc(next.id)}">${esc(next.titre)} →</a>` : ''}</div>
@@ -167,6 +174,7 @@ function vHistoire(id) {
     ${videos('histoire:' + h.id)}
     ${h.le_savais_tu ? `<div class="encadre"><h3>Le savais-tu ?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
+    ${plusLoin('histoire:' + h.id)}
     ${h.source ? `<p class="sources">Source : ${esc(h.source)}</p>` : ''}
     <div class="suite">${h.lecon && L(h.lecon) ? `<a class="btn sec" href="#lecon-${esc(h.lecon)}">Leçon : ${esc(L(h.lecon).titre)}</a>` : '<span></span>'}
     <a class="btn" href="#histoire-${esc(next.id)}" id="lue">Histoire suivante →</a></div></article>`;
@@ -203,7 +211,7 @@ function panneauMonde(id) {
   p.innerHTML = `${figure('monde:' + m.id)}<h2>${esc(m.nom)}</h2><p class="meta">${esc(m.nom_norrois || '')} · monde du ${esc(m.niveau)}</p>${fmt(m.description)}
     ${m.habitants ? `<p><strong>Habitants :</strong> ${esc(m.habitants)}</p>` : ''}
     ${m.lieux?.length ? `<p><strong>Lieux :</strong> ${m.lieux.map(esc).join(', ')}</p>` : ''}
-    ${m.personnages?.length ? `<div class="chips">${m.personnages.map(chipP).join('')}</div>` : ''}`;
+    ${m.personnages?.length ? `<div class="chips">${m.personnages.map(chipP).join('')}</div>` : ''}${plusLoin('monde:' + m.id)}`;
   if (innerWidth < 820) p.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
@@ -237,6 +245,7 @@ function vPerso(id) {
     ${p.autres_noms?.length ? `<p class="meta">Aussi appelé : ${p.autres_noms.map(esc).join(', ')}</p>` : ''}
     <p><strong>${esc(p.role)}</strong></p>${fmt(p.resume)}
     ${p.attributs?.length ? `<h3>Attributs</h3><ul>${p.attributs.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+    ${plusLoin('perso:' + p.id)}
     ${p.lecon && L(p.lecon) ? `<a class="btn" href="#lecon-${esc(p.lecon)}">Leçon : ${esc(L(p.lecon).titre)}</a>` : ''}
   </div></div>${arbre}
   ${hs.length ? `<h2>Ses histoires</h2><div class="grille">${hs.map(carteH).join('')}</div>` : ''}
@@ -387,19 +396,22 @@ function route() {
 
 /* Clics globaux : vidéos et mondes */
 app.addEventListener('click', e => {
+  const z = e.target.closest('.zoom[data-zoom]');
+  if (z) { const d = document.getElementById('loupe'); d.querySelector('img').src = z.dataset.zoom; d.querySelector('img').alt = z.dataset.alt; d.showModal(); return; }
   const b = e.target.closest('.play[data-yt]');
   if (b) { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceWith(f); return; }
   const m = e.target.closest('.monde'); if (m) panneauMonde(m.dataset.m);
 });
+document.getElementById('loupe')?.addEventListener('click', e => { if (e.target.tagName !== 'BUTTON') e.currentTarget.close(); });
 app.addEventListener('keydown', e => { const m = e.target.closest?.('.monde'); if (m && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); panneauMonde(m.dataset.m); } });
 
 /* ---------- Chargement ---------- */
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/';
-  [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos] = await Promise.all([
+  [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
-    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON('data/medias.json', { images: {}, liens: {} }), getJSON('data/videos.json', {})]);
+    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON('data/medias.json', { images: {}, liens: {} }), getJSON('data/videos.json', {}), getJSON('data/liens.json', {})]);
   D.medias.images ??= {}; D.medias.liens ??= {};
   addEventListener('hashchange', route);
   route();

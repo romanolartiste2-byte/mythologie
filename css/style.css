@@ -174,3 +174,16 @@ th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-a
 #toast.vu{transform:translateX(-50%) translateY(0)}
 #toast b{color:#d9ae4f;font-size:22px;font-family:serif;margin-right:6px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Images agrandies, liens */
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:inherit}
+.zoom img{display:block;width:100%;height:auto}
+#loupe{max-width:100vw;max-height:100dvh;width:100vw;height:100dvh;margin:0;padding:0;border:0;background:rgba(8,9,11,.94)}
+#loupe::backdrop{background:rgba(0,0,0,.8)}
+#loupe img{width:100%;height:100%;object-fit:contain;display:block}
+#loupe .fermer{position:fixed;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#22272e;color:#fff;font-size:20px;cursor:pointer}
+.liens{margin:28px 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px}
+.liens h3{margin-top:0}
+.liens ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.liens a{display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 0;text-decoration:none}
+.liens a:hover{text-decoration:underline}
