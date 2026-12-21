@@ -1,6 +1,12 @@
 {
 /* Le Puits de Mímir : moteur de l'appli. Données dans data/<mythologie>/*.json */
-const MYTHO = 'nordique';
+const MYTHOS = { nordique: 'Norse', grecque: 'Greek' };
+let MYTHO = 'nordique';
+try { const m = localStorage.getItem('mytho-choix'); if (MYTHOS[m]) MYTHO = m; } catch (e) {}
+const T = k => D.jeu.textes?.[k] ?? '';
+const FINAL = () => (D.jeu.boss || []).find(b => !b.chapitre);
+function changerMytho(m) { if (!MYTHOS[m] || m === MYTHO) return; try { localStorage.setItem('mytho-choix', m); } catch (e) {} location.hash = '#accueil'; location.reload(); }
+const choixMytho = () => `<div class="mythos" role="group" aria-label="Choose a mythology">${Object.entries(MYTHOS).map(([k, n]) => `<button data-mytho="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}">${n}</button>`).join('')}</div>`;
 const KEY = 'mytho-' + MYTHO + '-v1';
 const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {}, liens: {}, jeu: {} };
 const app = document.getElementById('app');
@@ -23,7 +29,7 @@ const P = id => byId(D.personnages, id);
 const H = id => byId(D.histoires, id);
 const L = id => byId(D.lecons, id);
 const RUNE_PH = 'ᚱᚢᚦᚨᚠᚲᚷᚹᚺᚾᛁᛃ';
-const ph = seed => `<div class="ph" aria-hidden="true">${RUNE_PH[[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % RUNE_PH.length]}</div>`;
+const ph = seed => { const g = D.runes.length ? D.runes.map(r => r.rune).join('') : RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
 const petit = m => m.petit || m.fichier;
@@ -46,7 +52,7 @@ function plusLoin(key, titre = 'Further reading') {
   const ls = D.liens[key] || []; if (!ls.length) return '';
   return `<div class="liens"><h3>${esc(titre)}</h3><ul>${ls.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${ICO[l.type] || ICO.article} ${esc(l.titre)}</a></li>`).join('')}</ul></div>`;
 }
-const TYPES = { game: 'Game', film: 'Film', series: 'Series', book: 'Book', comic: 'Comic' };
+const TYPES = { game: 'Game', film: 'Film', series: 'Series', book: 'Book', comic: 'Comic', music: 'Musical' };
 function fiction(item) {
   const fs = item?.fiction || []; if (!fs.length) return '';
   return `<div class="fiction"><h3>In modern fiction</h3><p class="spoil">May contain spoilers.</p><ul>${fs.map(f => `<li><span class="ftype">${esc(TYPES[f.type] || f.type)}</span><strong>${esc(f.work)}</strong><p>${inl(f.note)}</p></li>`).join('')}</ul></div>`;
@@ -68,10 +74,10 @@ function toast(html) {
 /* ---------- Runes : récompenses ---------- */
 const SPECIAUX = [
   { txt: 'Read 10 side stories', ok: () => Object.keys(S.histoires).length >= 10 },
-  { txt: 'Explore all 9 worlds on the Yggdrasil map', ok: () => Object.keys(S.mondes).length >= 9 },
+  { get txt() { return `Explore all ${D.mondes.length || 9} ${T('monde') || 'world'}s on the map`; }, ok: () => D.mondes.length > 0 && Object.keys(S.mondes).length >= D.mondes.length },
   { txt: 'Guess 10 characters in Who Am I?', ok: () => S.qsj >= 10 },
   { txt: 'Review 50 flashcards', ok: () => S.revues >= 50 },
-  { txt: 'Defeat Surtr at the final gate', ok: () => S.ragnarok >= 16 }
+  { get txt() { return T('finalCond') || 'Clear the final gate'; }, ok: () => S.ragnarok >= 16 }
 ];
 function runesEtat() {
   const nL = Math.min(D.lecons.length, D.runes.length - SPECIAUX.length);
@@ -84,7 +90,7 @@ function verifRunes() {
   const nouvelles = runesEtat().filter(r => r.ok && !S.runesVues.includes(r.nom));
   if (!nouvelles.length) return;
   nouvelles.forEach(r => S.runesVues.push(r.nom)); save();
-  nouvelles.forEach(r => notif(`Rune unlocked: ${esc(r.rune)} ${esc(r.nom)}`, esc(r.sens || '')));
+  nouvelles.forEach(r => notif(`${T('recompense') === 'letter' ? 'Letter' : 'Rune'} unlocked: ${esc(r.rune)} ${esc(r.nom)}`, esc(r.sens || '')));
 }
 
 /* ---------- Le Système : niveaux, stats, quêtes du jour (profil commun à toutes les mythologies) ---------- */
@@ -196,6 +202,7 @@ function vStatut() {
     <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
     <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
+    <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
     <h2>Records</h2><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
   </section>${panneauQuetes()}
   <h2>The ranks</h2><ol class="rangs">${(D.jeu.rangs || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
@@ -312,7 +319,7 @@ function combat(b, t) {
       gain = 80 * (t + 1); J.total.boss++; if (t > avant) J.gates[cle] = t;
       if (!J.titres.includes(b.titre)) { J.titres.push(b.titre); if (!J.titre) J.titre = b.titre; extra = `<p>New title unlocked: <b>“${esc(b.titre)}”</b></p>`; notif('Title acquired', `“${esc(b.titre)}”`); }
       if (t === 5) { const tt = b.titre + ' · S-Rank'; if (!J.titres.includes(tt)) { J.titres.push(tt); extra += `<p>Title unlocked: <b>“${esc(tt)}”</b></p>`; } }
-      if (b.id === 'surt') { S.ragnarok = Math.max(S.ragnarok, 16); save(); }
+      if (!b.chapitre) { S.ragnarok = Math.max(S.ragnarok, 16); save(); }
       evt('boss'); if (C.perdu === 0) evt('sansdegat');
     }
     saveJ(); gainXP(gain); verifRunes();
@@ -331,23 +338,24 @@ function vAccueil() {
   const suivante = D.lecons.find(l => !S.lecons[l.id]?.fini);
   const jour = Math.floor(Date.now() / 864e5);
   const hj = D.histoires.length ? D.histoires[jour % D.histoires.length] : null;
+  const MOD = T('modules') || {};
   const modules = [
-    ['parcours', 'The path', D.lecons.length + ' illustrated lessons, from creation to Ragnarok', 'lecon:yggdrasil'],
-    ['histoires', 'Side stories', D.histoires.length + ' short tales, two minutes each', 'histoire:tresors-nains'],
-    ['carte', 'Yggdrasil map', 'Explore the nine worlds hanging from the tree', 'lecon:yggdrasil'],
-    ['personnages', 'Gods and creatures', 'Profiles and family trees', 'perso:odin'],
-    ['qui-suis-je', 'Who am I?', 'Guess the character with as few clues as possible', 'perso:loki'],
-    ['revision', 'Review', 'Flashcards that come back at the right time', 'perso:mimir'],
-    ['frise', 'The great timeline', 'The whole story, in order', 'lecon:creation'],
-    ['jeux', 'Gates', 'Boss fights against Ymir, Fenrir, Surtr and more', 'perso:fenrir']
+    ['parcours', 'The quest map', D.lecons.length + ' lessons played as cards, with a boss at the end of each chapter', MOD.parcours],
+    ['histoires', 'Side stories', D.histoires.length + ' short tales, two minutes each', MOD.histoires],
+    ['carte', T('carteModule'), T('carteModuleDesc'), MOD.carte],
+    ['personnages', 'Gods and creatures', 'Profiles and family trees', MOD.personnages],
+    ['qui-suis-je', 'Who am I?', 'Guess the character with as few clues as possible', MOD.qsj],
+    ['revision', 'Review', 'Flashcards that come back at the right time', MOD.revision],
+    ['frise', 'The great timeline', 'The whole story, in order', MOD.frise],
+    ['jeux', 'Gates', T('gatesDesc'), MOD.jeux]
   ];
-  const fond = media('accueil') || media('lecon:yggdrasil');
+  const fond = media('accueil') || media(MOD.parcours);
   return `<section class="une"${fond ? ` style="background-image:image-set(url('${esc(petit(fond))}') 1x, url('${esc(fond.fichier)}') 2x)"` : ''}>
-    <div class="une-txt"><p class="sur">Norse mythology</p><h1>Learn the myths of the Vikings</h1>
-      <p class="lead">Short lessons, stories, art and videos, drawn from the two Eddas, plus where the myths show up in games and films. Every lesson you finish earns you a rune.</p>
-      <div class="stats"><div class="stat"><b>${finies}/${D.lecons.length}</b><span>lessons</span></div><div class="stat"><b>${runes}/${D.runes.length}</b><span>runes</span></div><div class="stat"><b>${Object.keys(S.histoires).length}</b><span>stories read</span></div></div>
+    <div class="une-txt">${choixMytho()}<p class="sur">${esc(T('sur'))}</p><h1>${esc(T('h1'))}</h1>
+      <p class="lead">${esc(T('lead'))}</p>
+      <div class="stats"><div class="stat"><b>${finies}/${D.lecons.length}</b><span>lessons</span></div><div class="stat"><b>${runes}/${D.runes.length}</b><span>${esc(T('recompenses'))}</span></div><div class="stat"><b>${Object.keys(S.histoires).length}</b><span>stories read</span></div></div>
       <div class="barre" aria-hidden="true"><i style="width:${D.lecons.length ? finies / D.lecons.length * 100 : 0}%"></i></div>
-      ${suivante ? `<a class="btn" href="#lecon-${esc(suivante.id)}">${finies ? 'Continue' : 'Start'}: ${esc(suivante.titre)}</a>` : '<a class="btn" href="#gate-surt">Face Surtr at the final gate</a>'}
+      ${suivante ? `<a class="btn" href="#lecon-${esc(suivante.id)}">${finies ? 'Continue' : 'Start'}: ${esc(suivante.titre)}</a>` : (FINAL() ? `<a class="btn" href="#gate-${esc(FINAL().id)}">Face ${esc(FINAL().nom)} at the final gate</a>` : '')}
     </div>
     ${fond ? `<p class="credit">${esc(fond.titre)} · <a href="${esc(fond.source)}" target="_blank" rel="noopener">${esc(fond.licence)}</a></p>` : ''}
   </section>
@@ -372,7 +380,7 @@ function vParcours() {
       });
       if (b) { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); items.push(noeud('boss ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + b.id, op ? '☠' : '🔒', 'Boss: ' + esc(b.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'Gate open' : 'Gate sealed', n++)); }
       return `<section class="chapitre"><h2 class="orn">${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><ol class="qmap">${items.join('')}</ol></section>`;
-    }).join('') + (() => { const f = B('surt'); if (!f) return ''; const max = J.gates[MYTHO + ':surt'] ?? -1, op = bossOuvert(f); return `<section class="chapitre"><h2 class="orn">Ragnarok</h2><ol class="qmap">${noeud('boss final ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-surt', op ? '🔥' : '🔒', 'Final gate: ' + esc(f.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'The end of the world awaits' : 'Defeat the four bosses first', n)}</ol></section>`; })();
+    }).join('') + (() => { const f = FINAL(); if (!f) return ''; const max = J.gates[MYTHO + ':' + f.id] ?? -1, op = bossOuvert(f); return `<section class="chapitre"><h2 class="orn">Final gate</h2><ol class="qmap">${noeud('boss final ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + f.id, op ? '🔥' : '🔒', 'Final gate: ' + esc(f.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'The end of the world awaits' : 'Defeat the four bosses first', n)}</ol></section>`; })();
 }
 
 function vLecon(id) {
@@ -417,7 +425,7 @@ function quiz(el, questions, { titre = 'Quick quiz', seuil, fin } = {}) {
 }
 
 function vHistoires() {
-  return `<h1>Side stories</h1><p>Short tales that stay true to the Eddas, two minutes each.</p>
+  return `<h1>Side stories</h1><p>${esc(T('histoiresIntro'))}</p>
   <input type="search" id="cherche" placeholder="Search a story or a character" aria-label="Search stories">
   <div class="grille" id="listeH" style="margin-top:16px">${D.histoires.map(carteH).join('')}</div>`;
 }
@@ -438,7 +446,14 @@ function vHistoire(id) {
     <a class="btn" href="#histoire-${esc(next.id)}" id="lue">Next story →</a></div></article>`;
 }
 
-/* Carte d'Yggdrasil */
+/* Carte : arbre (nordique) ou monde grec (Olympe, terre et mer, monde souterrain) */
+const DECOR_GREC = `<defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a44"/><stop offset="1" stop-color="#13171b"/></linearGradient><linearGradient id="sous" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1420"/><stop offset="1" stop-color="#0a080d"/></linearGradient></defs>
+    <rect width="600" height="270" rx="14" fill="url(#ciel)"/>
+    <path d="M40 270 L190 120 L250 170 L300 70 L350 160 L420 110 L560 270 Z" fill="#2a3346"/><path d="M300 70 L325 115 L300 105 L280 118 Z" fill="#e8e2d6" opacity=".7"/>
+    <rect y="270" width="600" height="250" fill="#1c2a22"/><path d="M0 430 C 120 400 220 460 340 430 S 520 400 600 430 L600 520 L0 520 Z" fill="#173247"/>
+    <rect y="520" width="600" height="240" rx="14" fill="url(#sous)"/><path d="M0 520 C 150 545 450 545 600 520" stroke="#3a2a40" stroke-width="3" fill="none"/>
+    <path d="M60 640 C 200 610 400 670 540 630" stroke="#2c3a5a" stroke-width="6" fill="none" opacity=".8"/><text x="40" y="700" font-size="13" fill="#7d8aa8" font-family="Cinzel,serif">Styx</text>`;
+
 function vCarte() {
   const niv = { haut: 150, milieu: 390, bas: 630 };
   const pos = {};
@@ -449,24 +464,25 @@ function vCarte() {
   const coul = { haut: '#d9ae4f', milieu: '#6f9a5b', bas: '#5a6f86' };
   const mondes = D.mondes.map(m => { const [x, y] = pos[m.id] || [300, 390]; const vu = S.mondes[m.id];
     return `<g class="monde" tabindex="0" role="button" data-m="${esc(m.id)}" aria-label="${esc(m.nom)}"><circle cx="${x}" cy="${y}" r="56" fill="${vu ? coul[m.niveau] : '#22272e'}" stroke="${coul[m.niveau] || '#888'}"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-size="17" fill="${vu ? '#111' : '#f1ede6'}">${esc(m.nom)}</text></g>`; }).join('');
-  return `<h1>Yggdrasil and the nine worlds</h1><p>Tap a world to explore it. ${Object.keys(S.mondes).length}/9 explored.</p>
-  <div class="ygg"><svg viewBox="0 0 600 760" role="img" aria-label="Diagram of Yggdrasil and the nine worlds">
+  const arbre = (D.jeu.carte?.decor || 'arbre') === 'arbre';
+  return `<h1>${esc(T('carteTitre'))}</h1><p>Tap a ${esc(T('monde') || 'world')} to explore it. ${Object.keys(S.mondes).length}/${D.mondes.length} explored.</p>
+  <div class="ygg"><svg viewBox="0 0 600 760" role="img" aria-label="${esc(T('carteAria'))}">
     <rect width="600" height="760" rx="14" fill="#13171b"/>
-    <ellipse cx="300" cy="140" rx="285" ry="125" fill="#1f3326"/>
+    ${arbre ? `    <ellipse cx="300" cy="140" rx="285" ry="125" fill="#1f3326"/>
     <path d="M280 760 C 270 640 285 560 278 470 C 272 380 262 300 250 200 L 350 200 C 338 300 328 380 322 470 C 315 560 330 640 320 760 Z" fill="#4a3826"/>
     <path d="M285 650 C 220 690 140 700 60 740 M315 650 C 380 690 460 700 540 740 M300 660 L300 760" stroke="#4a3826" stroke-width="14" fill="none" stroke-linecap="round"/>
     <path d="M${(pos.midgard||[300])[0]} ${(pos.midgard||[0,390])[1]} Q 300 260 ${(pos.asgard||[300])[0]} ${(pos.asgard||[0,150])[1]}" stroke="url(#arc)" stroke-width="7" fill="none" opacity=".85"/>
     <defs><linearGradient id="arc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2574c"/><stop offset=".5" stop-color="#d9ae4f"/><stop offset="1" stop-color="#4fa3c6"/></linearGradient></defs>
-    <text x="250" y="300" font-size="13" fill="#d9ae4f" font-family="Cinzel,serif">Bifrost</text>
+    <text x="250" y="300" font-size="13" fill="#d9ae4f" font-family="Cinzel,serif">Bifrost</text>` : DECOR_GREC}
     ${mondes}
-  </svg><div class="panneau" id="panneau"><h2 style="margin-top:0">Pick a world</h2><p>The gods live at the top, humans in the middle, the dead and the primal forces at the bottom. Bifrost, the rainbow bridge, links Midgard to Asgard.</p></div></div>`;
+  </svg><div class="panneau" id="panneau"><h2 style="margin-top:0">Pick a ${esc(T('monde') || 'world')}</h2><p>${esc(T('cartePanneau'))}</p></div></div>`;
 }
 function panneauMonde(id) {
   const m = byId(D.mondes, id); if (!m) return;
   if (!S.mondes[id]) { S.mondes[id] = 1; save(); gainXP(20); verifRunes(); }
   document.querySelector(`.monde[data-m="${CSS.escape(id)}"] circle`)?.setAttribute('fill', { haut: '#d9ae4f', milieu: '#6f9a5b', bas: '#5a6f86' }[m.niveau]);
   const p = document.getElementById('panneau');
-  p.innerHTML = `${figure('monde:' + m.id)}<h2>${esc(m.nom)}</h2><p class="meta">${esc(m.nom_norrois || '')} · ${esc({ haut: 'upper', milieu: 'middle', bas: 'lower' }[m.niveau] || m.niveau)} world</p>${fmt(m.description)}
+  p.innerHTML = `${figure('monde:' + m.id)}<h2>${esc(m.nom)}</h2><p class="meta">${esc(m.nom_norrois || '')} · ${esc({ haut: 'upper', milieu: 'middle', bas: 'lower' }[m.niveau] || m.niveau)} ${esc(T('monde') || 'world')}</p>${fmt(m.description)}
     ${m.habitants ? `<p><strong>Inhabitants:</strong> ${esc(m.habitants)}</p>` : ''}
     ${m.lieux?.length ? `<p><strong>Places:</strong> ${m.lieux.map(esc).join(', ')}</p>` : ''}
     ${m.personnages?.length ? `<div class="chips">${m.personnages.map(chipP).join('')}</div>` : ''}${fiction(m)}${plusLoin('monde:' + m.id)}`;
@@ -474,11 +490,11 @@ function panneauMonde(id) {
 }
 
 /* Personnages */
-const GROUPES = ['Aesir', 'Vanir', 'Giant', 'Creature', 'Dwarf', 'Norn', 'Human', 'Other'];
+const GROUPES_ = () => D.jeu.groupes || [...new Set(D.personnages.map(p => p.groupe))];
 function vPersonnages(g) {
-  const gs = GROUPES.filter(x => D.personnages.some(p => p.groupe === x));
+  const gs = GROUPES_().filter(x => D.personnages.some(p => p.groupe === x));
   const liste = D.personnages.filter(p => !g || p.groupe === g);
-  return `<h1>Gods and creatures</h1><div class="chips"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others' }[x] || x + 's')}</a>`).join('')}</div>
+  return `<h1>Gods and creatures</h1><div class="chips"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals' }[x] || x + 's')}</a>`).join('')}</div>
   <div class="grille">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div><h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
 }
 function famille(p) {
@@ -513,9 +529,10 @@ function vPerso(id) {
 
 /* Jeux */
 function vJeux() {
-  const j = [['qui-suis-je', 'Who am I?', 'Clues get clearer and clearer: name the character as fast as you can.', 'perso:loki'],
-    ['revision', 'Review', 'Flashcards that come back just before you forget them.', 'perso:mimir'],
-    ['frise', 'The great timeline', 'The history of the world in order, from creation to rebirth.', 'lecon:creation']];
+  const MOD = T('modules') || {};
+  const j = [['qui-suis-je', 'Who am I?', 'Clues get clearer and clearer: name the character as fast as you can.', MOD.qsj],
+    ['revision', 'Review', 'Flashcards that come back just before you forget them.', MOD.revision],
+    ['frise', 'The great timeline', 'The history of the world in order.', MOD.frise]];
   const gates = (D.jeu.boss || []).map(b => { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); return `<a class="carte gate ${op ? '' : 'scelle'}" href="#gate-${esc(b.id)}">${thumb('perso:' + b.perso)}<div><h3>${op ? '' : '🔒 '}${esc(b.nom)}</h3><p>${esc(b.sous)}</p><span class="badge">${max >= 0 ? 'Cleared · rank ' + TIERS[max] : op ? 'Gate open' : 'Sealed'}</span></div></a>`; }).join('');
   return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
@@ -589,34 +606,32 @@ function revTour() {
 }
 
 function vFrise() {
-  return `<a class="retour" href="#jeux">← Games</a><h1>The great timeline</h1><p>The whole history of the Norse world, from creation to the rebirth after Ragnarok.</p>
+  return `<a class="retour" href="#jeux">← Games</a><h1>The great timeline</h1><p>${esc(T('friseIntro'))}</p>
   <ol class="frise">${D.frise.map(f => `<li><h3>${esc(f.titre)}</h3><p>${inl(f.texte)}</p>${f.lecon && L(f.lecon) ? `<a href="#lecon-${esc(f.lecon)}">Lesson: ${esc(L(f.lecon).titre)}</a>` : ''}</li>`).join('')}</ol>`;
 }
 
 
 /* Runes */
-const TRANSLIT = { a: 'ᚨ', b: 'ᛒ', c: 'ᚲ', d: 'ᛞ', e: 'ᛖ', f: 'ᚠ', g: 'ᚷ', h: 'ᚺ', i: 'ᛁ', j: 'ᛃ', k: 'ᚲ', l: 'ᛚ', m: 'ᛗ', n: 'ᚾ', o: 'ᛟ', p: 'ᛈ', q: 'ᚲ', r: 'ᚱ', s: 'ᛊ', t: 'ᛏ', u: 'ᚢ', v: 'ᚹ', w: 'ᚹ', x: 'ᚲᛊ', y: 'ᛁ', z: 'ᛉ', ' ': ' ' };
-const enRunes = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/th/g, 'þ').replace(/ng/g, 'ŋ').replace(/./g, c => c === 'þ' ? 'ᚦ' : c === 'ŋ' ? 'ᛜ' : (TRANSLIT[c] ?? ''));
+function enRunes(t) {
+  const tab = D.jeu.translit || {}, cles = Object.keys(tab).sort((a, b) => b.length - a.length);
+  t = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); let o = '';
+  for (let i = 0; i < t.length;) { const k = cles.find(c => t.startsWith(c, i)); if (k) { o += tab[k]; i += k.length; } else i++; }
+  return o.replace(/σ( |$)/g, 'ς$1');
+}
 function vRunes() {
   const r = runesEtat();
-  return `<h1>Runes</h1><p>The Elder Futhark has 24 runes. Each lesson you finish unlocks one; the last five reward the games. You have <strong>${r.filter(x => x.ok).length}/${r.length}</strong>.</p>
+  return `<h1>${esc(T('runesTitre'))}</h1><p>${esc(T('runesIntro'))} You have <strong>${r.filter(x => x.ok).length}/${r.length}</strong>.</p>
   <div class="runes">${r.map(x => `<div class="rune-c ${x.ok ? 'ok' : ''}" title="${esc(x.cond)}"><b>${esc(x.rune)}</b><strong>${esc(x.nom)}</strong><small>"${esc(x.son)}" · ${esc(x.sens)}</small>${x.ok ? '' : `<small>${esc(x.cond)}</small>`}</div>`).join('')}</div>
-  <h2>Write your name in runes</h2><p>A simple transliteration into the Elder Futhark (the Vikings themselves mostly used the Younger Futhark, with 16 runes).</p>
-  <label for="prenom" class="meta">Your text</label><br><input type="text" id="prenom" maxlength="40" autocomplete="off" placeholder="Odin"><p class="translit" id="sortie" aria-live="polite"></p>
-  <p class="sources">Rune names: Proto-Germanic forms reconstructed by linguists.</p>`;
+  <h2>${esc(T('ecrireTitre'))}</h2><p>${esc(T('ecrireIntro'))}</p>
+  <label for="prenom" class="meta">Your text</label><br><input type="text" id="prenom" maxlength="40" autocomplete="off" placeholder="${esc(D.jeu.exemple || '')}"><p class="translit" id="sortie" aria-live="polite"></p>
+  <p class="sources">${esc(T('runesNote'))}</p>`;
 }
 
 function vSources() {
   const imgs = Object.values(D.medias.images || {});
   const vids = Object.entries(D.videos).flatMap(([k, vs]) => vs.map(v => ({ ...v, k })));
   return `<article class="lecture" style="max-width:900px"><h1>Sources and version choices</h1>
-  <p>The Norse myths reached us through 13th-century Icelandic texts, written down after the conversion to Christianity. They don't always agree, and scholars debate many points. The app's rule: <strong>when versions differ, pick one and stick to it everywhere.</strong> Each character only gets the stories of that version.</p>
-  <h2>Texts used</h2><ul>
-  <li><strong>The Prose Edda</strong> (Snorri Sturluson, c. 1220): the main reference, because it is the most complete account.</li>
-  <li><strong>The Poetic Edda</strong> (Codex Regius manuscript, c. 1270): when Snorri does not tell the story.</li>
-  <li><strong>Ynglinga saga</strong> (Snorri): for the Aesir-Vanir war and Mimir's head.</li>
-  <li>Not used as sources: Saxo Grammaticus, late texts, and all modern retellings. Games, films and series appear only in the "In modern fiction" boxes, which say where they follow the myths and where they don't.</li></ul>
-  <p class="sources">Chapter and stanza numbers vary between editions: the app follows the most common numbering (Anthony Faulkes's for the Prose Edda). When a number could not be confirmed, only the work is cited.</p>
+  ${T('sources')}
   <h2>Choices made</h2>
   <table class="stack"><thead><tr><th>Topic</th><th>Version kept</th><th>Version set aside</th></tr></thead><tbody>
   ${D.choix.map(c => `<tr><td>${esc(c.sujet)}</td><td>${esc(c.retenu)}</td><td>${esc(c.ecarte)}</td></tr>`).join('')}</tbody></table>
@@ -637,9 +652,9 @@ function route() {
   else if (type === 'article') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, l.quiz, { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) { const nouv = !st.fini; st.fini = true; gainXP(nouv ? 60 : 20); evt('lecon'); } S.lecons[id] = st; save(); verifRunes(); } }); }; }
   else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (!H(id)) return; if (!S.histoires[id]) { S.histoires[id] = 1; save(); gainXP(30); verifRunes(); } evt('histoire'); }; }
   else if (type === 'perso') html = vPerso(id);
-  else if (type === 'groupe') html = vPersonnages(GROUPES.find(g => g.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === id));
+  else if (type === 'groupe') html = vPersonnages(GROUPES_().find(g => g.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === id));
   else {
-    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => vGate('surt'), runes: vRunes, sources: vSources, statut: vStatut };
+    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut };
     html = (vues[h] || v404)();
     apres = { 'qui-suis-je': qsjTour, revision: revTour,
       runes: () => { const i = document.getElementById('prenom'), o = document.getElementById('sortie'); i.oninput = () => o.textContent = enRunes(i.value); },
@@ -659,6 +674,7 @@ app.addEventListener('click', e => {
   if (z) { const d = document.getElementById('loupe'); d.querySelector('img').src = z.dataset.zoom; d.querySelector('img').alt = z.dataset.alt; d.showModal(); return; }
   const b = e.target.closest('.play[data-yt]');
   if (b) { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceWith(f); return; }
+  const my = e.target.closest('button[data-mytho]'); if (my) { changerMytho(my.dataset.mytho); return; }
   const st = e.target.closest('[data-stat]'); if (st && J.pts > 0) { J.stats[st.dataset.stat]++; J.pts--; saveJ(); majHud(); app.innerHTML = vStatut(); return; }
   const ti = e.target.closest('[data-titre]'); if (ti) { J.titre = J.titre === ti.dataset.titre ? '' : ti.dataset.titre; saveJ(); app.innerHTML = vStatut(); return; }
   const tr = e.target.closest('[data-tier]'); if (tr && !tr.disabled) { const b = B(decodeURIComponent(location.hash.slice(6))); if (b) combat(b, +tr.dataset.tier); return; }
@@ -671,12 +687,14 @@ app.addEventListener('keydown', e => { const m = e.target.closest?.('.monde'); i
 /* ---------- Chargement ---------- */
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
-  const b = 'data/' + MYTHO + '/';
+  const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
-    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON('data/medias.json', { images: {}, liens: {} }), getJSON('data/videos.json', {}), getJSON('data/liens.json', {}), getJSON(b + 'jeu.json', {})]);
+    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {})]);
   D.medias.images ??= {}; D.medias.liens ??= {}; CHAPITRES = D.jeu.chapitres || {};
   quetes(); majHud();
+  [['navCarte', 'carteNav'], ['navRunes', 'Recompenses'], ['pied', 'pied']].forEach(([i, k]) => { const el = document.getElementById(i); if (el && T(k)) el.textContent = T(k); });
+  document.documentElement.dataset.mytho = MYTHO;
   addEventListener('hashchange', route);
   route();
   S.runesVues = S.runesVues.filter(n => runesEtat().some(r => r.ok && r.nom === n)); save();

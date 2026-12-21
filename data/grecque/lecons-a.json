@@ -1,0 +1,1267 @@
+[
+  {
+    "id": "from-chaos",
+    "chapitre": 1,
+    "titre": "From Chaos to the Titans",
+    "accroche": "Before the gods there was a gap, an Earth with a grudge and a sky that would not let his children out. Then came the sickle.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "First There Was Chaos",
+        "texte": "In Greek myth, the story of everything starts with a single word: **Chaos**. Not a mess, but a gap, a yawning emptiness. That is how **Hesiod**, a poet writing around 700 BC, opens his *Theogony*, the \"birth of the gods\".\n\nRight after Chaos came **Gaia**, the broad Earth, a solid seat for everything to come. Then **Tartarus**, a misty pit deep below the ground. Then **Eros**, desire, the most beautiful of the immortals, who makes things come together.\n\nFrom Chaos itself came two dark children: **Erebus**, the gloom, and **Nyx**, the night. The universe was starting to fill up. Now it needed a sky."
+      },
+      {
+        "titre": "Earth and Sky",
+        "texte": "Gaia did not wait for a partner. On her own she gave birth to **Uranus**, the starry sky, big enough to cover her on every side. She also made the mountains and the sea.\n\nThen Gaia and Uranus had children together. First the twelve **Titans**, tall and powerful, with **Kronos** as the youngest and the most cunning. Then the three **Cyclopes**, each with a single round eye. Then three monsters with a hundred arms and fifty heads each: the **Hundred-Handers**.\n\nThat should have been a happy family. But Uranus hated his children from the start, and he did something terrible about it."
+      },
+      {
+        "titre": "The Prison Inside the Earth",
+        "texte": "Each time a child was born, Uranus pushed it back down into the depths of Gaia and kept it there, out of the light. He was pleased with himself. Gaia, crammed with her own trapped children, groaned in pain.\n\nSo she made a plan. She created grey adamant, the hardest metal there is, and forged a great **sickle** with jagged teeth. Then she spoke to her sons: who would stand up to their father?\n\nFear froze them all. All but one. Kronos, the youngest, took the sickle and said he would do it."
+      },
+      {
+        "titre": "The Sickle and the Foam",
+        "texte": "Gaia hid Kronos in ambush. When night fell, Uranus came down to lie over the Earth, and Kronos struck. With the sickle he cut off his father's genitals and threw them behind him.\n\nNothing in this story is wasted. From the drops of blood that fell on Gaia grew the **Erinyes**, the Furies who punish crimes within families, along with the Giants and the ash-tree nymphs.\n\nThe severed parts fell into the sea and drifted for a long time. A white foam rose around them, and from it a goddess was born: **Aphrodite**. She came ashore at Cythera, then at Cyprus. Kronos now ruled the world. But he had learned a dangerous lesson: sons overthrow fathers."
+      }
+    ],
+    "a_retenir": [
+      "In Hesiod's version, the first thing to exist is Chaos, a yawning gap, followed by Gaia, Tartarus and Eros.",
+      "Gaia gives birth to Uranus, the sky, and with him has the twelve Titans, the Cyclopes and the Hundred-Handers.",
+      "Uranus imprisons his children inside Gaia, and Kronos, the youngest Titan, attacks him with a sickle made by Gaia.",
+      "The Erinyes are born from Uranus's blood, and Aphrodite is born from the sea foam."
+    ],
+    "personnages": [
+      "chaos",
+      "gaia",
+      "uranus",
+      "kronos",
+      "rhea",
+      "oceanus",
+      "themis",
+      "mnemosyne",
+      "erinyes",
+      "aphrodite",
+      "eros"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "According to Hesiod, what is the very first thing to exist?",
+        "choix": [
+          "Gaia, the Earth",
+          "Chaos, a yawning gap",
+          "Uranus, the sky",
+          "Zeus, king of the gods"
+        ],
+        "bonne": 1,
+        "explication": "Hesiod's Theogony starts with Chaos, an empty gap; Gaia comes right after."
+      },
+      {
+        "q": "Why does Gaia turn against Uranus?",
+        "choix": [
+          "He refuses to give her the sky",
+          "He swallows the Cyclopes",
+          "He keeps their children imprisoned inside her",
+          "He falls in love with Aphrodite"
+        ],
+        "bonne": 2,
+        "explication": "Uranus pushes every newborn child back into the depths of Gaia, who groans in pain."
+      },
+      {
+        "q": "Which Titan agrees to attack Uranus?",
+        "choix": [
+          "Kronos, the youngest",
+          "Oceanus, the eldest",
+          "Atlas, the strongest",
+          "Prometheus, the cleverest"
+        ],
+        "bonne": 0,
+        "explication": "Only Kronos dares to take the sickle that Gaia has forged."
+      },
+      {
+        "q": "Where is Aphrodite born in Hesiod's version?",
+        "choix": [
+          "From Zeus's head",
+          "On the island of Delos",
+          "In a cave in Crete",
+          "From the foam of the sea"
+        ],
+        "bonne": 3,
+        "explication": "Aphrodite rises from the foam around Uranus's severed parts and comes ashore at Cythera and Cyprus."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 116-210"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Chaos appears as a strange primordial being, older than the gods, whose hidden gates offer cursed but powerful blessings. It keeps Hesiod's idea that Chaos comes before everyone, but turns an empty gap into a talking character, and makes Nyx the adoptive mother of the hero."
+      },
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "The expansion adds the Atlanteans, who worship the oldest powers: Kronos, Oranos (Uranus) and Gaia, each with their own god powers. Gaia is a benevolent force that makes land grow green, which fits her role as mother Earth; the old feud between Uranus and Kronos plays no part."
+      },
+      {
+        "work": "Mythos by Stephen Fry (2017)",
+        "type": "book",
+        "note": "Fry opens his retelling exactly where this lesson starts: Chaos, Gaia, Uranus and the sickle of Kronos. He follows Hesiod closely, with a lot of jokes, so it is a fun companion read."
+      }
+    ]
+  },
+  {
+    "id": "kronos",
+    "chapitre": 1,
+    "titre": "Kronos and the Birth of Zeus",
+    "accroche": "A king who eats his own babies, a mother who swaps one for a rock, and a hidden child who will come back for revenge.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Prophecy at the Table",
+        "texte": "**Kronos** now ruled the world, and he married his sister **Rhea**. But Gaia and Uranus had warned him: one day, one of his own sons would overthrow him, just as he had overthrown his father.\n\nKronos took the warning very seriously. Too seriously. Every time Rhea gave birth, he took the baby from her and swallowed it whole.\n\nOne after another, five children went down his throat: **Hestia**, **Demeter**, **Hera**, **Hades** and **Poseidon**. They did not die. Gods cannot. They just sat in the dark, inside their father."
+      },
+      {
+        "titre": "The Stone in the Blanket",
+        "texte": "Rhea was overcome with grief. When she was about to give birth to her sixth child, **Zeus**, she went to her parents, Gaia and Uranus, and begged for a plan.\n\nThey sent her to **Crete**. There, at night, she gave birth, and Gaia took the newborn and hid him in a deep cave on a wooded mountain.\n\nThen Rhea wrapped a big stone in swaddling clothes and handed it to her husband. Kronos grabbed it and gulped it down without a second look. The king of the world had just eaten a rock, and he had no idea."
+      },
+      {
+        "titre": "A Secret Childhood",
+        "texte": "Hesiod says only that Zeus grew up fast, in secret. Later writers like **Apollodorus** fill in the details. Nymphs looked after the baby, and he drank the milk of a goat named **Amalthea**.\n\nAnd whenever he cried, young warriors called the **Curetes** stood at the mouth of the cave and clashed their spears against their shields. The racket covered his voice, so Kronos never heard a thing.\n\nYear after year, the boy grew stronger. His power grew with him. Soon he would be ready to face his father."
+      },
+      {
+        "titre": "Up It All Comes",
+        "texte": "The plan worked. Tricked by Gaia's advice, Kronos vomited up everything he had swallowed. First came the stone, then all five of Zeus's brothers and sisters, now fully grown. Apollodorus says the clever Titaness **Metis** gave Kronos a potion to make him throw up.\n\nZeus set the stone down at **Delphi**, below Mount Parnassus, as a marvel for humans to see. Travellers in later centuries were still shown a stone there.\n\nNow the six children of Kronos stood together, and they were angry. A war between the young gods and the old Titans was coming."
+      }
+    ],
+    "a_retenir": [
+      "Warned that a son would overthrow him, Kronos swallows each of his children as soon as they are born.",
+      "Hestia, Demeter, Hera, Hades and Poseidon are swallowed; Zeus, the sixth, is saved.",
+      "Rhea gives birth to Zeus in Crete and gives Kronos a stone wrapped in swaddling clothes instead.",
+      "Zeus grows up in hiding, then makes Kronos vomit up the stone and his brothers and sisters."
+    ],
+    "personnages": [
+      "kronos",
+      "rhea",
+      "zeus",
+      "gaia",
+      "uranus",
+      "hestia",
+      "demeter",
+      "hera",
+      "hades",
+      "poseidon",
+      "metis"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "Why does Kronos swallow his children?",
+        "choix": [
+          "He is starving",
+          "He was warned that a son would overthrow him",
+          "Gaia orders him to",
+          "He wants their powers"
+        ],
+        "bonne": 1,
+        "explication": "Gaia and Uranus warn Kronos that one of his sons will take his throne."
+      },
+      {
+        "q": "What does Rhea give Kronos instead of baby Zeus?",
+        "choix": [
+          "A lamb",
+          "A wooden doll",
+          "A stone wrapped in swaddling clothes",
+          "A sleeping potion"
+        ],
+        "bonne": 2,
+        "explication": "Kronos swallows the stone without noticing the trick."
+      },
+      {
+        "q": "On which island is Zeus hidden?",
+        "choix": [
+          "Crete",
+          "Delos",
+          "Cyprus",
+          "Ithaca"
+        ],
+        "bonne": 0,
+        "explication": "Rhea gives birth in Crete, and the baby is hidden in a mountain cave."
+      },
+      {
+        "q": "What do the Curetes do to protect the baby?",
+        "choix": [
+          "They guard the cave with fire",
+          "They sing him lullabies",
+          "They disguise him as a goat",
+          "They clash spears on shields to cover his cries"
+        ],
+        "bonne": 3,
+        "explication": "In Apollodorus, the noise of their weapons keeps Kronos from hearing the crying baby."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 453-506",
+      "Apollodorus, Library 1.1.5-1.2.1",
+      "Pausanias, Description of Greece 10.24.6"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "The main villain is Chronos, the Titan of Time, back from Tartarus to take revenge on the children who overthrew him. The game merges Kronos, father of the gods, with Chronos, a separate figure for Time, which the myths keep apart."
+      },
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "(spoiler) The campaign's hidden villain is Kronos, still trapped in Tartarus, who tricks the Atlanteans into weakening the Olympians so that he can break free. In the end Gaia herself buries him, an invention of the game, though it echoes how she helped Zeus against him."
+      },
+      {
+        "work": "Percy Jackson and the Olympians by Rick Riordan (2005-2009)",
+        "type": "book",
+        "note": "Kronos is the great enemy of the series, trying to rebuild his body and rise from Tartarus to take back the world. Riordan keeps the swallowed children and the stone, but the war against the gods is moved to modern America."
+      }
+    ]
+  },
+  {
+    "id": "titanomachy",
+    "chapitre": 1,
+    "titre": "The War of the Titans",
+    "accroche": "Ten years of war between two generations of gods. The prize: the whole universe. The secret weapon: three monsters with a hundred hands.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Ten Years of Stalemate",
+        "texte": "The young gods made their base on **Mount Olympus**. The old **Titans** gathered on Mount Othrys, facing them. Then they went to war. This war is called the **Titanomachy**, the \"battle of the Titans\".\n\nIt lasted ten full years. Neither side could win. Every attack was answered, every wound was healed, and the world shook under their blows.\n\n**Zeus** needed something new. And once again, it was his grandmother **Gaia** who knew the answer."
+      },
+      {
+        "titre": "Allies from the Deep",
+        "texte": "Gaia told Zeus to free the prisoners that Uranus had locked away long ago: the three **Cyclopes** and the three **Hundred-Handers**. Zeus went down, broke their chains and brought them back into the light.\n\nThe Cyclopes were master smiths. To thank him, they gave Zeus his ultimate weapon: **thunder and lightning**. Apollodorus adds that they forged a helmet of invisibility for **Hades** and a **trident** for **Poseidon**.\n\nZeus fed the Hundred-Handers nectar and ambrosia, the food of the gods, and their courage came back. With a hundred arms each, they were about to change everything."
+      },
+      {
+        "titre": "The Final Battle",
+        "texte": "Zeus finally held nothing back. He hurled thunderbolt after thunderbolt. The forests burned, the sea boiled, and the heat reached all the way to Chaos.\n\nThe Hundred-Handers stepped into the front line. They hurled three hundred rocks at a time, so many that they darkened the sky over the Titans.\n\nCrushed under the stones and blinded by the lightning, the Titans gave way. The old generation had lost. Now came the question: what do you do with defeated immortals?"
+      },
+      {
+        "titre": "The New Order",
+        "texte": "Zeus threw the Titans down into **Tartarus**. Hesiod says it lies as far below the earth as the sky is above it: a bronze anvil would fall for nine days and nine nights before hitting the bottom. Poseidon set bronze gates on it, and the Hundred-Handers stood guard.\n\nOne Titan received a different punishment. **Atlas** was sent to the edge of the world, to hold up the sky on his head and shoulders forever.\n\nThen the three brothers drew lots to share the world. Zeus got the sky, Poseidon the sea and Hades the underworld. The earth and Olympus belonged to all of them. A new age had begun."
+      }
+    ],
+    "a_retenir": [
+      "The Titanomachy is a ten-year war between the Titans, on Mount Othrys, and Zeus's gods, on Mount Olympus.",
+      "On Gaia's advice, Zeus frees the Cyclopes, who give him thunder and lightning, and the Hundred-Handers.",
+      "The defeated Titans are locked in Tartarus, and Atlas must hold up the sky.",
+      "Zeus, Poseidon and Hades draw lots: the sky, the sea and the underworld."
+    ],
+    "personnages": [
+      "zeus",
+      "kronos",
+      "gaia",
+      "atlas",
+      "hades",
+      "poseidon"
+    ],
+    "histoires": [
+      "typhon",
+      "atlas-apples"
+    ],
+    "quiz": [
+      {
+        "q": "How long does the war of the Titans last?",
+        "choix": [
+          "Ten days",
+          "Ten years",
+          "One hundred years",
+          "Nine nights"
+        ],
+        "bonne": 1,
+        "explication": "In Hesiod, the war lasts ten full years before the Hundred-Handers tip the balance."
+      },
+      {
+        "q": "What gift do the Cyclopes give Zeus?",
+        "choix": [
+          "Thunder and lightning",
+          "A golden chariot",
+          "An eagle",
+          "A sword of adamant"
+        ],
+        "bonne": 0,
+        "explication": "The freed Cyclopes forge thunder and lightning for Zeus."
+      },
+      {
+        "q": "Where are the defeated Titans locked up?",
+        "choix": [
+          "Under Mount Etna",
+          "On the island of Crete",
+          "In Tartarus",
+          "At the bottom of the sea"
+        ],
+        "bonne": 2,
+        "explication": "Tartarus lies as deep below the earth as the sky is above it."
+      },
+      {
+        "q": "How do Zeus, Poseidon and Hades share the world?",
+        "choix": [
+          "By a wrestling match",
+          "Zeus decides alone",
+          "Gaia chooses for them",
+          "By drawing lots"
+        ],
+        "bonne": 3,
+        "explication": "In the Iliad, Poseidon explains that the three brothers drew lots."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 617-735",
+      "Apollodorus, Library 1.2.1",
+      "Homer, Iliad 15.187-193"
+    ],
+    "fiction": [
+      {
+        "work": "Titan Quest (2006)",
+        "type": "game",
+        "note": "The game opens with the old war: the Titans ruled before the Olympians, lost a great war and were locked away. Its whole story imagines what happens when they break out again, with Typhon as the final boss, something the myths never tell."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "(spoiler) The game begins with a second Titanomachy: the Titans climb Mount Olympus to attack the gods, with Kratos on their side, and Kratos later fights Kronos himself. In the myths there is only one war, and the Titans lose it for good."
+      }
+    ]
+  },
+  {
+    "id": "prometheus-pandora",
+    "chapitre": 1,
+    "titre": "Prometheus and Pandora",
+    "accroche": "One Titan tricks Zeus twice to help humans. Zeus answers with an eagle, a chain and the most dangerous gift ever wrapped.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Trick at Mecone",
+        "texte": "**Prometheus**, whose name means \"forethought\", was the son of a Titan. He was clever, maybe too clever, and he had a soft spot for humans.\n\nOne day, at **Mecone**, gods and humans met to settle how sacrifices would be shared. Prometheus cut up a great ox. In one pile he hid the good meat inside the ugly stomach. In the other he wrapped the bare bones in shiny white fat.\n\nThen he let **Zeus** choose. Hesiod says Zeus saw the trick, but chose the fat anyway, his anger already rising. Ever since, humans eat the meat and burn the bones for the gods."
+      },
+      {
+        "titre": "Stolen Fire",
+        "texte": "To punish humans for the trick, Zeus took fire away from them. No more warmth, no more cooking, no more light at night.\n\nPrometheus did not accept it. He stole a spark of the gods' fire and hid it in a hollow stalk of **fennel**, a plant whose dry inside burns slowly. Then he carried it down to mankind.\n\nWhen Zeus saw the glow of fire among humans, his rage exploded. This time he would punish both of them: the thief and the people he had helped."
+      },
+      {
+        "titre": "The Chained Titan",
+        "texte": "Prometheus was bound with unbreakable chains. Later writers place him on a mountain in the **Caucasus**, at the edge of the known world.\n\nEvery day, an eagle came and ate his liver. Every night, his liver grew back, because Prometheus was immortal. And the next morning the eagle returned. It was meant to last forever.\n\nBut it did not. Many generations later, the hero **Heracles** shot the eagle with an arrow and set the Titan free, and Zeus allowed it, so that his son's glory would grow."
+      },
+      {
+        "titre": "The First Woman",
+        "texte": "For humans, Zeus prepared a different kind of punishment: a gift. **Hephaestus** shaped a young woman from earth and water. **Athena** dressed her and taught her to weave. **Aphrodite** gave her charm, and **Hermes** gave her a sly mind. Her name was **Pandora**, \"all gifts\".\n\nPrometheus had warned his brother **Epimetheus**, \"afterthought\", never to accept a gift from Zeus. Epimetheus accepted her anyway, and understood his mistake too late.\n\nPandora lifted the lid of a large **jar**. Out flew evils, diseases and hard work, which have roamed the world ever since. Only **Hope** stayed inside, under the rim. The famous \"Pandora's box\" is a mistake: it comes from a Renaissance scholar, Erasmus, who mistranslated the jar."
+      }
+    ],
+    "a_retenir": [
+      "At Mecone, Prometheus tricks Zeus over the sharing of the sacrifice: the gods get the bones wrapped in fat.",
+      "Prometheus steals fire in a fennel stalk and gives it to humans.",
+      "As punishment, he is chained, and an eagle eats his liver every day until Heracles frees him.",
+      "Pandora, the first woman, opens a jar of evils; only Hope stays inside."
+    ],
+    "personnages": [
+      "prometheus",
+      "epimetheus",
+      "pandora",
+      "zeus",
+      "hephaestus",
+      "athena",
+      "aphrodite",
+      "hermes",
+      "heracles"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "What does Prometheus hide the stolen fire in?",
+        "choix": [
+          "A golden cup",
+          "A hollow fennel stalk",
+          "A clay lamp",
+          "His own chest"
+        ],
+        "bonne": 1,
+        "explication": "Fennel has a dry, spongy core that can carry a slow-burning flame."
+      },
+      {
+        "q": "What happens to Prometheus every day?",
+        "choix": [
+          "An eagle eats his liver",
+          "He must hold up the sky",
+          "He is struck by lightning",
+          "He rolls a rock up a hill"
+        ],
+        "bonne": 0,
+        "explication": "His liver grows back each night, so the punishment never ends, until Heracles comes."
+      },
+      {
+        "q": "What does Pandora actually open in Hesiod?",
+        "choix": [
+          "A box",
+          "A chest",
+          "A door to the underworld",
+          "A large jar"
+        ],
+        "bonne": 3,
+        "explication": "The Greek word is pithos, a jar; the 'box' comes from a later mistranslation."
+      },
+      {
+        "q": "What stays inside the jar?",
+        "choix": [
+          "Love",
+          "Fire",
+          "Hope",
+          "Death"
+        ],
+        "bonne": 2,
+        "explication": "Hope stays under the rim when Pandora puts the lid back."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 507-616",
+      "Hesiod, Works and Days 42-105",
+      "Apollodorus, Library 1.7.1"
+    ],
+    "fiction": [
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "The whole game is a story told by Prometheus, still chained to his rock, to Zeus, who comes to ask for his help against Typhon. (spoiler) Prometheus turns out to be steering events to take revenge on Zeus, while in the myths he simply waits for Heracles."
+      },
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Kratos finds Prometheus chained and tortured for giving fire to mankind, and frees him. The game then changes the ending: freed, the Titan falls into the Flames of Olympus and dies, whereas in the myths he lives on."
+      },
+      {
+        "work": "Kid Icarus: Uprising (2012)",
+        "type": "game",
+        "note": "Pandora is a boss, the Goddess of Calamity, whom the hero Pit must face to destroy her Mirror of Truth. The game keeps the link between Pandora and the evils let loose on the world, but turns the first woman into a goddess and a villain."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "(spoiler) Prometheus is a boss: freed and allied with the Titan of Time, he leads the attack on Mount Olympus. The game keeps his old grudge against the Olympians, but makes him a besieger of the gods rather than humanity's friend in chains."
+      }
+    ]
+  },
+  {
+    "id": "zeus-hera",
+    "chapitre": 2,
+    "titre": "Zeus and Hera",
+    "accroche": "He throws lightning and breaks his vows. She never forgets. Welcome to the most explosive marriage on Olympus.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The King of the Sky",
+        "texte": "**Zeus** is the king of gods and men. After the war of the Titans, he won the sky, and from the top of **Mount Olympus** he watches over the whole world.\n\nHis weapon is the **thunderbolt**, forged by the Cyclopes. His bird is the **eagle**, and his sacred tree is the oak. He also carries the **aegis**, a terrifying goatskin shield that makes storms and armies tremble.\n\nZeus guards oaths, guests and the order of the world. When he nods his head, as Homer says, all of Olympus shakes. But this all-powerful god has one big weakness."
+      },
+      {
+        "titre": "Many Wives Before the Last",
+        "texte": "Zeus married several times. Hesiod lists his wives in order. First came **Metis**, wisdom itself, then **Themis**, divine law, mother of the Seasons and of the Fates. Others followed, among them **Leto**, mother of Apollo and Artemis.\n\nThe last and lasting one was **Hera**, his own sister, swallowed by Kronos and freed with the others. She became his queen, and together they had **Ares**, god of war, Hebe, goddess of youth, and Eileithyia, goddess of childbirth.\n\nHera also had a son on her own, without Zeus: **Hephaestus**, the smith god. Olympus is a complicated family."
+      },
+      {
+        "titre": "The Queen Who Never Forgets",
+        "texte": "Hera is the queen of the gods and the protector of **marriage**. Her bird is the peacock. She is proud, powerful and fiercely loyal to her role as wife.\n\nThe problem is that Zeus is not loyal at all. He chases goddesses, nymphs and mortal women, sometimes in disguise: as a swan, a bull or a shower of gold. Many of the greatest heroes are his children.\n\nHera cannot strike Zeus himself, so she strikes his lovers and their children. She hounds pregnant **Leto** across the world, tricks **Semele** into her death and torments **Heracles** his whole life. Her anger fuels half of Greek myth."
+      },
+      {
+        "titre": "A Stormy Partnership",
+        "texte": "Homer shows the couple fighting like a real household. In the *Iliad*, Hera borrows Aphrodite's magic girdle, seduces Zeus and puts him to sleep, just to help the Greeks behind his back.\n\nZeus, when he wakes up, is furious. He reminds her of the day he hung her from the sky, with two anvils tied to her feet. Their quarrels can shake the whole world.\n\nAnd yet the marriage holds. Zeus rules, Hera schemes, and neither ever leaves. They are the first couple of Olympus, for better and for much worse."
+      }
+    ],
+    "a_retenir": [
+      "Zeus, king of gods and men, rules the sky from Mount Olympus with his thunderbolt, eagle and aegis.",
+      "Before Hera, Zeus married Metis, then Themis, and had other partners such as Leto.",
+      "Hera, queen of the gods and protector of marriage, is the mother of Ares, Hebe and Eileithyia, and of Hephaestus on her own.",
+      "Hera takes revenge on Zeus's lovers and their children, such as Leto, Semele and Heracles."
+    ],
+    "personnages": [
+      "zeus",
+      "hera",
+      "metis",
+      "themis",
+      "leto",
+      "ares",
+      "hephaestus",
+      "semele",
+      "heracles"
+    ],
+    "histoires": [
+      "typhon",
+      "phaethon",
+      "narcissus-echo"
+    ],
+    "quiz": [
+      {
+        "q": "Which bird is sacred to Zeus?",
+        "choix": [
+          "The owl",
+          "The peacock",
+          "The eagle",
+          "The swan"
+        ],
+        "bonne": 2,
+        "explication": "The eagle is Zeus's bird; the peacock belongs to Hera."
+      },
+      {
+        "q": "Who was Zeus's first wife in Hesiod?",
+        "choix": [
+          "Metis",
+          "Hera",
+          "Leto",
+          "Themis"
+        ],
+        "bonne": 0,
+        "explication": "Hesiod lists Metis first, then Themis; Hera comes last."
+      },
+      {
+        "q": "Which god did Hera have on her own, without Zeus?",
+        "choix": [
+          "Ares",
+          "Apollo",
+          "Hermes",
+          "Hephaestus"
+        ],
+        "bonne": 3,
+        "explication": "Hesiod says Hera gave birth to Hephaestus alone, out of anger at Zeus."
+      },
+      {
+        "q": "How does Hera put Zeus to sleep in the Iliad?",
+        "choix": [
+          "With a potion from Circe",
+          "With Aphrodite's magic girdle",
+          "By singing a lullaby",
+          "With the help of the Cyclopes"
+        ],
+        "bonne": 1,
+        "explication": "She borrows Aphrodite's girdle to seduce him, then Sleep closes his eyes."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 886-929",
+      "Homer, Iliad 1.528-530",
+      "Homer, Iliad 14.153-353",
+      "Homer, Iliad 15.18-24"
+    ],
+    "fiction": [
+      {
+        "work": "Apotheon (2015)",
+        "type": "game",
+        "note": "Hera, furious at Zeus's many affairs, recruits a mortal warrior to kill the other gods and finally Zeus himself. The game turns her jealousy into open war, while in the myths she never tries to overthrow her husband this way."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Zeus and Hera both offer boons to the heroine: Zeus's lightning, and Hera's 'Hitch', which ties enemies together so they share damage, a nice wink at the goddess of marriage. Hera here is a helpful aunt, far from the vengeful queen of the myths."
+      },
+      {
+        "work": "Blood of Zeus (2020)",
+        "type": "series",
+        "note": "This Netflix animated series follows Heron, a secret son of Zeus, and Hera's furious attempts to destroy him. It captures her hatred of Zeus's children by other women, but invents the hero and most of the plot."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney makes Hera the loving mother of baby Hercules, beside a cheerful Zeus. In the myths she is the exact opposite: Heracles is the son of a mortal woman, and Hera persecutes him all his life."
+      }
+    ]
+  },
+  {
+    "id": "poseidon",
+    "chapitre": 2,
+    "titre": "Poseidon",
+    "accroche": "He rules the sea, shakes the earth and holds a grudge longer than a storm. Make him angry and your ship will never get home.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Lord of the Sea",
+        "texte": "**Poseidon** is the brother of Zeus and Hades. When the three brothers drew lots after the war of the Titans, he won the sea, all of it, from the calm bays to the wildest storms.\n\nHis weapon is the **trident**, a three-pronged spear forged by the Cyclopes. With it he can raise waves, calm the waters or split the rocks open.\n\nHomer says his golden palace lies deep beneath the sea at Aegae. When he drives his chariot over the waves, pulled by horses with bronze hooves, the sea creatures leap around him in joy."
+      },
+      {
+        "titre": "The Earth-Shaker",
+        "texte": "Poseidon does not only rule the water. The Greeks called him the **Earth-Shaker**: when the ground trembles and cities crack, it is his work.\n\nHe is also the god of **horses**. Horsemen prayed to him, and he was honoured at horse races. A wild, powerful animal for a wild, powerful god.\n\nHis temper matches his realm. Poseidon can be generous to those who honour him, but he is proud and quick to anger. And when he is angry, he does not forget."
+      },
+      {
+        "titre": "The Contest for Athens",
+        "texte": "Poseidon wanted cities as well as seas. The most famous story is his contest with **Athena** for **Athens**. Each god had to give the city a gift.\n\nPoseidon struck the rock of the Acropolis with his trident, and a spring of salt water gushed out. Athena made an **olive tree** grow beside it. The judges chose the olive, useful for food, oil and light, and the city took Athena's name.\n\nPoseidon took it badly. In his rage he flooded the nearby plain. He had also once built the walls of **Troy**, and when the king refused to pay him, he never forgave the Trojans."
+      },
+      {
+        "titre": "The Grudge Against Odysseus",
+        "texte": "Poseidon has many children, and some are monsters. One is **Polyphemus**, the man-eating Cyclops. When **Odysseus** blinded him to escape his cave, Polyphemus prayed to his father for revenge.\n\nPoseidon answered. For years he tossed Odysseus around the sea, wrecking his ships and keeping him far from home. The whole *Odyssey* runs on Poseidon's anger.\n\nHesiod also tells that Poseidon lay with the Gorgon **Medusa** in a meadow of spring flowers. When Perseus later cut off her head, the winged horse **Pegasus** sprang from her neck: the son of the god of horses."
+      }
+    ],
+    "a_retenir": [
+      "Poseidon, brother of Zeus and Hades, won the sea when the brothers drew lots.",
+      "His weapon is the trident; he is also the Earth-Shaker, god of earthquakes, and the god of horses.",
+      "He loses the contest for Athens: Athena's olive tree beats his salt spring.",
+      "Poseidon hounds Odysseus across the sea for blinding his son, the Cyclops Polyphemus."
+    ],
+    "personnages": [
+      "poseidon",
+      "zeus",
+      "hades",
+      "athena",
+      "polyphemus",
+      "odysseus",
+      "medusa",
+      "pegasus"
+    ],
+    "histoires": [
+      "polyphemus"
+    ],
+    "quiz": [
+      {
+        "q": "What does Poseidon's trident have?",
+        "choix": [
+          "Two blades",
+          "Three prongs",
+          "A golden eye",
+          "Seven points"
+        ],
+        "bonne": 1,
+        "explication": "The trident is a three-pronged spear, forged for him by the Cyclopes."
+      },
+      {
+        "q": "Why do the Greeks call Poseidon the Earth-Shaker?",
+        "choix": [
+          "He causes earthquakes",
+          "He built the mountains",
+          "He drives his chariot on land",
+          "He fought Gaia"
+        ],
+        "bonne": 0,
+        "explication": "Earthquakes were thought to be Poseidon's work."
+      },
+      {
+        "q": "What gift does Poseidon offer Athens?",
+        "choix": [
+          "An olive tree",
+          "A golden horse",
+          "A spring of salt water",
+          "A fleet of ships"
+        ],
+        "bonne": 2,
+        "explication": "His salt spring loses to Athena's olive tree."
+      },
+      {
+        "q": "Why does Poseidon hound Odysseus?",
+        "choix": [
+          "Odysseus stole his trident",
+          "Odysseus insulted Athena",
+          "Odysseus refused to sacrifice to him",
+          "Odysseus blinded his son Polyphemus"
+        ],
+        "bonne": 3,
+        "explication": "Polyphemus prays to his father, and Poseidon keeps Odysseus away from home for years."
+      }
+    ],
+    "sources": [
+      "Homer, Iliad 13.17-31",
+      "Homer, Iliad 21.441-457",
+      "Homer, Odyssey 1.68-75",
+      "Hesiod, Theogony 278-281",
+      "Apollodorus, Library 3.14.1"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey: The Fate of Atlantis (2019)",
+        "type": "game",
+        "note": "After the trials of the underworld, Poseidon takes the hero to Atlantis and makes them his second-in-command, a judge of his laws. The series makes him a member of an ancient advanced race rather than a god, and Atlantis does not belong to the classical myths about him."
+      },
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Poseidon is a loud, cheerful uncle whose boons make every hit send enemies flying like a breaking wave. His love of the sea and his touchiness are there, but his dark grudges are played for laughs."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "In this sung retelling of the Odyssey by Jorge Rivera-Herrans, Poseidon is the main antagonist: after the Cyclops is blinded, he wrecks Odysseus's fleet in the song 'Ruthlessness'. The wrath comes straight from Homer, but the musical makes it a face-to-face duel."
+      }
+    ]
+  },
+  {
+    "id": "hades-persephone",
+    "chapitre": 2,
+    "titre": "Hades and Persephone",
+    "accroche": "A god who never leaves his kingdom, a girl picking flowers, and a mother who lets the world starve. This is why we have winter.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Unseen One",
+        "texte": "**Hades** is a son of Kronos and the brother of Zeus and Poseidon. When the brothers drew lots, he got the world below: the realm of the dead. The place itself took his name, and people still call it **Hades** today.\n\nHe is not the devil, and he is not evil. He is stern, silent and fair, the guardian of a kingdom that everyone enters one day and almost nobody leaves. Homer even calls him \"the Zeus of the underworld\".\n\nHe owns a **helmet of invisibility**, and his realm is guarded by the dog **Cerberus**. Yet this lonely king had no queen. That was about to change."
+      },
+      {
+        "titre": "The Narcissus",
+        "texte": "**Persephone**, the young daughter of **Demeter**, goddess of grain, was picking flowers in a meadow with her friends. Roses, violets, irises... and then a wonderful **narcissus**, put there on purpose by Gaia.\n\nAs Persephone reached for it, the earth split open. Hades burst out on his golden chariot, seized the screaming girl and carried her down below. And he had not acted alone: **Zeus**, her father, had agreed to give her to his brother.\n\nOnly two beings heard her cries: **Hecate**, goddess of the crossroads, from her cave, and **Helios**, the Sun, who sees everything."
+      },
+      {
+        "titre": "A Mother's Fury",
+        "texte": "Demeter searched for her daughter for nine days, with a burning torch in each hand, without eating or bathing. Then Helios told her the truth: Zeus had given Persephone to Hades.\n\nDemeter left Olympus in rage and wandered among humans disguised as an old woman. At **Eleusis**, she was taken in as a nurse, and the townspeople built her a temple. There she sat, and grieved.\n\nAnd while she grieved, nothing grew. For a whole year, seeds stayed in the ground. Humans began to starve, and the gods received no more sacrifices. Zeus had to give in."
+      },
+      {
+        "titre": "The Pomegranate",
+        "texte": "Zeus sent **Hermes** down to fetch Persephone. Hades let her go, but before she left, he slipped her some **pomegranate** seeds, and she ate them.\n\nWhoever eats the food of the dead belongs to them. So a deal was struck: Persephone would spend **one third of the year** below, as queen of the underworld beside Hades, and the rest of the year with her mother.\n\nWhen she comes back, Demeter rejoices and the earth flowers again. When she goes down, the land lies bare. And Persephone is no longer a frightened girl: Homer calls her \"dread Persephone\", the awesome queen of the dead."
+      }
+    ],
+    "a_retenir": [
+      "Hades, brother of Zeus, rules the underworld; he is stern and just, not evil.",
+      "With Zeus's consent, Hades carries off Persephone, Demeter's daughter, as she picks a narcissus.",
+      "In her grief, Demeter lets nothing grow, and humans begin to starve.",
+      "Because she ate pomegranate seeds, Persephone spends a third of the year in the underworld as its queen."
+    ],
+    "personnages": [
+      "hades",
+      "persephone",
+      "demeter",
+      "zeus",
+      "hecate",
+      "helios",
+      "hermes",
+      "cerberus"
+    ],
+    "histoires": [
+      "orpheus-eurydice",
+      "cerberus",
+      "sisyphus",
+      "tantalus"
+    ],
+    "quiz": [
+      {
+        "q": "What flower lures Persephone?",
+        "choix": [
+          "A rose",
+          "A narcissus",
+          "A lily",
+          "A poppy"
+        ],
+        "bonne": 1,
+        "explication": "Gaia makes a wonderful narcissus grow to trap the girl."
+      },
+      {
+        "q": "Who tells Demeter what happened to her daughter?",
+        "choix": [
+          "Hermes",
+          "Athena",
+          "Helios, the Sun",
+          "Zeus"
+        ],
+        "bonne": 2,
+        "explication": "Helios sees everything and tells Demeter that Zeus gave Persephone to Hades."
+      },
+      {
+        "q": "What does Persephone eat in the underworld?",
+        "choix": [
+          "Pomegranate seeds",
+          "Ambrosia",
+          "An apple",
+          "Bread from Eleusis"
+        ],
+        "bonne": 0,
+        "explication": "Having eaten the food of the dead, she must return below each year."
+      },
+      {
+        "q": "How much of the year does Persephone spend in the underworld in the Hymn to Demeter?",
+        "choix": [
+          "Half the year",
+          "Six days",
+          "Nine months",
+          "One third of the year"
+        ],
+        "bonne": 3,
+        "explication": "The Homeric Hymn says one third; the 'six months' is a later version."
+      }
+    ],
+    "sources": [
+      "Homeric Hymn to Demeter",
+      "Homer, Iliad 9.457",
+      "Homer, Iliad 15.187-193",
+      "Homer, Odyssey 11.634-635"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "(spoiler) Hades is a cold, overworked father, and the hero discovers that his mother is Persephone, who ran away from the underworld. The game keeps the pomegranate and the queen of the dead, but invents their son Zagreus and turns the abduction into an elopement."
+      },
+      {
+        "work": "God of War: Chains of Olympus (2008)",
+        "type": "game",
+        "note": "(spoiler) Persephone is the final villain: unhappy in the underworld, she plots with the Titan Atlas to destroy the pillar that holds up the world. The game builds on her forced marriage, but the myths never make her an enemy of the gods."
+      },
+      {
+        "work": "Lore Olympus (2018-2024)",
+        "type": "comic",
+        "note": "Rachel Smythe's webcomic retells the romance of Hades and Persephone in a modern, glossy Olympus, as a slow-burning love story. It softens the abduction of the Homeric Hymn into a consensual romance."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney makes Hades the fast-talking villain who frees the Titans to take over Olympus. In the myths Hades never rebels against Zeus and is not a god of evil, only the stern lord of the dead."
+      }
+    ]
+  },
+  {
+    "id": "athena",
+    "chapitre": 2,
+    "titre": "Athena",
+    "accroche": "Born from a headache, fully armed and shouting a war cry: the goddess of wisdom and strategy, and every hero's best friend.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Swallowed Mother",
+        "texte": "**Zeus**'s first wife was **Metis**, the wisest of all beings. But a prophecy warned him: Metis would have a daughter as wise as he was, and then a son who would become king of gods and men.\n\nZeus knew how that kind of story ended. His father Kronos and his grandfather Uranus had both lost their thrones to a son. So, while Metis was pregnant, he swallowed her whole.\n\nFrom then on, Metis lived inside Zeus and gave him her advice. But the baby was still growing. And one day, Zeus got the worst headache in history."
+      },
+      {
+        "titre": "Born Ready for Battle",
+        "texte": "With an axe blow, Zeus's skull was split open. And out leapt **Athena**, already grown, already wearing shining golden armour, a spear in her hand and a war cry on her lips.\n\nOlympus shook. The earth groaned, the sea heaved, and even the Sun stopped his horses to look. Then Athena took off her armour, and Zeus laughed with joy.\n\nShe became his favourite child, and she often carries his **aegis**, his terrifying storm shield. On it she would later fix the head of the Gorgon **Medusa**."
+      },
+      {
+        "titre": "Wisdom, War and Weaving",
+        "texte": "Athena is the goddess of **wisdom** and good judgement. She is also a goddess of **war**, but not like Ares. He loves bloodshed; she loves strategy, discipline and the defence of cities.\n\nShe is also the patron of **crafts**: weaving, pottery, carpentry, shipbuilding. Her sacred bird is the **owl**, and her tree is the **olive**, the gift that won her the city of **Athens** against Poseidon. Her great temple there is the Parthenon, the temple of the \"maiden\", because Athena never married.\n\nBut be careful: she is proud of her skills. A mortal weaver named **Arachne** found that out the hard way."
+      },
+      {
+        "titre": "The Heroes' Goddess",
+        "texte": "No god helps heroes as much as Athena. She gave **Perseus** a polished shield to face Medusa without looking at her. She stood beside **Heracles** through his labours.\n\nIn the *Iliad* she guides the Greek warrior Diomedes so well that he wounds two gods in one day. In the *Odyssey* she is the constant protector of clever **Odysseus**, her favourite mortal, the one who thinks like her.\n\nShe appears in disguise, gives advice, and steps in at the right moment. Homer calls her \"grey-eyed Athena\": calm, sharp and always one move ahead."
+      }
+    ],
+    "a_retenir": [
+      "Zeus swallows his first wife Metis, who is pregnant, to avoid being overthrown by a son.",
+      "Athena springs fully armed from Zeus's head after an axe blow splits it open.",
+      "She is the goddess of wisdom, strategic warfare and crafts; her symbols are the owl and the olive tree.",
+      "She protects heroes such as Perseus, Heracles and above all Odysseus."
+    ],
+    "personnages": [
+      "athena",
+      "zeus",
+      "metis",
+      "poseidon",
+      "medusa",
+      "perseus",
+      "heracles",
+      "odysseus"
+    ],
+    "histoires": [
+      "birth-of-athena",
+      "arachne"
+    ],
+    "quiz": [
+      {
+        "q": "Why does Zeus swallow Metis?",
+        "choix": [
+          "She betrayed him",
+          "A prophecy says her son would overthrow him",
+          "Hera asks him to",
+          "He wants her fire"
+        ],
+        "bonne": 1,
+        "explication": "Zeus fears that Metis will bear a son who will become king of gods and men."
+      },
+      {
+        "q": "How is Athena born?",
+        "choix": [
+          "From the sea foam",
+          "On the island of Delos",
+          "From an egg",
+          "Fully armed, from Zeus's head"
+        ],
+        "bonne": 3,
+        "explication": "After an axe blow splits his skull, Athena leaps out in full armour."
+      },
+      {
+        "q": "What is Athena's sacred bird?",
+        "choix": [
+          "The owl",
+          "The eagle",
+          "The peacock",
+          "The raven"
+        ],
+        "bonne": 0,
+        "explication": "The owl, a symbol of wisdom, is Athena's bird."
+      },
+      {
+        "q": "Which hero is Athena's favourite in the Odyssey?",
+        "choix": [
+          "Achilles",
+          "Paris",
+          "Odysseus",
+          "Hector"
+        ],
+        "bonne": 2,
+        "explication": "Athena constantly protects Odysseus, the clever hero who thinks like her."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 886-900, 924-926",
+      "Homeric Hymn 28 to Athena",
+      "Homer, Iliad 5.733-742",
+      "Apollodorus, Library 1.3.6",
+      "Apollodorus, Library 2.4.3"
+    ],
+    "fiction": [
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon has stolen Athena's godly essence, and she has become a child who cannot make clear judgements, until the hero restores her. The game turns her wisdom into the very thing she has lost, a funny reversal of the myth."
+      },
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Athena's boons let the hero deflect enemy attacks, a defensive power that fits the shield-bearing goddess of strategy. She is calm and dutiful, close to the Homeric Athena."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "Athena, goddess of wisdom and war, has mentored Odysseus since boyhood, then breaks with him when he spares the Cyclops ('My Goodbye'). Homer's Athena never abandons Odysseus this way: the quarrel is the musical's invention."
+      }
+    ]
+  },
+  {
+    "id": "apollo-artemis",
+    "chapitre": 2,
+    "titre": "Apollo and Artemis",
+    "accroche": "Twins born on a tiny island, both deadly with a bow. He brings music and prophecy, she rules the wild. Never insult their mother.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Nowhere to Give Birth",
+        "texte": "**Leto**, a gentle Titaness, was pregnant by **Zeus** with twins. **Hera**, jealous as ever, made sure no land would dare to welcome her. Leto wandered from place to place, and every land turned her away in fear.\n\nOnly one place said yes: **Delos**, a tiny rocky island, poor and barren. Leto promised it that her son would build a glorious temple there.\n\nShe was in labour for nine days and nine nights, because Hera kept the goddess of childbirth away. When help finally came, Leto knelt by a palm tree, and **Apollo** sprang into the light. His twin sister **Artemis** was born too, and the two would never be far apart."
+      },
+      {
+        "titre": "The Shining Archer",
+        "texte": "Apollo is the god of **music**, **prophecy**, healing and the bow. He plays the lyre, leads the **Muses**, and his arrows can bring sudden death or plague, as the Greeks learn at the start of the *Iliad*.\n\nHe is young, beautiful and dazzling, the model of the ideal Greek youth. He also stands for order, harmony and the famous rule carved at his temple: \"Know yourself\".\n\nBut to become the god of prophecy, he first needed a place to speak from. And that place was guarded by a monster."
+      },
+      {
+        "titre": "The Serpent of Delphi",
+        "texte": "Apollo went looking for a site for his oracle. He chose a slope below Mount Parnassus. But a huge she-serpent lived by the spring there, the **Python**, and she killed everything that came near.\n\nApollo shot her with his arrows. The monster writhed, hissed and died, and her body rotted in the sun. That is why, says the Hymn, the place was called Pytho, from the Greek word for \"rot\".\n\nThere Apollo founded his oracle, **Delphi**, the most famous in the Greek world. His priestess, the **Pythia**, spoke his answers to kings, cities and heroes for centuries."
+      },
+      {
+        "titre": "The Lady of Wild Things",
+        "texte": "**Artemis** is the goddess of the **hunt**, wild animals, forests and mountains. She roams the hills with her silver bow and her band of nymphs. She never married and wants no master.\n\nShe protects young animals and young girls, and helps women in childbirth. But her arrows can also bring sudden death. She is gentle with those who respect the wild, and merciless with those who don't.\n\nThe twins defend their mother fiercely. When Queen **Niobe** boasted that she, with her many children, was better than Leto, who had only two, Apollo and Artemis shot down all of Niobe's children. Never insult Leto."
+      }
+    ],
+    "a_retenir": [
+      "Apollo and Artemis are the twin children of Zeus and the Titaness Leto, born on the island of Delos.",
+      "Apollo is the god of music, prophecy, healing and the bow; he leads the Muses.",
+      "Apollo kills the serpent Python at Delphi and founds his oracle there, where the Pythia speaks for him.",
+      "Artemis is the goddess of the hunt and wild animals; the twins kill Niobe's children to avenge their mother."
+    ],
+    "personnages": [
+      "apollo",
+      "artemis",
+      "leto",
+      "zeus",
+      "hera",
+      "python",
+      "muses"
+    ],
+    "histoires": [
+      "apollo-python",
+      "niobe"
+    ],
+    "quiz": [
+      {
+        "q": "Which island welcomes Leto when she gives birth?",
+        "choix": [
+          "Crete",
+          "Delos",
+          "Cyprus",
+          "Naxos"
+        ],
+        "bonne": 1,
+        "explication": "Every land refuses Leto out of fear of Hera, except the little island of Delos."
+      },
+      {
+        "q": "What monster does Apollo kill at Delphi?",
+        "choix": [
+          "The serpent Python",
+          "The Hydra",
+          "The Chimera",
+          "The Sphinx"
+        ],
+        "bonne": 0,
+        "explication": "Apollo shoots the serpent Python and founds his oracle on the spot."
+      },
+      {
+        "q": "What is the name of Apollo's priestess at Delphi?",
+        "choix": [
+          "The Sibyl",
+          "Cassandra",
+          "The Pythia",
+          "Hecate"
+        ],
+        "bonne": 2,
+        "explication": "The Pythia gives Apollo's answers to those who consult the oracle."
+      },
+      {
+        "q": "Why do Apollo and Artemis kill Niobe's children?",
+        "choix": [
+          "Niobe stole Apollo's lyre",
+          "Niobe hunted in Artemis's forest",
+          "Niobe refused to sacrifice to Zeus",
+          "Niobe boasted she was better than Leto"
+        ],
+        "bonne": 3,
+        "explication": "Niobe mocked Leto for having only two children; the twins avenged their mother."
+      }
+    ],
+    "sources": [
+      "Homeric Hymn to Apollo",
+      "Homer, Iliad 1.43-52",
+      "Homer, Iliad 24.602-617",
+      "Homeric Hymn 27 to Artemis"
+    ],
+    "fiction": [
+      {
+        "work": "Apotheon (2015)",
+        "type": "game",
+        "note": "The hero must kill the Olympians one by one: Artemis in her forest, where hunter and hunted keep swapping places, then Apollo, from whom he takes the lyre. The art style copies black-figure Greek vases, but the gods here are tyrants starving humanity, not the myths' twins."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Apollo is one of the new gods who help the heroine, with boons that 'daze' enemies so they attack less, a nod to his blinding light. Artemis also appears in person to help in fights, bow in hand, fitting the huntress of the wild."
+      },
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Artemis offers boons built around critical hits, a perfect match for the goddess whose arrows never miss. Apollo, her twin, does not appear in this first game."
+      }
+    ]
+  },
+  {
+    "id": "aphrodite-ares-hephaestus",
+    "chapitre": 2,
+    "titre": "Aphrodite, Ares and Hephaestus",
+    "accroche": "The goddess of love, the god of war and the limping smith: Olympus's most famous love triangle ends in a golden net and a roar of laughter.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Born from the Foam",
+        "texte": "**Aphrodite** is the goddess of **love**, beauty and desire. In Hesiod's version she is older than Zeus's children: she was born from the sea foam after Kronos's sickle struck Uranus. **Eros**, desire, walked at her side from her very first steps.\n\nNo one, god or mortal, can resist her power. Only three goddesses are immune: Athena, Artemis and Hestia. Even Zeus falls under her spell.\n\nShe owns a magic **girdle** that holds every charm of love. In the *Iliad*, Hera borrows it to seduce Zeus himself. Beauty, in Greek myth, is a weapon."
+      },
+      {
+        "titre": "The God Nobody Likes",
+        "texte": "**Ares** is the god of **war**, the son of Zeus and Hera. Not war as strategy, like Athena, but war as slaughter: blood, rage and the din of battle. His sons Phobos and Deimos, Fear and Terror, follow him into the fight.\n\nThe Greeks respected him but did not love him. In the *Iliad*, Zeus tells him to his face that he is the most hateful of all the gods.\n\nAnd for a war god, he loses a lot. Helped by Athena, the mortal hero Diomedes wounds him with a spear. Ares roars like ten thousand men and flees to Olympus to complain."
+      },
+      {
+        "titre": "The Fallen Smith",
+        "texte": "**Hephaestus** is the god of **fire** and the **forge**. He was born lame, and his mother **Hera**, ashamed of him, threw him down from Olympus into the sea. The sea goddess Thetis took him in and raised him in secret.\n\nHe became the greatest craftsman in the universe. He built the gods' palaces and forged weapons, jewels and wonders: golden servant-girls who think and speak, tripods that roll on their own, and the famous shield of **Achilles**.\n\nAnd this limping, sooty god was given the most beautiful wife of all: Aphrodite. You can guess how that turned out."
+      },
+      {
+        "titre": "Caught in the Net",
+        "texte": "Aphrodite did not love her husband. She loved Ares. While Hephaestus was at his forge, the two met in secret in his own house. But **Helios**, the Sun, sees everything, and he told Hephaestus.\n\nThe smith forged a net of chains as fine as spider's silk, invisible and unbreakable, and hung it around his bed. Then he pretended to leave. The lovers rushed in, and the net dropped on them. They could not move a finger.\n\nHephaestus called all the gods to come and see. They stood in the doorway and burst into endless laughter. Only after Poseidon promised a fine did Hephaestus set the lovers free, and they fled in shame."
+      }
+    ],
+    "a_retenir": [
+      "In Hesiod's version, Aphrodite, goddess of love, is born from the sea foam, with Eros at her side.",
+      "Ares, son of Zeus and Hera, is the god of bloody, brutal war, and is often defeated.",
+      "Hephaestus, the lame smith god, is thrown from Olympus by Hera and becomes the greatest craftsman of all.",
+      "Hephaestus traps his wife Aphrodite and her lover Ares in an invisible net, to the laughter of the gods."
+    ],
+    "personnages": [
+      "aphrodite",
+      "ares",
+      "hephaestus",
+      "eros",
+      "hera",
+      "zeus",
+      "helios",
+      "achilles"
+    ],
+    "histoires": [
+      "hephaestus-net",
+      "apple-of-discord"
+    ],
+    "quiz": [
+      {
+        "q": "Which goddesses can resist Aphrodite's power?",
+        "choix": [
+          "Hera, Demeter and Leto",
+          "Athena, Artemis and Hestia",
+          "Persephone, Hecate and Gaia",
+          "None at all"
+        ],
+        "bonne": 1,
+        "explication": "According to the Homeric Hymn to Aphrodite, only these three maiden goddesses are immune."
+      },
+      {
+        "q": "Why does Hera throw Hephaestus from Olympus?",
+        "choix": [
+          "He stole her girdle",
+          "He wounded Ares",
+          "He was born lame and she was ashamed",
+          "He freed Prometheus"
+        ],
+        "bonne": 2,
+        "explication": "In the Homeric Hymn to Apollo and the Iliad, Hera throws her lame baby into the sea."
+      },
+      {
+        "q": "Who tells Hephaestus about Aphrodite and Ares?",
+        "choix": [
+          "Helios, the Sun",
+          "Hermes",
+          "Athena",
+          "Zeus"
+        ],
+        "bonne": 0,
+        "explication": "Helios sees everything, and he reports the affair to Hephaestus."
+      },
+      {
+        "q": "What does Hephaestus forge to catch the lovers?",
+        "choix": [
+          "A golden cage",
+          "A magic sword",
+          "A chain for Ares's ankles",
+          "An invisible net"
+        ],
+        "bonne": 3,
+        "explication": "The net is as fine as spider's silk but impossible to break."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 188-206, 933-937",
+      "Homer, Iliad 5.855-898",
+      "Homer, Iliad 18.369-420",
+      "Homer, Odyssey 8.266-366",
+      "Homeric Hymn to Apollo 316-321",
+      "Homeric Hymn 5 to Aphrodite 1-33"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "Ares is the main villain: Kratos, his former servant, must defeat him to take his place as god of war. The game keeps the brutal, bloodthirsty god, but makes him a near-invincible tyrant, while in Homer he is beaten and wounded quite often."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon has stripped the gods of their essence: Aphrodite has become a tree, Ares a rooster and Hephaestus one of his own automatons. The jokes play on their myths: the war god turned into a nervous chicken, the smith into a machine."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Hephaestus is one of the new gods who help the heroine, with boons that add powerful blasts to her attacks, as if fresh from his forge. He is gruff and hard-working, close to Homer's smith."
+      }
+    ]
+  },
+  {
+    "id": "hermes-dionysus",
+    "chapitre": 2,
+    "titre": "Hermes and Dionysus",
+    "accroche": "A baby who steals fifty cows on his first day, and a god born twice who turns pirates into dolphins. Meet the two tricksters of Olympus.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Busiest First Day Ever",
+        "texte": "**Hermes** is the son of **Zeus** and the nymph Maia, born in a cave on Mount Cyllene in Arcadia. And he did not waste a minute.\n\nBorn at dawn, he climbed out of his cradle and found a tortoise. He scooped out the shell, stretched strings across it and invented the **lyre**. By midday he was playing it. By evening he was off to steal the cattle of **Apollo**.\n\nHe took fifty cows and drove them backwards, so their tracks pointed the wrong way, wearing sandals of twigs to hide his own footprints. Then he slipped back into his cradle like an innocent baby."
+      },
+      {
+        "titre": "The Messenger",
+        "texte": "Apollo was not fooled. He dragged the baby before Zeus, who burst out laughing at his son's nerve. To make peace, Hermes gave Apollo the lyre. Apollo loved it so much that he let Hermes keep the cattle, and the two became friends.\n\nHermes became the **messenger** of the gods. With his golden sandals he flies over land and sea, carrying Zeus's orders. He is the god of travellers, merchants, shepherds, luck and, of course, thieves.\n\nHe also has a darker job: he guides the souls of the dead down to the underworld. And he helps heroes, like **Odysseus**, to whom he gives a magic herb against the witch **Circe**."
+      },
+      {
+        "titre": "The God Born Twice",
+        "texte": "**Dionysus** is the only Olympian with a mortal mother: **Semele**, a princess of Thebes. Zeus loved her, and **Hera** found out. Disguised, the jealous goddess planted a doubt in Semele's mind: was her lover really Zeus?\n\nSo Semele made Zeus swear to grant her a wish, then asked to see him in his true glory, as Hera saw him. Bound by his oath, Zeus came with his thunder and lightning. Semele burned to death.\n\nBut Zeus saved the unborn child. He sewed him into his own **thigh** and carried him until it was time. Then Dionysus was born a second time, and Hermes carried him off to be raised in secret, far from Hera."
+      },
+      {
+        "titre": "Wine, Madness and Dolphins",
+        "texte": "Dionysus is the god of **wine**, the vine, festivals and the theatre. He brings joy and freedom, but also madness. His followers, the **maenads**, dance wildly in the mountains, and the satyrs drink and play music at his side.\n\nWoe to those who reject him. In Euripides's *Bacchae*, King Pentheus of Thebes bans his worship, and the maddened maenads, led by the king's own mother, tear him apart.\n\nOne day, pirates kidnapped Dionysus, thinking he was a rich young prince. Vines grew up the mast, the god turned into a lion, and the terrified pirates leapt into the sea, where they became **dolphins**. Later, Dionysus found **Ariadne**, abandoned on Naxos, and made her his wife."
+      }
+    ],
+    "a_retenir": [
+      "Hermes, son of Zeus and Maia, invents the lyre and steals Apollo's cattle on the day he is born.",
+      "Hermes is the messenger of the gods, guide of the dead and god of travellers, merchants and thieves.",
+      "Dionysus is the son of Zeus and the mortal Semele; Zeus carries him in his thigh after Semele dies.",
+      "Dionysus is the god of wine, festivals, theatre and madness; he punishes those who reject him."
+    ],
+    "personnages": [
+      "hermes",
+      "dionysus",
+      "zeus",
+      "apollo",
+      "semele",
+      "hera",
+      "odysseus",
+      "circe",
+      "ariadne"
+    ],
+    "histoires": [
+      "baby-hermes",
+      "midas",
+      "ariadne-naxos"
+    ],
+    "quiz": [
+      {
+        "q": "What does baby Hermes make from a tortoise shell?",
+        "choix": [
+          "A shield",
+          "A helmet",
+          "A lyre",
+          "A bowl for wine"
+        ],
+        "bonne": 2,
+        "explication": "Born at dawn, he invents the lyre and plays it by midday."
+      },
+      {
+        "q": "How does Hermes hide the stolen cattle's tracks?",
+        "choix": [
+          "He drives them backwards",
+          "He makes them fly",
+          "He hides them under the sea",
+          "He turns them into sheep"
+        ],
+        "bonne": 0,
+        "explication": "The cows walk backwards so their hoofprints point the wrong way."
+      },
+      {
+        "q": "Who is Dionysus's mother?",
+        "choix": [
+          "Hera",
+          "Maia",
+          "Leto",
+          "The mortal princess Semele"
+        ],
+        "bonne": 3,
+        "explication": "Dionysus is the only Olympian born of a mortal mother, Semele of Thebes."
+      },
+      {
+        "q": "What do the pirates become after kidnapping Dionysus?",
+        "choix": [
+          "Pigs",
+          "Dolphins",
+          "Vines",
+          "Stones"
+        ],
+        "bonne": 1,
+        "explication": "In the Homeric Hymn, the terrified pirates leap into the sea and become dolphins."
+      }
+    ],
+    "sources": [
+      "Homeric Hymn 4 to Hermes",
+      "Homer, Odyssey 5.43-49",
+      "Homer, Odyssey 10.275-306",
+      "Hesiod, Theogony 940-942",
+      "Apollodorus, Library 3.4.3",
+      "Euripides, Bacchae",
+      "Homeric Hymn 7 to Dionysus"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Hermes offers boons of pure speed, faster dashes and quicker attacks, a perfect fit for the messenger with winged feet. Dionysus is a laid-back party god whose boons poison enemies with a 'hangover', a fun take on the god of wine."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "(spoiler) Kratos chases a mocking, lightning-fast Hermes across the rooftops of Olympus, then takes his boots to run up walls. The game keeps Hermes's speed and cheek, but the myths never kill him."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "Hermes appears as a charming trickster to give Odysseus the magic herb against Circe, in the song 'Wouldn't You Like'. This comes straight from Homer's Odyssey, with a lot more swagger."
+      }
+    ]
+  }
+]

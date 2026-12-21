@@ -405,3 +405,6 @@ img.nb{filter:url(#teinte)}
   .jl-top{top:54px}
   .nd{transform:translateX(calc(var(--x) * .6))}
 }
+.mythos{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(0,0,0,.45);border:1px solid var(--line);margin-bottom:14px}
+.mythos button{border:0;background:transparent;color:var(--mute);font-weight:700;padding:7px 16px;border-radius:999px}
+.mythos button.on{background:var(--gold);color:#1a1408}

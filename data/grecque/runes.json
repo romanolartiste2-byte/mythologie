@@ -1,0 +1,146 @@
+[
+  {
+    "rune": "Α",
+    "nom": "alpha",
+    "son": "a",
+    "sens": "The first letter. \"Alpha and omega\" means the beginning and the end."
+  },
+  {
+    "rune": "Β",
+    "nom": "beta",
+    "son": "b",
+    "sens": "Gave us, with alpha, the word \"alphabet\"."
+  },
+  {
+    "rune": "Γ",
+    "nom": "gamma",
+    "son": "g",
+    "sens": "Gamma rays are named after it."
+  },
+  {
+    "rune": "Δ",
+    "nom": "delta",
+    "son": "d",
+    "sens": "Its triangle shape named the Nile Delta."
+  },
+  {
+    "rune": "Ε",
+    "nom": "epsilon",
+    "son": "e (short)",
+    "sens": "\"Plain e\": the name means \"bare e\"."
+  },
+  {
+    "rune": "Ζ",
+    "nom": "zeta",
+    "son": "z (zd)",
+    "sens": "Comes from the Phoenician letter zayin."
+  },
+  {
+    "rune": "Η",
+    "nom": "eta",
+    "son": "e (long)",
+    "sens": "Long e; in older alphabets it stood for h."
+  },
+  {
+    "rune": "Θ",
+    "nom": "theta",
+    "son": "th",
+    "sens": "The th of Theseus and Athena."
+  },
+  {
+    "rune": "Ι",
+    "nom": "iota",
+    "son": "i",
+    "sens": "The smallest letter: \"not one iota\"."
+  },
+  {
+    "rune": "Κ",
+    "nom": "kappa",
+    "son": "k",
+    "sens": "The K of Kronos."
+  },
+  {
+    "rune": "Λ",
+    "nom": "lambda",
+    "son": "l",
+    "sens": "Spartans are said to have painted it on their shields, for Lakedaimon."
+  },
+  {
+    "rune": "Μ",
+    "nom": "mu",
+    "son": "m",
+    "sens": "The M of the Muses."
+  },
+  {
+    "rune": "Ν",
+    "nom": "nu",
+    "son": "n",
+    "sens": "The N of Nike, goddess of victory."
+  },
+  {
+    "rune": "Ξ",
+    "nom": "xi",
+    "son": "ks",
+    "sens": "One letter for two sounds."
+  },
+  {
+    "rune": "Ο",
+    "nom": "omicron",
+    "son": "o (short)",
+    "sens": "\"Little o\"."
+  },
+  {
+    "rune": "Π",
+    "nom": "pi",
+    "son": "p",
+    "sens": "Famous in maths: 3.14159..."
+  },
+  {
+    "rune": "Ρ",
+    "nom": "rho",
+    "son": "r",
+    "sens": "Looks like our P, but sounds like R."
+  },
+  {
+    "rune": "Σ",
+    "nom": "sigma",
+    "son": "s",
+    "sens": "Has a special form at the end of a word: ς."
+  },
+  {
+    "rune": "Τ",
+    "nom": "tau",
+    "son": "t",
+    "sens": "The T of Titan."
+  },
+  {
+    "rune": "Υ",
+    "nom": "upsilon",
+    "son": "u / y",
+    "sens": "\"Plain u\"; our letter Y comes from it."
+  },
+  {
+    "rune": "Φ",
+    "nom": "phi",
+    "son": "ph",
+    "sens": "The ph of Aphrodite."
+  },
+  {
+    "rune": "Χ",
+    "nom": "chi",
+    "son": "kh",
+    "sens": "The ch of Chaos."
+  },
+  {
+    "rune": "Ψ",
+    "nom": "psi",
+    "son": "ps",
+    "sens": "The ps of Psyche, which means soul."
+  },
+  {
+    "rune": "Ω",
+    "nom": "omega",
+    "son": "o (long)",
+    "sens": "\"Big o\", the last letter."
+  }
+]

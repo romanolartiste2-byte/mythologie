@@ -1,0 +1,395 @@
+[
+  {
+    "id": "hydra",
+    "titre": "Nine Heads, One Torch",
+    "accroche": "Cut off one head and two grow back. Heracles needed a new plan, and a friend with a torch.",
+    "temps": 2,
+    "texte": "The second labour sounds simple: kill a snake. The problem is how many heads it has.\n\nIn the swamps of **Lerna**, near Argos, lives the **Hydra**. Hesiod says she is a child of the monster **Typhon** and the serpent-woman Echidna, and that **Hera** raised her on purpose, out of hatred for **Heracles**. She has nine heads. Eight are mortal. The one in the middle can never die.\n\nHeracles, known to the Romans as Hercules, drives out to Lerna in a chariot. At the wheel sits his nephew **Iolaus**. They find the Hydra's lair by a spring, and Heracles shoots flaming arrows into it until the beast comes out.\n\nShe comes out angry. She wraps herself around one of his legs. Heracles swings his club and smashes a head. And where one head falls, two new ones grow.\n\nThat is the trap of this fight. Every hit makes the enemy stronger.\n\nThen things get worse. A giant crab crawls out of the marsh and bites his foot. Heracles kills it, but now he knows the swamp itself is against him.\n\nSo he calls Iolaus. The young man sets fire to part of a nearby wood and grabs burning branches. Each time Heracles cuts off a head, Iolaus presses the flame onto the stump. Fire seals the wound. Nothing grows back.\n\nHead after head, the Hydra shrinks. Only the immortal one is left. Heracles chops it off, buries it in the ground beside the road, and rolls a huge rock on top of it. It is still there, in theory, hissing under the stone.\n\nBefore leaving, he slits the body open and dips his arrows in the Hydra's venom. From now on, any wound they make is deadly. Remember those arrows: they will matter at the very end of his life.\n\nBut the boss fight has a bitter epilogue. Back in Tiryns, King **Eurystheus** refuses to count this labour. Heracles had help, he says. Ten labours become twelve.",
+    "le_savais_tu": "The crab was not forgotten. Later Greek writers say Hera rewarded it for its loyalty by placing it among the stars as the constellation Cancer. And the number of heads changes from author to author: Apollodorus says nine, but some poets gave the Hydra fifty or even a hundred.",
+    "personnages": [
+      "hydra",
+      "heracles",
+      "hera",
+      "typhon"
+    ],
+    "lecon": "heracles",
+    "source": "Apollodorus, Library 2.5.2; Hesiod, Theogony 313-318",
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "The boss of Asphodel is Lernie, the Bone Hydra, a skeletal version of the monster that Zagreus fights again and again. Its extra heads return in harder runs, a nice nod to the heads that grow back. In the myth, it is Heracles who kills the Hydra, and it lives in a swamp, not in a lava field of the underworld."
+      },
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "The game opens with Kratos fighting a giant Hydra on ships in the Aegean Sea, and he finishes it by impaling its main head on a broken mast. The monster here is a sea creature, and nobody needs fire to stop the heads from growing back."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney's Hercules fights the Hydra in a canyon: every head he cuts off becomes three, until the beast swarms with heads. He wins by smashing the cliff and burying it under rocks, which echoes the rock on the immortal head. There is no Iolaus and no torch."
+      }
+    ]
+  },
+  {
+    "id": "cerberus",
+    "titre": "The Last Labour: A Dog at the Gates of Death",
+    "accroche": "For his final task, Heracles had to walk into the land of the dead and bring back its guard dog. Bare-handed.",
+    "temps": 2,
+    "texte": "Eleven labours done. Eurystheus has one idea left, and it is the worst of all: go to the land of the dead and bring back its watchdog.\n\n**Cerberus** guards the house of **Hades**. Apollodorus gives him three dog heads, a serpent for a tail, and snakes rising along his back. He lets the dead in. He never lets them out.\n\nBefore going down, **Heracles** prepares like a pilgrim. He is initiated into the mysteries of Eleusis, the secret rites that taught Greeks how to face death. Then he enters the underworld through a cave at Taenarum, at the southern tip of Greece.\n\nThe souls of the dead flee when they see him. Only two stand their ground. One is the ghost of the Gorgon **Medusa**, and Heracles draws his sword on her. **Hermes**, his guide, stops him: she is only a shadow. You cannot kill what is already dead.\n\nFurther on, he finds two living men stuck to a stone seat. One is **Theseus**, the hero of Athens, who came down here with his friend Pirithous on a mad plan to kidnap **Persephone**. They sat down and could not get up again. Heracles grabs Theseus by the hand and pulls him free. When he tries the same with Pirithous, the earth shakes. That one stays.\n\nThen comes the meeting that matters. Heracles stands before Hades himself and asks for the dog.\n\nHades does not get angry. He sets a rule instead: take him, if you can master him without any weapons.\n\nSo Heracles goes to the gates of the river Acheron. Wrapped in his lion skin, he grabs Cerberus by the throat and squeezes. The serpent tail bites him again and again. He does not let go. The great hound finally gives in.\n\nHeracles drags him up to the light and shows him to Eurystheus, who is terrified. The labours are over.\n\nAnd then Heracles does something fair. He takes Cerberus back down to Hades. A deal is a deal.",
+    "le_savais_tu": "Hesiod, the oldest source, gives Cerberus fifty heads, not three, and calls him the hound of Hades with a voice of bronze. The three-headed dog became the classic picture later. Ovid adds that where the dog's foam dripped on the ground, the poisonous plant aconite grew.",
+    "personnages": [
+      "cerberus",
+      "heracles",
+      "hades",
+      "persephone",
+      "hermes",
+      "theseus",
+      "medusa"
+    ],
+    "lecon": "heracles",
+    "source": "Apollodorus, Library 2.5.12; Hesiod, Theogony 310-312",
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Cerberus is Zagreus's huge, lovable dog: you can pet him in the House of Hades, and he blocks the way out of the last region until you bring him a treat. Like in the myth, he keeps the dead from leaving. Heracles never shows up to drag him away."
+      },
+      {
+        "work": "Harry Potter and the Philosopher's Stone (1997)",
+        "type": "book",
+        "note": "Hagrid's three-headed dog Fluffy guards a trapdoor and falls asleep when he hears music. The music trick comes from the story of Orpheus, not Heracles, who simply strangles Cerberus into obeying."
+      },
+      {
+        "work": "Percy Jackson: The Lightning Thief (2005)",
+        "type": "book",
+        "note": "(spoiler) To get past Cerberus at the gates of the underworld, Annabeth plays fetch with him using a red rubber ball. A playful twist: in the myth, nobody plays with the hound, Heracles chokes him."
+      }
+    ]
+  },
+  {
+    "id": "ariadne-naxos",
+    "titre": "Left Behind on Naxos",
+    "accroche": "She saved the hero, betrayed her own family, and woke up alone on a beach. Then a god arrived.",
+    "temps": 2,
+    "texte": "Without **Ariadne**, **Theseus** would still be lost in the dark.\n\nShe is the daughter of King Minos of Crete. When the young Athenian arrives to be fed to the **Minotaur**, she falls in love with him. She makes him promise to take her to Athens as his wife. Then she gives him the secret of the **Labyrinth**: a ball of thread, a trick she got from **Daedalus**, the man who built the maze.\n\nTheseus ties the thread to the door, walks into the maze, kills the monster and follows the thread back out. The plan works perfectly.\n\nNow Ariadne cannot stay in Crete. She has betrayed her father and helped kill her half-brother, the Minotaur. So she sails away with Theseus and the young Athenians he has saved, in the middle of the night.\n\nThe ship stops at the island of **Naxos**. Everyone goes ashore to rest. Ariadne falls asleep.\n\nWhen she opens her eyes, the beach is empty. The sails are a dot on the horizon. Theseus has left without her.\n\nWhy? The sources do not agree, and that silence is part of the story. What we know is the result: a princess who gave up everything is alone on an island, with nothing.\n\nBut this is not where her story ends. It is where it turns.\n\n**Dionysus**, the god of wine, comes to Naxos. He falls in love with Ariadne, carries her off and makes her his wife. The woman abandoned by a hero ends up married to a god.\n\nThe poets add a final image. To honour her, Dionysus takes her wedding crown and throws it into the sky. It becomes a circle of stars, the Northern Crown, still visible on summer nights.\n\nAnd Theseus? His trip home goes badly. He forgets to change his black sail for a white one, the signal that he is alive. His father **Aegeus** sees the black sail and throws himself into the sea.",
+    "le_savais_tu": "Homer tells a darker version. In the Odyssey, Ariadne never reaches a happy ending: Artemis kills her on the island of Dia, because Dionysus accused her. Later poets like Catullus and Ovid made her abandonment on Naxos, and her rescue by Dionysus, the famous version.",
+    "personnages": [
+      "ariadne",
+      "theseus",
+      "dionysus",
+      "minotaur",
+      "daedalus"
+    ],
+    "lecon": "theseus",
+    "source": "Apollodorus, Epitome 1.8-10; Catullus, Poem 64; Ovid, Metamorphoses 8.169-182",
+    "fiction": [
+      {
+        "work": "Ariadne (2021)",
+        "type": "book",
+        "note": "Jennifer Saint retells the whole story from Ariadne's side, from the Labyrinth to her life with Dionysus on Naxos. It follows the myth closely but gives Ariadne the thoughts and anger the ancient texts never let her speak."
+      },
+      {
+        "work": "Inception (2010)",
+        "type": "film",
+        "note": "Christopher Nolan names his young architect of dream mazes Ariadne, a clear nod to the woman who gave Theseus the way out of the Labyrinth. The film borrows only the name and the idea of a maze, not her story."
+      }
+    ]
+  },
+  {
+    "id": "apple-of-discord",
+    "titre": "A Golden Apple for the Fairest",
+    "accroche": "One goddess was not invited to a wedding. She sent a gift instead, and it started the Trojan War.",
+    "temps": 2,
+    "texte": "Every great war needs a spark. The Trojan War starts with a piece of fruit.\n\nThe occasion is a wedding. The sea goddess **Thetis** is marrying a mortal hero, **Peleus**. All the gods come to the feast. One goddess is left off the guest list: **Eris**, whose name means Strife.\n\nEris does not argue. She does something worse. She rolls a golden apple among the guests, a prize for the most beautiful.\n\nThree goddesses reach for it at once: **Hera**, queen of the gods; **Athena**, goddess of wisdom and war; and **Aphrodite**, goddess of love. Each one is sure the apple is hers.\n\nNobody on Olympus wants to judge that contest. **Zeus** certainly does not. So he passes the problem to a mortal. He orders **Hermes** to lead the three goddesses to Mount Ida, near Troy, where a young shepherd is watching his flocks.\n\nThe shepherd is **Paris**. He is actually a prince of Troy, a son of King Priam, raised far from the palace.\n\nThe goddesses do not wait for him to look. Each one tries to buy the verdict. Hera promises him kingship over all men. Athena promises victory in war. Aphrodite promises him the most beautiful woman in the world as his wife: **Helen**.\n\nParis chooses Aphrodite. He gives her the apple.\n\nIt sounds romantic. It is a disaster. Helen is already married, to **Menelaus**, king of Sparta. To claim his prize, Paris sails to Sparta and is welcomed as a guest. Menelaus even leaves on a trip to Crete. Paris takes the chance and sails away with Helen and treasure from the palace.\n\nAnd Paris has just made two powerful enemies. Hera and Athena will not forget the insult. For ten years of war, they will fight on the Greek side.\n\nA wedding gift, a beauty contest, a stolen queen. The thousand ships are already on their way.",
+    "le_savais_tu": "The famous words on the apple, \"for the fairest\", are not in Apollodorus, only in later writers. And Homer mentions the judgment of Paris just once, in the last book of the Iliad, as the reason Hera and Athena hate Troy. An older poem, the lost Cypria, added that Zeus wanted the war to lighten the weight of too many humans on the earth.",
+    "personnages": [
+      "paris",
+      "hera",
+      "athena",
+      "aphrodite",
+      "helen",
+      "hermes",
+      "zeus"
+    ],
+    "lecon": "trojan-war",
+    "source": "Apollodorus, Epitome 3.1-3; Homer, Iliad 24.25-30",
+    "fiction": [
+      {
+        "work": "Hades II (2024)",
+        "type": "game",
+        "note": "Eris, goddess of strife, is the boss of the Rift of Thessaly, a reckless troublemaker whose attacks grow more dangerous the longer the fight lasts. The game keeps her love of chaos but has nothing to do with the apple or the wedding."
+      },
+      {
+        "work": "Sinbad: Legend of the Seven Seas (2003)",
+        "type": "film",
+        "note": "In this DreamWorks animated film, Eris is the villain, a goddess who stirs up chaos for fun. Like in the myth she is the spirit of discord, but the film drops the apple and the Trojan War completely."
+      },
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "The film skips the apple and the gods entirely: Paris and Helen simply fall in love during a peace visit to Sparta. The war starts the same way, with a stolen queen, but without any divine contest behind it."
+      }
+    ]
+  },
+  {
+    "id": "iphigenia",
+    "titre": "No Wind at Aulis",
+    "accroche": "A thousand ships were ready to sail for Troy. The goddess wanted one thing before the wind would blow: the king's daughter.",
+    "temps": 2,
+    "texte": "The greatest fleet the Greeks have ever gathered is stuck in a harbour. And the sea is perfectly calm.\n\nThe ships wait at **Aulis**, on the coast of Greece. At their head is **Agamemnon**, king of Mycenae, brother of Menelaus and commander of the whole army. Everything is ready for Troy. Everything except the wind.\n\nThe problem is a boast. While hunting, Agamemnon shot a deer, and then he bragged that not even **Artemis** could have done better. Artemis is the goddess of the hunt. She does not like being compared to a mortal.\n\nSo she holds back the wind. Day after day, the sails hang limp. The army grows restless.\n\nThe seer **Calchas** finally tells them the price. The fleet will only sail if Agamemnon sacrifices the most beautiful of his daughters, **Iphigenia**, to Artemis.\n\nThe king could refuse and go home. He does not. He sends a message to his wife, Clytemnestra, asking her to send Iphigenia to Aulis. The excuse is a lie: the girl, he says, is to marry **Achilles**, the best of the Greek warriors.\n\nIphigenia arrives dressed for a wedding. She finds an altar.\n\nThis is one of the darkest moments in all of Greek myth. A father, a king, a whole army, all waiting for a girl to die so they can go to war.\n\nIn Apollodorus's version, the knife never falls. At the last moment, Artemis snatches Iphigenia away and puts a deer on the altar in her place. The goddess carries the girl to the land of the Taurians, on the Black Sea, makes her immortal, and turns her into her own priestess.\n\nThe army sees none of this miracle. What it sees is the wind rising. The ships sail for Troy.\n\nBut at home, Clytemnestra believes her daughter is dead. She will wait ten years for her husband to come back. And she will not forgive him.",
+    "le_savais_tu": "In Aeschylus's tragedy Agamemnon, there is no deer and no rescue: Iphigenia is gagged and killed at the altar. That death is the reason Clytemnestra murders Agamemnon when he returns from Troy. Euripides wrote two plays about her, one at Aulis and one among the Taurians, where she meets her brother Orestes again.",
+    "personnages": [
+      "agamemnon",
+      "artemis",
+      "achilles"
+    ],
+    "lecon": "trojan-war",
+    "source": "Apollodorus, Epitome 3.21-22; Euripides, Iphigenia at Aulis",
+    "fiction": [
+      {
+        "work": "The Killing of a Sacred Deer (2017)",
+        "type": "film",
+        "note": "Yorgos Lanthimos turns Iphigenia at Aulis into a modern horror story: a surgeon must choose which member of his family to sacrifice, and his daughter even writes a school essay about Iphigenia. The film keeps the cruel bargain but removes the goddess and any last-minute rescue."
+      }
+    ]
+  },
+  {
+    "id": "wooden-horse",
+    "titre": "The Gift That Ended Troy",
+    "accroche": "Ten years of siege, and the walls never fell. Then the Greeks left a present at the gates.",
+    "temps": 2,
+    "texte": "After ten years of war, Troy is still standing. Hector is dead, Achilles is dead, and the walls have never broken. Force has failed. It is time for a trick.\n\nThe idea is **Odysseus**'s, as clever ideas usually are. The builder is **Epeius**, a carpenter, and **Athena** helps him. Together they make an enormous wooden horse, hollow inside.\n\nThe best Greek warriors climb into its belly. Odysseus leads them. Then the rest of the army burns its camp and sails away, as if the war were over. In fact, they hide behind the nearby island of Tenedos.\n\nIn the morning, the Trojans find an empty beach and a giant horse.\n\nThey argue about it, as Homer tells. Some want to cut it open. Some want to throw it off the rocks. Others say it is an offering to the gods and must be kept. The priest **Laocoon** warns that this is a trap. Then two huge serpents come out of the sea and kill his sons. To the Trojans, it looks like a sign from the gods.\n\nThey drag the horse inside the walls. Troy celebrates the end of the war.\n\nThat night, something strange happens. **Helen** walks around the horse and calls out to the hidden Greeks, imitating the voices of their own wives. Some of the men nearly answer. Odysseus clamps his hand over a soldier's mouth until she leaves.\n\nInside the dark belly, the waiting is terrible. Many warriors shake and weep. Only Achilles's young son, Neoptolemus, stays calm, gripping his sword and begging to go out.\n\nThen the signal comes. A fire is lit for the fleet, which sails back in silence. The warriors open the hatch and climb down into the sleeping city.\n\nThey open the gates. The Greek army pours in. By morning, Troy is burning.\n\nTen years of battles, and the city fell to a wooden toy.",
+    "le_savais_tu": "Homer never tells the full story in the Iliad, which ends before Troy falls. The horse appears in the Odyssey, sung by the bard Demodocus and remembered by Helen and Menelaus. The famous line \"Beware of Greeks bearing gifts\" comes much later, from the Roman poet Virgil, who also gave the most dramatic version of Laocoon's death.",
+    "personnages": [
+      "odysseus",
+      "athena",
+      "helen"
+    ],
+    "lecon": "fall-of-troy",
+    "source": "Homer, Odyssey 4.271-289, 8.492-520 and 11.523-532; Apollodorus, Epitome 5.14-19",
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "In the Fall of the Trident campaign, the mission \"I Hope This Works\" has your heroes give up on Troy's walls and build the Trojan Horse to get inside. The game slips its own hero, Arkantos, into the plan alongside Odysseus."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The very first song, \"The Horse and the Infant\", opens on Odysseus inside the horse during the sack of Troy. (spoiler) It then adds a hard moral choice about Hector's baby son, which the myths give to other Greeks, not to Odysseus alone."
+      },
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "The horse plan is Odysseus's, as in the myth, and the Trojans drag it inside believing it is an offering. But the film puts Achilles in the horse, while in the myth he is already dead when Troy falls."
+      }
+    ]
+  },
+  {
+    "id": "polyphemus",
+    "titre": "My Name Is Nobody",
+    "accroche": "Trapped in a cave with a man-eating giant, Odysseus had one weapon left: a fake name.",
+    "temps": 2,
+    "texte": "**Odysseus** is curious. That is his great strength. In the land of the **Cyclopes**, it nearly gets everyone killed.\n\nHe lands on their coast with twelve of his best men and a skin of strong, dark wine. They find a huge cave full of cheeses and lambs. The men want to grab the food and run. Odysseus wants to meet whoever lives here.\n\nThe owner comes home at dusk: **Polyphemus**, a giant with a single eye, a son of **Poseidon**. He drives his flock inside and closes the entrance with a boulder so heavy that twenty-two wagons could not move it.\n\nThen he sees the strangers. He grabs two men, smashes them on the ground and eats them for dinner.\n\nOdysseus wants to stab him in his sleep. But then who would move the boulder? They would all die in the cave. So he waits, and he thinks.\n\nThe next day, while the giant is out with his flock, the Greeks find a long olive-wood club. They sharpen it to a point and harden it in the fire.\n\nThat evening, Odysseus offers Polyphemus the wine. The giant loves it. He asks his guest's name.\n\n\"My name is **Nobody**.\"\n\nPolyphemus laughs and promises him a gift: Nobody will be eaten last. Then he falls asleep, drunk.\n\nThe men heat the stake in the fire and drive it into his eye. The giant screams. The other Cyclopes come running and shout through the rock: who is hurting you? Polyphemus answers: \"Nobody is killing me!\" So they go home.\n\nIn the morning, the blind giant opens the cave to let his sheep out, feeling each back as it passes. But the Greeks are clinging underneath the rams.\n\nSafe on his ship, Odysseus cannot resist. He shouts his real name across the water. Polyphemus prays to his father Poseidon for revenge.\n\nThat one moment of pride will cost Odysseus ten years.",
+    "le_savais_tu": "By the time Odysseus escapes, Polyphemus has eaten six of his men. The Cyclopes of the Odyssey are lawless shepherds, very different from Hesiod's Cyclopes, the three smiths who forged Zeus's thunderbolt. And there is a hidden pun in Greek: when the other Cyclopes answer \"if nobody is hurting you\", their word for nobody, me tis, sounds just like metis, \"cunning\".",
+    "personnages": [
+      "polyphemus",
+      "odysseus",
+      "poseidon"
+    ],
+    "lecon": "odyssey",
+    "source": "Homer, Odyssey 9",
+    "fiction": [
+      {
+        "work": "Hades II (2024)",
+        "type": "game",
+        "note": "Polyphemus is the boss of the city of Ephyra on the surface, a hungry cyclops guarding the port who calls in more enemies during the fight. The game keeps his size and appetite, but Melinoe, not Odysseus, is the one who fights him."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The Cyclops Saga retells the cave, the wine and the \"Nobody\" trick in songs, and ends on Odysseus shouting his real name, which turns Poseidon against him. The songs make the boasting moment the turning point of the whole story, which is faithful to Homer."
+      },
+      {
+        "work": "O Brother, Where Art Thou? (2000)",
+        "type": "film",
+        "note": "The Coen brothers move the Odyssey to 1930s Mississippi. Their cyclops is Big Dan Teague, a one-eyed Bible salesman who beats up the heroes, a playful nod to Polyphemus without any cave or sheep."
+      }
+    ]
+  },
+  {
+    "id": "sirens",
+    "titre": "Tied to the Mast",
+    "accroche": "Every sailor who heard their song died on their island. Odysseus wanted to hear it anyway.",
+    "temps": 2,
+    "texte": "Some dangers come with teeth. The **Sirens** come with a song.\n\n**Circe** has warned **Odysseus**. On the way home, he will pass the island of the Sirens. They sit in a green meadow by the sea and sing. Any sailor who hears them forgets his home, his wife, his children. He steers toward the voice and never leaves. Around the singers lie heaps of bones, with dried skin still clinging to them.\n\nCirce also gives him the solution. Two of them, in fact.\n\nThe first is for the crew: soften wax and press it into every man's ears. They will row past and hear nothing.\n\nThe second is for Odysseus himself, if he really wants to hear. And of course he does. He is the hero who always wants to know.\n\nAs the ship nears the island, the wind suddenly drops. The sea goes flat. The men lower the sail and take to the oars. Odysseus cuts a round of wax with his sword, kneads it in the sun, and seals his companions' ears one by one.\n\nThen they tie him to the mast, hand and foot. His order is clear: if I beg you to untie me, tie me tighter.\n\nThe song begins. And it is not what you might expect. The Sirens do not promise love. They promise knowledge. Come closer, they sing, and listen. We know everything the Greeks and Trojans suffered at Troy. We know everything that happens on the earth.\n\nFor a man like Odysseus, it is the perfect bait. He signals with his eyebrows, begging to be freed. Two of his men, Perimedes and Eurylochus, get up and tie the ropes even tighter.\n\nThe ship rows on. The voices fade behind them. Only then do the men take the wax from their ears and untie their captain.\n\nOdysseus has done what no one else ever did. He heard the Sirens' song and lived to tell it.",
+    "le_savais_tu": "Homer never describes what the Sirens look like. Greek artists later painted them as birds with women's heads; the fish-tailed mermaid Siren came much later still. And in the story of the Argonauts, the ship escapes them another way: Orpheus plays his lyre so loudly that he drowns out their song.",
+    "personnages": [
+      "odysseus",
+      "circe"
+    ],
+    "lecon": "odyssey",
+    "source": "Homer, Odyssey 12.37-54 and 12.153-200",
+    "fiction": [
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "In the Thunder Saga, Sirens hunt Odysseus's crew. (spoiler) In \"Suffering\", one of them takes on Penelope's voice to lure him in, and in \"Different Beast\" Odysseus turns on them without mercy. In Homer, the crew simply rows past with wax in their ears."
+      },
+      {
+        "work": "O Brother, Where Art Thou? (2000)",
+        "type": "film",
+        "note": "Three women washing clothes in a river sing to the escaped convicts, get them drunk, and one of the men seems to vanish. The Coen brothers keep the danger of a beautiful song, without the bones or the mast."
+      }
+    ]
+  },
+  {
+    "id": "circe",
+    "titre": "The Witch Who Made Pigs of Men",
+    "accroche": "Half the crew walked into her house. They came out on four legs, grunting.",
+    "temps": 2,
+    "texte": "The island of **Aeaea** looks peaceful. Smoke rises from the forest. Somewhere, a woman is singing.\n\n**Odysseus** has already lost most of his fleet, and he is careful now. He splits his remaining men into two groups. Lots are drawn. **Eurylochus** and twenty-two men go to explore.\n\nThey find a stone house in a clearing. Around it prowl wolves and mountain lions. But the beasts do not attack. They wag their tails like dogs and fawn on the men. These are people that the house's owner has drugged.\n\nThe owner is **Circe**, a goddess with braided hair, daughter of **Helios**, the Sun. She opens her doors and invites them in. Everyone enters except Eurylochus, who smells a trap and waits outside.\n\nCirce serves them a delicious drink of cheese, barley, honey and wine. She has mixed a drug into it. When they have drunk, she strikes them with her wand.\n\nBristles cover their bodies. They grunt. They are pigs now, though their minds stay human. She shuts them in a sty and throws them acorns.\n\nEurylochus runs back to the ship in tears. Odysseus grabs his sword and goes alone.\n\nOn the path, a young man stops him. It is **Hermes**, the messenger god. He gives Odysseus a plant with a black root and a milk-white flower. The gods call it **moly**. It will protect him from the drug.\n\nHermes also gives instructions. When Circe strikes you with her wand, draw your sword and rush at her as if to kill her. Then make her swear by the gods that she will not harm you.\n\nIt all happens exactly that way. Circe's magic fails. She falls to her knees and realizes who he is: the man Hermes had once told her would come.\n\nShe keeps her oath. The pigs become men again, younger and taller than before.\n\nThe crew stays a whole year on her island, feasting. Then Circe shows Odysseus the next road home. It goes through the land of the dead.",
+    "le_savais_tu": "Circe is the aunt of Medea, Jason's sorceress: Medea's father Aeetes is Circe's brother. In Hesiod's Theogony, Circe and Odysseus even have children together, and a later epic, the lost Telegony, told how one of these sons killed Odysseus by accident.",
+    "personnages": [
+      "circe",
+      "odysseus",
+      "hermes",
+      "helios"
+    ],
+    "lecon": "odyssey",
+    "source": "Homer, Odyssey 10.135-574",
+    "fiction": [
+      {
+        "work": "Hades II (2024)",
+        "type": "game",
+        "note": "Circe is a friendly witch Melinoe can meet on her island in the Rift of Thessaly, where she offers strange changes, including making Melinoe bigger or smaller. The game keeps her as a mistress of transformation, but turns her into an old acquaintance of Melinoe rather than a trap for sailors."
+      },
+      {
+        "work": "Circe (2018)",
+        "type": "book",
+        "note": "Madeline Miller lets Circe tell her own story, from her childhood in the house of Helios to her exile on Aeaea. (spoiler) The novel gives her a personal reason for turning sailors into pigs, which Homer never explains."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The Circe Saga follows Homer closely: Hermes gives Odysseus the moly, Circe's magic fails, and she ends up helping him. The songs give her a fiercer, more protective side, defending her island against intruders."
+      }
+    ]
+  },
+  {
+    "id": "argos-the-dog",
+    "titre": "The Dog Who Waited Twenty Years",
+    "accroche": "Nobody in Ithaca recognized the old beggar. Except one dying dog on a pile of dung.",
+    "temps": 2,
+    "texte": "After twenty years, **Odysseus** is home. But he cannot say so.\n\nHis palace on **Ithaca** is full of enemies: more than a hundred young nobles who want to marry his wife **Penelope**, eat his food and take his throne. If they learn he is back, they will kill him. So **Athena** has disguised him as an old, ragged beggar.\n\nHe walks up to his own house with Eumaeus, his loyal swineherd. Even Eumaeus does not know who he is.\n\nNear the gate lies a heap of dung, waiting to be spread on the fields. On it lies a dog.\n\nHis name is **Argos**. Long ago, before the war, Odysseus raised him himself. He never had much time to enjoy him: he left for Troy when Argos was still young. In those days the young men took him hunting for wild goats, deer and hares. Nothing in the forest could outrun him.\n\nNow Argos is old. Nobody cares for him. He lies neglected on the dung, crawling with ticks.\n\nAnd then the old dog lifts his head.\n\nHe knows that man. Twenty years have passed, the clothes are rags, the face is a stranger's. It does not matter. Argos recognizes his master.\n\nHe wags his tail. He drops his ears. But he is too weak to stand up and go to him.\n\nOdysseus sees it. He cannot go to the dog without giving himself away. So he turns his face and quietly wipes away a tear, hiding it from Eumaeus. He even asks, as if out of curiosity, whose dog this is. Eumaeus tells him: this was the dog of a man who died far away.\n\nOdysseus walks on into his palace.\n\nBehind him, Homer tells us, death takes Argos, \"now that he had seen Odysseus again, in the twentieth year\".\n\nOf all the beings on Ithaca, the first to recognize the king without being told was a dog.",
+    "le_savais_tu": "This short scene, barely forty lines in Book 17 of the Odyssey, is one of the most quoted passages in all of Homer. Before it, Odysseus has revealed himself only to his son Telemachus. After Argos, others recognize him one by one: his old nurse Eurycleia by a scar on his leg, then Penelope, and finally his father Laertes.",
+    "personnages": [
+      "odysseus",
+      "penelope",
+      "athena"
+    ],
+    "lecon": "odyssey",
+    "source": "Homer, Odyssey 17.290-327",
+    "fiction": []
+  },
+  {
+    "id": "sisyphus",
+    "titre": "The Stone That Always Rolls Back",
+    "accroche": "He was the cleverest king in Greece. Now he pushes a rock up a hill, forever, and never reaches the top.",
+    "temps": 2,
+    "texte": "Some punishments are loud: chains, eagles, fire. The worst one in the Greek underworld is quiet. It is a man and a rock.\n\nThe man is **Sisyphus**. In life, he was the king and founder of Ephyra, the city later called Corinth. He was famous for one thing above all: he was the craftiest of men. Nobody could outsmart him.\n\nCleverness can make you powerful. It can also make you careless about whose secrets you share.\n\nOne day, **Zeus** carries off a young woman named Aegina, the daughter of the river god **Asopus**. Asopus searches everywhere for his daughter. Sisyphus saw what happened, and he knows the culprit. So he tells Asopus everything.\n\nThe story goes that he asked for a price: a spring of fresh water for his city, high on the rock of Corinth. The river god paid. Sisyphus got his water.\n\nBut he had just betrayed the king of the gods. And Zeus does not forget.\n\nWhen Sisyphus dies and goes down to the kingdom of **Hades**, his punishment is waiting for him. Homer describes it through the eyes of **Odysseus**, who visits the land of the dead.\n\nOdysseus sees him straining with all his body. Hands and feet pushing, Sisyphus drives a huge stone up a steep hill. Sweat pours from his limbs. A cloud of dust rises from his head.\n\nHe gets close to the top. Every time. And every time, just before he can push it over, the weight turns it back. The stone, which Homer calls \"shameless\", thunders all the way down to the plain.\n\nAnd Sisyphus walks down after it, and starts again.\n\nNo final level. No last checkpoint. Only the same climb, forever. For a man who always found a way out, there is finally no way out at all.\n\nThe Greeks put him among the great sinners, deep in the underworld, next to Tantalus. Cleverness, in this story, is not enough to cheat the gods.",
+    "le_savais_tu": "Later writers added a famous escape. When Death (Thanatos) came to take him, Sisyphus chained him up, and nobody on earth could die until Ares freed him. Another story says Sisyphus told his wife not to give him a funeral, then begged Hades to let him go back up to punish her, and simply never returned, until he died of old age.",
+    "personnages": [
+      "sisyphus",
+      "zeus",
+      "hades",
+      "odysseus"
+    ],
+    "lecon": "hades-persephone",
+    "source": "Homer, Odyssey 11.593-600; Apollodorus, Library 1.9.3",
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "In Tartarus, Zagreus can meet a cheerful Sisyphus taking a break from his boulder, which he has nicknamed Bouldy, and who hands out small gifts. The game keeps the endless punishment but makes Sisyphus a kind, patient friend instead of a sly king."
+      },
+      {
+        "work": "The Myth of Sisyphus (1942)",
+        "type": "book",
+        "note": "Albert Camus's essay turns the endless stone into a picture of human life and its lack of meaning, and ends with a famous line: one must imagine Sisyphus happy. Camus reads the punishment as a philosophy, not as a story about a crime."
+      }
+    ]
+  },
+  {
+    "id": "tantalus",
+    "titre": "Forever Thirsty, Forever Hungry",
+    "accroche": "Water up to his chin, fruit over his head. He can never touch either. This is where the word tantalize comes from.",
+    "temps": 2,
+    "texte": "Imagine dying of thirst while standing in a lake.\n\nThat is the fate of **Tantalus**. He was a king in Asia Minor, rich and powerful, and a son of **Zeus**. He had something even rarer than wealth: the gods treated him as a friend. He was invited to their table on Olympus. He ate with them.\n\nNobody else had that honour. And Tantalus could not handle it.\n\nThe poet Pindar says it plainly: he could not digest his great happiness. At the gods' feast, he stole **nectar and ambrosia**, the food and drink that keep the gods immortal, and shared them with his friends on earth. Apollodorus adds another crime: he revealed the gods' secrets to mortals.\n\nA guest who steals from his hosts and gossips about them. In the Greek world, that was one of the worst betrayals possible.\n\nSo when Tantalus dies, his punishment is built to match his crime. He took the food of the gods. Now he will never eat again.\n\n**Odysseus** sees him in the underworld. Tantalus stands in a pool, the water reaching up to his chin. He is desperately thirsty. But every time the old man bends down to drink, the water drains away into the ground. Only black earth is left at his feet.\n\nAbove his head hang branches heavy with fruit: pears, pomegranates, shining apples, sweet figs, ripe olives. Every time he reaches out to grab one, a wind lifts the branches up into the clouds.\n\nClose enough to see. Close enough to smell. Never close enough to touch.\n\nPindar adds one more torment: a huge stone hanging over his head, always about to fall. So Tantalus cannot even rest in his hunger. He lives in fear as well.\n\nHis name never left us. When something is held just out of reach, English says it is **tantalizing**. Every time you use that word, you are standing in his pool.",
+    "le_savais_tu": "Pindar mentions a much darker story, only to reject it: that Tantalus served his own son Pelops to the gods as a meal, to test whether they would notice. Pindar refuses to believe gods could be cannibals. Later writers made this feast the most famous version of his crime.",
+    "personnages": [
+      "zeus",
+      "odysseus"
+    ],
+    "lecon": "hades-persephone",
+    "source": "Homer, Odyssey 11.582-592; Pindar, Olympian 1.36-64; Apollodorus, Epitome 2.1",
+    "fiction": [
+      {
+        "work": "Percy Jackson and the Olympians: The Sea of Monsters (2006)",
+        "type": "book",
+        "note": "Tantalus is let out of the underworld to run Camp Half-Blood for a while, and his food still flies away whenever he reaches for it. Rick Riordan keeps the eternal hunger as a running gag and turns the sinner into a nasty camp director."
+      }
+    ]
+  },
+  {
+    "id": "niobe",
+    "titre": "The Mother Who Boasted",
+    "accroche": "She had twelve children. The goddess had only two. Niobe said so out loud, and the two came with their bows.",
+    "temps": 2,
+    "texte": "The story of **Niobe** is told in a strange place: in the middle of the war, by a killer, to an old man in tears.\n\nIt is night in **Achilles**'s tent at Troy. King Priam has come alone to beg for the body of his son Hector. Achilles agrees. Then he tells Priam to eat, and to make his point, he tells him a story.\n\nNiobe was a proud mother. She had twelve children, six daughters and six sons, all in the bloom of youth.\n\nOne day she compared herself to **Leto**, the mother of **Apollo** and **Artemis**. Leto had borne only two children, Niobe said. She herself had borne many.\n\nIt was a boast. A comparison. Nothing more.\n\nBut Leto's two children are gods, and they are archers.\n\nApollo takes his silver bow and kills her six sons. Artemis, the huntress, kills her six daughters. Niobe had compared herself to a goddess, and the goddess's only two children wiped out all twelve of hers.\n\nThe horror does not stop there. For nine days, the bodies lie in their blood. Nobody buries them, because **Zeus** has turned all the people around into stone. On the tenth day, the gods themselves bury the children.\n\nAnd then, Achilles says, Niobe remembered to eat, worn out with weeping.\n\nThat is why he tells the story. Even she ate, after losing twelve children. So Priam, who has lost his son, can eat too.\n\nBut Niobe's story has one more ending. Today, Achilles says, she is a stone herself, somewhere in the lonely mountains of Sipylus. Turned to rock, she still broods over the sorrows the gods sent her.\n\nPeople in Asia Minor later pointed to a rock face on Mount Sipylus that seemed to weep when water ran down it. That, they said, was Niobe, still crying.\n\nNever compare yourself to the gods. Especially not to a mother with archers for children.",
+    "le_savais_tu": "Ovid, in the Metamorphoses, makes Niobe a queen of Thebes with fourteen children, seven sons and seven daughters, and has her beg in vain for her youngest daughter to be spared. Apollodorus adds that Niobe was the daughter of Tantalus, the sinner who could never eat or drink. Pride ran in the family.",
+    "personnages": [
+      "leto",
+      "apollo",
+      "artemis",
+      "achilles",
+      "zeus"
+    ],
+    "lecon": "apollo-artemis",
+    "source": "Homer, Iliad 24.599-620; Ovid, Metamorphoses 6.146-312",
+    "fiction": []
+  },
+  {
+    "id": "atlas-apples",
+    "titre": "Hold This for a Moment",
+    "accroche": "The eleventh labour sent Heracles to the end of the world, where a Titan offered to help. Too kindly.",
+    "temps": 2,
+    "texte": "The eleventh labour has a problem: nobody knows where the target is.\n\n**Eurystheus** wants the golden apples of the **Hesperides**. **Gaia** gave them to **Zeus** as a wedding gift when he married **Hera**. They grow in a garden at the edge of the world, guarded by the nymphs called the Hesperides and by an immortal serpent with a hundred heads.\n\n**Heracles** first has to find the way. He catches the old sea god Nereus, who changes into water, fire and wild beasts to escape. Heracles holds on until Nereus gives up and tells him the road.\n\nThe journey is a whole campaign of side quests. In Libya, Heracles wrestles the giant Antaeus. In Egypt, he escapes being sacrificed by King Busiris.\n\nAnd in the Caucasus mountains, he finds **Prometheus**, chained to a rock, an eagle eating his liver. Heracles shoots the eagle and sets the Titan free.\n\nPrometheus thanks him with advice. Do not go into the garden yourself, he says. Send **Atlas**.\n\nAtlas is the Titan who holds up the sky as his punishment for the war against Zeus. His post is right near the garden. So Heracles makes him an offer: I will hold the sky, you go and get the apples.\n\nAtlas agrees. Heracles takes the sky on his shoulders. Atlas comes back with three golden apples.\n\nThen he says something unexpected. He will take the apples to Eurystheus himself. Heracles can stay here and keep holding the sky. Forever.\n\nHeracles does not argue. He simply asks for one small favour: could Atlas take the sky back for just a moment, while he puts a pad on his head to make it more comfortable?\n\nAtlas puts down the apples and takes the sky.\n\nHeracles picks up the apples and walks away.\n\nThe strongest hero in Greece won this round with a trick. As for the apples, Eurystheus gave them back, Heracles offered them to **Athena**, and she returned them to the garden, where they belonged.",
+    "le_savais_tu": "Apollodorus himself notes a variant: some said Heracles did not use Atlas at all, but killed the guardian serpent and picked the apples himself. Later writers named that serpent Ladon. Apollodorus also places the garden not in Libya, as many thought, but at Atlas among the Hyperboreans, the people of the far north.",
+    "personnages": [
+      "heracles",
+      "atlas",
+      "prometheus",
+      "gaia",
+      "zeus",
+      "hera",
+      "athena"
+    ],
+    "lecon": "heracles",
+    "source": "Apollodorus, Library 2.5.11",
+    "fiction": [
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Kratos finds Atlas deep underground, bearing the weight of the world on his back, and the bitter Titan helps him on his quest against Zeus. In the myth Atlas holds up the sky, not the earth, and the game never brings in the golden apples."
+      },
+      {
+        "work": "Percy Jackson and the Olympians: The Titan's Curse (2007)",
+        "type": "book",
+        "note": "(spoiler) Atlas tricks others into holding the sky, Percy takes the weight for a while, and the Hesperides' garden appears with Zoe Nightshade, one of the Hesperides. Rick Riordan plays with the same sky-swapping trick that Heracles used on Atlas."
+      }
+    ]
+  }
+]

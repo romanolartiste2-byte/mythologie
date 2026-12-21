@@ -1,0 +1,304 @@
+[
+  {
+    "id": "olympus",
+    "nom": "Olympus",
+    "nom_norrois": "Ὄλυμπος",
+    "niveau": "haut",
+    "habitants": "The Olympian gods, the Muses, the Seasons",
+    "description": "**Mount Olympus** is the highest mountain in Greece, and its summit, lost in the clouds, is the home of the gods. **Hephaestus** built each god a bronze palace there, and **Zeus** holds court in the greatest hall.\n\nHomer says no wind shakes it, no rain soaks it and no snow falls on it: only clear, shining light. The gods feast on **nectar** and **ambrosia** while the **Muses** sing. When the brothers divided the world, Olympus stayed shared by all three, the meeting point of heaven, sea and underworld.",
+    "personnages": [
+      "zeus",
+      "hera",
+      "poseidon",
+      "demeter",
+      "athena",
+      "apollo",
+      "artemis",
+      "ares",
+      "aphrodite",
+      "hephaestus",
+      "hermes",
+      "dionysus",
+      "hestia",
+      "muses",
+      "themis",
+      "heracles",
+      "pegasus"
+    ],
+    "lieux": [
+      "The hall of Zeus",
+      "The forge of Hephaestus",
+      "The gates of cloud guarded by the Seasons"
+    ],
+    "fiction": [
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Kratos climbs Olympus with the Titans and tears it apart god by god. A spectacular invention: in the myths, no one ever storms Olympus after the Giants and Typhon."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "The second route of the game climbs to Olympus under siege by Chronos's army, with Typhon at the summit. The gods' home becomes a battlefield."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney's Olympus is a golden city on clouds, where baby Hercules is born. In the myths he is born a mortal in Thebes, far from Olympus."
+      }
+    ]
+  },
+  {
+    "id": "delphi",
+    "nom": "Delphi",
+    "nom_norrois": "Δελφοί",
+    "niveau": "milieu",
+    "habitants": "Apollo's priestess the Pythia, priests and pilgrims",
+    "description": "**Delphi** sits on the slopes of Mount Parnassus, in a wild landscape of cliffs. The Greeks called it the navel of the world: Zeus released two eagles from the ends of the earth, and they met here.\n\nThe young **Apollo** killed the serpent **Python** on this spot and founded his oracle. His priestess, the **Pythia**, gives his answers to kings and cities, often in riddles. Every great myth seems to pass through Delphi: Oedipus's fate, Heracles' labours and countless wars are decided here.",
+    "personnages": [
+      "apollo",
+      "python",
+      "oedipus"
+    ],
+    "lieux": [
+      "The temple of Apollo",
+      "The Castalian spring",
+      "The omphalos, navel of the world"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "You climb to Delphi early in the game and consult the Pythia in her temple. The oracle is shown as a political tool, open to bribes."
+      },
+      {
+        "work": "The Trials of Apollo (2016-2020)",
+        "type": "book",
+        "note": "(spoiler) Python has taken over the Oracle of Delphi, and Apollo must win it back. Riordan's Delphi is a cave full of monster fumes."
+      }
+    ]
+  },
+  {
+    "id": "athens",
+    "nom": "Athens",
+    "nom_norrois": "Ἀθῆναι",
+    "niveau": "milieu",
+    "habitants": "The Athenians, their kings, Athena's people",
+    "description": "**Athens** belongs to **Athena**. **Poseidon** and Athena once competed for it: he struck the rock of the Acropolis and made a salt spring gush out, she planted the first **olive tree**. The city chose the olive, and the goddess.\n\nIt is the city of **Theseus**, who sails from here to fight the **Minotaur**, and of his father Aegeus, who throws himself into the sea named after him. Athens was also the city where tragedy was born, at the festivals of **Dionysus**.",
+    "personnages": [
+      "athena",
+      "poseidon",
+      "theseus"
+    ],
+    "lieux": [
+      "The Acropolis",
+      "The sacred olive tree",
+      "The theatre of Dionysus"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "Athens is one of the game's great cities, in the time of Perikles, with the Acropolis to climb. The myths appear only in statues and stories."
+      },
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "Ares lays siege to Athens, and Kratos fights through the burning city to stop him. The siege is the game's invention."
+      }
+    ]
+  },
+  {
+    "id": "crete",
+    "nom": "Crete",
+    "nom_norrois": "Κρήτη",
+    "niveau": "milieu",
+    "habitants": "King Minos, Daedalus, the Minotaur",
+    "description": "**Crete** is the great island in the south of the Aegean, and it holds two big secrets. On it, **Rhea** hid the baby **Zeus** in a cave so that Kronos would not swallow him.\n\nLater, it is the kingdom of **Minos**. Under his palace, the inventor **Daedalus** builds the **Labyrinth**, where the **Minotaur** waits for its victims from Athens. **Ariadne** gives **Theseus** the thread that leads him out, and **Icarus** takes off from here on his wings of wax.",
+    "personnages": [
+      "minotaur",
+      "ariadne",
+      "daedalus",
+      "icarus",
+      "theseus",
+      "zeus",
+      "rhea"
+    ],
+    "lieux": [
+      "The Labyrinth",
+      "The palace of Minos",
+      "The cave where Zeus was hidden"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "You can hunt the Minotaur in a labyrinth on Crete as one of the legendary creature fights."
+      },
+      {
+        "work": "Circe (2018)",
+        "type": "book",
+        "note": "Madeline Miller takes Circe to Crete to help with the Minotaur's birth, where she meets Daedalus."
+      }
+    ]
+  },
+  {
+    "id": "troy",
+    "nom": "Troy",
+    "nom_norrois": "Τροία",
+    "niveau": "milieu",
+    "habitants": "King Priam, Hector, Paris, the Trojans",
+    "description": "**Troy**, also called Ilion, is a rich city near the Hellespont, in Asia Minor. Its walls were built by **Poseidon** and **Apollo**, and no army could break them.\n\nFor ten years the Greeks camp on the beach to get **Helen** back. **Achilles** kills **Hector** under its walls; then the Greeks pretend to leave and leave behind a **wooden horse**. The Trojans drag it into the city. That night the city burns.",
+    "personnages": [
+      "hector",
+      "paris",
+      "helen",
+      "achilles",
+      "agamemnon",
+      "odysseus"
+    ],
+    "lieux": [
+      "The Scaean Gate",
+      "Priam's palace",
+      "The Greek camp on the beach"
+    ],
+    "fiction": [
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "Wolfgang Petersen's Troy is a huge walled city, besieged in what feels like weeks, not ten years. The gods are gone."
+      },
+      {
+        "work": "Total War Saga: Troy (2020)",
+        "type": "game",
+        "note": "You can lead Troy or its enemies in a strategy campaign, with realistic takes on the legends."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "The campaign opens with the siege of Troy and ends it with a wooden horse, before moving on to its own story."
+      }
+    ]
+  },
+  {
+    "id": "ithaca",
+    "nom": "Ithaca",
+    "nom_norrois": "Ἰθάκη",
+    "niveau": "milieu",
+    "habitants": "Penelope, Telemachus, the suitors, the faithful dog Argos",
+    "description": "**Ithaca** is a small, rocky island off western Greece, good for goats rather than horses. It is the kingdom of **Odysseus**, and all he wants, for ten years, is to see the smoke of its chimneys again.\n\nWhile he is away, **Penelope** holds off over a hundred suitors in the palace. When the Phaeacians finally drop Odysseus on its shore asleep, he does not recognize his own island, until **Athena** lifts the mist.",
+    "personnages": [
+      "odysseus",
+      "penelope"
+    ],
+    "lieux": [
+      "The palace of Odysseus",
+      "The swineherd Eumaeus's hut",
+      "The olive-tree bed"
+    ],
+    "fiction": [
+      {
+        "work": "The Odyssey (2026)",
+        "type": "film",
+        "note": "Christopher Nolan's film ends with the return to Ithaca, where Anne Hathaway's Penelope waits."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The Ithaca Saga brings Odysseus home to face the suitors and Penelope's test."
+      }
+    ]
+  },
+  {
+    "id": "underworld",
+    "nom": "Underworld",
+    "nom_norrois": "Ἅιδης",
+    "niveau": "bas",
+    "habitants": "The dead, Hades and Persephone, Cerberus, Charon",
+    "description": "The **underworld** is the misty kingdom of the dead, ruled by **Hades** and **Persephone**. The god gave his name to the place: Greeks went 'to the house of Hades'. Its rivers include the **Styx**, the river of oaths.\n\nMost of the dead drift there as pale shades in the Fields of Asphodel. Later traditions add **Charon**, the ferryman who wants a coin, and the hound **Cerberus** keeps anyone from leaving. Only a few living heroes come down and go back up: **Odysseus**, **Heracles**, **Orpheus**.",
+    "personnages": [
+      "hades",
+      "persephone",
+      "cerberus",
+      "eurydice",
+      "hecate"
+    ],
+    "lieux": [
+      "The Styx",
+      "The Fields of Asphodel",
+      "The gates guarded by Cerberus"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "The whole game is an escape from the underworld, region by region: Tartarus, Asphodel, Elysium, then the Temple of Styx. It follows Greek geography lovingly."
+      },
+      {
+        "work": "Hadestown (2019)",
+        "type": "music",
+        "note": "The underworld becomes Hadestown, a walled industrial town where workers forget themselves."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney's underworld is a green-lit cavern with a river of souls, run by a scheming Hades."
+      }
+    ]
+  },
+  {
+    "id": "elysium",
+    "nom": "Elysium",
+    "nom_norrois": "Ἠλύσιον πεδίον",
+    "niveau": "bas",
+    "habitants": "Favoured heroes and the righteous dead",
+    "description": "The **Elysian Fields** are where the lucky few go. In the Odyssey, they lie at the ends of the earth, where there is no snow or storm, only a gentle breeze from the ocean. **Menelaus**, as Helen's husband and Zeus's son-in-law, is promised a place there.\n\nLater Greeks place Elysium inside the underworld, a sunlit meadow for heroes and the just, the opposite of **Tartarus**. Hesiod speaks of a similar place, the Isles of the Blessed.",
+    "personnages": [],
+    "lieux": [
+      "The Isles of the Blessed",
+      "Fields of everlasting spring"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Elysium is the third region, a green paradise of the heroic dead where Theseus and the Minotaur fight as champions."
+      },
+      {
+        "work": "Assassin's Creed Odyssey: The Fate of Atlantis (2019)",
+        "type": "game",
+        "note": "The first episode takes place in Elysium, where Persephone rules as a queen. A strong image, though the myths give her no such realm."
+      }
+    ]
+  },
+  {
+    "id": "tartarus",
+    "nom": "Tartarus",
+    "nom_norrois": "Τάρταρος",
+    "niveau": "bas",
+    "habitants": "The defeated Titans, Typhon, the great sinners",
+    "description": "**Tartarus** is the deepest pit of the universe. Hesiod says a bronze anvil dropped from the sky would fall for nine days to reach the earth, and nine more to reach Tartarus. It is ringed with a bronze wall and endless night.\n\nAfter their defeat, the **Titans** are locked in here, guarded by the Hundred-Handers. **Typhon** joins them. Later stories also put the great sinners here: **Sisyphus** with his boulder and **Tantalus**, forever hungry.",
+    "personnages": [
+      "kronos",
+      "typhon",
+      "sisyphus",
+      "erinyes"
+    ],
+    "lieux": [
+      "The bronze gates",
+      "The prison of the Titans"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Tartarus is the first region Zagreus fights through, where the Furies guard the way out."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon escapes from Tartaros at the start of the game, which sets the whole story in motion."
+      }
+    ]
+  }
+]

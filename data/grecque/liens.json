@@ -1,0 +1,2035 @@
+{
+  "lecon:from-chaos": [
+    {
+      "titre": "Wikipedia: Theogony",
+      "url": "https://en.wikipedia.org/wiki/Theogony",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Chaos",
+      "url": "https://en.wikipedia.org/wiki/Chaos_(cosmogony)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Gaia",
+      "url": "https://en.wikipedia.org/wiki/Gaia",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Uranus",
+      "url": "https://en.wikipedia.org/wiki/Uranus_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:kronos": [
+    {
+      "titre": "Wikipedia: Cronus",
+      "url": "https://en.wikipedia.org/wiki/Cronus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Rhea",
+      "url": "https://en.wikipedia.org/wiki/Rhea_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Zeus",
+      "url": "https://en.wikipedia.org/wiki/Zeus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 1 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus1.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:titanomachy": [
+    {
+      "titre": "Wikipedia: Titanomachy",
+      "url": "https://en.wikipedia.org/wiki/Titanomachy",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Titans",
+      "url": "https://en.wikipedia.org/wiki/Titans",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 1 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus1.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:prometheus-pandora": [
+    {
+      "titre": "Wikipedia: Prometheus",
+      "url": "https://en.wikipedia.org/wiki/Prometheus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Pandora",
+      "url": "https://en.wikipedia.org/wiki/Pandora",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Pandora's box",
+      "url": "https://en.wikipedia.org/wiki/Pandora's_box",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Hesiod, Works and Days (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodWorksDays.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:zeus-hera": [
+    {
+      "titre": "Wikipedia: Zeus",
+      "url": "https://en.wikipedia.org/wiki/Zeus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hera",
+      "url": "https://en.wikipedia.org/wiki/Hera",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Twelve Olympians",
+      "url": "https://en.wikipedia.org/wiki/Twelve_Olympians",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:poseidon": [
+    {
+      "titre": "Wikipedia: Poseidon",
+      "url": "https://en.wikipedia.org/wiki/Poseidon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 5 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=5",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:hades-persephone": [
+    {
+      "titre": "Wikipedia: Hades",
+      "url": "https://en.wikipedia.org/wiki/Hades",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Persephone",
+      "url": "https://en.wikipedia.org/wiki/Persephone",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Greek underworld",
+      "url": "https://en.wikipedia.org/wiki/Greek_underworld",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Demeter (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:athena": [
+    {
+      "titre": "Wikipedia: Athena",
+      "url": "https://en.wikipedia.org/wiki/Athena",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Parthenon",
+      "url": "https://en.wikipedia.org/wiki/Parthenon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:apollo-artemis": [
+    {
+      "titre": "Wikipedia: Apollo",
+      "url": "https://en.wikipedia.org/wiki/Apollo",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Artemis",
+      "url": "https://en.wikipedia.org/wiki/Artemis",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Leto",
+      "url": "https://en.wikipedia.org/wiki/Leto",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Apollo (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 6 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:aphrodite-ares-hephaestus": [
+    {
+      "titre": "Wikipedia: Aphrodite",
+      "url": "https://en.wikipedia.org/wiki/Aphrodite",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Ares",
+      "url": "https://en.wikipedia.org/wiki/Ares",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hephaestus",
+      "url": "https://en.wikipedia.org/wiki/Hephaestus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 8 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Aphrodite (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns3.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:hermes-dionysus": [
+    {
+      "titre": "Wikipedia: Hermes",
+      "url": "https://en.wikipedia.org/wiki/Hermes",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Dionysus",
+      "url": "https://en.wikipedia.org/wiki/Dionysus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Hermes (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns2.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Dionysus (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:perseus": [
+    {
+      "titre": "Wikipedia: Perseus",
+      "url": "https://en.wikipedia.org/wiki/Perseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Medusa",
+      "url": "https://en.wikipedia.org/wiki/Medusa",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Andromeda",
+      "url": "https://en.wikipedia.org/wiki/Andromeda_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 4 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses4.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:heracles": [
+    {
+      "titre": "Wikipedia: Heracles",
+      "url": "https://en.wikipedia.org/wiki/Heracles",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Labours of Hercules",
+      "url": "https://en.wikipedia.org/wiki/Labours_of_Hercules",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:theseus": [
+    {
+      "titre": "Wikipedia: Theseus",
+      "url": "https://en.wikipedia.org/wiki/Theseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Minotaur",
+      "url": "https://en.wikipedia.org/wiki/Minotaur",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Labyrinth",
+      "url": "https://en.wikipedia.org/wiki/Labyrinth",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 8 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses8.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:jason-argonauts": [
+    {
+      "titre": "Wikipedia: Argonauts",
+      "url": "https://en.wikipedia.org/wiki/Argonauts",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Jason",
+      "url": "https://en.wikipedia.org/wiki/Jason",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Golden Fleece",
+      "url": "https://en.wikipedia.org/wiki/Golden_Fleece",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Medea",
+      "url": "https://en.wikipedia.org/wiki/Medea",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollonius of Rhodes, Argonautica 1 (Seaton translation)",
+      "url": "https://www.theoi.com/Text/ApolloniusRhodius1.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:trojan-war": [
+    {
+      "titre": "Wikipedia: Trojan War",
+      "url": "https://en.wikipedia.org/wiki/Trojan_War",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Judgement of Paris",
+      "url": "https://en.wikipedia.org/wiki/Judgement_of_Paris",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Helen of Troy",
+      "url": "https://en.wikipedia.org/wiki/Helen_of_Troy",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:iliad": [
+    {
+      "titre": "Wikipedia: Iliad",
+      "url": "https://en.wikipedia.org/wiki/Iliad",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Achilles",
+      "url": "https://en.wikipedia.org/wiki/Achilles",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hector",
+      "url": "https://en.wikipedia.org/wiki/Hector",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 1 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homer, Iliad 22 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=22",
+      "type": "texte"
+    }
+  ],
+  "lecon:fall-of-troy": [
+    {
+      "titre": "Wikipedia: Trojan Horse",
+      "url": "https://en.wikipedia.org/wiki/Trojan_Horse",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Laocoön",
+      "url": "https://en.wikipedia.org/wiki/Laoco%C3%B6n",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 8 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:odyssey": [
+    {
+      "titre": "Wikipedia: Odyssey",
+      "url": "https://en.wikipedia.org/wiki/Odyssey",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Odysseus",
+      "url": "https://en.wikipedia.org/wiki/Odysseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Penelope",
+      "url": "https://en.wikipedia.org/wiki/Penelope",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 1 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=1",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 9 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9",
+      "type": "texte"
+    }
+  ],
+  "histoire:birth-of-athena": [
+    {
+      "titre": "Wikipedia: Athena",
+      "url": "https://en.wikipedia.org/wiki/Athena",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Metis",
+      "url": "https://en.wikipedia.org/wiki/Metis_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 1 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus1.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:hephaestus-net": [
+    {
+      "titre": "Wikipedia: Hephaestus",
+      "url": "https://en.wikipedia.org/wiki/Hephaestus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Aphrodite",
+      "url": "https://en.wikipedia.org/wiki/Aphrodite",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 8 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8",
+      "type": "texte"
+    }
+  ],
+  "histoire:baby-hermes": [
+    {
+      "titre": "Wikipedia: Hermes",
+      "url": "https://en.wikipedia.org/wiki/Hermes",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Hermes (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns2.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:apollo-python": [
+    {
+      "titre": "Wikipedia: Python",
+      "url": "https://en.wikipedia.org/wiki/Python_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Delphi",
+      "url": "https://en.wikipedia.org/wiki/Delphi",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Apollo (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 1 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses1.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:typhon": [
+    {
+      "titre": "Wikipedia: Typhon",
+      "url": "https://en.wikipedia.org/wiki/Typhon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 1 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus1.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:arachne": [
+    {
+      "titre": "Wikipedia: Arachne",
+      "url": "https://en.wikipedia.org/wiki/Arachne",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 6 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:narcissus-echo": [
+    {
+      "titre": "Wikipedia: Narcissus",
+      "url": "https://en.wikipedia.org/wiki/Narcissus_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Echo",
+      "url": "https://en.wikipedia.org/wiki/Echo_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 3 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses3.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:phaethon": [
+    {
+      "titre": "Wikipedia: Phaethon",
+      "url": "https://en.wikipedia.org/wiki/Phaethon",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Helios",
+      "url": "https://en.wikipedia.org/wiki/Helios",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 2 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses2.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:midas": [
+    {
+      "titre": "Wikipedia: Midas",
+      "url": "https://en.wikipedia.org/wiki/Midas",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 11 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses11.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:icarus": [
+    {
+      "titre": "Wikipedia: Icarus",
+      "url": "https://en.wikipedia.org/wiki/Icarus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Daedalus",
+      "url": "https://en.wikipedia.org/wiki/Daedalus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 8 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses8.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:orpheus-eurydice": [
+    {
+      "titre": "Wikipedia: Orpheus",
+      "url": "https://en.wikipedia.org/wiki/Orpheus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Eurydice",
+      "url": "https://en.wikipedia.org/wiki/Eurydice",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 10 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:oedipus-sphinx": [
+    {
+      "titre": "Wikipedia: Oedipus",
+      "url": "https://en.wikipedia.org/wiki/Oedipus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sphinx",
+      "url": "https://en.wikipedia.org/wiki/Sphinx",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:bellerophon": [
+    {
+      "titre": "Wikipedia: Bellerophon",
+      "url": "https://en.wikipedia.org/wiki/Bellerophon",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Chimera",
+      "url": "https://en.wikipedia.org/wiki/Chimera_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Pegasus",
+      "url": "https://en.wikipedia.org/wiki/Pegasus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 6 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=6",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:graeae-eye": [
+    {
+      "titre": "Wikipedia: Graeae",
+      "url": "https://en.wikipedia.org/wiki/Graeae",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Perseus",
+      "url": "https://en.wikipedia.org/wiki/Perseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:hydra": [
+    {
+      "titre": "Wikipedia: Lernaean Hydra",
+      "url": "https://en.wikipedia.org/wiki/Lernaean_Hydra",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Labours of Hercules",
+      "url": "https://en.wikipedia.org/wiki/Labours_of_Hercules",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:cerberus": [
+    {
+      "titre": "Wikipedia: Cerberus",
+      "url": "https://en.wikipedia.org/wiki/Cerberus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Labours of Hercules",
+      "url": "https://en.wikipedia.org/wiki/Labours_of_Hercules",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:ariadne-naxos": [
+    {
+      "titre": "Wikipedia: Ariadne",
+      "url": "https://en.wikipedia.org/wiki/Ariadne",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Naxos",
+      "url": "https://en.wikipedia.org/wiki/Naxos",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 8 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses8.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:apple-of-discord": [
+    {
+      "titre": "Wikipedia: Judgement of Paris",
+      "url": "https://en.wikipedia.org/wiki/Judgement_of_Paris",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Eris",
+      "url": "https://en.wikipedia.org/wiki/Eris_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:iphigenia": [
+    {
+      "titre": "Wikipedia: Iphigenia",
+      "url": "https://en.wikipedia.org/wiki/Iphigenia",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Iphigenia in Aulis",
+      "url": "https://en.wikipedia.org/wiki/Iphigenia_in_Aulis",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:wooden-horse": [
+    {
+      "titre": "Wikipedia: Trojan Horse",
+      "url": "https://en.wikipedia.org/wiki/Trojan_Horse",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Laocoön",
+      "url": "https://en.wikipedia.org/wiki/Laoco%C3%B6n",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 8 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:polyphemus": [
+    {
+      "titre": "Wikipedia: Polyphemus",
+      "url": "https://en.wikipedia.org/wiki/Polyphemus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Cyclopes",
+      "url": "https://en.wikipedia.org/wiki/Cyclopes",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 9 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9",
+      "type": "texte"
+    }
+  ],
+  "histoire:sirens": [
+    {
+      "titre": "Wikipedia: Siren",
+      "url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 12 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12",
+      "type": "texte"
+    }
+  ],
+  "histoire:circe": [
+    {
+      "titre": "Wikipedia: Circe",
+      "url": "https://en.wikipedia.org/wiki/Circe",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Aeaea",
+      "url": "https://en.wikipedia.org/wiki/Aeaea",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 10 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=10",
+      "type": "texte"
+    }
+  ],
+  "histoire:argos-the-dog": [
+    {
+      "titre": "Wikipedia: Argos",
+      "url": "https://en.wikipedia.org/wiki/Argos_(dog)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Odysseus",
+      "url": "https://en.wikipedia.org/wiki/Odysseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 17 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=17",
+      "type": "texte"
+    }
+  ],
+  "histoire:sisyphus": [
+    {
+      "titre": "Wikipedia: Sisyphus",
+      "url": "https://en.wikipedia.org/wiki/Sisyphus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 11 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 1 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus1.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:tantalus": [
+    {
+      "titre": "Wikipedia: Tantalus",
+      "url": "https://en.wikipedia.org/wiki/Tantalus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 11 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:niobe": [
+    {
+      "titre": "Wikipedia: Niobe",
+      "url": "https://en.wikipedia.org/wiki/Niobe",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 6 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homer, Iliad 24 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=24",
+      "type": "texte"
+    }
+  ],
+  "histoire:atlas-apples": [
+    {
+      "titre": "Wikipedia: Hesperides",
+      "url": "https://en.wikipedia.org/wiki/Hesperides",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Atlas",
+      "url": "https://en.wikipedia.org/wiki/Atlas_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:chaos": [
+    {
+      "titre": "Wikipedia: Chaos",
+      "url": "https://en.wikipedia.org/wiki/Chaos_(cosmogony)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:gaia": [
+    {
+      "titre": "Wikipedia: Gaia",
+      "url": "https://en.wikipedia.org/wiki/Gaia",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:uranus": [
+    {
+      "titre": "Wikipedia: Uranus",
+      "url": "https://en.wikipedia.org/wiki/Uranus_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:kronos": [
+    {
+      "titre": "Wikipedia: Cronus",
+      "url": "https://en.wikipedia.org/wiki/Cronus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:rhea": [
+    {
+      "titre": "Wikipedia: Rhea",
+      "url": "https://en.wikipedia.org/wiki/Rhea_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:oceanus": [
+    {
+      "titre": "Wikipedia: Oceanus",
+      "url": "https://en.wikipedia.org/wiki/Oceanus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:themis": [
+    {
+      "titre": "Wikipedia: Themis",
+      "url": "https://en.wikipedia.org/wiki/Themis",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:mnemosyne": [
+    {
+      "titre": "Wikipedia: Mnemosyne",
+      "url": "https://en.wikipedia.org/wiki/Mnemosyne",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:atlas": [
+    {
+      "titre": "Wikipedia: Atlas",
+      "url": "https://en.wikipedia.org/wiki/Atlas_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:prometheus": [
+    {
+      "titre": "Wikipedia: Prometheus",
+      "url": "https://en.wikipedia.org/wiki/Prometheus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:epimetheus": [
+    {
+      "titre": "Wikipedia: Epimetheus",
+      "url": "https://en.wikipedia.org/wiki/Epimetheus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:metis": [
+    {
+      "titre": "Wikipedia: Metis",
+      "url": "https://en.wikipedia.org/wiki/Metis_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:leto": [
+    {
+      "titre": "Wikipedia: Leto",
+      "url": "https://en.wikipedia.org/wiki/Leto",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Apollo (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "perso:helios": [
+    {
+      "titre": "Wikipedia: Helios",
+      "url": "https://en.wikipedia.org/wiki/Helios",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 2 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses2.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 12 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12",
+      "type": "texte"
+    }
+  ],
+  "perso:zeus": [
+    {
+      "titre": "Wikipedia: Zeus",
+      "url": "https://en.wikipedia.org/wiki/Zeus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Zeus",
+      "url": "https://www.theoi.com/Olympios/Zeus.html",
+      "type": "article"
+    }
+  ],
+  "perso:hera": [
+    {
+      "titre": "Wikipedia: Hera",
+      "url": "https://en.wikipedia.org/wiki/Hera",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Hera",
+      "url": "https://www.theoi.com/Olympios/Hera.html",
+      "type": "article"
+    }
+  ],
+  "perso:poseidon": [
+    {
+      "titre": "Wikipedia: Poseidon",
+      "url": "https://en.wikipedia.org/wiki/Poseidon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 5 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=5",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Poseidon",
+      "url": "https://www.theoi.com/Olympios/Poseidon.html",
+      "type": "article"
+    }
+  ],
+  "perso:demeter": [
+    {
+      "titre": "Wikipedia: Demeter",
+      "url": "https://en.wikipedia.org/wiki/Demeter",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Demeter (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Demeter",
+      "url": "https://www.theoi.com/Olympios/Demeter.html",
+      "type": "article"
+    }
+  ],
+  "perso:athena": [
+    {
+      "titre": "Wikipedia: Athena",
+      "url": "https://en.wikipedia.org/wiki/Athena",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Athena",
+      "url": "https://www.theoi.com/Olympios/Athena.html",
+      "type": "article"
+    }
+  ],
+  "perso:apollo": [
+    {
+      "titre": "Wikipedia: Apollo",
+      "url": "https://en.wikipedia.org/wiki/Apollo",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Apollo (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Apollo",
+      "url": "https://www.theoi.com/Olympios/Apollon.html",
+      "type": "article"
+    }
+  ],
+  "perso:artemis": [
+    {
+      "titre": "Wikipedia: Artemis",
+      "url": "https://en.wikipedia.org/wiki/Artemis",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 6 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Artemis",
+      "url": "https://www.theoi.com/Olympios/Artemis.html",
+      "type": "article"
+    }
+  ],
+  "perso:ares": [
+    {
+      "titre": "Wikipedia: Ares",
+      "url": "https://en.wikipedia.org/wiki/Ares",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 8 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Ares",
+      "url": "https://www.theoi.com/Olympios/Ares.html",
+      "type": "article"
+    }
+  ],
+  "perso:aphrodite": [
+    {
+      "titre": "Wikipedia: Aphrodite",
+      "url": "https://en.wikipedia.org/wiki/Aphrodite",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Aphrodite (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns3.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Aphrodite",
+      "url": "https://www.theoi.com/Olympios/Aphrodite.html",
+      "type": "article"
+    }
+  ],
+  "perso:hephaestus": [
+    {
+      "titre": "Wikipedia: Hephaestus",
+      "url": "https://en.wikipedia.org/wiki/Hephaestus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 18 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=18",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Hephaestus",
+      "url": "https://www.theoi.com/Olympios/Hephaistos.html",
+      "type": "article"
+    }
+  ],
+  "perso:hermes": [
+    {
+      "titre": "Wikipedia: Hermes",
+      "url": "https://en.wikipedia.org/wiki/Hermes",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Hermes (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns2.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Hermes",
+      "url": "https://www.theoi.com/Olympios/Hermes.html",
+      "type": "article"
+    }
+  ],
+  "perso:dionysus": [
+    {
+      "titre": "Wikipedia: Dionysus",
+      "url": "https://en.wikipedia.org/wiki/Dionysus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Dionysus (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Dionysus",
+      "url": "https://www.theoi.com/Olympios/Dionysos.html",
+      "type": "article"
+    }
+  ],
+  "perso:hades": [
+    {
+      "titre": "Wikipedia: Hades",
+      "url": "https://en.wikipedia.org/wiki/Hades",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Demeter (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "perso:hestia": [
+    {
+      "titre": "Wikipedia: Hestia",
+      "url": "https://en.wikipedia.org/wiki/Hestia",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:persephone": [
+    {
+      "titre": "Wikipedia: Persephone",
+      "url": "https://en.wikipedia.org/wiki/Persephone",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Demeter (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "perso:eros": [
+    {
+      "titre": "Wikipedia: Eros",
+      "url": "https://en.wikipedia.org/wiki/Eros",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:hecate": [
+    {
+      "titre": "Wikipedia: Hecate",
+      "url": "https://en.wikipedia.org/wiki/Hecate",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Demeter (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "perso:muses": [
+    {
+      "titre": "Wikipedia: Muses",
+      "url": "https://en.wikipedia.org/wiki/Muses",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:moirai": [
+    {
+      "titre": "Wikipedia: Moirai",
+      "url": "https://en.wikipedia.org/wiki/Moirai",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:erinyes": [
+    {
+      "titre": "Wikipedia: Erinyes",
+      "url": "https://en.wikipedia.org/wiki/Erinyes",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ],
+  "perso:typhon": [
+    {
+      "titre": "Wikipedia: Typhon",
+      "url": "https://en.wikipedia.org/wiki/Typhon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 1 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus1.html",
+      "type": "texte"
+    }
+  ],
+  "perso:python": [
+    {
+      "titre": "Wikipedia: Python",
+      "url": "https://en.wikipedia.org/wiki/Python_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Apollo (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "perso:cerberus": [
+    {
+      "titre": "Wikipedia: Cerberus",
+      "url": "https://en.wikipedia.org/wiki/Cerberus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:medusa": [
+    {
+      "titre": "Wikipedia: Medusa",
+      "url": "https://en.wikipedia.org/wiki/Medusa",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 4 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses4.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:pegasus": [
+    {
+      "titre": "Wikipedia: Pegasus",
+      "url": "https://en.wikipedia.org/wiki/Pegasus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:minotaur": [
+    {
+      "titre": "Wikipedia: Minotaur",
+      "url": "https://en.wikipedia.org/wiki/Minotaur",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 8 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses8.html",
+      "type": "texte"
+    }
+  ],
+  "perso:hydra": [
+    {
+      "titre": "Wikipedia: Lernaean Hydra",
+      "url": "https://en.wikipedia.org/wiki/Lernaean_Hydra",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:scylla-charybdis": [
+    {
+      "titre": "Wikipedia: Scylla",
+      "url": "https://en.wikipedia.org/wiki/Scylla",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Charybdis",
+      "url": "https://en.wikipedia.org/wiki/Charybdis",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 12 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12",
+      "type": "texte"
+    }
+  ],
+  "perso:polyphemus": [
+    {
+      "titre": "Wikipedia: Polyphemus",
+      "url": "https://en.wikipedia.org/wiki/Polyphemus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 9 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9",
+      "type": "texte"
+    }
+  ],
+  "perso:sphinx": [
+    {
+      "titre": "Wikipedia: Sphinx",
+      "url": "https://en.wikipedia.org/wiki/Sphinx",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:perseus": [
+    {
+      "titre": "Wikipedia: Perseus",
+      "url": "https://en.wikipedia.org/wiki/Perseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:heracles": [
+    {
+      "titre": "Wikipedia: Heracles",
+      "url": "https://en.wikipedia.org/wiki/Heracles",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 2 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "type": "texte"
+    }
+  ],
+  "perso:theseus": [
+    {
+      "titre": "Wikipedia: Theseus",
+      "url": "https://en.wikipedia.org/wiki/Theseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "perso:jason": [
+    {
+      "titre": "Wikipedia: Jason",
+      "url": "https://en.wikipedia.org/wiki/Jason",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollonius of Rhodes, Argonautica 1 (Seaton translation)",
+      "url": "https://www.theoi.com/Text/ApolloniusRhodius1.html",
+      "type": "texte"
+    }
+  ],
+  "perso:bellerophon": [
+    {
+      "titre": "Wikipedia: Bellerophon",
+      "url": "https://en.wikipedia.org/wiki/Bellerophon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 6 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=6",
+      "type": "texte"
+    }
+  ],
+  "perso:achilles": [
+    {
+      "titre": "Wikipedia: Achilles",
+      "url": "https://en.wikipedia.org/wiki/Achilles",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 1 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1",
+      "type": "texte"
+    }
+  ],
+  "perso:hector": [
+    {
+      "titre": "Wikipedia: Hector",
+      "url": "https://en.wikipedia.org/wiki/Hector",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 22 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=22",
+      "type": "texte"
+    }
+  ],
+  "perso:odysseus": [
+    {
+      "titre": "Wikipedia: Odysseus",
+      "url": "https://en.wikipedia.org/wiki/Odysseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 1 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=1",
+      "type": "texte"
+    }
+  ],
+  "perso:orpheus": [
+    {
+      "titre": "Wikipedia: Orpheus",
+      "url": "https://en.wikipedia.org/wiki/Orpheus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 10 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+      "type": "texte"
+    }
+  ],
+  "perso:pandora": [
+    {
+      "titre": "Wikipedia: Pandora",
+      "url": "https://en.wikipedia.org/wiki/Pandora",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Works and Days (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodWorksDays.html",
+      "type": "texte"
+    }
+  ],
+  "perso:semele": [
+    {
+      "titre": "Wikipedia: Semele",
+      "url": "https://en.wikipedia.org/wiki/Semele",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 3 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:andromeda": [
+    {
+      "titre": "Wikipedia: Andromeda",
+      "url": "https://en.wikipedia.org/wiki/Andromeda_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 4 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses4.html",
+      "type": "texte"
+    }
+  ],
+  "perso:ariadne": [
+    {
+      "titre": "Wikipedia: Ariadne",
+      "url": "https://en.wikipedia.org/wiki/Ariadne",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 8 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses8.html",
+      "type": "texte"
+    }
+  ],
+  "perso:daedalus": [
+    {
+      "titre": "Wikipedia: Daedalus",
+      "url": "https://en.wikipedia.org/wiki/Daedalus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 8 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses8.html",
+      "type": "texte"
+    }
+  ],
+  "perso:icarus": [
+    {
+      "titre": "Wikipedia: Icarus",
+      "url": "https://en.wikipedia.org/wiki/Icarus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 8 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses8.html",
+      "type": "texte"
+    }
+  ],
+  "perso:medea": [
+    {
+      "titre": "Wikipedia: Medea",
+      "url": "https://en.wikipedia.org/wiki/Medea",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollonius of Rhodes, Argonautica 3 (Seaton translation)",
+      "url": "https://www.theoi.com/Text/ApolloniusRhodius3.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 7 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses7.html",
+      "type": "texte"
+    }
+  ],
+  "perso:eurydice": [
+    {
+      "titre": "Wikipedia: Eurydice",
+      "url": "https://en.wikipedia.org/wiki/Eurydice",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Ovid, Metamorphoses 10 (More translation)",
+      "url": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+      "type": "texte"
+    }
+  ],
+  "perso:oedipus": [
+    {
+      "titre": "Wikipedia: Oedipus",
+      "url": "https://en.wikipedia.org/wiki/Oedipus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:paris": [
+    {
+      "titre": "Wikipedia: Paris",
+      "url": "https://en.wikipedia.org/wiki/Paris_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 3 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=3",
+      "type": "texte"
+    }
+  ],
+  "perso:helen": [
+    {
+      "titre": "Wikipedia: Helen of Troy",
+      "url": "https://en.wikipedia.org/wiki/Helen_of_Troy",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 3 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=3",
+      "type": "texte"
+    }
+  ],
+  "perso:agamemnon": [
+    {
+      "titre": "Wikipedia: Agamemnon",
+      "url": "https://en.wikipedia.org/wiki/Agamemnon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 1 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1",
+      "type": "texte"
+    }
+  ],
+  "perso:penelope": [
+    {
+      "titre": "Wikipedia: Penelope",
+      "url": "https://en.wikipedia.org/wiki/Penelope",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 19 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=19",
+      "type": "texte"
+    }
+  ],
+  "perso:sisyphus": [
+    {
+      "titre": "Wikipedia: Sisyphus",
+      "url": "https://en.wikipedia.org/wiki/Sisyphus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 11 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11",
+      "type": "texte"
+    }
+  ],
+  "perso:circe": [
+    {
+      "titre": "Wikipedia: Circe",
+      "url": "https://en.wikipedia.org/wiki/Circe",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 10 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=10",
+      "type": "texte"
+    }
+  ],
+  "monde:olympus": [
+    {
+      "titre": "Wikipedia: Mount Olympus",
+      "url": "https://en.wikipedia.org/wiki/Mount_Olympus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Twelve Olympians",
+      "url": "https://en.wikipedia.org/wiki/Twelve_Olympians",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 1 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1",
+      "type": "texte"
+    }
+  ],
+  "monde:delphi": [
+    {
+      "titre": "Wikipedia: Delphi",
+      "url": "https://en.wikipedia.org/wiki/Delphi",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Pythia",
+      "url": "https://en.wikipedia.org/wiki/Pythia",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homeric Hymn to Apollo (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "type": "texte"
+    }
+  ],
+  "monde:athens": [
+    {
+      "titre": "Wikipedia: Athens",
+      "url": "https://en.wikipedia.org/wiki/Athens",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Acropolis of Athens",
+      "url": "https://en.wikipedia.org/wiki/Acropolis_of_Athens",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Parthenon",
+      "url": "https://en.wikipedia.org/wiki/Parthenon",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "monde:crete": [
+    {
+      "titre": "Wikipedia: Crete",
+      "url": "https://en.wikipedia.org/wiki/Crete",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Knossos",
+      "url": "https://en.wikipedia.org/wiki/Knossos",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Labyrinth",
+      "url": "https://en.wikipedia.org/wiki/Labyrinth",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "monde:troy": [
+    {
+      "titre": "Wikipedia: Troy",
+      "url": "https://en.wikipedia.org/wiki/Troy",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Trojan War",
+      "url": "https://en.wikipedia.org/wiki/Trojan_War",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Iliad 1 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1",
+      "type": "texte"
+    }
+  ],
+  "monde:ithaca": [
+    {
+      "titre": "Wikipedia: Ithaca",
+      "url": "https://en.wikipedia.org/wiki/Ithaca_(island)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Odysseus",
+      "url": "https://en.wikipedia.org/wiki/Odysseus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 13 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=13",
+      "type": "texte"
+    }
+  ],
+  "monde:underworld": [
+    {
+      "titre": "Wikipedia: Greek underworld",
+      "url": "https://en.wikipedia.org/wiki/Greek_underworld",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Styx",
+      "url": "https://en.wikipedia.org/wiki/Styx",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 11 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11",
+      "type": "texte"
+    }
+  ],
+  "monde:elysium": [
+    {
+      "titre": "Wikipedia: Elysium",
+      "url": "https://en.wikipedia.org/wiki/Elysium",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 4 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=4",
+      "type": "texte"
+    }
+  ],
+  "monde:tartarus": [
+    {
+      "titre": "Wikipedia: Tartarus",
+      "url": "https://en.wikipedia.org/wiki/Tartarus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Hesiod, Theogony (Evelyn-White translation)",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "type": "texte"
+    }
+  ]
+}

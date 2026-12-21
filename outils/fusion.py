@@ -1,8 +1,10 @@
 """Fusionne les fichiers de contenu partiels et vérifie toutes les références croisées.
-Usage : python3 outils/fusion.py  (depuis le dossier du projet)"""
+Usage : python3 outils/fusion.py [nordique|grecque]"""
 import json, os, sys
 os.chdir(os.path.join(os.path.dirname(__file__), '..'))
-B = 'data/nordique/'
+MY = sys.argv[1] if len(sys.argv) > 1 else 'nordique'
+B = 'data/' + MY + '/'
+RB = 'data/' if MY == 'nordique' else B
 def lire(f, d=None):
     try: return json.load(open(f, encoding='utf-8'))
     except FileNotFoundError: return d
@@ -12,7 +14,7 @@ for nom in ('lecons', 'histoires'):
     if parts: ecrire(B + nom + '.json', [x for p in parts for x in p])
 L, H, P, M = (lire(B + f + '.json', []) for f in ('lecons', 'histoires', 'personnages', 'mondes'))
 F, R = lire(B + 'frise.json', []), lire(B + 'runes.json', [])
-med, vid = lire('data/medias.json', {'images': {}, 'liens': {}}), lire('data/videos.json', {})
+med, vid = lire(RB + 'medias.json', {'images': {}, 'liens': {}}), lire(RB + 'videos.json', {}) or {}
 ids = lambda xs: {x['id'] for x in xs}
 lid, hid, pid, mid = ids(L), ids(H), ids(P), ids(M)
 err = []
@@ -31,15 +33,16 @@ for p in P:
     for k in ('conjoints', 'enfants'):
         for x in p.get(k) or []: chk(x, pid, 'perso ' + p['id'])
     chk(p.get('lecon'), lid, 'perso ' + p['id']); chk(p.get('monde'), mid, 'perso ' + p['id'])
-GR = {'Aesir', 'Vanir', 'Giant', 'Creature', 'Dwarf', 'Norn', 'Human', 'Other'}
+GR = set((lire(B + 'jeu.json', {}) or {}).get('groupes', []))
 for p in P:
     if p.get('groupe') not in GR: err.append(f"perso {p['id']} groupe {p.get('groupe')}")
 for x in L + H + P + M:
     for f in x.get('fiction') or []:
-        if f.get('type') not in ('game', 'film', 'series', 'book', 'comic') or not f.get('work') or not f.get('note'): err.append(f"fiction {x['id']}")
+        if f.get('type') not in ('game', 'film', 'series', 'book', 'comic', 'music') or not f.get('work') or not f.get('note'): err.append(f"fiction {x['id']}")
 for m in M:
     for x in m.get('personnages', []): chk(x, pid, 'monde ' + m['id'])
 for f in F: chk(f.get('lecon'), lid, 'frise ' + f['id'])
+for b in (lire(B + 'jeu.json', {}) or {}).get('boss', []): chk(b.get('perso'), pid, 'boss ' + b['id'])
 for k, v in med.get('liens', {}).items():
     if v not in med['images']: err.append(f'lien image {k} -> {v}')
 for k, m in med.get('images', {}).items():

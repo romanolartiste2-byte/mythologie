@@ -1,0 +1,3159 @@
+[
+  {
+    "id": "chaos",
+    "nom": "Chaos",
+    "autres_noms": [],
+    "groupe": "Primordial",
+    "role": "The first thing that ever was: a vast, dark gap",
+    "resume": "In Hesiod's version, before gods, before light, before anything, there is **Chaos**. The word does not mean a mess: it means a yawning gap, an empty space where nothing has shape yet.\n\nOut of Chaos come **Erebus**, the darkness below, and **Nyx**, the Night. Right after it, with no parents at all, appear **Gaia**, Tartarus and **Eros**. Chaos never fights, never loves, never speaks. It is simply the starting line of the whole story.",
+    "attributs": [
+      "An endless gap",
+      "Darkness",
+      "Parent of Erebus and Night"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "Nothing came before it.",
+      "Its name has nothing to do with disorder in the old poem.",
+      "The yawning gap where Hesiod's universe begins, before Earth and Love."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 116-125"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Chaos appears as a strange primordial being, older than the gods, whose hidden gates offer cursed but powerful blessings. It keeps Hesiod's idea that Chaos comes first, but turns an empty gap into a talking character."
+      },
+      {
+        "work": "Mythos (2017)",
+        "type": "book",
+        "note": "Stephen Fry opens his retelling with Chaos and the first beings born from it. He follows Hesiod's order, with a lot of jokes of his own."
+      }
+    ]
+  },
+  {
+    "id": "gaia",
+    "nom": "Gaia",
+    "autres_noms": [
+      "Ge",
+      "Mother Earth"
+    ],
+    "groupe": "Primordial",
+    "role": "The Earth, mother of the Titans",
+    "resume": "**Gaia** is the Earth itself, broad-breasted and solid, the seat of everything that lives. Alone, she gives birth to **Uranus**, the starry Sky, then takes him as her partner. Their children are the twelve **Titans**, the one-eyed Cyclopes and the hundred-handed giants.\n\nWhen Uranus locks those children inside her, Gaia hands her son **Kronos** a sickle. Later she helps **Rhea** hide baby **Zeus**, and she gives the advice that wins the war of the Titans. Gaia always backs the child who rises against a cruel father, until she turns on Zeus too.",
+    "attributs": [
+      "The earth itself",
+      "The adamant sickle she forged",
+      "Mother of Titans and monsters"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "uranus"
+    ],
+    "enfants": [
+      "uranus",
+      "kronos",
+      "rhea",
+      "oceanus",
+      "themis",
+      "mnemosyne",
+      "erinyes",
+      "typhon"
+    ],
+    "monde": null,
+    "indices": [
+      "She was there before every god of Olympus.",
+      "She gave one of her sons a sickle to stop his father.",
+      "Mother Earth, wife of the Sky, mother of the Titans and of Typhon."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 116-187, 453-500, 820-822"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "The Atlanteans can worship Gaia as one of their major gods, with powers that make the land grow green. A good fit for Mother Earth, though her feud with Uranus and Kronos plays no part."
+      },
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Gaia narrates the story and helps Kratos against Zeus, as she once helped the gods against Kronos. (spoiler) In God of War III she turns on him, an invention of the series."
+      }
+    ]
+  },
+  {
+    "id": "uranus",
+    "nom": "Uranus",
+    "autres_noms": [
+      "Ouranos",
+      "The Sky"
+    ],
+    "groupe": "Primordial",
+    "role": "The starry Sky, first king of the world",
+    "resume": "**Uranus** is the Sky, born from **Gaia** so that he could cover her on every side. Together they have the **Titans**, the Cyclopes and the Hundred-Handers. But Uranus hates his children and pushes them back inside the Earth as soon as they are born.\n\nGaia groans under the weight and plots revenge. One night, as Uranus comes to lie with her, his son **Kronos** ambushes him with a sickle and castrates him. From the blood come the **Erinyes**, and from the foam around what fell into the sea rises **Aphrodite**. Uranus loses his throne, and the gods learn that sons can overthrow fathers.",
+    "attributs": [
+      "The starry sky",
+      "Father of the Titans"
+    ],
+    "pere": null,
+    "mere": "gaia",
+    "conjoints": [
+      "gaia"
+    ],
+    "enfants": [
+      "kronos",
+      "rhea",
+      "oceanus",
+      "themis",
+      "mnemosyne",
+      "erinyes",
+      "aphrodite"
+    ],
+    "monde": null,
+    "indices": [
+      "He covers everything, every single night.",
+      "He hid his own children inside their mother.",
+      "The Sky, first husband of Gaia, maimed by his son Kronos."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 126-210"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "He appears as Oranos, one of the three major gods of the Atlanteans, with sky-themed powers. The game skips his cruelty and the sickle entirely."
+      }
+    ]
+  },
+  {
+    "id": "kronos",
+    "nom": "Kronos",
+    "autres_noms": [
+      "Cronus"
+    ],
+    "groupe": "Titan",
+    "role": "King of the Titans, who swallowed his children",
+    "resume": "**Kronos** is the youngest and boldest of the **Titans**. He is the one who takes Gaia's sickle and overthrows his father **Uranus**. Then he rules the world with his sister-wife **Rhea**.\n\nBut a prophecy says one of his children will do to him what he did to his father. So Kronos swallows every baby Rhea gives birth to: Hestia, Demeter, Hera, Hades and Poseidon. Rhea saves the last one, **Zeus**, by handing Kronos a stone wrapped in baby clothes. Zeus grows up, frees his siblings, beats his father in a ten-year war and locks him in **Tartarus**. Zeus never kills him.",
+    "attributs": [
+      "The sickle",
+      "The swaddled stone"
+    ],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [
+      "rhea"
+    ],
+    "enfants": [
+      "hestia",
+      "demeter",
+      "hera",
+      "hades",
+      "poseidon",
+      "zeus"
+    ],
+    "monde": "tartarus",
+    "indices": [
+      "He took power with a blade and feared losing it.",
+      "He thought he had swallowed his youngest son, but it was a stone.",
+      "Titan king who ate his children, until Zeus made him throw them up."
+    ],
+    "lecon": "kronos",
+    "sources": [
+      "Hesiod, Theogony 137-138, 453-506, 617-735",
+      "Apollodorus, Library 1.1.4-1.2.1"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "The main villain is Chronos, the Titan of Time, back from Tartarus to take revenge on the children who overthrew him. The game merges Kronos, father of the gods, with Chronos, Time, whom the myths keep apart."
+      },
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "Kronos is one of the Atlanteans' major gods, and (spoiler) the hidden villain of the campaign, trying to escape Tartarus. His return and defeat are the game's own story."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Kratos fights a mountain-sized Cronos, the same Titan who carried Pandora's temple on his back in the first game. (spoiler) Kratos kills him, which never happens in the myths: Kronos is defeated and locked in Tartarus."
+      },
+      {
+        "work": "Percy Jackson and the Olympians (2005-2009)",
+        "type": "book",
+        "note": "Kronos is the great enemy of Rick Riordan's series, rebuilding his body to rise from Tartarus. The swallowed children and the stone are there, but the war moves to modern America."
+      }
+    ]
+  },
+  {
+    "id": "rhea",
+    "nom": "Rhea",
+    "autres_noms": [
+      "Rheia"
+    ],
+    "groupe": "Titan",
+    "role": "Titan queen, mother of the first Olympians",
+    "resume": "**Rhea** is a Titan, daughter of Gaia and Uranus, and the wife of her brother **Kronos**. Each time she gives birth, Kronos grabs the baby and swallows it. Five children vanish this way: **Hestia**, **Demeter**, **Hera**, **Hades** and **Poseidon**.\n\nPregnant with her sixth child, Rhea asks her parents for help. She gives birth in secret on **Crete**, hides the baby, and hands Kronos a stone wrapped in swaddling clothes. He gulps it down without looking. That trick saves **Zeus**, and with him the whole future of the gods.",
+    "attributs": [
+      "The swaddled stone",
+      "Crete, where she hid Zeus"
+    ],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [
+      "kronos"
+    ],
+    "enfants": [
+      "hestia",
+      "demeter",
+      "hera",
+      "hades",
+      "poseidon",
+      "zeus"
+    ],
+    "monde": null,
+    "indices": [
+      "Her husband had a terrible appetite.",
+      "She hid her last baby on an island.",
+      "Wife of Kronos, she fooled him with a stone and saved Zeus."
+    ],
+    "lecon": "kronos",
+    "sources": [
+      "Hesiod, Theogony 453-491"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "Rheia is one of the Atlantean minor gods the player can worship. Nothing of her trick with the stone survives."
+      },
+      {
+        "work": "Mythos (2017)",
+        "type": "book",
+        "note": "Stephen Fry turns the swaddled stone into a comic scene, with Rhea fooling a greedy, paranoid Kronos."
+      }
+    ]
+  },
+  {
+    "id": "oceanus",
+    "nom": "Oceanus",
+    "autres_noms": [
+      "Okeanos"
+    ],
+    "groupe": "Titan",
+    "role": "The great river that circles the world",
+    "resume": "**Oceanus** is the eldest of the Titans. He is not a sea but a huge freshwater river that flows all around the flat disc of the world. The sun rises from his waters and sinks back into them.\n\nWith his sister Tethys he fathers three thousand river gods and three thousand ocean nymphs, among them **Metis**, Zeus's first wife. Unlike his brothers, Oceanus stays out of the Titans' war, and Zeus leaves him alone at the edge of the world.",
+    "attributs": [
+      "The river that rings the earth",
+      "Father of the rivers"
+    ],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [],
+    "enfants": [
+      "metis"
+    ],
+    "monde": null,
+    "indices": [
+      "He is the oldest of his brothers, and he never stops flowing.",
+      "Every river and spring counts him as their father.",
+      "The eldest Titan, a great river that circles the whole earth."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 133, 337-370",
+      "Homer, Iliad 14.201, 18.607"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "Oceanus is one of the Atlantean minor gods the player can worship, a nod to the oldest of the Titans."
+      }
+    ]
+  },
+  {
+    "id": "themis",
+    "nom": "Themis",
+    "autres_noms": [],
+    "groupe": "Titan",
+    "role": "Titan of divine law and order",
+    "resume": "**Themis** is a Titan, daughter of Gaia and Uranus, and the goddess of what is right: the old laws, customs and proper order of the world. In Homer she calls the gods to assembly and presides over their feasts.\n\nShe becomes **Zeus's** second wife after Metis. Hesiod says she bears him the Seasons and the **Moirai**, the Fates who hand out each person's share of good and bad. The blindfolded lady with scales on courthouses today is her distant descendant.",
+    "attributs": [
+      "Order and justice",
+      "The assembly of the gods"
+    ],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [
+      "zeus"
+    ],
+    "enfants": [
+      "moirai"
+    ],
+    "monde": "olympus",
+    "indices": [
+      "She is about what is fair and proper.",
+      "She calls the gods to meet in assembly.",
+      "Titan of law, second wife of Zeus and, in Hesiod, mother of the Fates."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 135, 901-906",
+      "Homer, Iliad 15.87-95, 20.4-6"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "mnemosyne",
+    "nom": "Mnemosyne",
+    "autres_noms": [
+      "Memory"
+    ],
+    "groupe": "Titan",
+    "role": "Titan of memory, mother of the Muses",
+    "resume": "**Mnemosyne** is Memory, a Titan born of Gaia and Uranus. In a world without writing, memory is what keeps stories alive, so she is a big deal for poets.\n\n**Zeus** lies with her for nine nights in a row, and a year later she gives birth to the nine **Muses**. That is why Greek poets start by calling on the Muses: inspiration is the daughter of Memory.",
+    "attributs": [
+      "Memory",
+      "Nine nights with Zeus"
+    ],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [
+      "zeus"
+    ],
+    "enfants": [
+      "muses"
+    ],
+    "monde": null,
+    "indices": [
+      "Without her, no story would survive.",
+      "She spent nine nights with the king of the gods.",
+      "Titan of memory and mother of the nine Muses."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 53-62, 135, 915-917"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "atlas",
+    "nom": "Atlas",
+    "autres_noms": [],
+    "groupe": "Titan",
+    "role": "The Titan who holds up the sky",
+    "resume": "**Atlas** is the son of the Titan Iapetus and brother of **Prometheus** and **Epimetheus**. Hesiod calls him strong-willed. After the gods win the war of the Titans, Zeus gives him a punishment fitted to his strength.\n\nAt the far western edge of the world, near the garden of the **Hesperides**, Atlas must hold up the wide sky on his head and arms, forever. He holds the sky, not the Earth: the globe on his shoulders is a later image. Heracles will one day take the weight for a while, and try to outsmart him.",
+    "attributs": [
+      "The sky on his shoulders",
+      "The far west, near the Hesperides"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He is stuck in one spot at the end of the world.",
+      "A hero once took his burden for a few minutes.",
+      "Titan condemned to carry the sky on his shoulders."
+    ],
+    "lecon": "titanomachy",
+    "sources": [
+      "Hesiod, Theogony 507-520",
+      "Apollodorus, Library 2.5.11"
+    ],
+    "fiction": [
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Kratos meets Atlas underground, bearing the world on his back, and the bitter Titan helps him against Zeus. In the myth he holds the sky, not the earth."
+      },
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "Atlas is one of the Atlantean minor gods the player can worship; his story with the sky is not told."
+      },
+      {
+        "work": "The Titan's Curse (2007)",
+        "type": "book",
+        "note": "(spoiler) In Rick Riordan's novel Atlas tricks others into holding the sky, the same trick that runs between him and Heracles in the myth."
+      }
+    ]
+  },
+  {
+    "id": "prometheus",
+    "nom": "Prometheus",
+    "autres_noms": [
+      "Forethought"
+    ],
+    "groupe": "Titan",
+    "role": "Titan who stole fire for mankind",
+    "resume": "**Prometheus**, whose name means Forethought, is the cleverest of the Titans and humanity's best friend. At Mecone he tricks **Zeus** into choosing the bones and fat of the sacrifice, leaving the meat to humans. Zeus takes revenge by hiding fire.\n\nPrometheus steals it back, hidden in a hollow fennel stalk. This time the punishment is brutal: he is chained to a rock in the Caucasus, and every day an eagle eats his liver, which grows back every night. Only **Heracles**, generations later, shoots the eagle and sets him free.",
+    "attributs": [
+      "The fennel stalk with the stolen fire",
+      "The chains and the eagle"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He always thinks before he acts.",
+      "Every day a bird comes to eat him.",
+      "Titan who stole fire from Zeus in a fennel stalk to give it to humans."
+    ],
+    "lecon": "prometheus-pandora",
+    "sources": [
+      "Hesiod, Theogony 507-616",
+      "Hesiod, Works and Days 42-105",
+      "Aeschylus, Prometheus Bound"
+    ],
+    "fiction": [
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "The whole game is a story told by Prometheus, still chained to his rock, to Zeus. (spoiler) Prometheus is quietly steering events toward his own revenge, while in the myths he simply waits for Heracles."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "(spoiler) Prometheus is a boss: freed and allied with Chronos, he leads the siege of Mount Olympus. The game keeps his grudge but makes him a besieger of the gods."
+      },
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Kratos frees the tortured Prometheus, who then falls into the Flames of Olympus and dies. In the myths he lives on."
+      },
+      {
+        "work": "Circe (2018)",
+        "type": "book",
+        "note": "Madeline Miller opens with young Circe bringing nectar to the chained Prometheus, a quiet act of pity invented for the novel."
+      }
+    ]
+  },
+  {
+    "id": "epimetheus",
+    "nom": "Epimetheus",
+    "autres_noms": [
+      "Afterthought"
+    ],
+    "groupe": "Titan",
+    "role": "Prometheus's slow-witted brother",
+    "resume": "**Epimetheus** means Afterthought, and he lives up to his name. He is the brother of **Prometheus** and **Atlas**, but none of their brains or strength went to him.\n\nPrometheus warns him never to accept a gift from Zeus. Then Zeus sends him **Pandora**, the first woman, dressed and adorned by the gods. Epimetheus takes her in, and only understands his mistake when it is far too late. Hesiod calls him the first source of trouble for hard-working men.",
+    "attributs": [
+      "The gift he should have refused"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "pandora"
+    ],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He always understands things too late.",
+      "His brother told him: never take a gift from Zeus.",
+      "Prometheus's dim brother, who welcomed Pandora."
+    ],
+    "lecon": "prometheus-pandora",
+    "sources": [
+      "Hesiod, Theogony 511-514",
+      "Hesiod, Works and Days 83-89"
+    ],
+    "fiction": [
+      {
+        "work": "Mythos (2017)",
+        "type": "book",
+        "note": "Stephen Fry plays Epimetheus as the kind, muddled brother who cannot say no to a lovely gift. Faithful to Hesiod, with extra comedy."
+      }
+    ]
+  },
+  {
+    "id": "metis",
+    "nom": "Metis",
+    "autres_noms": [
+      "Cunning Intelligence"
+    ],
+    "groupe": "Titan",
+    "role": "Goddess of cunning wisdom, Zeus's first wife",
+    "resume": "**Metis** is an ocean nymph, daughter of **Oceanus**, and her name means cunning intelligence. Apollodorus says she gives **Zeus** the drug that makes Kronos vomit up his children.\n\nShe becomes Zeus's first wife. But Gaia and Uranus warn him that Metis will bear a son strong enough to overthrow him. So Zeus swallows Metis while she is pregnant, keeping her wisdom inside him. The child she carries is **Athena**, who later springs out of Zeus's head, fully armed.",
+    "attributs": [
+      "Cunning and good advice",
+      "The drug that freed the swallowed gods"
+    ],
+    "pere": "oceanus",
+    "mere": null,
+    "conjoints": [
+      "zeus"
+    ],
+    "enfants": [
+      "athena"
+    ],
+    "monde": null,
+    "indices": [
+      "Her name means cleverness.",
+      "Her husband swallowed her whole.",
+      "Zeus's first wife, swallowed while pregnant with Athena."
+    ],
+    "lecon": "zeus-hera",
+    "sources": [
+      "Hesiod, Theogony 358, 886-900",
+      "Apollodorus, Library 1.2.1, 1.3.6"
+    ],
+    "fiction": [
+      {
+        "work": "Mythos (2017)",
+        "type": "book",
+        "note": "Stephen Fry tells how Zeus swallows Metis and how Athena is born from his aching head, keeping Hesiod's beats with plenty of humour."
+      }
+    ]
+  },
+  {
+    "id": "leto",
+    "nom": "Leto",
+    "autres_noms": [],
+    "groupe": "Titan",
+    "role": "Mother of Apollo and Artemis",
+    "resume": "**Leto** is the daughter of the Titans Coeus and Phoebe, famous for her gentleness. She falls pregnant by **Zeus** with twins.\n\nNo land dares to welcome her, afraid of the child she carries. At last the small floating island of **Delos** agrees, and there, holding a palm tree, Leto gives birth to **Apollo** and **Artemis**. Her children defend her fiercely ever after, as **Niobe** learns when she mocks her.",
+    "attributs": [
+      "The palm tree of Delos",
+      "Her twin children"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "zeus"
+    ],
+    "enfants": [
+      "apollo",
+      "artemis"
+    ],
+    "monde": null,
+    "indices": [
+      "No land wanted to welcome her.",
+      "She gave birth clinging to a palm tree.",
+      "Titan mother of the divine twins, born on Delos."
+    ],
+    "lecon": "apollo-artemis",
+    "sources": [
+      "Hesiod, Theogony 404-408, 918-920",
+      "Homeric Hymn to Apollo 25-126"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "Leto is one of the Atlantean minor gods the player can worship. Her wandering and the birth on Delos are not told."
+      }
+    ]
+  },
+  {
+    "id": "helios",
+    "nom": "Helios",
+    "autres_noms": [
+      "The Sun"
+    ],
+    "groupe": "Titan",
+    "role": "The Sun, who sees everything",
+    "resume": "**Helios** is the Sun, son of the Titans Hyperion and Theia. Every day he drives his chariot of fire across the sky, from east to west, and he sees everything that happens below.\n\nThat makes him the perfect witness. He tells **Demeter** who took her daughter, and he tells **Hephaestus** about his wife's affair. His sacred cattle graze on the island of Thrinacia, and **Odysseus's** men pay with their lives for eating them. He is also the father of the witch **Circe**.",
+    "attributs": [
+      "The fiery chariot",
+      "The cattle of Thrinacia",
+      "He sees everything"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "circe"
+    ],
+    "monde": null,
+    "indices": [
+      "He crosses the sky every day and sees everything.",
+      "Odysseus's crew should never have eaten his cows.",
+      "The Sun god, father of Circe."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Hesiod, Theogony 371-374",
+      "Homeric Hymn to Demeter 62-89",
+      "Homer, Odyssey 8.270-271, 10.135-139, 12"
+    ],
+    "fiction": [
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "(spoiler) Kratos tears off Helios's head and uses it as a lantern. Brutal, and pure invention."
+      },
+      {
+        "work": "Circe (2018)",
+        "type": "book",
+        "note": "Madeline Miller makes Helios a cold, proud father whose halls shape Circe's lonely childhood. Homer only names him as her father."
+      },
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "Helios is one of the Atlantean minor gods the player can worship, but his chariot and cattle play no part."
+      }
+    ]
+  },
+  {
+    "id": "zeus",
+    "nom": "Zeus",
+    "autres_noms": [
+      "Cloud-gatherer",
+      "Father of gods and men"
+    ],
+    "groupe": "Olympian",
+    "role": "King of the gods, lord of the sky and thunder",
+    "resume": "**Zeus** is the youngest child of **Kronos** and **Rhea**, hidden on **Crete** so his father could not swallow him. Grown up, he makes Kronos throw up his brothers and sisters, frees the Cyclopes, who forge him the **thunderbolt**, and wins the ten-year war against the **Titans**.\n\nWhen the brothers draw lots, Zeus gets the sky; Poseidon gets the sea and Hades the world below. From **Olympus** he keeps order among gods and men, punishes oath-breakers and protects guests. He is also a famous serial seducer, and many of the great heroes are his sons, which drives his wife **Hera** wild.",
+    "attributs": [
+      "The thunderbolt",
+      "The eagle",
+      "The aegis",
+      "Mount Olympus"
+    ],
+    "pere": "kronos",
+    "mere": "rhea",
+    "conjoints": [
+      "metis",
+      "themis",
+      "mnemosyne",
+      "demeter",
+      "leto",
+      "hera",
+      "semele"
+    ],
+    "enfants": [
+      "athena",
+      "persephone",
+      "muses",
+      "moirai",
+      "apollo",
+      "artemis",
+      "ares",
+      "hermes",
+      "dionysus",
+      "heracles",
+      "perseus",
+      "helen"
+    ],
+    "monde": "olympus",
+    "indices": [
+      "He was raised in a cave, far from his father.",
+      "His weapon was forged by the Cyclopes.",
+      "King of Olympus, master of the thunderbolt, son of Kronos."
+    ],
+    "lecon": "zeus-hera",
+    "sources": [
+      "Hesiod, Theogony 453-506, 617-735, 886-929",
+      "Homer, Iliad 15.187-193",
+      "Apollodorus, Library 1.1.6-1.2.1"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Zeus grants lightning boons to Melinoë and, during the final fight, strikes Typhon himself, a nice nod to Hesiod's lone battle."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Zeus is a boastful, funny narrator who listens to Prometheus tell the story and keeps interrupting. Far from the stern king of the poems, but his affairs are a running joke."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Zeus is one of the three Greek major gods the player can choose, with the thunderbolt as his famous god power."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney makes Zeus a jolly, loving father and Hera Hercules's mother. In the myths, Heracles is the son of a mortal woman, and Hera hates him."
+      }
+    ]
+  },
+  {
+    "id": "hera",
+    "nom": "Hera",
+    "autres_noms": [],
+    "groupe": "Olympian",
+    "role": "Queen of the gods, goddess of marriage",
+    "resume": "**Hera** is a daughter of **Kronos** and **Rhea**, swallowed at birth and freed by **Zeus**, whom she later marries. She is queen of **Olympus** and the protector of marriage and of wives.\n\nWhich is a problem, because her husband cheats constantly. Hera rarely strikes Zeus himself; she goes after his lovers and their children. She tricks **Semele** into a deadly wish and hounds **Heracles** all his life. She bears Zeus **Ares**, and in Hesiod she has **Hephaestus** on her own, then throws him off Olympus because he is lame.",
+    "attributs": [
+      "The peacock",
+      "The diadem",
+      "Marriage"
+    ],
+    "pere": "kronos",
+    "mere": "rhea",
+    "conjoints": [
+      "zeus"
+    ],
+    "enfants": [
+      "ares",
+      "hephaestus"
+    ],
+    "monde": "olympus",
+    "indices": [
+      "She is the patron of marriage, and hers is not easy.",
+      "She persecuted a hero from the day he was born.",
+      "Queen of Olympus, Zeus's jealous wife and sister."
+    ],
+    "lecon": "zeus-hera",
+    "sources": [
+      "Hesiod, Theogony 454, 921-929",
+      "Homer, Iliad 14, 18.395-397",
+      "Apollodorus, Library 2.4.8"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Hera offers boons to Melinoë, including 'Hitch', which ties enemies together so they share damage, a wink at the goddess of marriage. She is a helpful aunt here, far from the vengeful queen."
+      },
+      {
+        "work": "Apotheon (2015)",
+        "type": "game",
+        "note": "Hera, furious at Zeus's affairs, arms a mortal to kill the other gods and Zeus himself. In the myths she never tries to overthrow her husband this way."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Hera is a bitter, drunken queen in a garden on Olympus. (spoiler) Kratos kills her, a pure invention."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney makes Hera the loving mother of Hercules, the exact opposite of the myths."
+      }
+    ]
+  },
+  {
+    "id": "poseidon",
+    "nom": "Poseidon",
+    "autres_noms": [
+      "Earth-shaker"
+    ],
+    "groupe": "Olympian",
+    "role": "God of the sea, earthquakes and horses",
+    "resume": "**Poseidon** is a son of **Kronos** and **Rhea**. When the brothers draw lots, he wins the grey sea. With his **trident** he raises storms, shakes the earth and makes springs gush from rock. He also gave horses to mankind.\n\nHe is touchy and holds grudges. When **Odysseus** blinds his son **Polyphemus**, Poseidon chases him across the sea for ten years. He loses Athens to **Athena** in a contest of gifts, and in Hesiod he lies with **Medusa**, who later gives birth to **Pegasus**.",
+    "attributs": [
+      "The trident",
+      "Horses",
+      "Earthquakes",
+      "The bull"
+    ],
+    "pere": "kronos",
+    "mere": "rhea",
+    "conjoints": [
+      "medusa"
+    ],
+    "enfants": [
+      "polyphemus",
+      "pegasus"
+    ],
+    "monde": "olympus",
+    "indices": [
+      "He shook the ground when he was angry.",
+      "He hounded a sailor for ten years for blinding his son.",
+      "Lord of the sea with the trident, brother of Zeus."
+    ],
+    "lecon": "poseidon",
+    "sources": [
+      "Homer, Iliad 15.187-193",
+      "Homer, Odyssey 1.68-75",
+      "Hesiod, Theogony 278-281"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "A loud, cheerful uncle whose boons send enemies flying like a breaking wave. His dark grudges are played for laughs."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "Poseidon is the main antagonist: after the Cyclops is blinded, he wrecks Odysseus's fleet in the song 'Ruthlessness'. The wrath is Homer's; the face-to-face duel is the musical's."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "(spoiler) The game opens with Poseidon as the first boss, and Kratos kills him, which floods the world. Nothing like it in the myths."
+      },
+      {
+        "work": "Percy Jackson and the Olympians (2005-2009)",
+        "type": "book",
+        "note": "Poseidon is Percy's father. Rick Riordan keeps his moodiness and his link to horses, in modern America."
+      }
+    ]
+  },
+  {
+    "id": "demeter",
+    "nom": "Demeter",
+    "autres_noms": [],
+    "groupe": "Olympian",
+    "role": "Goddess of grain and the harvest",
+    "resume": "**Demeter** is a daughter of **Kronos** and **Rhea**, and the goddess of grain: without her, nothing grows. With **Zeus** she has a daughter, **Persephone**.\n\nWhen **Hades** carries Persephone off, Demeter searches the whole earth with torches for nine days. Then she stops the crops from growing, and humans start to starve, until the gods give in. Because Persephone has eaten in the underworld, she must spend a third of each year below. In the Homeric Hymn, Demeter also teaches her secret rites at **Eleusis**.",
+    "attributs": [
+      "Ears of wheat",
+      "Torches",
+      "The Mysteries of Eleusis"
+    ],
+    "pere": "kronos",
+    "mere": "rhea",
+    "conjoints": [
+      "zeus"
+    ],
+    "enfants": [
+      "persephone"
+    ],
+    "monde": "olympus",
+    "indices": [
+      "When she grieves, nothing grows.",
+      "She searched the earth with torches for her daughter.",
+      "Goddess of the harvest, Persephone's mother."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Homeric Hymn to Demeter",
+      "Hesiod, Theogony 912-914"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Demeter offers ice-themed boons that slow enemies, a direct nod to the famine winter she causes. (spoiler) Her bond with Persephone, and her anger, are part of the plot."
+      },
+      {
+        "work": "Lore Olympus (2018-2024)",
+        "type": "comic",
+        "note": "Rachel Smythe's webcomic makes Demeter an overprotective mother who has kept Persephone in the mortal world. Very modern, but true to her fierce love."
+      }
+    ]
+  },
+  {
+    "id": "athena",
+    "nom": "Athena",
+    "autres_noms": [
+      "Pallas Athena",
+      "Grey-eyed"
+    ],
+    "groupe": "Olympian",
+    "role": "Goddess of wisdom, crafts and strategy",
+    "resume": "**Athena** has no birth like anyone else. **Zeus** swallows her mother **Metis** while she is pregnant; months later, with an axe blow to his head, Athena springs out fully armed, giving a war cry. She is the goddess of clever strategy, of weaving and crafts, and of **Athens**, which she wins from Poseidon with the gift of the olive tree.\n\nShe is the patron of clever heroes. She lends her shield to **Perseus**, inspires the wooden horse and looks after **Odysseus** all the way home. Woe to those who challenge her skill, like **Arachne**.",
+    "attributs": [
+      "The owl",
+      "The olive tree",
+      "The aegis",
+      "Helmet and spear"
+    ],
+    "pere": "zeus",
+    "mere": "metis",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "She was born an adult, fully armed.",
+      "The owl is her bird and the olive her tree.",
+      "Goddess of wisdom born from Zeus's head, patron of Athens."
+    ],
+    "lecon": "athena",
+    "sources": [
+      "Hesiod, Theogony 886-900, 924-926",
+      "Homeric Hymn to Athena (28)",
+      "Homer, Odyssey"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Athena helps Zagreus with defensive boons that deflect enemy shots, fitting her role as protector."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon curses Athena into a small child, a funny reversal of the goddess born adult."
+      },
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "Athena is Kratos's guide, sending him to kill Ares to save Athens. The series later twists her into a schemer."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "Athena is Odysseus's mentor, and their bond is the heart of the story. Their falling out is the musical's own invention."
+      }
+    ]
+  },
+  {
+    "id": "apollo",
+    "nom": "Apollo",
+    "autres_noms": [
+      "Phoebus"
+    ],
+    "groupe": "Olympian",
+    "role": "God of prophecy, music, archery and healing",
+    "resume": "**Apollo** is the son of **Zeus** and **Leto**, born on **Delos** with his twin **Artemis**. Still very young, he kills the monstrous serpent **Python** at **Delphi** and founds his oracle there, where his priestess, the Pythia, speaks his prophecies.\n\nHe is the god of the lyre, of archery, of healing and of plague: his arrows can cure or kill. He is dazzling but dangerous: in the Iliad, his plague arrows start the whole quarrel, and in later poets, he guides the arrow of **Paris** that kills **Achilles**.",
+    "attributs": [
+      "The silver bow",
+      "The lyre",
+      "The laurel",
+      "Delphi"
+    ],
+    "pere": "zeus",
+    "mere": "leto",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "His arrows bring both disease and healing.",
+      "He killed a giant serpent to found his oracle.",
+      "Twin of Artemis, god of the lyre and of Delphi."
+    ],
+    "lecon": "apollo-artemis",
+    "sources": [
+      "Homeric Hymn to Apollo",
+      "Homer, Iliad 1.43-52",
+      "Apollodorus, Epitome 5.3"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Apollo offers boons themed on light and song. The game uses his role as archer and god of the oracle, not the fight with Python."
+      },
+      {
+        "work": "The Trials of Apollo (2016-2020)",
+        "type": "book",
+        "note": "Rick Riordan turns Apollo into a mortal teenager who must win back his oracles, Delphi included, from Python."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Apollo is a playable god who fights with his lyre and his songs."
+      }
+    ]
+  },
+  {
+    "id": "artemis",
+    "nom": "Artemis",
+    "autres_noms": [],
+    "groupe": "Olympian",
+    "role": "Goddess of the hunt and wild places",
+    "resume": "**Artemis** is the twin sister of **Apollo**, daughter of **Zeus** and **Leto**. She chooses never to marry, and roams the mountains with her bow, followed by nymphs and hunting dogs. She protects wild animals and young girls, and helps women in childbirth.\n\nShe can also be ruthless. She demands the sacrifice of **Iphigenia** before the Greek fleet can sail to Troy, and with Apollo she shoots down the children of **Niobe**, who had mocked their mother.",
+    "attributs": [
+      "The bow",
+      "The deer",
+      "The moon (in later poets)"
+    ],
+    "pere": "zeus",
+    "mere": "leto",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "She never married and loved the wild.",
+      "A whole army had to wait for her favour at Aulis.",
+      "Huntress goddess, twin of Apollo."
+    ],
+    "lecon": "apollo-artemis",
+    "sources": [
+      "Homeric Hymns to Artemis (9, 27)",
+      "Homer, Iliad 21.470-496, 24.602-609",
+      "Apollodorus, Epitome 3.21-22"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Artemis offers boons built on critical hits, true to the deadly archer."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Artemis roams the surface and fights beside Melinoë for a while, a nice image of the huntress on the move."
+      },
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "Kratos wins the Blade of Artemis, a huge sword given by the goddess; the weapon is the game's invention."
+      }
+    ]
+  },
+  {
+    "id": "ares",
+    "nom": "Ares",
+    "autres_noms": [],
+    "groupe": "Olympian",
+    "role": "God of war's violence and bloodshed",
+    "resume": "**Ares** is the son of **Zeus** and **Hera**, the god of war at its most brutal: slaughter, rage, blood. Even his father tells him, in the Iliad, that he is the most hateful of the gods.\n\nOn the battlefield he is often beaten, by **Athena**'s strategy or even by a mortal hero she guides. His affair with **Aphrodite** ends in humiliation when **Hephaestus** traps the lovers in an invisible net. With Aphrodite he fathers Fear and Terror, who drive his chariot.",
+    "attributs": [
+      "Spear and helmet",
+      "The vulture and the dog",
+      "Fear and Terror, his sons"
+    ],
+    "pere": "zeus",
+    "mere": "hera",
+    "conjoints": [
+      "aphrodite"
+    ],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "His own father said he hated him.",
+      "He got caught in a net with someone else's wife.",
+      "Brutal god of war, Aphrodite's lover."
+    ],
+    "lecon": "aphrodite-ares-hephaestus",
+    "sources": [
+      "Homer, Iliad 5.855-898",
+      "Homer, Odyssey 8.266-366",
+      "Hesiod, Theogony 921-923, 933-937"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "Ares is the villain: he tricked Kratos into killing his own family, and Kratos kills him to become the new god of war. No ancient source has a mortal killing Ares."
+      },
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Ares offers boons that curse enemies with 'Doom' and spinning blades, and speaks in a cold, bloodthirsty way that fits Homer."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon turns Ares into a rooster, a comic jab at the proud war god."
+      }
+    ]
+  },
+  {
+    "id": "aphrodite",
+    "nom": "Aphrodite",
+    "autres_noms": [
+      "Cytherea",
+      "The Cyprian"
+    ],
+    "groupe": "Olympian",
+    "role": "Goddess of love, desire and beauty",
+    "resume": "In Hesiod, **Aphrodite** is born of the sea: when Kronos throws his father's severed parts into the waves, a white foam forms, and from it rises the goddess. She comes ashore at Cythera, then at Cyprus.\n\nShe rules desire, and no one, not even Zeus, fully resists her. She is married to the lame smith **Hephaestus**, but loves **Ares**, and the affair ends in the famous net. She also starts the Trojan War: she promises **Paris** the most beautiful woman alive, **Helen**, in exchange for the golden apple.",
+    "attributs": [
+      "The dove",
+      "The myrtle",
+      "The magic girdle",
+      "Sea foam"
+    ],
+    "pere": "uranus",
+    "mere": null,
+    "conjoints": [
+      "hephaestus",
+      "ares"
+    ],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "She was born from foam on the sea.",
+      "She won a golden apple by promising someone else's wife.",
+      "Goddess of love, wife of Hephaestus and lover of Ares."
+    ],
+    "lecon": "aphrodite-ares-hephaestus",
+    "sources": [
+      "Hesiod, Theogony 188-206",
+      "Homer, Odyssey 8.266-366",
+      "Homeric Hymn to Aphrodite",
+      "Apollodorus, Epitome 3.2"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Aphrodite offers boons that weaken enemies, and flirts shamelessly with Zagreus, true to her power over desire."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon turns Aphrodite into a tree, a strange fate for the goddess of beauty."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Kratos meets Aphrodite in her chambers on Olympus; the game keeps her marriage to a neglected Hephaestus."
+      }
+    ]
+  },
+  {
+    "id": "hephaestus",
+    "nom": "Hephaestus",
+    "autres_noms": [
+      "The Lame God"
+    ],
+    "groupe": "Olympian",
+    "role": "God of fire, the forge and craftsmen",
+    "resume": "**Hephaestus** is the smith of the gods. Hesiod says **Hera** bore him on her own; he is born lame, and Hera, disgusted, throws him from **Olympus** into the sea, where sea goddesses take him in. He grows into a genius craftsman.\n\nHe builds the gods' palaces, golden robot servants and the armour of **Achilles**. On Zeus's orders he shapes **Pandora** out of earth and water. Married to **Aphrodite**, he catches her with **Ares** in an invisible net and calls all the gods to come and look.",
+    "attributs": [
+      "Hammer and tongs",
+      "The forge",
+      "Golden automatons",
+      "The invisible net"
+    ],
+    "pere": null,
+    "mere": "hera",
+    "conjoints": [
+      "aphrodite"
+    ],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "His own mother threw him away.",
+      "He made the armour of the greatest Greek warrior.",
+      "Lame god of the forge, Aphrodite's husband."
+    ],
+    "lecon": "aphrodite-ares-hephaestus",
+    "sources": [
+      "Hesiod, Theogony 570-584, 927-929",
+      "Homeric Hymn to Apollo 316-321",
+      "Homer, Iliad 18.394-617",
+      "Homer, Odyssey 8.266-366"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Hephaestus offers boons of blasts and armour from the forge."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon turns Hephaistos into an automaton who has lost his memories, a nice nod to the god who built robots."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "(spoiler) A huge, lame smith married to an Aphrodite who ignores him; Kratos ends up killing him."
+      }
+    ]
+  },
+  {
+    "id": "hermes",
+    "nom": "Hermes",
+    "autres_noms": [
+      "Argeiphontes"
+    ],
+    "groupe": "Olympian",
+    "role": "Messenger god, guide of souls, trickster",
+    "resume": "**Hermes** is the son of **Zeus** and the nymph Maia. On the very day he is born, he invents the lyre from a tortoise shell and steals **Apollo**'s cattle, walking them backwards to fool the trackers. He wins his brother over by giving him the lyre.\n\nHe becomes the messenger of the gods, with winged sandals and a herald's staff. He is the god of travellers, merchants and thieves, and he leads the souls of the dead down to the underworld. He helps heroes too: he gives **Odysseus** the herb that protects him from **Circe**.",
+    "attributs": [
+      "Winged sandals",
+      "The herald's staff (caduceus)",
+      "The traveller's hat",
+      "The lyre he invented"
+    ],
+    "pere": "zeus",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "He was a thief on his first day of life.",
+      "He guides travellers, and souls on their last journey.",
+      "Messenger of the gods in winged sandals."
+    ],
+    "lecon": "hermes-dionysus",
+    "sources": [
+      "Homeric Hymn to Hermes",
+      "Homer, Odyssey 10.275-308, 24.1-14"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Hermes is the god of speed who gives Zagreus faster dashes and attacks, keeping his quick wit."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "In 'Wouldn't You Like', Hermes gives Odysseus the herb against Circe's magic, as in Homer."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Kratos chases a mocking Hermes across rooftops and kills him for his boots. Far from the charming trickster of the hymn."
+      }
+    ]
+  },
+  {
+    "id": "dionysus",
+    "nom": "Dionysus",
+    "autres_noms": [
+      "Bacchus (Roman)",
+      "Bromios"
+    ],
+    "groupe": "Olympian",
+    "role": "God of wine, ecstasy and theatre",
+    "resume": "**Dionysus** is the son of **Zeus** and a mortal princess, **Semele**. Tricked by **Hera**, Semele asks to see Zeus in his true glory and is burned to ash. Zeus saves the unborn child and sews him into his own thigh until he is ready to be born.\n\nGrown up, Dionysus travels the world spreading wine and his wild rites, followed by frenzied women, the maenads. Those who deny he is a god pay terribly. He finds **Ariadne** abandoned on **Naxos** and marries her. Theatre was born at his festivals in Athens.",
+    "attributs": [
+      "The vine and wine",
+      "The thyrsus, a staff topped with a pine cone",
+      "Panthers",
+      "Maenads"
+    ],
+    "pere": "zeus",
+    "mere": "semele",
+    "conjoints": [
+      "ariadne"
+    ],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "He was born twice.",
+      "Mad women followed him, and so did panthers.",
+      "God of wine, son of Zeus and Semele."
+    ],
+    "lecon": "hermes-dionysus",
+    "sources": [
+      "Hesiod, Theogony 940-942, 947-949",
+      "Apollodorus, Library 3.4.3",
+      "Euripides, Bacchae"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Dionysus is a laid-back party god whose boons make enemies 'hangover', a joke on wine."
+      },
+      {
+        "work": "Percy Jackson and the Olympians (2005-2009)",
+        "type": "book",
+        "note": "Dionysus is 'Mr. D', the grumpy director of Camp Half-Blood, punished by Zeus to stay off wine. A funny modern twist."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Dionysus is one of the Greek minor gods the player can choose in the heroic age."
+      }
+    ]
+  },
+  {
+    "id": "hades",
+    "nom": "Hades",
+    "autres_noms": [
+      "Aidoneus",
+      "Plouton",
+      "The unseen one"
+    ],
+    "groupe": "God",
+    "role": "King of the underworld and the dead",
+    "resume": "**Hades** is a son of **Kronos** and **Rhea**. When the three brothers draw lots, he gets the world below, the misty kingdom of the dead, which ends up named after him. His **helmet** makes him invisible.\n\nHe is not a devil and not evil: he is stern, fair and immovable, and he keeps the dead from leaving. His great love story is the abduction of **Persephone**, done with Zeus's agreement, which makes her queen of the underworld. Few mortals ever move him; **Orpheus** is one of them.",
+    "attributs": [
+      "The helmet of invisibility",
+      "Cerberus",
+      "The keys of the underworld"
+    ],
+    "pere": "kronos",
+    "mere": "rhea",
+    "conjoints": [
+      "persephone"
+    ],
+    "enfants": [],
+    "monde": "underworld",
+    "indices": [
+      "His name became the name of his kingdom.",
+      "His helmet hides him from every eye.",
+      "Lord of the dead, Persephone's husband, brother of Zeus."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Homer, Iliad 15.187-193",
+      "Homeric Hymn to Demeter",
+      "Hesiod, Theogony 455, 767-774"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Hades is the stern, overworked father of the hero Zagreus, who wants to escape his realm. He is harsh but not evil, which fits the myths better than most films."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney's Hades is a wisecracking villain with flaming hair who wants to overthrow Zeus. In the myths he never schemes against Olympus."
+      },
+      {
+        "work": "Kid Icarus: Uprising (2012)",
+        "type": "game",
+        "note": "(spoiler) Hades, Lord of the Underworld, turns out to be the real villain behind Medusa. The game makes him a joking, monstrous schemer."
+      },
+      {
+        "work": "Lore Olympus (2018-2024)",
+        "type": "comic",
+        "note": "A shy, lonely Hades falls for Persephone in a modern Olympus. A romance far from the abduction of the Hymn."
+      }
+    ]
+  },
+  {
+    "id": "hestia",
+    "nom": "Hestia",
+    "autres_noms": [],
+    "groupe": "God",
+    "role": "Goddess of the hearth and the home fire",
+    "resume": "**Hestia** is the firstborn child of **Kronos** and **Rhea**, so she is the first swallowed and the last thrown up. She is the goddess of the hearth, the fire at the heart of every home and every city.\n\nBoth **Poseidon** and **Apollo** want to marry her, but she swears to stay a maiden forever, and Zeus grants it. She has almost no adventures, yet she is honoured first at every sacrifice. In the canon of this app, she is a major goddess but not one of the twelve Olympians.",
+    "attributs": [
+      "The hearth and its fire"
+    ],
+    "pere": "kronos",
+    "mere": "rhea",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "She is the eldest and the quietest of her siblings.",
+      "She receives the first share of every sacrifice.",
+      "Maiden goddess of the hearth, firstborn of Kronos."
+    ],
+    "lecon": "zeus-hera",
+    "sources": [
+      "Hesiod, Theogony 454",
+      "Homeric Hymn to Aphrodite 21-32"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Hestia offers fire boons that set enemies ablaze. The game uses her flame, not her quiet role at the heart of the home."
+      },
+      {
+        "work": "The Last Olympian (2009)",
+        "type": "book",
+        "note": "(spoiler) In Rick Riordan's novel, Hestia appears as a little girl tending a fire and tells Percy that home and hope matter more than power."
+      }
+    ]
+  },
+  {
+    "id": "persephone",
+    "nom": "Persephone",
+    "autres_noms": [
+      "Kore",
+      "The Maiden"
+    ],
+    "groupe": "God",
+    "role": "Queen of the underworld, daughter of Demeter",
+    "resume": "**Persephone** is the daughter of **Zeus** and **Demeter**. One day, picking flowers in a meadow, she reaches for a dazzling narcissus; the earth opens, and **Hades** carries her off in his chariot, with Zeus's agreement.\n\nDemeter's grief starves the world until Zeus orders her return. But Persephone has eaten **pomegranate seeds** below, so she must spend a third of every year in the underworld. When she comes up, spring returns. Below, she is a feared and respected queen who judges the dead beside her husband.",
+    "attributs": [
+      "The pomegranate",
+      "Flowers",
+      "Torches"
+    ],
+    "pere": "zeus",
+    "mere": "demeter",
+    "conjoints": [
+      "hades"
+    ],
+    "enfants": [],
+    "monde": "underworld",
+    "indices": [
+      "She went to pick flowers and never came back the same.",
+      "A few seeds of fruit bound her for a third of the year.",
+      "Demeter's daughter, queen of the dead beside Hades."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Homeric Hymn to Demeter",
+      "Hesiod, Theogony 912-914"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "(spoiler) Zagreus learns that Persephone is his real mother, who left the underworld, and his quest becomes a search for her. Not in the myths, but rich in Hymn details like the pomegranate."
+      },
+      {
+        "work": "Lore Olympus (2018-2024)",
+        "type": "comic",
+        "note": "Rachel Smythe tells Persephone and Hades as a modern romance, with consent at its heart, the opposite of the abduction in the Hymn."
+      },
+      {
+        "work": "God of War: Chains of Olympus (2008)",
+        "type": "game",
+        "note": "(spoiler) Persephone is the villain, plotting to destroy the world to escape her life in the underworld, an invention of the game."
+      }
+    ]
+  },
+  {
+    "id": "eros",
+    "nom": "Eros",
+    "autres_noms": [
+      "Love"
+    ],
+    "groupe": "God",
+    "role": "Primordial power of love and desire",
+    "resume": "In Hesiod, **Eros** is one of the very first beings, born right after **Chaos**, with Gaia. He is the most beautiful of the gods, and the force that makes everything come together and have children. Without him, the world would stay empty.\n\nHe goes with **Aphrodite** when she is born from the sea. Later poets make him her son, a mischievous winged boy with a bow whose arrows make people fall in love. The Romans called that boy Cupid.",
+    "attributs": [
+      "Wings",
+      "The bow and arrows (in later poets)"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He is one of the oldest beings in the universe.",
+      "He can make even the wise lose their minds.",
+      "The power of love, born just after Chaos."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 116-122, 201-202"
+    ],
+    "fiction": [
+      {
+        "work": "Lore Olympus (2018-2024)",
+        "type": "comic",
+        "note": "Eros is a stylish, kind-hearted young god who helps his friends with their love lives, a far cry from Hesiod's primordial force."
+      }
+    ]
+  },
+  {
+    "id": "hecate",
+    "nom": "Hecate",
+    "autres_noms": [
+      "Hekate"
+    ],
+    "groupe": "God",
+    "role": "Goddess of crossroads, magic and the night",
+    "resume": "**Hecate** is a daughter of the Titans Perses and Asteria. Hesiod sings her praises: Zeus honours her above all, and gives her a share of the earth, the sea and the sky.\n\nIn the Hymn to Demeter, she hears **Persephone** scream and joins **Demeter**'s search, torch in hand. She then becomes Persephone's companion. Later Greeks make her the goddess of crossroads, ghosts and witchcraft, the patron of sorceresses like **Medea**.",
+    "attributs": [
+      "Torches",
+      "Crossroads",
+      "Dogs",
+      "Magic"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "She is at home where three roads meet.",
+      "She carried a torch to help a grieving mother.",
+      "Goddess of magic and crossroads, Persephone's companion."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Hesiod, Theogony 411-452",
+      "Homeric Hymn to Demeter 24-25, 51-61, 438-440"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Hecate is the mentor who raises the heroine Melinoë at the Crossroads and the first boss she fights in training. A fitting role for the goddess of crossroads and witchcraft."
+      },
+      {
+        "work": "Age of Mythology: The Titans (2003)",
+        "type": "game",
+        "note": "Hekate is one of the Atlantean minor gods the player can worship."
+      }
+    ]
+  },
+  {
+    "id": "muses",
+    "nom": "The Muses",
+    "autres_noms": [
+      "Calliope, Clio, Euterpe, Thalia, Melpomene, Terpsichore, Erato, Polyhymnia, Urania"
+    ],
+    "groupe": "God",
+    "role": "The nine goddesses of poetry, music and knowledge",
+    "resume": "The **Muses** are nine sisters, daughters of **Zeus** and **Mnemosyne**, Memory. They sing and dance on Mount Helicon and on **Olympus**, and they inspire poets, musicians and scholars.\n\nHesiod says they came to him while he was tending sheep and gave him the gift of song. Homer opens both the Iliad and the Odyssey by calling on a Muse. Their leader, **Calliope**, is the Muse of epic poetry, and in many stories the mother of **Orpheus**.",
+    "attributs": [
+      "Mount Helicon",
+      "The lyre",
+      "The nine sisters"
+    ],
+    "pere": "zeus",
+    "mere": "mnemosyne",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "Every great poem in Greece starts by calling them.",
+      "There are nine of them, and they are daughters of Memory.",
+      "Goddesses of inspiration, poetry and music."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 1-115",
+      "Homer, Iliad 1.1",
+      "Homer, Odyssey 1.1"
+    ],
+    "fiction": [
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "The Muses are five gospel singers who narrate the film. Fun and memorable, but there are nine in the myths, and they do not sing gospel."
+      }
+    ]
+  },
+  {
+    "id": "moirai",
+    "nom": "The Moirai",
+    "autres_noms": [
+      "The Fates",
+      "Clotho, Lachesis, Atropos"
+    ],
+    "groupe": "God",
+    "role": "The three goddesses of destiny",
+    "resume": "The **Moirai** are three sisters who hand out each mortal's share of life. **Clotho** spins the thread, **Lachesis** measures it, and **Atropos**, the one who cannot be turned, cuts it.\n\nIn Hesiod's main account they are daughters of **Zeus** and **Themis**, the goddess of order. Even the gods treat fate with respect: in Homer, Zeus himself hesitates to save his son Sarpedon against what is fated.",
+    "attributs": [
+      "The spindle",
+      "The thread of life",
+      "The shears"
+    ],
+    "pere": "zeus",
+    "mere": "themis",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "They are three, and one holds scissors.",
+      "Even Zeus hesitates to go against them.",
+      "The Fates who spin, measure and cut the thread of life."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 904-906",
+      "Homer, Iliad 16.431-461"
+    ],
+    "fiction": [
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "The Sisters of Fate are the final obstacle, and Kratos fights Lakhesis and Atropos to change his destiny. Defeating fate is the game's idea; in the myths no one does."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney's Fates share a single eye they pass around, an eye borrowed from the Graeae."
+      },
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "The Fates never appear on screen, but the 'Fated List of Minor Prophecies' tracks what destiny expects from Zagreus."
+      }
+    ]
+  },
+  {
+    "id": "erinyes",
+    "nom": "The Erinyes",
+    "autres_noms": [
+      "The Furies",
+      "Alecto, Megaera, Tisiphone"
+    ],
+    "groupe": "God",
+    "role": "Avengers of blood crimes",
+    "resume": "The **Erinyes** are among the oldest powers in the world. Hesiod says they spring from the drops of blood that fall on **Gaia** when **Kronos** maims **Uranus**. So they are born from a crime against a parent, and that is exactly what they punish.\n\nThey hunt down those who kill their own kin or break sacred oaths, driving them mad. Later poets give them names, **Alecto**, **Megaera** and **Tisiphone**, and snakes in their hair. In Aeschylus they pursue Orestes for killing his mother.",
+    "attributs": [
+      "Whips and torches",
+      "Snakes in their hair",
+      "Bat-like wings"
+    ],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "tartarus",
+    "indices": [
+      "They were born from blood falling on the earth.",
+      "They never let a murderer of his own family rest.",
+      "The Furies, avengers of crimes against kin."
+    ],
+    "lecon": "from-chaos",
+    "sources": [
+      "Hesiod, Theogony 183-185",
+      "Homer, Iliad 9.453-457",
+      "Aeschylus, Eumenides"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Megaera, Alecto and Tisiphone are the bosses of Tartarus, and Megaera has a complicated past with Zagreus. They keep their whips and their role as punishers of the damned."
+      },
+      {
+        "work": "God of War: Ascension (2013)",
+        "type": "game",
+        "note": "The Furies are the main villains, torturing Kratos for breaking his oath to Ares, which fits their old role as avengers of broken oaths."
+      }
+    ]
+  },
+  {
+    "id": "typhon",
+    "nom": "Typhon",
+    "autres_noms": [
+      "Typhoeus"
+    ],
+    "groupe": "Monster",
+    "role": "The greatest monster, Zeus's last enemy",
+    "resume": "After the Titans are beaten, **Gaia** has one more child with Tartarus: **Typhon**. He is enormous, with a hundred snake heads that flash fire from their eyes and make every sound imaginable, from a bull's roar to a puppy's whine.\n\nHe nearly becomes master of the world. **Zeus** fights him alone, sets the earth and sea boiling, blasts all his heads with thunderbolts and hurls him into **Tartarus**. With Echidna, Typhon fathers many monsters, including **Cerberus** and the **Hydra**.",
+    "attributs": [
+      "A hundred snake heads",
+      "Fire and storm winds"
+    ],
+    "pere": null,
+    "mere": "gaia",
+    "conjoints": [],
+    "enfants": [
+      "cerberus",
+      "hydra"
+    ],
+    "monde": "tartarus",
+    "indices": [
+      "He was the last challenge to Zeus's throne.",
+      "A hundred snake heads grew from his shoulders.",
+      "Monster son of Gaia and Tartarus, father of monsters."
+    ],
+    "lecon": "titanomachy",
+    "sources": [
+      "Hesiod, Theogony 306-332, 820-880"
+    ],
+    "fiction": [
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Typhon is the main villain, escaping Tartaros and cursing the gods. In Hesiod, Zeus beats him alone, without any mortal's help."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Typhon is the final boss at the summit of Olympus, a colossus who spawns monsters, and Zeus strikes him with lightning mid-fight."
+      },
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Typhon is imprisoned in a mountain and Kratos tears out his eye. The game calls him a Titan."
+      },
+      {
+        "work": "Titan Quest (2006)",
+        "type": "game",
+        "note": "Typhon, freed by the Telkines, is the final boss of the original game, a huge horned Titan. The game invents his release."
+      }
+    ]
+  },
+  {
+    "id": "python",
+    "nom": "Python",
+    "autres_noms": [
+      "The Delphic serpent"
+    ],
+    "groupe": "Monster",
+    "role": "Monstrous serpent killed by Apollo at Delphi",
+    "resume": "Near a spring at **Delphi** lives a huge, fierce she-serpent who brings death to every creature she meets. The Homeric Hymn calls her a bloated dragon; later Greeks call her **Python**.\n\nThe young **Apollo** shoots her with his arrows. She dies writhing, and her body rots in the sun, which, says the Hymn, is where the name Python comes from (from the Greek for 'to rot'). On that spot Apollo founds his famous oracle.",
+    "attributs": [
+      "Coils and poison",
+      "The spring at Delphi"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "delphi",
+    "indices": [
+      "She lived by a spring and killed everything that came close.",
+      "Her name comes from the way her body rotted.",
+      "Serpent killed by Apollo where he founded his oracle."
+    ],
+    "lecon": "apollo-artemis",
+    "sources": [
+      "Homeric Hymn to Apollo 300-374"
+    ],
+    "fiction": [
+      {
+        "work": "The Trials of Apollo (2016-2020)",
+        "type": "book",
+        "note": "(spoiler) Python has taken back Delphi, and the rematch with a mortal Apollo is the final battle. In the Hymn the serpent stays dead."
+      }
+    ]
+  },
+  {
+    "id": "cerberus",
+    "nom": "Cerberus",
+    "autres_noms": [
+      "The hound of Hades"
+    ],
+    "groupe": "Monster",
+    "role": "The watchdog of the underworld",
+    "resume": "**Cerberus** is the son of **Typhon** and Echidna. Hesiod gives him fifty heads; most later writers settle on three, often with snakes along his back. He guards the gates of **Hades**' kingdom.\n\nHis trick is cruel: he wags his tail at those who come in, but devours anyone who tries to get out. Only a few heroes beat him. **Orpheus** charms him with music, and **Heracles**, for his twelfth labour, wrestles him with bare hands and drags him up to the daylight.",
+    "attributs": [
+      "Three heads (fifty in Hesiod)",
+      "Snakes on his back",
+      "The gates of the underworld"
+    ],
+    "pere": "typhon",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "underworld",
+    "indices": [
+      "He welcomes you in. He never lets you out.",
+      "A hero carried him to the land of the living as his last task.",
+      "The many-headed dog that guards Hades' gates."
+    ],
+    "lecon": "heracles",
+    "sources": [
+      "Hesiod, Theogony 310-312, 769-774",
+      "Apollodorus, Library 2.5.12"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Cerberus is Zagreus's huge, lovable dog: you can pet him, and he blocks the way out until you bring him a treat. Like the myth, he keeps the dead from leaving."
+      },
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Cerberus is the boss of the Fields of Mourning, a terrifying guardian Melinoë has to face."
+      },
+      {
+        "work": "Assassin's Creed Odyssey: The Fate of Atlantis (2019)",
+        "type": "game",
+        "note": "In the Torment of Hades episode, Cerberus is a boss the hero must defeat in the underworld. The game ties him to its own story of Atlantis, not to Heracles's labour."
+      }
+    ]
+  },
+  {
+    "id": "medusa",
+    "nom": "Medusa",
+    "autres_noms": [
+      "The Gorgon"
+    ],
+    "groupe": "Monster",
+    "role": "The mortal Gorgon whose gaze turns to stone",
+    "resume": "**Medusa** is one of the three **Gorgons**, daughters of the sea gods Phorcys and Ceto, who live at the far edge of the world. Her sisters are immortal; she alone can die. Anyone who looks at a Gorgon's face is turned to stone.\n\nIn Hesiod, **Poseidon** lies with her in a soft meadow. **Perseus**, helped by Hermes and Athena, cuts off her head while she sleeps, watching her in his polished shield. From her neck spring the winged horse **Pegasus** and the warrior Chrysaor. Even severed, her head keeps its power, and ends up on Athena's aegis.",
+    "attributs": [
+      "Snakes for hair",
+      "The stone-turning gaze",
+      "Her severed head"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "poseidon"
+    ],
+    "enfants": [
+      "pegasus"
+    ],
+    "monde": null,
+    "indices": [
+      "She was the only mortal among three sisters.",
+      "A winged horse sprang from her neck.",
+      "The Gorgon whose gaze turned people to stone, beheaded by Perseus."
+    ],
+    "lecon": "perseus",
+    "sources": [
+      "Hesiod, Theogony 270-283",
+      "Apollodorus, Library 2.4.2-3"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "Medusa is a boss whose gaze turns Kratos to stone; he rips off her head and uses it as a weapon, as Perseus did against his enemies."
+      },
+      {
+        "work": "Kid Icarus: Uprising (2012)",
+        "type": "game",
+        "note": "Medusa is the 'Goddess of Darkness' and the first great villain, a goddess and schemer rather than a sleeping monster."
+      },
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "Medusa is a legendary boss explained as a creation of the ancient Isu, not a daughter of the sea gods."
+      },
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Dusa, a friendly floating Gorgon head, works as a maid in the House of Hades, a gentle joke on the severed head."
+      }
+    ]
+  },
+  {
+    "id": "pegasus",
+    "nom": "Pegasus",
+    "autres_noms": [],
+    "groupe": "Monster",
+    "role": "The winged horse born from Medusa",
+    "resume": "**Pegasus** springs from the neck of **Medusa** when **Perseus** beheads her, the foal of **Poseidon**. Hesiod says he flies off at once, leaves the earth and goes to live in Zeus's halls, carrying his thunder and lightning.\n\nBefore that, he lets one hero ride him: **Bellerophon**, who tames him with a golden bridle given by Athena and kills the **Chimera** from the sky. When Bellerophon tries to fly up to **Olympus**, Pegasus throws him off and goes on alone.",
+    "attributs": [
+      "Wings",
+      "The golden bridle",
+      "Zeus's thunder"
+    ],
+    "pere": "poseidon",
+    "mere": "medusa",
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "He was born in the moment his mother died.",
+      "He carries Zeus's thunder.",
+      "Winged horse, ridden by Bellerophon against the Chimera."
+    ],
+    "lecon": "perseus",
+    "sources": [
+      "Hesiod, Theogony 280-286, 325",
+      "Apollodorus, Library 2.3.2"
+    ],
+    "fiction": [
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney has Zeus make Pegasus out of clouds as a gift for baby Hercules. In the myths he is born from Medusa and his rider is Bellerophon."
+      },
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Kratos rides Pegasus through the sky in flying battles."
+      },
+      {
+        "work": "Clash of the Titans (1981)",
+        "type": "film",
+        "note": "Perseus tames Pegasus and rides him to save Andromeda, taking Bellerophon's role."
+      }
+    ]
+  },
+  {
+    "id": "minotaur",
+    "nom": "The Minotaur",
+    "autres_noms": [
+      "Asterion"
+    ],
+    "groupe": "Monster",
+    "role": "Bull-headed man in the Labyrinth of Crete",
+    "resume": "King **Minos** of **Crete** fails to sacrifice a magnificent bull that Poseidon sent him. As punishment, his wife Pasiphae falls in love with the bull, and from their union is born the **Minotaur**: a man with a bull's head, whose real name is **Asterion**.\n\nMinos has **Daedalus** build the **Labyrinth** to hide him. Athens must send seven young men and seven young women to be devoured. **Theseus** goes in among them, kills the Minotaur and finds his way out thanks to **Ariadne**'s thread.",
+    "attributs": [
+      "Bull's head",
+      "The Labyrinth"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "crete",
+    "indices": [
+      "He was hidden in a building no one could find their way out of.",
+      "He ate young people sent from Athens.",
+      "Bull-headed monster of Crete, killed by Theseus."
+    ],
+    "lecon": "theseus",
+    "sources": [
+      "Apollodorus, Library 3.1.3-4, 3.15.8",
+      "Apollodorus, Epitome 1.7-9"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Asterius, the Minotaur, teams up with Theseus as the boss of Elysium. Supergiant gives him a name, a soul and a sense of honour, which reverses who the monster is."
+      },
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "A legendary creature fight in a labyrinth on Crete, explained as a creation of the Isu."
+      },
+      {
+        "work": "The Lightning Thief (2005)",
+        "type": "book",
+        "note": "The Minotaur attacks Percy outside Camp Half-Blood, and Percy beats it with one of its own horns."
+      }
+    ]
+  },
+  {
+    "id": "hydra",
+    "nom": "The Hydra of Lerna",
+    "autres_noms": [
+      "The Hydra"
+    ],
+    "groupe": "Monster",
+    "role": "Many-headed water serpent whose heads grow back",
+    "resume": "The **Hydra** is the daughter of **Typhon** and Echidna, raised by **Hera** to destroy **Heracles**. She lives in the marshes of Lerna. Apollodorus gives her nine heads, and the middle one is immortal.\n\nEvery time Heracles cuts off a head, two grow back. His nephew **Iolaus** finds the answer: burn each stump with a torch. Heracles buries the immortal head under a huge rock and dips his arrows in her venom, which makes them deadly.",
+    "attributs": [
+      "Nine heads, one immortal",
+      "Deadly venom",
+      "The marshes of Lerna"
+    ],
+    "pere": "typhon",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "Cut one head off and you get two.",
+      "Its poison made a hero's arrows deadly.",
+      "Many-headed serpent of Lerna, Heracles' second labour."
+    ],
+    "lecon": "heracles",
+    "sources": [
+      "Hesiod, Theogony 313-318",
+      "Apollodorus, Library 2.5.2"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "The boss of Asphodel is Lernie, the Bone Hydra, whose extra heads return in harder runs."
+      },
+      {
+        "work": "God of War (2005)",
+        "type": "game",
+        "note": "Kratos fights a giant sea Hydra on ships and kills it by impaling its head on a mast."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Every head Disney's Hercules cuts becomes three until he buries the beast under rocks. No Iolaus and no torch."
+      },
+      {
+        "work": "Jason and the Argonauts (1963)",
+        "type": "film",
+        "note": "A Hydra guards the Golden Fleece, a role the myths give to a sleepless dragon."
+      }
+    ]
+  },
+  {
+    "id": "scylla-charybdis",
+    "nom": "Scylla and Charybdis",
+    "autres_noms": [],
+    "groupe": "Monster",
+    "role": "The two monsters of the narrow strait",
+    "resume": "On one side of a narrow strait, high in a cliff cave, lives **Scylla**: twelve dangling feet, six long necks, six heads with three rows of teeth. She snatches sailors from passing ships. On the other side, under a fig tree, **Charybdis** swallows the sea three times a day and spits it out again.\n\n**Circe** warns **Odysseus**: better lose six men to Scylla than the whole ship to Charybdis. He steers close to Scylla and watches six of his men taken. Later, alone on a raft, he survives Charybdis by clinging to the fig tree.",
+    "attributs": [
+      "Six heads and three rows of teeth",
+      "The whirlpool",
+      "The fig tree"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "They are two, and you can only avoid one.",
+      "One has six heads, the other is a whirlpool.",
+      "The two monsters of the strait that Odysseus had to pass."
+    ],
+    "lecon": "odyssey",
+    "sources": [
+      "Homer, Odyssey 12.73-126, 12.234-259, 12.426-446"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Scylla, backed by two Sirens, is the boss of the ocean region, staged as a diva in concert."
+      },
+      {
+        "work": "God of War: Ghost of Sparta (2010)",
+        "type": "game",
+        "note": "Scylla attacks Kratos's ship off Atlantis and is the opening boss."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The songs 'Scylla' and 'Charybdis' tell the strait and the hard choices it forces on Odysseus."
+      },
+      {
+        "work": "The Sea of Monsters (2006)",
+        "type": "book",
+        "note": "Percy must sail between Scylla and Charybdis, as in Homer, in a modern setting."
+      }
+    ]
+  },
+  {
+    "id": "polyphemus",
+    "nom": "Polyphemus",
+    "autres_noms": [
+      "The Cyclops"
+    ],
+    "groupe": "Monster",
+    "role": "Man-eating Cyclops, son of Poseidon",
+    "resume": "**Polyphemus** is a giant one-eyed shepherd, son of **Poseidon**, who lives in a cave on the island of the Cyclopes. When **Odysseus** and his men step into his cave, he traps them with a huge boulder and eats two of them for dinner.\n\nOdysseus gets him drunk and says his name is **Nobody**. Then the Greeks blind him with a burning stake. When Polyphemus screams that Nobody is hurting him, his neighbours go home. The Greeks escape under his sheep, but Odysseus shouts out his real name, and Poseidon's curse follows him for ten years.",
+    "attributs": [
+      "One eye",
+      "His flock of sheep",
+      "The boulder at the cave mouth"
+    ],
+    "pere": "poseidon",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He was fooled by someone named Nobody.",
+      "He lost his only eye to a burning stake.",
+      "The Cyclops blinded by Odysseus, son of Poseidon."
+    ],
+    "lecon": "odyssey",
+    "sources": [
+      "Homer, Odyssey 9.105-566",
+      "Homer, Odyssey 1.68-75"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Polyphemus is the boss of the city of Ephyra, a hungry cyclops guarding the port."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The Cyclops Saga retells the cave, the wine and the 'Nobody' trick, and Odysseus shouting his name, faithful to Homer."
+      },
+      {
+        "work": "The Sea of Monsters (2006)",
+        "type": "book",
+        "note": "Rick Riordan's Polyphemus guards the Golden Fleece on his island; the heroes trick him with a 'Nobody' joke."
+      },
+      {
+        "work": "O Brother, Where Art Thou? (2000)",
+        "type": "film",
+        "note": "The Cyclops becomes Big Dan Teague, a one-eyed Bible salesman."
+      }
+    ]
+  },
+  {
+    "id": "sphinx",
+    "nom": "The Sphinx",
+    "autres_noms": [
+      "Phix"
+    ],
+    "groupe": "Monster",
+    "role": "Riddling monster of Thebes",
+    "resume": "The **Sphinx** has the face of a woman, the body of a lion and the wings of a bird. Hera sends her to **Thebes**, where she sits on a rock and asks every passer-by a riddle. Anyone who gets it wrong is eaten.\n\nThe riddle: what walks on four legs, then two, then three? **Oedipus** answers: man, who crawls as a baby, walks upright, then leans on a stick in old age. Beaten, the Sphinx throws herself off her rock, and Thebes makes Oedipus its king.",
+    "attributs": [
+      "Woman's face, lion's body, bird's wings",
+      "The riddle"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "A wrong answer cost your life.",
+      "Four legs, two legs, three legs.",
+      "Winged riddler of Thebes, beaten by Oedipus."
+    ],
+    "lecon": "apollo-artemis",
+    "sources": [
+      "Hesiod, Theogony 326",
+      "Apollodorus, Library 3.5.8",
+      "Sophocles, Oedipus the King"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "The Sphinx is a legendary creature who asks riddles before the fight, but there is no Oedipus and no Thebes."
+      },
+      {
+        "work": "The Battle of the Labyrinth (2008)",
+        "type": "book",
+        "note": "Rick Riordan's Sphinx swaps the classic riddle for a mindless multiple-choice quiz, to Annabeth's fury."
+      }
+    ]
+  },
+  {
+    "id": "perseus",
+    "nom": "Perseus",
+    "autres_noms": [],
+    "groupe": "Hero",
+    "role": "Slayer of Medusa, rescuer of Andromeda",
+    "resume": "**Perseus** is the son of **Zeus**, who visits the imprisoned princess Danae as a shower of gold. Her father Acrisios, warned that a grandson will kill him, throws mother and baby into the sea in a chest. They wash up on Seriphos, where King Polydectes sends Perseus to bring back **Medusa**'s head.\n\nWith Hermes' and Athena's help he tricks the **Graeae**, gets winged sandals, a cap of invisibility and a bag, and beheads Medusa. On the way home he saves **Andromeda** from a sea monster and marries her. Years later, throwing a discus at games, he accidentally kills Acrisios: the prophecy comes true.",
+    "attributs": [
+      "Medusa's head",
+      "Winged sandals",
+      "Cap of invisibility",
+      "Curved sword"
+    ],
+    "pere": "zeus",
+    "mere": null,
+    "conjoints": [
+      "andromeda"
+    ],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "His mother was visited by a shower of gold.",
+      "He never looked his worst enemy in the face.",
+      "Son of Zeus who beheaded Medusa and saved Andromeda."
+    ],
+    "lecon": "perseus",
+    "sources": [
+      "Apollodorus, Library 2.4.1-4",
+      "Hesiod, Theogony 280"
+    ],
+    "fiction": [
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Perseus is a rival seeking the Sisters of Fate, voiced by Harry Hamlin, who played him in 1981. (spoiler) Kratos kills him, pure invention."
+      },
+      {
+        "work": "Clash of the Titans (1981)",
+        "type": "film",
+        "note": "Ray Harryhausen's classic keeps Danae, the Graeae, Medusa in the shield and Andromeda, but adds a Kraken and a rival named Calibos."
+      },
+      {
+        "work": "Clash of the Titans (2010)",
+        "type": "film",
+        "note": "The remake makes Perseus a reluctant demigod fighting Hades, who is not his enemy in the myths."
+      },
+      {
+        "work": "Heroes (2018)",
+        "type": "book",
+        "note": "Stephen Fry opens his book of heroes with Perseus, close to Apollodorus."
+      }
+    ]
+  },
+  {
+    "id": "heracles",
+    "nom": "Heracles",
+    "autres_noms": [
+      "Hercules (Roman)",
+      "Alcides"
+    ],
+    "groupe": "Hero",
+    "role": "The strongest of heroes, who became a god",
+    "resume": "**Heracles**, known to the Romans as Hercules, is the son of **Zeus** and the mortal Alcmene. **Hera** hates him from birth and sends two snakes to his cradle; the baby strangles them. Later she drives him mad, and he kills his own children.\n\nTo atone, he serves King Eurystheus for twelve **labours**, from the Nemean Lion to **Cerberus**. He dies when his wife puts the poisoned robe of the centaur Nessus on him. On his pyre on Mount Oeta, his mortal part burns away: he rises to **Olympus**, makes peace with Hera and marries her daughter Hebe.",
+    "attributs": [
+      "The lion skin",
+      "The club",
+      "The bow and the Hydra-poisoned arrows"
+    ],
+    "pere": "zeus",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "olympus",
+    "indices": [
+      "He strangled snakes in his cradle.",
+      "He did twelve impossible jobs for a cowardly king.",
+      "Strongest hero, son of Zeus, who became a god after his twelve labours."
+    ],
+    "lecon": "heracles",
+    "sources": [
+      "Apollodorus, Library 2.4.8-2.7.7",
+      "Hesiod, Theogony 950-955"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Heracles roams the surface as a gruff, battle-hungry hero who may fight beside Melinoë."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Heracles is one of four heroes corrupted by Typhon, and the player must beat his shadow."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "(spoiler) Hercules is a jealous half-brother of Kratos, and Kratos beats him to death. In myth he becomes a god."
+      },
+      {
+        "work": "Hercules (1997)",
+        "type": "film",
+        "note": "Disney keeps his strength and a Hydra fight, but makes Hera his loving mother and drops the madness."
+      }
+    ]
+  },
+  {
+    "id": "theseus",
+    "nom": "Theseus",
+    "autres_noms": [],
+    "groupe": "Hero",
+    "role": "Hero of Athens, slayer of the Minotaur",
+    "resume": "**Theseus** is the son of Aegeus, king of **Athens**, though some said his real father was Poseidon. Raised far away, he travels to Athens by the dangerous road and clears it of bandits, one after another.\n\nHe volunteers to sail to **Crete** among the young people sent to the **Minotaur**. Princess **Ariadne** falls for him and gives him a ball of thread: he kills the monster and follows the thread out of the **Labyrinth**. But he abandons Ariadne on **Naxos** and forgets to change his black sail for a white one. Seeing the black sail, Aegeus throws himself into the sea.",
+    "attributs": [
+      "The thread of Ariadne",
+      "The black sail",
+      "His father's sword and sandals"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "athens",
+    "indices": [
+      "He found his way out thanks to a ball of thread.",
+      "He forgot to change the colour of a sail.",
+      "Hero of Athens who killed the Minotaur."
+    ],
+    "lecon": "theseus",
+    "sources": [
+      "Apollodorus, Library 3.15.7-8",
+      "Apollodorus, Epitome 1.1-11",
+      "Plutarch, Life of Theseus"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Theseus is the vain, boastful champion of Elysium, fighting beside his best friend Asterius, the Minotaur, which reverses who the monster is."
+      },
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "(spoiler) An older Theseus guards the Steeds of Time, and Kratos kills him."
+      },
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "You can hunt the Minotaur in a labyrinth on Crete as Theseus once did, though Theseus himself does not appear."
+      }
+    ]
+  },
+  {
+    "id": "jason",
+    "nom": "Jason",
+    "autres_noms": [],
+    "groupe": "Hero",
+    "role": "Leader of the Argonauts, seeker of the Golden Fleece",
+    "resume": "**Jason** is the rightful heir of Iolcus, whose throne was stolen by his uncle **Pelias**. When Jason turns up wearing only one sandal, Pelias recognizes the man an oracle warned him about and sends him off to fetch the **Golden Fleece** from far-away Colchis.\n\nJason gathers the greatest heroes on the ship **Argo**. In Colchis, the princess **Medea** falls in love with him; with her magic he yokes fire-breathing bulls, beats the warriors sprung from dragon's teeth, and takes the Fleece while the dragon sleeps. Years later in Corinth, he leaves Medea for a princess, and her revenge destroys him.",
+    "attributs": [
+      "The Argo",
+      "The Golden Fleece",
+      "One sandal"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "medea"
+    ],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He turned up at a feast with one sandal missing.",
+      "He needed a witch's help to win his treasure.",
+      "Leader of the Argonauts, Medea's husband."
+    ],
+    "lecon": "jason-argonauts",
+    "sources": [
+      "Apollonius of Rhodes, Argonautica",
+      "Apollodorus, Library 1.9.16-28",
+      "Euripides, Medea"
+    ],
+    "fiction": [
+      {
+        "work": "Rise of the Argonauts (2008)",
+        "type": "game",
+        "note": "You play Jason, sail the Argo and recruit Hercules and Atalanta, but he hunts the Fleece to bring his murdered bride back to life, an invented motive."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Jason is one of the Greek hero units, strong against myth units. His quest for the Fleece is not part of the campaign."
+      },
+      {
+        "work": "Jason and the Argonauts (1963)",
+        "type": "film",
+        "note": "Ray Harryhausen's classic, with Talos, the Harpies and the skeleton warriors. It stops at a happy escape, leaving out Medea's revenge."
+      }
+    ]
+  },
+  {
+    "id": "bellerophon",
+    "nom": "Bellerophon",
+    "autres_noms": [],
+    "groupe": "Hero",
+    "role": "Rider of Pegasus, slayer of the Chimera",
+    "resume": "**Bellerophon** is a hero of Corinth. Falsely accused by a queen, he is sent to Lycia with a sealed letter asking the king to kill him. The king does not dare, and instead sends him against the **Chimera**, a fire-breathing lion with a goat's head and a snake's tail.\n\nWith a golden bridle from **Athena**, Bellerophon tames **Pegasus** and kills the Chimera from the air. He beats every challenge the king throws at him. But in his pride he tries to fly to **Olympus**: Pegasus throws him, and he ends his life wandering alone.",
+    "attributs": [
+      "Pegasus",
+      "The golden bridle",
+      "The spear with lead"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He carried a letter asking for his own death.",
+      "He fought a fire-breathing beast from the sky.",
+      "Hero who rode Pegasus and killed the Chimera."
+    ],
+    "lecon": "perseus",
+    "sources": [
+      "Homer, Iliad 6.155-205",
+      "Apollodorus, Library 2.3.1-2",
+      "Pindar, Olympian 13; Isthmian 7"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology: Retold (2024)",
+        "type": "game",
+        "note": "Bellerophon is a hero unit who charges into battle on Pegasus, strong against myth units, but the tragic fall is gone."
+      },
+      {
+        "work": "Heroes (2018)",
+        "type": "book",
+        "note": "Stephen Fry tells his rise and fall in a lively style, following the ancient sources."
+      }
+    ]
+  },
+  {
+    "id": "achilles",
+    "nom": "Achilles",
+    "autres_noms": [
+      "Son of Peleus"
+    ],
+    "groupe": "Hero",
+    "role": "The greatest warrior of the Trojan War",
+    "resume": "**Achilles** is the son of the mortal king Peleus and the sea goddess Thetis. He leads the Myrmidons to **Troy** and is the best fighter on either side. He knows his choice: a short life with eternal glory, or a long life forgotten.\n\nIn the Iliad, **Agamemnon** takes his prize, and Achilles refuses to fight. Only the death of his friend **Patroclus**, killed by **Hector**, brings him back. He kills Hector and drags his body, before giving it back to old Priam. After the Iliad, **Paris**'s arrow, guided by Apollo, kills him. The heel story is a late version, never in Homer.",
+    "attributs": [
+      "Armour made by Hephaestus",
+      "The spear from Mount Pelion",
+      "Swift feet"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "troy",
+    "indices": [
+      "He chose a short, glorious life.",
+      "He sulked in his tent while his friends died.",
+      "Greatest Greek warrior at Troy, killer of Hector."
+    ],
+    "lecon": "iliad",
+    "sources": [
+      "Homer, Iliad 1, 9, 16-24",
+      "Apollodorus, Epitome 5.3",
+      "Statius, Achilleid 1.269 (the heel)"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Achilles is Zagreus's weapons trainer, and a side quest reunites him with Patroclus, built on the Iliad's grief."
+      },
+      {
+        "work": "The Song of Achilles (2011)",
+        "type": "book",
+        "note": "Madeline Miller tells his story through Patroclus, here his lover, following the Iliad closely."
+      },
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "Brad Pitt's Achilles sulks, loses Patroclus (his cousin here) and kills Hector. (spoiler) He dies from an arrow in the heel inside Troy."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Achilles is one of the four heroes corrupted by Typhon whom Fenyx must free."
+      }
+    ]
+  },
+  {
+    "id": "hector",
+    "nom": "Hector",
+    "autres_noms": [],
+    "groupe": "Hero",
+    "role": "Prince and defender of Troy",
+    "resume": "**Hector** is the eldest son of King Priam and the great defender of **Troy**. He fights for his city, not for glory, and Homer gives him one of the most human scenes of the Iliad: saying goodbye to his wife Andromache and laughing when his baby son is frightened by his helmet's crest.\n\nHe kills **Patroclus**, and that seals his fate. **Achilles** chases him three times around the walls and kills him. The Iliad ends with Hector's funeral, after Priam walks alone into the Greek camp to beg for his son's body.",
+    "attributs": [
+      "The shining helmet",
+      "The walls of Troy"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "troy",
+    "indices": [
+      "He scared his baby son with his helmet.",
+      "He was chased three times around his own city's walls.",
+      "Trojan prince killed by Achilles."
+    ],
+    "lecon": "iliad",
+    "sources": [
+      "Homer, Iliad 6, 22, 24"
+    ],
+    "fiction": [
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "Eric Bana's Hector is the film's moral heart, close to Homer, though he kills Menelaus, who survives in the myths."
+      },
+      {
+        "work": "Total War Saga: Troy (2020)",
+        "type": "game",
+        "note": "Hector is a playable faction leader, and the sandbox lets him win the war."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "(spoiler) The first song turns on what to do with Hector's baby son, a key moment the ancient sources give to other Greeks."
+      }
+    ]
+  },
+  {
+    "id": "odysseus",
+    "nom": "Odysseus",
+    "autres_noms": [
+      "Ulysses (Roman)",
+      "Nobody"
+    ],
+    "groupe": "Hero",
+    "role": "The cunning king of Ithaca",
+    "resume": "**Odysseus**, Ulysses to the Romans, is king of the small island of **Ithaca**, husband of **Penelope**, and the cleverest of the Greeks. At **Troy** he leads the men hidden in the **wooden horse**, which wins the war.\n\nHis trip home takes ten more years. He blinds the Cyclops **Polyphemus** and angers Poseidon, outwits **Circe**, visits the dead, hears the Sirens tied to his mast and loses every ship and every man. Back in Ithaca at last, disguised as a beggar, he strings his great bow and kills the suitors who have been eating his house bare.",
+    "attributs": [
+      "The great bow",
+      "The wooden horse",
+      "The name 'Nobody'",
+      "Athena's favour"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "penelope"
+    ],
+    "enfants": [],
+    "monde": "ithaca",
+    "indices": [
+      "He once told a monster his name was Nobody.",
+      "His trip home took ten years.",
+      "Cunning king of Ithaca, hero of the Odyssey."
+    ],
+    "lecon": "odyssey",
+    "sources": [
+      "Homer, Odyssey",
+      "Homer, Odyssey 8.492-520"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Odysseus is at the Crossroads as Melinoë's veteran tactician, giving advice after each run. He even keeps an eye on old acquaintances like Scylla, Polyphemus and Circe."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The whole musical follows Odysseus from Troy to Ithaca, with a modern moral arc about mercy and ruthlessness."
+      },
+      {
+        "work": "The Odyssey (2026)",
+        "type": "film",
+        "note": "Christopher Nolan's adaptation stars Matt Damon as Odysseus, with Tom Holland as Telemachus and Anne Hathaway as Penelope."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Odysseus is one of the four heroes corrupted by Typhon; his cunning is the nod to Homer."
+      }
+    ]
+  },
+  {
+    "id": "orpheus",
+    "nom": "Orpheus",
+    "autres_noms": [],
+    "groupe": "Hero",
+    "role": "The musician who went down to the underworld",
+    "resume": "**Orpheus** is the greatest singer who ever lived: when he plays his lyre, animals follow him, trees lean closer, rocks move. He sails with the **Argonauts** and drowns out the Sirens' song with his own.\n\nWhen his wife **Eurydice** dies from a snakebite, he goes down to the underworld. His music charms **Cerberus**, the dead and even **Hades** and **Persephone**, who let her go, on one condition: he must not look back until they are out. Just before the light, he turns around, and loses her forever.",
+    "attributs": [
+      "The lyre",
+      "His voice"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "eurydice"
+    ],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "His music could move stones.",
+      "He looked back one second too soon.",
+      "Singer who went to the underworld for Eurydice."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Virgil, Georgics 4.453-527",
+      "Ovid, Metamorphoses 10.1-77",
+      "Apollonius of Rhodes, Argonautica 4.891-911"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Orpheus is the heartbroken court musician of the House of Hades, and Zagreus can reunite him with Eurydice, a happier ending than any ancient poet allowed."
+      },
+      {
+        "work": "Hadestown (2019)",
+        "type": "music",
+        "note": "Anaïs Mitchell's Tony-winning musical moves the myth to a Depression-era world with Hades as a factory boss. It keeps the ending: Orpheus turns around."
+      },
+      {
+        "work": "Black Orpheus (1959)",
+        "type": "film",
+        "note": "Marcel Camus moves the myth to the carnival of Rio de Janeiro, with Orfeu as a tram driver and guitarist."
+      }
+    ]
+  },
+  {
+    "id": "pandora",
+    "nom": "Pandora",
+    "autres_noms": [
+      "All-gifts"
+    ],
+    "groupe": "Mortal",
+    "role": "The first woman, who opened the jar",
+    "resume": "**Pandora** is Zeus's revenge for the stolen fire. On his orders, **Hephaestus** shapes her from earth and water, **Athena** teaches her weaving, **Aphrodite** gives her charm and **Hermes** a lying tongue. Her name means 'all-gifts'.\n\nShe is sent to **Epimetheus**, who forgets his brother's warning and takes her in. Pandora lifts the lid of a great **jar** (not a box), and all the evils fly out into the world: sickness, toil, sorrow. She slams the lid down just in time to keep one thing inside: **Hope**.",
+    "attributs": [
+      "The jar (pithos)",
+      "Hope, left inside"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "epimetheus"
+    ],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "Every god gave her something.",
+      "She opened a jar, not a box.",
+      "The first woman, who let all evils out into the world."
+    ],
+    "lecon": "prometheus-pandora",
+    "sources": [
+      "Hesiod, Theogony 570-612",
+      "Hesiod, Works and Days 54-105"
+    ],
+    "fiction": [
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Pandora is a young girl created by Hephaestus, linked to the 'box' that holds the power to kill a god. (spoiler) She sacrifices herself, an invention; the game also keeps the late 'box' instead of the jar."
+      },
+      {
+        "work": "Kid Icarus: Uprising (2012)",
+        "type": "game",
+        "note": "Pandora is the Goddess of Calamity, a boss who traps the hero in her labyrinth. The first woman becomes a goddess and a villain."
+      }
+    ]
+  },
+  {
+    "id": "semele",
+    "nom": "Semele",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "Mortal mother of Dionysus",
+    "resume": "**Semele** is a princess of **Thebes**, daughter of King Cadmus. **Zeus** falls in love with her, and she becomes pregnant.\n\nJealous, **Hera** disguises herself and plants a doubt: is her lover really Zeus? Semele makes Zeus swear to grant her a wish, then asks him to appear in all his glory. Bound by his oath, Zeus comes with his thunderbolts, and she burns to death. Zeus saves the baby, **Dionysus**, who later brings his mother up from the underworld to live among the gods.",
+    "attributs": [
+      "Thunder and fire"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "zeus"
+    ],
+    "enfants": [
+      "dionysus"
+    ],
+    "monde": null,
+    "indices": [
+      "She asked to see her lover as he truly was.",
+      "A jealous goddess put the idea in her head.",
+      "Theban princess burned by Zeus's glory, mother of Dionysus."
+    ],
+    "lecon": "hermes-dionysus",
+    "sources": [
+      "Hesiod, Theogony 940-942",
+      "Apollodorus, Library 3.4.3, 3.5.3"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "andromeda",
+    "nom": "Andromeda",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "Princess rescued by Perseus",
+    "resume": "**Andromeda** is the daughter of the king and queen of Ethiopia. Her mother, Cassiopeia, boasts that she is more beautiful than the sea nymphs. Poseidon answers with a flood and a sea monster.\n\nAn oracle says only Andromeda's death will stop it, so she is chained to a rock by the sea. **Perseus**, flying home with Medusa's head, sees her, kills the monster and marries her. She and her family were later placed among the stars as constellations.",
+    "attributs": [
+      "The chains on the rock",
+      "The constellation that bears her name"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "perseus"
+    ],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "She paid for her mother's boasting.",
+      "She was chained to a rock as monster bait.",
+      "Ethiopian princess saved by Perseus, who married her."
+    ],
+    "lecon": "perseus",
+    "sources": [
+      "Apollodorus, Library 2.4.3"
+    ],
+    "fiction": [
+      {
+        "work": "Clash of the Titans (1981)",
+        "type": "film",
+        "note": "Andromeda is chained as an offering to the Kraken, and Perseus saves her on Pegasus. The monster and her rival suitor are invented."
+      },
+      {
+        "work": "Clash of the Titans (2010)",
+        "type": "film",
+        "note": "The remake keeps Andromeda's sacrifice but drops the love story: Perseus does not marry her."
+      }
+    ]
+  },
+  {
+    "id": "ariadne",
+    "nom": "Ariadne",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "Cretan princess who gave Theseus the thread",
+    "resume": "**Ariadne** is the daughter of King **Minos** of **Crete**. When **Theseus** arrives to face the **Minotaur**, her half-brother, she falls in love with him and gives him a ball of thread so he can find his way out of the **Labyrinth**.\n\nShe sails away with him, but on the island of **Naxos**, Theseus abandons her while she sleeps. That is not the end of her story: the god **Dionysus** finds her there and makes her his wife. Hesiod says Zeus made her immortal for him.",
+    "attributs": [
+      "The ball of thread",
+      "Her crown, set among the stars"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "dionysus"
+    ],
+    "enfants": [],
+    "monde": "crete",
+    "indices": [
+      "She betrayed her father for a stranger.",
+      "She woke up alone on a beach.",
+      "Princess of Crete who gave Theseus the thread, later Dionysus's wife."
+    ],
+    "lecon": "theseus",
+    "sources": [
+      "Hesiod, Theogony 947-949",
+      "Apollodorus, Epitome 1.8-9"
+    ],
+    "fiction": [
+      {
+        "work": "Ariadne (2021)",
+        "type": "book",
+        "note": "Jennifer Saint tells the whole story from Ariadne's side, from the Labyrinth to her life with Dionysus."
+      },
+      {
+        "work": "Inception (2010)",
+        "type": "film",
+        "note": "Christopher Nolan names his young maze designer Ariadne, borrowing only the name and the idea of the maze."
+      }
+    ]
+  },
+  {
+    "id": "daedalus",
+    "nom": "Daedalus",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "Genius inventor, builder of the Labyrinth",
+    "resume": "**Daedalus** is the greatest craftsman among mortals, an Athenian exiled to **Crete** after killing his nephew out of jealousy. There he serves King **Minos** and builds the **Labyrinth** to hold the **Minotaur**.\n\nMinos then keeps him prisoner on Crete. So Daedalus builds wings of feathers and wax for himself and his son **Icarus**, and warns him to fly neither too high nor too low. Icarus does not listen. Daedalus reaches safety alone and buries his son.",
+    "attributs": [
+      "The wings of feathers and wax",
+      "The Labyrinth"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "icarus"
+    ],
+    "monde": "crete",
+    "indices": [
+      "He built a prison no one could escape, then escaped himself.",
+      "He made wings for his son.",
+      "Inventor of the Labyrinth and father of Icarus."
+    ],
+    "lecon": "theseus",
+    "sources": [
+      "Ovid, Metamorphoses 8.183-235",
+      "Apollodorus, Library 3.15.8",
+      "Apollodorus, Epitome 1.12-15"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Daedalus never appears, but the 'Daedalus Hammer' lets Zagreus rework his weapons mid-run."
+      },
+      {
+        "work": "The Battle of the Labyrinth (2008)",
+        "type": "book",
+        "note": "(spoiler) Rick Riordan makes Daedalus still alive in an automaton body, hiding in his ever-growing labyrinth."
+      },
+      {
+        "work": "Circe (2018)",
+        "type": "book",
+        "note": "Madeline Miller has Circe meet Daedalus on Crete during the Minotaur's birth, a quiet friendship of her own invention."
+      }
+    ]
+  },
+  {
+    "id": "icarus",
+    "nom": "Icarus",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "The boy who flew too close to the sun",
+    "resume": "**Icarus** is the son of **Daedalus**, prisoner with him on **Crete**. His father builds them wings of feathers held together with wax and gives him one rule: not too low, or the sea spray will soak the feathers; not too high, or the sun will melt the wax.\n\nOnce in the air, Icarus is drunk with flying and climbs toward the sky. The wax melts, the feathers come loose, and he falls into the sea, which still bears his name: the Icarian Sea.",
+    "attributs": [
+      "Wings of feathers and wax"
+    ],
+    "pere": "daedalus",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "crete",
+    "indices": [
+      "His father gave him one simple rule.",
+      "He climbed too high and the wax melted.",
+      "Son of Daedalus who flew too close to the sun."
+    ],
+    "lecon": "theseus",
+    "sources": [
+      "Ovid, Metamorphoses 8.183-235",
+      "Apollodorus, Epitome 1.12-13"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Icarus is a shade who still flies on his wax wings and helps Melinoë with bombing runs, voiced by Asa Butterfield."
+      },
+      {
+        "work": "God of War II (2007)",
+        "type": "game",
+        "note": "Kratos fights Icarus in mid-air and tears off his wings to use them himself. The boy of the myth never meets such a fate."
+      },
+      {
+        "work": "Kid Icarus: Uprising (2012)",
+        "type": "game",
+        "note": "The hero Pit can only fly for five minutes before his wings burn up, a clever echo of Icarus."
+      }
+    ]
+  },
+  {
+    "id": "medea",
+    "nom": "Medea",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "Sorceress of Colchis, wife of Jason",
+    "resume": "**Medea** is a princess of Colchis, granddaughter of the Sun god **Helios** and a priestess of **Hecate**. When **Jason** comes for the **Golden Fleece**, she falls madly in love with him and uses her magic to help him through every trial.\n\nShe flees with him and sacrifices everything for him. Years later in Corinth, Jason leaves her to marry a princess. Medea takes a terrible revenge: she kills the bride with a poisoned robe, then her own children, and escapes in a chariot sent by the Sun.",
+    "attributs": [
+      "Magic herbs and potions",
+      "The chariot of the Sun"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "jason"
+    ],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "She betrayed her own father for a foreign sailor.",
+      "Her revenge was one of the darkest in Greek tragedy.",
+      "Witch of Colchis who helped Jason win the Fleece."
+    ],
+    "lecon": "jason-argonauts",
+    "sources": [
+      "Apollonius of Rhodes, Argonautica 3-4",
+      "Euripides, Medea",
+      "Apollodorus, Library 1.9.23-28"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Medea is one of the mortal figures who help Melinoë, using her fame as a sorceress; her story with Jason stays in the background."
+      },
+      {
+        "work": "Circe (2018)",
+        "type": "book",
+        "note": "(spoiler) Medea visits her aunt Circe with Jason, and Circe sees the darkness to come."
+      },
+      {
+        "work": "Jason and the Argonauts (1963)",
+        "type": "film",
+        "note": "Medea is a temple dancer who helps Jason, and her terrible revenge is left out."
+      }
+    ]
+  },
+  {
+    "id": "eurydice",
+    "nom": "Eurydice",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "Wife of Orpheus, lost twice",
+    "resume": "**Eurydice** is the wife of **Orpheus**. Soon after their wedding, she is bitten by a snake and dies.\n\nOrpheus goes down to the underworld to bring her back, and wins her release from **Hades** and **Persephone**. She follows him up the dark path, silent, still limping from her wound. Just before they reach the light, Orpheus turns to look at her, and she slips back among the dead, with one last faint 'farewell'.",
+    "attributs": [
+      "The snakebite"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "orpheus"
+    ],
+    "enfants": [],
+    "monde": "underworld",
+    "indices": [
+      "She died just after her wedding.",
+      "She walked behind her husband in silence.",
+      "Wife of Orpheus, lost when he looked back."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Virgil, Georgics 4.453-527",
+      "Ovid, Metamorphoses 10.1-77"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Eurydice lives alone in Asphodel, cooking and singing, and Zagreus can help her and Orpheus reconcile."
+      },
+      {
+        "work": "Hadestown (2019)",
+        "type": "music",
+        "note": "Eurydice is a hungry, practical young woman who goes down to Hadestown on her own to survive, a modern twist on her death."
+      }
+    ]
+  },
+  {
+    "id": "oedipus",
+    "nom": "Oedipus",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "King of Thebes who fulfilled the worst prophecy",
+    "resume": "An oracle warns King Laius of **Thebes** that his son will kill him and marry his mother. So the baby **Oedipus** is left on a mountain to die, but he is saved and raised as a prince of Corinth. Hearing the same prophecy as a young man, he flees Corinth.\n\nAt a crossroads he kills an old man in a quarrel: Laius. At Thebes he answers the **Sphinx**'s riddle, becomes king and marries the widowed queen, Jocasta, his own mother. When the truth comes out, Jocasta hangs herself and Oedipus blinds himself.",
+    "attributs": [
+      "The swollen feet",
+      "The answer to the Sphinx's riddle"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "He ran away from a prophecy, straight into it.",
+      "He solved the riddle no one else could.",
+      "King of Thebes who killed his father and married his mother without knowing."
+    ],
+    "lecon": "apollo-artemis",
+    "sources": [
+      "Sophocles, Oedipus the King",
+      "Apollodorus, Library 3.5.7-9",
+      "Homer, Odyssey 11.271-280"
+    ],
+    "fiction": [
+      {
+        "work": "Heroes (2018)",
+        "type": "book",
+        "note": "Stephen Fry tells Oedipus's story among his heroes, close to Sophocles."
+      },
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "Oedipus himself is absent, but you can face the Sphinx and her riddles, the challenge he once solved."
+      }
+    ]
+  },
+  {
+    "id": "paris",
+    "nom": "Paris",
+    "autres_noms": [
+      "Alexander"
+    ],
+    "groupe": "Mortal",
+    "role": "Trojan prince whose choice started the war",
+    "resume": "**Paris** is a son of King Priam of **Troy**. At the wedding of Peleus and Thetis, the goddess of strife throws in a golden apple 'for the most beautiful'. Zeus makes Paris judge between **Hera**, **Athena** and **Aphrodite**.\n\nAphrodite promises him the most beautiful woman in the world, and wins. That woman is **Helen**, the wife of Menelaus of Sparta. Paris carries her off to Troy, and the Greeks sail to get her back. After ten years, it is Paris's arrow, guided by Apollo, that kills **Achilles**.",
+    "attributs": [
+      "The golden apple",
+      "The bow"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "helen"
+    ],
+    "enfants": [],
+    "monde": "troy",
+    "indices": [
+      "He had to pick the winner among three goddesses.",
+      "His prize was someone else's wife.",
+      "Trojan prince who took Helen and killed Achilles with an arrow."
+    ],
+    "lecon": "trojan-war",
+    "sources": [
+      "Apollodorus, Epitome 3.2-3, 5.3",
+      "Homer, Iliad 3"
+    ],
+    "fiction": [
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "Orlando Bloom's Paris takes Helen out of love, with no goddesses involved. (spoiler) He shoots Achilles in the heel during the sack of Troy."
+      },
+      {
+        "work": "Total War Saga: Troy (2020)",
+        "type": "game",
+        "note": "Paris is a playable Trojan leader, an archer as in the myths."
+      }
+    ]
+  },
+  {
+    "id": "helen",
+    "nom": "Helen",
+    "autres_noms": [
+      "Helen of Sparta",
+      "Helen of Troy"
+    ],
+    "groupe": "Mortal",
+    "role": "The most beautiful woman in the world",
+    "resume": "**Helen** is the daughter of **Zeus** and Leda, and the most beautiful woman alive. So many kings want to marry her that they all swear to defend whoever wins her. She marries Menelaus of Sparta.\n\nWhen **Paris** carries her off to **Troy**, that old oath forces all the Greek kings to go to war. In the Iliad she watches the battle from the walls, full of regret. After the city falls, she goes home with Menelaus; in the Odyssey, Telemachus finds them living peacefully in Sparta.",
+    "attributs": [
+      "Her beauty",
+      "The suitors' oath"
+    ],
+    "pere": "zeus",
+    "mere": null,
+    "conjoints": [
+      "paris"
+    ],
+    "enfants": [],
+    "monde": "troy",
+    "indices": [
+      "Her suitors all swore an oath that would cost them dearly.",
+      "A whole fleet sailed to bring her back.",
+      "Queen of Sparta whose flight to Troy started the war."
+    ],
+    "lecon": "trojan-war",
+    "sources": [
+      "Homer, Iliad 3",
+      "Homer, Odyssey 4",
+      "Apollodorus, Epitome 3.1-3"
+    ],
+    "fiction": [
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "Diane Kruger's Helen leaves with Paris out of love; the gods and the suitors' oath disappear."
+      },
+      {
+        "work": "Troy (2020)",
+        "type": "book",
+        "note": "Stephen Fry tells the oath of the suitors and Helen's flight, close to the ancient sources."
+      }
+    ]
+  },
+  {
+    "id": "agamemnon",
+    "nom": "Agamemnon",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "King of Mycenae, leader of the Greeks at Troy",
+    "resume": "**Agamemnon** is king of Mycenae and brother of Menelaus, Helen's husband. He commands the Greek army against **Troy**. When the winds stop his fleet at Aulis, he sacrifices his own daughter **Iphigenia** to **Artemis**.\n\nIn the Iliad, his arrogance nearly costs the Greeks the war: he takes Achilles' prize and **Achilles** stops fighting. After the victory he comes home to Mycenae, where his wife Clytemnestra, who never forgave him for their daughter, murders him.",
+    "attributs": [
+      "The royal sceptre",
+      "Mycenae, rich in gold"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "troy",
+    "indices": [
+      "He sacrificed his daughter for a wind.",
+      "He insulted the best warrior in his own army.",
+      "Commander of the Greeks at Troy, murdered by his wife."
+    ],
+    "lecon": "trojan-war",
+    "sources": [
+      "Homer, Iliad 1",
+      "Homer, Odyssey 11.405-434",
+      "Apollodorus, Epitome 3.21-22, 6.23",
+      "Aeschylus, Agamemnon"
+    ],
+    "fiction": [
+      {
+        "work": "Troy (2004)",
+        "type": "film",
+        "note": "Brian Cox's Agamemnon is a greedy warlord. (spoiler) He is killed in Troy by Briseis, instead of at home by his wife."
+      },
+      {
+        "work": "Total War Saga: Troy (2020)",
+        "type": "game",
+        "note": "Agamemnon is a playable leader who must keep the Greek kings in line."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Agamemnon appears in the campaign at the siege of Troy, beside the game's own hero Arkantos."
+      }
+    ]
+  },
+  {
+    "id": "penelope",
+    "nom": "Penelope",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "The faithful and cunning queen of Ithaca",
+    "resume": "**Penelope** is the wife of **Odysseus** and queen of **Ithaca**. For twenty years she waits for him, while over a hundred suitors move into her palace, eat her food and press her to remarry.\n\nShe is as clever as her husband. She promises to choose once she has finished weaving a shroud, then unpicks her work every night, for three years. When Odysseus returns disguised as a beggar, she sets the test of his bow, and checks the stranger with a secret only the two of them share: their bed is carved from a living olive tree.",
+    "attributs": [
+      "The loom",
+      "The bow of Odysseus",
+      "The olive-tree bed"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "odysseus"
+    ],
+    "enfants": [],
+    "monde": "ithaca",
+    "indices": [
+      "She undid her own work every night.",
+      "More than a hundred men wanted to marry her.",
+      "Odysseus's faithful wife, queen of Ithaca."
+    ],
+    "lecon": "odyssey",
+    "sources": [
+      "Homer, Odyssey 2.93-110, 19, 21, 23"
+    ],
+    "fiction": [
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "Penelope's voice is used by a Siren to lure Odysseus, and the Ithaca Saga ends with their reunion."
+      },
+      {
+        "work": "The Odyssey (2026)",
+        "type": "film",
+        "note": "Anne Hathaway plays Penelope in Christopher Nolan's adaptation."
+      },
+      {
+        "work": "O Brother, Where Art Thou? (2000)",
+        "type": "film",
+        "note": "Penny, Everett's wife, is about to remarry when he gets home, a playful nod to the suitors."
+      }
+    ]
+  },
+  {
+    "id": "sisyphus",
+    "nom": "Sisyphus",
+    "autres_noms": [],
+    "groupe": "Mortal",
+    "role": "The trickster king condemned to roll a boulder",
+    "resume": "**Sisyphus**, king of Corinth, is the craftiest of mortals. He tells on Zeus when the god carries off a river's daughter, and later tricks his way out of death itself.\n\nHis punishment in the underworld is famous. Homer sees him pushing a huge boulder up a hill; every time he nears the top, it rolls back down, and he starts again, forever. His name still means a task that never ends.",
+    "attributs": [
+      "The boulder",
+      "The hill"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "tartarus",
+    "indices": [
+      "He was so clever he cheated death.",
+      "He pushes the same rock up the same hill, forever.",
+      "Trickster king punished with an endless boulder."
+    ],
+    "lecon": "hades-persephone",
+    "sources": [
+      "Homer, Odyssey 11.593-600",
+      "Apollodorus, Library 1.9.3"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "Zagreus meets a cheerful Sisyphus on a break from his boulder, which he calls Bouldy. He becomes a kind, patient friend."
+      },
+      {
+        "work": "The Myth of Sisyphus (1942)",
+        "type": "book",
+        "note": "Albert Camus turns the endless stone into a picture of human life: one must imagine Sisyphus happy."
+      }
+    ]
+  },
+  {
+    "id": "circe",
+    "nom": "Circe",
+    "autres_noms": [],
+    "groupe": "Other",
+    "role": "The witch of Aeaea who turns men into animals",
+    "resume": "**Circe** is a goddess and witch, daughter of the Sun god **Helios**. She lives on the island of **Aeaea**, in a stone house surrounded by tame lions and wolves.\n\nWhen **Odysseus**'s men arrive, she gives them a drugged drink and turns them into pigs. **Hermes** gives Odysseus the herb **moly**, so her magic fails on him. Circe gives the men back their shape, keeps Odysseus for a year as her lover, then gives him precise advice for the dangers ahead: the underworld, the Sirens, Scylla and Charybdis.",
+    "attributs": [
+      "The magic wand",
+      "Potions and herbs",
+      "Tame lions and wolves"
+    ],
+    "pere": "helios",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "indices": [
+      "She lives with tame wolves and lions.",
+      "She turned sailors into pigs.",
+      "Witch of Aeaea, daughter of the Sun, who hosted Odysseus for a year."
+    ],
+    "lecon": "odyssey",
+    "sources": [
+      "Homer, Odyssey 10.133-574, 12.1-150",
+      "Hesiod, Theogony 956-957, 1011-1014"
+    ],
+    "fiction": [
+      {
+        "work": "Hades II (2025)",
+        "type": "game",
+        "note": "Circe is a friendly witch on her island who can make Melinoë bigger or smaller, an old acquaintance rather than a trap."
+      },
+      {
+        "work": "Circe (2018)",
+        "type": "book",
+        "note": "Madeline Miller lets Circe tell her own story, from Helios's halls to her exile on Aeaea."
+      },
+      {
+        "work": "EPIC: The Musical (2022-2024)",
+        "type": "music",
+        "note": "The Circe Saga follows Homer closely, with a fiercer Circe defending her island."
+      }
+    ]
+  }
+]
