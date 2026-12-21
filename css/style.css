@@ -299,7 +299,7 @@ th{color:var(--gold);font-family:var(--serif);font-size:14px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* Gravures noir et blanc : mise en couleur douce (nuit bleue, rouille, parchemin). L'image agrandie reste l'originale. */
-img.nb{filter:url(#teinte)}
+img.nb{filter:url(#t-or)}img.t-feu{filter:url(#t-feu)}img.t-glace{filter:url(#t-glace)}img.t-mer{filter:url(#t-mer)}img.t-foret{filter:url(#t-foret)}img.t-nuit{filter:url(#t-nuit)}img.t-aube{filter:url(#t-aube)}html[data-gravures=off] img.nb{filter:none}
 
 /* ---------- Le Système (niveaux, quêtes, boss) ---------- */
 :root{--sys:#6fe0b4;--sys2:#c3f7df;--sysrgb:111,224,180;--sysbg:rgba(8,24,24,.93)}

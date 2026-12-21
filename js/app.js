@@ -32,16 +32,26 @@ const ph = seed => { const g = D.runes.length ? D.runes.map(r => r.rune).join(''
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
 const petit = m => m.petit || m.fichier;
-function thumb(key) { const m = media(key); return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${m.nb ? ' class="nb"' : ''}>` : ph(key); }
+// Gravures en noir et blanc : une palette selon la scène, appliquée à l'affichage (les fichiers restent d'origine).
+const TEINTES = {
+  feu: 'atli-hall-gehrts surt-dollman2 ragnarok-gehrts brynhild-woken-gehrts sigurd-gram-gehrts loki-flight sigurd-fafnir-rackham mead-pogany',
+  glace: 'frostgiants-king skadi-coll2 skadi-huard2 ull-heine hrungnir-pietsch skrymir-huard2 thor-winge3b',
+  mer: 'aegir-heine njord-sea ran2 hymir-line sinfjotli-odin-gehrts argos-riviere mimir-brindley',
+  foret: 'idun-ward nornes-gehrts2 yggdrasil-heine ask-embla-frolich vidar-coll svadilfari2 sigmunds-sword-gehrts goats-frolich odin-sacrifice-coll freyr-walhall',
+  nuit: 'hermod-dollman2 hel-walhall odin-hel-coll volva-helhound-frolich mani-sol-frolich tyr-feeding loki-children2 thrym-frolich2 loki-sigyn2 odin-fenris-hardy frigg-spinning2',
+  aube: 'freyja-cats frey-lovesick2 skirnir-gerd thor-bride2 gudrun-sigurd-bier-gehrts sif-dollman2 frigg-fulla'
+};
+const teinte = m => { if (!m.nb) return ''; m.t ??= Object.keys(TEINTES).find(t => TEINTES[t].split(' ').some(id => D.medias.images[id] === m)) || 'or'; return ` class="nb t-${m.t}"`; };
+function thumb(key) { const m = media(key); return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>` : ph(key); }
 function figure(key, cls = '') {
   const m = media(key); if (!m) return '';
-  return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${m.nb ? ' class="nb"' : ''}${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
+  return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${teinte(m)}${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
   <figcaption>${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a></figcaption></figure>`;
 }
 function banniere(key, tete) {
   const m = media(key);
   if (!m) return `<header class="banniere nue"><div class="ban-txt">${tete}</div></header>`;
-  return `<header class="banniere"><button class="zoom ban-img" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"${m.nb ? ' class="nb"' : ''}></button>
+  return `<header class="banniere"><button class="zoom ban-img" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"${teinte(m)}></button>
   <div class="ban-txt">${tete}</div></header>
   <p class="credit">${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a> · tap the image to enlarge</p>`;
 }
@@ -645,7 +655,7 @@ function route() {
 /* Clics globaux : vidéos et mondes */
 app.addEventListener('click', e => {
   const z = e.target.closest('.zoom[data-zoom]');
-  if (z) { const d = document.getElementById('loupe'); d.querySelector('img').src = z.dataset.zoom; d.querySelector('img').alt = z.dataset.alt; d.showModal(); return; }
+  if (z) { const d = document.getElementById('loupe'); d.querySelector('img').className = z.querySelector('img')?.className || ''; d.querySelector('img').src = z.dataset.zoom; d.querySelector('img').alt = z.dataset.alt; d.showModal(); return; }
   const b = e.target.closest('.play[data-yt]');
   if (b) { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceWith(f); return; }
   const po = e.target.closest('[data-pop]'); if (po) { J.pop = po.dataset.pop === '1'; saveJ(); toast(J.pop ? 'Pop culture references on.' : 'Pop culture references off. Turn them back on in the Status window.'); route(); return; }
