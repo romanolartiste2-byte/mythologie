@@ -2,7 +2,7 @@
 À relancer après tout ajout de données ou d'images : python3 outils/hors-ligne.py"""
 import json, os
 os.chdir(os.path.join(os.path.dirname(__file__), '..'))
-coeur = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/progression.js', 'js/plus.js', 'js/duel.js', 'manifest.webmanifest', 'img/icone-192.png', 'img/icone-512.png']
+coeur = ['./', 'index.html', 'css/style.css', 'css/tex/ecorce.jpg', 'css/tex/bois.jpg', 'css/tex/argile.jpg', 'css/tex/vernis.jpg', 'js/app.js', 'js/progression.js', 'js/plus.js', 'js/duel.js', 'manifest.webmanifest', 'img/icone-192.png', 'img/icone-512.png']
 for d, _, fs in sorted(os.walk('data')):
     for f in sorted(fs):
         # Les fichiers partiels (-a, -b, -c) servent seulement à fabriquer les fichiers fusionnés.

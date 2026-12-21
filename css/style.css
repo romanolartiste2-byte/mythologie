@@ -565,11 +565,29 @@ html[data-mytho=nordique] body{background:radial-gradient(1200px 500px at 85% -1
 .ch-ok{padding-left:1.4em;margin:12px 0}.ch-ok li{padding:5px 0}
 .non{animation:non .35s}@keyframes non{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 .glo>div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}.glo dt{font-weight:700;font-size:1.1rem}.glo dt span{font-weight:400;opacity:.8}.glo dt em{font-weight:400;font-size:.92rem;color:var(--sys);margin-left:6px}.glo dd{margin:4px 0 0}
-.ar-z{overflow:auto;max-height:72vh;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px;margin:14px 0;overscroll-behavior:contain}.ar-z>div{position:relative}.ar-z svg{position:absolute;inset:0}
-.ar-z path{fill:none;stroke:rgba(255,255,255,.28);stroke-width:1.5}.ar-z path.on{stroke:var(--sys);stroke-width:2.5}
-.ar-n{position:absolute;width:146px;height:46px}.ar-n>button:first-child{display:flex;align-items:center;gap:8px;width:100%;height:100%;padding:3px 14px 3px 4px;border-radius:24px;border:1px solid rgba(255,255,255,.18);background:#171d26;color:inherit;font:inherit;cursor:pointer;text-align:left}
-.ar-n .xp-mini{width:36px;height:36px;flex:none}.ar-n b{font-size:.84rem;line-height:1.1;overflow:hidden;text-overflow:ellipsis}.ar-n.on>button:first-child{border-color:var(--sys)}.ar-n.sel>button:first-child{background:rgba(var(--sysrgb),.22)}
-.ar-p{position:absolute;right:-13px;top:10px;width:26px;height:26px;border-radius:50%;border:1px solid var(--sys);background:#0d1117;color:var(--sys);font-size:.8rem;cursor:pointer;padding:0}.ar-p::after{content:"";position:absolute;inset:-9px}
+/* Arbre généalogique : frêne d'écorce (nordique), olivier de vase peint (grec) */
+.ar-cadre{position:relative;border-radius:16px;overflow:hidden;margin:16px 0;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.ar-z{display:flex;flex-direction:column;overflow:auto;height:min(76vh,860px);overscroll-behavior:contain;cursor:grab;scrollbar-width:thin}.ar-z:active{cursor:grabbing}.ar-z>div{position:relative;flex:none;margin:auto auto 0}.ar-z svg{position:absolute;inset:0;overflow:visible}
+.frene{border:10px solid;border-color:#6b4a2d;background:radial-gradient(ellipse at 50% 100%,#24382f 0,#12201f 42%,#0a1017 100%);box-shadow:inset 0 0 0 2px #241509,0 14px 40px rgba(0,0,0,.45)}
+.vase{border:0;padding:26px 0;background:#1b1513 url(tex/vernis.jpg)}.vase .ar-z{background:url(tex/argile.jpg);height:min(72vh,820px);border-block:3px solid #c4683a}
+.vase::before,.vase::after{content:"";position:absolute;left:0;right:0;height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cpath d='M0 21H22V5H6V15H14V11H10' fill='none' stroke='%23c4683a' stroke-width='2.6'/%3E%3Cpath d='M22 21H26' stroke='%23c4683a' stroke-width='2.6'/%3E%3C/svg%3E") repeat-x}.vase::before{top:0}.vase::after{bottom:0}
+.ar-bois path{fill:url(#ar-t);stroke:#160e08;stroke-width:1.6;stroke-linejoin:round}.ar-jour path{fill:none;stroke:rgba(232,208,170,.3);stroke-width:1.6}
+.vase .ar-bois path{stroke:#1b1513;stroke-width:1}.vase .ar-jour path{stroke:rgba(206,116,68,.75);stroke-width:1.1}.vase .ar-feu{fill:#1b1513}
+.frene .ar-bois{filter:drop-shadow(0 5px 5px rgba(0,0,0,.5))}
+.ar-seve path{fill:none;stroke:#8ff5cb;stroke-width:3.5;stroke-linecap:round;filter:drop-shadow(0 0 5px #6fe0b4)}.vase .ar-seve path{stroke:#fff0d2;stroke-width:3;stroke-dasharray:1 8;filter:none}
+.ar-n{position:absolute;width:0;height:0}.ar-n>button:first-child{position:absolute;left:-59px;top:-33px;width:118px;display:flex;flex-direction:column;align-items:center;padding:0;border:0;background:none;font:inherit;cursor:pointer}
+.ar-m{width:64px;height:64px;border-radius:50%;padding:6px;box-sizing:border-box;background:url(tex/bois.jpg);box-shadow:inset 0 0 0 1.5px #2b1a0d,inset 0 2px 3px 1px rgba(255,220,170,.45),0 4px 8px rgba(0,0,0,.6)}
+.ar-m>span{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px #2b1a0d}.ar-m>span>*{width:100%;height:100%;object-fit:cover;object-position:center 25%;font-size:1.5rem}
+.ar-n b{margin-top:-7px;max-width:112px;padding:3px 9px 4px;font-family:Cinzel,serif;font-size:.86rem;line-height:1.1;text-align:center;color:#fbeed8;background:linear-gradient(rgba(20,10,4,.34),rgba(20,10,4,.5)),url(tex/bois.jpg);border:1px solid #2b1a0d;border-radius:4px;box-shadow:inset 0 1px 0 rgba(255,220,170,.35),0 3px 6px rgba(0,0,0,.5);text-shadow:0 1px 2px #000}
+.vase .ar-m{background:#1b1513;padding:7px;box-shadow:inset 0 0 0 2px #1b1513,inset 0 0 0 3.5px #d47a48}.vase .ar-m>span{box-shadow:0 0 0 1.5px #d47a48}
+.vase .ar-n b{color:#f0a574;background:#1b1513 url(tex/vernis.jpg);border:0;border-radius:2px;box-shadow:inset 0 0 0 1px #1b1513,inset 0 0 0 2px rgba(212,122,72,.7);text-shadow:none;padding:4px 9px 5px}
+.ar-n.rac{z-index:1}.ar-n.rac .ar-m{transform:scale(1.22)}.ar-n.rac b{margin-top:1px}
+.frene .on .ar-m{box-shadow:0 0 0 3px #8ff5cb,0 0 16px #6fe0b4}.vase .on .ar-m{box-shadow:0 0 0 4px #fff0d2}.vase .on b{color:#fff0d2}.ar-n.sel{z-index:2}.ar-n>button:focus-visible{outline:3px solid var(--sys);outline-offset:2px;border-radius:12px}
+.ar-p{position:absolute;left:19px;top:-40px;min-width:26px;height:26px;border-radius:13px;border:2px solid #2b1a0d;background:#d9b278;color:#2b1a0d;font-size:.8rem;font-weight:700;line-height:1;cursor:pointer;padding:0 4px}.ar-p::after{content:"";position:absolute;inset:-7px}.vase .ar-p{background:#f3d5a6;border-color:#1b1513}
+.ar-zoom{position:absolute;right:14px;top:14px;display:grid;gap:8px}.vase .ar-zoom{top:40px}.ar-zoom button{width:44px;height:44px;border-radius:50%;border:2px solid #2b1a0d;background:#d9b278;color:#2b1a0d;font-size:1.4rem;cursor:pointer;line-height:1}
+.ar-fiche{position:absolute;left:12px;bottom:12px;width:min(330px,calc(100% - 24px));box-sizing:border-box;max-height:46%;overflow:auto;padding:14px 48px 14px 16px;border-radius:10px;color:#fbeed8;background:linear-gradient(rgba(16,9,4,.66),rgba(16,9,4,.76)),url(tex/bois.jpg);border:1px solid #2b1a0d;box-shadow:0 6px 24px rgba(0,0,0,.6)}.vase .ar-fiche{bottom:38px;background:#1b1513 url(tex/vernis.jpg);border:2px solid #d47a48}
+.ar-fiche h3{margin:0 0 4px}.ar-fiche p{margin:3px 0;font-size:.94rem}.ar-fiche p span{opacity:.8}.ar-x{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;color:inherit;font-size:1.1rem;cursor:pointer}
+@media (max-width:600px){.frene{border-width:6px}.ar-z{height:68vh}.vase .ar-z{height:64vh}}
 .xp-sac{display:flex;flex-wrap:wrap;gap:6px}.xp-sac span{font-size:.84rem;padding:4px 10px;border-radius:14px;background:rgba(var(--sysrgb),.12)}
 .choix button small{display:block;opacity:.75;margin-top:3px}.xp-res{font-size:1.1rem}
 .du-main{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px;margin:12px 0}

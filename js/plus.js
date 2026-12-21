@@ -212,36 +212,81 @@ function foret() { // chaque personnage apparaît une fois, sous son père, ou s
   const taille = id => 1 + (enf[id] || []).reduce((a, x) => a + taille(x), 0);
   return { par, enf, racines: D.personnages.filter(p => !par[p.id] && enf[p.id]).map(p => ({ id: p.id, n: taille(p.id) })).sort((a, b) => b.n - a.n) };
 }
+/* Dessin : l'ancêtre est au pied, les descendants montent dans les branches.
+   Nordique : un frêne d'écorce. Grec : un olivier en vernis noir sur terre cuite, comme sur un vase. */
+const AR_L = 214, AR_E = 62, AR_R = 96; // hauteur d'un étage, écart minimum, décalage entre voisins
+function placeAr(F) {
+  const pos = {}, libre = []; let der = -AR_E;
+  const lib = (d, r) => (libre[d] ??= [0, 0])[r];
+  const pose = (id, d, x, r) => { pos[id] = { x, d, r }; libre[d][r] = x + AR_E * 2; };
+  const place = (id, d) => {
+    const e = AR.ferme.has(id) ? [] : F.enf[id] || [];
+    if (!e.length) { const a = Math.max(der + AR_E, lib(d, 0)), b = Math.max(der + AR_E, lib(d, 1)), r = b < a ? 1 : 0; der = r ? b : a; pose(id, d, der, r); return [id]; }
+    const bas = e.flatMap(x => place(x, d + 1)); let x = (pos[e[0]].x + pos[e.at(-1)].x) / 2, r = 0;
+    const a = lib(d, 0), b = lib(d, 1); if (x < a && x >= b && e.length < 2) r = 1;
+    const manque = Math.max(0, (r ? b : a) - x);
+    if (manque) { bas.forEach(i => { pos[i].x += manque; const p = pos[i]; libre[p.d][p.r] = Math.max(libre[p.d][p.r], p.x + AR_E * 2); }); der += manque; x += manque; }
+    pose(id, d, x, r); return [id, ...bas];
+  };
+  place(AR.racine, 0); return pos;
+}
+const hasard = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h = Math.imul(h ^ (h >>> 15), 2246822507); h ^= h >>> 13; return (h >>> 0) / 4294967296; }; };
+function brancheAr(x1, y1, x2, y2, e1, e2, R) { // une branche qui s'affine, un peu noueuse
+  const n = 14, pl = [], pr = [], c = [], h = y1 - y2, ph1 = R() * 6, am = Math.min(5, Math.abs(x2 - x1) / 22 + 1.5);
+  const B = t => { const u = 1 - t, cx1 = x1 + (x2 - x1) * .12, cy1 = y1 - h * .5, cx2 = x2 - (x2 - x1) * .1, cy2 = y2 + h * .42; return [u * u * u * x1 + 3 * u * u * t * cx1 + 3 * u * t * t * cx2 + t * t * t * x2 + Math.sin(t * 9 + ph1) * am * Math.sin(t * Math.PI), u * u * u * y1 + 3 * u * u * t * cy1 + 3 * u * t * t * cy2 + t * t * t * y2]; };
+  for (let i = 0; i <= n; i++) { const t = i / n, [x, y] = B(t), [xa, ya] = B(Math.max(0, t - .02)), [xb, yb] = B(Math.min(1, t + .02)), l = Math.hypot(xb - xa, yb - ya) || 1, nx = -(yb - ya) / l, ny = (xb - xa) / l, w = (e1 + (e2 - e1) * Math.pow(t, .6)) / 2 * (1 + (R() - .5) * .16); pl.push([x + nx * w, y + ny * w]); pr.push([x - nx * w, y - ny * w]); c.push([x, y, Math.atan2(yb - ya, xb - xa), w]); }
+  const f = p => p.map(q => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L');
+  return { d: `M${f(pl)}L${f(pr.reverse())}Z`, jour: 'M' + f(pr.slice().reverse().map((q, i) => [q[0] * .6 + c[i][0] * .4, q[1] * .6 + c[i][1] * .4])), axe: 'M' + f(c), c };
+}
+function feuillesAr(c, n, R, G) {
+  let o = ''; for (let k = 0; k < n; k++) { const [x, y, a, w] = c[Math.floor((.25 + R() * .72) * (c.length - 1))], s = R() < .5 ? -1 : 1, deg = a * 57.3 + s * (35 + R() * 45), t = .75 + R() * .55, nx = -Math.sin(a) * w * s * .8, ny = Math.cos(a) * w * s * .8;
+    o += `<use href="#ar-f${G ? '' : 1 + Math.floor(R() * 3)}" transform="translate(${(x + nx).toFixed(1)} ${(y + ny).toFixed(1)}) rotate(${deg.toFixed(0)}) scale(${t.toFixed(2)})"/>`;
+    if (G && R() < .22) o += `<ellipse cx="${(x + nx * 2.4).toFixed(1)}" cy="${(y + ny * 2.4 + 7).toFixed(1)}" rx="4.2" ry="5.6"/>`; }
+  return o;
+}
 function vArbre() {
-  const F = foret(); if (!F.racines.some(r => r.id === AR.racine)) { AR.racine = F.racines[0]?.id; AR.sel = null; }
-  const LX = 176, LY = 58, W = 146, H_ = 46, pos = {}; let y = 0, dmax = 0;
-  const place = (id, d) => { dmax = Math.max(dmax, d); const e = AR.ferme.has(id) ? [] : F.enf[id] || []; if (!e.length) pos[id] = [d, y++]; else { e.forEach(x => place(x, d + 1)); pos[id] = [d, (pos[e[0]][1] + pos[e.at(-1)][1]) / 2]; } };
-  place(AR.racine, 0);
-  const lignee = new Set(); for (let x = AR.sel; x; x = F.par[x]) lignee.add(x);
-  const X = d => d * LX + 4, Y = r => r * LY + 4, haut = y * LY + 8, large = (dmax + 1) * LX;
-  const traits = Object.keys(pos).filter(i => pos[F.par[i]]).map(i => { const [a, b] = pos[F.par[i]], [c, d] = pos[i], x1 = X(a) + W, y1 = Y(b) + H_ / 2, x2 = X(c), y2 = Y(d) + H_ / 2, m = (x1 + x2) / 2; return `<path class="${lignee.has(i) ? 'on' : ''}" d="M${x1} ${y1}H${m}V${y2}H${x2}"/>`; }).join('');
-  const noeuds = Object.entries(pos).map(([i, [d, r]]) => { const p = P(i), n = (F.enf[i] || []).length; return `<div class="ar-n ${lignee.has(i) ? 'on' : ''} ${AR.sel === i ? 'sel' : ''}" style="left:${X(d)}px;top:${Y(r)}px"><button data-ar="${esc(i)}"><span class="xp-mini">${thumb('perso:' + i)}</span><b>${esc(p.nom)}</b></button>${n ? `<button class="ar-p" data-arp="${esc(i)}" aria-expanded="${!AR.ferme.has(i)}" aria-label="${AR.ferme.has(i) ? 'Show' : 'Hide'} the children of ${esc(p.nom)}">${AR.ferme.has(i) ? n : '−'}</button>` : ''}</div>`; }).join('');
-  return `<a class="retour" href="#personnages">← Gods and creatures</a><h1>Family tree</h1><p>Tap a name to see the whole family. Tap the small round button to fold a branch.</p>
-    <div class="chips">${F.racines.map(r => `<button class="chip simple ${r.id === AR.racine ? 'on' : ''}" data-arr="${esc(r.id)}">${esc(P(r.id).nom)} · ${r.n}</button>`).join('')}</div>
-    <div id="arF">${ficheAr()}</div><div class="ar-z" id="arZ" tabindex="0" aria-label="Family tree, scroll to explore"><div style="width:${large}px;height:${haut}px"><svg width="${large}" height="${haut}" aria-hidden="true">${traits}</svg>${noeuds}</div></div>
+  const F = foret(), G = MYTHO === 'grecque'; if (!F.racines.some(r => r.id === AR.racine)) { AR.racine = F.racines[0]?.id; AR.sel = null; }
+  const pos = placeAr(F), ids = Object.keys(pos), lignee = new Set(); for (let x = AR.sel; x; x = F.par[x]) lignee.add(x);
+  const nb = {}, compte = i => nb[i] ??= 1 + (F.enf[i] || []).filter(x => pos[x]).reduce((a, x) => a + compte(x), 0); ids.forEach(compte);
+  const dmax = Math.max(...ids.map(i => pos[i].d)), sol = 150, marge = 90, xs = ids.map(i => pos[i].x), x0 = Math.min(...xs), util = Math.max(...xs) - x0 + marge * 2, large = Math.max(util, 700), dec = (large - util) / 2 + marge - x0, haut = (dmax + 1) * AR_L + sol + 40;
+  const X = i => pos[i].x + dec, Y = i => haut - sol - 60 - pos[i].d * AR_L - pos[i].r * AR_R; // centre du médaillon
+  const ep = i => 4 + 5.2 * Math.sqrt(nb[i]), rac = AR.racine, xr = X(rac), yr = Y(rac), er = ep(rac) + 12;
+  let bois = '', jour = '', feu = '', seve = '';
+  const R0 = hasard(rac), tronc = brancheAr(xr, haut - 26, xr, yr + 10, er * 1.55, er, R0); bois += `<path d="${tronc.d}"/>`; jour += `<path d="${tronc.jour}"/>`;
+  [-1, 1, -.55, .6, .1].forEach((k, n) => { const b = brancheAr(xr + k * er * .35, haut - 62, xr + k * (120 + er * 2.2), haut + 6 - n % 2 * 12, er * .75, 3, R0); bois += `<path d="${b.d}"/>`; jour += `<path d="${b.jour}"/>`; });
+  // les grosses branches d'abord, pour que les fines passent devant
+  ids.filter(i => pos[F.par[i]]).sort((a, b) => nb[b] - nb[a]).forEach(i => { const p = F.par[i], R = hasard(i), b = brancheAr(X(p), Y(p) + 6, X(i), Y(i) + 26, Math.min(ep(p), ep(i) + 5), ep(i), R), n = nb[i] < 2 ? 9 : 6; bois += `<path d="${b.d}"/>`; jour += `<path d="${b.jour}"/>`; feu += feuillesAr(b.c, n, R, G); if (lignee.has(i)) seve += `<path d="${b.axe}"/>`; });
+  const defs = `<defs><pattern id="ar-t" width="256" height="256" patternUnits="userSpaceOnUse"><image href="css/tex/${G ? 'vernis' : 'ecorce'}.jpg" width="256" height="256"/></pattern>${G ? '<path id="ar-f" d="M0 0C6-7 19-7 27 0C19 6 6 6 0 0Z"/>' : ['#5f8a4c', '#86a452', '#b98a3c'].map((c, i) => `<g id="ar-f${i + 1}"><path d="M0 0C5-9 17-10 25-1C17 8 5 8 0 0Z" fill="${c}" stroke="#1d2a18" stroke-width=".8"/><path d="M1 0L22-1" stroke="#1d2a18" stroke-width=".7"/></g>`).join('')}</defs>`;
+  const noeuds = ids.map(i => { const p = P(i), n = (F.enf[i] || []).length, f = AR.ferme.has(i); return `<div class="ar-n ${lignee.has(i) ? 'on' : ''} ${AR.sel === i ? 'sel' : ''} ${i === rac ? 'rac' : ''}" style="left:${X(i).toFixed(0)}px;top:${Y(i).toFixed(0)}px"><button data-ar="${esc(i)}"><span class="ar-m"><span>${thumb('perso:' + i)}</span></span><b>${esc(p.nom)}</b></button>${n ? `<button class="ar-p" data-arp="${esc(i)}" aria-expanded="${!f}" aria-label="${f ? 'Show' : 'Hide'} the children of ${esc(p.nom)}">${f ? '+' + n : '−'}</button>` : ''}</div>`; }).join('');
+  return `<a class="retour" href="#personnages">← Gods and creatures</a><h1>Family tree</h1><p>The ancestor stands at the foot of the tree, and the descendants grow in the branches. Tap a portrait to follow its bloodline.</p>
+    <div class="chips">${F.racines.map(r => `<button class="chip simple ${r.id === rac ? 'on' : ''}" data-arr="${esc(r.id)}">${esc(P(r.id).nom)} · ${r.n}</button>`).join('')}</div>
+    <div class="ar-cadre ${G ? 'vase' : 'frene'}"><div class="ar-z" id="arZ" tabindex="0" aria-label="Family tree, scroll to explore"><div style="width:${large.toFixed(0)}px;height:${haut}px;zoom:${AR.zoom}">
+      <svg width="${large.toFixed(0)}" height="${haut}" aria-hidden="true">${defs}<g class="ar-bois">${bois}</g><g class="ar-jour">${jour}</g><g class="ar-seve">${seve}</g><g class="ar-feu">${feu}</g></svg>${noeuds}</div></div>
+      <div class="ar-zoom"><button data-arz="1" aria-label="Zoom in">+</button><button data-arz="-1" aria-label="Zoom out">−</button></div>${ficheAr()}</div>
     <p class="meta">Each figure appears once, under the father when the app has him, otherwise under the mother. Ancient sources often disagree: this tree follows the versions used in the lessons.</p>`;
 }
+AR.zoom = innerWidth < 600 ? .8 : .75;
 function ficheAr() {
-  const p = P(AR.sel); if (!p) return ''; const f = famille(p), l = (t, xs) => xs.length ? `<p><span class="meta">${t}:</span> ${xs.map(x => `<button class="lien-btn" data-ar="${esc(x.id)}">${esc(x.nom)}</button>`).join(', ')}</p>` : '';
-  return `<div class="encadre"><h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p>${l('Parents', f.parents)}${l('Partners', f.conjoints)}${l('Children', f.enfants)}<a href="#perso-${esc(p.id)}">Open the profile</a></div>`;
+  const p = P(AR.sel); if (!p) return ''; const f = famille(p), l = (t, xs) => xs.length ? `<p><span>${t}:</span> ${xs.map(x => `<button class="lien-btn" data-ar="${esc(x.id)}">${esc(x.nom)}</button>`).join(', ')}</p>` : '';
+  return `<div class="ar-fiche"><button class="ar-x" data-arx aria-label="Close">✕</button><h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p>${l('Parents', f.parents)}${l('Partners', f.conjoints)}${l('Children', f.enfants)}<a href="#perso-${esc(p.id)}">Open the profile</a></div>`;
 }
-function redessineAr(centre) {
-  const z = document.getElementById('arZ'), s = z && [z.scrollLeft, z.scrollTop]; app.innerHTML = vArbre(); const n = document.getElementById('arZ'); if (s) [n.scrollLeft, n.scrollTop] = s;
-  const c = centre && n.querySelector('.sel'); if (c) n.scrollTo({ left: c.offsetLeft - n.clientWidth / 2 + 73, top: c.offsetTop - n.clientHeight / 2 });
-}
+function centreAr(sel) { const n = document.getElementById('arZ'), c = n?.querySelector(sel); if (!c) return; const a = c.getBoundingClientRect(), z = n.getBoundingClientRect(); n.scrollLeft += a.left + a.width / 2 - z.left - z.width / 2; n.scrollTop += a.top + a.height / 2 - z.top - z.height * (sel === '.rac' ? .76 : .4); }
+function redessineAr(vers) { const z = document.getElementById('arZ'), s = z && [z.scrollLeft, z.scrollTop], y = scrollY; app.innerHTML = vArbre(); scrollTo(0, y); const n = document.getElementById('arZ'); if (vers) centreAr(vers); else if (s) [n.scrollLeft, n.scrollTop] = s; }
 app.addEventListener('click', e => {
-  const r = e.target.closest('[data-arr]'), q = e.target.closest('[data-arp]'), a = e.target.closest('[data-ar]');
-  if (r) { AR.racine = r.dataset.arr; AR.sel = null; return redessineAr(); }
-  if (q) { const i = q.dataset.arp; AR.ferme.has(i) ? AR.ferme.delete(i) : AR.ferme.add(i); return redessineAr(); }
+  const r = e.target.closest('[data-arr]'), q = e.target.closest('[data-arp]'), a = e.target.closest('[data-ar]'), z = e.target.closest('[data-arz]');
+  if (r) { AR.racine = r.dataset.arr; AR.sel = null; return redessineAr('.rac'); }
+  if (z) { AR.zoom = Math.min(1.35, Math.max(.35, +(AR.zoom + .2 * z.dataset.arz).toFixed(2))); return redessineAr(AR.sel ? '.sel' : '.rac'); }
+  if (e.target.closest('[data-arx]')) { AR.sel = null; return redessineAr(); }
+  if (q) { const i = q.dataset.arp; AR.ferme.has(i) ? AR.ferme.delete(i) : AR.ferme.add(i); redessineAr(); return centreAr(`[data-arp="${CSS.escape(i)}"]`); }
   if (!a) return; const F = foret(); let x = a.dataset.ar; AR.sel = x; while (F.par[x]) { x = F.par[x]; AR.ferme.delete(x); }
-  const dedans = F.enf[x]; if (dedans) AR.racine = x; redessineAr(!!dedans);
+  if (F.enf[x]) AR.racine = x; redessineAr('.sel');
+});
+// À la souris, on attrape l'arbre pour le déplacer
+app.addEventListener('pointerdown', e => {
+  const z = e.target.closest('#arZ'); if (!z || e.pointerType !== 'mouse' || e.target.closest('button')) return; const x = e.clientX + z.scrollLeft, y = e.clientY + z.scrollTop; e.preventDefault();
+  const m = v => { z.scrollLeft = x - v.clientX; z.scrollTop = y - v.clientY; }, f = () => { removeEventListener('pointermove', m); removeEventListener('pointerup', f); }; addEventListener('pointermove', m); addEventListener('pointerup', f);
 });
 
 const VUES_PLUS = { stats: vStats, survie: vSurvie, chronologie: vChrono, glossaire: vGlossaire, arbre: vArbre };
-const APRES_PLUS = {};
+const APRES_PLUS = { arbre: () => centreAr(AR.sel ? '.sel' : '.rac') };
 const JEUX_PLUS = [['duel', 'Card duel', 'A turn-based card battle against the computer, with your own cards.'], ['survie', 'Survival', 'Three hearts, endless questions, less and less time.'], ['chronologie', 'In order', 'Put the events of a myth back in order, against the clock.'], ['glossaire', 'Glossary', 'Old words, what they mean and how to say them.'], ['arbre', 'Family tree', 'Who is whose child? Explore the great families.']];
