@@ -1,0 +1,254 @@
+[
+  {
+    "id": "odin-zeus",
+    "n": {
+      "nom": "Odin",
+      "perso": "odin"
+    },
+    "g": {
+      "nom": "Zeus",
+      "perso": "zeus"
+    },
+    "lien": "Both are the ruling father of their gods and carry a spear or a thunderbolt as a sign of kingship; both have many children among the gods.",
+    "diff": "Odin is a seeker: he gives an eye at Mimir's well and hangs nine nights on the tree to win wisdom and runes, and he knows he will die at Ragnarok. Zeus wins his throne by force and cunning (he swallows Metis), and his rule is lasting.",
+    "source": "Prose Edda (Gylfaginning); Havamal; Voluspa; Hesiod, Theogony"
+  },
+  {
+    "id": "thor-heracles",
+    "n": {
+      "nom": "Thor",
+      "perso": "thor"
+    },
+    "g": {
+      "nom": "Heracles",
+      "perso": "heracles"
+    },
+    "lien": "Both are enormously strong champions who spend their lives fighting monsters and giants for the benefit of gods and people.",
+    "diff": "Thor is a god, defender of Asgard, and his fights are repeated, not a sentence to serve. Heracles is a mortal son of Zeus who performs labours as penance, and is made a god only after his death on the pyre.",
+    "source": "Prose Edda (Gylfaginning, Skaldskaparmal); Thrymskvida; Apollodorus, Library 2"
+  },
+  {
+    "id": "loki-hermes",
+    "n": {
+      "nom": "Loki",
+      "perso": "loki"
+    },
+    "g": {
+      "nom": "Hermes",
+      "perso": "hermes"
+    },
+    "lien": "Both are clever tricksters who steal, lie and talk their way out of trouble, and both move between the world of gods and other realms.",
+    "diff": "Hermes stays a loyal Olympian: messenger, herald and guide of souls, who steals Apollo's cattle as a baby and is forgiven. Loki's tricks turn darker (he arranges Baldr's death), and he is bound until Ragnarok, when he fights against the gods.",
+    "source": "Prose Edda (Gylfaginning); Lokasenna; Homeric Hymn to Hermes; Apollodorus 3"
+  },
+  {
+    "id": "fenrir-cerberus",
+    "n": {
+      "nom": "Fenrir",
+      "perso": "fenrir"
+    },
+    "g": {
+      "nom": "Cerberus",
+      "perso": "cerberus"
+    },
+    "lien": "Both are monstrous beasts tied to the world of the dead and to the gods' fear of what they could do.",
+    "diff": "Cerberus guards the gates of Hades and is only dragged to the surface by Heracles, then returned. Fenrir is a wolf, son of Loki, bound with Gleipnir at the cost of Tyr's hand, who will break free at Ragnarok and kill Odin.",
+    "source": "Prose Edda (Gylfaginning); Voluspa; Hesiod, Theogony 310-312; Apollodorus 2.5.12"
+  },
+  {
+    "id": "hel-hades",
+    "n": {
+      "nom": "Hel",
+      "perso": "hel"
+    },
+    "g": {
+      "nom": "Hades",
+      "perso": "hades"
+    },
+    "lien": "Both rule the realm of the dead and are the names given to the place itself.",
+    "diff": "Hades is a brother of Zeus, a stern but just king with a wife, Persephone, and he is not evil. Hel is a daughter of Loki, set over Niflheim by Odin, described as half living, half corpse-coloured; her hall is not a punishment for all.",
+    "source": "Prose Edda (Gylfaginning 34); Hesiod, Theogony; Homeric Hymn to Demeter"
+  },
+  {
+    "id": "ragnarok-titanomachy",
+    "n": {
+      "nom": "Ragnarok",
+      "perso": null
+    },
+    "g": {
+      "nom": "Titanomachy",
+      "perso": null
+    },
+    "lien": "Both are great wars between generations or sides of divine beings, ending with gods fighting giants or monsters, and with cosmic disorder.",
+    "diff": "They are not mirrors. Ragnarok is the end: many gods and giants die and the world sinks, then returns green. The Titanomachy is a beginning: Zeus and his siblings overthrow the Titans and found the order that still stands.",
+    "source": "Voluspa; Prose Edda (Gylfaginning 51-53); Hesiod, Theogony 617-735"
+  },
+  {
+    "id": "ginnungagap-chaos",
+    "n": {
+      "nom": "Ginnungagap",
+      "perso": null
+    },
+    "g": {
+      "nom": "Chaos",
+      "perso": "chaos"
+    },
+    "lien": "Both are the primal emptiness or gap from which the world begins, before any gods exist.",
+    "diff": "Ginnungagap lies between the fire of Muspell and the ice of Niflheim, and life arises where they meet. In Hesiod, Chaos simply comes first, and from it and Gaia come other powers.",
+    "source": "Voluspa 3; Prose Edda (Gylfaginning 4-5); Hesiod, Theogony 116-123"
+  },
+  {
+    "id": "ymir-gaia",
+    "n": {
+      "nom": "Ymir",
+      "perso": "ymir"
+    },
+    "g": {
+      "nom": "Gaia",
+      "perso": "gaia"
+    },
+    "lien": "Both are the origin of the world's substance and of whole peoples of beings (giants for Ymir, Titans and Giants for Gaia).",
+    "diff": "Ymir is a giant who is killed by Odin, Vili and Ve, and his body becomes the earth, sea and sky. Gaia is the living earth, who is never killed but gives birth to Uranus and the Titans, and plots with her sons against Uranus.",
+    "source": "Prose Edda (Gylfaginning 5-8); Voluspa; Hesiod, Theogony 116-182"
+  },
+  {
+    "id": "yggdrasil-cosmos",
+    "n": {
+      "nom": "Yggdrasil",
+      "perso": null
+    },
+    "g": {
+      "nom": "The Greek cosmos (sky, earth, Tartarus)",
+      "perso": null
+    },
+    "lien": "Both give a layered picture of the universe, with gods, humans and the dead in different regions.",
+    "diff": "Yggdrasil is one living ash tree holding nine worlds, gnawed by Nidhogg. The Greek cosmos has no tree: Hesiod describes a bronze anvil falling nine days from sky to earth and nine more from earth to Tartarus.",
+    "source": "Voluspa; Grimnismal; Prose Edda (Gylfaginning 15-16); Hesiod, Theogony 722-725"
+  },
+  {
+    "id": "nornes-moirai",
+    "n": {
+      "nom": "The Norns",
+      "perso": "nornes"
+    },
+    "g": {
+      "nom": "The Moirai",
+      "perso": "moirai"
+    },
+    "lien": "Both are three female powers who apportion the fate of gods and mortals.",
+    "diff": "The Norns live by the well of Urd beneath Yggdrasil, and carve fate, even for gods. The Moirai (Clotho, Lachesis, Atropos) spin, measure and cut the thread of life, and in the Iliad even Zeus, tempted to save his son Sarpedon, lets fate stand.",
+    "source": "Voluspa 20; Prose Edda (Gylfaginning 15); Hesiod, Theogony 217-222, 904-906; Homer, Iliad 16"
+  },
+  {
+    "id": "valhalla-elysium",
+    "n": {
+      "nom": "Valhalla",
+      "perso": null
+    },
+    "g": {
+      "nom": "Elysium",
+      "perso": null
+    },
+    "lien": "Both are a blessed afterlife for some of the dead, a reward set apart from the common underworld.",
+    "diff": "Valhalla is a hall where warriors chosen by the Valkyries feast and fight each day, waiting to join Odin at Ragnarok. Elysium (Odyssey 4) is a plain of easy life, where few go, such as Menelaus as husband of Helen, with no battle to come.",
+    "source": "Grimnismal; Prose Edda (Gylfaginning 38); Homer, Odyssey 4.561-569; Hesiod, Works and Days 166-173"
+  },
+  {
+    "id": "frigg-hera",
+    "n": {
+      "nom": "Frigg",
+      "perso": "frigg"
+    },
+    "g": {
+      "nom": "Hera",
+      "perso": "hera"
+    },
+    "lien": "Both are the wife of the chief god and queen among the gods, tied to marriage and motherhood.",
+    "diff": "Hera is a jealous and ruthless enemy of Zeus's lovers and children, such as Heracles. Frigg is a mother who tries to save her son Baldr by making everything swear not to hurt him, and she is known as one who knows fate but does not speak it.",
+    "source": "Prose Edda (Gylfaginning 35, 49); Lokasenna 29; Homer, Iliad 1, 14; Apollodorus 2"
+  },
+  {
+    "id": "freyja-aphrodite",
+    "n": {
+      "nom": "Freyja",
+      "perso": "freyja"
+    },
+    "g": {
+      "nom": "Aphrodite",
+      "perso": "aphrodite"
+    },
+    "lien": "Both are goddesses of love and beauty, with a necklace or girdle that charms others.",
+    "diff": "Aphrodite is born from sea foam (Hesiod) and is mostly love and desire. Freyja is a Vanir goddess who also practises magic (seidr) and receives half of the warriors slain in battle, and she weeps tears of red gold for her missing husband Od.",
+    "source": "Prose Edda (Gylfaginning 35); Grimnismal 14; Hesiod, Theogony 188-206; Homeric Hymn to Aphrodite"
+  },
+  {
+    "id": "baldr-achilles",
+    "n": {
+      "nom": "Baldr",
+      "perso": "baldr"
+    },
+    "g": {
+      "nom": "Achilles",
+      "perso": "achilles"
+    },
+    "lien": "Both are beloved, shining figures doomed to die young, and both deaths are deeply mourned.",
+    "diff": "Baldr is an innocent, killed by his blind brother Hod through Loki's trick with mistletoe, and his death starts the road to Ragnarok. Achilles chooses a short life with glory in the Iliad; the heel story is a later addition, not Homer.",
+    "source": "Voluspa 31-33; Prose Edda (Gylfaginning 49); Homer, Iliad 9, 22"
+  },
+  {
+    "id": "jormungand-typhon",
+    "n": {
+      "nom": "Jormungandr",
+      "perso": "jormungand"
+    },
+    "g": {
+      "nom": "Typhon",
+      "perso": "typhon"
+    },
+    "lien": "Both are colossal serpent-like monsters who face the thunder god in a decisive fight.",
+    "diff": "Jormungandr is a child of Loki who circles Midgard biting his tail, and he is killed by Thor at Ragnarok, who then dies of his venom. Typhon attacks Olympus and is thrown under Etna or into Tartarus by Zeus, so the order survives.",
+    "source": "Prose Edda (Gylfaginning 34, 51); Hymiskvida; Hesiod, Theogony 820-880"
+  },
+  {
+    "id": "mjolnir-thunderbolt",
+    "n": {
+      "nom": "Mjolnir",
+      "perso": null
+    },
+    "g": {
+      "nom": "Zeus's thunderbolt",
+      "perso": null
+    },
+    "lien": "Both are a weapon of the sky-god linked to thunder and forged by skilled craftsmen.",
+    "diff": "Mjolnir is a hammer made by the dwarfs Brokk and Eitri, which returns to Thor's hand and also blesses weddings. The thunderbolt was given to Zeus by the Cyclopes, whom he freed from Tartarus.",
+    "source": "Prose Edda (Skaldskaparmal); Thrymskvida; Hesiod, Theogony 501-506"
+  },
+  {
+    "id": "sleipnir-pegasus",
+    "n": {
+      "nom": "Sleipnir",
+      "perso": "sleipnir"
+    },
+    "g": {
+      "nom": "Pegasus",
+      "perso": "pegasus"
+    },
+    "lien": "Both are supernatural horses of a god or hero, with a strange birth.",
+    "diff": "Sleipnir is Odin's eight-legged mount, born from Loki as a mare, and Hermod borrows him to ride to Hel. Pegasus is a winged horse born from Medusa's blood after Perseus kills her, ridden by Bellerophon, and carries Zeus's thunderbolt.",
+    "source": "Prose Edda (Gylfaginning 42, 49); Hesiod, Theogony 280-286; Apollodorus 2.3.2"
+  },
+  {
+    "id": "aesir-vanir-titanomachy",
+    "n": {
+      "nom": "The Aesir-Vanir war",
+      "perso": null
+    },
+    "g": {
+      "nom": "The Titanomachy",
+      "perso": null
+    },
+    "lien": "Both are a war among divine families at the start of the world, between two groups of gods.",
+    "diff": "The Aesir-Vanir war ends in a truce, with hostages (Njord and Freyr to the Aesir) and a shared place among the gods. The Titanomachy ends in total victory for the Olympians, with the Titans imprisoned in Tartarus.",
+    "source": "Voluspa 21-24; Prose Edda (Skaldskaparmal, Ynglinga saga 4); Hesiod, Theogony 617-735"
+  }
+]

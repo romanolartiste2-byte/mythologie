@@ -1,10 +1,9 @@
-{
 /* Le Puits de Mímir : moteur de l'appli. Données dans data/<mythologie>/*.json */
 const MYTHOS = { nordique: 'Norse', grecque: 'Greek' };
 let MYTHO = 'nordique';
 try { const m = localStorage.getItem('mytho-choix'); if (MYTHOS[m]) MYTHO = m; } catch (e) {}
 const T = k => D.jeu.textes?.[k] ?? '';
-const FINAL = () => (D.jeu.boss || []).find(b => !b.chapitre);
+const FINAL = () => (D.jeu.boss || []).find(b => !b.chapitre && !b.secret);
 function changerMytho(m) { if (!MYTHOS[m] || m === MYTHO) return; try { localStorage.setItem('mytho-choix', m); } catch (e) {} location.hash = '#accueil'; location.reload(); }
 const choixMytho = () => `<div class="mythos" role="group" aria-label="Choose a mythology">${Object.entries(MYTHOS).map(([k, n]) => `<button data-mytho="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}">${n}</button>`).join('')}</div>`;
 const KEY = 'mytho-' + MYTHO + '-v1';
@@ -103,7 +102,7 @@ const saveJ = () => { try { localStorage.setItem(JKEY, JSON.stringify(J)); } cat
 const need = L => 30 + 10 * L + Math.floor(L * L / 10);
 function niveau(xp = J.xp) { let L = 1, x = xp; while (L < 100 && x >= need(L)) { x -= need(L); L++; } return { L, x, n: L < 100 ? need(L) : 0 }; }
 const GRADES = [[100, 'SSS'], [80, 'SS'], [60, 'S'], [40, 'A'], [30, 'B'], [20, 'C'], [10, 'D'], [1, 'E']];
-const grade = L => GRADES.find(([n]) => L >= n)[1];
+const grade = L => L >= 100 && Object.values(J.fins || {}).some(Boolean) ? 'EX' : GRADES.find(([n]) => L >= n)[1];
 const rang = L => [...(D.jeu.rangs || [])].reverse().find(r => L >= r.niveau) || { nom: 'Hunter', desc: '' };
 const STATS = {
   val: ['Valor', 'STR', 'Each point adds damage to your strikes on bosses.'],
@@ -111,7 +110,7 @@ const STATS = {
   vit: ['Vitality', 'VIT', 'Every 8 points above 10 add 1 heart in boss fights.'],
   cun: ['Cunning', 'AGI', 'Every 6 points above 10 give 1 Insight: wipes out 2 wrong answers.']
 };
-const effets = () => ({ dmg: 14 + Math.round((J.stats.val - 10) * 1.2), temps: 12 + Math.floor((J.stats.wis - 10) / 4), coeurs: 3 + Math.floor((J.stats.vit - 10) / 8), astuces: Math.floor((J.stats.cun - 10) / 6) });
+const effets = () => { const b = typeof bonus === 'function' ? bonus() : { dmg: 0, temps: 0, coeur: 0, astuce: 0, crit: 0, bouclier: 0, soin: 0 }; return { dmg: Math.round((14 + (J.stats.val - 10) * 1.2) * (1 + b.dmg)), temps: 12 + Math.floor((J.stats.wis - 10) / 4) + b.temps, coeurs: 3 + Math.floor((J.stats.vit - 10) / 8) + b.coeur, astuces: Math.floor((J.stats.cun - 10) / 6) + b.astuce, crit: 0.1 + (J.stats.cun - 10) * 0.01 + b.crit, bouclier: b.bouclier, soin: b.soin }; };
 
 function systeme(titre, corps) {
   toastEl.innerHTML = `<span class="sys-h">◆ SYSTEM</span><b>${titre}</b>${corps ? `<span>${corps}</span>` : ''}`;
@@ -124,15 +123,17 @@ function defile() { const n = fileSys.shift(); if (!n) { sysOcc = false; return;
 
 function gainXP(n, raison) {
   if (!n) return;
+  if (typeof bonus === 'function') { n = Math.round(n * (1 + bonus().xp)); marqueJour(); }
   const avant = niveau().L, rAvant = rang(avant).nom;
   J.xp += n; const apres = niveau().L;
   if (apres > avant) {
     J.pts += 3 * (apres - avant); saveJ();
+    if (typeof animNiveau === 'function') animNiveau(apres);
     notif(`Level up! Lv. ${apres}`, `+${3 * (apres - avant)} stat points to spend. You are getting stronger.`);
     if (rang(apres).nom !== rAvant) notif(`New rank: ${esc(rang(apres).nom)}`, esc(rang(apres).desc));
     if (grade(apres) !== grade(avant)) notif(`Hunter grade ${grade(apres)}`, 'Harder gates are now within your reach.');
   } else saveJ();
-  majHud();
+  majHud(); if (typeof verifSucces === 'function') setTimeout(verifSucces, 0);
   if (raison) { const f = document.createElement('div'); f.className = 'xpflot'; f.textContent = `+${n} XP`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
 }
 
@@ -145,7 +146,10 @@ const QPOOL = [
   { id: 'revue', n: 15, txt: 'Review {n} flashcards' },
   { id: 'boss', n: 1, txt: 'Clear {n} gate (boss fight)' },
   { id: 'qsj', n: 3, txt: 'Unmask {n} characters in Who am I?' },
-  { id: 'combo', n: 5, txt: 'Land a {n}-hit combo on a boss' }
+  { id: 'combo', n: 5, txt: 'Land a {n}-hit combo on a boss' },
+  { id: 'deux', n: 1, txt: 'Train in both mythologies today' },
+  { id: 'echos', n: 1, txt: 'Play {n} round of Echoes' },
+  { id: 'pack', n: 1, txt: 'Open {n} card pack' }
 ];
 function quetes() {
   const j = jourN();
@@ -159,17 +163,17 @@ function quetes() {
   const autres = QPOOL.slice(1).map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 3);
   const lv = niveau().L, mult = lv >= 40 ? 2 : lv >= 20 ? 1.5 : 1;
   J.daily = { jour: j, bonus: false, penalite: penalite ? { fait: false } : null,
-    q: [QPOOL[0], ...autres].map(q => ({ id: q.id, txt: q.txt, n: q.id === 'lecon' || q.id === 'boss' || q.id === 'histoire' ? q.n : Math.round(q.n * mult), p: 0 })) };
+    q: [QPOOL[0], ...autres].map(q => ({ id: q.id, txt: q.txt, n: ['lecon', 'boss', 'histoire', 'deux', 'echos', 'pack'].includes(q.id) ? q.n : Math.round(q.n * mult), p: 0 })) };
   saveJ(); return J.daily;
 }
 function evt(id, k = 1) {
   const d = quetes(); let chg = false;
-  d.q.forEach(q => { if (q.id === id && q.p < q.n) { q.p = id === 'combo' ? Math.max(q.p, k) : Math.min(q.n, q.p + k); chg = true; if (q.p >= q.n) { J.total.quetes++; notif('Quest complete', esc(q.txt.replace('{n}', q.n)) + ' · +40 XP'); gainXP(40); } } });
+  d.q.forEach(q => { if (q.id === id && q.p < q.n) { q.p = id === 'combo' ? Math.max(q.p, k) : Math.min(q.n, q.p + k); chg = true; if (q.p >= q.n) { J.total.quetes++; notif('Quest complete', esc(q.txt.replace('{n}', q.n)) + ' · +40 XP'); gainXP(40); gagnerMonnaie(15, true); } } });
   if (id === 'sansdegat' && d.penalite && !d.penalite.fait) { d.penalite.fait = true; chg = true; notif('Penalty quest cleared', 'Your streak is saved.'); J.last = jourN() - 1; }
   if (!d.bonus && d.q.every(q => q.p >= q.n)) {
     d.bonus = true; chg = true;
     if (J.last !== jourN()) { J.streak = (J.last === jourN() - 1 ? J.streak : 0) + 1; J.best = Math.max(J.best, J.streak); J.last = jourN(); }
-    J.pts += 1; notif('Daily quests: all clear!', `+100 XP · +1 stat point · Streak: ${J.streak} day${J.streak > 1 ? 's' : ''}`); gainXP(100);
+    J.pts += 1; notif('Daily quests: all clear!', `+100 XP · +1 stat point · Streak: ${J.streak} day${J.streak > 1 ? 's' : ''}`); gainXP(100); gagnerMonnaie(50, true); evtSem('jours');
   }
   if (chg) { saveJ(); majHud(); const p = document.getElementById('panQ'); if (p) p.outerHTML = panneauQuetes(); }
 }
@@ -185,7 +189,7 @@ function panneauQuetes() {
 function majHud() {
   const h = document.getElementById('hud'); if (!h || !D.jeu.rangs) return;
   const { L, x, n } = niveau();
-  h.innerHTML = `<span class="g g-${grade(L)}">${grade(L)}</span><span class="lv">Lv.${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}`;
+  h.innerHTML = `<span class="g g-${grade(L)}">${grade(L)}</span><span class="lv">Lv.${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${S.monnaie}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
 }
 
 /* Fenêtre de statut */
@@ -203,6 +207,8 @@ function vStatut() {
     <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
+    <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${S.monnaie} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
+    <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
     <h2>Records</h2><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
   </section>${panneauQuetes()}
   <h2>The ranks</h2><ol class="rangs">${(D.jeu.rangs || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
@@ -241,7 +247,7 @@ function carteLecon() {
   else if (k.t === 'fin') {
     const ok = LE.bons >= Math.ceil(LE.total * 0.75), st = S.lecons[l.id] || {}, premiere = ok && !st.fini;
     st.score = Math.max(st.score || 0, LE.bons); if (ok) st.fini = true; S.lecons[l.id] = st; save();
-    const xp = ok ? (premiere ? 60 : 20) : 10; gainXP(xp); if (ok) evt('lecon'); verifRunes();
+    const xp = ok ? (premiere ? 60 : 20) : 10; gainXP(xp); if (ok) { evt('lecon'); evtSem('lecons'); gagnerMonnaie(premiere ? 15 : 4, true); } verifRunes();
     const next = D.lecons[D.lecons.indexOf(l) + 1];
     h = `<div class="fin-l ${ok ? 'gagne' : ''}"><p class="sys-h">◆ SYSTEM</p><h1>${ok ? 'Lesson cleared' : 'Not cleared yet'}</h1><p class="score">${LE.bons}/${LE.total}</p><p>+${xp} XP${ok ? '' : ` · You need ${Math.ceil(LE.total * 0.75)} correct answers to clear it.`}</p>
       <div class="suite">${ok ? (next ? `<a class="btn" href="#lecon-${esc(next.id)}">Next: ${esc(next.titre)}</a>` : '<a class="btn" href="#parcours">Back to the map</a>') : `<button class="btn" id="jlRejouer">Try again</button>`}<a class="btn sec" href="#parcours">Map</a></div></div>
@@ -264,34 +270,50 @@ function carteLecon() {
 /* ---------- Combats de boss (portails) ---------- */
 const TIERS = ['E', 'D', 'C', 'B', 'A', 'S'];
 const B = id => (D.jeu.boss || []).find(b => b.id === id);
-function bossOuvert(b) { return b.chapitre ? D.lecons.filter(l => l.chapitre === b.chapitre).every(l => S.lecons[l.id]?.fini) : (D.jeu.boss || []).filter(x => x.chapitre).every(x => (J.gates[MYTHO + ':' + x.id] ?? -1) >= 0); }
+const imgBoss = b => b.image || 'perso:' + b.perso;
+function bossOuvert(b) {
+  if (b.secret) return (J.gates[MYTHO + ':' + FINAL()?.id] ?? -1) >= 4;
+  return b.chapitre ? D.lecons.filter(l => l.chapitre === b.chapitre).every(l => S.lecons[l.id]?.fini) : (D.jeu.boss || []).filter(x => x.chapitre).every(x => (J.gates[MYTHO + ':' + x.id] ?? -1) >= 0);
+}
+const pouvoir = b => S.prestige > 0 ? PG().pouvoirs?.[b.id] : null;
+const chrono = ms => `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}`;
 function vGate(id) {
   const b = B(id); if (!b) return v404();
-  const max = J.gates[MYTHO + ':' + b.id] ?? -1, ouvert = bossOuvert(b);
-  const cond = b.chapitre ? `Clear every lesson of chapter ${b.chapitre} (${esc(D.jeu.chapitres?.[b.chapitre] || '')}).` : 'Defeat the four chapter bosses first.';
-  return `<a class="retour" href="#jeux">← Gates</a><section class="gate-in">${figure('perso:' + b.perso, 'hero')}<p class="sur">${esc(b.sous)}</p><h1>${esc(b.nom)}</h1><p class="cri">“${esc(b.cri)}”</p>
+  const max = J.gates[MYTHO + ':' + b.id] ?? -1, ouvert = bossOuvert(b), pw = pouvoir(b);
+  const cond = b.secret ? `Defeat ${esc(FINAL()?.nom || 'the final boss')} at rank A or higher.` : b.chapitre ? `Clear every lesson of chapter ${b.chapitre} (${esc(D.jeu.chapitres?.[b.chapitre] || '')}).` : 'Defeat the four chapter bosses first.';
+  return `<a class="retour" href="#jeux">← Gates</a><section class="gate-in">${figure(imgBoss(b), 'hero')}<p class="sur">${b.secret ? 'Secret gate · ' : ''}${esc(b.sous)}${S.prestige ? ` · New Game+ ${S.prestige}` : ''}</p><h1>${esc(b.nom)}</h1><p class="cri">“${esc(b.cri)}”</p>
+  ${b.secret && b.intro ? `<p>${esc(b.intro)}</p><p class="meta">${esc(b.source || '')}</p>` : ''}
+  ${pw ? `<p class="eveil">⚡ Awakened power: <b>${esc(pw.nom)}</b>. ${esc(pw.desc)}</p>` : ''}
   ${ouvert ? `<p>Pick the gate rank. Higher ranks: more HP, less time, more XP. Clearing a rank opens the next.</p>
-  <div class="tiers">${TIERS.map((t, k) => `<button class="tier g-${t}" data-tier="${k}" ${k > max + 1 ? 'disabled' : ''}><b>${t}</b><small>${k <= max ? 'Cleared' : k === max + 1 ? `${bossHP(k)} HP · ${80 * (k + 1)} XP` : 'Locked'}</small></button>`).join('')}</div>
-  <p class="meta">Your power: ${effets().dmg} dmg · ${effets().temps}s · ${effets().coeurs} hearts · ${effets().astuces} Insight. Raise your stats in the <a href="#statut">Status window</a>.</p>` : `<p class="verrou">🔒 Gate sealed. ${cond}</p>`}</section><div id="combat"></div>`;
+  <div class="tiers">${TIERS.map((t, k) => { const rec = S.records[b.id + ':' + k]; return `<button class="tier g-${t}" data-tier="${k}" ${k > max + 1 ? 'disabled' : ''}><b>${t}</b><small>${k <= max ? 'Cleared' : k === max + 1 ? `${bossHP(k, b)} HP · ${80 * (k + 1)} XP` : 'Locked'}</small>${rec ? `<small class="rec">⏱ ${chrono(rec)}</small>` : ''}</button>`; }).join('')}</div>
+  <p class="meta">Your power: ${effets().dmg} dmg · ${effets().temps}s · ${effets().coeurs} hearts · ${effets().astuces} Insight. Raise it in the <a href="#statut">Status window</a>, the <a href="#talents">talent tree</a> and your <a href="#cartes">battle deck</a>.</p>` : `<p class="verrou">🔒 Gate sealed. ${cond}</p>`}</section><div id="combat"></div>`;
 }
-const bossHP = t => Math.round(100 * (1 + 0.7 * t));
-function combat(b, t) {
-  const pool = D.lecons.filter(l => !b.chapitre || l.chapitre === b.chapitre).flatMap(l => l.quiz || []);
-  const e = effets(), hpMax = bossHP(t), temps = Math.max(6, e.temps - t);
-  const C = { hp: hpMax, coeurs: e.coeurs, max: e.coeurs, astuces: e.astuces, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fini: false, timer: null };
+const bossHP = (t, b) => Math.round(100 * (1 + 0.7 * t) * (b?.secret ? 1.5 : 1) * (1 + 0.5 * S.prestige));
+function combat(b, t, modif) {
+  let pool = D.lecons.filter(l => !b.chapitre || l.chapitre === b.chapitre).flatMap(l => l.quiz || []);
+  if (S.prestige > 0) { const m = questionsMaitre(); pool = pool.concat(shuffle(m).slice(0, Math.round(pool.length * 0.4))); }
+  const e = effets(), pw = pouvoir(b), fort = modif?.id === 'eveil' ? 2 : 1;
+  const hpMax = bossHP(t, b) * (modif?.id === 'brut' ? 2 : 1);
+  const tBase = Math.max(6, e.temps - t) * (modif?.id === 'temps' ? 0.5 : 1);
+  const coeurs = modif?.id === 'coeur1' ? 1 : e.coeurs;
+  const C = { hp: hpMax, coeurs, max: coeurs, astuces: modif?.id === 'brut' ? 0 : e.astuces, bouclier: e.bouclier, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fautes: 0, coups: 0, fini: false, timer: null, debut: Date.now() };
   const zone = document.getElementById('combat'); document.querySelector('.gate-in').classList.add('masque');
   const tour = () => {
     if (C.fini) return;
     if (!C.file.length) C.file = shuffle(pool);
     const q = C.file.pop(), ord = shuffle(q.choix.map((_, j) => j)); C.n++;
-    zone.innerHTML = `<div class="arene"><div class="boss-hp"><span>${esc(b.nom)} · Rank ${TIERS[t]}</span><div class="hp"><i style="width:${C.hp / hpMax * 100}%"></i></div><small>${Math.max(0, C.hp)}/${hpMax}</small></div>
-      <div class="boss-img">${thumb('perso:' + b.perso)}</div>
-      <div class="joueur"><span class="coeurs">${'❤'.repeat(C.coeurs)}<s>${'❤'.repeat(C.max - C.coeurs)}</s></span>${C.combo > 1 ? `<span class="combo">Combo ×${C.combo}</span>` : ''}<span class="chrono"><i id="chr"></i></span></div>
+    let temps = tBase;
+    if (pw?.type === 'rage' && C.hp < hpMax / 2) temps = Math.max(4, temps - 3 * fort);
+    if (pw?.type === 'malediction' && C.n % (fort > 1 ? 2 : 4) === 0) temps = Math.max(4, temps / 2);
+    zone.innerHTML = `<div class="arene"><div class="boss-hp"><span>${esc(b.nom)} · Rank ${TIERS[t]}${pw ? ' · ⚡' : ''}</span><div class="hp"><i style="width:${Math.max(0, C.hp) / hpMax * 100}%"></i></div><small>${Math.max(0, C.hp)}/${hpMax}</small></div>
+      <div class="boss-img">${thumb(imgBoss(b))}</div>
+      <div class="joueur"><span class="coeurs">${'❤'.repeat(Math.max(0, C.coeurs))}<s>${'❤'.repeat(Math.max(0, C.max - C.coeurs))}</s></span>${C.bouclier ? '<span class="combo">🛡</span>' : ''}${C.combo > 1 ? `<span class="combo">Combo ×${C.combo}</span>` : ''}<span class="chrono"><i id="chr"></i></span></div>
       <p class="q">${inl(q.q)}</p><div class="choix">${ord.map(j => `<button data-k="${j}">${esc(q.choix[j])}</button>`).join('')}</div>
       ${C.astuces ? `<button class="btn sec astuce" id="ast">Insight (${C.astuces})</button>` : ''}<div id="cbMsg"></div></div>`;
     const chr = document.getElementById('chr'); chr.style.transition = 'none'; chr.style.width = '100%';
     requestAnimationFrame(() => requestAnimationFrame(() => { chr.style.transition = `width ${temps}s linear`; chr.style.width = '0%'; }));
     clearTimeout(C.timer); C.timer = setTimeout(() => repond(null), temps * 1000);
+    if (pw?.type === 'illusion') setTimeout(() => { const box = zone.querySelector('.choix'); if (box && zone.dataset.lock !== '1') { [...box.children].sort(() => Math.random() - .5).forEach(x => box.append(x)); box.classList.add('illusion'); } }, 1500 / fort);
     zone.onclick = ev => {
       if (ev.target.id === 'ast' && C.astuces) { C.astuces--; let n = 0; zone.querySelectorAll('.choix button').forEach(x => { if (+x.dataset.k !== q.bonne && n < 2 && !x.disabled) { x.disabled = true; x.classList.add('efface'); n++; } }); ev.target.remove(); return; }
       const bt = ev.target.closest('.choix button'); if (bt && !bt.disabled) repond(+bt.dataset.k, bt);
@@ -301,32 +323,48 @@ function combat(b, t) {
       zone.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); });
       const msg = document.getElementById('cbMsg');
       if (k === q.bonne) {
-        C.combo++; C.bestCombo = Math.max(C.bestCombo, C.combo); J.total.bonnes++; evt('bonnes'); evt('combo', C.combo);
-        const crit = Math.random() < 0.1 + (J.stats.cun - 10) * 0.01, dmg = Math.round(e.dmg * Math.min(2.5, 1 + 0.25 * (C.combo - 1)) * (crit ? 2 : 1));
-        C.hp -= dmg; msg.innerHTML = `<p class="coup">${crit ? 'CRITICAL! ' : ''}−${dmg} HP</p>`;
+        C.combo++; C.fautes = 0; C.coups++; C.bestCombo = Math.max(C.bestCombo, C.combo); J.total.bonnes++; evt('bonnes'); evt('combo', C.combo);
+        const crit = Math.random() < e.crit;
+        let dmg = Math.round(e.dmg * Math.min(2.5, 1 + 0.25 * (C.combo - 1)) * (crit ? 2 : 1));
+        if (pw?.type === 'armure' && C.coups <= 3 * fort) dmg = Math.round(dmg / 2);
+        C.hp -= dmg; son(crit ? 'crit' : 'hit');
+        let soin = '';
+        if (e.soin && C.combo % 5 === 0 && C.coeurs < C.max) { C.coeurs++; soin = ' · +1 ❤'; }
+        msg.innerHTML = `<p class="coup">${crit ? 'CRITICAL! ' : ''}−${dmg} HP${pw?.type === 'armure' && C.coups <= 3 * fort ? ' (armour)' : ''}${soin}</p>`;
         zone.querySelector('.boss-img').classList.add('touche');
       } else {
-        if (bt) bt.classList.add('faux'); C.combo = 0; C.coeurs--; C.perdu++;
-        msg.innerHTML = `<p class="aie">${k === null ? 'Too slow!' : 'Wrong!'} −1 ❤ · ${inl(q.explication || '')}</p>`; zone.querySelector('.arene').classList.add('secousse');
+        if (bt) bt.classList.add('faux'); C.combo = 0; C.fautes++; son('faux');
+        let txt = '';
+        if (C.bouclier) { C.bouclier = 0; txt = '🛡 Shield absorbs the blow.'; } else { C.coeurs--; C.perdu++; txt = '−1 ❤'; }
+        if (pw?.type === 'regen' && C.fautes >= 2) { const h = Math.round(hpMax * 0.15 * fort); C.hp = Math.min(hpMax, C.hp + h); C.fautes = 0; txt += ` · ${esc(b.nom)} regrows +${h} HP`; }
+        msg.innerHTML = `<p class="aie">${k === null ? 'Too slow!' : 'Wrong!'} ${txt} · ${inl(q.explication || '')}</p>`; zone.querySelector('.arene').classList.add('secousse');
       }
       setTimeout(() => { zone.dataset.lock = '0'; if (C.hp <= 0) return fin(true); if (C.coeurs <= 0) return fin(false); tour(); }, k === q.bonne ? 900 : 2600);
     }
   };
   const fin = gagne => {
     C.fini = true; clearTimeout(C.timer);
-    const cle = MYTHO + ':' + b.id, avant = J.gates[cle] ?? -1; let gain = 15, extra = '';
+    const cle = MYTHO + ':' + b.id, avant = J.gates[cle] ?? -1, duree = Date.now() - C.debut; let gain = 15, extra = '', mon = 5;
     if (gagne) {
-      gain = 80 * (t + 1); J.total.boss++; if (t > avant) J.gates[cle] = t;
-      if (!J.titres.includes(b.titre)) { J.titres.push(b.titre); if (!J.titre) J.titre = b.titre; extra = `<p>New title unlocked: <b>“${esc(b.titre)}”</b></p>`; notif('Title acquired', `“${esc(b.titre)}”`); }
+      son('victoire');
+      gain = 80 * (t + 1); mon = 25 * (t + 1); J.total.boss++;
+      if (!modif) {
+        if (t > avant) J.gates[cle] = t;
+        const rk = b.id + ':' + t; if (!S.records[rk] || duree < S.records[rk]) { if (S.records[rk]) extra += `<p>⏱ New record: <b>${chrono(duree)}</b> (was ${chrono(S.records[rk])})</p>`; S.records[rk] = duree; }
+      }
+      if (!J.titres.includes(b.titre)) { J.titres.push(b.titre); if (!J.titre) J.titre = b.titre; extra += `<p>New title unlocked: <b>“${esc(b.titre)}”</b></p>`; notif('Title acquired', `“${esc(b.titre)}”`); }
       if (t === 5) { const tt = b.titre + ' · S-Rank'; if (!J.titres.includes(tt)) { J.titres.push(tt); extra += `<p>Title unlocked: <b>“${esc(tt)}”</b></p>`; } }
-      if (!b.chapitre) { S.ragnarok = Math.max(S.ragnarok, 16); save(); }
-      evt('boss'); if (C.perdu === 0) evt('sansdegat');
+      if (S.prestige > 0) (PG().reliques || []).filter(r => r.boss === b.id && r.tier <= t && !S.reliques.includes(r.id)).forEach(r => { S.reliques.push(r.id); son('carte', 4); extra += `<div class="drop">${pixelSVG(r.pixel)}<p>Relic found: <b>${esc(r.nom)}</b></p></div>`; notif('Relic found', esc(r.nom)); });
+      if (!b.chapitre && !b.secret) { S.ragnarok = Math.max(S.ragnarok, 16); }
+      if (b.secret && !S.fin) { S.fin = true; J.fins[MYTHO] = true; const tu = PG().fin?.titre_ultime; if (tu && !J.titres.includes(tu)) { J.titres.push(tu); J.titre = tu; } extra += `<p><a class="btn" href="#fin">Read the true ending</a></p>`; }
+      if (modif && S.defi?.jour !== jourN()) { S.defi = { jour: jourN(), gagne: true }; mon += 250; S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1; gain += 150; extra += `<p>Daily challenge won: a free card pack is waiting in the <a href="#boutique">shop</a>.</p>`; }
+      save(); evt('boss'); evtSem('gates'); if (C.perdu === 0) { evt('sansdegat'); J.stat2.flawless++; }
     }
-    saveJ(); gainXP(gain); verifRunes();
+    saveJ(); gainXP(gain); const mg = gagnerMonnaie(mon, true); verifRunes(); verifSucces();
     zone.innerHTML = `<div class="fin-l ${gagne ? 'gagne' : ''}"><p class="sys-h">◆ SYSTEM</p><h1>${gagne ? 'Gate cleared' : 'You fell'}</h1>
-      <p>${gagne ? `${esc(b.nom)} is defeated at rank ${TIERS[t]}.` : `${esc(b.nom)} still stands with ${C.hp} HP.`} Best combo ×${C.bestCombo}. +${gain} XP</p>${extra}
-      <div class="suite"><button class="btn" id="encoreB">${gagne && t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><a class="btn sec" href="#statut">Status</a></div></div>`;
-    zone.querySelector('#encoreB').onclick = () => combat(b, gagne && t < 5 ? t + 1 : t);
+      <p>${gagne ? `${esc(b.nom)} is defeated at rank ${TIERS[t]} in ${chrono(duree)}.` : `${esc(b.nom)} still stands with ${C.hp} HP.`} Best combo ×${C.bestCombo}. +${gain} XP · +${mg} ${MON().ico}</p>${extra}
+      <div class="suite"><button class="btn" id="encoreB">${modif ? 'Fight again' : gagne && t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><a class="btn sec" href="#statut">Status</a></div></div>`;
+    zone.querySelector('#encoreB').onclick = () => combat(b, !modif && gagne && t < 5 ? t + 1 : t, modif);
   };
   tour();
 }
@@ -347,7 +385,8 @@ function vAccueil() {
     ['qui-suis-je', 'Who am I?', 'Guess the character with as few clues as possible', MOD.qsj],
     ['revision', 'Review', 'Flashcards that come back at the right time', MOD.revision],
     ['frise', 'The great timeline', 'The whole story, in order', MOD.frise],
-    ['jeux', 'Gates', T('gatesDesc'), MOD.jeux]
+    ['jeux', 'Gates', T('gatesDesc'), MOD.jeux],
+    ['collections', 'Talents and cards', 'Your talent tree, card shop, relics and achievements', MOD.personnages]
   ];
   const fond = media('accueil') || media(MOD.parcours);
   return `<section class="une"${fond ? ` style="background-image:image-set(url('${esc(petit(fond))}') 1x, url('${esc(fond.fichier)}') 2x)"` : ''}>
@@ -380,7 +419,7 @@ function vParcours() {
       });
       if (b) { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); items.push(noeud('boss ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + b.id, op ? '☠' : '🔒', 'Boss: ' + esc(b.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'Gate open' : 'Gate sealed', n++)); }
       return `<section class="chapitre"><h2 class="orn">${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><ol class="qmap">${items.join('')}</ol></section>`;
-    }).join('') + (() => { const f = FINAL(); if (!f) return ''; const max = J.gates[MYTHO + ':' + f.id] ?? -1, op = bossOuvert(f); return `<section class="chapitre"><h2 class="orn">Final gate</h2><ol class="qmap">${noeud('boss final ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + f.id, op ? '🔥' : '🔒', 'Final gate: ' + esc(f.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'The end of the world awaits' : 'Defeat the four bosses first', n)}</ol></section>`; })();
+    }).join('') + (() => { const f = FINAL(); if (!f) return ''; const max = J.gates[MYTHO + ':' + f.id] ?? -1, op = bossOuvert(f); return `<section class="chapitre"><h2 class="orn">Final gate</h2><ol class="qmap">${noeud('boss final ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + f.id, op ? '🔥' : '🔒', 'Final gate: ' + esc(f.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'The end of the world awaits' : 'Defeat the four bosses first', n)}${(() => { const sb = (D.jeu.boss || []).find(x => x.secret); if (!sb) return ''; const m2 = J.gates[MYTHO + ':' + sb.id] ?? -1, o2 = bossOuvert(sb); return noeud('boss final secret ' + (m2 >= 0 ? 'fait' : o2 ? 'courant' : 'ferme'), o2 || m2 >= 0 ? '#gate-' + sb.id : '', o2 || m2 >= 0 ? '✦' : '?', o2 || m2 >= 0 ? 'Secret gate: ' + esc(sb.nom) : '???', m2 >= 0 ? 'True ending reached' : o2 ? 'Something stirs beyond the end' : 'Clear the final gate at rank A', n + 1); })()}</ol></section>`; })();
 }
 
 function vLecon(id) {
@@ -533,8 +572,8 @@ function vJeux() {
   const j = [['qui-suis-je', 'Who am I?', 'Clues get clearer and clearer: name the character as fast as you can.', MOD.qsj],
     ['revision', 'Review', 'Flashcards that come back just before you forget them.', MOD.revision],
     ['frise', 'The great timeline', 'The history of the world in order.', MOD.frise]];
-  const gates = (D.jeu.boss || []).map(b => { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); return `<a class="carte gate ${op ? '' : 'scelle'}" href="#gate-${esc(b.id)}">${thumb('perso:' + b.perso)}<div><h3>${op ? '' : '🔒 '}${esc(b.nom)}</h3><p>${esc(b.sous)}</p><span class="badge">${max >= 0 ? 'Cleared · rank ' + TIERS[max] : op ? 'Gate open' : 'Sealed'}</span></div></a>`; }).join('');
-  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  const gates = (D.jeu.boss || []).filter(b => !b.secret || bossOuvert(b) || (J.gates[MYTHO + ':' + b.id] ?? -1) >= 0).map(b => { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); return `<a class="carte gate ${op ? '' : 'scelle'}" href="#gate-${esc(b.id)}">${thumb(imgBoss(b))}<div><h3>${op ? '' : '🔒 '}${esc(b.secret && !op && max < 0 ? '???' : b.nom)}</h3><p>${esc(b.sous)}</p><span class="badge">${max >= 0 ? 'Cleared · rank ' + TIERS[max] : op ? 'Gate open' : 'Sealed'}</span></div></a>`; }).join('');
+  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Special</h2><div class="grille"><a class="carte" href="#defi"><div><h3>${S.prestige ? '' : '🔒 '}Daily challenge</h3><p>A boss, a twist, a big reward. Opens in New Game+.</p></div></a><a class="carte" href="#echos"><div><h3>Echoes</h3><p>Match Norse and Greek figures, and learn what truly differs.</p></div></a><a class="carte" href="#talents"><div><h3>${esc(PG().arbre?.nom || 'Talent tree')}</h3><p>Spend your talent points.</p></div></a></div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 let QSJ = null;
@@ -649,14 +688,15 @@ function route() {
   let html, apres;
   if (type === 'lecon') { html = vLeconJeu(id); apres = carteLecon; }
   else if (type === 'gate') { html = vGate(id); }
-  else if (type === 'article') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, l.quiz, { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) { const nouv = !st.fini; st.fini = true; gainXP(nouv ? 60 : 20); evt('lecon'); } S.lecons[id] = st; save(); verifRunes(); } }); }; }
-  else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (!H(id)) return; if (!S.histoires[id]) { S.histoires[id] = 1; save(); gainXP(30); verifRunes(); } evt('histoire'); }; }
+  else if (type === 'article') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, l.quiz, { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) { const nouv = !st.fini; st.fini = true; gainXP(nouv ? 60 : 20); evt('lecon'); evtSem('lecons'); gagnerMonnaie(nouv ? 15 : 4, true); } S.lecons[id] = st; save(); verifRunes(); } }); }; }
+  else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (!H(id)) return; if (!S.histoires[id]) { S.histoires[id] = 1; save(); gainXP(30); gagnerMonnaie(8, true); verifRunes(); } evt('histoire'); }; }
   else if (type === 'perso') html = vPerso(id);
   else if (type === 'groupe') html = vPersonnages(GROUPES_().find(g => g.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === id));
   else {
-    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut };
+    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut, talents: vTalents, boutique: vBoutique, cartes: () => vCollection(), albums: () => vCollection('', 'albums'), reliques: vReliques, succes: vSucces, fin: vFin, defi: vDefi, echos: vEchos, collections: vCentre };
+    if (/^cartes-/.test(h)) vues[h] = () => vCollection(h.slice(7));
     html = (vues[h] || v404)();
-    apres = { 'qui-suis-je': qsjTour, revision: revTour,
+    apres = { 'qui-suis-je': qsjTour, revision: revTour, echos: echosTour,
       runes: () => { const i = document.getElementById('prenom'), o = document.getElementById('sortie'); i.oninput = () => o.textContent = enRunes(i.value); },
       histoires: () => { const i = document.getElementById('cherche'), box = document.getElementById('listeH'); i.oninput = () => { const t = i.value.toLowerCase().trim(); box.innerHTML = D.histoires.filter(x => !t || (x.titre + ' ' + x.accroche + ' ' + (x.personnages || []).map(id => P(id)?.nom || '').join(' ')).toLowerCase().includes(t)).map(carteH).join(''); }; }
     }[h];
@@ -691,8 +731,13 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {})]);
+  [D.prog, D.echos] = await Promise.all([getJSON(b + 'progression.json', {}), getJSON('data/echos.json', [])]);
+  if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });
+  Object.entries(D.prog.media || {}).forEach(([k, m]) => { D.medias.images[k] = m; D.medias.liens[k] = k; });
+  prepCartes();
   D.medias.images ??= {}; D.medias.liens ??= {}; CHAPITRES = D.jeu.chapitres || {};
-  quetes(); majHud();
+  quetes(); connexion(); majHud(); verifSucces();
+  document.querySelector('.logo .rune').textContent = MYTHO === 'grecque' ? 'Ω' : 'ᛗ';
   [['navCarte', 'carteNav'], ['navRunes', 'Recompenses'], ['pied', 'pied']].forEach(([i, k]) => { const el = document.getElementById(i); if (el && T(k)) el.textContent = T(k); });
   document.documentElement.dataset.mytho = MYTHO;
   addEventListener('hashchange', route);
@@ -702,5 +747,4 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
 
 if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude/.test(location.hostname)) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
-}
 }
