@@ -2031,5 +2031,503 @@
       "url": "https://www.theoi.com/Text/HesiodTheogony.html",
       "type": "texte"
     }
+  ],
+  "lecon:cadmus": [
+    {
+      "titre": "Wikipedia: Cadmus",
+      "url": "https://en.wikipedia.org/wiki/Cadmus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Thebes, Greece",
+      "url": "https://en.wikipedia.org/wiki/Thebes,_Greece",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Harmonia",
+      "url": "https://en.wikipedia.org/wiki/Harmonia_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Cadmus",
+      "url": "https://www.theoi.com/Heros/Kadmos.html",
+      "type": "article"
+    }
+  ],
+  "lecon:oedipus": [
+    {
+      "titre": "Wikipedia: Oedipus",
+      "url": "https://en.wikipedia.org/wiki/Oedipus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Oedipus Rex",
+      "url": "https://en.wikipedia.org/wiki/Oedipus_Rex",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Oedipus at Colonus",
+      "url": "https://en.wikipedia.org/wiki/Oedipus_at_Colonus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sphinx",
+      "url": "https://en.wikipedia.org/wiki/Sphinx",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:seven-against-thebes": [
+    {
+      "titre": "Wikipedia: Seven Against Thebes (play)",
+      "url": "https://en.wikipedia.org/wiki/Seven_Against_Thebes_(play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Epigoni",
+      "url": "https://en.wikipedia.org/wiki/Epigoni",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Antigone (Sophocles play)",
+      "url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Amphiaraus",
+      "url": "https://en.wikipedia.org/wiki/Amphiaraus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:house-of-atreus": [
+    {
+      "titre": "Wikipedia: Atreus",
+      "url": "https://en.wikipedia.org/wiki/Atreus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Pelops",
+      "url": "https://en.wikipedia.org/wiki/Pelops",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Tantalus",
+      "url": "https://en.wikipedia.org/wiki/Tantalus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Thyestes",
+      "url": "https://en.wikipedia.org/wiki/Thyestes",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "lecon:oresteia": [
+    {
+      "titre": "Wikipedia: Oresteia",
+      "url": "https://en.wikipedia.org/wiki/Oresteia",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Orestes",
+      "url": "https://en.wikipedia.org/wiki/Orestes_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Erinyes",
+      "url": "https://en.wikipedia.org/wiki/Erinyes",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Areopagus",
+      "url": "https://en.wikipedia.org/wiki/Areopagus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:dragons-teeth": [
+    {
+      "titre": "Wikipedia: Dragon's teeth",
+      "url": "https://en.wikipedia.org/wiki/Dragon's_teeth_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Cadmus",
+      "url": "https://en.wikipedia.org/wiki/Cadmus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:antigone": [
+    {
+      "titre": "Wikipedia: Antigone (Sophocles play)",
+      "url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Antigone",
+      "url": "https://en.wikipedia.org/wiki/Antigone_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Creon",
+      "url": "https://en.wikipedia.org/wiki/Creon_(king_of_Thebes)",
+      "type": "wiki"
+    }
+  ],
+  "histoire:tiresias": [
+    {
+      "titre": "Wikipedia: Tiresias",
+      "url": "https://en.wikipedia.org/wiki/Tiresias",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 11 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Teiresias",
+      "url": "https://www.theoi.com/Heros/Teiresias.html",
+      "type": "article"
+    }
+  ],
+  "histoire:pelops-chariot": [
+    {
+      "titre": "Wikipedia: Pelops",
+      "url": "https://en.wikipedia.org/wiki/Pelops",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hippodamia",
+      "url": "https://en.wikipedia.org/wiki/Hippodamia_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Myrtilus",
+      "url": "https://en.wikipedia.org/wiki/Myrtilus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Oenomaus",
+      "url": "https://en.wikipedia.org/wiki/Oenomaus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:thyestes-feast": [
+    {
+      "titre": "Wikipedia: Thyestes",
+      "url": "https://en.wikipedia.org/wiki/Thyestes",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Atreus",
+      "url": "https://en.wikipedia.org/wiki/Atreus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Aegisthus",
+      "url": "https://en.wikipedia.org/wiki/Aegisthus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "histoire:trial-of-orestes": [
+    {
+      "titre": "Wikipedia: Areopagus",
+      "url": "https://en.wikipedia.org/wiki/Areopagus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Erinyes",
+      "url": "https://en.wikipedia.org/wiki/Erinyes",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Oresteia",
+      "url": "https://en.wikipedia.org/wiki/Oresteia",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Orestes",
+      "url": "https://en.wikipedia.org/wiki/Orestes_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "perso:cadmus": [
+    {
+      "titre": "Wikipedia: Cadmus",
+      "url": "https://en.wikipedia.org/wiki/Cadmus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Cadmus",
+      "url": "https://www.theoi.com/Heros/Kadmos.html",
+      "type": "article"
+    }
+  ],
+  "perso:harmonia": [
+    {
+      "titre": "Wikipedia: Harmonia",
+      "url": "https://en.wikipedia.org/wiki/Harmonia_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Necklace of Harmonia",
+      "url": "https://en.wikipedia.org/wiki/Necklace_of_Harmonia",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:jocasta": [
+    {
+      "titre": "Wikipedia: Jocasta",
+      "url": "https://en.wikipedia.org/wiki/Jocasta",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Laius",
+      "url": "https://en.wikipedia.org/wiki/Laius",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:antigone": [
+    {
+      "titre": "Wikipedia: Antigone",
+      "url": "https://en.wikipedia.org/wiki/Antigone_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Antigone (Sophocles play)",
+      "url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:tiresias": [
+    {
+      "titre": "Wikipedia: Tiresias",
+      "url": "https://en.wikipedia.org/wiki/Tiresias",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    },
+    {
+      "titre": "The text: Homer, Odyssey 11 (Murray translation)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11",
+      "type": "texte"
+    }
+  ],
+  "perso:polynices": [
+    {
+      "titre": "Wikipedia: Polynices",
+      "url": "https://en.wikipedia.org/wiki/Polynices",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Seven Against Thebes (play)",
+      "url": "https://en.wikipedia.org/wiki/Seven_Against_Thebes_(play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:eteocles": [
+    {
+      "titre": "Wikipedia: Eteocles",
+      "url": "https://en.wikipedia.org/wiki/Eteocles",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Seven Against Thebes (play)",
+      "url": "https://en.wikipedia.org/wiki/Seven_Against_Thebes_(play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:creon": [
+    {
+      "titre": "Wikipedia: Creon",
+      "url": "https://en.wikipedia.org/wiki/Creon_(king_of_Thebes)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Antigone (Sophocles play)",
+      "url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Book 3 (Frazer translation)",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "type": "texte"
+    }
+  ],
+  "perso:pelops": [
+    {
+      "titre": "Wikipedia: Pelops",
+      "url": "https://en.wikipedia.org/wiki/Pelops",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hippodamia",
+      "url": "https://en.wikipedia.org/wiki/Hippodamia_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Pelops",
+      "url": "https://www.theoi.com/Heros/Pelops.html",
+      "type": "article"
+    }
+  ],
+  "perso:atreus": [
+    {
+      "titre": "Wikipedia: Atreus",
+      "url": "https://en.wikipedia.org/wiki/Atreus",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Thyestes",
+      "url": "https://en.wikipedia.org/wiki/Thyestes",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "perso:clytemnestra": [
+    {
+      "titre": "Wikipedia: Clytemnestra",
+      "url": "https://en.wikipedia.org/wiki/Clytemnestra",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Aegisthus",
+      "url": "https://en.wikipedia.org/wiki/Aegisthus",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
+  ],
+  "perso:orestes": [
+    {
+      "titre": "Wikipedia: Orestes",
+      "url": "https://en.wikipedia.org/wiki/Orestes_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Oresteia",
+      "url": "https://en.wikipedia.org/wiki/Oresteia",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    },
+    {
+      "titre": "Theoi: Orestes",
+      "url": "https://www.theoi.com/Heros/Orestes.html",
+      "type": "article"
+    }
+  ],
+  "perso:electra": [
+    {
+      "titre": "Wikipedia: Electra",
+      "url": "https://en.wikipedia.org/wiki/Electra",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Electra (Sophocles play)",
+      "url": "https://en.wikipedia.org/wiki/Electra_(Sophocles_play)",
+      "type": "wiki"
+    },
+    {
+      "titre": "The text: Apollodorus, Library Epitome (Frazer translation)",
+      "url": "https://www.theoi.com/Text/ApollodorusE.html",
+      "type": "texte"
+    }
   ]
 }

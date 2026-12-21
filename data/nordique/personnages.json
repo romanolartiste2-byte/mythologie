@@ -2229,5 +2229,507 @@
       "Poetic Edda, Grimnismal st. 39"
     ],
     "fiction": []
+  },
+  {
+    "id": "sigmund",
+    "nom": "Sigmund",
+    "autres_noms": [
+      "Sigmundr"
+    ],
+    "groupe": "Human",
+    "role": "Volsung hero who alone could draw Odin's sword",
+    "resume": "**Sigmund** is the son of King **Volsung** and the twin brother of **Signy**. At his sister's wedding he is the only man who can pull the sword that a one-eyed stranger drove into the tree Barnstokkr. He survives the ambush of King Siggeir and a she-wolf, and with his son Sinfjotli he takes revenge by burning Siggeir's hall.\n\nIn old age he falls in battle against King Lyngvi, when **Odin**'s spear shatters his sword. His wife Hjordis keeps the pieces for their unborn son, **Sigurd**, who will have them reforged as Gram.",
+    "attributs": [
+      "The sword from the tree Barnstokkr",
+      "A wolfskin, worn with Sinfjotli"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "sigurd"
+    ],
+    "monde": "midgard",
+    "indices": [
+      "He was the only one who could pull a sword from a tree.",
+      "He escaped a she-wolf and burned his enemy's hall.",
+      "He is the father of the dragon-slayer Sigurd."
+    ],
+    "lecon": "volsungs",
+    "sources": [
+      "Volsunga saga, ch. 3-12, 17",
+      "Poetic Edda, Fafnismal (prose), the story of Sigmund's sword"
+    ],
+    "fiction": [
+      {
+        "work": "Die Walkure by Richard Wagner (1870)",
+        "type": "music",
+        "note": "Siegmund is the hero of the second Ring opera. He pulls a sword out of a tree at Sieglinde's wedding, and Wotan shatters it in his last fight, as Odin does here. Wagner makes him Wotan's own son and Sieglinde his twin and lover, not his enemy's wife."
+      }
+    ]
+  },
+  {
+    "id": "signy",
+    "nom": "Signy",
+    "autres_noms": [
+      "Signý"
+    ],
+    "groupe": "Human",
+    "role": "Volsung princess who plots revenge for her family",
+    "resume": "**Signy** is the twin sister of **Sigmund**. Her father marries her off to King Siggeir, whom she cannot stand. When Siggeir betrays and kills her family, she saves Sigmund by sending honey to the forest.\n\nShe will do anything to bring Siggeir down, even something shocking: she bears a son by Sigmund to raise a pure Volsung avenger. When the hall is burned, she walks into the flames to die with her husband. She is one of the fiercest women in the sagas.",
+    "attributs": [
+      "Honey used to free Sigmund",
+      "A will that never bends"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "She is forced to marry a king she hates.",
+      "She saves her brother and plans a long revenge.",
+      "Twin sister of Sigmund, she dies in the fire she helped light."
+    ],
+    "lecon": "volsungs",
+    "sources": [
+      "Volsunga saga, ch. 3-8"
+    ],
+    "fiction": [
+      {
+        "work": "Die Walkure by Richard Wagner (1870)",
+        "type": "music",
+        "note": "Sieglinde is a close echo: she is forced to marry Hunding, meets her twin Siegmund and draws strength from him. (spoiler) She is the mother of Siegfried. In the saga Sigurd's mother is Hjordis, not Signy, and Signy's husband is Siggeir."
+      }
+    ]
+  },
+  {
+    "id": "sigurd",
+    "nom": "Sigurd",
+    "autres_noms": [
+      "Sigurðr",
+      "Siegfried (German form)"
+    ],
+    "groupe": "Human",
+    "role": "Dragon-slayer, the greatest hero of the North",
+    "resume": "**Sigurd** is the posthumous son of **Sigmund**, raised by the smith **Regin**. With the sword **Gram**, reforged from his father's shards, he kills the dragon **Fafnir** from a pit, tastes the heart and understands the birds. He takes the cursed gold and the ring Andvaranaut.\n\nOn a mountain he wakes the valkyrie **Brynhild** and they promise to marry, but a drink makes him forget her. He marries **Gudrun**, wins Brynhild for Gunnar in disguise, and dies by Guttorm's sword when the trick comes out.",
+    "attributs": [
+      "The sword Gram",
+      "The horse Grani",
+      "The ring Andvaranaut",
+      "A helmet of terror"
+    ],
+    "pere": "sigmund",
+    "mere": null,
+    "conjoints": [
+      "gudrun"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "He never knew his father, but he carried his father's sword.",
+      "He killed a dragon from a pit, then understood the birds.",
+      "The dragon-slayer who rode through fire for the wrong woman."
+    ],
+    "lecon": "sigurd-fafnir",
+    "sources": [
+      "Poetic Edda, Reginsmal, Fafnismal, Sigrdrifumal",
+      "Volsunga saga, ch. 13-31",
+      "Snorri's Edda, Skaldskaparmal, ch. 39-42"
+    ],
+    "fiction": [
+      {
+        "work": "The Ring of the Nibelung by Richard Wagner (1876)",
+        "type": "music",
+        "note": "Siegfried is the hero of the last two operas: he reforges the sword, kills the dragon, tastes the blood and understands a bird, then wakes Brunnhilde on her fire-ringed rock. (spoiler) He is later made to forget her by a potion and murdered with a spear in the back, not in bed."
+      },
+      {
+        "work": "Sigurd the Volsung by William Morris (1876)",
+        "type": "book",
+        "note": "A long English narrative poem that retells the whole saga from the Volsungs to the fall of the Niblungs. Morris follows the Norse tradition closely and gives it a Victorian, archaic style."
+      },
+      {
+        "work": "The Legend of Sigurd and Gudrun by J.R.R. Tolkien (2009)",
+        "type": "book",
+        "note": "Two long poems in the verse of the Eddas, based on the Old Norse sources and published after Tolkien's death. They tell Sigurd's and Gudrun's parts of the saga."
+      }
+    ]
+  },
+  {
+    "id": "regin",
+    "nom": "Regin",
+    "autres_noms": [
+      "Reginn"
+    ],
+    "groupe": "Dwarf",
+    "role": "Smith who raised Sigurd and plotted to use him",
+    "resume": "**Regin** is a smith with a grudge. His brother **Otr** was killed by the gods, and the gold paid for it ended up with his brother **Fafnir**, who killed their father and turned into a dragon. Regin cannot kill Fafnir himself.\n\nSo he fosters **Sigurd**, tells him the story and forges the sword **Gram**. After Sigurd kills the dragon, Regin drinks the blood and asks for the heart, but the birds warn the hero. Sigurd cuts off his head.",
+    "attributs": [
+      "A smith's hammer and anvil",
+      "The reforged sword Gram"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "svartalfheim",
+    "indices": [
+      "He was more skilled with metal than with trust.",
+      "He raised a hero so the hero would kill his own brother.",
+      "The smith who made Gram and died by it."
+    ],
+    "lecon": "sigurd-fafnir",
+    "sources": [
+      "Poetic Edda, Reginsmal, Fafnismal",
+      "Volsunga saga, ch. 13-19"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Reginn, with his brothers Fafnir and Otr, is a dragon who can be freed in a side quest. The game keeps the three siblings and drops the smith, the forging of Gram and the plot against Sigurd."
+      },
+      {
+        "work": "Siegfried by Richard Wagner (1876)",
+        "type": "music",
+        "note": "Mime, the dwarf who raises Siegfried and wants the dragon's gold for himself, is Wagner's version of Regin. He is Alberich's brother, not the dragon's."
+      }
+    ]
+  },
+  {
+    "id": "fafnir",
+    "nom": "Fafnir",
+    "autres_noms": [
+      "Fáfnir",
+      "Fafner (Wagner)"
+    ],
+    "groupe": "Creature",
+    "role": "Dragon who guards the cursed gold on Gnita Heath",
+    "resume": "**Fafnir** is the son of the dwarf Hreidmar. When the gods paid Hreidmar a ransom for his son **Otr**, Fafnir killed his father for the gold and the cursed ring. He took the gold to Gnita Heath and lay down on it, and greed turned him into a dragon.\n\n**Sigurd** kills him from a pit beneath the path. Dying, Fafnir warns that the gold brings death, and he speaks of the Norns and the end of the world. His heart gives Sigurd the knowledge of birds.",
+    "attributs": [
+      "A dragon's body and venom",
+      "The helmet of terror",
+      "The cursed hoard"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "He turned into a monster to guard his treasure.",
+      "Sigurd killed him from a pit in his path.",
+      "The dragon who killed his own father for cursed gold."
+    ],
+    "lecon": "sigurd-fafnir",
+    "sources": [
+      "Poetic Edda, Reginsmal, Fafnismal",
+      "Snorri's Edda, Skaldskaparmal, ch. 39-40",
+      "Volsunga saga, ch. 14-19"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Fafnir, Reginn and Otr are dragons that Kratos can free in a side quest, and Mimir's lore says Fafnir was turned into a dragon by his greed, an echo of the myth. The game drops Hreidmar and the ransom, and has the player free him instead of Sigurd killing him."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Fafnir is a playable character in this online battle arena, with a dragon form. He is a fighter among gods, while in the Eddas he is a monster killed by the hero."
+      },
+      {
+        "work": "Age of Mythology: Retold (2024)",
+        "type": "game",
+        "note": "Fafnir can be trained as a Norse myth unit in the Mythic Age, if you choose Freyr and worship Vidar. The game uses him as a fighter and ignores the curse on the gold."
+      },
+      {
+        "work": "Persona 5 Royal (2019)",
+        "type": "game",
+        "note": "Fafnir is one of the many mythological beings the player can recruit, a long-running tradition of the Megami Tensei series. It only borrows the name."
+      }
+    ]
+  },
+  {
+    "id": "brynhild",
+    "nom": "Brynhild",
+    "autres_noms": [
+      "Brynhildr",
+      "Sigrdrifa",
+      "Brunnhilde (Wagner)"
+    ],
+    "groupe": "Other",
+    "role": "Valkyrie punished by Odin, tragic heroine of the saga",
+    "resume": "**Brynhild** is a valkyrie who lets the wrong king win a battle. **Odin** pricks her with the sleep-thorn and rings her mountain with fire, and decrees that she must marry. She swears to marry only a man who fears nothing, and **Sigurd** is the man who wakes her.\n\nShe teaches him runes and they promise to marry. When Sigurd, forgetful, wins her for **Gunnar** by riding through the flames in disguise, she is bound to the wrong husband. The truth shatters her: she has Sigurd killed, and dies on his pyre.",
+    "attributs": [
+      "A valkyrie's armor",
+      "The sleep-thorn",
+      "A ring of flames and shields"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "gunnar"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "She was put to sleep as a punishment.",
+      "She taught the hero his runes.",
+      "The valkyrie who loved Sigurd and ordered his death."
+    ],
+    "lecon": "brynhild",
+    "sources": [
+      "Poetic Edda, Sigrdrifumal, Sigurdarkvida in skamma",
+      "Volsunga saga, ch. 20-31"
+    ],
+    "fiction": [
+      {
+        "work": "The Ring of the Nibelung by Richard Wagner (1876)",
+        "type": "music",
+        "note": "Brunnhilde is the heroine of the last two operas: Wotan's daughter, punished with sleep on a fire-ringed rock, woken by Siegfried and later betrayed. She ends the cycle by riding into his pyre. Wagner makes her Wotan's daughter, not just a valkyrie."
+      },
+      {
+        "work": "Record of Ragnarok (2017)",
+        "type": "comic",
+        "note": "The valkyrie Brunhilde persuades the gods to hold a tournament that could save humanity, and leads the human side. The name and the valkyrie are the only things shared with the sagas."
+      }
+    ]
+  },
+  {
+    "id": "gudrun",
+    "nom": "Gudrun",
+    "autres_noms": [
+      "Guðrún",
+      "Kriemhild (German)"
+    ],
+    "groupe": "Human",
+    "role": "Sigurd's widow and Atli's avenger",
+    "resume": "**Gudrun** is the daughter of King Gjuki and Grimhild. She marries **Sigurd** after her mother's potion makes him forget Brynhild. She is the one who, in a rage at the river, shows Brynhild the ring and reveals the trick that leads to Sigurd's death.\n\nHer family then forces her to marry **Atli**, who kills her brothers for the gold. Gudrun takes a terrible revenge: she kills her own sons by Atli and then Atli himself, and burns his hall. Her story goes on, but this is its darkest chapter.",
+    "attributs": [
+      "Fafnir's heart, which she once tasted",
+      "The ring Andvaranaut"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "sigurd",
+      "atli"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "She lost a husband to her own family's plot.",
+      "She is the one who showed the ring.",
+      "Sigurd's widow, who answered the killing of her brothers with the worst revenge."
+    ],
+    "lecon": "brynhild",
+    "sources": [
+      "Poetic Edda, Atlakvida, Atlamal",
+      "Volsunga saga, ch. 25-39"
+    ],
+    "fiction": [
+      {
+        "work": "The Legend of Sigurd and Gudrun by J.R.R. Tolkien (2009)",
+        "type": "book",
+        "note": "Tolkien gives her half the title. The second poem, \"The New Lay of Gudrun\", is about her life after Sigurd's death."
+      },
+      {
+        "work": "Gotterdammerung by Richard Wagner (1876)",
+        "type": "music",
+        "note": "Her counterpart is Gutrune, Gunther's sister, who marries Siegfried after he drinks a potion that makes him forget Brunnhilde. She is a much smaller part than the saga's Gudrun, who ends up the avenger of her family."
+      }
+    ]
+  },
+  {
+    "id": "gunnar",
+    "nom": "Gunnar",
+    "autres_noms": [
+      "Gunnarr",
+      "Gunther (German)"
+    ],
+    "groupe": "Human",
+    "role": "King of the Gjukings, Brynhild's husband by trickery",
+    "resume": "**Gunnar** is a son of King Gjuki, brother of **Gudrun** and sworn brother of **Sigurd**. He cannot ride through Brynhild's fire, so Sigurd does it in his shape and wins her for him.\n\nBrynhild's fury and his own jealousy lead him to have Sigurd killed. Later **Atli** invites him to a feast, tries to force the gold's hiding place out of him and throws him into a pit of snakes, where Gunnar plays a harp with his toes until a last snake bites him.",
+    "attributs": [
+      "A harp, played with his toes",
+      "The gold of the Rhine"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "brynhild"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "A king who borrowed a hero's face.",
+      "He swore brotherhood with Sigurd, then had him killed.",
+      "He died playing the harp in a pit of snakes."
+    ],
+    "lecon": "brynhild",
+    "sources": [
+      "Volsunga saga, ch. 25-36",
+      "Poetic Edda, Atlakvida"
+    ],
+    "fiction": [
+      {
+        "work": "Gotterdammerung by Richard Wagner (1876)",
+        "type": "music",
+        "note": "Gunther, king of the Gibichungs, plays the same part: he wins Brunnhilde by trickery, with Siegfried in disguise, and goes along with Siegfried's murder. Wagner makes the killer his half-brother Hagen, not his younger brother."
+      }
+    ]
+  },
+  {
+    "id": "atli",
+    "nom": "Atli",
+    "autres_noms": [
+      "Atli Budlason",
+      "Attila (historical)"
+    ],
+    "groupe": "Human",
+    "role": "King of the Huns, Gudrun's second husband and Brynhild's brother",
+    "resume": "**Atli** is a rich and greedy king of the Huns and, according to the Volsunga saga, the brother of **Brynhild**. He marries **Gudrun** and then lures her brothers to his hall to get Fafnir's gold.\n\nHe has Gunnar thrown into a snake pit and Hogni's heart cut out. Gudrun's revenge is horrible: she kills Atli's sons, serves him their hearts and stabs him in his bed. Atli is usually thought to be based on the historical Attila.",
+    "attributs": [
+      "The hoard he wants",
+      "A hall that goes up in flames"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "gudrun"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "He wanted the gold more than family peace.",
+      "He lured two kings to a feast and a snake pit.",
+      "The Hun king who was undone by his own wife."
+    ],
+    "lecon": "brynhild",
+    "sources": [
+      "Poetic Edda, Atlakvida, Atlamal",
+      "Volsunga saga, ch. 31-39"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "volund",
+    "nom": "Volund",
+    "autres_noms": [
+      "Völundr",
+      "Wayland",
+      "Weland"
+    ],
+    "groupe": "Other",
+    "role": "Master smith, prince of the elves",
+    "resume": "**Volund** is a smith so gifted that the poem calls him a prince of the elves. He lives in the Wolf Dales with two brothers and a swan-maiden wife, who flies away. When he stays behind, forging rings, King **Nidud** has him captured and hamstrung, and puts him on an island to work as his private jeweller.\n\nVolund kills Nidud's two sons, makes gifts of their skulls, eyes and teeth, and leaves the princess Bodvild carrying his child. Then he rises into the air and flies away, laughing. The poem never says how.",
+    "attributs": [
+      "A smith's hammer",
+      "Rings of red gold",
+      "A flight he built himself"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "alfheim",
+    "indices": [
+      "He was the best craftsman of his age, and the cruelest to cross.",
+      "A king crippled him to keep his work.",
+      "The smith-elf who flew out of captivity."
+    ],
+    "lecon": "volund",
+    "sources": [
+      "Poetic Edda, Volundarkvida",
+      "Thidrekssaga, the story of Velent"
+    ],
+    "fiction": [
+      {
+        "work": "Kenilworth by Walter Scott (1821)",
+        "type": "book",
+        "note": "A character named Wayland Smith appears in this novel set in 1575. The name comes from the legend, but the story has nothing to do with the Edda."
+      },
+      {
+        "work": "Puck of Pook's Hill by Rudyard Kipling (1906)",
+        "type": "book",
+        "note": "The first story, \"Weland's Sword\", has Weland as an old English god-smith who was once worshipped. It borrows his name and his craft, not the poem's revenge."
+      },
+      {
+        "work": "The Wizard Knight by Gene Wolfe (2004)",
+        "type": "book",
+        "note": "In this fantasy duology, Weland the smith is the maker of the sword Eterne, which is central to the plot. The novels borrow the name and the idea of a legendary smith, not the Edda poem."
+      }
+    ]
+  },
+  {
+    "id": "hervor",
+    "nom": "Hervor",
+    "autres_noms": [
+      "Hervör",
+      "Hjorvard (her warrior name)"
+    ],
+    "groupe": "Human",
+    "role": "Shield-maiden who claimed the cursed sword Tyrfing",
+    "resume": "**Hervor** is the daughter of **Angantyr**, born after he died. She refuses to sew and learns to ride and fight instead. Dressed as a man under the name Hjorvard, she becomes a viking leader.\n\nWhen she learns who her father was, she sails to the haunted island of Samsey, calls up his ghost at sunset and demands his sword **Tyrfing**. He warns her of the curse. She takes it anyway, and later marries and has a son, Heidrek.",
+    "attributs": [
+      "The sword Tyrfing",
+      "A man's armor and name",
+      "A voice that wakes the dead"
+    ],
+    "pere": "angantyr",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "She would not be the daughter people expected.",
+      "She went alone to a haunted island at night.",
+      "The shield-maiden who woke her dead father for his sword."
+    ],
+    "lecon": "hervor-tyrfing",
+    "sources": [
+      "Hervarar saga ok Heidreks, ch. 2-5",
+      "Hervararkvida (The Waking of Angantyr)"
+    ],
+    "fiction": [
+      {
+        "work": "Tirfing by Wilhelm Stenhammar (1898)",
+        "type": "music",
+        "note": "A Swedish opera that adapts the Hervor section of the saga, with Hervor as its lead character."
+      }
+    ]
+  },
+  {
+    "id": "angantyr",
+    "nom": "Angantyr",
+    "autres_noms": [
+      "Angantýr"
+    ],
+    "groupe": "Human",
+    "role": "Berserker king whose ghost gave up the sword Tyrfing",
+    "resume": "**Angantyr** is the eldest of the twelve sons of the berserker **Arngrim**, who inherits the cursed sword **Tyrfing**. When Ingeborg chooses the hero Hjalmar over him, he challenges Hjalmar to a duel. All twelve brothers fall on the island of Samsey, and Hjalmar dies too.\n\nHe is buried in a burning mound with the sword. Years later his daughter **Hervor** wakes him and demands Tyrfing. He warns her that the sword is cursed, then gives it up, and tells her she will bear a son who will carry it.",
+    "attributs": [
+      "Tyrfing, buried with him",
+      "A burning grave mound"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "hervor"
+    ],
+    "monde": "midgard",
+    "indices": [
+      "He and his eleven brothers died on one island.",
+      "He lies in a mound where fires burn.",
+      "The dead father whose daughter woke him for a sword."
+    ],
+    "lecon": "hervor-tyrfing",
+    "sources": [
+      "Hervarar saga ok Heidreks, ch. 2-5",
+      "Hervararkvida (The Waking of Angantyr)"
+    ],
+    "fiction": []
   }
 ]

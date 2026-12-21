@@ -255,10 +255,17 @@ function vReliques() {
 /* ---------- Succès ---------- */
 const nbLecons = m => Object.values(Sde(m).lecons || {}).filter(x => x.fini).length;
 const SUCCES = [
+  ['explorer', 'Pathfinder', 'Win an Expedition.', () => S.exped?.wins > 0],
+  ['depths', 'Into the Depths', 'Clear all three acts of an Expedition.', () => S.exped?.best >= 24],
+  ['duelist', 'Duelist', 'Win 5 card duels.', () => S.duel?.v >= 5],
+  ['champion', 'Champion Slayer', 'Beat the Champion in a duel.', () => S.duel?.bat?.[2] > 0],
+  ['survivor', 'Survivor', 'Reach 25 right answers in Survival.', () => S.survie?.best >= 25],
+  ['chronicler', 'Chronicler', 'Put every myth of one mythology in order.', () => D.plus?.suites?.length && D.plus.suites.every(x => S.chrono?.[x.titre])],
+  ['explorer5', 'Wayfarer', 'Win 5 Expeditions.', () => S.exped?.wins >= 5],
   ['first-steps', 'First Steps', 'Clear your first lesson.', () => Object.keys(MYTHOS).some(m => nbLecons(m) > 0)],
   ['scholar', 'Scholar', 'Clear 10 lessons in total.', () => Object.keys(MYTHOS).reduce((a, m) => a + nbLecons(m), 0) >= 10],
-  ['all-north', 'Keeper of the Eddas', 'Clear every Norse lesson.', () => nbLecons('nordique') >= 19],
-  ['all-greek', 'Pupil of the Muses', 'Clear every Greek lesson.', () => nbLecons('grecque') >= 19],
+  ['all-north', 'Keeper of the Eddas', 'Clear every Norse lesson.', () => nbLecons('nordique') >= 24],
+  ['all-greek', 'Pupil of the Muses', 'Clear every Greek lesson.', () => nbLecons('grecque') >= 24],
   ['storyteller', 'Storyteller', 'Read 20 stories in total.', () => Object.keys(MYTHOS).reduce((a, m) => a + Object.keys(Sde(m).histoires || {}).length, 0) >= 20],
   ['gate-1', 'Gate Breaker', 'Clear your first gate.', () => J.total.boss >= 1],
   ['gate-25', 'Veteran', 'Clear 25 gates.', () => J.total.boss >= 25],
@@ -415,7 +422,7 @@ function animNiveau(L) {
 
 /* ---------- Pages liées : rendu ---------- */
 function vCentre() { // hub des collections
-  return `<h1>Collections</h1><div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'Card shop', 'Open packs, find Legendary and Mythic cards.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match Norse and Greek figures.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}"><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Collections</h1><div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'Card shop', 'Open packs, find Legendary and Mythic cards.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match Norse and Greek figures.'], ['expedition', 'Expedition', 'Take 3 cards on a quiz-powered journey.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}"><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 /* Clics propres à la progression */
@@ -434,3 +441,248 @@ app.addEventListener('click', e => {
 
 /* Bouton son */
 (() => { const b = document.getElementById('son'); if (!b) return; const maj = () => { b.textContent = J.son ? '🔊' : '🔇'; b.setAttribute('aria-pressed', String(J.son)); }; maj(); b.onclick = () => { J.son = !J.son; saveJ(); maj(); son('clic'); }; })();
+
+/* ---------- Mode hors ligne ---------- */
+// Les données sont gardées par le service worker ; ce panneau garde aussi les images, d'un coup.
+const HL = { liste: null, en_cours: false };
+const mo = o => (o / 1e6).toFixed(0) + ' MB';
+async function listeHL() { return HL.liste ||= await (await fetch('data/hors-ligne.json', { cache: 'no-store' })).json(); }
+function panneauHorsLigne() {
+  if (!('caches' in window)) return '<h2>Offline</h2><p class="meta">This browser cannot keep files offline.</p>';
+  setTimeout(etatHL, 0);
+  return `<h2>Offline</h2><p class="meta">Lessons, stories, cards and gates already work without internet once the app has been opened once. Download the pictures too:</p>
+    <p class="hl-btns"><button class="btn sec" data-hl="petites">Light pictures</button> <button class="btn sec" data-hl="tout">All pictures, full quality</button></p>
+    <progress id="hl-barre" max="1" value="0" hidden></progress><p class="meta" id="hl-etat">Checking…</p>
+    <p class="meta">Videos always need internet. Tip: “Add to Home screen” in your browser menu installs the app.</p>`;
+}
+async function etatHL() {
+  const el = document.getElementById('hl-etat'); if (!el || HL.en_cours) return;
+  try {
+    const l = await listeHL(), c = await caches.open('mimir-img');
+    const deja = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/img\//, 'img/')));
+    const n = t => l[t].filter(([p]) => deja.has(p)).length;
+    const btn = (t, txt, s) => { const b = document.querySelector(`[data-hl="${t}"]`); if (b) b.textContent = `${txt} · ${mo(s)}`; };
+    const reste = t => l[t].filter(([p]) => !deja.has(p)).reduce((a, [, s]) => a + s, 0);
+    btn('petites', 'Light pictures', reste('petites')); btn('tout', 'All pictures, full quality', reste('petites') + reste('grandes'));
+    el.textContent = `Saved on this device: ${n('petites')}/${l.petites.length} light pictures, ${n('grandes')}/${l.grandes.length} full pictures.`;
+  } catch (e) { el.textContent = 'Connect to the internet once to prepare offline mode.'; }
+}
+async function telechargerHL(mode) {
+  if (HL.en_cours) return; HL.en_cours = true;
+  const el = document.getElementById('hl-etat'), barre = document.getElementById('hl-barre');
+  try {
+    navigator.storage?.persist?.(); // demande au navigateur de ne pas effacer ces fichiers
+    const l = await listeHL(), c = await caches.open('mimir-img');
+    const deja = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/img\//, 'img/')));
+    const a_faire = (mode === 'tout' ? [...l.petites, ...l.grandes] : l.petites).filter(([p]) => !deja.has(p));
+    const total = a_faire.reduce((a, [, s]) => a + s, 0) || 1; let fait = 0, err = 0, i = 0;
+    if (barre) barre.hidden = false;
+    const ouvrier = async () => { while (i < a_faire.length) { const [p, s] = a_faire[i++]; try { await c.add(p); } catch (e) { err++; } fait += s; if (barre) barre.value = fait / total; if (el) el.textContent = `Downloading… ${mo(fait)} / ${mo(total)}`; } };
+    await Promise.all([1, 2, 3, 4].map(ouvrier));
+    toast(err ? `Done, but ${err} picture${err > 1 ? 's' : ''} failed. Try again with a better connection.` : 'Pictures saved: the app now works offline.');
+  } catch (e) { toast('Download stopped: check your internet connection.'); }
+  HL.en_cours = false; if (barre) barre.hidden = true; etatHL();
+}
+app.addEventListener('click', e => { const b = e.target.closest('[data-hl]'); if (b) telechargerHL(b.dataset.hl); });
+
+/* ---------- Expédition : mini-jeu de cartes en solo ---------- */
+// 3 cartes de ta collection avancent sur un chemin de 8 étapes. Chaque bonne réponse fait frapper la carte active,
+// chaque erreur la fait frapper par l'ennemi. Récompenses pleines pour 2 expéditions par jour, puis réduites.
+S.exped ??= { run: null, best: 0, wins: 0, jour: 0, n: 0, packJour: 0 };
+const RSTAT = { common: [22, 4], rare: [28, 5], epic: [34, 6], legendary: [42, 8], mythic: [52, 10] };
+const CAPA = { dmg: ['Might', '+30% damage'], crit: ['Fury', '25% chance of a double hit'], temps: ['Endurance', 'takes 30% less damage'], coeur: ['Resilience', 'heals 3 HP on each right answer'], astuce: ['Cunning', 'dodges the first hit of each fight'], monnaie: ['Fortune', '+25% coins from the expedition'], xp: ['Wisdom', 'heals the whole party 5 HP after each victory'] };
+const NOEUD_X = { fight: ['⚔', 'Fight'], elite: ['☠', 'Elite'], rest: ['🔥', 'Rest'], treasure: ['◆', 'Treasure'], boss: ['♛', 'Boss'], event: ['?', 'Encounter'] };
+// Seuls les vrais adversaires des dieux et des héros servent d'ennemis (pas Pégase, Audhumla ou Ratatosk).
+const ENNEMIS = {
+  nordique: ['ymir', 'fenrir', 'jormungand', 'surt', 'thjazi', 'thrym', 'utgarda-loki', 'nidhogg', 'garm', 'skoll-hati', 'fafnir'],
+  grecque: ['typhon', 'python', 'hydra', 'polyphemus', 'cerberus', 'medusa', 'minotaur', 'scylla-charybdis', 'sphinx']
+};
+const ETAPES = 8, ACTES = 3;
+// Objets trouvés pendant une partie : 8 effets communs, avec un objet propre à chaque mythologie.
+const EFFETS = { atk: '+15% damage', garde: 'enemies hit 15% less hard', temps: '+5 seconds per question', or: '+20% coins', soin: 'heals the party 3 HP after each victory', vie: 'brings one fallen card back, once', combo: 'your combo starts at 2', crit: '+10% chance of a double hit' };
+const OBJETS = {
+  nordique: { atk: ['Megingjord', 'Thor’s belt, which doubles his strength'], garde: ['Ribbon of Gleipnir', 'the ribbon that holds Fenrir'], temps: ['Draught of Mimir', 'a sip from the well of wisdom'], or: ['Draupnir', 'the ring that drips eight new rings'], soin: ['Bones of Thor’s goats', 'eaten at night, alive again in the morning'], vie: ['Apple of Idunn', 'the fruit that keeps the gods young'], combo: ['Gjallarhorn', 'the horn heard in every world'], crit: ['Rune of Gungnir', 'a rune from the spear of Odin'] },
+  grecque: { atk: ['Club of Heracles', 'the weapon of the twelve labours'], garde: ['Hide of the Nemean lion', 'no blade can cut it'], temps: ['Sandals of Hermes', 'the winged sandals of the messenger'], or: ['Golden Fleece', 'the prize of the Argonauts'], soin: ['Ambrosia', 'the food of the gods'], vie: ['Remedy of Asclepius', 'the healer who could raise the dead'], combo: ['Lyre of Orpheus', 'even the rocks listen'], crit: ['Arrow of Apollo', 'the god who strikes from afar'] }
+};
+// Rencontres : [titre, texte, [choix, effets, suite], …]. Effets : pv±%, or±, objet, xp, q (question), a|b (une chance sur deux).
+const RENCONTRES = {
+  nordique: [
+    ['The hall of Vafthrudnir', 'The wisest of the giants looks down at you. “Nobody leaves my hall alive, unless they know more than I do.”', ['Answer his question', 'q'], ['Leave quietly', 'pv-5', 'You run through the snow, and lose some strength.']],
+    ['The dwarves’ forge', 'Sparks fly inside the rock. A dwarf looks up: “Good work has a price.”', ['Pay 15 coins', 'or-15 objet', 'The dwarf hands you his work.'], ['Work the bellows all night', 'pv-15 objet', 'Your arms burn, but the dwarf keeps his word.']],
+    ['The ferryman Harbard', 'Across the water, a ferryman refuses to take you and starts to mock you.', ['Trade insults with him', 'or+20|pv-15', ['He laughs and throws you a purse.', 'He wins, and you wade across the cold water.']], ['Walk around the fjord', 'pv-5 or+8', 'A long road, but you find a few coins on it.']],
+    ['The one-eyed traveller', 'An old man in a wide hat is warming his hands at your fire.', ['Share your meal', 'pv+30', 'He tells stories until dawn. Everyone feels better.'], ['Ask him for a gift', 'objet|pv-15', ['He smiles and leaves something behind.', 'His single eye goes cold. You sleep badly.']]],
+    ['Ratatosk', 'The squirrel of Yggdrasil has an insult to deliver, and too much to carry.', ['Listen to his gossip', 'xp', 'He never stops talking. You learn a lot.'], ['Carry part of the load', 'or+15', 'He pays you, and rushes up the trunk.']]
+  ],
+  grecque: [
+    ['The cave of Chiron', 'The wise centaur has taught Achilles and Jason. He looks at you closely. “Show me what you know.”', ['Answer his question', 'q'], ['Rest in his cave', 'pv+20', 'His herbs close your wounds.']],
+    ['The beggar at the door', 'A tired stranger asks for food. Strangers are under the protection of Zeus.', ['Share everything you have', 'pv-10 objet', 'The beggar was a god in disguise, and thanks you.'], ['Keep your food', 'pv+10', 'You eat well, but the stranger’s look stays with you.']],
+    ['The Lotus-eaters', 'Gentle people offer you a sweet fruit. Your companions already want to stay.', ['Eat the lotus', 'pv+40 or-20', 'You feel wonderful, and forget your purse.'], ['Drag everyone back to the ship', 'or+12', 'They weep, but you leave with everything you own.']],
+    ['The crossroads of Hecate', 'Three roads meet in the dark. Dogs bark far away.', ['Follow the torches', 'objet|pv-20', ['At the end of the path, an offering waits for you.', 'The torches go out, and something bites.']], ['Wait for daylight', 'pv+10', 'You sleep a little.']],
+    ['The oracle of Delphi', 'The priestess breathes in the vapours. “Ask.”', ['Offer 15 coins', 'or-15 objet', 'Her answer leads you to a hidden treasure.'], ['Listen to the others’ questions', 'xp', 'You leave wiser than you came.']]
+  ]
+};
+const ob = k => (runX()?.objets || []).filter(x => x === k).length;
+const nivC = id => Math.min(10, Math.floor(Math.sqrt((S.tcg.c[id]?.xp || 0) / 5)));
+const forceX = r => r.etape + 1 + 5 * ((r.acte || 1) - 1);
+function combattant(id) {
+  const c = CARTE(id), st = S.tcg.c[id], k = (1 + .2 * ((st?.star || 1) - 1)) * (st?.holo ? 1.15 : 1) * (1 + .03 * nivC(id)), [h, a] = RSTAT[c.rarete];
+  return { id, hp: Math.round(h * k), max: Math.round(h * k), atk: Math.round(a * k), cap: c.bonus in CAPA ? c.bonus : 'xp' };
+}
+function carteX() { // la carte du chemin : 7 étapes à 2 choix, puis le boss
+  const tire = () => { const x = Math.random(); return x < .4 ? 'fight' : x < .53 ? 'elite' : x < .69 ? 'rest' : x < .83 ? 'treasure' : 'event'; };
+  const m = []; for (let i = 0; i < ETAPES - 1; i++) { let a = i === 0 ? 'fight' : tire(), b = tire(); if (i === 0) b = 'fight'; else while (b === a) b = tire(); m.push([a, b]); }
+  m.push(['boss']); return m;
+}
+function ennemi(type, etape, atkMoy) {
+  const pool = CARTES.filter(c => (ENNEMIS[MYTHO] || []).includes(c.id)), forts = pool.filter(c => ['legendary', 'mythic', 'epic'].includes(c.rarete));
+  const liste = type === 'boss' ? (forts.length ? forts : pool) : type === 'elite' ? pool.filter(c => c.rarete !== 'common') : pool;
+  const c = (liste.length ? liste : CARTES)[Math.floor(Math.random() * (liste.length || CARTES.length))];
+  // Les PV suivent à moitié la force de l'équipe : de bonnes cartes aident, mais les réponses justes restent la clé
+  // (simulation dans docs/EQUILIBRAGE.md).
+  const p = 1 + .25 * S.prestige, coups = { fight: 3, elite: 4.5, boss: 7 }[type], ma = { fight: 1, elite: 1.3, boss: 1.5 }[type];
+  const hp = Math.round(1.3 * coups * (.5 * atkMoy + 3) * (1 + .05 * etape) * p);
+  return { id: c.id, hp, max: hp, atk: Math.round((3 + .7 * etape) * ma * p) };
+}
+const runX = () => S.exped.run;
+const vivants = r => r.equipe.filter(f => f.hp > 0);
+function vExpedition() {
+  const mes = Object.keys(S.tcg.c).filter(id => CARTE(id));
+  const r = runX();
+  if (r?.combat) return `<div id="xp-zone"></div>`;
+  if (r) return vCheminX(r);
+  if (mes.length < 3) return `<h1>Expedition</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 3 cards. Open packs in the <a href="#boutique">card shop</a>.</p></section>`;
+  const deck = S.tcg.equipe.filter(id => mes.includes(id)), choix = S.exped.choix?.filter(id => mes.includes(id)) || deck;
+  S.exped.choix = choix.slice(0, 3);
+  const plein = S.exped.jour !== jourN() || S.exped.n < 2;
+  const tri = mes.map(CARTE).sort((a, b) => RARETES.indexOf(b.rarete) - RARETES.indexOf(a.rarete) || (S.tcg.c[b.id].star - S.tcg.c[a.id].star));
+  return `<h1>Expedition</h1><p>Take 3 cards on a journey of 1 to 3 acts. Answer right and your active card strikes; answer wrong and the enemy strikes back. After each boss, go home with everything, or go deeper and risk half of it.</p>
+    <section class="syswin"><p class="sys-h">◆ SYSTEM · EXPEDITION</p><p>Best: ${S.exped.best > ETAPES ? `act ${Math.ceil(S.exped.best / ETAPES)}, step ${(S.exped.best - 1) % ETAPES + 1}` : `step ${S.exped.best}`} · Victories ${S.exped.wins}${S.prestige ? ` · New Game+ ${S.prestige}: stronger enemies, bigger rewards` : ''}</p>
+    <p class="meta">${plein ? `Full rewards today: ${S.exped.jour === jourN() ? 2 - S.exped.n : 2} expedition(s) left. The first boss win of the day also gives a free pack.` : 'Full rewards are used up for today: you still earn 25% of the coins.'}</p></section>
+    <h2>Your party <small class="meta">${S.exped.choix.length}/3</small></h2>
+    <div class="xp-equipe">${S.exped.choix.map(id => { const f = combattant(id); return `<div class="xp-f">${carteHTML(CARTE(id))}<p><b>${f.hp}</b> HP · <b>${f.atk}</b> ATK<br>Level ${nivC(id)}<br><small>${CAPA[f.cap][0]}: ${CAPA[f.cap][1]}</small></p></div>`; }).join('') || '<p class="meta">Pick 3 cards below.</p>'}</div>
+    <p><button class="btn" id="xpGo" ${S.exped.choix.length === 3 ? '' : 'disabled'}>Set out</button></p>
+    <h2>Choose your cards</h2><div class="tcg-grille xp-choix">${tri.map(c => `<div class="xp-pick ${S.exped.choix.includes(c.id) ? 'on' : ''}" data-xpick="${esc(c.id)}">${carteHTML(c).replace('data-carte=', 'data-x=')}</div>`).join('')}</div>`;
+}
+function vCheminX(r) {
+  if (!vivants(r).length || r.rentre) return finX(r);
+  if (r.offre) return offreX(r);
+  if (r.event) return eventX(r);
+  if (r.etape >= ETAPES) return (r.acte || 1) >= ACTES ? finX(r) : acteX(r);
+  const ligne = r.carte.map((opts, i) => `<li class="${i < r.etape ? 'passe' : i === r.etape ? 'ici' : ''}">${opts.map(t => `<span class="${r.pris[i] === t ? 'pris' : ''}">${NOEUD_X[t][0]}</span>`).join('')}</li>`).join('');
+  return `<h1>Act ${r.acte || 1} · step ${r.etape + 1}/${ETAPES}</h1><ol class="xp-chemin">${ligne}</ol>${partieX(r)}${sacX(r)}
+    <h2>Where next?</h2><div class="grille">${r.carte[r.etape].map(t => `<button class="carte xp-node" data-xnode="${t}"><div><h3>${NOEUD_X[t][0]} ${NOEUD_X[t][1]}</h3><p>${{ fight: 'A monster blocks the way. +8 coins.', elite: 'A dangerous foe. +20 coins and an item.', event: 'You never know who you will meet.', rest: 'Heal every card 40% of its HP.', treasure: 'Pick an item.', boss: 'The end of the act. +50 coins and an item.' }[t]}</p></div></button>`).join('')}</div>
+    <p class="meta">Coins so far: ${r.gain} ${MON().ico} · <button class="lien-btn" id="xpStop">Give up (keep half)</button></p>`;
+}
+const partieX = r => `<div class="xp-equipe petit">${r.equipe.map((f, i) => `<button class="xp-f ${f.hp <= 0 ? 'ko' : ''} ${r.actif === i ? 'actif' : ''}" data-xactif="${i}" ${f.hp <= 0 ? 'disabled' : ''}><span class="xp-mini">${thumb(CARTE(f.id).image)}</span><b>${esc(CARTE(f.id).nom)}</b><span class="hp"><i style="width:${Math.max(0, f.hp) / f.max * 100}%"></i></span><small>${Math.max(0, f.hp)}/${f.max} · ${CAPA[f.cap][0]}</small></button>`).join('')}</div>`;
+const sacX = r => r.objets?.length ? `<p class="xp-sac">${[...new Set(r.objets)].map(k => `<span title="${esc(OBJETS[MYTHO][k][1])}"><b>${esc(OBJETS[MYTHO][k][0])}${ob(k) > 1 ? ' ×' + ob(k) : ''}</b> ${EFFETS[k]}</span>`).join('')}</p>` : '';
+const tireObjets = () => shuffle(Object.keys(EFFETS)).slice(0, 3);
+function offreX(r) { return `<h1>Choose an item</h1><p>It stays with you until the end of this expedition.</p><div class="grille">${r.offre.map(k => `<button class="carte xp-node" data-xobj="${k}"><div><h3>${esc(OBJETS[MYTHO][k][0])}</h3><p>${esc(OBJETS[MYTHO][k][1])}</p><p><b>${EFFETS[k]}</b></p></div></button>`).join('')}</div>${partieX(r)}${sacX(r)}`; }
+function acteX(r) { const a = r.acte || 1; return `<h1>Act ${a} cleared</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · A CHOICE</p><p>You carry <b>${r.gain}</b> ${MON().ico}. Go home now and keep everything, or go deeper: fallen cards come back with 40% of their HP, the others heal 50%, but the enemies are stronger. If you fall, you lose half.</p><p class="hl-btns"><button class="btn" id="xpPlus">Go to act ${a + 1}</button><button class="btn sec" id="xpHome">Go home</button></p></section>${partieX(r)}${sacX(r)}`; }
+function eventX(r) {
+  const ev = RENCONTRES[MYTHO][r.event.i], q = r.event.q !== undefined && D.lecons.flatMap(l => l.quiz || [])[r.event.q];
+  const bas = r.event.txt ? `<p class="xp-res">${esc(r.event.txt)}</p><button class="btn" id="xpSuite">Continue</button>` : q ? `<p class="q">${inl(q.q)}</p><div class="choix">${r.event.ord.map(j => `<button data-xq="${j}">${esc(q.choix[j])}</button>`).join('')}</div>` : `<div class="choix">${ev.slice(2).map((c, i) => `<button data-xev="${i}" ${/or-(\d+)/.test(c[1]) && r.gain < +c[1].match(/or-(\d+)/)[1] ? 'disabled' : ''}>${esc(c[0])}<small>${descX(c[1])}</small></button>`).join('')}</div>`;
+  return `<h1>${esc(ev[0])}</h1><p class="accroche">${esc(ev[1])}</p>${bas}${partieX(r)}<p class="meta">Coins so far: ${r.gain} ${MON().ico}</p>`;
+}
+const descX = c => c === 'q' ? 'Right: an item. Wrong: −20% HP.' : c.split('|').map(o => o.split(' ').map(x => x === 'objet' ? 'an item' : x === 'xp' ? '+25 XP' : x.startsWith('pv') ? `${x.slice(2)}% HP` : `${x.slice(2)} coins`).join(' and ')).join(', or ') + (c.includes('|') ? ' (even odds)' : '');
+function effetX(r, c) {
+  c.split(' ').forEach(x => {
+    if (x === 'objet') r.offre = tireObjets(); else if (x === 'xp') gainXP(25);
+    else if (x.startsWith('or')) r.gain = Math.max(0, r.gain + +x.slice(2));
+    else { const k = +x.slice(2) / 100; r.equipe.forEach(f => { if (f.hp > 0) f.hp = Math.max(1, Math.min(f.max, f.hp + Math.round(f.max * k))); }); }
+  });
+}
+function partirX() {
+  if (S.exped.jour !== jourN()) { S.exped.jour = jourN(); S.exped.n = 0; }
+  S.exped.n++;
+  S.exped.run = { equipe: S.exped.choix.map(combattant), carte: carteX(), etape: 0, pris: [], gain: 0, actif: 0, acte: 1, objets: [], plein: S.exped.n <= 2, combat: null };
+  save(); route();
+}
+function noeudX(t) {
+  const r = runX(); r.pris[r.etape] = t;
+  if (t === 'rest') { r.equipe.forEach(f => { if (f.hp > 0) f.hp = Math.min(f.max, f.hp + Math.round(f.max * .4)); }); toast('Your party rests by the fire.'); r.etape++; son('clic'); }
+  else if (t === 'treasure') { r.offre = tireObjets(); r.etape++; son('carte', 2); }
+  else if (t === 'event') { r.event = { i: Math.floor(Math.random() * RENCONTRES[MYTHO].length) }; r.etape++; son('clic'); }
+  else { r.combat = { type: t, e: ennemi(t, forceX(r), r.equipe.reduce((a, f) => a + f.atk, 0) / 3), combo: ob('combo') ? 1 : 0, esquive: true }; }
+  save(); route();
+}
+function combatX() {
+  const r = runX(), C = r.combat, zone = document.getElementById('xp-zone'); if (!zone || !C) return;
+  let pool = D.lecons.filter(l => S.lecons?.[l.id]?.fini).flatMap(l => l.quiz || []);
+  if (pool.length < 12) pool = D.lecons.flatMap(l => l.quiz || []);
+  if (S.prestige > 0) pool = pool.concat(shuffle(questionsMaitre()).slice(0, Math.round(pool.length * .3)));
+  const q = shuffle(pool)[0], ord = shuffle(q.choix.map((_, j) => j)), temps = 15 + 5 * ob('temps'), e = C.e, ce = CARTE(e.id);
+  if (r.equipe[r.actif]?.hp <= 0) r.actif = r.equipe.findIndex(f => f.hp > 0);
+  zone.innerHTML = `<h1>${NOEUD_X[C.type][0]} ${NOEUD_X[C.type][1]} · step ${r.etape + 1}/${ETAPES}</h1>
+    <div class="arene"><div class="boss-hp"><span>${esc(ce.nom)}</span><div class="hp"><i style="width:${Math.max(0, e.hp) / e.max * 100}%"></i></div><small>${Math.max(0, e.hp)}/${e.max} · ATK ${e.atk}</small></div>
+    <div class="boss-img">${thumb(ce.image)}</div>${partieX(r)}
+    <div class="joueur">${C.combo > 1 ? `<span class="combo">Combo ×${C.combo}</span>` : ''}<span class="chrono"><i id="chr"></i></span></div>
+    <p class="q">${inl(q.q)}</p><div class="choix">${ord.map(j => `<button data-k="${j}">${esc(q.choix[j])}</button>`).join('')}</div><div id="cbMsg"></div></div>`;
+  const chr = document.getElementById('chr'); chr.style.transition = 'none'; chr.style.width = '100%';
+  requestAnimationFrame(() => requestAnimationFrame(() => { chr.style.transition = `width ${temps}s linear`; chr.style.width = '0%'; }));
+  let fait = false; const timer = setTimeout(() => repond(null), temps * 1000);
+  zone.onclick = ev => {
+    const a = ev.target.closest('[data-xactif]'); if (a && !fait) { r.actif = +a.dataset.xactif; zone.querySelectorAll('[data-xactif]').forEach(x => x.classList.toggle('actif', x === a)); save(); return; }
+    const bt = ev.target.closest('.choix button'); if (bt && !bt.disabled) repond(+bt.dataset.k);
+  };
+  function repond(k) {
+    if (fait || !document.body.contains(zone)) return; fait = true; clearTimeout(timer);
+    zone.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); else if (+x.dataset.k === k) x.classList.add('faux'); });
+    const f = r.equipe[r.actif], msg = document.getElementById('cbMsg'); let txt;
+    noteRep(q, k === q.bonne);
+    if (k === q.bonne) {
+      C.combo++; J.total.bonnes++; evt('bonnes');
+      const crit = Math.random() < (f.cap === 'crit' ? .25 : 0) + .1 * ob('crit');
+      const dmg = Math.round(f.atk * Math.min(2, 1 + .15 * (C.combo - 1)) * (f.cap === 'dmg' ? 1.3 : 1) * (1 + .15 * ob('atk')) * (crit ? 2 : 1));
+      e.hp -= dmg; if (f.cap === 'coeur') f.hp = Math.min(f.max, f.hp + 3);
+      txt = `${esc(CARTE(f.id).nom)} strikes for <b>${dmg}</b>${crit ? ' · double hit!' : ''}`; son('hit');
+    } else {
+      C.combo = ob('combo') ? 1 : 0;
+      if (f.cap === 'astuce' && C.esquive) { C.esquive = false; txt = `${esc(CARTE(f.id).nom)} dodges the blow.`; }
+      else { const d = Math.round(e.atk * (f.cap === 'temps' ? .7 : 1) * Math.pow(.85, ob('garde'))); f.hp -= d; txt = `${esc(ce.nom)} hits ${esc(CARTE(f.id).nom)} for <b>${d}</b>${f.hp <= 0 ? ' · knocked out!' : ''}`; if (f.hp <= 0 && ob('vie')) { r.objets.splice(r.objets.indexOf('vie'), 1); f.hp = Math.round(f.max * .4); txt += ` ${esc(OBJETS[MYTHO].vie[0])} brings the card back!`; } }
+      son('faux');
+    }
+    if (msg) msg.innerHTML = `<p class="${k === q.bonne ? 'ok' : 'ko'}">${txt}</p>${k === q.bonne || !q.explication ? '' : `<p class="meta">${inl(q.explication)}</p>`}`;
+    save();
+    setTimeout(() => {
+      if (e.hp <= 0) {
+        const g = { fight: 8, elite: 20, boss: 50 }[C.type]; r.gain += g; r.combat = null; r.etape++; if (C.type !== 'fight') r.offre = tireObjets();
+        r.equipe.forEach(x => { if (x.hp > 0) { const st = S.tcg.c[x.id], av = nivC(x.id); if (!st) return; st.xp = (st.xp || 0) + { fight: 1, elite: 3, boss: 8 }[C.type]; if (nivC(x.id) > av) notif('Card level up', `${esc(CARTE(x.id).nom)} reaches level ${nivC(x.id)}: +3% HP and attack in expeditions`); if (ob('soin')) x.hp = Math.min(x.max, x.hp + 3 * ob('soin')); } });
+        if (r.equipe.some(x => x.hp > 0 && x.cap === 'xp')) r.equipe.forEach(x => { if (x.hp > 0) x.hp = Math.min(x.max, x.hp + 5); });
+        gainXP(C.type === 'boss' ? 40 : C.type === 'elite' ? 20 : 10, 'Expedition'); toast(`${esc(ce.nom)} is defeated · +${g} ${MON().ico}`); son('victoire');
+      } else if (!vivants(r).length) { r.combat = null; son('faux'); }
+      save(); route();
+    }, k === q.bonne ? 900 : 1700);
+  }
+}
+function finX(r) {
+  const acte = r.acte || 1, gagne = r.rentre || r.etape >= ETAPES, fortune = r.equipe.filter(f => f.cap === 'monnaie').length * .25;
+  let g = Math.round(r.gain * (gagne ? 1 : .5) * (1 + fortune + .2 * ob('or')) * (1 + .25 * S.prestige) * (r.plein ? 1 : .25));
+  let pack = false;
+  if ((gagne || acte > 1) && r.plein && S.exped.packJour !== jourN()) { S.exped.packJour = jourN(); S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1; pack = true; }
+  S.exped.best = Math.max(S.exped.best, (acte - 1) * ETAPES + r.etape); if (gagne) S.exped.wins++;
+  S.exped.run = null; save();
+  const reel = g ? gagnerMonnaie(g, true) : 0; verifSucces();
+  return `<h1>Expedition ${gagne ? 'complete' : 'over'}</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · ${gagne ? 'VICTORY' : 'DEFEAT'}</p>
+    <p>${gagne ? (acte >= ACTES ? 'Your party cleared all three acts.' : `Your party comes home after act ${acte}.`) : `Your party fell in act ${acte}, step ${Math.min(ETAPES, r.etape + 1)}. You keep half of the coins.`}</p>
+    <p class="big">+${reel} ${MON().ico}${pack ? ' · +1 free pack' : ''}</p>${r.plein ? '' : '<p class="meta">Reduced rewards: you already did 2 expeditions today.</p>'}
+    <p><a class="btn" href="#expedition">Again</a> ${pack ? '<a class="btn sec" href="#boutique">Open the pack</a>' : ''}</p></section>`;
+}
+app.addEventListener('click', e => {
+  const p = e.target.closest('[data-xpick]'); if (p) { const id = p.dataset.xpick, c = S.exped.choix, i = c.indexOf(id); if (i >= 0) c.splice(i, 1); else { if (c.length >= 3) c.shift(); c.push(id); } save(); return route(); }
+  if (e.target.id === 'xpGo') return partirX();
+  const n = e.target.closest('[data-xnode]'); if (n) return noeudX(n.dataset.xnode);
+  const a = e.target.closest('[data-xactif]'); if (a && !runX()?.combat) { runX().actif = +a.dataset.xactif; save(); return route(); }
+  const o = e.target.closest('[data-xobj]'), v = e.target.closest('[data-xev]'), z = e.target.closest('[data-xq]'), R = runX();
+  if (o && R?.offre) { R.objets.push(o.dataset.xobj); R.offre = null; son('carte', 2); save(); return route(); }
+  if (v && R?.event && !v.disabled) {
+    const c = RENCONTRES[MYTHO][R.event.i][2 + +v.dataset.xev];
+    if (c[1] === 'q') { const t = D.lecons.flatMap(l => l.quiz || []), q = shuffle(poolQ())[0]; R.event.q = t.indexOf(q); R.event.ord = shuffle(q.choix.map((_, j) => j)); }
+    else { const op = c[1].split('|'), n = op.length > 1 && Math.random() < .5 ? 1 : 0; effetX(R, op[n]); R.event.txt = Array.isArray(c[2]) ? c[2][n] : c[2]; }
+    save(); return route();
+  }
+  if (z && R?.event?.q !== undefined) { const q = D.lecons.flatMap(l => l.quiz || [])[R.event.q], ok = +z.dataset.xq === q.bonne; noteRep(q, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } effetX(R, ok ? 'objet' : 'pv-20'); R.event.txt = ok ? 'Correct. Your knowledge earns you a gift.' : `Wrong: the answer was “${q.choix[q.bonne]}”.`; delete R.event.q; son(ok ? 'hit' : 'faux'); save(); return route(); }
+  if (e.target.id === 'xpSuite' && R) { R.event = null; save(); return route(); }
+  if (e.target.id === 'xpHome' && R) { R.rentre = true; save(); return route(); }
+  if (e.target.id === 'xpPlus' && R) { R.acte = (R.acte || 1) + 1; R.etape = 0; R.pris = []; R.carte = carteX(); R.equipe.forEach(f => { f.hp = f.hp > 0 ? Math.min(f.max, f.hp + Math.round(f.max * .5)) : Math.round(f.max * .4); }); save(); return route(); }
+  if (e.target.id === 'xpStop' && confirm('Give up this expedition? You keep half of the coins.')) { const r = runX(); r.equipe.forEach(f => f.hp = 0); save(); return route(); }
+});

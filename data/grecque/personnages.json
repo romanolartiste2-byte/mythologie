@@ -2061,7 +2061,7 @@
       "Four legs, two legs, three legs.",
       "Winged riddler of Thebes, beaten by Oedipus."
     ],
-    "lecon": "apollo-artemis",
+    "lecon": "oedipus",
     "sources": [
       "Hesiod, Theogony 326",
       "Apollodorus, Library 3.5.8",
@@ -2873,7 +2873,7 @@
       "He solved the riddle no one else could.",
       "King of Thebes who killed his father and married his mother without knowing."
     ],
-    "lecon": "apollo-artemis",
+    "lecon": "oedipus",
     "sources": [
       "Sophocles, Oedipus the King",
       "Apollodorus, Library 3.5.7-9",
@@ -3154,6 +3154,468 @@
         "type": "music",
         "note": "The Circe Saga follows Homer closely, with a fiercer Circe defending her island."
       }
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "harmonia"
+    ],
+    "enfants": [
+      "semele"
+    ],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Jason and the Argonauts (1963)",
+        "type": "film",
+        "note": "Ray Harryhausen's skeleton warriors grow from sown dragon's teeth. In the myth, half of the teeth that Cadmus sowed went to King Aeetes, and they produce armed men, not skeletons."
+      }
+    ],
+    "id": "cadmus",
+    "nom": "Cadmus",
+    "groupe": "Hero",
+    "role": "Prince of Phoenicia who founded Thebes",
+    "resume": "**Cadmus** is the brother of **Europa**. When Zeus carries her off, their father sends him to find her. On the advice of the oracle at Delphi, he gives up and follows a cow to the place where he founds the city of Thebes.\n\nHe kills the dragon of **Ares**, sows its teeth and watches armed men grow out of the soil. After serving Ares for a great year, he marries **Harmonia** at a wedding attended by the gods. In old age, he and his wife are turned into snakes and sent to Elysium.",
+    "attributs": [
+      "The cow that led him",
+      "The dragon's teeth",
+      "The Cadmeia, citadel of Thebes"
+    ],
+    "indices": [
+      "He was looking for his sister and ended up with a city.",
+      "He sowed teeth and harvested warriors.",
+      "Founder of Thebes, who killed Ares' dragon and ended up as a snake."
+    ],
+    "lecon": "cadmus",
+    "sources": [
+      "Apollodorus, Library 3.1.1, 3.4.1-2",
+      "Hesiod, Theogony 937, 975-978"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "ares",
+    "mere": "aphrodite",
+    "conjoints": [
+      "cadmus"
+    ],
+    "enfants": [
+      "semele"
+    ],
+    "monde": null,
+    "fiction": [],
+    "id": "harmonia",
+    "nom": "Harmonia",
+    "groupe": "Mortal",
+    "role": "Daughter of Ares and Aphrodite, wife of Cadmus",
+    "resume": "**Harmonia** is the daughter of the war god **Ares** and the love goddess **Aphrodite**, so her name means 'agreement' between two opposites. She lives among mortals as the wife of **Cadmus**, which is why she is listed among the mortals of Thebes.\n\nAt her wedding, the gods came to the feast and the Muses sang. Her wedding gift was a cursed necklace, made by Hephaestus, which would ruin every woman who wore it and every family that owned it. She and Cadmus finish as snakes in the Elysian Fields.",
+    "attributs": [
+      "The cursed necklace",
+      "A robe woven for the wedding",
+      "A snake's form"
+    ],
+    "indices": [
+      "Her parents were opposites.",
+      "Her wedding was attended by gods, and her jewel brought disaster.",
+      "Wife of Cadmus, owner of the cursed necklace."
+    ],
+    "lecon": "cadmus",
+    "sources": [
+      "Hesiod, Theogony 937, 975-978",
+      "Apollodorus, Library 3.4.2, 3.5.4"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "oedipus"
+    ],
+    "enfants": [
+      "oedipus",
+      "polynices",
+      "eteocles",
+      "antigone"
+    ],
+    "monde": null,
+    "fiction": [],
+    "id": "jocasta",
+    "nom": "Jocasta",
+    "groupe": "Mortal",
+    "role": "Queen of Thebes, wife of Laius and then of her own son",
+    "resume": "**Jocasta** is the wife of King Laius and the sister of **Creon**. After an oracle says that her son will kill his father, she lets the baby be taken away to die.\n\nYears later she marries the stranger who saved Thebes from the Sphinx. He is her son **Oedipus**. When the truth emerges, she hangs herself in the palace, and her golden pins become the instruments of his blindness.",
+    "attributs": [
+      "The golden pins",
+      "A rope"
+    ],
+    "indices": [
+      "She did not know her second husband.",
+      "Her pins blinded a king.",
+      "Queen of Thebes, wife and mother of Oedipus."
+    ],
+    "lecon": "oedipus",
+    "sources": [
+      "Sophocles, Oedipus the King",
+      "Apollodorus, Library 3.5.7-9",
+      "Homer, Odyssey 11.271-280"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "oedipus",
+    "mere": "jocasta",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Antigone (2019)",
+        "type": "film",
+        "note": "Sophie Deraspe's film moves the story to modern Montreal, where Antigone goes to prison to save her brother."
+      },
+      {
+        "work": "Antigone (1944)",
+        "type": "book",
+        "note": "Jean Anouilh's play keeps the plot but gives Creon doubts and Antigone a stubborn refusal that has no clear reason."
+      }
+    ],
+    "id": "antigone",
+    "nom": "Antigone",
+    "groupe": "Mortal",
+    "role": "Daughter of Oedipus who buried her brother against the king's orders",
+    "resume": "**Antigone** is the daughter of **Oedipus** and **Jocasta**. She guides her blind father across Greece in his exile and stays with him until his strange death at Colonus.\n\nBack in Thebes, **Creon** forbids the burial of her brother **Polynices**. She buries him anyway, saying that the laws of the gods are stronger than the decrees of a king. Creon has her shut in a tomb, where she takes her own life.",
+    "attributs": [
+      "A handful of dust",
+      "Her father's staff",
+      "The rock tomb"
+    ],
+    "indices": [
+      "She would not obey a king.",
+      "She guided a blind man and buried a traitor.",
+      "Sister of Eteocles and Polynices, who died for a burial."
+    ],
+    "lecon": "seven-against-thebes",
+    "sources": [
+      "Sophocles, Antigone",
+      "Sophocles, Oedipus at Colonus",
+      "Apollodorus, Library 3.5.8"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "The Waste Land (1922)",
+        "type": "book",
+        "note": "T. S. Eliot gives Tiresias a place at the center of his poem, as the old man who has been both man and woman and sees everything."
+      }
+    ],
+    "id": "tiresias",
+    "nom": "Tiresias",
+    "groupe": "Mortal",
+    "role": "Blind seer of Thebes, who had lived as both man and woman",
+    "resume": "**Tiresias** is the great seer of Thebes. According to Hesiod, he was turned into a woman for striking two snakes, and became a man again seven years later. When Zeus and Hera argued about it, Hera struck him blind, and Zeus gave him prophecy in return.\n\nHe appears in the story of **Oedipus**, in **Antigone**, and even after death in the **Odyssey**, where his ghost tells Odysseus how to get home.",
+    "attributs": [
+      "A staff",
+      "Blind eyes",
+      "The gift of prophecy"
+    ],
+    "indices": [
+      "He saw nothing and knew everything.",
+      "He was a man, then a woman, then a man.",
+      "Blind seer of Thebes who warned Oedipus and Creon."
+    ],
+    "lecon": "oedipus",
+    "sources": [
+      "Apollodorus, Library 3.6.7",
+      "Homer, Odyssey 11.90-151",
+      "Sophocles, Oedipus the King, Antigone"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "oedipus",
+    "mere": "jocasta",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "polynices",
+    "nom": "Polynices",
+    "groupe": "Mortal",
+    "role": "Son of Oedipus who led the Argives against Thebes",
+    "resume": "**Polynices** is the elder son of **Oedipus**. After his father's fall, he agrees to share the throne of Thebes with his brother **Eteocles**, one year each. When Eteocles refuses to hand over the crown, Polynices goes to Argos and gathers an army.\n\nHe marches on Thebes with the Seven, carrying the cursed necklace of **Harmonia**. At the seventh gate he and his brother kill each other. **Creon** forbids his burial, and **Antigone** defies the ban.",
+    "attributs": [
+      "The necklace of Harmonia",
+      "A shield with a lion",
+      "The seventh gate"
+    ],
+    "indices": [
+      "He wanted his turn on the throne.",
+      "He brought seven armies to his own city.",
+      "Brother of Eteocles, whose body lay unburied."
+    ],
+    "lecon": "seven-against-thebes",
+    "sources": [
+      "Aeschylus, Seven against Thebes",
+      "Apollodorus, Library 3.6.1-8",
+      "Sophocles, Antigone"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "oedipus",
+    "mere": "jocasta",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "eteocles",
+    "nom": "Eteocles",
+    "groupe": "Mortal",
+    "role": "King of Thebes who died defending the city",
+    "resume": "**Eteocles** is the younger son of **Oedipus**. He and his brother **Polynices** agree to rule Thebes one year each, but Eteocles takes the first year and refuses to give up the throne.\n\nWhen the Seven march against Thebes, he assigns a defender to each of the seven gates and takes the seventh himself. There he faces his own brother, and they kill each other, as their father's curse foretold.",
+    "attributs": [
+      "The seven gates",
+      "A spear",
+      "His father's curse"
+    ],
+    "indices": [
+      "He would not share.",
+      "He chose a defender for each gate.",
+      "King of Thebes who died at the hands of his brother."
+    ],
+    "lecon": "seven-against-thebes",
+    "sources": [
+      "Aeschylus, Seven against Thebes",
+      "Apollodorus, Library 3.6.1-8"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Antigone (1944)",
+        "type": "book",
+        "note": "In Jean Anouilh's play, Creon is a weary man who takes power because someone has to, and who would like to save Antigone, but cannot."
+      }
+    ],
+    "id": "creon",
+    "nom": "Creon",
+    "groupe": "Mortal",
+    "role": "Brother of Jocasta and king of Thebes after the war",
+    "resume": "**Creon** is the brother of **Jocasta**. He rules Thebes as regent when Laius dies and again after the deaths of Eteocles and Polynices. In **Oedipus the King**, he is accused of plotting against his brother-in-law and proves he is innocent.\n\nAs king, he orders that **Polynices** must not be buried. When **Antigone** disobeys, he locks her in a tomb. The seer **Tiresias** warns him too late, and he loses his son, his niece and his wife.",
+    "attributs": [
+      "The royal decree",
+      "A stubborn pride"
+    ],
+    "indices": [
+      "His law was stronger than his judgment.",
+      "He lost his son, his wife and his niece.",
+      "Uncle of Antigone and king who refused a burial."
+    ],
+    "lecon": "seven-against-thebes",
+    "sources": [
+      "Sophocles, Antigone",
+      "Sophocles, Oedipus the King",
+      "Apollodorus, Library 3.5.8, 3.7.1"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "atreus"
+    ],
+    "monde": null,
+    "fiction": [],
+    "id": "pelops",
+    "nom": "Pelops",
+    "groupe": "Mortal",
+    "role": "Son of Tantalus who won his bride in a chariot race",
+    "resume": "**Pelops** is the son of **Tantalus**. In Pindar's version, Poseidon loves him and takes him to Olympus, and he has a shoulder of ivory. Later he asks Poseidon for help in a deadly chariot race against King Oenomaus.\n\nHe wins the race, the king's daughter Hippodamia and the kingdom, and gives the Peloponnese its name. But he betrays his helper Myrtilus, who curses him with his last breath. That curse follows the house of Atreus for generations.",
+    "attributs": [
+      "The ivory shoulder",
+      "A golden chariot with winged horses"
+    ],
+    "indices": [
+      "His shoulder was not made of flesh.",
+      "A sea god gave him horses with wings.",
+      "Founder of the Peloponnese, who won a race and a curse."
+    ],
+    "lecon": "house-of-atreus",
+    "sources": [
+      "Pindar, Olympian 1",
+      "Apollodorus, Epitome 2.3-8"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "pelops",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "agamemnon"
+    ],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Titus Andronicus (c. 1594)",
+        "type": "book",
+        "note": "(spoiler) Shakespeare's play borrows the banquet in which enemies are fed their own children."
+      }
+    ],
+    "id": "atreus",
+    "nom": "Atreus",
+    "groupe": "Mortal",
+    "role": "King of Mycenae, who fed Thyestes his own sons",
+    "resume": "**Atreus** is the son of **Pelops**. With his brother Thyestes, he flees to Mycenae after killing their half-brother. There they fight for the throne: Thyestes wins it with the golden lamb, and Atreus wins it back when the sun turns around in the sky.\n\nTo avenge himself on his brother, Atreus kills Thyestes' sons and serves them at a banquet. He is the father of **Agamemnon** and Menelaus, and the center of the family curse.",
+    "attributs": [
+      "The golden lamb",
+      "The banquet table"
+    ],
+    "indices": [
+      "He turned the sun around.",
+      "He cooked a family dinner nobody forgot.",
+      "King of Mycenae and father of Agamemnon."
+    ],
+    "lecon": "house-of-atreus",
+    "sources": [
+      "Apollodorus, Epitome 2.10-14",
+      "Aeschylus, Agamemnon"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "agamemnon"
+    ],
+    "enfants": [
+      "orestes",
+      "electra"
+    ],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "House of Names (2017)",
+        "type": "book",
+        "note": "Colm Toibin gives Clytemnestra her own voice, as a mother who cannot forgive the sacrifice of her daughter."
+      }
+    ],
+    "id": "clytemnestra",
+    "nom": "Clytemnestra",
+    "groupe": "Mortal",
+    "role": "Queen of Mycenae who killed her husband Agamemnon",
+    "resume": "**Clytemnestra** is the wife of **Agamemnon**, king of Mycenae. When he sacrifices their daughter **Iphigenia** at Aulis to get the fleet to Troy, she never forgives him.\n\nShe rules for ten years with her lover Aegisthus. When Agamemnon comes home, she welcomes him with a purple carpet and kills him in his bath. Years later, her own son **Orestes** kills her, and the Furies hunt him for it.",
+    "attributs": [
+      "The purple carpet",
+      "The robe like a net",
+      "An axe in some tellings"
+    ],
+    "indices": [
+      "She waited ten years for her revenge.",
+      "She greeted a king with a red carpet.",
+      "Queen of Mycenae, killed by her son."
+    ],
+    "lecon": "oresteia",
+    "sources": [
+      "Aeschylus, Agamemnon",
+      "Aeschylus, Libation Bearers",
+      "Apollodorus, Epitome 6.23"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "agamemnon",
+    "mere": "clytemnestra",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Mourning Becomes Electra (1931)",
+        "type": "book",
+        "note": "Eugene O'Neill's play retells the Oresteia in New England after the American Civil War, with Orin as the Orestes figure."
+      },
+      {
+        "work": "House of Names (2017)",
+        "type": "book",
+        "note": "Colm Toibin's novel tells the story of Orestes as a boy who escapes, and a young man who returns."
+      }
+    ],
+    "id": "orestes",
+    "nom": "Orestes",
+    "groupe": "Mortal",
+    "role": "Son of Agamemnon who avenged his father by killing his mother",
+    "resume": "**Orestes** is the son of **Agamemnon** and **Clytemnestra**. He is sent away as a child, and returns years later with Pylades, on Apollo's orders, to avenge his father.\n\nHe kills Aegisthus and his own mother. The **Furies** pursue him until the goddess **Athena** founds a court in Athens, where he is acquitted by a tied vote.",
+    "attributs": [
+      "The lock of hair",
+      "Apollo's oracle",
+      "The Furies behind him"
+    ],
+    "indices": [
+      "He killed on a god's orders.",
+      "The oldest goddesses chased him.",
+      "Son of Agamemnon, acquitted at the first trial in Athens."
+    ],
+    "lecon": "oresteia",
+    "sources": [
+      "Aeschylus, Libation Bearers",
+      "Aeschylus, Eumenides",
+      "Apollodorus, Epitome 6.24-28"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "agamemnon",
+    "mere": "clytemnestra",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Elektra (1909)",
+        "type": "music",
+        "note": "Richard Strauss' one-act opera, with a libretto by Hugo von Hofmannsthal, turns Sophocles' Electra into a violent portrait of grief and hatred."
+      }
+    ],
+    "id": "electra",
+    "nom": "Electra",
+    "groupe": "Mortal",
+    "role": "Daughter of Agamemnon who waited for her brother's return",
+    "resume": "**Electra** is the daughter of **Agamemnon** and **Clytemnestra**. After her father is killed, she is kept in the palace like a servant, and mourns him every day.\n\nWhen her brother **Orestes** comes home, she recognises him at their father's tomb. She helps him plan the revenge on Aegisthus and Clytemnestra.",
+    "attributs": [
+      "Offerings at the tomb",
+      "A lock of hair"
+    ],
+    "indices": [
+      "She never stopped mourning.",
+      "She recognised her brother by a lock of hair.",
+      "Sister of Orestes, who helped him avenge their father."
+    ],
+    "lecon": "oresteia",
+    "sources": [
+      "Aeschylus, Libation Bearers",
+      "Sophocles, Electra",
+      "Apollodorus, Epitome 6.28"
     ]
   }
 ]

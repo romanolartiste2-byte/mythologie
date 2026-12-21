@@ -1,11 +1,66 @@
-// Hors ligne : l'appli et les données déjà vues restent disponibles sans réseau.
-const C = 'mimir-v9';
-const BASE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/progression.js', 'manifest.webmanifest'];
-self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));
-self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+// Hors ligne : l'appli et toutes les données sont gardées dès l'installation ;
+// les images sont gardées à la première vue, ou toutes d'un coup avec le bouton « Download for offline ».
+const C = 'mimir-v11';
+const IMG = 'mimir-img';   // gardé d'une version à l'autre : les images changent rarement
+const EXT = 'mimir-ext';   // polices Google
+const LISTE = 'data/hors-ligne.json';
+
+async function installer() {
+  const c = await caches.open(C);
+  let coeur = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/progression.js', 'js/plus.js', 'js/duel.js', 'manifest.webmanifest', LISTE];
+  try { coeur = [...new Set([...coeur, ...(await (await fetch(LISTE, { cache: 'no-store' })).json()).coeur])]; } catch (e) {}
+  // Un fichier en erreur ne doit pas bloquer tout le reste.
+  await Promise.all(coeur.map(u => fetch(u, { cache: 'no-store' }).then(r => r.ok && c.put(u, r)).catch(() => {})));
+}
+self.addEventListener('install', e => e.waitUntil(installer().then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys()
+  .then(ks => Promise.all(ks.filter(k => ![C, IMG, EXT].includes(k)).map(k => caches.delete(k))))
+  .then(() => self.clients.claim())));
+
+// La miniature et la grande image se remplacent l'une l'autre si une seule est gardée.
+const jumelle = p => p.endsWith('-800.jpg') ? p.replace(/-800\.jpg$/, '.jpg') : p.replace(/\.jpg$/, '-800.jpg');
+
+async function image(req) {
+  const c = await caches.open(IMG);
+  const vu = await c.match(req, { ignoreSearch: true });
+  if (vu) return vu;
+  try {
+    const r = await fetch(req);
+    if (r.ok) c.put(req, r.clone());
+    return r;
+  } catch (e) {
+    return (await c.match(new URL(jumelle(new URL(req.url).pathname), req.url).href)) || Response.error();
+  }
+}
+
+async function reseauDabord(req) {
+  const c = await caches.open(C);
+  try {
+    const r = await fetch(req);
+    if (r.ok) c.put(req, r.clone());
+    return r;
+  } catch (e) {
+    const vu = await c.match(req, { ignoreSearch: true });
+    if (vu) return vu;
+    if (req.mode === 'navigate') return (await c.match('index.html')) || Response.error();
+    return Response.error();
+  }
+}
+
+async function police(req) {
+  const c = await caches.open(EXT);
+  const vu = await c.match(req);
+  if (vu) return vu;
+  const r = await fetch(req);
+  if (r.ok || r.type === 'opaque') c.put(req, r.clone());
+  return r;
+}
+
 self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET') return;
   const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
-  // Réseau d'abord (contenu à jour), cache en secours.
-  e.respondWith(fetch(e.request).then(r => { const copie = r.clone(); caches.open(C).then(c => c.put(e.request, copie)); return r; }).catch(() => caches.match(e.request)));
+  if (/^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)) return e.respondWith(police(e.request));
+  if (u.origin !== location.origin) return;
+  if (u.pathname.includes('/img/')) return e.respondWith(image(e.request));
+  e.respondWith(reseauDabord(e.request));
 });

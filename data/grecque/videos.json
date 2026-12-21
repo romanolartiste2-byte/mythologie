@@ -650,5 +650,123 @@
       "chaine": "TED-Ed",
       "langue": "en"
     }
+  ],
+  "lecon:cadmus": [
+    {
+      "id": "H7ZhDe1K8uU",
+      "titre": "The fall of the House of Cadmus - Iseult Gillespie",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    },
+    {
+      "id": "EHoqFR-LPPw",
+      "titre": "Miscellaneous Myths: Cadmus",
+      "chaine": "Overly Sarcastic Productions",
+      "langue": "en"
+    }
+  ],
+  "lecon:oedipus": [
+    {
+      "id": "0a9Wuz7MvUE",
+      "titre": "What really happened to Oedipus? - Stephen Esposito",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    },
+    {
+      "id": "dxG9vCyKSw8",
+      "titre": "Classics Summarized: Oedipus Rex",
+      "chaine": "Overly Sarcastic Productions",
+      "langue": "en"
+    }
+  ],
+  "lecon:seven-against-thebes": [
+    {
+      "id": "s-5XqjPf6L0",
+      "titre": "The Seven Against Thebes (Greek Mythology)",
+      "chaine": "Antiquity for All",
+      "langue": "en"
+    },
+    {
+      "id": "Vs4uymxdGvo",
+      "titre": "The Seven Against Thebes in 3 minutes",
+      "chaine": "Myths.42",
+      "langue": "en"
+    }
+  ],
+  "lecon:house-of-atreus": [
+    {
+      "id": "MHY1HxWadeo",
+      "titre": "The Curse of the House of Atreus",
+      "chaine": "World History Encyclopedia",
+      "langue": "en"
+    },
+    {
+      "id": "EnBui-d2SGw",
+      "titre": "Miscellaneous Myths: Tantalus",
+      "chaine": "Overly Sarcastic Productions",
+      "langue": "en"
+    }
+  ],
+  "lecon:oresteia": [
+    {
+      "id": "9kpGhivh05k",
+      "titre": "Classics Summarized: The Oresteia",
+      "chaine": "Overly Sarcastic Productions",
+      "langue": "en"
+    },
+    {
+      "id": "YBnqp0zSWXA",
+      "titre": "A Revenge Story - Greek Mythology - The Oresteia - See u In History",
+      "chaine": "See U in History / Mythology",
+      "langue": "en"
+    }
+  ],
+  "histoire:dragons-teeth": [
+    {
+      "id": "zI_Sf-VXz9E",
+      "titre": "Cadmus Faces the Mighty Dragon - The Origin of the City of Thebes",
+      "chaine": "See U in History / Mythology",
+      "langue": "en"
+    }
+  ],
+  "histoire:antigone": [
+    {
+      "id": "BGqkY-i0ZHU",
+      "titre": "The Greek tragedy of Oedipus' daughter - Stephen Esposito",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    }
+  ],
+  "histoire:tiresias": [
+    {
+      "id": "uB2lyY8La10",
+      "titre": "Tiresias, the Blind Prophet myth in 3 minutes",
+      "chaine": "Myths.42",
+      "langue": "en"
+    }
+  ],
+  "histoire:pelops-chariot": [
+    {
+      "id": "-Zfv7VFOIZE",
+      "titre": "The Myth of Pelops and the Chariot Race in 3 minutes",
+      "chaine": "Myths.42",
+      "langue": "en"
+    }
+  ],
+  "histoire:thyestes-feast": [
+    {
+      "id": "2sUKP-tbsC8",
+      "titre": "Who is ATREUS - The Most Cursed Man in Mythology?",
+      "chaine": "Antiquity for All",
+      "langue": "en"
+    }
+  ],
+  "histoire:trial-of-orestes": [
+    {
+      "id": "p2AgZHter7Q",
+      "titre": "The Trial of Orestes - Ep 3/3 - Greek Mythology - Oresteia",
+      "chaine": "See U in History / Mythology",
+      "langue": "en"
+    }
   ]
 }

@@ -805,5 +805,134 @@
     "lecon": "thor",
     "source": "Snorri's Edda, Skaldskaparmal ch. 18 (quoting Eilifr Godrunarson's Thorsdrapa)",
     "fiction": []
+  },
+  {
+    "id": "sword-in-barnstokkr",
+    "titre": "The Sword in the Tree",
+    "accroche": "A wedding feast, a one-eyed stranger and a sword buried to the hilt in a living tree. Only one man in the hall can pull it out.",
+    "temps": 2,
+    "texte": "The wedding feast is at its loudest. Torches blaze, ale pours, and the great hall of King **Volsung** rings with songs. In the middle of the room, the trunk of the huge tree **Barnstokkr** rises through the roof like a pillar. The bride, **Signy**, sits stiff and silent beside her new husband, **Siggeir**. She did not choose him.\n\nThe door opens and the noise drops away. A stranger comes in. He is tall and old, wrapped in a dark cloak, with a hood pulled low over his face. Those near him see that he has only one eye.\n\nHe walks straight to the tree without looking at anyone. He draws a sword, and in the torchlight the blade shines like water. With one thrust he drives it into the trunk up to the hilt. The wood does not even creak.\n\n\"Whoever pulls this sword from the tree,\" the stranger says, \"shall have it as my gift. And he will find that he never held a better one.\" Then he turns and walks out. Nobody has the courage to stop him. When the guests run to the door, there is no one in the dark.\n\nOne by one, the greatest men in the hall try. Siggeir takes hold of the hilt and pulls until his face turns red. Nothing. Volsung's warriors try, and so do his sons. The sword sits in the tree as if it had grown there.\n\nLast of all comes **Sigmund**, Signy's twin brother. He puts his hand on the hilt, and the sword slides out as if from a sheath of butter. A murmur runs round the hall. Everyone can see that it is no ordinary blade.\n\nSiggeir offers Sigmund three times the sword's weight in gold. Sigmund laughs. \"You could have drawn it just like me,\" he says. \"But fate never put it in your hand. You will never have it, not for all the gold in the world.\"\n\nSiggeir smiles, but something hard sits behind it. That night he lies awake beside his bride, thinking about the sword and about an insult he will not forget. In the morning he asks his wife's family to visit him in his own kingdom. He is polite. He is friendly. And Signy, who knows him better than anyone else, begins to be afraid.",
+    "le_savais_tu": "The tree's name, Barnstokkr, is usually taken to mean \"child trunk\". In Wagner's opera Die Walkure the tree has become an ash, and the sword is called Notung.",
+    "personnages": [
+      "sigmund",
+      "signy",
+      "odin"
+    ],
+    "lecon": "volsungs",
+    "source": "Volsunga saga, ch. 3",
+    "fiction": [
+      {
+        "work": "Die Walkure by Richard Wagner (1870)",
+        "type": "music",
+        "note": "The scene returns in the first act: the stranger is an old man who plunges the sword into an ash tree during Sieglinde's wedding to Hunding, and only Siegmund can pull it out. Wagner makes Siegmund and Sieglinde twins whose father is the god Wotan, and the sword is the one Wotan will later shatter."
+      }
+    ]
+  },
+  {
+    "id": "fafnirs-heart",
+    "titre": "The Dragon's Heart and the Birds",
+    "accroche": "A burnt finger, a taste of blood and suddenly the birds in the bushes are talking. And what they say is not good news for Regin.",
+    "temps": 2,
+    "texte": "The dragon is dead. **Fafnir** lies in his own blood on Gnita Heath, and the heather is still steaming. **Sigurd** climbs out of his pit and wipes **Gram** on the grass.\n\nFrom behind a rock comes **Regin**, the smith who sent him here. He is pale, but he is smiling. He walks around the huge corpse. Then he stoops, cuts out the heart, and drinks the blood in long swallows.\n\n\"You have done well,\" he says. \"You have killed my brother. Now you will do one more thing for me. Take the heart and roast it. I want to eat it. A man who eats a dragon's heart becomes wiser than anyone.\"\n\nSigurd says nothing. He builds a fire, spears the heart on a stick and holds it over the flames. Regin lies down in the sun and watches him, half asleep. Fat drips and hisses. The smell rises.\n\nAfter a while Sigurd reaches out and presses the meat with his finger, to see whether it is done. Hot juice bursts out and burns him. He pulls his hand back and sticks the finger in his mouth to cool it.\n\nAt once he hears something. Above him, in the bushes, small birds are talking. Nuthatches. And he understands every word.\n\n\"There sits Sigurd, roasting the heart,\" one says, \"for the man who means to kill him. If he ate it himself he would be the wisest of men.\"\n\n\"Regin plans to cheat him,\" says another. \"He is thinking about the gold. He wants it all to himself.\"\n\n\"Let Sigurd cut off his head,\" says a third. \"Then all that treasure will be his.\"\n\n\"Yes, that is the clever thing to do,\" says a fourth. \"Then he can ride up to the hall on the mountain, where a woman sleeps in a ring of fire.\"\n\nSigurd looks round. Regin has opened his eyes. They do not look friendly any more. His hand is on a weapon.\n\nSigurd does not wait. Gram flashes, and Regin's head rolls into the grass. Then Sigurd eats the heart, as the birds said, and drinks the rest of the blood from the dragon's wound.\n\nHe loads the hoard onto **Grani**, so heavily that the horse staggers. Gold, a helmet that frightens enemies, and a small ring that never stops shining. Then he turns the horse south, toward the mountain.",
+    "le_savais_tu": "This moment is carved on the Ramsund stone in Sweden, made around the year 1030: Sigurd sits by a fire with the heart on a spit and sucks his thumb, while birds sit in the tree above him and Regin's headless body lies beside his tools. In the Nibelungenlied, the German version, there is no heart and no birds; Siegfried gets his invulnerable skin by bathing in the dragon's blood, and he is killed by a spear in the back.",
+    "personnages": [
+      "sigurd",
+      "regin",
+      "fafnir"
+    ],
+    "lecon": "sigurd-fafnir",
+    "source": "Poetic Edda, Fafnismal (prose and stanzas 31-44); Volsunga saga, ch. 19",
+    "fiction": [
+      {
+        "work": "Siegfried by Richard Wagner (1876)",
+        "type": "music",
+        "note": "The same scene happens in the second act: Siegfried tastes the dragon's blood on his finger and understands a forest bird, which warns him that the dwarf Mime means to poison him. Wagner changes the heart into blood, and Mime into a cunning dwarf who is not the dragon's brother."
+      }
+    ]
+  },
+  {
+    "id": "ring-of-fire",
+    "titre": "The Ride Through the Flames",
+    "accroche": "A wall of fire, a valkyrie's vow and a king who cannot cross. So his sworn brother takes his face and rides in his place.",
+    "temps": 2,
+    "texte": "The hall stands at the end of a bare plain. All around it, a wall of fire climbs to the sky. It does not burn out. It roars, day and night, and the heat can be felt a mile away.\n\nInside sits **Brynhild**, the valkyrie, and she has made a vow: she will marry only the man who rides through those flames. **Gunnar**, king of the Gjukings, has come to win her. His brother **Hogni** and his sworn brother **Sigurd** ride at his side.\n\nGunnar rides at the fire first. His horse rears and will not go. He turns it round, spurs it, and the horse backs away and trembles. He tries Sigurd's grey stallion **Grani**, but the horse stands like a rock. Not for Gunnar, not for anyone but his master.\n\n\"I cannot do it,\" Gunnar says at last. His voice is low.\n\nSigurd looks at him for a long moment. He is bound by his oath of brotherhood, and he has no idea, because of **Grimhild**'s drink, that the woman in the fire was once his. He only knows that his friend is shamed.\n\nSo Grimhild's magic is used again. The two men change shapes. Sigurd's face and body become Gunnar's, and Gunnar looks like Sigurd. Sigurd draws **Gram**, mounts Grani and rides at the flames.\n\nThe fire roars up to meet him. The earth shakes. Grani leaps, and for a moment the horse and rider vanish in the blaze. Then they land inside, among the black grass, and the flames sink behind them.\n\nBrynhild stands in the doorway of her hall. She looks at the rider and knows his face, but it is not the face she was waiting for. \"Who are you?\" she asks.\n\n\"I am Gunnar, son of Gjuki,\" says the man who looks like Gunnar. \"I have come through your fire, and I ask for your hand.\"\n\nBrynhild is quiet for a long time. She says it was not what she expected. She had thought only one man alive could do it, but she has given her oath. For three nights she lies beside the stranger, and for three nights a naked sword lies between them.\n\nThen the two men change back, and the brothers ride home. But Brynhild never forgets what she had believed: that only one man alive could ride through that fire.",
+    "le_savais_tu": "The German Nibelungenlied tells the same trick very differently: there Brunhild sets contests of strength, and Siegfried helps Gunther cheat by wearing a cloak that makes him invisible. There is no ring of fire at all. The wall of flames belongs to the Norse tradition.",
+    "personnages": [
+      "brynhild",
+      "sigurd",
+      "gunnar"
+    ],
+    "lecon": "brynhild",
+    "source": "Volsunga saga, ch. 27; Snorri's Edda, Skaldskaparmal, ch. 41; Poetic Edda, Sigurdarkvida in skamma",
+    "fiction": [
+      {
+        "work": "Siegfried by Richard Wagner (1876)",
+        "type": "music",
+        "note": "The first ride is the final scene: Siegfried walks through the fire on Brunnhilde's rock and wakes her with a kiss. Wagner's Brunnhilde is Wotan's daughter, ringed in fire by the god, and the second ride, in disguise for Gunther, comes in Gotterdammerung."
+      }
+    ]
+  },
+  {
+    "id": "gudrun-revenge",
+    "titre": "Gudrun's Revenge",
+    "accroche": "A feast with a deadly purpose, a snake pit and a wife who answers betrayal with the darkest revenge in Norse poetry.",
+    "temps": 2,
+    "texte": "**Gudrun** has lost her husband, and now her family gives her away. They marry her to **Atli**, king of the Huns, the brother of Brynhild. He is rich and cold. And he wants one thing above all: the gold that once belonged to **Fafnir**, now hidden by Gudrun's brothers.\n\nAtli sends a messenger to invite **Gunnar** and **Hogni** to a feast. Gudrun hears of it and knows what it means. She sends her own message, a gold ring with a wolf's hair tied to it. The brothers understand the warning. They go anyway, because a king does not refuse a feast.\n\nAtli's men take them as soon as they arrive. Atli asks for the gold. Gunnar says he will tell nothing until his brother Hogni's heart lies before him, for he knows that Hogni is the only one who would never talk. Atli tries to trick him with the heart of a slave. Gunnar sees it quiver and says Hogni's heart would never tremble. So the Huns cut out the real heart, and Hogni laughs as they do it. Now Gunnar is the only one who knows where the gold lies. He says the river Rhine will keep the gold, and the Huns will never wear a single ring of it.\n\nAtli throws him in a pit of snakes. Gunnar's hands are tied. Gudrun, they say, sends a harp. He plays it with his toes, and the snakes fall asleep, all but one. It bites him in the heart.\n\nGudrun says nothing. She sits through the funeral feast beside her husband, and she smiles. Then she does the one thing that will cut him deepest. She kills the two sons she has borne him, and she serves him their hearts. It is one of the most horrifying deeds in the Edda.\n\nThat night Atli sleeps heavily. Gudrun takes a blade to his bed and stabs him. Then she sets fire to the hall. His men wake to the roar of flames, and the great house of Atli burns to the ground.\n\nWhen the poem ends, Gudrun is alone. She has avenged her brothers, and it has cost her everything.",
+    "le_savais_tu": "Atli is generally taken to be based on Attila the Hun, who died suddenly on his wedding night in 453, and some later tales blamed his new wife. The German Nibelungenlied turns the whole story upside down: there Kriemhild (Gudrun) takes revenge on her own brothers, to avenge Siegfried (Sigurd), instead of avenging them.",
+    "personnages": [
+      "gudrun",
+      "atli",
+      "gunnar"
+    ],
+    "lecon": "brynhild",
+    "source": "Poetic Edda, Atlakvida; Atlamal; Volsunga saga, ch. 33-39",
+    "fiction": [
+      {
+        "work": "The Legend of Sigurd and Gudrun by J.R.R. Tolkien (2009)",
+        "type": "book",
+        "note": "Its second poem, \"The New Lay of Gudrun\", is about Gudrun's life after Sigurd's death, including her marriage to Atli. It draws on the Norse tradition, in which Gudrun avenges her brothers, rather than on the German Nibelungenlied."
+      }
+    ]
+  },
+  {
+    "id": "volund-escape",
+    "titre": "The Smith Who Flew Away",
+    "accroche": "Hamstrung and chained to an island, Volund makes the king pay for everything. And then he leaves the way no prisoner ever has.",
+    "temps": 2,
+    "texte": "On a bare island, the sound of a hammer rings over the water. **Volund** has been working there for a long time. His hamstrings were cut on the king's orders, and he cannot walk away. Every day the king sends for cups and rings and brooches. Every night Volund thinks of what he is going to do.\n\n\"I will not die here,\" he says to the fire. \"But I will not leave empty-handed.\"\n\nWhen the king's two young sons come to the island to look at the treasure, he is waiting. They never go home. The skulls of the boys come back to Nidud's hall as silver cups, filled with ale. Their eyes become two gems for the queen. Their teeth are strung as a brooch for the princess. Nobody guesses.\n\nThen the princess **Bodvild** comes to him alone. She has broken the ring that her father took from Volund, and she is afraid of her father's anger. Volund promises to mend it. What he does to her is the last act of his revenge, and she is sent back across the water with a secret she can hardly bear.\n\nNow there is nothing left to wait for. Volund works through the night. When the sun rises, he is no longer chained to the ground. The poem never tells us what he has made. It only says that the smith rose into the air.\n\nHe circles above the hall of the **Njars** and laughs. Nidud stands below. Volund calls down to him, slowly, so the king can hear every word: where his sons are, what has become of their bones, and what Bodvild now carries.\n\nNidud looks up and has no answer. The smith is already beyond the roofs, out of anyone's reach. When the king turns to his daughter, Bodvild has to tell him everything.\n\nThe poem ends with Bodvild's lament, and nobody sees the smith again.",
+    "le_savais_tu": "The poem never says how Volund flies. A carving on the Ardre image stone in Gotland, made centuries before the poem was written down, shows him rising away from his forge, apparently in bird form. In the Old Norse Thidrekssaga, which tells a similar story, his brother Egil collects the feathers for a flying device.",
+    "personnages": [
+      "volund"
+    ],
+    "lecon": "volund",
+    "source": "Poetic Edda, Volundarkvida, st. 7-41",
+    "fiction": [
+      {
+        "work": "Puck of Pook's Hill by Rudyard Kipling (1906)",
+        "type": "book",
+        "note": "The first story, \"Weland's Sword\", presents Weland as an old god-smith of England who once worked with metal for men and has been forgotten. Kipling keeps the smith and his sword and leaves out the capture and revenge of the Edda."
+      }
+    ]
+  },
+  {
+    "id": "waking-of-angantyr",
+    "titre": "The Waking of Angantyr",
+    "accroche": "At sunset on a haunted island a girl in armor calls her dead father out of his grave. He tells her to leave. She will not.",
+    "temps": 2,
+    "texte": "The sun is going down over **Samsey**. Her ships lie at anchor in the bay, and her crew will not step ashore. **Hervor** goes on land alone, in a man's armor, with a shield on her arm.\n\nOn the beach a herdsman sees her coming and loses his nerve. \"Where are you going, stranger?\" he hisses. \"Run to the boats! Nobody walks here after dark. The mounds are open, and fire is everywhere. The dead are awake.\"\n\nHervor does not even slow down. \"I do not scare so easily,\" she says. \"Fire does not frighten me.\" She walks on, and behind her the herdsman runs for his life.\n\nOn the hill, the barrows glow. Pale flames lick the grass. Hervor stops in front of the largest mound and calls out in a ringing voice.\n\n\"Wake, Angantyr! It is Hervor, your only daughter, who calls you. Give me out of your mound the sharp sword that the dwarves forged for Svafrlami. All twelve sons of Arngrim, I wake you under the roots of the trees, in helmets and mail, with your shields and spears. Have you all turned to dust? Is there no one among you who will speak?\"\n\nAt first there is no answer. Only the wind, and the crackle of the flames.\n\nHervor loses patience. She threatens to curse them all. She says their bones will crawl like ants in a nest, and that they have no business with a weapon when they are dead. She says she will not leave until she has it.\n\nThe grave begins to stir. A voice rises out of the earth, tired and sad. \"Hervor, my daughter, why do you call so grimly? You are making your own doom. You are mad. You have lost your senses, to wake the dead.\"\n\n\"Give me the sword,\" says Hervor. \"I will not leave without it.\"\n\n\"The sword is cursed,\" says Angantyr. \"It will bring ruin to your house.\"\n\n\"I shall bear it all the same,\" says Hervor.\n\nThen the barrow opens, and flame pours out. Angantyr gives her the sword. She grips the hilt, and the blade burns bright, even in the dark. \"Farewell, kinsmen,\" she says. \"I shall go home, and I am not afraid.\"\n\nShe walks down the slope into the night with the cursed sword in her hand. The fires die behind her.",
+    "le_savais_tu": "In the 18th century, \"The Waking of Angantyr\" became a cult favorite in Britain. Its translations inspired a whole fashion for \"Gothic\" and \"runic\" odes.",
+    "personnages": [
+      "hervor",
+      "angantyr"
+    ],
+    "lecon": "hervor-tyrfing",
+    "source": "Hervarar saga ok Heidreks, ch. 4; Hervararkvida (The Waking of Angantyr)",
+    "fiction": [
+      {
+        "work": "Tirfing by Wilhelm Stenhammar (1898)",
+        "type": "music",
+        "note": "A Swedish opera that adapts the Hervor section of the saga, with Hervor as its lead character."
+      }
+    ]
   }
 ]

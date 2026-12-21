@@ -4,7 +4,8 @@
     "1": "Origins",
     "2": "The Olympians",
     "3": "The age of heroes",
-    "4": "Troy and the way home"
+    "4": "Troy and the way home",
+    "5": "Cursed Houses"
   },
   "groupes": [
     "Primordial",
@@ -129,6 +130,15 @@
       "perso": "polyphemus",
       "titre": "Nobody",
       "cri": "Who are you, little man? Tell me your name."
+    },
+    {
+      "id": "sphinx",
+      "chapitre": 5,
+      "nom": "The Sphinx",
+      "sous": "Riddler of Thebes",
+      "perso": "sphinx",
+      "titre": "Riddle-Solver",
+      "cri": "Four legs, two legs, three legs. Answer, or you are my dinner."
     },
     {
       "id": "typhon",

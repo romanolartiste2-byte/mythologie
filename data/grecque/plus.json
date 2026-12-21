@@ -1,0 +1,358 @@
+{
+ "suites": [
+  {
+   "titre": "The birth of the gods",
+   "lien": "lecon-from-chaos",
+   "etapes": [
+    "Chaos comes first of all",
+    "Gaia gives birth to Uranus",
+    "Kronos cuts down his father with a sickle",
+    "Kronos swallows his children",
+    "Rhea hides Zeus and gives Kronos a stone",
+    "Zeus frees his brothers and sisters"
+   ]
+  },
+  {
+   "titre": "The birth of Athena",
+   "lien": "histoire-birth-of-athena",
+   "etapes": [
+    "Zeus learns that Metis could bear a son stronger than him",
+    "Zeus swallows Metis",
+    "A terrible headache strikes Zeus",
+    "Hephaestus splits his head with an axe",
+    "Athena steps out in full armour"
+   ]
+  },
+  {
+   "titre": "Fire and the jar",
+   "lien": "perso-prometheus",
+   "etapes": [
+    "Prometheus tricks Zeus over the sacrifice",
+    "Zeus hides fire from mortals",
+    "Prometheus steals fire in a hollow stalk",
+    "Hephaestus shapes Pandora from clay",
+    "Pandora opens the jar",
+    "Only Hope stays inside"
+   ]
+  },
+  {
+   "titre": "Persephone taken",
+   "lien": "perso-persephone",
+   "etapes": [
+    "Persephone picks a narcissus in a meadow",
+    "Hades carries her off in his chariot",
+    "Demeter searches the earth with torches",
+    "Nothing grows, and mortals starve",
+    "Persephone eats pomegranate seeds",
+    "She returns for part of every year"
+   ]
+  },
+  {
+   "titre": "Perseus and Medusa",
+   "lien": "perso-perseus",
+   "etapes": [
+    "Danae and her baby are thrown into the sea in a chest",
+    "Polydectes sends Perseus for Medusa's head",
+    "He steals the eye of the Graeae",
+    "He cuts off Medusa's head",
+    "He rescues Andromeda from the sea monster",
+    "He turns Polydectes to stone"
+   ]
+  },
+  {
+   "titre": "Theseus and the Minotaur",
+   "lien": "perso-theseus",
+   "etapes": [
+    "Athens sends young people to Crete as tribute",
+    "Theseus offers to go himself",
+    "Ariadne gives him a ball of thread",
+    "He kills the Minotaur",
+    "He leaves Ariadne on Naxos",
+    "Aegeus sees the black sail and leaps to his death"
+   ]
+  },
+  {
+   "titre": "Orpheus and Eurydice",
+   "lien": "histoire-orpheus-eurydice",
+   "etapes": [
+    "A snake bites Eurydice",
+    "Orpheus walks down to the land of the dead",
+    "His song moves Hades and Persephone",
+    "They let her go, if he does not look back",
+    "He turns around too soon"
+   ]
+  },
+  {
+   "titre": "The fate of Oedipus",
+   "lien": "lecon-oedipus",
+   "etapes": [
+    "An oracle warns Laius about his son",
+    "The baby is raised in Corinth",
+    "Oedipus kills a stranger where three roads meet",
+    "He solves the riddle of the Sphinx",
+    "He marries Jocasta",
+    "He learns the truth and blinds himself"
+   ]
+  },
+  {
+   "titre": "The Trojan War",
+   "lien": "histoire-wooden-horse",
+   "etapes": [
+    "Eris throws a golden apple",
+    "Paris takes Helen to Troy",
+    "Agamemnon sacrifices Iphigenia at Aulis",
+    "Patroclus dies in the armour of Achilles",
+    "Achilles kills Hector",
+    "The Greeks leave a wooden horse"
+   ]
+  },
+  {
+   "titre": "The voyage of Odysseus",
+   "lien": "perso-odysseus",
+   "etapes": [
+    "Odysseus leaves Troy with twelve ships",
+    "He blinds the Cyclops",
+    "Circe turns his men into pigs",
+    "He visits the land of the dead",
+    "He sails past the Sirens",
+    "He strings his bow in Ithaca"
+   ]
+  },
+  {
+   "titre": "The founding of Thebes",
+   "lien": "histoire-dragons-teeth",
+   "etapes": [
+    "Europa disappears, and Cadmus is sent to find her",
+    "The oracle tells him to follow a cow",
+    "He kills the dragon of Ares",
+    "He sows the dragon's teeth",
+    "Armed men rise and fight each other",
+    "He marries Harmonia"
+   ]
+  },
+  {
+   "titre": "The house of Atreus",
+   "lien": "lecon-oresteia",
+   "etapes": [
+    "Atreus serves his brother a terrible feast",
+    "Agamemnon sails to Troy",
+    "Clytemnestra kills Agamemnon",
+    "Orestes kills his mother",
+    "The Furies chase him",
+    "Athena casts her vote in Athens"
+   ]
+  }
+ ],
+ "glossaire": [
+  {
+   "mot": "Theogony",
+   "original": "Θεογονία",
+   "pron": "thee-OG-uh-nee",
+   "sens": "\"Birth of the gods\": the poem of Hesiod that tells where the gods come from.",
+   "lien": "lecon-from-chaos"
+  },
+  {
+   "mot": "Chaos",
+   "original": "Χάος",
+   "pron": "KAY-oss",
+   "sens": "\"Gap\": the first thing that exists. It does not mean disorder in Hesiod.",
+   "lien": "perso-chaos"
+  },
+  {
+   "mot": "Titan",
+   "original": "Τιτάν",
+   "pron": "TY-tun",
+   "sens": "One of the older gods, children of Uranus and Gaia.",
+   "lien": "groupe-titan"
+  },
+  {
+   "mot": "Olympian",
+   "original": "Ὀλύμπιος",
+   "pron": "uh-LIM-pee-un",
+   "sens": "A god who lives on Mount Olympus, with Zeus as king.",
+   "lien": "groupe-olympian"
+  },
+  {
+   "mot": "Moirai",
+   "original": "Μοῖραι",
+   "pron": "MOY-rye",
+   "sens": "The three Fates: Clotho spins, Lachesis measures, Atropos cuts.",
+   "lien": "perso-moirai"
+  },
+  {
+   "mot": "Erinyes",
+   "original": "Ἐρινύες",
+   "pron": "eh-RIN-ee-eez",
+   "sens": "The Furies, who avenge crimes, above all inside a family.",
+   "lien": "perso-erinyes"
+  },
+  {
+   "mot": "Eumenides",
+   "original": "Εὐμενίδες",
+   "pron": "yoo-MEN-ih-deez",
+   "sens": "\"Kindly Ones\": the respectful name of the Furies in Athens.",
+   "lien": "histoire-trial-of-orestes"
+  },
+  {
+   "mot": "Hubris",
+   "original": "ὕβρις",
+   "pron": "HYOO-bris",
+   "sens": "Insulting arrogance: treating others, or the gods, with contempt.",
+   "lien": "histoire-niobe"
+  },
+  {
+   "mot": "Nemesis",
+   "original": "Νέμεσις",
+   "pron": "NEM-uh-sis",
+   "sens": "The goddess who gives everyone what they deserve.",
+   "lien": "histoire-narcissus-echo"
+  },
+  {
+   "mot": "Kleos",
+   "original": "κλέος",
+   "pron": "KLEH-oss",
+   "sens": "The glory that lives on in songs after a hero dies. Achilles chooses it over a long life.",
+   "lien": "perso-achilles"
+  },
+  {
+   "mot": "Nostos",
+   "original": "νόστος",
+   "pron": "NOSS-toss",
+   "sens": "The journey home. \"Nostalgia\" was coined from it in the 17th century.",
+   "lien": "perso-odysseus"
+  },
+  {
+   "mot": "Xenia",
+   "original": "ξενία",
+   "pron": "KSEH-nee-uh",
+   "sens": "The sacred bond between guest and host, protected by Zeus.",
+   "lien": "histoire-polyphemus"
+  },
+  {
+   "mot": "Miasma",
+   "original": "μίασμα",
+   "pron": "my-AZ-muh",
+   "sens": "The stain left by a murder, which can bring plague to a whole city.",
+   "lien": "lecon-oedipus"
+  },
+  {
+   "mot": "Metis",
+   "original": "μῆτις",
+   "pron": "MEE-tis",
+   "sens": "Cunning intelligence, and the name of Athena's mother.",
+   "lien": "perso-metis"
+  },
+  {
+   "mot": "Ambrosia",
+   "original": "ἀμβροσία",
+   "pron": "am-BROH-zhuh",
+   "sens": "The food of the gods, linked to the idea of \"immortal\".",
+   "lien": "groupe-olympian"
+  },
+  {
+   "mot": "Nectar",
+   "original": "νέκταρ",
+   "pron": "NEK-tar",
+   "sens": "The drink of the gods.",
+   "lien": "groupe-olympian"
+  },
+  {
+   "mot": "Ichor",
+   "original": "ἰχώρ",
+   "pron": "EYE-kor",
+   "sens": "What flows in the veins of the gods instead of blood.",
+   "lien": "groupe-olympian"
+  },
+  {
+   "mot": "Aegis",
+   "original": "αἰγίς",
+   "pron": "EE-jis",
+   "sens": "The terrifying shield or goatskin of Zeus and Athena.",
+   "lien": "perso-athena"
+  },
+  {
+   "mot": "Caduceus",
+   "original": "κηρύκειον",
+   "pron": "kuh-DOO-see-us",
+   "sens": "The herald's staff of Hermes. The English word comes through Latin.",
+   "lien": "perso-hermes"
+  },
+  {
+   "mot": "Thyrsus",
+   "original": "θύρσος",
+   "pron": "THUR-sus",
+   "sens": "The staff of Dionysus, topped with a pine cone and wrapped in ivy.",
+   "lien": "perso-dionysus"
+  },
+  {
+   "mot": "Oracle",
+   "original": "μαντεῖον",
+   "pron": "OR-uh-kul",
+   "sens": "A place where a god answers questions, or the answer itself. Delphi is the most famous.",
+   "lien": "histoire-apollo-python"
+  },
+  {
+   "mot": "Pythia",
+   "original": "Πυθία",
+   "pron": "PITH-ee-uh",
+   "sens": "The priestess who speaks for Apollo at Delphi.",
+   "lien": "histoire-apollo-python"
+  },
+  {
+   "mot": "Underworld",
+   "original": "Ἅιδης",
+   "pron": "HAY-deez",
+   "sens": "The realm of the dead, called Hades after its king.",
+   "lien": "perso-hades"
+  },
+  {
+   "mot": "Styx",
+   "original": "Στύξ",
+   "pron": "stiks",
+   "sens": "The river of the dead by which the gods swear their strongest oaths.",
+   "lien": "carte"
+  },
+  {
+   "mot": "Tartarus",
+   "original": "Τάρταρος",
+   "pron": "TAR-tuh-rus",
+   "sens": "The deep pit where the Titans are locked up.",
+   "lien": "histoire-sisyphus"
+  },
+  {
+   "mot": "Elysium",
+   "original": "Ἠλύσιον",
+   "pron": "ih-LIZ-ee-um",
+   "sens": "The happy place at the edge of the world for a chosen few.",
+   "lien": "lecon-cadmus"
+  },
+  {
+   "mot": "Nymph",
+   "original": "νύμφη",
+   "pron": "nimf",
+   "sens": "A minor goddess of a spring, a tree, a mountain or the sea. The word also means \"bride\".",
+   "lien": "histoire-narcissus-echo"
+  },
+  {
+   "mot": "Gorgon",
+   "original": "Γοργών",
+   "pron": "GOR-gun",
+   "sens": "One of three sisters with snakes for hair. Only Medusa is mortal.",
+   "lien": "perso-medusa"
+  },
+  {
+   "mot": "Catharsis",
+   "original": "κάθαρσις",
+   "pron": "kuh-THAR-sis",
+   "sens": "\"Cleansing\": what tragedy does to the feelings of its audience, according to Aristotle.",
+   "lien": "lecon-oedipus"
+  },
+  {
+   "mot": "Spartoi",
+   "original": "Σπαρτοί",
+   "pron": "spar-TOY",
+   "sens": "\"Sown men\", born from the dragon's teeth planted by Cadmus.",
+   "lien": "histoire-dragons-teeth"
+  }
+ ]
+}

@@ -109,6 +109,11 @@
       "type": "armure",
       "nom": "Unkillable by the Gods",
       "desc": "The oracle said no god could kill the Giants, so your first 3 hits only do half damage."
+    },
+    "sphinx": {
+      "type": "illusion",
+      "nom": "The Riddle",
+      "desc": "The Sphinx never asked a plain question, and her riddle hid its answer in the words, so the answers shuffle once, 1.5 seconds after they appear."
     }
   },
   "reliques": [
@@ -571,6 +576,82 @@
           "...ooooooooo...."
         ]
       }
+    },
+    {
+      "id": "sown-teeth",
+      "nom": "The Dragon's Teeth",
+      "boss": "sphinx",
+      "tier": 0,
+      "desc": "Athena told Cadmus to pull the teeth from the dragon of Ares and sow them in the ground. Armed men rose from the earth, and the survivors became the first families of Thebes.",
+      "source": "Apollodorus, Library 3.4.1",
+      "effet": {
+        "temps": 1
+      },
+      "pixel": {
+        "palette": {
+          "o": "#15110e",
+          "i": "#f4ecd6",
+          "s": "#c9b98f",
+          "d": "#7a5028",
+          "e": "#a0703a"
+        },
+        "grid": [
+          "........o.......",
+          ".......oio......",
+          "...o...oio......",
+          "..oio..oio..o...",
+          "..oio..oio.oso..",
+          "..oio.oiisooso..",
+          "..oio.oiisooso..",
+          "..oio.oiisooso..",
+          ".oiisooiisoiiso.",
+          ".oiisooiisoiiso.",
+          ".oiisoiiiisiiso.",
+          "odddeddddeddddeo",
+          "oddeddddeddddedo",
+          "odeddddeddddeddo",
+          ".oooooooooooooo.",
+          "................"
+        ]
+      }
+    },
+    {
+      "id": "necklace-of-harmonia",
+      "nom": "The Necklace of Harmonia",
+      "boss": "sphinx",
+      "tier": 3,
+      "desc": "Hephaestus made a golden necklace for Harmonia, the bride of Cadmus. It passed down the line of Thebes. Polynices used it to bribe Eriphyle into sending her husband to war, and the Greeks said it doomed everyone who wore it.",
+      "source": "Apollodorus, Library 3.4.2, 3.6.2",
+      "effet": {
+        "crit": 0.05
+      },
+      "pixel": {
+        "palette": {
+          "o": "#15110e",
+          "g": "#f0c33c",
+          "r": "#c8283a",
+          "e": "#3fae6a",
+          "w": "#c7f3d9"
+        },
+        "grid": [
+          "................",
+          ".o............o.",
+          "oro..........ogo",
+          "ogo..........ogo",
+          "ogo..........oro",
+          ".ogo........ogo.",
+          ".oro........ogo.",
+          ".ogo........ogo.",
+          ".oggo......ogro.",
+          "..oro......ogo..",
+          "...ogooooooro...",
+          "....ogrggggo....",
+          ".....oeeeeo.....",
+          ".....oeweeo.....",
+          "......oooo......",
+          "................"
+        ]
+      }
     }
   ],
   "fin": {
@@ -754,7 +835,7 @@
     },
     {
       "id": "sphinx",
-      "rarete": "common"
+      "rarete": "legendary"
     },
     {
       "id": "perseus",
@@ -851,6 +932,58 @@
     {
       "id": "circe",
       "rarete": "common"
+    },
+    {
+      "id": "cadmus",
+      "rarete": "epic"
+    },
+    {
+      "id": "harmonia",
+      "rarete": "rare"
+    },
+    {
+      "id": "jocasta",
+      "rarete": "rare"
+    },
+    {
+      "id": "antigone",
+      "rarete": "epic"
+    },
+    {
+      "id": "tiresias",
+      "rarete": "rare"
+    },
+    {
+      "id": "polynices",
+      "rarete": "common"
+    },
+    {
+      "id": "eteocles",
+      "rarete": "common"
+    },
+    {
+      "id": "creon",
+      "rarete": "common"
+    },
+    {
+      "id": "pelops",
+      "rarete": "rare"
+    },
+    {
+      "id": "atreus",
+      "rarete": "rare"
+    },
+    {
+      "id": "clytemnestra",
+      "rarete": "epic"
+    },
+    {
+      "id": "orestes",
+      "rarete": "epic"
+    },
+    {
+      "id": "electra",
+      "rarete": "rare"
     }
   ],
   "cartes_extra": [
@@ -1017,6 +1150,31 @@
         "val": 1
       },
       "titre": "Guest of the Dead"
+    },
+    {
+      "id": "cursed-houses",
+      "nom": "The Cursed Houses",
+      "cartes": [
+        "cadmus",
+        "harmonia",
+        "jocasta",
+        "antigone",
+        "tiresias",
+        "polynices",
+        "eteocles",
+        "creon",
+        "pelops",
+        "atreus",
+        "clytemnestra",
+        "orestes",
+        "electra",
+        "oedipus"
+      ],
+      "bonus": {
+        "type": "astuce",
+        "val": 1
+      },
+      "titre": "Heir of the Cursed Houses"
     }
   ],
   "paquets": [

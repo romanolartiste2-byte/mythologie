@@ -60,6 +60,12 @@
     "lecon": "hades-persephone"
   },
   {
+    "id": "cadmus",
+    "titre": "Cadmus Founds Thebes",
+    "texte": "Cadmus follows a cow to the place where she lies down, kills the dragon of **Ares** and sows its teeth. Armed men spring up and fight each other. The survivors help him build **Thebes**, and the gods attend his wedding to **Harmonia**.",
+    "lecon": "cadmus"
+  },
+  {
     "id": "perseus",
     "titre": "Perseus and Medusa",
     "texte": "**Perseus**, son of Zeus, beheads the Gorgon **Medusa** without ever looking at her. From her neck springs **Pegasus**. On the way home he saves **Andromeda** from a sea monster.",
@@ -84,6 +90,12 @@
     "lecon": "theseus"
   },
   {
+    "id": "seven-gates",
+    "titre": "The Curse of Oedipus",
+    "texte": "**Oedipus** kills his father and marries his mother without knowing it. When the truth comes out, his sons **Eteocles** and **Polynices** fight for Thebes, and the Seven march against its seven gates. The brothers kill each other, and **Antigone** buries Polynices against the king's orders.",
+    "lecon": "seven-against-thebes"
+  },
+  {
     "id": "apple",
     "titre": "The Golden Apple",
     "texte": "At the wedding of Peleus and Thetis, Strife throws in a golden apple 'for the most beautiful'. **Paris** gives it to **Aphrodite**, who promises him **Helen**. He carries her off to **Troy**.",
@@ -106,6 +118,12 @@
     "titre": "The Wooden Horse",
     "texte": "Achilles falls to **Paris**'s arrow, guided by Apollo. Then the Greeks leave a giant **wooden horse** on the beach and pretend to sail away. That night, **Odysseus** and the men inside open the gates, and Troy burns.",
     "lecon": "fall-of-troy"
+  },
+  {
+    "id": "orestes",
+    "titre": "Orestes and the Furies",
+    "texte": "The curse of the house of **Atreus** catches up with **Agamemnon**: he is killed in his bath by **Clytemnestra**. His son **Orestes** avenges him, is chased by the Furies, and is acquitted by **Athena** at the first trial in Athens.",
+    "lecon": "oresteia"
   },
   {
     "id": "voyage",

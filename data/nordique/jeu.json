@@ -3,7 +3,8 @@
     "1": "Origins",
     "2": "The gods",
     "3": "The world of the myths",
-    "4": "The end of days"
+    "4": "The end of days",
+    "5": "Heroes of the North"
   },
   "rangs": [
     {
@@ -118,6 +119,15 @@
       "perso": "fenrir",
       "titre": "Wolf-Binder",
       "cri": "Gleipnir is breaking. Prove you are worth Tyr's hand."
+    },
+    {
+      "id": "fafnir",
+      "chapitre": 5,
+      "nom": "Fafnir",
+      "sous": "The Dragon of Gnita Heath",
+      "perso": "fafnir",
+      "titre": "Dragon-Slayer",
+      "cri": "The gold is cursed and so am I. Strike from below, if you dare."
     },
     {
       "id": "surt",

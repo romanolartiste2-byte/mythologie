@@ -207,11 +207,11 @@ function vStatut() {
     <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
     <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
-    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p>
+    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p>${panneauSave()}${panneauHorsLigne()}
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
     <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${S.monnaie} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
     <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
-    <h2>Records</h2><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
+    <h2>Records</h2><p><a class="btn sec" href="#stats">My statistics</a></p><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
   </section>${panneauQuetes()}
   <h2>The ranks</h2><ol class="rangs">${(D.jeu.rangs || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
 }
@@ -262,7 +262,7 @@ function carteLecon() {
     if (e.target.id === 'jlSuiv') { LE.i++; return carteLecon(); }
     if (e.target.id === 'jlRejouer') { location.hash = ''; location.hash = '#lecon-' + l.id; return; }
     const b = e.target.closest('.choix button'); if (!b || k.t !== 'q' || b.disabled) return;
-    const bon = +b.dataset.k === k.q.bonne;
+    const bon = +b.dataset.k === k.q.bonne; noteRep(k.q, bon);
     el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === k.q.bonne) x.classList.add('bon'); });
     if (bon) { LE.bons++; J.total.bonnes++; gainXP(5, 1); evt('bonnes'); } else b.classList.add('faux');
     document.getElementById('jlExp').innerHTML = `<p class="expl">${bon ? 'Correct! ' : 'Not quite. '}${inl(k.q.explication || '')}</p>${suite()}`;
@@ -282,7 +282,7 @@ const chrono = ms => `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000) %
 function vGate(id) {
   const b = B(id); if (!b) return v404();
   const max = J.gates[MYTHO + ':' + b.id] ?? -1, ouvert = bossOuvert(b), pw = pouvoir(b);
-  const cond = b.secret ? `Defeat ${esc(FINAL()?.nom || 'the final boss')} at rank A or higher.` : b.chapitre ? `Clear every lesson of chapter ${b.chapitre} (${esc(D.jeu.chapitres?.[b.chapitre] || '')}).` : 'Defeat the four chapter bosses first.';
+  const cond = b.secret ? `Defeat ${esc(FINAL()?.nom || 'the final boss')} at rank A or higher.` : b.chapitre ? `Clear every lesson of chapter ${b.chapitre} (${esc(D.jeu.chapitres?.[b.chapitre] || '')}).` : `Defeat the ${(D.jeu.boss || []).filter(x => x.chapitre).length} chapter bosses first.`;
   return `<a class="retour" href="#jeux">← Gates</a><section class="gate-in">${figure(imgBoss(b), 'hero')}<p class="sur">${b.secret ? 'Secret gate · ' : ''}${esc(b.sous)}${S.prestige ? ` · New Game+ ${S.prestige}` : ''}</p><h1>${esc(b.nom)}</h1><p class="cri">“${esc(b.cri)}”</p>
   ${b.secret && b.intro ? `<p>${esc(b.intro)}</p><p class="meta">${esc(b.source || '')}</p>` : ''}
   ${pw ? `<p class="eveil">⚡ Awakened power: <b>${esc(pw.nom)}</b>. ${esc(pw.desc)}</p>` : ''}
@@ -323,7 +323,7 @@ function combat(b, t, modif) {
     function repond(k, bt) {
       if (zone.dataset.lock === '1') return; zone.dataset.lock = '1'; clearTimeout(C.timer);
       zone.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); });
-      const msg = document.getElementById('cbMsg');
+      const msg = document.getElementById('cbMsg'); noteRep(q, k === q.bonne);
       if (k === q.bonne) {
         C.combo++; C.fautes = 0; C.coups++; C.bestCombo = Math.max(C.bestCombo, C.combo); J.total.bonnes++; evt('bonnes'); evt('combo', C.combo);
         const crit = Math.random() < e.crit;
@@ -454,6 +454,7 @@ function quiz(el, questions, { titre = 'Quick quiz', seuil, fin } = {}) {
     const box = b.closest('.question'); if (box.dataset.fait) return;
     const q = qs[+box.dataset.n], k = +b.dataset.k; box.dataset.fait = 1; rep++;
     box.querySelectorAll('button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); });
+    noteRep(q, k === q.bonne);
     if (k === q.bonne) bons++; else b.classList.add('faux');
     box.insertAdjacentHTML('beforeend', `<p class="expl">${k === q.bonne ? 'Correct. ' : 'Not quite. '}${inl(q.explication || '')}</p>`);
     if (rep === qs.length) {
@@ -535,7 +536,7 @@ const GROUPES_ = () => D.jeu.groupes || [...new Set(D.personnages.map(p => p.gro
 function vPersonnages(g) {
   const gs = GROUPES_().filter(x => D.personnages.some(p => p.groupe === x));
   const liste = D.personnages.filter(p => !g || p.groupe === g);
-  return `<h1>Gods and creatures</h1><div class="chips"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals' }[x] || x + 's')}</a>`).join('')}</div>
+  return `<h1>Gods and creatures</h1><p><a class="btn sec" href="#arbre">Family tree</a></p><div class="chips"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals' }[x] || x + 's')}</a>`).join('')}</div>
   <div class="grille">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div><h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
 }
 function famille(p) {
@@ -575,7 +576,7 @@ function vJeux() {
     ['revision', 'Review', 'Flashcards that come back just before you forget them.', MOD.revision],
     ['frise', 'The great timeline', 'The history of the world in order.', MOD.frise]];
   const gates = (D.jeu.boss || []).filter(b => !b.secret || bossOuvert(b) || (J.gates[MYTHO + ':' + b.id] ?? -1) >= 0).map(b => { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); return `<a class="carte gate ${op ? '' : 'scelle'}" href="#gate-${esc(b.id)}">${thumb(imgBoss(b))}<div><h3>${op ? '' : '🔒 '}${esc(b.secret && !op && max < 0 ? '???' : b.nom)}</h3><p>${esc(b.sous)}</p><span class="badge">${max >= 0 ? 'Cleared · rank ' + TIERS[max] : op ? 'Gate open' : 'Sealed'}</span></div></a>`; }).join('');
-  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Special</h2><div class="grille"><a class="carte" href="#defi"><div><h3>${S.prestige ? '' : '🔒 '}Daily challenge</h3><p>A boss, a twist, a big reward. Opens in New Game+.</p></div></a><a class="carte" href="#echos"><div><h3>Echoes</h3><p>Match Norse and Greek figures, and learn what truly differs.</p></div></a><a class="carte" href="#talents"><div><h3>${esc(PG().arbre?.nom || 'Talent tree')}</h3><p>Spend your talent points.</p></div></a></div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Special</h2><div class="grille">${JEUX_PLUS.map(([h, t, d]) => `<a class="carte" href="#${h}"><div><h3>${t}</h3><p>${d}</p></div></a>`).join('')}<a class="carte" href="#defi"><div><h3>${S.prestige ? '' : '🔒 '}Daily challenge</h3><p>A boss, a twist, a big reward. Opens in New Game+.</p></div></a><a class="carte" href="#expedition"><div><h3>Expedition</h3><p>Take 3 of your cards on a journey. Your answers power their attacks.</p></div></a><a class="carte" href="#echos"><div><h3>Echoes</h3><p>Match Norse and Greek figures, and learn what truly differs.</p></div></a><a class="carte" href="#talents"><div><h3>${esc(PG().arbre?.nom || 'Talent tree')}</h3><p>Spend your talent points.</p></div></a></div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 let QSJ = null;
@@ -612,40 +613,7 @@ function qsjTour() {
 }
 
 /* Révision : boîtes de Leitner */
-const INTERVALLES = [0, 1, 2, 4, 8, 16]; // jours
-function cartesDispo() {
-  const c = D.personnages.map(p => ({ id: 'p:' + p.id, recto: `Who is ${p.nom}?`, verso: p.role }));
-  D.lecons.filter(l => S.lecons[l.id]?.fini).forEach(l => (l.quiz || []).forEach((q, k) => c.push({ id: `q:${l.id}:${k}`, recto: q.q, verso: q.choix[q.bonne] + (q.explication ? ' · ' + q.explication : '') })));
-  return c;
-}
-function vRevision() { return `<a class="retour" href="#jeux">← Games</a><h1>Review</h1><p>Character cards, plus the questions from lessons you have finished. The ones you know come back later and later. Cards reviewed: <strong id="nbRev">${S.revues}</strong>.</p><div id="rev"></div>`; }
-function revTour() {
-  const el = document.getElementById('rev'); if (!el) return;
-  const now = Date.now();
-  const dues = cartesDispo().filter(c => !S.cartes[c.id] || S.cartes[c.id].due <= now);
-  const vieilles = dues.filter(c => S.cartes[c.id]), neuves = shuffle(dues.filter(c => !S.cartes[c.id]));
-  const file = [...vieilles.sort((a, b) => S.cartes[a.id].due - S.cartes[b.id].due), ...neuves].slice(0, 15);
-  if (!file.length) { el.innerHTML = '<div class="flash"><p>Nothing to review right now. Come back tomorrow, or finish a new lesson to add cards.</p></div>'; return; }
-  let i = 0;
-  const montre = (verso) => {
-    const c = file[i];
-    el.innerHTML = `<p class="meta">Card ${i + 1} of ${file.length}</p><div class="flash"><div><p>${inl(c.recto)}</p>${verso ? `<p class="rep">${inl(c.verso)}</p>` : ''}</div></div>
-    <p class="suite">${verso ? '<button class="btn sec" data-r="0">Again</button><button class="btn" data-r="1">I knew it</button>' : '<button class="btn" data-r="v">Show answer</button>'}</p>`;
-  };
-  montre(false);
-  el.onclick = e => {
-    const r = e.target.closest('[data-r]')?.dataset.r; if (!r) return;
-    if (r === 'v') return montre(true);
-    const c = file[i], st = S.cartes[c.id] || { b: 0 };
-    st.b = r === '1' ? Math.min(st.b + 1, INTERVALLES.length - 1) : 0;
-    st.due = Date.now() + (r === '1' ? INTERVALLES[st.b] * 864e5 : 10 * 6e4);
-    S.cartes[c.id] = st; S.revues++; save(); gainXP(3); evt('revue'); verifRunes();
-    document.getElementById('nbRev').textContent = S.revues;
-    if (++i < file.length) montre(false); else el.innerHTML = `<div class="flash"><div><p>Set finished.</p><button class="btn" id="encore">Another set</button></div></div>`;
-  };
-  el.addEventListener('click', e => { if (e.target.id === 'encore') revTour(); });
-}
-
+const INTERVALLES = [0, 1, 3, 7, 16, 35, 90]; // jours (la révision est dans plus.js)
 function vFrise() {
   return `<a class="retour" href="#jeux">← Games</a><h1>The great timeline</h1><p>${esc(T('friseIntro'))}</p>
   <ol class="frise">${D.frise.map(f => `<li><h3>${esc(f.titre)}</h3><p>${inl(f.texte)}</p>${f.lecon && L(f.lecon) ? `<a href="#lecon-${esc(f.lecon)}">Lesson: ${esc(L(f.lecon).titre)}</a>` : ''}</li>`).join('')}</ol>`;
@@ -695,10 +663,10 @@ function route() {
   else if (type === 'perso') html = vPerso(id);
   else if (type === 'groupe') html = vPersonnages(GROUPES_().find(g => g.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === id));
   else {
-    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut, talents: vTalents, boutique: vBoutique, cartes: () => vCollection(), albums: () => vCollection('', 'albums'), reliques: vReliques, succes: vSucces, fin: vFin, defi: vDefi, echos: vEchos, collections: vCentre };
+    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut, talents: vTalents, boutique: vBoutique, cartes: () => vCollection(), albums: () => vCollection('', 'albums'), reliques: vReliques, succes: vSucces, fin: vFin, defi: vDefi, echos: vEchos, collections: vCentre, expedition: vExpedition, ...VUES_PLUS };
     if (/^cartes-/.test(h)) vues[h] = () => vCollection(h.slice(7));
     html = (vues[h] || v404)();
-    apres = { 'qui-suis-je': qsjTour, revision: revTour, echos: echosTour,
+    apres = { 'qui-suis-je': qsjTour, revision: revTour, echos: echosTour, ...APRES_PLUS, expedition: () => runX()?.combat && combatX(),
       runes: () => { const i = document.getElementById('prenom'), o = document.getElementById('sortie'); i.oninput = () => o.textContent = enRunes(i.value); },
       histoires: () => { const i = document.getElementById('cherche'), box = document.getElementById('listeH'); i.oninput = () => { const t = i.value.toLowerCase().trim(); box.innerHTML = D.histoires.filter(x => !t || (x.titre + ' ' + x.accroche + ' ' + (x.personnages || []).map(id => P(id)?.nom || '').join(' ')).toLowerCase().includes(t)).map(carteH).join(''); }; }
     }[h];
@@ -734,6 +702,8 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {})]);
+  if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
+  D.plus = await getJSON(b + 'plus.json', {});
   [D.prog, D.echos] = await Promise.all([getJSON(b + 'progression.json', {}), getJSON('data/echos.json', [])]);
   if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });
   Object.entries(D.prog.media || {}).forEach(([k, m]) => { D.medias.images[k] = m; D.medias.liens[k] = k; });
@@ -743,11 +713,11 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   document.querySelector('.logo .rune').textContent = MYTHO === 'grecque' ? 'Ω' : 'ᛗ';
   [['navCarte', 'carteNav'], ['navRunes', 'Recompenses'], ['pied', 'pied']].forEach(([i, k]) => { const el = document.getElementById(i); if (el && T(k)) el.textContent = T(k); });
   document.documentElement.dataset.mytho = MYTHO;
-  addEventListener('hashchange', route);
-  route();
+  addEventListener('hashchange', () => { if (!lienEntrant()) route(); });
+  lienEntrant(); route();
   S.runesVues = S.runesVues.filter(n => runesEtat().some(r => r.ok && r.nom === n)); save();
 })();
 
-if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude/.test(location.hostname)) {
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !/claude/.test(location.hostname)) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

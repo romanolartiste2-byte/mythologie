@@ -2254,5 +2254,546 @@
         "note": "(spoiler) The valkyrie Maria discovers that Odin is gathering souls so he can escape to a new world before Ragnarok destroys this one, and the endings change depending on her choices. In the myths no god flees: a new green world rises from the sea after the battle, and only a few gods and two humans survive to live in it."
       }
     ]
+  },
+  {
+    "id": "volsungs",
+    "chapitre": 5,
+    "titre": "The Volsungs: A Family Marked by Odin",
+    "accroche": "A sword stuck in a tree, a wedding that ends in a trap and a sister set on revenge: the first act of the North's great hero saga.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Odin's Bloodline",
+        "texte": "Most Norse stories are about gods. The **Volsunga saga** is about a human family, and it starts at the top: **Sigi**, the first of the line, is said to be a son of **Odin**. He kills a thrall in a fit of jealousy, is driven out as an outlaw, and still ends up a king in Hunaland.\n\nOdin does not forget his descendants. When Sigi's son **Rerir** and his wife cannot have a child, Odin and **Frigg** send a messenger who drops an apple in the king's lap. The queen eats it and conceives, but Rerir dies before the child is born.\n\nThe boy, **Volsung**, grows up to be king. He builds a great hall around a huge tree called **Barnstokkr**, which stands inside the building with its branches spreading through the roof. He has ten sons and a daughter. The eldest are twins: **Sigmund** and **Signy**."
+      },
+      {
+        "titre": "The Sword in the Tree",
+        "texte": "Signy is promised to **Siggeir**, king of Gautland, and she cannot stand him. On the wedding night, as the guests drink, a stranger walks into the hall. He wears a hood pulled low and has only one eye. He draws a sword and drives it into Barnstokkr up to the hilt.\n\nHe announces that whoever pulls it out may keep it, and he leaves. The saga never says his name, but a hooded old man with one eye can only be **Odin**. Every man in the hall tries. The sword does not move for any of them. Then Sigmund puts his hand on it and draws it out as if it were lying in sand.\n\nSiggeir offers three times its weight in gold. Sigmund says no: the sword came to him, and it stays with him. Siggeir hides his anger, smiles, and invites the whole family to visit him in Gautland. Signy begs her father not to go. Volsung answers that a Volsung never runs away from danger."
+      },
+      {
+        "titre": "The Trap and the Wolf",
+        "texte": "The family sails into an ambush. Siggeir's army is waiting on the shore. Volsung dies fighting, and his ten sons are taken alive. Signy persuades her husband not to kill them at once, and he has them chained to a log in the forest instead.\n\nEach night a she-wolf comes out of the trees and eats one of the brothers. On the tenth night only **Sigmund** is left. Signy sends a servant with honey. He smears it on Sigmund's face and puts some in his mouth. The wolf licks the honey, pushes her tongue between his teeth, and Sigmund bites down and tears it out. The log splits and he is free.\n\nSigmund hides in a dugout in the woods. Signy has lost her father and nine brothers, and she wants one thing: to see Siggeir dead at the hands of a pure Volsung. She will go to terrible lengths to make that happen."
+      },
+      {
+        "titre": "Fire and a Broken Sword",
+        "texte": "Signy sends her own sons to Sigmund, but they fail his tests. In the end she has a son by Sigmund himself, **Sinfjotli**, a boy who is wholly of the Volsung blood. The saga is blunt about how shocking this is. Together, uncle and nephew prowl the forest in wolfskins and then burn Siggeir's hall. Signy walks back into the flames to die with her husband.\n\nSigmund takes the throne and rules for years, but his luck runs out in his old age. In his last battle, against King **Lyngvi**, he is almost unbeatable until a tall man in a blue cloak and a wide hat, one eye hidden, steps in front of him. Sigmund's sword hits the stranger's spear and shatters.\n\nWounded, Sigmund tells his wife **Hjordis** to keep the pieces. One day his unborn son will have them reforged. He dies. That son is **Sigurd**, and he will be the greatest of all the Volsungs."
+      }
+    ],
+    "a_retenir": [
+      "The Volsungs descend from Odin through Sigi, and Odin watches over the family.",
+      "A one-eyed stranger stabs a sword into the tree Barnstokkr; only Sigmund can draw it.",
+      "Siggeir kills Volsung and imprisons his sons; the she-wolf eats nine of them.",
+      "Signy and Sigmund have a son, Sinfjotli, and burn Siggeir's hall to avenge the family.",
+      "Odin shatters Sigmund's sword; its pieces are kept for his unborn son Sigurd."
+    ],
+    "personnages": [
+      "sigmund",
+      "signy",
+      "odin",
+      "frigg"
+    ],
+    "histoires": [
+      "sword-in-barnstokkr"
+    ],
+    "quiz": [
+      {
+        "q": "What does the stranger in Volsung's hall do with his sword?",
+        "choix": [
+          "He gives it to Signy as a wedding gift",
+          "He plunges it into the tree Barnstokkr",
+          "He throws it into the sea",
+          "He lays it on Volsung's table"
+        ],
+        "bonne": 1,
+        "explication": "He thrusts it into Barnstokkr and says that whoever can draw it may keep it."
+      },
+      {
+        "q": "Who is the only person able to pull the sword out?",
+        "choix": [
+          "Siggeir",
+          "Volsung",
+          "Sigmund",
+          "Sinfjotli"
+        ],
+        "bonne": 2,
+        "explication": "Sigmund draws it with ease, while every other man in the hall fails."
+      },
+      {
+        "q": "How does Sigmund escape from the wolf?",
+        "choix": [
+          "He bites out its tongue after it licks honey from his face",
+          "He kills it with a hidden knife",
+          "He tames it with a song",
+          "Signy's servant scares it away"
+        ],
+        "bonne": 0,
+        "explication": "Honey on his face lures the wolf's tongue into his mouth, and Sigmund tears it out."
+      },
+      {
+        "q": "What happens to Sigmund's sword in his last battle?",
+        "choix": [
+          "It rusts away in the sea",
+          "Siggeir steals it",
+          "It is melted for a ring",
+          "Odin's spear shatters it"
+        ],
+        "bonne": 3,
+        "explication": "The one-eyed stranger holds out his spear, and Sigmund's sword breaks. Hjordis keeps the pieces for Sigurd."
+      }
+    ],
+    "sources": [
+      "Volsunga saga, ch. 1-12",
+      "Poetic Edda, prose after Reginsmal and Fafnismal (on Sigmund's sword)"
+    ],
+    "fiction": [
+      {
+        "work": "Die Walkure by Richard Wagner (1870)",
+        "type": "music",
+        "note": "The second opera of the Ring cycle keeps the sword in the tree: Siegmund pulls it out of an ash around which Hunding's house is built, after an old one-eyed man plunged it in during a wedding feast. Wotan later shatters it with his spear, as Odin does here. Wagner makes Siegmund and Sieglinde the children of Wotan himself, and Sieglinde the wife of the villain Hunding."
+      },
+      {
+        "work": "The Legend of Sigurd and Gudrun by J.R.R. Tolkien (2009)",
+        "type": "book",
+        "note": "Tolkien retold the saga in two long poems in the style of the Eddas, first written around 1930 and published after his death. As the title says, they focus on Sigurd and Gudrun, the next generation of the saga, rather than on Sigmund and Signy."
+      }
+    ]
+  },
+  {
+    "id": "sigurd-fafnir",
+    "chapitre": 5,
+    "titre": "Sigurd and the Dragon",
+    "accroche": "A fatherless boy, a scheming smith and a dragon on cursed gold. Sigurd's fight with Fafnir is the North's most famous dragon-slaying.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Boy and a Scheming Smith",
+        "texte": "**Sigurd** never meets his father. **Sigmund** died before he was born, and the boy grows up at the court of King **Hjalprek**, fostered by the smith **Regin**. Regin is clever, bitter and very good with metal. He teaches the boy everything, with an aim of his own.\n\nOne day in the woods Sigurd meets an old man with one eye, who helps him choose a horse. The horse is **Grani**, a grey stallion descended from Sleipnir. Sigurd does not know who the old man is, but the saga's listeners did.\n\nSoon after, Regin tells Sigurd a story. His father Hreidmar had three sons: **Otr**, who could take the shape of an otter, **Fafnir**, and Regin himself. Odin, Loki and Hoenir once killed Otr by accident, and the ransom they paid was a hoard of gold, with a cursed ring taken from the dwarf Andvari."
+      },
+      {
+        "titre": "The Sword Gram",
+        "texte": "Fafnir, says Regin, killed their father for that gold and drove Regin away. Then he turned into a dragon and lay down on the hoard on **Gnita Heath**. Regin wants the gold, and he wants Sigurd to get it for him. He asks only one thing: kill my brother.\n\nSigurd agrees, but he needs a proper sword. Regin forges one, and Sigurd smashes it on the anvil. He forges a second, and it breaks too. Sigurd goes to his mother **Hjordis** and asks for the pieces of Sigmund's sword that she has kept all these years.\n\nRegin reforges the fragments into **Gram**. This time Sigurd strikes the anvil with all his might and the blade splits it down to the base. He tosses a tuft of wool into the river and it parts on the edge of the sword. Before the dragon, though, Sigurd wants to avenge his father. With a fleet and the help of Odin, he kills King **Lyngvi**, the man who killed Sigmund."
+      },
+      {
+        "titre": "The Pit",
+        "texte": "At last Sigurd rides to Gnita Heath. He finds the path that Fafnir takes to the water every day, a deep trail worn into the rock. He starts to dig a pit in it, and sits down to work.\n\nThe old man with one eye appears again, and he gives advice. Dig several pits, he says, so the blood has somewhere to run. Otherwise you will drown in it. Then he vanishes, and Sigurd digs on.\n\nThe ground shakes as Fafnir crawls out. He spits venom over the trail. Sigurd waits in the pit until the monster's belly passes over him, and then he drives Gram up into its heart. The dragon thrashes, and the blood pours into the trenches. Sigurd is still alive."
+      },
+      {
+        "titre": "The Heart and the Birds",
+        "texte": "Dying, Fafnir speaks. He asks who killed him and who Sigurd's father was. Sigurd gives a false name at first, for people believed that a dying man's curse had power. Fafnir warns him that the gold will be the death of whoever owns it. Sigurd answers that everyone must die, and that he will take the gold anyway.\n\nRegin comes out of hiding. He drinks the blood, then asks Sigurd to roast the heart. Sigurd cooks it on a spit. When he presses it to see if it is done, hot juice burns his finger and he puts it in his mouth. At once he understands the speech of birds.\n\nThe birds say that Regin is plotting to kill Sigurd and keep the treasure for himself. They tell Sigurd to kill the smith first, eat the heart, take the gold and ride to a woman who sleeps on a mountain. Sigurd cuts off Regin's head, loads the hoard on Grani, and takes the ring, **Andvaranaut**, for himself."
+      }
+    ],
+    "a_retenir": [
+      "Sigurd is raised by the smith Regin, and Odin gives him the horse Grani.",
+      "Regin forges Gram from the shards of Sigmund's sword; it splits an anvil.",
+      "Sigurd kills Fafnir from a pit dug in the dragon's path, on Odin's advice.",
+      "Tasting the dragon's heart blood, Sigurd understands birds and learns of Regin's plot.",
+      "He kills Regin, takes the gold and the ring Andvaranaut, and rides toward Brynhild."
+    ],
+    "personnages": [
+      "sigurd",
+      "regin",
+      "fafnir",
+      "odin",
+      "sigmund"
+    ],
+    "histoires": [
+      "fafnirs-heart",
+      "rancon-otr"
+    ],
+    "quiz": [
+      {
+        "q": "What is the sword Gram made from?",
+        "choix": [
+          "Fafnir's tooth",
+          "A piece of Mjolnir",
+          "Iron from Gnita Heath",
+          "The shards of Sigmund's broken sword"
+        ],
+        "bonne": 3,
+        "explication": "Hjordis kept the pieces of Sigmund's sword, and Regin reforged them into Gram."
+      },
+      {
+        "q": "What advice does the one-eyed old man give Sigurd about the pit?",
+        "choix": [
+          "Dig several, so the dragon's blood can run off",
+          "Dig it in the river",
+          "Cover it with branches",
+          "Dig it behind the dragon's cave"
+        ],
+        "bonne": 0,
+        "explication": "Odin tells Sigurd to dig more than one pit so he is not drowned in the dragon's blood."
+      },
+      {
+        "q": "Where does Sigurd strike Fafnir?",
+        "choix": [
+          "In the eye",
+          "In the heart, from below",
+          "In the neck",
+          "On the tail"
+        ],
+        "bonne": 1,
+        "explication": "Sigurd hides in the pit and thrusts Gram upward into the dragon's heart as it crawls overhead."
+      },
+      {
+        "q": "How does Sigurd learn of Regin's plot?",
+        "choix": [
+          "Fafnir tells him",
+          "He has a dream",
+          "Odin sends a raven",
+          "He understands the birds after tasting the heart"
+        ],
+        "bonne": 3,
+        "explication": "After the burning juice of the heart touches his tongue, Sigurd understands the birds, who warn him about Regin."
+      }
+    ],
+    "sources": [
+      "Poetic Edda, Reginsmal and Fafnismal",
+      "Volsunga saga, ch. 13-20",
+      "Snorri's Edda, Skaldskaparmal, ch. 39-40 (the story of Otr's ransom and Sigurd)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "A side quest has you free Fafnir and his siblings Regin and Otr, who have been turned into dragons. The game keeps the three brothers and the idea that greed makes monsters, but it makes all three dragons and has no Sigurd."
+      },
+      {
+        "work": "Age of Mythology: Retold (2024)",
+        "type": "game",
+        "note": "Fafnir can be trained as a Norse myth unit in the Mythic Age, a dragon you can send into battle. The game uses the monster alone and ignores Sigurd, Regin and the curse on the gold."
+      },
+      {
+        "work": "Siegfried by Richard Wagner (1876)",
+        "type": "music",
+        "note": "The third opera of the Ring cycle follows this story closely: Mime (Regin's counterpart) reforges the sword, Siegfried kills the dragon Fafner, tastes the blood and understands a forest bird, then kills Mime. Wagner makes Fafner a giant who turns into a dragon, and Siegfried reforges the sword himself."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "Senua earns a legendary sword called Gramr, an echo of Sigurd's Gram. The game borrows the name and the idea of a blade with a heroic past, not the dragon-slaying."
+      }
+    ]
+  },
+  {
+    "id": "brynhild",
+    "chapitre": 5,
+    "titre": "Brynhild and Gudrun",
+    "accroche": "Two women, one hero and a lie that began with a forgotten promise. How Sigurd's greatest triumph became the death of everyone he loved.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Sleeper on the Mountain",
+        "texte": "After killing the dragon, Sigurd rides south on Grani to the mountain **Hindarfjall**. The sky above it glows as if a huge fire were burning. When he reaches the top he finds a wall of shields, with a banner flying over it. Inside, a warrior lies asleep in full armor.\n\nSigurd draws **Gram** and cuts the armor open, from the neck down, as if slitting a sack. Underneath is a woman. She wakes up, looks at the sun and says it is good to see it again. She is **Brynhild**, a valkyrie, and she has slept there for a long time.\n\nOdin put her there. In a battle she let the wrong king win, and Odin punished her by pricking her with the **sleep-thorn**. He decreed that she would marry like any mortal woman. She answered that she would marry only a man who knew no fear, and Odin ringed her with fire. Now she teaches Sigurd runes and wise sayings, and the two promise to marry each other. He gives her the ring Andvaranaut."
+      },
+      {
+        "titre": "A Cup of Forgetting",
+        "texte": "Sigurd rides on to the court of King **Gjuki**, on the Rhine. Gjuki's wife **Grimhild** is a sorceress who has heard of Sigurd's wealth and fame. She wants him in the family, and she knows he already has a promise somewhere else.\n\nSo Grimhild gives him a drink. After one sip, Sigurd forgets Brynhild completely, as though he had never met her. He swears an oath of brotherhood with Gjuki's sons **Gunnar** and **Hogni**, and marries their sister **Gudrun**.\n\nThe saga adds that Gudrun eats a piece of Fafnir's heart too. Nobody knows what Sigurd has forgotten but Grimhild, and she soon puts him to a second use: Gunnar needs a wife, and the best match in the world is a valkyrie on a mountain."
+      },
+      {
+        "titre": "Two Rides Through the Fire",
+        "texte": "Brynhild now sits in a hall at her brother-in-law's court, ringed by flames, and she has sworn to marry only the man who rides through them. Gunnar tries. His horse will not go near the fire. He borrows Grani, and the stallion refuses to move for anyone but Sigurd.\n\nGrimhild's magic comes to the rescue. Sigurd and Gunnar swap shapes, and Sigurd, who looks like Gunnar but rides Grani, spurs forward and clears the flames. Brynhild is astonished that anyone but Sigurd could do it, but she has given her word.\n\nFor three nights the man who looks like Gunnar sleeps beside her with a naked sword laid between them. Then they swap back. Brynhild marries Gunnar, Gudrun marries Sigurd, and Sigurd, who now remembers nothing, keeps the ring that he took from Brynhild's hand."
+      },
+      {
+        "titre": "The Quarrel at the River",
+        "texte": "Years go by. One day Brynhild and Gudrun are washing their hair in the river, and Brynhild wades farther out into the stream. She says she will not have the water from Gudrun's hair run over hers, because her husband is the greater man. They begin to argue. In a rage Gudrun reveals the truth: it was Sigurd who rode through the fire, and she holds up the ring as proof.\n\nBrynhild goes pale and says nothing more. She stays in her bed until Gunnar comes to her. She tells him that she has been deceived, and she demands Sigurd's death. Gunnar and Hogni cannot kill a sworn brother themselves, so they persuade their younger brother **Guttorm**, who has been fed wolf's flesh. He stabs Sigurd in bed. Sigurd, dying, hurls Gram and cuts him in two.\n\nBrynhild laughs when she hears Gudrun's cry. Then she stabs herself and asks to be burned on the same pyre as Sigurd. Gudrun, now a widow, is not finished: her story continues with the family that killed her husband."
+      }
+    ],
+    "a_retenir": [
+      "Sigurd wakes the valkyrie Brynhild, who has been put to sleep by Odin on Hindarfjall.",
+      "She teaches him runes, and they pledge to marry.",
+      "Grimhild's potion makes Sigurd forget Brynhild and marry Gudrun.",
+      "Sigurd, in Gunnar's shape, rides through the fire to win Brynhild for Gunnar.",
+      "The quarrel of the queens reveals the trick: Sigurd is killed, and Brynhild dies on his pyre."
+    ],
+    "personnages": [
+      "brynhild",
+      "gudrun",
+      "sigurd",
+      "gunnar",
+      "atli",
+      "odin"
+    ],
+    "histoires": [
+      "ring-of-fire",
+      "gudrun-revenge"
+    ],
+    "quiz": [
+      {
+        "q": "Who put Brynhild to sleep on the mountain?",
+        "choix": [
+          "Odin",
+          "Frigg",
+          "Grimhild",
+          "Regin"
+        ],
+        "bonne": 0,
+        "explication": "Odin pricked her with the sleep-thorn as a punishment for letting the wrong king win a battle."
+      },
+      {
+        "q": "How does Sigurd wake her?",
+        "choix": [
+          "With a kiss",
+          "He cuts open her armor",
+          "He sings the runes",
+          "He lights a fire"
+        ],
+        "bonne": 1,
+        "explication": "Sigurd slits the armor with Gram, and Brynhild wakes up."
+      },
+      {
+        "q": "Why does Sigurd marry Gudrun?",
+        "choix": [
+          "Odin commands it",
+          "He wants Gjuki's gold",
+          "Grimhild gives him a drink that makes him forget Brynhild",
+          "Brynhild refuses him"
+        ],
+        "bonne": 2,
+        "explication": "The drink erases Sigurd's memory of Brynhild, and he swears brotherhood with Gunnar and Hogni."
+      },
+      {
+        "q": "What proves to Brynhild that she was tricked?",
+        "choix": [
+          "Gram's blade",
+          "A letter from Odin",
+          "A dream",
+          "The ring Andvaranaut on Gudrun's hand"
+        ],
+        "bonne": 3,
+        "explication": "Gudrun shows Brynhild the ring that Sigurd took from her on the night of the ride through the fire."
+      }
+    ],
+    "sources": [
+      "Poetic Edda, Sigrdrifumal (and its prose introduction)",
+      "Poetic Edda, Sigurdarkvida in skamma",
+      "Volsunga saga, ch. 20-31",
+      "Snorri's Edda, Skaldskaparmal, ch. 41-42"
+    ],
+    "fiction": [
+      {
+        "work": "Gotterdammerung by Richard Wagner (1876)",
+        "type": "music",
+        "note": "The last opera of the Ring cycle tells of Siegfried (Sigurd), a magic drink that makes him forget Brunnhilde, and his marriage to Gutrune. The hero is killed by a spear in the back, in a forest, not in bed, and Brunnhilde ends the cycle by riding her horse into his pyre. Wagner also makes Brunnhilde the daughter of the god Wotan."
+      },
+      {
+        "work": "Record of Ragnarok (2017)",
+        "type": "comic",
+        "note": "The manga and its anime make the valkyrie Brunhilde the one who persuades the gods to give humanity a last chance in a tournament against them. The name and the valkyrie are the only link to the saga: in the sources Brynhild is a valkyrie turned mortal woman, and she has nothing to do with deciding the fate of humanity."
+      },
+      {
+        "work": "The Legend of Sigurd and Gudrun by J.R.R. Tolkien (2009)",
+        "type": "book",
+        "note": "Tolkien's two poems retell the Sigurd and Gudrun parts of the saga in the verse form of the Eddas, drawing on the Old Norse sources rather than on the German Nibelungenlied."
+      }
+    ]
+  },
+  {
+    "id": "volund",
+    "chapitre": 5,
+    "titre": "Volund the Smith",
+    "accroche": "The greatest craftsman of the North, hamstrung and held prisoner by a greedy king. His revenge is one of the darkest stories in the Edda.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Swan-Maidens and a Smith",
+        "texte": "The poem **Volundarkvida** opens by a lake in the wild country called the Wolf Dales. Three brothers live there, hunters and craftsmen: **Slagfid**, **Egil** and **Volund**. The poem calls Volund an elf, and \"prince of the elves\", which marks him out as something other than an ordinary man.\n\nOne day three women come flying and settle on the shore. They are swan-maidens, valkyries, and each one lays aside her swan-shape to spin flax. The brothers take them home. For years the couples live happily, and then, in the ninth winter, the women fly away to fulfil their fate.\n\nSlagfid and Egil go off to search for them. Volund stays at home, hammering out rings of red gold and threading them on a strip of bast, in the hope that his wife will come back and recognize his work."
+      },
+      {
+        "titre": "The King Who Wanted Everything",
+        "texte": "**Nidud**, king of the Njars, hears of the lone smith and his treasure. He sends men by night. They find the rings on the bast and see that one is missing, the one Volund's wife wears. They take all the others except that one and wait for the smith to come home.\n\nVolund returns, roasts a bear on a spit and falls asleep by the fire. He wakes bound hand and foot. Nidud takes Volund's sword, and he gives the stolen ring to his daughter **Bodvild**. The queen warns him that Volund's eyes are those of a venomous snake, and that he must not be left free.\n\nSo Nidud has the smith's hamstrings cut. He maroons him on a small island, **Savarstad**, and tells him to make treasures for the king alone. Volund, crippled, hammers out jewel after jewel. In the nights he thinks about nothing but revenge."
+      },
+      {
+        "titre": "The Smith's Revenge",
+        "texte": "Nidud's two young sons sneak across to the island, wanting to see the treasure. Volund tells them to come back alone the next day and promises them gold. When they do, he kills them with an axe and hides the bodies under the bellows.\n\nHe sets their skulls in silver, as drinking cups, and sends them to their father. He turns their eyes into jewels for the queen, and their teeth into a brooch for Bodvild. Nobody suspects anything until Bodvild breaks the ring she took from the hoard and comes to Volund, afraid, asking him to mend it.\n\nVolund takes his revenge on her too: he gets her drunk, and she leaves the island carrying his child. The poem is grim, and it lets Volund do terrible things. Nidud has made him into a monster, and the poem never lets the king off the hook for it."
+      },
+      {
+        "titre": "Flight and Afterlife",
+        "texte": "Then Volund rises into the air. The poem does not say how, and it does not need to. Laughing, he hovers above the king's hall and tells him what has been done to his sons and his daughter. Nidud has no way to follow him, and nobody in the hall can bring him down.\n\nBodvild is forced to confess to her father what has happened to her. The poem ends with her lament, and the king is left with no way to punish the smith.\n\nThe story was loved far beyond Scandinavia. In England he is **Weland** or **Wayland**, and a prehistoric burial mound in Berkshire is called Wayland's Smithy, where folk said a horse left overnight with a silver coin would be shod by morning. His story is carved on the Franks Casket, an Anglo-Saxon box made in the early 700s."
+      }
+    ],
+    "a_retenir": [
+      "Volund is a master smith, called a prince of the elves, who lives with a swan-maiden wife.",
+      "King Nidud has him hamstrung and imprisoned on the island of Savarstad.",
+      "Volund kills Nidud's sons and turns their bones and eyes into treasure.",
+      "He flies away laughing after telling the king what he has done.",
+      "He is remembered in England as Weland or Wayland, and carved on the Franks Casket."
+    ],
+    "personnages": [
+      "volund",
+      "odin"
+    ],
+    "histoires": [
+      "volund-escape"
+    ],
+    "quiz": [
+      {
+        "q": "What does Nidud do to keep Volund working for him?",
+        "choix": [
+          "He chains him in a mine",
+          "He locks him in a tower",
+          "He cuts his hamstrings and leaves him on an island",
+          "He offers him his daughter"
+        ],
+        "bonne": 2,
+        "explication": "Nidud has Volund's hamstrings cut and maroons him on Savarstad, an island."
+      },
+      {
+        "q": "What does Volund make from the skulls of Nidud's sons?",
+        "choix": [
+          "Torches",
+          "Drinking cups set in silver",
+          "A crown",
+          "Helmets"
+        ],
+        "bonne": 1,
+        "explication": "He sets the skulls in silver and sends them to the king as cups."
+      },
+      {
+        "q": "Who are the women who come to the three brothers at the start of the poem?",
+        "choix": [
+          "Norns",
+          "Dwarves' daughters",
+          "Swan-maidens, who are valkyries",
+          "Giantesses"
+        ],
+        "bonne": 2,
+        "explication": "They fly in as swans and lay aside their swan-shapes; the poem calls them valkyries."
+      },
+      {
+        "q": "How does Volund end the poem?",
+        "choix": [
+          "He is killed by Nidud's men",
+          "He rises into the air and flies away, laughing",
+          "He becomes king of the Njars",
+          "He sails home in a ship of gold"
+        ],
+        "bonne": 1,
+        "explication": "He rises into the air, tells the king what he has done, and the poem lets him escape."
+      }
+    ],
+    "sources": [
+      "Poetic Edda, Volundarkvida (and its prose introduction)",
+      "Deor (Old English poem), first stanzas",
+      "Franks Casket, front panel"
+    ],
+    "fiction": [
+      {
+        "work": "Kenilworth by Walter Scott (1821)",
+        "type": "book",
+        "note": "A smith named Wayland Smith plays a role in this historical novel set in 1575, a name borrowed from the legend and the folklore about Wayland's Smithy. He is a clever craftsman, but the story has nothing to do with the dark revenge of the Edda poem."
+      },
+      {
+        "work": "Puck of Pook's Hill by Rudyard Kipling (1906)",
+        "type": "book",
+        "note": "The first story, \"Weland's Sword\", tells of the old god-smith living on in the English countryside, with a sword he forged. Kipling uses the Wayland legend and its English home on the Berkshire Downs, not the poem's revenge."
+      }
+    ]
+  },
+  {
+    "id": "hervor-tyrfing",
+    "chapitre": 5,
+    "titre": "Hervor and the Cursed Sword",
+    "accroche": "A shield-maiden walks alone onto a haunted island at sunset to demand a sword from her dead father. The sword wants to kill.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Sword Forged Under Threat",
+        "texte": "This story belongs to **Hervarar saga**, the saga of Hervor and Heidrek, with a poem called **The Waking of Angantyr** at its heart. It begins with a sword.\n\nKing **Svafrlami**, a grandson of Odin, once came across two dwarves, **Dvalin** and **Durin**, outside their rock, and he trapped them there. He would let them go only if they forged him a sword that never missed, never rusted, and cut through iron and stone like cloth.\n\nThe dwarves made it, and it flashed like fire. But they were not fools. They laid a curse on the sword, **Tyrfing**: it must kill a man each time it is drawn, it can never be put back in its sheath while the blade is still warm with blood, and it will bring three great evils to the family that owns it."
+      },
+      {
+        "titre": "Twelve Brothers on Samsey",
+        "texte": "Svafrlami was killed with his own sword. In a duel the berserker **Arngrim** cut off the king's hand, picked up Tyrfing and killed him with it, and the dwarves' curse had its first victim. Arngrim kept the sword and left it to the eldest of his twelve sons, **Angantyr**.\n\nAngantyr and his brothers were the most feared fighters in the North. Angantyr wanted to marry Ingeborg, the daughter of a king, but she chose the hero **Hjalmar**. Angantyr challenged him to a duel on the island of **Samsey**. Hjalmar and his sworn brother **Orvar-Odd** came to the island. All twelve brothers fell, and Hjalmar died too, killed by Tyrfing itself.\n\nThe brothers were buried in mounds on Samsey, each with his weapons. Tyrfing went into the grave with Angantyr. For years the island was avoided, and people said that fires burned on the barrows after sunset."
+      },
+      {
+        "titre": "The Girl Who Wanted a Sword",
+        "texte": "Angantyr's daughter, **Hervor**, was born after his death. She grew up wild. She hated the needle and loved the bow, and she learned to ride and fight with the boys. As soon as she heard who her father was, she went to the forest, took the name **Hjorvard**, dressed as a man and joined a viking crew.\n\nSoon she was leading ships. Her one aim was to own her father's sword. She sailed to Samsey with her crew and anchored in a bay at nightfall.\n\nThe men refused to go ashore: the island was haunted. Hervor said she was going alone. A herdsman on the beach saw her coming and begged her to run. Behind her the barrows were burning with a pale light. Hervor walked past him toward the fire."
+      },
+      {
+        "titre": "The Dead Do Not Answer",
+        "texte": "Hervor stood at the mounds and called out. She called all twelve brothers by name, and her father first. She said she was Angantyr's daughter and that the dead had no use for a sword.\n\nThe dead did not answer, so she threatened them. She said she would curse every one of them, that their bones would be eaten away like an anthill. At last the grave opened and Angantyr stood in the flames. He tried to talk her out of it. The sword would bring death to her whole family, he said.\n\nShe did not budge, and he gave her the sword. Hervor walked back down to the shore through the fire, and her ship was gone. The dead told her she would bear a son, **Heidrek**, who would one day carry Tyrfing, and that the curse would follow her family."
+      }
+    ],
+    "a_retenir": [
+      "Tyrfing is forged by the dwarves Dvalin and Durin for King Svafrlami, who forces them to do it.",
+      "The dwarves curse it: it kills each time it is drawn and brings three great evils.",
+      "Angantyr and his eleven brothers die on Samsey; Tyrfing is buried with him.",
+      "Hervor, his daughter, dresses as a man, becomes a viking and sails to the haunted island.",
+      "She wakes her father's ghost and takes the sword, though he warns it will ruin her kin."
+    ],
+    "personnages": [
+      "hervor",
+      "angantyr",
+      "odin"
+    ],
+    "histoires": [
+      "waking-of-angantyr"
+    ],
+    "quiz": [
+      {
+        "q": "Why do the dwarves curse Tyrfing?",
+        "choix": [
+          "Odin tells them to",
+          "King Svafrlami forced them to make it",
+          "It was stolen from them",
+          "They wanted to keep it"
+        ],
+        "bonne": 1,
+        "explication": "Svafrlami traps the dwarves and forces them to forge the sword, so they curse it in revenge."
+      },
+      {
+        "q": "Where are Angantyr and his brothers buried?",
+        "choix": [
+          "On the island of Samsey",
+          "In Valhalla",
+          "At Gnita Heath",
+          "In the Wolf Dales"
+        ],
+        "bonne": 0,
+        "explication": "They fall in a duel with Hjalmar and Orvar-Odd on Samsey and are buried there."
+      },
+      {
+        "q": "What name does Hervor use when she lives as a viking?",
+        "choix": [
+          "Hjalmar",
+          "Heidrek",
+          "Tyrfing",
+          "Hjorvard"
+        ],
+        "bonne": 3,
+        "explication": "She dresses as a man and goes by the name Hjorvard."
+      },
+      {
+        "q": "What does Angantyr warn her about as he gives her the sword?",
+        "choix": [
+          "That it can never be sheathed in daylight",
+          "That it will bring ruin to her family",
+          "That it belongs to Odin",
+          "That it must be buried again"
+        ],
+        "bonne": 1,
+        "explication": "Angantyr warns that Tyrfing is cursed and will bring death to her kin, but she insists on taking it."
+      }
+    ],
+    "sources": [
+      "Hervarar saga ok Heidreks, ch. 1-5",
+      "Hervararkvida (The Waking of Angantyr), the poem inside Hervarar saga"
+    ],
+    "fiction": [
+      {
+        "work": "Tirfing by Wilhelm Stenhammar (1898)",
+        "type": "music",
+        "note": "A Swedish opera that adapts the Hervor part of the saga, with Hervor as its lead character and the cursed sword in its title."
+      },
+      {
+        "work": "Castlevania: Symphony of the Night (1997)",
+        "type": "game",
+        "note": "Tyrfing is the name of a cursed sword that the hero can find in the castle. The game takes only the name and the idea of a blade with a curse, not Hervor or the dwarves."
+      },
+      {
+        "work": "Fire Emblem: Genealogy of the Holy War (1996)",
+        "type": "game",
+        "note": "Tyrfing is the name of a holy weapon in this strategy RPG, whose hero is named Sigurd. The game uses the name inside its own fantasy world and has no Hervor or dwarf-forged curse."
+      }
+    ]
   }
 ]

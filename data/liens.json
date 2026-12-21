@@ -2703,5 +2703,426 @@
       "url": "https://fr.wikipedia.org/wiki/Hati",
       "type": "wiki"
     }
+  ],
+  "lecon:volsungs": [
+    {
+      "titre": "Wikipedia: Völsunga saga",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lsunga_saga",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völsung",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lsung",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigmund",
+      "url": "https://en.wikipedia.org/wiki/Sigmund",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Signy",
+      "url": "https://en.wikipedia.org/wiki/Signy",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Barnstokkr",
+      "url": "https://en.wikipedia.org/wiki/Barnstokkr",
+      "type": "wiki"
+    }
+  ],
+  "lecon:sigurd-fafnir": [
+    {
+      "titre": "Wikipedia: Sigurd",
+      "url": "https://en.wikipedia.org/wiki/Sigurd",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Fáfnir",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A1fnir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Regin",
+      "url": "https://en.wikipedia.org/wiki/Regin",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Fáfnismál",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A1fnism%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigurd stones",
+      "url": "https://en.wikipedia.org/wiki/Sigurd_stones",
+      "type": "wiki"
+    }
+  ],
+  "lecon:brynhild": [
+    {
+      "titre": "Wikipedia: Brynhild",
+      "url": "https://en.wikipedia.org/wiki/Brunhild",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigrdrífumál",
+      "url": "https://en.wikipedia.org/wiki/Sigrdr%C3%ADfum%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Gudrun",
+      "url": "https://en.wikipedia.org/wiki/Gudrun",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigurðarkviða hin skamma",
+      "url": "https://en.wikipedia.org/wiki/Sigur%C3%B0arkvi%C3%B0a_hin_skamma",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Helreið Brynhildar",
+      "url": "https://en.wikipedia.org/wiki/Helrei%C3%B0_Brynhildar",
+      "type": "wiki"
+    }
+  ],
+  "lecon:volund": [
+    {
+      "titre": "Wikipedia: Wayland the Smith (Völund)",
+      "url": "https://en.wikipedia.org/wiki/Wayland_the_Smith",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völundarkviða",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lundarkvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Niðhad",
+      "url": "https://en.wikipedia.org/wiki/Ni%C3%B0had",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Franks Casket",
+      "url": "https://en.wikipedia.org/wiki/Franks_Casket",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Wayland's Smithy",
+      "url": "https://en.wikipedia.org/wiki/Wayland's_Smithy",
+      "type": "wiki"
+    }
+  ],
+  "lecon:hervor-tyrfing": [
+    {
+      "titre": "Wikipedia: Hervarar saga",
+      "url": "https://en.wikipedia.org/wiki/Hervarar_saga_ok_Hei%C3%B0reks",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Tyrfing",
+      "url": "https://en.wikipedia.org/wiki/Tyrfing",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hervararkviða",
+      "url": "https://en.wikipedia.org/wiki/Hervararkvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Svafrlami",
+      "url": "https://en.wikipedia.org/wiki/Svafrlami",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Heidrek",
+      "url": "https://en.wikipedia.org/wiki/Heidrek",
+      "type": "wiki"
+    }
+  ],
+  "histoire:sword-in-barnstokkr": [
+    {
+      "titre": "Wikipedia: Barnstokkr",
+      "url": "https://en.wikipedia.org/wiki/Barnstokkr",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völsunga saga",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lsunga_saga",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Gram",
+      "url": "https://en.wikipedia.org/wiki/Gram_(mythology)",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigmund",
+      "url": "https://en.wikipedia.org/wiki/Sigmund",
+      "type": "wiki"
+    }
+  ],
+  "histoire:fafnirs-heart": [
+    {
+      "titre": "Wikipedia: Fáfnir",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A1fnir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Fáfnismál",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A1fnism%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Regin",
+      "url": "https://en.wikipedia.org/wiki/Regin",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigurd stones",
+      "url": "https://en.wikipedia.org/wiki/Sigurd_stones",
+      "type": "wiki"
+    }
+  ],
+  "histoire:ring-of-fire": [
+    {
+      "titre": "Wikipedia: Brynhild",
+      "url": "https://en.wikipedia.org/wiki/Brunhild",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigrdrífumál",
+      "url": "https://en.wikipedia.org/wiki/Sigrdr%C3%ADfum%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigurd",
+      "url": "https://en.wikipedia.org/wiki/Sigurd",
+      "type": "wiki"
+    }
+  ],
+  "histoire:gudrun-revenge": [
+    {
+      "titre": "Wikipedia: Gudrun",
+      "url": "https://en.wikipedia.org/wiki/Gudrun",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Atlakviða",
+      "url": "https://en.wikipedia.org/wiki/Atlakvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Atlamál",
+      "url": "https://en.wikipedia.org/wiki/Atlam%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Dráp Niflunga",
+      "url": "https://en.wikipedia.org/wiki/Dr%C3%A1p_Niflunga",
+      "type": "wiki"
+    }
+  ],
+  "histoire:volund-escape": [
+    {
+      "titre": "Wikipedia: Völundarkviða",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lundarkvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Wayland the Smith (Völund)",
+      "url": "https://en.wikipedia.org/wiki/Wayland_the_Smith",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Niðhad",
+      "url": "https://en.wikipedia.org/wiki/Ni%C3%B0had",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Franks Casket",
+      "url": "https://en.wikipedia.org/wiki/Franks_Casket",
+      "type": "wiki"
+    }
+  ],
+  "histoire:waking-of-angantyr": [
+    {
+      "titre": "Wikipedia: Hervararkviða",
+      "url": "https://en.wikipedia.org/wiki/Hervararkvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hervarar saga",
+      "url": "https://en.wikipedia.org/wiki/Hervarar_saga_ok_Hei%C3%B0reks",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Tyrfing",
+      "url": "https://en.wikipedia.org/wiki/Tyrfing",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Angantyr",
+      "url": "https://en.wikipedia.org/wiki/Angantyr",
+      "type": "wiki"
+    }
+  ],
+  "perso:sigmund": [
+    {
+      "titre": "Wikipedia: Sigmund",
+      "url": "https://en.wikipedia.org/wiki/Sigmund",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völsunga saga",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lsunga_saga",
+      "type": "wiki"
+    }
+  ],
+  "perso:signy": [
+    {
+      "titre": "Wikipedia: Signy",
+      "url": "https://en.wikipedia.org/wiki/Signy",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völsunga saga",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lsunga_saga",
+      "type": "wiki"
+    }
+  ],
+  "perso:sigurd": [
+    {
+      "titre": "Wikipedia: Sigurd",
+      "url": "https://en.wikipedia.org/wiki/Sigurd",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigurd stones",
+      "url": "https://en.wikipedia.org/wiki/Sigurd_stones",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völsunga saga",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lsunga_saga",
+      "type": "wiki"
+    }
+  ],
+  "perso:regin": [
+    {
+      "titre": "Wikipedia: Regin",
+      "url": "https://en.wikipedia.org/wiki/Regin",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Reginsmál",
+      "url": "https://en.wikipedia.org/wiki/Reginsm%C3%A1l",
+      "type": "wiki"
+    }
+  ],
+  "perso:fafnir": [
+    {
+      "titre": "Wikipedia: Fáfnir",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A1fnir",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Fáfnismál",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A1fnism%C3%A1l",
+      "type": "wiki"
+    }
+  ],
+  "perso:brynhild": [
+    {
+      "titre": "Wikipedia: Brynhild",
+      "url": "https://en.wikipedia.org/wiki/Brunhild",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Sigrdrífumál",
+      "url": "https://en.wikipedia.org/wiki/Sigrdr%C3%ADfum%C3%A1l",
+      "type": "wiki"
+    }
+  ],
+  "perso:gudrun": [
+    {
+      "titre": "Wikipedia: Gudrun",
+      "url": "https://en.wikipedia.org/wiki/Gudrun",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Atlakviða",
+      "url": "https://en.wikipedia.org/wiki/Atlakvi%C3%B0a",
+      "type": "wiki"
+    }
+  ],
+  "perso:gunnar": [
+    {
+      "titre": "Wikipedia: Dráp Niflunga",
+      "url": "https://en.wikipedia.org/wiki/Dr%C3%A1p_Niflunga",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Atlamál",
+      "url": "https://en.wikipedia.org/wiki/Atlam%C3%A1l",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völsunga saga",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lsunga_saga",
+      "type": "wiki"
+    }
+  ],
+  "perso:atli": [
+    {
+      "titre": "Wikipedia: Atlakviða",
+      "url": "https://en.wikipedia.org/wiki/Atlakvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Atlamál",
+      "url": "https://en.wikipedia.org/wiki/Atlam%C3%A1l",
+      "type": "wiki"
+    }
+  ],
+  "perso:volund": [
+    {
+      "titre": "Wikipedia: Wayland the Smith (Völund)",
+      "url": "https://en.wikipedia.org/wiki/Wayland_the_Smith",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Völundarkviða",
+      "url": "https://en.wikipedia.org/wiki/V%C3%B6lundarkvi%C3%B0a",
+      "type": "wiki"
+    }
+  ],
+  "perso:hervor": [
+    {
+      "titre": "Wikipedia: Hervararkviða",
+      "url": "https://en.wikipedia.org/wiki/Hervararkvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hervarar saga",
+      "url": "https://en.wikipedia.org/wiki/Hervarar_saga_ok_Hei%C3%B0reks",
+      "type": "wiki"
+    }
+  ],
+  "perso:angantyr": [
+    {
+      "titre": "Wikipedia: Angantyr",
+      "url": "https://en.wikipedia.org/wiki/Angantyr",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Hervararkviða",
+      "url": "https://en.wikipedia.org/wiki/Hervararkvi%C3%B0a",
+      "type": "wiki"
+    },
+    {
+      "titre": "Wikipedia: Tyrfing",
+      "url": "https://en.wikipedia.org/wiki/Tyrfing",
+      "type": "wiki"
+    }
   ]
 }

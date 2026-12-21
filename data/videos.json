@@ -600,5 +600,135 @@
       "chaine": "Jackson Crawford",
       "langue": "en"
     }
+  ],
+  "lecon:volsungs": [
+    {
+      "id": "ckcvuuhjkrk",
+      "titre": "The Saga of the Volsungs, Part 1 (Volsung and Sigmund)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "-Q0KueOOEXA",
+      "titre": "The Saga of the Volsungs, Part 2 (Young Sigurd / Regin's Flashback)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "lecon:sigurd-fafnir": [
+    {
+      "id": "9cgqwJPDpgQ",
+      "titre": "The Saga of the Volsungs, Part 3 (A Dragon and a Valkyrie)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "ByCTeTI3SDg",
+      "titre": "The Norse myth that inspired “The Lord of the Rings” - Iseult Gillespie",
+      "chaine": "TED-Ed",
+      "langue": "en"
+    },
+    {
+      "id": "chzcyqp9cxY",
+      "titre": "Old Norse \"bedtime reading\": Reginsmál",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "lecon:brynhild": [
+    {
+      "id": "9cgqwJPDpgQ",
+      "titre": "The Saga of the Volsungs, Part 3 (A Dragon and a Valkyrie)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "fP6qSGkESPA",
+      "titre": "The Saga of the Volsungs, Part 4 (Betrayals)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "lecon:volund": [
+    {
+      "id": "VmPXB_uVGB8",
+      "titre": "Volund the Smith",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "fm1WeAtp_fY",
+      "titre": "Old Norse \"bedtime reading\": Volund / Wayland (Volundarkvida / Vǫlundarkviða)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "lecon:hervor-tyrfing": [
+    {
+      "id": "Rx7rWxi3fVQ",
+      "titre": "The Waking of Angantýr",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "VX5WYfVRQlw",
+      "titre": "An Old Norse reading of \"Hervararkviða\", or \"The Waking of Angantyr\", with English subtitles",
+      "chaine": "Ancient Literature Dude",
+      "langue": "en"
+    }
+  ],
+  "histoire:sword-in-barnstokkr": [
+    {
+      "id": "ckcvuuhjkrk",
+      "titre": "The Saga of the Volsungs, Part 1 (Volsung and Sigmund)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:fafnirs-heart": [
+    {
+      "id": "9cgqwJPDpgQ",
+      "titre": "The Saga of the Volsungs, Part 3 (A Dragon and a Valkyrie)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "chzcyqp9cxY",
+      "titre": "Old Norse \"bedtime reading\": Reginsmál",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:ring-of-fire": [
+    {
+      "id": "9cgqwJPDpgQ",
+      "titre": "The Saga of the Volsungs, Part 3 (A Dragon and a Valkyrie)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:gudrun-revenge": [
+    {
+      "id": "Aj-xFxlOa-4",
+      "titre": "The Saga of the Volsungs, Part 6 (Gudrun's Rage)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:volund-escape": [
+    {
+      "id": "fm1WeAtp_fY",
+      "titre": "Old Norse \"bedtime reading\": Volund / Wayland (Volundarkvida / Vǫlundarkviða)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:waking-of-angantyr": [
+    {
+      "id": "Rx7rWxi3fVQ",
+      "titre": "The Waking of Angantýr",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
   ]
 }

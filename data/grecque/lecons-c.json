@@ -1,0 +1,528 @@
+[
+  {
+    "id": "cadmus",
+    "chapitre": 5,
+    "titre": "Cadmus and the Founding of Thebes",
+    "accroche": "A prince who was only looking for his sister ended up founding a city from a dragon's teeth. Thebes was born in blood, and it never quite got over it.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Follow the Cow",
+        "texte": "This chapter is about houses that cannot escape their past. The first is **Thebes**, and it starts with a lost girl.\n\n**Zeus** fell for **Europa**, a princess of Phoenicia. He took the shape of a gentle white bull, let her climb on his back and swam away with her to Crete. Her father, King **Agenor**, sent his sons to find her and told them not to come home without her.\n\nOne of them was **Cadmus**. He searched for years and found nothing. At last he asked the oracle at **Delphi**, and got a strange answer: stop searching. Follow a cow. Build a city where she lies down to rest.\n\nCadmus met a cow and followed her across Boeotia. When she finally lay down, he knew this was the place. He meant to sacrifice her to Athena, and sent his companions to fetch fresh water."
+      },
+      {
+        "titre": "The Dragon and the Teeth",
+        "texte": "The only spring nearby belonged to **Ares**. It was guarded by a huge dragon, a creature sacred to the war god. It killed Cadmus' companions one by one.\n\nCadmus killed the dragon himself. Then **Athena** appeared and gave him an odd order: pull out the dragon's teeth and sow them in the ground like seeds.\n\nHe obeyed. Out of the earth rose armed men, spears first. They were called the **Spartoi**, the 'sown men', and they turned on each other at once. Only five survived: Echion, Udaeus, Chthonius, Hyperenor and Pelorus. Those five became the ancestors of the noble families of Thebes. A city built on a war of brother against brother. Remember that.\n\nThere was also a price. Killing Ares' dragon was a crime, so Cadmus served the god as a slave for a 'great year', which the Greeks counted as eight years."
+      },
+      {
+        "titre": "A Wedding for the Gods",
+        "texte": "When his service ended, Athena helped Cadmus take the kingship, and **Zeus** gave him a wife: **Harmonia**, daughter of Ares and **Aphrodite**. It is one of the very few weddings of a mortal that the gods attended in person. They feasted in the **Cadmeia**, the citadel of Thebes, and the **Muses** sang.\n\nCadmus' wedding gifts were a splendid robe and a golden necklace made by **Hephaestus**. It was beautiful, and cursed: anyone who owned it would meet disaster. Keep an eye on that necklace, because it will come back.\n\nCadmus and Harmonia had a son, Polydorus, and four daughters: Autonoe, Ino, Agave and **Semele**. Semele would become the mother of **Dionysus**. Her story ended in a flash of lightning."
+      },
+      {
+        "titre": "Two Serpents",
+        "texte": "The house of Cadmus never stayed happy for long. Its grandchildren died in terrible ways, some of them at the hands of their own families, and Dionysus himself later punished Thebes for refusing to honour him.\n\nIn old age, Cadmus and Harmonia left the city and went north to the Illyrians. There, Apollodorus says, they were changed into snakes. It is the dragon again, wearing a new face. But it was not a bitter end: **Zeus** sent the couple to the Elysian Fields, the land of the blessed. The founder of Thebes was rewarded.\n\nThe city he left behind would not be so lucky. In the next lessons you will meet the king who will bring it to its knees: **Oedipus**."
+      }
+    ],
+    "a_retenir": [
+      "Cadmus founds Thebes by following a cow, as the oracle of Delphi ordered.",
+      "He kills the dragon of Ares, sows its teeth on Athena's advice and the armed Spartoi spring up and fight each other.",
+      "He marries Harmonia, daughter of Ares and Aphrodite, at a wedding the gods attend, and gives her a cursed necklace made by Hephaestus.",
+      "Cadmus and Harmonia end their lives as snakes, then live on in Elysium."
+    ],
+    "personnages": [
+      "cadmus",
+      "harmonia",
+      "athena",
+      "ares",
+      "zeus",
+      "aphrodite",
+      "hephaestus",
+      "semele",
+      "dionysus",
+      "muses"
+    ],
+    "histoires": [
+      "dragons-teeth"
+    ],
+    "quiz": [
+      {
+        "q": "How does Cadmus choose where to build his city?",
+        "choix": [
+          "He follows a cow until she lies down",
+          "He throws a spear and builds where it lands",
+          "He follows a flock of birds",
+          "He builds on the highest hill"
+        ],
+        "bonne": 0,
+        "explication": "The oracle at Delphi told him to stop looking for Europa and to follow a cow."
+      },
+      {
+        "q": "What does Cadmus do with the dragon's teeth?",
+        "choix": [
+          "He melts them into a crown",
+          "He gives them to Ares",
+          "He sows them in the ground",
+          "He buries them in Delphi"
+        ],
+        "bonne": 2,
+        "explication": "On Athena's advice, he sowed them, and armed men called Spartoi rose from the earth."
+      },
+      {
+        "q": "Who is Harmonia's father?",
+        "choix": [
+          "Hephaestus",
+          "Zeus",
+          "Apollo",
+          "Ares"
+        ],
+        "bonne": 3,
+        "explication": "Harmonia is the daughter of Ares and Aphrodite, as Hesiod says."
+      },
+      {
+        "q": "What happens to Cadmus and Harmonia at the end of their lives?",
+        "choix": [
+          "They are struck by lightning",
+          "They turn into snakes and go to Elysium",
+          "They sink into the sea",
+          "They are killed by their grandson"
+        ],
+        "bonne": 1,
+        "explication": "Apollodorus says they were changed into snakes, and Zeus sent them to the Elysian Fields."
+      }
+    ],
+    "sources": [
+      "Apollodorus, Library 3.1.1, 3.4.1-2, 3.5.4",
+      "Hesiod, Theogony 937, 975-978",
+      "Euripides, Bacchae 1330-1339",
+      "Pindar, Pythian 3.88-92"
+    ],
+    "fiction": [
+      {
+        "work": "Jason and the Argonauts (1963)",
+        "type": "film",
+        "note": "Ray Harryhausen's famous skeleton fight begins with dragon's teeth sown in the ground. In the myth, Athena gave half of Cadmus' teeth to King Aeetes, which is how Jason ends up facing armed men too. The film uses skeletons instead of the Spartoi and Aeetes sows the teeth himself."
+      }
+    ]
+  },
+  {
+    "id": "oedipus",
+    "chapitre": 5,
+    "titre": "The Fate of Oedipus",
+    "accroche": "He did everything right to escape his fate. Every step he took led him straight into it.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Prophecy",
+        "texte": "Here is the version told by **Sophocles**, the most famous of the Greek tragedians. It begins with a king who asked a question he should have left alone.\n\nKing **Laius** of **Thebes** consulted the oracle of Apollo and heard: if you have a son, he will kill you. Years later his wife **Jocasta** gave birth to a boy. Laius pinned the baby's ankles together and had him left on Mount Cithaeron to die.\n\nA servant took pity and gave the child to a shepherd from Corinth. The king and queen of Corinth, **Polybus** and Merope, had no children, and they raised the boy as their own. They named him **Oedipus**, 'swollen foot'.\n\nAs a young man, Oedipus heard a rumour that he was not their son. He went to Delphi to ask. The oracle did not answer, but said something worse: you will kill your father and marry your mother. Horrified, he swore never to see Corinth again."
+      },
+      {
+        "titre": "A Crossroads and a Riddle",
+        "texte": "On the road toward Thebes, at a place where three roads meet, an old man in a chariot ordered Oedipus out of the way and struck him. Oedipus hit back and killed him, with most of his servants. He walked on. The old man was Laius.\n\nThebes was in mourning, and a winged monster, the **Sphinx**, was eating its young men. Oedipus faced her and answered her riddle. In thanks, the city made him king and gave him the widowed queen as his wife.\n\nSo Oedipus married Jocasta. Together they had four children: **Polynices**, **Eteocles**, **Antigone** and Ismene. For years he ruled well. He had run from his fate, and had no idea he was already living in it."
+      },
+      {
+        "titre": "The Plague and the Truth",
+        "texte": "Then a plague struck Thebes. The oracle said it would end only when the murderer of Laius was found. Oedipus, proud of being the man who solved riddles, swore to find him and curse him.\n\nHe sent for the blind seer **Tiresias**, who tried to refuse: some knowledge is only pain. Oedipus lost his temper and accused the old man of plotting with **Creon**, Jocasta's brother. Tiresias answered coldly that the killer he was looking for was Oedipus himself.\n\nJocasta tried to calm him. Oracles are nonsense, she said: Laius was killed at a crossroads, and her baby son died on a mountain. But the word 'crossroads' made Oedipus go pale.\n\nA messenger arrived from Corinth with news that King Polybus was dead, and revealed that Oedipus had been adopted. The old shepherd who had once carried him was dragged in and forced to talk. Piece by piece, the truth came out."
+      },
+      {
+        "titre": "Blind and Cursed",
+        "texte": "Jocasta understood first. She walked into the palace and hanged herself. Oedipus found her, took the golden pins from her dress and drove them into his own eyes. He had seen nothing, he said, when he had eyes.\n\nCreon took power and exiled him. In Sophocles' second play, *Oedipus at Colonus*, the blind old man wanders the roads with his daughter Antigone as his guide. He finds peace at last in a sacred grove near Athens, where King **Theseus** protects him and he disappears in a mystery.\n\nBut his sons did not help him, and in the old stories Oedipus cursed them. They would divide their inheritance with the sword. That curse sends us straight to the next lesson: a war for the seven gates of Thebes."
+      }
+    ],
+    "a_retenir": [
+      "An oracle tells Laius that his son will kill him, so the baby Oedipus is left to die, but he is saved and raised in Corinth.",
+      "Oedipus kills Laius at a crossroads, solves the Sphinx's riddle, becomes king of Thebes and marries Jocasta, without knowing who they are.",
+      "During a plague he hunts for Laius' killer. Tiresias, a messenger and a shepherd reveal the truth, Jocasta hangs herself and Oedipus blinds himself.",
+      "Exiled with Antigone as his guide, he curses his two sons, and the curse leads to the war of the Seven against Thebes."
+    ],
+    "personnages": [
+      "oedipus",
+      "jocasta",
+      "tiresias",
+      "creon",
+      "sphinx",
+      "antigone",
+      "polynices",
+      "eteocles",
+      "apollo",
+      "theseus"
+    ],
+    "histoires": [
+      "oedipus-sphinx",
+      "tiresias"
+    ],
+    "quiz": [
+      {
+        "q": "What does the oracle tell King Laius?",
+        "choix": [
+          "That Thebes will be flooded",
+          "That his son will kill him",
+          "That he will lose his throne to Creon",
+          "That his daughter will marry a god"
+        ],
+        "bonne": 1,
+        "explication": "The oracle warns that any son of Laius will become his killer."
+      },
+      {
+        "q": "Where does Oedipus kill Laius, without knowing who he is?",
+        "choix": [
+          "At the gates of Thebes",
+          "On Mount Cithaeron",
+          "At a place where three roads meet",
+          "In the temple at Delphi"
+        ],
+        "bonne": 2,
+        "explication": "At the crossroads, in a quarrel over who should give way."
+      },
+      {
+        "q": "Who first tells Oedipus that he is the killer he is looking for?",
+        "choix": [
+          "The seer Tiresias",
+          "Queen Jocasta",
+          "The Sphinx",
+          "King Polybus"
+        ],
+        "bonne": 0,
+        "explication": "Tiresias is the first to say it, and Oedipus refuses to believe him."
+      },
+      {
+        "q": "What does Oedipus do when he learns the truth?",
+        "choix": [
+          "He leaves Thebes at once",
+          "He kills Creon",
+          "He asks Apollo to forgive him",
+          "He blinds himself with Jocasta's pins"
+        ],
+        "bonne": 3,
+        "explication": "After Jocasta hangs herself, he puts out his own eyes and goes into exile."
+      }
+    ],
+    "sources": [
+      "Sophocles, Oedipus the King",
+      "Sophocles, Oedipus at Colonus",
+      "Apollodorus, Library 3.5.7-9"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "Kassandra can face the Sphinx and answer her riddles, but there is no Oedipus and no curse. The monster is just a challenge to beat for a reward."
+      }
+    ]
+  },
+  {
+    "id": "seven-against-thebes",
+    "chapitre": 5,
+    "titre": "The Seven against Thebes",
+    "accroche": "Two brothers, one throne and a father's curse. Seven champions march on a city with seven gates, and almost nobody comes back.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Throne Split in Two",
+        "texte": "After Oedipus fell, his sons **Eteocles** and **Polynices** inherited Thebes. They agreed to rule in turn, one year each. It would have worked, if they had been anything but the sons of the cursed king.\n\nEteocles reigned first, and when the year was over he refused to give up the crown. Apollodorus says Polynices left Thebes with two things from the old family treasury: the robe and the necklace of **Harmonia**. Yes, that necklace. He went to Argos, to the court of King **Adrastus**."
+      },
+      {
+        "titre": "The Boar and the Lion",
+        "texte": "Polynices reached the palace at night and slept in the courtyard. There another exile was already sleeping: **Tydeus** of Calydon. They quarrelled in the dark and started to fight.\n\nAdrastus came out with a torch. He saw a man wearing a lion's skin and another wearing a boar's. And he remembered an oracle: his daughters would marry a lion and a boar. He gave Polynices and Tydeus a daughter each and promised to bring both home.\n\nSo Adrastus gathered an army. Seven leaders would march: Adrastus himself, Polynices, Tydeus, Capaneus, Hippomedon, Parthenopaeus and the seer **Amphiaraus**.\n\nAmphiaraus saw that every one of them would die except Adrastus, and he refused to go. But his wife **Eriphyle**, Adrastus' sister, was a way in. Polynices offered her the necklace of Harmonia, and she made her husband march. The cursed jewel had claimed its first victim."
+      },
+      {
+        "titre": "Seven Gates, Seven Champions",
+        "texte": "**Aeschylus** gives us the battle itself. Eteocles stands on the walls of Thebes while a scout reports: a champion is waiting at each of the seven gates, and each one's shield shows his nature.\n\nOne of them is Capaneus. His shield shows a man with a torch and the words 'I will burn the city.' He boasts that not even Zeus' thunder will stop him. He climbs a ladder against the walls. **Zeus** answers the boast with a thunderbolt.\n\nEteocles has answers for each of them and puts a defender at each gate. But **Tiresias** tells the Thebans another price: the city will survive only if Creon's son Menoeceus gives his life. The boy kills himself outside the gates.\n\nAmphiaraus is swallowed by the earth, chariot and all, when Zeus splits the ground with a thunderbolt. The Argive army collapses."
+      },
+      {
+        "titre": "Brother against Brother",
+        "texte": "At the seventh gate, Eteocles and Polynices meet face to face. The curse of Oedipus is waiting. They fight to the death, and each kills the other.\n\nOf the seven champions, only Adrastus escapes, on his swift horse. Thebes is saved, and **Creon** takes the throne.\n\nHe has a new law: Eteocles will be buried with honour, and Polynices, who attacked his own city, will lie unburied for the dogs and birds. Burial matters to the Greeks, because the unburied cannot rest. Anyone who tries to bury him will be put to death. One person will try. Her name is **Antigone**.\n\nThe story does not end there: ten years later the sons of the Seven, the Epigoni, marched on Thebes again, and this time they took it."
+      }
+    ],
+    "a_retenir": [
+      "Eteocles and Polynices agree to take turns as king, but Eteocles refuses to give up the throne and Polynices flees to Argos.",
+      "King Adrastus gives his daughters to Polynices and Tydeus and leads seven champions against Thebes, after Eriphyle is bribed with Harmonia's necklace.",
+      "Capaneus is struck down by Zeus, Amphiaraus is swallowed by the earth and Menoeceus offers his life to save the city.",
+      "The brothers kill each other, and Creon forbids the burial of Polynices, which sets up the story of Antigone."
+    ],
+    "personnages": [
+      "eteocles",
+      "polynices",
+      "creon",
+      "antigone",
+      "tiresias",
+      "zeus",
+      "harmonia",
+      "oedipus"
+    ],
+    "histoires": [
+      "antigone"
+    ],
+    "quiz": [
+      {
+        "q": "Why does Polynices march against his own city?",
+        "choix": [
+          "Thebes had exiled his father",
+          "Eteocles refused to give up the throne after a year",
+          "Creon stole the crown",
+          "Dionysus ordered it"
+        ],
+        "bonne": 1,
+        "explication": "They agreed to rule in turn, but Eteocles refused to hand over the crown."
+      },
+      {
+        "q": "What two men fight in Adrastus' courtyard?",
+        "choix": [
+          "Polynices and Eteocles",
+          "Tydeus and Capaneus",
+          "Polynices and Tydeus",
+          "Adrastus and Amphiaraus"
+        ],
+        "bonne": 2,
+        "explication": "The two exiles fight in the dark. Adrastus remembers an oracle about a lion and a boar."
+      },
+      {
+        "q": "How does Eriphyle end up sending her husband to war?",
+        "choix": [
+          "She is promised a throne",
+          "She is bribed with the necklace of Harmonia",
+          "She is threatened by Zeus",
+          "She is tricked by Adrastus"
+        ],
+        "bonne": 1,
+        "explication": "Polynices gives Eriphyle the cursed necklace, so she forces Amphiaraus to go."
+      },
+      {
+        "q": "What does Creon forbid after the war?",
+        "choix": [
+          "Burying Polynices",
+          "Leaving Thebes",
+          "Praying to Apollo",
+          "Mentioning the name of Oedipus"
+        ],
+        "bonne": 0,
+        "explication": "Polynices is declared a traitor and must lie unburied."
+      }
+    ],
+    "sources": [
+      "Aeschylus, Seven against Thebes",
+      "Apollodorus, Library 3.6.1-8, 3.7.2-3",
+      "Euripides, Phoenician Women",
+      "Sophocles, Antigone"
+    ],
+    "fiction": [
+      {
+        "work": "Dante's Inferno (Canto 14)",
+        "type": "book",
+        "note": "Dante puts Capaneus among the blasphemers, still lying on burning sand and still defying God. It keeps the myth's proud man who challenged the thunder, but moves him to a Christian hell."
+      }
+    ]
+  },
+  {
+    "id": "house-of-atreus",
+    "chapitre": 5,
+    "titre": "The House of Atreus",
+    "accroche": "A family that fed its own children to each other, cheated its way to the throne and killed its returning king in the bath. The curse of Mycenae.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Tantalus and the Winged Horses",
+        "texte": "The curse of the house of Atreus starts three generations before **Agamemnon**. Its founder is **Tantalus**, the king who stole the food of the gods and now stands in a pool in the underworld, thirsty and starving.\n\nHis son was **Pelops**. In Pindar's version, the boy was so beautiful that **Poseidon** fell in love with him and carried him up to Olympus. The Greeks said he had an ivory shoulder, and gossips whispered why.\n\nWhen Pelops grew up, he wanted to marry Hippodamia, daughter of King Oenomaus of Pisa. But there was a rule: any suitor had to beat Oenomaus in a chariot race, and the losers lost their lives. Many young men had already died.\n\nPelops prayed to Poseidon, who gave him a golden chariot and winged horses that never tired. Apollodorus adds the dirty trick: Pelops bribed the king's charioteer, **Myrtilus**, to sabotage the king's chariot. The king crashed and died."
+      },
+      {
+        "titre": "The Curse of Myrtilus",
+        "texte": "Pelops won the bride and the kingdom. But Myrtilus came to collect his reward, and Pelops had no intention of paying. He hurled the charioteer into the sea.\n\nAs he drowned, Myrtilus cursed Pelops and all of his descendants. A dying curse is the most powerful kind. Pelops had many sons, and two of them matter here: **Atreus** and Thyestes. They began by murdering their half-brother Chrysippus, and had to flee to Mycenae."
+      },
+      {
+        "titre": "The Golden Lamb and the Feast",
+        "texte": "At Mycenae, the brothers fought over the crown. A golden lamb had appeared in Atreus' flock, and the people agreed that whoever owned it should be king. Thyestes seduced Atreus' wife Aerope, who stole the lamb for him, and Thyestes seized the throne.\n\nThen the gods stepped in. Atreus proposed a new test: the true king would be the man for whom the sun reversed its course. Zeus made the sun turn back in the sky, and Atreus took back the crown and banished his brother.\n\nYears later, Atreus pretended to forgive Thyestes and invited him to a banquet. During the meal, he served the flesh of Thyestes' own sons. Only then did he show the hands and heads. Thyestes kicked over the table and cursed the whole house.\n\nThyestes fled, and his son **Aegisthus** grew up in exile. He was waiting."
+      },
+      {
+        "titre": "A Bath at Mycenae",
+        "texte": "Atreus' sons were **Agamemnon** and Menelaus. Agamemnon became king of Mycenae and led the Greeks to Troy. To get the fleet moving, he sacrificed his own daughter **Iphigenia** at Aulis.\n\nHis wife **Clytemnestra** did not forgive him. For ten years she ruled with Aegisthus, who returned from exile, became her lover and nursed his own hatred.\n\nAeschylus tells the homecoming. Agamemnon arrives in triumph with a new captive, the prophetess **Cassandra**. Clytemnestra welcomes him and spreads a purple carpet before his feet. It was a path fit for gods, and a trap for a man.\n\nShe led him to the bath, threw a robe over him like a net and stabbed him. Cassandra, who had seen it all coming and had not been believed, died with him. The curse had claimed another victim, and it was not finished."
+      }
+    ],
+    "a_retenir": [
+      "The curse starts with Tantalus and Pelops, and Pelops wins his bride with Poseidon's winged horses and a bribed charioteer, Myrtilus.",
+      "Myrtilus, thrown into the sea, curses Pelops' family.",
+      "Atreus and Thyestes fight for the throne of Mycenae, and Atreus serves Thyestes his own sons at a banquet.",
+      "Agamemnon sacrifices Iphigenia, and when he comes home from Troy, Clytemnestra and Aegisthus kill him."
+    ],
+    "personnages": [
+      "pelops",
+      "atreus",
+      "agamemnon",
+      "clytemnestra",
+      "poseidon",
+      "zeus"
+    ],
+    "histoires": [
+      "pelops-chariot",
+      "thyestes-feast"
+    ],
+    "quiz": [
+      {
+        "q": "Who gives Pelops his winged horses?",
+        "choix": [
+          "Hermes",
+          "Zeus",
+          "Apollo",
+          "Poseidon"
+        ],
+        "bonne": 3,
+        "explication": "Poseidon loved Pelops, and gave him the chariot and horses to beat King Oenomaus."
+      },
+      {
+        "q": "What does Myrtilus do as he drowns?",
+        "choix": [
+          "He curses Pelops' family",
+          "He begs Hermes for help",
+          "He tells Hippodamia the truth",
+          "He swears to return"
+        ],
+        "bonne": 0,
+        "explication": "His dying curse falls on Pelops and all his descendants."
+      },
+      {
+        "q": "What does Atreus serve at his banquet?",
+        "choix": [
+          "A golden lamb",
+          "The sons of Thyestes",
+          "The heart of Aerope",
+          "Poisoned wine"
+        ],
+        "bonne": 1,
+        "explication": "This is the famous 'Thyestean feast', the worst crime of the house."
+      },
+      {
+        "q": "How does Clytemnestra kill Agamemnon?",
+        "choix": [
+          "She poisons his cup",
+          "She stabs him in his sleep",
+          "She traps him in a robe in his bath",
+          "She locks him in a tomb"
+        ],
+        "bonne": 2,
+        "explication": "In Aeschylus, she throws a robe over him like a net and strikes him down in the bath."
+      }
+    ],
+    "sources": [
+      "Pindar, Olympian 1",
+      "Apollodorus, Epitome 2.1-14",
+      "Aeschylus, Agamemnon"
+    ],
+    "fiction": [
+      {
+        "work": "Mourning Becomes Electra (1931)",
+        "type": "book",
+        "note": "Eugene O'Neill's play moves the Oresteia to New England after the American Civil War. A cursed family of the Mannon house repeats the cycle of love, hatred and murder, without the gods."
+      }
+    ]
+  },
+  {
+    "id": "oresteia",
+    "chapitre": 5,
+    "titre": "Orestes and the Furies",
+    "accroche": "He is ordered by a god to kill his own mother. Obey, and the Furies hunt you. Refuse, and the god destroys you. The only way out is a trial.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Son Who Came Home",
+        "texte": "This lesson follows the three plays of the **Oresteia** by **Aeschylus**, the oldest complete trilogy in Greek theatre. After **Clytemnestra** and **Aegisthus** killed Agamemnon, they ruled Mycenae. His young son, **Orestes**, had been sent away to a friend in Phocis. His sister **Electra** stayed behind, treated like a servant in her own father's house.\n\nYears later, Orestes returns with his friend Pylades. **Apollo** himself has ordered him to avenge his father, and warned him of terrible punishments if he refuses. Orestes lays a lock of his hair on Agamemnon's tomb.\n\nElectra comes to the tomb with the women of the household, carrying offerings sent by her mother, who has had a nightmare. She recognises the lock of hair, then her brother. The two of them swear to avenge their father."
+      },
+      {
+        "titre": "Two Murders",
+        "texte": "Orestes goes to the palace disguised as a traveller and brings news that Orestes is dead. Clytemnestra is secretly relieved. Aegisthus comes alone, expecting good news, and Orestes kills him.\n\nThen comes the hardest part. Clytemnestra begs for her life and shows him the breast that nursed him. For a moment he hesitates. Pylades, who has said nothing so far, speaks his only line: remember Apollo's command.\n\nOrestes kills his mother. Almost at once, he sees them: dark robes, snaky hair, eyes dripping blood. His mother's **Furies** have come for him. Nobody else can see them. He runs."
+      },
+      {
+        "titre": "Chased by the Furies",
+        "texte": "The **Furies**, or **Erinyes**, are very old goddesses. Their job is to punish those who spill the blood of their own family. They do not care why Orestes did it.\n\nOrestes reaches **Delphi** and takes shelter in Apollo's temple. The god puts the Furies to sleep, purifies him and sends him to Athens with **Hermes** as a guide.\n\nBut the ghost of Clytemnestra rises and shouts at the sleeping Furies: you let him escape. They wake up and chase him across the sea.\n\nOrestes arrives in Athens and embraces the statue of **Athena**. The Furies circle him, singing a hymn that binds his mind."
+      },
+      {
+        "titre": "The First Trial",
+        "texte": "Athena does not want to decide alone. She picks the best citizens of Athens as jurors and sets up the first court for murder, on the hill of **Ares**, the **Areopagus**. The Furies are the prosecutors. Apollo defends Orestes.\n\nThe Furies argue that a mother's blood is the worst blood to spill. Apollo answers that Clytemnestra killed a king returning from war, and that a father matters more than a mother.\n\nThe jury votes, and the result is a tie. Athena casts the deciding vote for Orestes. He is free.\n\nThe furious Furies threaten to poison the land. Athena calms them with an offer: a home in a cave under the hill, and honours from Athens forever. They accept, and are renamed the **Eumenides**, the 'Kindly Ones'. The curse on the house of Atreus is finally over."
+      }
+    ],
+    "a_retenir": [
+      "Apollo orders Orestes to avenge Agamemnon, and with Electra and Pylades he kills Aegisthus and then his own mother, Clytemnestra.",
+      "The Furies, the old goddesses of blood vengeance, chase Orestes from Delphi to Athens.",
+      "Athena creates the first trial for murder at the Areopagus, with Apollo defending Orestes and the Furies prosecuting.",
+      "The vote is a tie, Athena votes for Orestes, and the Furies become the Eumenides, the Kindly Ones."
+    ],
+    "personnages": [
+      "orestes",
+      "electra",
+      "clytemnestra",
+      "apollo",
+      "athena",
+      "erinyes",
+      "hermes",
+      "agamemnon"
+    ],
+    "histoires": [
+      "trial-of-orestes"
+    ],
+    "quiz": [
+      {
+        "q": "Who orders Orestes to avenge his father?",
+        "choix": [
+          "Zeus",
+          "Athena",
+          "Apollo",
+          "Hermes"
+        ],
+        "bonne": 2,
+        "explication": "Apollo's oracle commands the revenge, and threatens Orestes if he refuses."
+      },
+      {
+        "q": "What does Pylades, Orestes' silent friend, finally say?",
+        "choix": [
+          "Kill Aegisthus first",
+          "Remember Apollo's command",
+          "Run, the guards are coming",
+          "Spare her"
+        ],
+        "bonne": 1,
+        "explication": "At the decisive moment, his only words in the trilogy tell Orestes to obey the god."
+      },
+      {
+        "q": "Where is the trial of Orestes held?",
+        "choix": [
+          "At Delphi",
+          "In Mycenae",
+          "On the Areopagus in Athens",
+          "On Mount Olympus"
+        ],
+        "bonne": 2,
+        "explication": "Athena sets up the first murder court on the hill of Ares in Athens."
+      },
+      {
+        "q": "What happens to the Furies at the end?",
+        "choix": [
+          "Zeus destroys them",
+          "They become the Eumenides, the Kindly Ones",
+          "They go back to Tartarus forever",
+          "They follow Orestes into exile"
+        ],
+        "bonne": 1,
+        "explication": "Athena persuades them with a place in Athens, and they are honoured as protectors."
+      }
+    ],
+    "sources": [
+      "Aeschylus, Libation Bearers",
+      "Aeschylus, Eumenides",
+      "Apollodorus, Epitome 6"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "The three Furies, Megaera, Alecto and Tisiphone, appear as bosses in the House of Hades, where Zagreus has to fight them. Their role as ancient punishers is true to the myth, but they serve Hades in the underworld and have nothing to do with Orestes."
+      },
+      {
+        "work": "House of Names (2017)",
+        "type": "book",
+        "note": "Colm Toibin retells the story of Clytemnestra, Electra and Orestes, with Orestes as a lost, almost silent son who comes home to kill. It gives the characters a modern, psychological voice."
+      },
+      {
+        "work": "Mourning Becomes Electra (1931)",
+        "type": "book",
+        "note": "Eugene O'Neill sets the Oresteia in New England just after the American Civil War, with a family cursed by its own history instead of the gods."
+      }
+    ]
+  }
+]

@@ -72,6 +72,24 @@
     "lecon": "tyr"
   },
   {
+    "id": "epee-arbre",
+    "titre": "The Sword in the Tree",
+    "texte": "At the wedding of **Signy** and King Siggeir, a one-eyed stranger drives a sword into the tree **Barnstokkr**. Only **Sigmund**, son of Volsung, can pull it out. The feud that follows begins the saga of the Volsungs, a human family descended from Odin.",
+    "lecon": "volsungs"
+  },
+  {
+    "id": "sigurd-tue-fafnir",
+    "titre": "Sigurd Kills the Dragon",
+    "texte": "**Sigurd**, son of Sigmund, kills the dragon **Fafnir** with the sword **Gram**, from a pit dug in the dragon's path. He tastes the heart, understands the birds, kills the smith **Regin** and takes the cursed gold. Then he rides to wake the valkyrie **Brynhild**.",
+    "lecon": "sigurd-fafnir"
+  },
+  {
+    "id": "fin-gjukings",
+    "titre": "The Fall of the Gjukings",
+    "texte": "A drink of forgetting, a ride through fire and a quarrel at the river lead to the death of **Sigurd** and **Brynhild**. Years later, **Gudrun** takes revenge for her brothers on **Atli**, king of the Huns, and burns his hall.",
+    "lecon": "brynhild"
+  },
+  {
     "id": "mort-baldr",
     "titre": "The Death of Baldr",
     "texte": "**Baldr** dreams of death. Frigg makes all things swear not to harm him, all except the mistletoe. Loki guides blind **Hod**, who throws the sprig. Baldr dies. Hermod rides to Hel, but the giantess Thokk refuses to weep. Vali avenges Baldr by killing Hod.",

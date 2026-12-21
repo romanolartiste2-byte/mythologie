@@ -117,3 +117,35 @@ C'est volontairement long : la collection se construit sur plusieurs mois. Le Ne
   - le défi du jour ;
   - les questions de maître.
 - **Grade EX** (au-delà de SSS) : niveau 100 et au moins une vraie fin.
+
+## Expédition (mini-jeu de cartes)
+
+- **Principe :** 3 cartes de ta collection, 1 à 3 actes de 8 étapes (combat, élite, repos, trésor, rencontre, puis le boss). Une bonne réponse fait frapper la carte active (combo jusqu'à ×2), une erreur fait frapper l'ennemi. Tu peux changer de carte active à tout moment.
+- **Stats d'une carte :** PV et attaque selon la rareté (commune 22/4 … mythique 52/10), +20 % par étoile, +15 % si holo. Chaque carte a un talent selon son type : Might (+30 % dégâts), Fury (25 % de double coup), Endurance (−30 % de dégâts reçus), Resilience (+3 PV par bonne réponse), Cunning (esquive le premier coup de chaque combat), Fortune (+25 % de pièces), Wisdom (+5 PV à toute l'équipe après chaque victoire).
+- **Ennemis :** seulement les vrais adversaires du mythe (Fenrir, Thrym, Fafnir… ; Hydre, Méduse, Sphinx…). Leurs PV suivent pour moitié la force de ton équipe : de bonnes cartes aident, mais ce sont tes réponses qui décident.
+- **Simulation de l'acte 1 (4 000 parties par cas, sans compter les talents, les objets ni les niveaux de carte) :**
+
+| Équipe | 60 % de bonnes réponses | 75 % | 90 % |
+|---|---|---|---|
+| Communes 1★ | 1 % | 29 % | 96 % |
+| Rares 1★ | 7 % | 58 % | 100 % |
+| Épiques 2★ | 34 % | 92 % | 100 % |
+| Légendaires 3★ | 78 % | 100 % | 100 % |
+
+  Une expédition dure entre 25 et 40 questions (environ 4 à 6 minutes).
+- **Récompenses :** combat 8, élite 20, boss 50 pièces, ×1,25 par étoile de prestige, +25 % par carte Fortune. Défaite : la moitié. Plein tarif pour 2 expéditions par jour, puis 25 %. La première victoire du jour donne aussi un paquet gratuit. Au total, environ 2 paquets de plus par jour si tu joues tous les jours, sans rendre la boutique inutile.
+- **Actes :** après chaque boss, tu rentres avec tout, ou tu continues contre des ennemis plus forts en risquant la moitié des pièces.
+- **Objets :** 1 au choix parmi 3 après une élite, un boss ou un trésor. 8 effets, valables pour la partie seulement.
+- **Niveaux de carte :** chaque combat gagné donne 1, 3 ou 8 points aux cartes debout. +3 % de PV et d'attaque par niveau, 10 niveaux au plus, en Expédition seulement.
+
+## Duel de cartes
+
+- **Principe :** 20 points de vie, 3 lignes, un deck de 8 à 10 cartes. Une bonne réponse en début de tour donne 1 énergie et 1 carte de plus.
+- **Cartes (coût / attaque / vie) :** commune 1/2/2, rare 2/3/3, épique 3/4/5, légendaire 4/6/6, mythique 5/7/8.
+- **Simulation (`node outils/simule.js`, 3 000 duels par cas, 75 % de bonnes réponses, le joueur joue comme l'ordinateur) :** un deck de débutant bat le Novice presque toujours et le Veteran rarement (environ 2 %). Un deck moyen bat le Veteran environ 77 % du temps et le Champion environ 25 %. Un deck riche bat le Champion environ 71 % du temps.
+- **Récompenses :** 20, 35 ou 60 pièces selon le niveau, pour 3 victoires par jour, puis 25 %.
+
+## Survie et chronologie
+
+- **Survie :** 1 pièce par bonne réponse, 40 par jour au plus.
+- **Chronologie :** 10 pièces sans faute, 5 avec une ou deux fautes, 5 fois par jour au plus.

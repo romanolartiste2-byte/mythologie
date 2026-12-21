@@ -1,7 +1,7 @@
 {
   "name": "Mimir's Well",
   "short_name": "Mimir",
-  "description": "Learn Norse mythology",
+  "description": "Learn Norse and Greek mythology",
   "lang": "en",
   "start_url": "./#accueil",
   "display": "standalone",
