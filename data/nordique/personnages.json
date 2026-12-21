@@ -55,9 +55,14 @@
         "note": "Eivor's visions of Asgard cast the player as Odin under the name Havi, fighting giants and binding Fenrir with Gleipnir. The game reframes the gods as reborn figures from an ancient civilisation, which is pure invention."
       },
       {
-        "work": "American Gods (Neil Gaiman novel, 2001; TV series, 2017)",
-        "type": "book",
-        "note": "Odin is Mr. Wednesday, a one-eyed con man (Ian McShane on screen) recruiting old gods for a war against new ones. The eye, the trickery and the hunger for sacrifice are straight from the sources; the American road trip is not."
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Thora, a Viking woman who died without glory, is sent by Odin to defeat five giants so she can earn her place in Valhalla. (spoiler) The last boss is Odin himself, testing her: a game take on the god who chooses and tests the worthy dead."
+      },
+      {
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "Odin creates the Valkyrie Maria and sends her to gather souls in Midgard before Ragnarok. (spoiler) Fenrir claims Odin really wants the souls to escape his own doom; in the myths Odin knows he will die at Ragnarok and gathers the einherjar to fight beside him, not to flee."
       }
     ]
   },
@@ -98,6 +103,11 @@
         "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
         "note": "There is no separate Frigg: the games say Odin mockingly called his wife Freya 'Frigg', and make Freya Baldur's mother. Both Eddas keep Frigg (Odin's wife, Baldr's mother) and Freyja (a Vanir goddess married to Od) apart."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "One of the god powers Thora can unlock is 'Frigg's Healing', which restores her health. A small nod: the myths give Frigg knowledge of fate and a protective role (she asks all things to spare Baldr), but no healing spell as such."
       },
       {
         "work": "Thor (2011) and the Marvel films",
@@ -150,14 +160,19 @@
         "note": "A huge, hard-drinking, broken Thor, beaten down by his father and grieving his sons Magni and Modi, who died in the 2018 game. (spoiler) He knocks Jormungandr back through time and is then killed by Odin; in the myths Thor and the serpent kill each other."
       },
       {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "'Thor's Hammer' is one of the god powers Thora can use against the giants: a fitting gift from the gods' great giant-slayer."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Thor is one of the playable Norse gods of this online battle arena, where players fight as gods from many mythologies."
+      },
+      {
         "work": "Thor (2011) and the Marvel films",
         "type": "film",
         "note": "Chris Hemsworth's Thor is the son of Odin and Frigga, and Loki's adoptive brother. In the myths Thor's mother is Jord, the Earth, and Loki is Odin's blood-brother, not his adopted son."
-      },
-      {
-        "work": "Norse Mythology by Neil Gaiman (2017)",
-        "type": "book",
-        "note": "Gaiman retells Thor's great adventures (the dwarves' treasures, Thrym's wedding, the trip to Utgard, the fishing trip with Hymir) closely following the Eddas, with a lot of humour."
       }
     ]
   },
@@ -250,14 +265,19 @@
         "note": "(spoiler) The 2018 ending reveals that Atreus, Kratos's son, was called Loki by his mother Faye, a giantess known as Laufey. Making Loki a boy raised by Kratos is new; the myths give Loki the giant Farbauti as father, a name the giants in the game give Kratos."
       },
       {
-        "work": "Thor (2011) and the Marvel films / Loki (2021 series)",
-        "type": "film",
-        "note": "Tom Hiddleston's Loki is the son of Laufey, here a male king of the Frost Giants, adopted by Odin. In the sources Laufey is Loki's mother and Odin is his blood-brother, not his father."
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "(spoiler) Basim, Eivor's ally, turns out to be a rebirth of Loki who wants revenge on Odin for chaining his son Fenrir. The 'gods' are reimagined as an ancient advanced race, but the bond between Loki, Odin and Fenrir comes from the myths."
       },
       {
-        "work": "American Gods (Neil Gaiman novel, 2001)",
-        "type": "book",
-        "note": "Loki hides as Low Key Lyesmith, Shadow's prison buddy, and (spoiler) turns out to be Mr. Wednesday's partner in a grand con: a fitting job for the god of lies."
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "(spoiler) Loki is the final villain, a god of mixed Aesir and Vanir blood whom Odin and Freya keep under a seal, and who plots to overthrow Odin. In the sources Loki is the son of giants (Farbauti and Laufey), not of Aesir and Vanir."
+      },
+      {
+        "work": "Bayonetta 2 (2014)",
+        "type": "game",
+        "note": "An amnesiac boy called Loki guides Bayonetta, hunted by a mysterious Prophet named Loptr. In the myths, Loptr is simply another name of Loki: a clue for players who know them."
       }
     ]
   },
@@ -344,6 +364,11 @@
         "work": "Too Human (2008)",
         "type": "game",
         "note": "Its hero is Baldur, reimagined as a cybernetically enhanced god in a science-fiction take on the Aesir."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Baldr is a Norse minor god of the mythic age. His 'Ragnarok' god power turns all your workers into warriors at once, a playful link to the god who comes back after the end of the world."
       }
     ]
   },
@@ -450,6 +475,11 @@
         "work": "Age of Mythology (2002)",
         "type": "game",
         "note": "Tyr is one of the Norse minor gods a player can choose in the mythic age."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Tyr is one of the playable Norse gods of this online battle arena, a rare starring role for the one-handed god."
       }
     ]
   },
@@ -491,9 +521,14 @@
         "note": "An arrogant Heimdall with foresight that lets him read his opponents, riding Gulltoppr and holding Gjallarhorn. (spoiler) Kratos kills him; in the myths Heimdall and Loki kill each other at Ragnarok."
       },
       {
-        "work": "Thor (2011) and the Marvel films",
-        "type": "film",
-        "note": "Idris Elba plays an all-seeing Heimdall who guards the Bifrost, very close to the sentry of the sources, if more solemn."
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "'Heimdall's Shield' is one of Thora's god powers, which protects her from damage: a neat fit for the gods' watchman and guardian of Bifrost."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Heimdallr is one of the playable Norse gods of this online battle arena, alongside Odin, Thor, Loki and many others."
       },
       {
         "work": "Age of Mythology (2002)",
@@ -572,6 +607,11 @@
         "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
         "note": "'Idunn Apples' are the collectibles that raise Kratos's maximum health. A nice nod to the apples of youth, though Idunn herself never appears."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Hidden 'Ithunn's Apples' permanently raise Thora's health, the same idea as God of War's Idunn Apples. In the myths the apples keep the gods young."
       },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
@@ -829,6 +869,11 @@
         "note": "Freyr leads the resistance against Odin in Vanaheim and wields a floating sword, here named Ingrid. The game makes him Freya's twin, which the sources never say. (spoiler) He sacrifices himself during the escape from Asgard."
       },
       {
+        "work": "Age of Mythology: Retold (2024)",
+        "type": "game",
+        "note": "A 2024 add-on makes Freyr a playable Norse major god. Earlier, the 'Golden Gift' campaign of the original game (2003) had Brokk and Eitri forge a giant golden boar as an offering to Freyr, a nod to Gullinbursti, the golden boar the dwarves made for him."
+      },
+      {
         "work": "Magnus Chase and the Gods of Asgard by Rick Riordan (2015-2017)",
         "type": "book",
         "note": "The hero, Magnus, is a teenage son of Frey (Freyr), which ties him to the god's lost sword."
@@ -873,9 +918,19 @@
         "note": "Freya is the Witch of the Woods, Odin's estranged wife and Baldur's mother, cursed never to leave Midgard. That merges her with Frigg: in the Eddas, Frigg is Odin's wife and Baldr's mother, while Freyja is married to Od. Her magic and her Valkyrie link do echo the sources."
       },
       {
-        "work": "Assassin's Creed Valhalla (2020)",
+        "work": "Viking: Battle for Asgard (2008)",
         "type": "game",
-        "note": "Freyja is one of the Asgard gods Eivor meets in the visions, alongside Thor and Loki."
+        "note": "Freya, goddess of war, chooses the warrior Skarin as her champion against Hel's army of undead Vikings. (spoiler) At the end she refuses him a place in Valhalla, and he frees Fenrir. Making Freyja a war goddess who picks warriors echoes her right to half of the slain."
+      },
+      {
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "Freya works beside Odin in Asgard, sending the Valkyrie Lenneth to recruit dead heroes and judging which souls are worthy of Valhalla. A good echo of Freyja's claim to half of the battle dead."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "'Freya's Speed' is one of the god powers Thora can use: a small nod rather than a portrait of the goddess."
       }
     ]
   },
@@ -921,6 +976,11 @@
         "work": "Smite (2014)",
         "type": "game",
         "note": "Skadi is a playable Norse goddess of winter and the hunt, fitting her skis-and-bow profile in Snorri."
+      },
+      {
+        "work": "Vikings: Wolves of Midgard (2017)",
+        "type": "game",
+        "note": "Skathi (Skadi) is one of the five gods, with Odin, Thor, Tyr and Loki, who give gifts to the player in exchange for blood offerings."
       }
     ]
   },
@@ -993,14 +1053,19 @@
         "note": "Helheim is an icy realm of the dead, and Ragnarök reveals that the title of 'Hel' is currently held by Hraesvelgr, a giant in eagle form. In the sources Hel is Loki's daughter and Hraesvelgr a separate eagle-shaped giant whose wings make the wind."
       },
       {
-        "work": "Thor: Ragnarok (2017)",
-        "type": "film",
-        "note": "Hela (Cate Blanchett) is Odin's firstborn and Thor's older sister. The sources make Hel Loki's daughter, not Odin's."
-      },
-      {
         "work": "Hellblade: Senua's Sacrifice (2017)",
         "type": "game",
         "note": "Senua journeys into a Norse hell to confront the goddess Hela, the final enemy, to save her lover's soul."
+      },
+      {
+        "work": "Viking: Battle for Asgard (2008)",
+        "type": "game",
+        "note": "Hel, daughter of Loki, has been banished from Asgard for defying Odin and wants to free Fenrir to start Ragnarok, raising an army of undead Vikings. Her family tie to Loki and Fenrir follows the sources; the war with Freya is invented."
+      },
+      {
+        "work": "Rune (2000)",
+        "type": "game",
+        "note": "Ragnar crosses the land of the dead, ruled by Loki's daughter Hel, where dishonoured souls are handed to Loki to become his army. In the sources Hel receives those who die of illness or old age."
       }
     ]
   },
@@ -1043,9 +1108,14 @@
         "note": "In the Asgard visions, Odin (Havi) defeats Fenrir and binds him with Gleipnir. The sources give the binding to the gods as a group, with Tyr's sacrifice at its heart."
       },
       {
-        "work": "Thor: Ragnarok (2017)",
-        "type": "film",
-        "note": "Fenris is Hela's giant wolf, here tied to Odin's daughter rather than being Loki's son."
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "Fenrir is the great enemy Odin sends the Valkyrie Maria to kill. (spoiler) The wolf claims Odin is lying about saving the world. In the myths Fenrir is bound by the gods and only breaks free at Ragnarok, where he swallows Odin."
+      },
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "In this strategy game, the warlike Clan of the Wolf is named after Fenrir: a fitting badge for an aggressive clan."
       }
     ]
   },
@@ -1120,6 +1190,11 @@
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
         "note": "'The Master Builder' tells the story of the wall, the stallion and Loki's very strange motherhood, close to Snorri."
+      },
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "The Clan of the Horse is named Svadilfari, after the builder's stallion who, in Snorri, fathered Sleipnir with Loki in the form of a mare."
       }
     ]
   },
@@ -1161,6 +1236,16 @@
         "work": "Valheim (2021)",
         "type": "game",
         "note": "Hugin, a talking raven sent by Odin, is the tutorial guide who pops up with tips. A nice nod to the raven as Odin's messenger."
+      },
+      {
+        "work": "Munin (2014)",
+        "type": "game",
+        "note": "A puzzle-platform game where you play Munin, one of Odin's ravens, whose wings were taken by Loki: she must go on foot and collect her feathers. Making Munin a girl and Loki's victim is the game's invention."
+      },
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "The Clan of the Raven, a clan of traders and raiders, is named after Huginn and Muninn, Odin's ravens of 'thought' and 'memory'."
       }
     ]
   },
@@ -1197,6 +1282,11 @@
         "work": "Smite (2014)",
         "type": "game",
         "note": "Ymir is a playable Norse god, an ice giant, in keeping with his frost origins."
+      },
+      {
+        "work": "Too Human (2008)",
+        "type": "game",
+        "note": "In this science-fiction retelling, the 'Children of Ymir' are killer machines that nearly wiped out humanity. The name of the first frost giant becomes the label of the gods' great enemy."
       }
     ]
   },
@@ -1354,14 +1444,19 @@
         "note": "Surtr is a gentle fire giant who loves his partner Sinmara and refuses to become the monster of the prophecy. (spoiler) Kratos's Blades of Chaos provide the spark, and Surtr becomes Ragnarok itself and burns Asgard. Sinmara comes from a late Eddic poem, not from Snorri."
       },
       {
-        "work": "Thor: Ragnarok (2017)",
-        "type": "film",
-        "note": "Surtur, a fire demon, is unleashed to destroy Asgard: close to the sources' world-burner, with a Marvel twist."
-      },
-      {
         "work": "Hellblade: Senua's Sacrifice (2017)",
         "type": "game",
         "note": "Surtr is one of the first bosses, a god of fire Senua must face on her way to Hel."
+      },
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "The second chapter of the story pits the kingdom of Askr and the ice kingdom of Nifl against Surtr, the ruler of the kingdom of flame. Fire against ice echoes the meeting of Muspellheim and Niflheim at the creation."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Surtr is one of the playable Norse figures of this online battle arena, next to Ymir, Fenrir and Jormungandr."
       }
     ]
   },
@@ -1399,6 +1494,11 @@
         "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
         "note": "Mimir, 'the smartest man alive', is a former adviser imprisoned in a tree by Odin. He asks Kratos to cut off his head so that Freya can revive it, and rides on Kratos's belt telling stories. In the myths, it is the Vanir who behead him and Odin who keeps the head."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "'Mimir's Wells' refill Thora's god powers: a nod to the well of wisdom where Odin left his eye."
       }
     ]
   },
@@ -1606,6 +1706,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Kratos and Freya visit the three Norns at the Well of Urd to ask about a prophecy. They insist that the prophecies are informed guesses and that choices matter, a modern twist on the goddesses of fate."
+      },
+      {
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "The Valkyrie Lenneth and her sisters Hrist and Silmeria are called the three goddesses of fate and share one body. The game blends Valkyries with the Norns; the sources keep them apart, with Urd, Verdandi and Skuld at the Well of Urd."
       }
     ]
   },
@@ -1644,14 +1749,19 @@
         "note": "The Valkyries are optional super-bosses, cursed by Odin. In Ragnarök the new Valkyrie Queen is Gna, who in the sources is one of Frigg's attendants, not a Valkyrie, and Thor's daughter Thrud dreams of joining them (the sources list a Thrud among Valkyrie names)."
       },
       {
-        "work": "Thor: Ragnarok (2017)",
-        "type": "film",
-        "note": "Valkyrie (Tessa Thompson) is the last survivor of an elite corps of Asgardian warrior women, more mercenary than chooser of the slain."
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "You play the Valkyrie Lenneth, who flies over Midgard to collect the souls of dead heroes and train them as einherjar for Odin's war: the closest game to the 'chooser of the slain' of the sources."
       },
       {
-        "work": "The Northman (2022)",
-        "type": "film",
-        "note": "Amleth's vision of a Valkyrie riding to carry the worthy dead to Valhalla is one of the film's most striking images."
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "Maria, a Valkyrie created by Odin, purifies souls and fights alongside einherjar, the resurrected warriors of the myths. (spoiler) She meets a rebel Valkyrie, Hilde, who warns her not to trust Odin."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "In the Norse part of the campaign the heroes are helped by the Valkyrie Reginleif, a name taken from the list of Valkyries in the Eddas."
       }
     ]
   },
@@ -1682,7 +1792,13 @@
       "Snorri's Edda, Gylfaginning ch. 15-16",
       "Poetic Edda, Grimnismal st. 32, Voluspa st. 39, 66"
     ],
-    "fiction": []
+    "fiction": [
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "The Clan of the Dragon is named after Nidhogg, the dragon gnawing at Yggdrasil's roots, and is built around sacrificing units for power: a dark clan for a dark creature."
+      }
+    ]
   },
   {
     "id": "ratatosk",
@@ -1722,6 +1838,11 @@
         "work": "Smite (2014)",
         "type": "game",
         "note": "Ratatoskr is a playable Norse god: yes, the squirrel himself."
+      },
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "The Clan of the Squirrel is named after Ratatoskr and is devoted to gathering food and cooking meals: a peaceful job for the gossiping squirrel of Yggdrasil."
       }
     ]
   },
@@ -1754,6 +1875,11 @@
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
         "note": "'The Mead of Poets' tells the whole story, from the spit to Odin's flight as an eagle, with the dwarves' lie about Kvasir choking on his own intelligence."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "In the Jotunheim dream, Odin (as Havi) steals a precious mead of knowledge from the giant Suttungr, guarded by Gunnlod, and (spoiler) must fight Suttungr to escape. This follows Odin's theft of the mead made from Kvasir's blood, though the game puts Loki at Suttungr's side."
       }
     ]
   },
@@ -1791,9 +1917,14 @@
         "note": "Brok and Sindri, the bickering 'Huldra Brothers', forged Mjolnir and Kratos's Leviathan Axe and upgrade his gear: rude Brok and germ-phobic Sindri. The Mjolnir credit matches the myth. (spoiler) In Ragnarök Brok is killed by Odin."
       },
       {
-        "work": "Avengers: Infinity War (2018)",
-        "type": "film",
-        "note": "Eitri (Peter Dinklage), a giant dwarf king, forges Thor's new weapon Stormbreaker. The sources' Eitri is a normal-sized dwarf, partner of Brokk."
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Brokk and Eitri appear as two dwarf brothers who help the hero Arkantos, and the 'Golden Gift' expansion (2003) is about their rivalry to forge a golden boar for Freyr, a nod to Gullinbursti."
+      },
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "The Clan of the Horse is led by Brok and Eitria, sibling smiths who forge powerful relics. The game turns Eitri into a sister."
       },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
@@ -1839,6 +1970,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Angrboda is a young giantess, one of the last of her people, who befriends Atreus in the Ironwood and teaches him about his destiny as Loki. In the sources she is Loki's partner and the mother of his monstrous children."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "In the Jotunheim dream, Odin (as Havi) must win the favour of Angrboda in the Iron Wood to learn about the mead of the giants. Placing her in the Iron Wood fits the sources' giantess of Jarnvid."
       }
     ]
   },
@@ -2023,6 +2159,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Garm is a huge, soulless wolf whose rampage tears rifts between the realms after Atreus frees him. (spoiler) Atreus later puts Fenrir's soul into Garm's body."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "Senua must defeat the beast Garm at the gates of Helheim, a good match for the hound of the sources who guards the way to Hel."
       }
     ]
   },
@@ -2052,7 +2193,13 @@
     "sources": [
       "Snorri's Edda, Gylfaginning ch. 9"
     ],
-    "fiction": []
+    "fiction": [
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "The whole game is a war between two kingdoms named Askr and Embla, after the first man and woman. The names are borrowed; the story has nothing to do with the creation myth."
+      }
+    ]
   },
   {
     "id": "skoll-hati",

@@ -33,6 +33,16 @@
         "note": "Asgard is finally explorable, through Atreus's eyes: a walled city of the Aesir under Odin's paranoid rule. (spoiler) In the finale Surtr burns it down, which matches the sources' fire at Ragnarok, though there Surtr burns the whole world."
       },
       {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "Eivor dreams of Asgard through Odin's eyes, trying to avoid his death at Ragnarok. The game reveals the 'gods' as an ancient advanced race, but keeps the walled home of the Aesir."
+      },
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "A late chapter of the story brings in the realm of Asgard (Asgardr), whose people hunt a boy named Rune. Only the name and the idea of a realm of gods come from the myths."
+      },
+      {
         "work": "Thor: Ragnarok (2017)",
         "type": "film",
         "note": "Asgard is a floating golden city; Surtur destroys it and its people flee into space. The sources place Asgard in the World Tree's cosmos and end it with the whole world's burning."
@@ -57,6 +67,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Vanaheim is a lush, wild realm where Freyr leads a resistance against Odin's occupation. The game gives the Vanir a whole world to live in, something the sources barely sketch."
+      },
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "The seventh chapter has Askr ally with Vanaheimr, the 'realm of light', against Gullveig, who controls time. Gullveig is the woman the Aesir burned three times before the war with the Vanir."
       }
     ]
   },
@@ -78,6 +93,11 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "Alfheim is caught in a war between light and dark elves over a source of magical light. The sources mention light and dark elves, but no such war."
+      },
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "The fourth chapter takes place in a realm of dreams torn by a conflict between the light elves (Ljosalfar) and dark elves (Dokkalfar), close to God of War's own war of the elves."
       }
     ]
   },
@@ -102,6 +122,21 @@
         "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
         "note": "Most of the story takes place in Midgard, around the Lake of the Nine, where Tyr's temple holds a root of Yggdrasil used to travel between realms and Jormungandr sleeps in the lake. In Ragnarök the realm is frozen by Fimbulwinter. The lake and temple are inventions of the game."
+      },
+      {
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "The Valkyrie Lenneth flies over Midgard, the world of humans, looking for the souls of fallen heroes to bring to Asgard."
+      },
+      {
+        "work": "Too Human (2008)",
+        "type": "game",
+        "note": "Midgard is the last walled city of humanity after a war against machines, protected by cybernetic gods. A science-fiction echo of the world surrounded by a wall built from Ymir's eyebrows."
+      },
+      {
+        "work": "Tribes of Midgard (2021)",
+        "type": "game",
+        "note": "Players are einherjar who defend a seed of Yggdrasil in a Viking village, against Helthings, trolls and giants. The einherjar of the sources fight in Valhalla, not in Midgard."
       }
     ]
   },
@@ -136,14 +171,19 @@
     ],
     "fiction": [
       {
-        "work": "God of War (2018)",
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
-        "note": "Jotunheim is the goal of the whole journey: the highest peak in the realms, where Kratos and Atreus scatter Faye's ashes and discover a mural of prophecy. (spoiler) There they learn Atreus's giant name, Loki."
+        "note": "Jotunheim is the goal of the first game: the highest peak in the realms, where Kratos and Atreus scatter Faye's ashes and find a mural of prophecy. (spoiler) There they learn Atreus's giant name, Loki. In Ragnarök Atreus visits the Ironwood and meets Angrboda; the sources do place a giantess and her wolf brood in Ironwood (Jarnvid)."
       },
       {
-        "work": "God of War Ragnarök (2022)",
+        "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
-        "note": "Atreus visits the Ironwood, where the last giants hide, and meets Angrboda. The sources do place a giantess and her wolf brood in Ironwood (Jarnvid)."
+        "note": "Through a potion, Eivor visits a dream Jotunheim as Odin (Havi), meets Angrboda in the Iron Wood and steals a mead of knowledge from the giant Suttungr, much as in Snorri's story of the mead of poetry."
+      },
+      {
+        "work": "Senua's Saga: Hellblade II (2024)",
+        "type": "game",
+        "note": "Set in Iceland, the story says a volcanic eruption broke the walls between Midgard and Jotunheim, letting giants into the human world. The giants turn out to be people transformed by fear and grief, a very personal take."
       },
       {
         "work": "Thor (2011)",
@@ -175,6 +215,11 @@
         "work": "Assassin's Creed Valhalla: Dawn of Ragnarök (2022)",
         "type": "game",
         "note": "The whole expansion takes place in Svartalfheim, home of the dwarves, occupied by Surtr's fire giants allied with frost giants: an invented war built on mythic names."
+      },
+      {
+        "work": "Rune (2000)",
+        "type": "game",
+        "note": "Ragnar crosses an underground land of dwarves, an industrial realm forging weapons and armour for Loki's armies. The dwarves as master smiths fit the sources; serving Loki is the game's idea."
       }
     ]
   },
@@ -200,6 +245,21 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "Niflheim is an optional realm of poisonous fog with a shifting maze full of rewards: a creative take on the 'mist-world' of the name."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "In the Norse part of the campaign, the heroes find a gate to the underworld in Niflheim, presented as the Norse underworld. In the sources Niflheim is first the world of ice and mist at the creation."
+      },
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "Nifl is a kingdom of ice that allies with Askr against Surtr's kingdom of flame: ice against fire, as at the creation."
+      },
+      {
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "The Valkyrie Maria tracks the wolf Fenrir down in Nifleheim (Niflheim). The sources do not link Fenrir to Niflheim: he is bound on an island until Ragnarok."
       }
     ]
   },
@@ -218,14 +278,14 @@
     ],
     "fiction": [
       {
-        "work": "God of War (2018)",
+        "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
-        "note": "Muspelheim hosts the six Trials of Muspelheim, combat challenges climbing a huge volcano to a Valkyrie at the top."
+        "note": "Muspelheim hosts the Trials of Muspelheim, combat challenges up a huge volcano. In Ragnarök Kratos and Atreus visit Surtr there to ask him to start Ragnarok. (spoiler) He becomes the fire that destroys Asgard, as Surt burns the world in the sources."
       },
       {
-        "work": "God of War Ragnarök (2022)",
+        "work": "Fire Emblem Heroes (2017)",
         "type": "game",
-        "note": "Kratos and Atreus visit Surtr in Muspelheim to ask him to start Ragnarok. (spoiler) He becomes the fire that destroys Asgard."
+        "note": "Surtr rules a kingdom of flame and invades the ice kingdom of Nifl: a game version of the fire world and its fire giant lord."
       }
     ]
   },
@@ -251,6 +311,21 @@
         "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
         "note": "Helheim is an icy realm of the dead, battered by freezing winds from the wings of Hraesvelgr, who currently holds the title of Hel. In the sources Hel is Loki's daughter, and Hraesvelgr is a separate eagle-shaped giant who makes the wind."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "Senua travels to Helheim to save the soul of her dead lover from the goddess Hela, fighting Surtr and Garm on the way. The game uses the Norse realm of the dead as a mirror of Senua's own grief."
+      },
+      {
+        "work": "Rune (2000)",
+        "type": "game",
+        "note": "Ragnar crosses the land of the dead, ruled by Loki's daughter Hel, full of undead warriors."
+      },
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "The third chapter of the story is a war against Hel, the realm of the dead. Only the name and the idea of a death realm come from the myths."
       }
     ]
   }

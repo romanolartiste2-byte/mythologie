@@ -140,6 +140,11 @@
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
         "note": "The chapter \"The Last Days of Loki\" retells this flyting and follows it straight into Loki's capture and punishment, bound with the guts of his son Narfi under a dripping serpent, just as in the sources."
+      },
+      {
+        "work": "The Ship of the Dead (2017)",
+        "type": "book",
+        "note": "Rick Riordan's third Magnus Chase novel ends with a flyting, a contest of insults against Loki, which the hero can only win with Kvasir's mead. It turns this poem around: here Loki is the one who gets out-insulted."
       }
     ]
   },
@@ -164,14 +169,24 @@
     "source": "Snorri's Edda, Gylfaginning ch. 49",
     "fiction": [
       {
-        "work": "God of War (2018)",
+        "work": "Hellblade: Senua's Sacrifice (2017)",
         "type": "game",
-        "note": "(Spoiler) Baldur is invulnerable thanks to a spell cast by his mother Freya, and mistletoe is his one weakness, a direct nod to Snorri. But he dies at Kratos's hands, not from Hod's mistletoe dart, and no Hermod rides to Hel to bargain for him. His death sets off Fimbulwinter instead."
+        "note": "Senua, a Pictish warrior, travels to Helheim to win back the soul of the man she loved from the goddess Hela, crossing a bridge into her realm after fighting the fire giant Surtr. Like Hermod, she goes to Hel to bring someone back; unlike him, she fights instead of bargaining."
+      },
+      {
+        "work": "Assassin's Creed Valhalla: The Forgotten Saga (2022)",
+        "type": "game",
+        "note": "Odin himself fights his way to Hel's fortress to demand that she bring Baldr back, and (spoiler) Baldr reveals that he planned his own death to survive Ragnarok. In the myths it is Hermod who rides to Hel, and Hel's answer is a test: all things must weep for Baldr."
       },
       {
         "work": "Assassin's Creed Valhalla: Dawn of Ragnarök (2022)",
         "type": "game",
         "note": "Here it is Odin himself (as Havi) who goes on a quest to rescue his son Baldr, who is held by the fire giant Surtr in Svartalfheim. In the myths, Hermod makes the journey, Baldr is in Hel, and Surtr has nothing to do with it."
+      },
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "(Spoiler) Baldur is invulnerable thanks to a spell cast by his mother Freya, and mistletoe is his one weakness, a direct nod to Snorri. But he dies at Kratos's hands, not from Hod's mistletoe dart, and no Hermod rides to Hel to bargain for him. His death sets off Fimbulwinter instead."
       }
     ]
   },
@@ -192,6 +207,16 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "One of the Jotnar shrines in the Wildwoods is devoted to Skoll and Hati, and its lore makes Odin the one who set the wolves on the sun and moon with his magic, to keep them moving and to hold the trigger of Ragnarok. Snorri never says who sent the wolves: in his version, the gods only put Sol and Mani in the sky to punish their father's pride."
+      },
+      {
+        "work": "The Banner Saga (2014)",
+        "type": "game",
+        "note": "The whole game takes place under a sun that has stopped moving, leaving the world stuck in twilight. In the myths the sun runs fast because the wolf Skoll is chasing it; a sun that stops is the game's own frightening idea."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Sol, the sun goddess, is a playable character in this game where you fight as gods. In the myths Sol is the girl who drives the sun's chariot across the sky, with the wolf Skoll at her heels."
       }
     ]
   },
@@ -207,7 +232,13 @@
     ],
     "lecon": "heimdall",
     "source": "Poetic Edda, Rigsthula (the prose introduction identifies Rig with Heimdall)",
-    "fiction": []
+    "fiction": [
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "The story campaign's hero is a prince named Rig, who wants to avenge his father, the High King. He only borrows the name: in the Rigsthula, Rig is Heimdall in disguise, and it is his descendant who becomes the first king."
+      }
+    ]
   },
   {
     "id": "rancon-otr",
@@ -227,6 +258,16 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "Fafnir and Otr are names given to dragons trapped in Midgard, which Kratos can set free, and Mimir's lore says Fafnir was turned into a dragon by his greed, an echo of this myth. But the game drops Hreidmar's ransom, the otter skin and Andvari's cursed ring, and its Otr is a dragon, not an otter."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Fafnir is a playable dwarf who can turn into a dragon, true to the myth where greed for Otr's ransom turns him into a dragon guarding the gold. Smite makes him a god among gods; in the myths he is Hreidmar's son, who kills his own father for the treasure."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "Senua earns a legendary sword called Gramr, strong enough to kill the goddess Hela. In the legends, Gram is the sword Sigurd uses to kill the dragon Fafnir, which brings this cursed treasure's story to its end."
       }
     ]
   },
@@ -245,6 +286,11 @@
     "lecon": "creation",
     "source": "Snorri's Edda, Gylfaginning ch. 8-9",
     "fiction": [
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "The whole story starts with a war between two kingdoms named Askr and Embla, and the player fights for Askr. In the myths Ask and Embla are the first man and woman, a couple, not rival nations."
+      },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
@@ -270,6 +316,16 @@
         "work": "God of War (2018) and God of War Ragnarök (2022)",
         "type": "game",
         "note": "Odin's ravens are glowing green birds hidden all over the realms, the Allfather's spies, and shooting them down is a collectible hunt (51 in the 2018 game, earning the trophy \"Allfather Blinded\"). The myths give Odin only two ravens, Thought and Memory, scouts he sends out himself rather than a swarm of spies."
+      },
+      {
+        "work": "Valheim (2021)",
+        "type": "game",
+        "note": "The ravens Hugin and Munin give the player occasional hints, like a tutorial. In the myths they fly over the world every morning to bring news back to Odin, not to help mortals."
+      },
+      {
+        "work": "Munin (2014)",
+        "type": "game",
+        "note": "In this puzzle game, Munin, Odin's raven messenger, has lost her wings to Loki and must walk on two legs to get her feathers back. The myths give the ravens no adventures of their own: they are Odin's scouts, nothing more."
       },
       {
         "work": "American Gods by Neil Gaiman (2001)",
@@ -301,6 +357,16 @@
         "work": "Smite (2014)",
         "type": "game",
         "note": "Ratatoskr is a playable god, a scrappy squirrel assassin built around a magic acorn he upgrades during the match. The acorn is pure game invention: the sources give him nothing but his running and his gossip."
+      },
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "Ratatoskr, Clan of the Squirrel is a paid clan whose people gather ingredients and cook meals instead of holding feasts. The squirrel only lends its name: its job carrying insults up and down the World Tree plays no part."
+      },
+      {
+        "work": "La-Mulana 2 (2018)",
+        "type": "game",
+        "note": "Ratatoskr is a recurring boss, and (spoiler) he turns out to be an illusion created by Hraesvelgr, a name the Eddas give to a giant in eagle form. In the myths Ratatosk is a real squirrel running between the eagle at the top of the tree and Nidhogg at its roots."
       }
     ]
   },

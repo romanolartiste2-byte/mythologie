@@ -99,6 +99,16 @@
         "note": "Mimir's stories and the game's lore tell how Odin killed Ymir, the first giant, and built the world from his corpse, including the flood of blood that only Bergelmir survived. The big shift is the point of view: the game sides with the giants, who are wise and persecuted, and makes the killing of Ymir the first crime of a tyrant Odin. In the myths it is simply how the world gets made."
       },
       {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Thora, a Viking woman who died without glory, wakes up in Ginnungagap, and Odin sends her out to defeat the jotnar, here giant spirits of nature, to earn her place in Valhalla. The game borrows the name of the first void, but uses it as a waiting room for the dead, not as the place where the world was born."
+      },
+      {
+        "work": "Too Human (2008)",
+        "type": "game",
+        "note": "This science-fiction retelling makes the gods cyborgs, and their oldest enemies are machines called the Children of Ymir, a nod to the giants who descend from the first giant. Ymir himself never appears: the game keeps only the idea of a giant race older than the gods."
+      },
+      {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
         "note": "Gaiman's retelling opens with the same scene: the Ginnungagap between Niflheim and Muspelheim, Ymir fed by Audhumla, and Odin, Vili and Ve killing him. It follows Snorri closely, so it makes a good companion read for this lesson."
@@ -205,14 +215,19 @@
         "note": "Ratatoskr becomes the foul-mouthed guardian of the World Tree, voiced by SungWon Cho (in the 2018 game he only appeared as a spectral helper Atreus could summon). The myths give him one job, carrying insults between the eagle and Nidhogg; the game turns him into a full character with his own quests."
       },
       {
-        "work": "God of War Ragnarök (2022)",
-        "type": "game",
-        "note": "Kratos goes looking for the Norns Urd, Verdandi and Skuld at the Well of Urd to ask about his fate, and they answer with mockery and riddles. The game places their well in Midgard, while Snorri puts it under the gods' root of Yggdrasil."
-      },
-      {
         "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
         "note": "Late in the game Eivor finds an ancient temple holding a tree-shaped computer system, the series' science-fiction take on Yggdrasil. In the myths the World Tree is a living ash watered by the Norns, not a machine."
+      },
+      {
+        "work": "Tribes of Midgard (2021)",
+        "type": "game",
+        "note": "Your whole job is to protect the seed of Yggdrasil: by day you gather resources, at night monsters attack the village to destroy it, and you feed the seed with the souls of defeated enemies. In the myths the World Tree is already fully grown and holds up the worlds; it needs no souls, though it does suffer from Nidhogg gnawing at its roots."
+      },
+      {
+        "work": "Valheim (2021)",
+        "type": "game",
+        "note": "The game takes place in Valheim, an invented tenth world on Yggdrasil, where dead Vikings must prove they are worthy of Valhalla. The myths count nine worlds on the tree; the tenth one is the game's own addition."
       }
     ]
   },
@@ -310,14 +325,19 @@
     ],
     "fiction": [
       {
-        "work": "God of War (2018)",
-        "type": "game",
-        "note": "Mimir rides on Kratos's belt as a talking head, and he is the best storyteller in the series. But the game rewrites how he lost his body: Odin chained him to a tree for years, and Kratos cuts his head off at Mimir's own request so that Freya can bring it back to life. In the myths the Vanir behead him as a hostage, and Odin preserves the head with herbs and spells."
-      },
-      {
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "(spoiler) The old Aesir-Vanir conflict is still raging: Freyr leads a Vanir resistance against Odin in Vanaheim, and the story ends with the Aesir moving to Vanaheim and making peace with the Vanir. It is a modern echo of the mythical truce, though in the myths the peace comes long before Ragnarok."
+      },
+      {
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "The valkyrie Lenneth gathers the souls of fallen heroes, the einherjar, to help the Aesir in their war against the Vanir, which here is still raging as Ragnarok approaches. In the myths that war is over long before: it ends in a truce and an exchange of hostages."
+      },
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "Book VII takes the player to Vanaheim, here a realm of light, to fight a villain named Gullveig who can control time. The name comes from the Voluspa, where Gullveig is burned three times just before the war between the Aesir and the Vanir; the game keeps only the name."
       },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
@@ -434,14 +454,14 @@
         "note": "Odin (Richard Schiff) is the main villain: a charming, paranoid king obsessed with knowledge, whose ravens, Huginn and Muninn among them, act as his eyes across the realms. (spoiler) He is also a master of disguise, impersonating Tyr for much of the game, which nods to the Odin who wanders as Grimnir or Bolverk. But the myths never make him the cruel tyrant of Kratos's story, and his fated killer is Fenrir, not Kratos and Atreus."
       },
       {
-        "work": "American Gods (TV series, 2017-2021)",
-        "type": "series",
-        "note": "Based on Neil Gaiman's novel, Ian McShane plays Mr. Wednesday, a con artist who is secretly Odin, recruiting old gods for a war against the new ones. The name is a wink at Wednesday, Odin's day. The wandering, scheming, one-eyed Odin in disguise is very true to the sources; the modern America setting obviously is not."
-      },
-      {
         "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
         "note": "(spoiler) Eivor dreams of Asgard through Odin's eyes and turns out to be a reincarnation of Odin, who in this series is one of the Isu, an ancient advanced race. In those visions Odin imprisons Fenrir and seeks a mead from Jotunheim to cheat death at Ragnarok. The myths have no such plan: Odin knows his fate and prepares for it."
+      },
+      {
+        "work": "American Gods (TV series, 2017-2021)",
+        "type": "series",
+        "note": "Based on Neil Gaiman's novel, Ian McShane plays Mr. Wednesday, a con artist who is secretly Odin, recruiting old gods for a war against the new ones. The name is a wink at Wednesday, Odin's day. The wandering, scheming, one-eyed Odin in disguise is very true to the sources; the modern America setting obviously is not."
       }
     ]
   },
@@ -541,6 +561,16 @@
         "work": "God of War (2018) and God of War Ragnarök (2022)",
         "type": "game",
         "note": "There is no separate Frigg: the games merge her into Freya, who is Odin's estranged wife and Baldur's mother, and \"Frigg\" is the name Odin gave her as queen of Asgard. Her immortality spell on Baldur, which only mistletoe can break, is borrowed from Frigg's oaths. The medieval sources keep the two goddesses apart: Frigg is Odin's wife and Baldr's mother, Freyja is a Vanir goddess married to Od."
+      },
+      {
+        "work": "Assassin's Creed Valhalla: Dawn of Ragnarök (2022)",
+        "type": "game",
+        "note": "Frigg travels with Odin (Havi) to Svartalfheim to rescue their son Baldr from the fire giant Surtr, and (spoiler) she is killed there by Surtr's wife Sinmara. Frigg as Baldr's worried mother fits the myths, but her death is the game's invention: the Eddas never say how Frigg dies."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "One of Thora's god powers is Frigg's Healing, which restores her health. Healing is the game's choice: in the myths Frigg's most famous act of protection is the oaths she collects from all things to keep Baldr safe."
       },
       {
         "work": "Marvel's Thor films (2011-2017)",
@@ -661,6 +691,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Thor (Ryan Hurst) is a hulking, hard-drinking brawler, married to Sif and father of Thrud, Magni and Modi. The games break the myth on purpose: Kratos and Atreus kill Magni and Modi in the 2018 game, and (spoiler) Odin kills Thor, after which Thrud takes up Mjolnir. In the sources, Thor dies fighting Jormungandr, and Magni and Modi survive Ragnarok to inherit the hammer."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Thor is one of the three Norse major gods a player can choose, with Odin and Loki, and in the campaign (spoiler) the dwarves Brokk and Eitri reforge his hammer after Loki tried to destroy it. In the myths Brokk and Eitri forge Mjolnir in the first place, during a contest started by Loki; they never have to repair it."
       },
       {
         "work": "Marvel's Thor films (2011-2022)",
@@ -790,14 +825,19 @@
         "note": "(spoiler) The final twist reveals that Atreus is the one the giants call Loki. His mother Faye is Laufey, as in the myths, but his father is Kratos rather than the giant Farbauti, and he starts out as a sincere, loyal boy, not the trickster of the sources. In Ragnarök (2022) he befriends the young giantess Angrboda, and the family's wolf is named Fenrir."
       },
       {
+        "work": "Bayonetta 2 (2014)",
+        "type": "game",
+        "note": "Loki is a mysterious boy who has lost his memories, and (spoiler) his dark double is called Loptr, another name the Eddas really give Loki. The game also borrows Balder, the city of Noatun (Njord's home in the myths) and a mountain called Fimbulventr, but its story of the Eyes of the World is completely its own."
+      },
+      {
+        "work": "Rune (2000)",
+        "type": "game",
+        "note": "Loki is the great enemy, held prisoner by magic runestones made by Odin, and the hero Ragnar must stop him from breaking free and starting Ragnarok. The bound Loki who will escape at the end of the world comes from the myths; the runestones and Loki's army of the dead are the game's."
+      },
+      {
         "work": "Marvel's Thor films and Loki (2011-2023)",
         "type": "film",
         "note": "Tom Hiddleston's Loki is a Frost Giant baby abandoned by his father Laufey and adopted by Odin, which makes him Thor's adopted brother. The myths make Laufey Loki's mother, not his father, and Loki is Odin's blood-brother, not his son. Marvel also gives Odin a daughter named Hela, while the mythical Hel is Loki's daughter."
-      },
-      {
-        "work": "Assassin's Creed Valhalla (2020)",
-        "type": "game",
-        "note": "(spoiler) Basim turns out to be a reincarnation of Loki and seeks revenge on Odin (Eivor) for the imprisonment of his son Fenrir. The anger over Fenrir echoes the myths, but the reincarnation plot and the Isu science fiction belong to the series."
       }
     ]
   },
@@ -906,6 +946,16 @@
         "work": "God of War (2018) and God of War Ragnarök (2022)",
         "type": "game",
         "note": "Freya is a Vanir witch and former queen of the Valkyries, whose magic Odin tried to corrupt, which fits the Freyja who brought seidr to the gods. But the games make her Odin's ex-wife and Baldur's mother, which merges her with Frigg, and Ragnarök makes Freyr her twin. The sources keep Frigg and Freyja apart, give Freyja the husband Od, and never call her and Freyr twins."
+      },
+      {
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "Odin and Freya together send the valkyrie Lenneth to gather the souls of fallen warriors for the coming war. That fits the Freyja who receives half of the battle-dead; the game, however, puts her in charge of valkyries, which the myths do not."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Freyja is one of the minor gods a Norse player can worship early in a match. Strategy guides list her bonuses as being about cavalry, a game take on a goddess who, in the myths, takes half of those who die in battle."
       },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
@@ -1017,6 +1067,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Freyr is Freya's twin brother (the sources never say they are twins) and leads a Vanir resistance against Odin in Vanaheim. (spoiler) In the final battle he sacrifices himself so the others can escape while Surtr destroys Asgard: a nod to his mythical death at Ragnarok, where Surtr kills him."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Njord is one of the Norse minor gods a player can pick, and the extra campaign The Golden Gift follows two dwarf brothers, Brokk and Eitri, who forge a giant golden boar as an offering to Freyr. That boar is a nod to Gullinbursti, the golden boar the same dwarves make for Freyr in the myths."
       },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
@@ -1236,6 +1291,16 @@
         "note": "Heimdall (Scott Porter) is a smug son of Odin whose foresight makes him feel untouchable. (spoiler) Kratos kills him in Vanaheim, takes the Gjallarhorn and later blows it himself to summon allies to Asgard. In the myths Heimdall blows his own horn at Ragnarok and dies fighting Loki."
       },
       {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Heimdall's Shield is one of the god powers Thora can use. A fitting gift from the gods' guardian, though in the myths his famous piece of gear is a horn, Gjallarhorn, not a shield."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Heimdall is one of the Norse minor gods a player can choose early in a match; strategy guides say his bonuses help towers and ships. That suits the watchman who sees and hears everything, even if the myths give him no army to defend."
+      },
+      {
         "work": "Marvel's Thor films (2011-2017)",
         "type": "film",
         "note": "Idris Elba plays Heimdall, sole guardian of the Bifrost, who can see across all the worlds: very close to Snorri's all-seeing watchman. But this Heimdall gets no Ragnarok duel with Loki: he is killed by Thanos in Avengers: Infinity War (2018)."
@@ -1346,17 +1411,17 @@
       {
         "work": "God of War (2018)",
         "type": "game",
-        "note": "Brok and Sindri, the bickering dwarf brothers who upgrade Kratos's gear, are built on Brokk and Eitri, the smiths of Mjolnir (Sindri is another name some sources give Eitri). The game even sends you to Svartalfheim as the dwarf realm, just as Snorri does."
+        "note": "Brok and Sindri, the bickering dwarf brothers who upgrade Kratos's gear, are built on Brokk and Eitri, the smiths of Mjolnir (Sindri is another name some sources give Eitri). In Alfheim the game also stages an endless war between light and dark elves; Snorri does name both kinds, but he puts the dark elves underground and tells no story of such a war."
       },
       {
-        "work": "God of War (2018)",
+        "work": "Fire Emblem Heroes (2017)",
         "type": "game",
-        "note": "In Alfheim, light elves and dark elves wage an endless war over the Light of Alfheim. Snorri does name both kinds, but he puts the dark elves underground, not in Alfheim, and tells no story of a war between them."
+        "note": "Book IV is set among the Ljosalfar and Dokkalfar, the light and dark elves, and Book V in Nidavellir, a realm the game makes technologically advanced. The names come from Norse lore; the kingdoms, their rulers and their wars are the game's own."
       },
       {
-        "work": "God of War (2018)",
+        "work": "Senua's Saga: Hellblade II (2024)",
         "type": "game",
-        "note": "(spoiler) Kratos's late wife Faye turns out to be a giantess, which makes Atreus part giant, and the game's giants are a vanished people famous for prophecy. The myths do have wise giants and gods with giant mothers, but their giants are also very much present as the gods' main enemies."
+        "note": "In 9th-century Iceland, a volcanic eruption has broken the walls between Midgard and Jotunheim, and giants attack the settlements. (spoiler) The giants Senua faces turn out to have once been humans, changed by grief, fear or betrayal. In the myths the giants are their own ancient race, not cursed humans."
       }
     ]
   },
@@ -1468,12 +1533,17 @@
       {
         "work": "God of War Ragnarök (2022)",
         "type": "game",
-        "note": "(spoiler) Jormungandr is a giant's soul that Atreus places in a small snake; it grows into the World Serpent, and Thor knocks it back in time, which is why Kratos already met it in God of War (2018). In the myths it is simply Loki and Angrboda's son, thrown into the sea by Odin."
+        "note": "(spoiler) Jormungandr is a giant's soul that Atreus places in a small snake, which grows into the World Serpent, and Fenrir is Atreus's old pet wolf, whose soul ends up in the giant wolf Garm. In the myths both are simply Loki's children with Angrboda, and Garm is a separate hound who kills Tyr at Ragnarok."
       },
       {
-        "work": "God of War Ragnarök (2022)",
+        "work": "Tribes of Midgard (2021)",
         "type": "game",
-        "note": "Fenrir is Atreus's old pet wolf; when he dies, his soul ends up in the giant wolf Garm. In the sources Fenrir is Loki's son, and Garm is a separate hound who kills Tyr at Ragnarok."
+        "note": "Loki's children are the game's big seasonal bosses: Fenrir came with the first Saga season, Jormungandr with the second, and later Hel arrived with her icy realm of Niflheim. Each one attacks your village as a giant raid boss; in the myths the gods keep all three locked away until Ragnarok."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Fenrir, Jormungandr and Hel are all playable, so you can fight as each of Loki's three monstrous children. Smite treats them as gods like any others; in the myths they are the gods' most feared enemies."
       },
       {
         "work": "Thor: Ragnarok (2017)",
@@ -1581,9 +1651,14 @@
         "note": "Nine valkyries, cursed by Odin and locked away in hidden chambers, are the game's toughest optional bosses, ending with their queen Sigrun. The myths have plenty of valkyrie names but no valkyrie queen, no curse and no prison."
       },
       {
-        "work": "God of War Ragnarök (2022)",
+        "work": "Valkyrie Profile (1999)",
         "type": "game",
-        "note": "(spoiler) Freya reclaims her old title of valkyrie queen from Gna. In Snorri, Gna is actually one of Frigg's servants, a messenger who rides through sky and sea, and Freyja's link to the battle-dead is her half-share in Folkvang, not a valkyrie crown. The free Valhalla expansion (2023) also turns Odin's hall into a roguelite arena of trials rather than a training ground for Ragnarok."
+        "note": "Lenneth is a valkyrie who visits dying people, gathers the souls of worthy warriors as einherjar and trains them before sending the best to Odin. That is close to the myth's choosers of the slain; the game adds that she and her two sisters share a single body."
+      },
+      {
+        "work": "Valheim (2021)",
+        "type": "game",
+        "note": "You play a dead Viking who must earn a place in Valhalla by defeating the enemies of Odin in a strange tenth world. In the myths the valkyries choose the slain on the battlefield, and there is no second test after death."
       },
       {
         "work": "Thor: Ragnarok (2017)",
@@ -1694,6 +1769,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Kratos, Freya and Mimir visit Urd, Verdandi and Skuld at the Well of Urd, and the sisters warn them that Heimdall is fated to kill Atreus. In a modern twist, Urd explains that their foresight works because people are so predictable; in the Eddas the Norns do not read people, they lay down laws and set the lives of men."
+      },
+      {
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "Lenneth and her sisters Hrist and Silmeria are called the three goddesses of fate, and they share one body, a mix of the valkyries and the three Norns. Hrist is a real valkyrie name from the Eddas, but in the myths the Norns who set fate are Urd, Verdandi and Skuld, and they are not valkyries."
       }
     ]
   },
@@ -1804,6 +1884,11 @@
         "note": "(spoiler) Baldur is the mysterious Stranger: a spell from his mother Freya makes him invulnerable, until a mistletoe arrow in Atreus's quiver breaks it and Kratos kills him. The game merges Freya with Frigg (in the Eddas, Frigg is Baldr's mother and Freyja is a different goddess) and replaces Hod and Loki's plot with Kratos."
       },
       {
+        "work": "Too Human (2008)",
+        "type": "game",
+        "note": "You play Baldur himself, in a science-fiction world where the Aesir are cybernetic gods; he is less machine than the others, which is why the game is called Too Human. In the myths Baldr is the gods' most beloved, and his story is about his death, not about fighting machines."
+      },
+      {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
         "note": "The chapter \"The Death of Balder\" follows Snorri closely: the nightmares, Frigg's oaths, Loki discovering the one weakness and tricking Hod. A great way to hear the story told aloud, especially in Gaiman's own audiobook."
@@ -1910,6 +1995,11 @@
       "Poetic Edda, Voluspa, st. 35"
     ],
     "fiction": [
+      {
+        "work": "Rune (2000)",
+        "type": "game",
+        "note": "An order of warriors, the Odinsblade, guards the runestones Odin made to keep Loki bound, so that he cannot break free and start Ragnarok. The myths bind Loki in a cave with his son's entrails under a dripping snake; the runestones and the guardian order are the game's own."
+      },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
@@ -2024,14 +2114,19 @@
     ],
     "fiction": [
       {
-        "work": "God of War (2018)",
-        "type": "game",
-        "note": "The ending sets up the Fimbulwinter as a three-year winter, right in line with the myth. The twist is the cause: Mimir explains that Baldur's death triggered it early, nearly a century ahead of schedule, so in the game the end of the world is set off by something Kratos did."
-      },
-      {
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "(spoiler) Kratos himself kills Heimdall and blows Gjallarhorn, Surtr destroys Asgard, Odin is killed by Kratos's side, Thor dies at Odin's hand, and Freyr sacrifices himself. In the Eddas, Loki and Heimdall kill each other, Fenrir swallows Odin, Thor and the serpent kill each other, and Surtr burns the whole world, not just Asgard."
+      },
+      {
+        "work": "The Banner Saga (2014)",
+        "type": "game",
+        "note": "The sun has stopped in the sky, leaving the world in endless twilight, and a gigantic serpent shakes the land with earthquakes; (spoiler) it says it was meant to swallow what is left of the world. The game borrows Ragnarok's dying sun and world serpent, but builds its own peoples and story around them."
+      },
+      {
+        "work": "The Elder Scrolls V: Skyrim (2011)",
+        "type": "game",
+        "note": "The main quest is about Alduin the World-Eater, a dragon prophesied to return and destroy the world; the hero follows him to Sovngarde, the afterlife of the Nords, where he feeds on the souls of the dead. The end-of-the-world monster feels very Norse, but Skyrim's world, gods and prophecy are its own."
       },
       {
         "work": "Thor: Ragnarok (2017)",
@@ -2152,6 +2247,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "(spoiler) After Asgard falls, the other realms carry on, the surviving Aesir make peace with the Vanir in Vanaheim, and Thor's daughter Thrud takes up Mjolnir. In the myths the hammer passes to Thor's sons Modi and Magni, both of whom the God of War series killed off back in 2018."
+      },
+      {
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "(spoiler) The valkyrie Maria discovers that Odin is gathering souls so he can escape to a new world before Ragnarok destroys this one, and the endings change depending on her choices. In the myths no god flees: a new green world rises from the sea after the battle, and only a few gods and two humans survive to live in it."
       }
     ]
   }

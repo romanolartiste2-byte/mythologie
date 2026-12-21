@@ -103,17 +103,17 @@
       {
         "work": "God of War (2018)",
         "type": "game",
-        "note": "Brok and Sindri, the bickering dwarf brothers who upgrade Kratos's gear, are built on Brokk and Eitri, the smiths of Mjolnir (Sindri is another name some sources give Eitri). The game even sends you to Svartalfheim as the dwarf realm, just as Snorri does."
+        "note": "Brok and Sindri, the bickering dwarf brothers who upgrade Kratos's gear, are built on Brokk and Eitri, the smiths of Mjolnir (Sindri is another name some sources give Eitri). In Alfheim the game also stages an endless war between light and dark elves; Snorri does name both kinds, but he puts the dark elves underground and tells no story of such a war."
       },
       {
-        "work": "God of War (2018)",
+        "work": "Fire Emblem Heroes (2017)",
         "type": "game",
-        "note": "In Alfheim, light elves and dark elves wage an endless war over the Light of Alfheim. Snorri does name both kinds, but he puts the dark elves underground, not in Alfheim, and tells no story of a war between them."
+        "note": "Book IV is set among the Ljosalfar and Dokkalfar, the light and dark elves, and Book V in Nidavellir, a realm the game makes technologically advanced. The names come from Norse lore; the kingdoms, their rulers and their wars are the game's own."
       },
       {
-        "work": "God of War (2018)",
+        "work": "Senua's Saga: Hellblade II (2024)",
         "type": "game",
-        "note": "(spoiler) Kratos's late wife Faye turns out to be a giantess, which makes Atreus part giant, and the game's giants are a vanished people famous for prophecy. The myths do have wise giants and gods with giant mothers, but their giants are also very much present as the gods' main enemies."
+        "note": "In 9th-century Iceland, a volcanic eruption has broken the walls between Midgard and Jotunheim, and giants attack the settlements. (spoiler) The giants Senua faces turn out to have once been humans, changed by grief, fear or betrayal. In the myths the giants are their own ancient race, not cursed humans."
       }
     ]
   },
@@ -225,12 +225,17 @@
       {
         "work": "God of War Ragnarök (2022)",
         "type": "game",
-        "note": "(spoiler) Jormungandr is a giant's soul that Atreus places in a small snake; it grows into the World Serpent, and Thor knocks it back in time, which is why Kratos already met it in God of War (2018). In the myths it is simply Loki and Angrboda's son, thrown into the sea by Odin."
+        "note": "(spoiler) Jormungandr is a giant's soul that Atreus places in a small snake, which grows into the World Serpent, and Fenrir is Atreus's old pet wolf, whose soul ends up in the giant wolf Garm. In the myths both are simply Loki's children with Angrboda, and Garm is a separate hound who kills Tyr at Ragnarok."
       },
       {
-        "work": "God of War Ragnarök (2022)",
+        "work": "Tribes of Midgard (2021)",
         "type": "game",
-        "note": "Fenrir is Atreus's old pet wolf; when he dies, his soul ends up in the giant wolf Garm. In the sources Fenrir is Loki's son, and Garm is a separate hound who kills Tyr at Ragnarok."
+        "note": "Loki's children are the game's big seasonal bosses: Fenrir came with the first Saga season, Jormungandr with the second, and later Hel arrived with her icy realm of Niflheim. Each one attacks your village as a giant raid boss; in the myths the gods keep all three locked away until Ragnarok."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Fenrir, Jormungandr and Hel are all playable, so you can fight as each of Loki's three monstrous children. Smite treats them as gods like any others; in the myths they are the gods' most feared enemies."
       },
       {
         "work": "Thor: Ragnarok (2017)",
@@ -338,9 +343,14 @@
         "note": "Nine valkyries, cursed by Odin and locked away in hidden chambers, are the game's toughest optional bosses, ending with their queen Sigrun. The myths have plenty of valkyrie names but no valkyrie queen, no curse and no prison."
       },
       {
-        "work": "God of War Ragnarök (2022)",
+        "work": "Valkyrie Profile (1999)",
         "type": "game",
-        "note": "(spoiler) Freya reclaims her old title of valkyrie queen from Gna. In Snorri, Gna is actually one of Frigg's servants, a messenger who rides through sky and sea, and Freyja's link to the battle-dead is her half-share in Folkvang, not a valkyrie crown. The free Valhalla expansion (2023) also turns Odin's hall into a roguelite arena of trials rather than a training ground for Ragnarok."
+        "note": "Lenneth is a valkyrie who visits dying people, gathers the souls of worthy warriors as einherjar and trains them before sending the best to Odin. That is close to the myth's choosers of the slain; the game adds that she and her two sisters share a single body."
+      },
+      {
+        "work": "Valheim (2021)",
+        "type": "game",
+        "note": "You play a dead Viking who must earn a place in Valhalla by defeating the enemies of Odin in a strange tenth world. In the myths the valkyries choose the slain on the battlefield, and there is no second test after death."
       },
       {
         "work": "Thor: Ragnarok (2017)",
@@ -451,6 +461,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Kratos, Freya and Mimir visit Urd, Verdandi and Skuld at the Well of Urd, and the sisters warn them that Heimdall is fated to kill Atreus. In a modern twist, Urd explains that their foresight works because people are so predictable; in the Eddas the Norns do not read people, they lay down laws and set the lives of men."
+      },
+      {
+        "work": "Valkyrie Profile (1999)",
+        "type": "game",
+        "note": "Lenneth and her sisters Hrist and Silmeria are called the three goddesses of fate, and they share one body, a mix of the valkyries and the three Norns. Hrist is a real valkyrie name from the Eddas, but in the myths the Norns who set fate are Urd, Verdandi and Skuld, and they are not valkyries."
       }
     ]
   },
@@ -561,6 +576,11 @@
         "note": "(spoiler) Baldur is the mysterious Stranger: a spell from his mother Freya makes him invulnerable, until a mistletoe arrow in Atreus's quiver breaks it and Kratos kills him. The game merges Freya with Frigg (in the Eddas, Frigg is Baldr's mother and Freyja is a different goddess) and replaces Hod and Loki's plot with Kratos."
       },
       {
+        "work": "Too Human (2008)",
+        "type": "game",
+        "note": "You play Baldur himself, in a science-fiction world where the Aesir are cybernetic gods; he is less machine than the others, which is why the game is called Too Human. In the myths Baldr is the gods' most beloved, and his story is about his death, not about fighting machines."
+      },
+      {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
         "note": "The chapter \"The Death of Balder\" follows Snorri closely: the nightmares, Frigg's oaths, Loki discovering the one weakness and tricking Hod. A great way to hear the story told aloud, especially in Gaiman's own audiobook."
@@ -667,6 +687,11 @@
       "Poetic Edda, Voluspa, st. 35"
     ],
     "fiction": [
+      {
+        "work": "Rune (2000)",
+        "type": "game",
+        "note": "An order of warriors, the Odinsblade, guards the runestones Odin made to keep Loki bound, so that he cannot break free and start Ragnarok. The myths bind Loki in a cave with his son's entrails under a dripping snake; the runestones and the guardian order are the game's own."
+      },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
@@ -781,14 +806,19 @@
     ],
     "fiction": [
       {
-        "work": "God of War (2018)",
-        "type": "game",
-        "note": "The ending sets up the Fimbulwinter as a three-year winter, right in line with the myth. The twist is the cause: Mimir explains that Baldur's death triggered it early, nearly a century ahead of schedule, so in the game the end of the world is set off by something Kratos did."
-      },
-      {
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "(spoiler) Kratos himself kills Heimdall and blows Gjallarhorn, Surtr destroys Asgard, Odin is killed by Kratos's side, Thor dies at Odin's hand, and Freyr sacrifices himself. In the Eddas, Loki and Heimdall kill each other, Fenrir swallows Odin, Thor and the serpent kill each other, and Surtr burns the whole world, not just Asgard."
+      },
+      {
+        "work": "The Banner Saga (2014)",
+        "type": "game",
+        "note": "The sun has stopped in the sky, leaving the world in endless twilight, and a gigantic serpent shakes the land with earthquakes; (spoiler) it says it was meant to swallow what is left of the world. The game borrows Ragnarok's dying sun and world serpent, but builds its own peoples and story around them."
+      },
+      {
+        "work": "The Elder Scrolls V: Skyrim (2011)",
+        "type": "game",
+        "note": "The main quest is about Alduin the World-Eater, a dragon prophesied to return and destroy the world; the hero follows him to Sovngarde, the afterlife of the Nords, where he feeds on the souls of the dead. The end-of-the-world monster feels very Norse, but Skyrim's world, gods and prophecy are its own."
       },
       {
         "work": "Thor: Ragnarok (2017)",
@@ -909,6 +939,11 @@
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "(spoiler) After Asgard falls, the other realms carry on, the surviving Aesir make peace with the Vanir in Vanaheim, and Thor's daughter Thrud takes up Mjolnir. In the myths the hammer passes to Thor's sons Modi and Magni, both of whom the God of War series killed off back in 2018."
+      },
+      {
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "(spoiler) The valkyrie Maria discovers that Odin is gathering souls so he can escape to a new world before Ragnarok destroys this one, and the endings change depending on her choices. In the myths no god flees: a new green world rises from the sea after the battle, and only a few gods and two humans survive to live in it."
       }
     ]
   }

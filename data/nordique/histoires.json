@@ -22,6 +22,11 @@
         "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
         "note": "In the Jotunheim chapter of Eivor's visions, you play Havi (Odin) and reach Mimir's well, where Mimir tells him he must sacrifice part of himself, and Havi gives up his eye. The game keeps the bargain but changes the motive: Havi is after a way to survive Ragnarok, not wisdom for its own sake."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Mimir's Wells are spots where Thora refills her god powers. A nice nod to the well of wisdom where Odin gave his eye, except that in the game the well gives its power for free."
       }
     ]
   },
@@ -39,14 +44,19 @@
     "source": "Poetic Edda, Havamal st. 138-141",
     "fiction": [
       {
-        "work": "American Gods (2001)",
-        "type": "book",
-        "note": "In Neil Gaiman's novel, Shadow Moon holds a vigil for Mr. Wednesday (Odin) by re-enacting this ordeal: he is tied to a tree in Virginia for nine days. Gaiman moves the sacrifice to modern America and puts a mortal on the tree; in the Havamal, it is Odin who hangs there, offered to himself."
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Each giant Thora fights is named after a rune (Jera, Fe, Isa, Hagalaz, Kaunan), and every level hides a rune she must reach to move on. Odin won the runes by hanging nine nights on the tree; Thora simply finds them on the ground."
       },
       {
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Odin's hunger for knowledge drives the whole plot: he wants an ancient mask he believes will grant limitless knowledge. Same obsession as in the Havamal, but no tree and no self-sacrifice: this Odin gets Atreus to piece the mask together for him."
+      },
+      {
+        "work": "American Gods (2001)",
+        "type": "book",
+        "note": "In Neil Gaiman's novel, Shadow Moon holds a vigil for Mr. Wednesday (Odin) by re-enacting this ordeal: he is tied to a tree in Virginia for nine days. Gaiman moves the sacrifice to modern America and puts a mortal on the tree; in the Havamal, it is Odin who hangs there, offered to himself."
       }
     ]
   },
@@ -133,14 +143,14 @@
         "note": "Brok and Sindri, the bickering dwarf brothers who upgrade Kratos's gear, echo Brokk and his brother Eitri (whom some versions call Sindri). In the game they forged Mjolnir for Thor and also Kratos's Leviathan Axe, originally made for his wife Faye; in the myth, Mjolnir comes out of Loki's wager, and the axe is an invention."
       },
       {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "The extra campaign The Golden Gift follows Brokk and Eitri as they forge a giant golden boar as an offering to Freyr, and (spoiler) a villain steals it and hides it in Loki's fortress. In the myths the same two dwarves make the golden boar Gullinbursti for Freyr, during the contest Loki tries to sabotage."
+      },
+      {
         "work": "Avengers: Infinity War (2018)",
         "type": "film",
         "note": "Thor travels to Nidavellir, where the dwarf king Eitri (Peter Dinklage, shown at giant size) forges him a new weapon, Stormbreaker. The smith's name comes straight from this myth; the giant dwarf and the axe are pure Marvel."
-      },
-      {
-        "work": "Norse Mythology (2017)",
-        "type": "book",
-        "note": "Neil Gaiman's chapter \"The Treasures of the Gods\" retells the whole contest, from Sif's stolen hair to Loki's sewn-up lips."
       }
     ]
   },
@@ -302,9 +312,14 @@
         "note": "(Spoiler) Fenrir is Atreus's beloved pet wolf; when he dies, Atreus and Kratos move his soul into the giant wolf Garm. In the myths, Fenrir is Loki's son with Angrboda, not a pet, and the gods bind him because they fear him. The game's nod: Atreus's giant name is Loki."
       },
       {
-        "work": "Thor: Ragnarok (2017)",
-        "type": "film",
-        "note": "Fenris is Hela's giant wolf, raised from the dead with her ancient army. Marvel makes the wolf her pet; in the myths, Fenrir and Hel are siblings, both children of Loki."
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "In Eivor's visions of Asgard, Odin imprisons Fenrir because the wolf is fated to kill him, and the seeress shows a vision of a man losing his arm before a giant wolf devours him. Fear of the prophecy is true to the myths; in the Eddas, though, the gods bind Fenrir with the ribbon Gleipnir and it is Tyr who loses a hand."
+      },
+      {
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "(spoiler) Fenrir is free and secretly working against Odin, and depending on your choices the valkyrie Maria may end up fighting him. In the myths Fenrir stays bound until Ragnarok, when he breaks loose and swallows Odin."
       },
       {
         "work": "Norse Mythology (2017)",
@@ -334,6 +349,11 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "Idunn Apples are the collectibles hidden in chests that raise Kratos's maximum health, and they return in God of War Ragnarök. A nice nod to the apples that keep the gods young, but in the game they are loot; the myth's kidnapping story plays no part."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Ithunn's Apples are hidden in secret places, and each one permanently increases Thora's health. The same idea as in God of War: the apples that keep the gods young become a health upgrade, and Idunn's kidnapping plays no part."
       },
       {
         "work": "Norse Mythology (2017)",
@@ -391,6 +411,11 @@
         "work": "The Ship of the Dead (2017)",
         "type": "book",
         "note": "In Rick Riordan's third Magnus Chase novel, Njord is the hero's grandfather and helps the crew escape from Aegir's court; later Skadi, described as Njord's ex-wife, rescues them from freezing to death. Riordan picks up the couple where Snorri leaves them: apart, each in their own landscape."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "According to fan guides, an Odin player reaching the Heroic Age must choose between Njord and Skadi as minor gods. A funny echo of a couple who could never agree on where to live."
       }
     ]
   },
@@ -535,6 +560,11 @@
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
         "note": "The chapter \"The Last Days of Loki\" retells this flyting and follows it straight into Loki's capture and punishment, bound with the guts of his son Narfi under a dripping serpent, just as in the sources."
+      },
+      {
+        "work": "The Ship of the Dead (2017)",
+        "type": "book",
+        "note": "Rick Riordan's third Magnus Chase novel ends with a flyting, a contest of insults against Loki, which the hero can only win with Kvasir's mead. It turns this poem around: here Loki is the one who gets out-insulted."
       }
     ]
   },
@@ -559,14 +589,24 @@
     "source": "Snorri's Edda, Gylfaginning ch. 49",
     "fiction": [
       {
-        "work": "God of War (2018)",
+        "work": "Hellblade: Senua's Sacrifice (2017)",
         "type": "game",
-        "note": "(Spoiler) Baldur is invulnerable thanks to a spell cast by his mother Freya, and mistletoe is his one weakness, a direct nod to Snorri. But he dies at Kratos's hands, not from Hod's mistletoe dart, and no Hermod rides to Hel to bargain for him. His death sets off Fimbulwinter instead."
+        "note": "Senua, a Pictish warrior, travels to Helheim to win back the soul of the man she loved from the goddess Hela, crossing a bridge into her realm after fighting the fire giant Surtr. Like Hermod, she goes to Hel to bring someone back; unlike him, she fights instead of bargaining."
+      },
+      {
+        "work": "Assassin's Creed Valhalla: The Forgotten Saga (2022)",
+        "type": "game",
+        "note": "Odin himself fights his way to Hel's fortress to demand that she bring Baldr back, and (spoiler) Baldr reveals that he planned his own death to survive Ragnarok. In the myths it is Hermod who rides to Hel, and Hel's answer is a test: all things must weep for Baldr."
       },
       {
         "work": "Assassin's Creed Valhalla: Dawn of Ragnarök (2022)",
         "type": "game",
         "note": "Here it is Odin himself (as Havi) who goes on a quest to rescue his son Baldr, who is held by the fire giant Surtr in Svartalfheim. In the myths, Hermod makes the journey, Baldr is in Hel, and Surtr has nothing to do with it."
+      },
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "(Spoiler) Baldur is invulnerable thanks to a spell cast by his mother Freya, and mistletoe is his one weakness, a direct nod to Snorri. But he dies at Kratos's hands, not from Hod's mistletoe dart, and no Hermod rides to Hel to bargain for him. His death sets off Fimbulwinter instead."
       }
     ]
   },
@@ -587,6 +627,16 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "One of the Jotnar shrines in the Wildwoods is devoted to Skoll and Hati, and its lore makes Odin the one who set the wolves on the sun and moon with his magic, to keep them moving and to hold the trigger of Ragnarok. Snorri never says who sent the wolves: in his version, the gods only put Sol and Mani in the sky to punish their father's pride."
+      },
+      {
+        "work": "The Banner Saga (2014)",
+        "type": "game",
+        "note": "The whole game takes place under a sun that has stopped moving, leaving the world stuck in twilight. In the myths the sun runs fast because the wolf Skoll is chasing it; a sun that stops is the game's own frightening idea."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Sol, the sun goddess, is a playable character in this game where you fight as gods. In the myths Sol is the girl who drives the sun's chariot across the sky, with the wolf Skoll at her heels."
       }
     ]
   },
@@ -602,7 +652,13 @@
     ],
     "lecon": "heimdall",
     "source": "Poetic Edda, Rigsthula (the prose introduction identifies Rig with Heimdall)",
-    "fiction": []
+    "fiction": [
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "The story campaign's hero is a prince named Rig, who wants to avenge his father, the High King. He only borrows the name: in the Rigsthula, Rig is Heimdall in disguise, and it is his descendant who becomes the first king."
+      }
+    ]
   },
   {
     "id": "rancon-otr",
@@ -622,6 +678,16 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "Fafnir and Otr are names given to dragons trapped in Midgard, which Kratos can set free, and Mimir's lore says Fafnir was turned into a dragon by his greed, an echo of this myth. But the game drops Hreidmar's ransom, the otter skin and Andvari's cursed ring, and its Otr is a dragon, not an otter."
+      },
+      {
+        "work": "Smite (2014)",
+        "type": "game",
+        "note": "Fafnir is a playable dwarf who can turn into a dragon, true to the myth where greed for Otr's ransom turns him into a dragon guarding the gold. Smite makes him a god among gods; in the myths he is Hreidmar's son, who kills his own father for the treasure."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "Senua earns a legendary sword called Gramr, strong enough to kill the goddess Hela. In the legends, Gram is the sword Sigurd uses to kill the dragon Fafnir, which brings this cursed treasure's story to its end."
       }
     ]
   },
@@ -640,6 +706,11 @@
     "lecon": "creation",
     "source": "Snorri's Edda, Gylfaginning ch. 8-9",
     "fiction": [
+      {
+        "work": "Fire Emblem Heroes (2017)",
+        "type": "game",
+        "note": "The whole story starts with a war between two kingdoms named Askr and Embla, and the player fights for Askr. In the myths Ask and Embla are the first man and woman, a couple, not rival nations."
+      },
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
@@ -665,6 +736,16 @@
         "work": "God of War (2018) and God of War Ragnarök (2022)",
         "type": "game",
         "note": "Odin's ravens are glowing green birds hidden all over the realms, the Allfather's spies, and shooting them down is a collectible hunt (51 in the 2018 game, earning the trophy \"Allfather Blinded\"). The myths give Odin only two ravens, Thought and Memory, scouts he sends out himself rather than a swarm of spies."
+      },
+      {
+        "work": "Valheim (2021)",
+        "type": "game",
+        "note": "The ravens Hugin and Munin give the player occasional hints, like a tutorial. In the myths they fly over the world every morning to bring news back to Odin, not to help mortals."
+      },
+      {
+        "work": "Munin (2014)",
+        "type": "game",
+        "note": "In this puzzle game, Munin, Odin's raven messenger, has lost her wings to Loki and must walk on two legs to get her feathers back. The myths give the ravens no adventures of their own: they are Odin's scouts, nothing more."
       },
       {
         "work": "American Gods by Neil Gaiman (2001)",
@@ -696,6 +777,16 @@
         "work": "Smite (2014)",
         "type": "game",
         "note": "Ratatoskr is a playable god, a scrappy squirrel assassin built around a magic acorn he upgrades during the match. The acorn is pure game invention: the sources give him nothing but his running and his gossip."
+      },
+      {
+        "work": "Northgard (2018)",
+        "type": "game",
+        "note": "Ratatoskr, Clan of the Squirrel is a paid clan whose people gather ingredients and cook meals instead of holding feasts. The squirrel only lends its name: its job carrying insults up and down the World Tree plays no part."
+      },
+      {
+        "work": "La-Mulana 2 (2018)",
+        "type": "game",
+        "note": "Ratatoskr is a recurring boss, and (spoiler) he turns out to be an illusion created by Hraesvelgr, a name the Eddas give to a giant in eagle form. In the myths Ratatosk is a real squirrel running between the eagle at the top of the tree and Nidhogg at its roots."
       }
     ]
   },

@@ -2,7 +2,7 @@
 /* Le Puits de Mímir : moteur de l'appli. Données dans data/<mythologie>/*.json */
 const MYTHO = 'nordique';
 const KEY = 'mytho-' + MYTHO + '-v1';
-const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {}, liens: {} };
+const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {}, liens: {}, jeu: {} };
 const app = document.getElementById('app');
 const toastEl = document.getElementById('toast');
 
@@ -71,7 +71,7 @@ const SPECIAUX = [
   { txt: 'Explore all 9 worlds on the Yggdrasil map', ok: () => Object.keys(S.mondes).length >= 9 },
   { txt: 'Guess 10 characters in Who Am I?', ok: () => S.qsj >= 10 },
   { txt: 'Review 50 flashcards', ok: () => S.revues >= 50 },
-  { txt: 'Score 16/20 or more on the Ragnarok quiz', ok: () => S.ragnarok >= 16 }
+  { txt: 'Defeat Surtr at the final gate', ok: () => S.ragnarok >= 16 }
 ];
 function runesEtat() {
   const nL = Math.min(D.lecons.length, D.runes.length - SPECIAUX.length);
@@ -84,8 +84,244 @@ function verifRunes() {
   const nouvelles = runesEtat().filter(r => r.ok && !S.runesVues.includes(r.nom));
   if (!nouvelles.length) return;
   nouvelles.forEach(r => S.runesVues.push(r.nom)); save();
-  const r = nouvelles[0];
-  toast(`<b>${esc(r.rune)}</b> Rune ${esc(r.nom)} unlocked!`);
+  nouvelles.forEach(r => notif(`Rune unlocked: ${esc(r.rune)} ${esc(r.nom)}`, esc(r.sens || '')));
+}
+
+/* ---------- Le Système : niveaux, stats, quêtes du jour (profil commun à toutes les mythologies) ---------- */
+const JKEY = 'mytho-joueur-v1';
+let J = {};
+try { J = JSON.parse(localStorage.getItem(JKEY)) || {}; } catch (e) { J = {}; }
+J.xp ??= 0; J.pts ??= 0; J.stats ??= { val: 10, wis: 10, vit: 10, cun: 10 }; J.streak ??= 0; J.best ??= 0; J.last ??= null;
+J.daily ??= null; J.titres ??= []; J.titre ??= ''; J.gates ??= {}; J.nom ??= ''; J.total ??= { bonnes: 0, boss: 0, quetes: 0 };
+const saveJ = () => { try { localStorage.setItem(JKEY, JSON.stringify(J)); } catch (e) {} };
+const need = L => 30 + 10 * L + Math.floor(L * L / 10);
+function niveau(xp = J.xp) { let L = 1, x = xp; while (L < 100 && x >= need(L)) { x -= need(L); L++; } return { L, x, n: L < 100 ? need(L) : 0 }; }
+const GRADES = [[100, 'SSS'], [80, 'SS'], [60, 'S'], [40, 'A'], [30, 'B'], [20, 'C'], [10, 'D'], [1, 'E']];
+const grade = L => GRADES.find(([n]) => L >= n)[1];
+const rang = L => [...(D.jeu.rangs || [])].reverse().find(r => L >= r.niveau) || { nom: 'Hunter', desc: '' };
+const STATS = {
+  val: ['Valor', 'STR', 'Each point adds damage to your strikes on bosses.'],
+  wis: ['Wisdom', 'INT', 'Every 4 points add 1 second to answer in a boss fight.'],
+  vit: ['Vitality', 'VIT', 'Every 8 points above 10 add 1 heart in boss fights.'],
+  cun: ['Cunning', 'AGI', 'Every 6 points above 10 give 1 Insight: wipes out 2 wrong answers.']
+};
+const effets = () => ({ dmg: 14 + Math.round((J.stats.val - 10) * 1.2), temps: 12 + Math.floor((J.stats.wis - 10) / 4), coeurs: 3 + Math.floor((J.stats.vit - 10) / 8), astuces: Math.floor((J.stats.cun - 10) / 6) });
+
+function systeme(titre, corps) {
+  toastEl.innerHTML = `<span class="sys-h">◆ SYSTEM</span><b>${titre}</b>${corps ? `<span>${corps}</span>` : ''}`;
+  toastEl.classList.add('vu', 'sys');
+  clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.classList.remove('vu', 'sys'), 4200);
+}
+const fileSys = []; let sysOcc = false;
+function notif(t, c) { fileSys.push([t, c]); if (!sysOcc) defile(); }
+function defile() { const n = fileSys.shift(); if (!n) { sysOcc = false; return; } sysOcc = true; systeme(...n); setTimeout(defile, 2600); }
+
+function gainXP(n, raison) {
+  if (!n) return;
+  const avant = niveau().L, rAvant = rang(avant).nom;
+  J.xp += n; const apres = niveau().L;
+  if (apres > avant) {
+    J.pts += 3 * (apres - avant); saveJ();
+    notif(`Level up! Lv. ${apres}`, `+${3 * (apres - avant)} stat points to spend. You are getting stronger.`);
+    if (rang(apres).nom !== rAvant) notif(`New rank: ${esc(rang(apres).nom)}`, esc(rang(apres).desc));
+    if (grade(apres) !== grade(avant)) notif(`Hunter grade ${grade(apres)}`, 'Harder gates are now within your reach.');
+  } else saveJ();
+  majHud();
+  if (raison) { const f = document.createElement('div'); f.className = 'xpflot'; f.textContent = `+${n} XP`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
+}
+
+/* Quêtes du jour */
+const jourN = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5); };
+const QPOOL = [
+  { id: 'bonnes', n: 15, txt: 'Answer {n} questions correctly' },
+  { id: 'lecon', n: 1, txt: 'Clear {n} lesson (new or replayed)' },
+  { id: 'histoire', n: 1, txt: 'Read {n} story' },
+  { id: 'revue', n: 15, txt: 'Review {n} flashcards' },
+  { id: 'boss', n: 1, txt: 'Clear {n} gate (boss fight)' },
+  { id: 'qsj', n: 3, txt: 'Unmask {n} characters in Who am I?' },
+  { id: 'combo', n: 5, txt: 'Land a {n}-hit combo on a boss' }
+];
+function quetes() {
+  const j = jourN();
+  if (J.daily?.jour === j) return J.daily;
+  // Série : le dernier jour complet était hier = on continue ; avant-hier = quête de pénalité ; plus vieux = série perdue
+  const ecart = J.last == null ? null : j - J.last;
+  let penalite = false;
+  if (ecart === 2 && J.streak > 0) penalite = true;
+  else if (ecart != null && ecart > 2) J.streak = 0;
+  let s = j * 9301 + 49297; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  const autres = QPOOL.slice(1).map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 3);
+  const lv = niveau().L, mult = lv >= 40 ? 2 : lv >= 20 ? 1.5 : 1;
+  J.daily = { jour: j, bonus: false, penalite: penalite ? { fait: false } : null,
+    q: [QPOOL[0], ...autres].map(q => ({ id: q.id, txt: q.txt, n: q.id === 'lecon' || q.id === 'boss' || q.id === 'histoire' ? q.n : Math.round(q.n * mult), p: 0 })) };
+  saveJ(); return J.daily;
+}
+function evt(id, k = 1) {
+  const d = quetes(); let chg = false;
+  d.q.forEach(q => { if (q.id === id && q.p < q.n) { q.p = id === 'combo' ? Math.max(q.p, k) : Math.min(q.n, q.p + k); chg = true; if (q.p >= q.n) { J.total.quetes++; notif('Quest complete', esc(q.txt.replace('{n}', q.n)) + ' · +40 XP'); gainXP(40); } } });
+  if (id === 'sansdegat' && d.penalite && !d.penalite.fait) { d.penalite.fait = true; chg = true; notif('Penalty quest cleared', 'Your streak is saved.'); J.last = jourN() - 1; }
+  if (!d.bonus && d.q.every(q => q.p >= q.n)) {
+    d.bonus = true; chg = true;
+    if (J.last !== jourN()) { J.streak = (J.last === jourN() - 1 ? J.streak : 0) + 1; J.best = Math.max(J.best, J.streak); J.last = jourN(); }
+    J.pts += 1; notif('Daily quests: all clear!', `+100 XP · +1 stat point · Streak: ${J.streak} day${J.streak > 1 ? 's' : ''}`); gainXP(100);
+  }
+  if (chg) { saveJ(); majHud(); const p = document.getElementById('panQ'); if (p) p.outerHTML = panneauQuetes(); }
+}
+function panneauQuetes() {
+  const d = quetes();
+  return `<section class="syswin" id="panQ"><p class="sys-h">◆ SYSTEM · DAILY QUESTS</p>
+  <ul class="qlist">${d.q.map(q => `<li class="${q.p >= q.n ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))}</span><b>${q.p}/${q.n}</b><i style="width:${q.p / q.n * 100}%"></i></li>`).join('')}</ul>
+  ${d.penalite ? `<p class="penal ${d.penalite.fait ? 'ok' : ''}">⚠ PENALTY QUEST: you missed a day. Clear a gate without losing a single heart to save your ${J.streak}-day streak.${d.penalite.fait ? ' · CLEARED' : ''}</p>` : ''}
+  <p class="sys-pied">${d.bonus ? 'All clear. Come back tomorrow for new quests.' : 'Clear all four: +100 XP, +1 stat point, and your streak grows.'} · Streak 🔥 ${J.streak}</p></section>`;
+}
+
+/* HUD dans l'en-tête */
+function majHud() {
+  const h = document.getElementById('hud'); if (!h || !D.jeu.rangs) return;
+  const { L, x, n } = niveau();
+  h.innerHTML = `<span class="g g-${grade(L)}">${grade(L)}</span><span class="lv">Lv.${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}`;
+}
+
+/* Fenêtre de statut */
+function vStatut() {
+  const { L, x, n } = niveau(), r = rang(L), e = effets();
+  const proch = (D.jeu.rangs || []).find(k => k.niveau > L);
+  return `<section class="syswin statut"><p class="sys-h">◆ SYSTEM · STATUS</p>
+    <div class="st-tete"><span class="g big g-${grade(L)}">${grade(L)}</span><div>
+      <p class="st-nom"><input id="nomJ" maxlength="24" value="${esc(J.nom)}" placeholder="Name your hunter" aria-label="Hunter name"></p>
+      <p class="st-rang">${esc(r.nom)}${J.titre ? ` · <em>“${esc(J.titre)}”</em>` : ''}</p><p class="meta">${esc(r.desc)}</p></div></div>
+    <p class="st-lv">Level <b>${L}</b>${L < 100 ? ` · ${x}/${n} XP to level ${L + 1}` : ' · MAX'}</p><div class="barre sysbar"><i style="width:${n ? x / n * 100 : 100}%"></i></div>
+    ${proch ? `<p class="meta">Next rank: <b>${esc(proch.nom)}</b> at level ${proch.niveau}</p>` : ''}
+    <h2>Stats ${J.pts ? `<span class="pts">${J.pts} point${J.pts > 1 ? 's' : ''} to spend</span>` : ''}</h2>
+    <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
+    <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
+    <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
+    <h2>Records</h2><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
+  </section>${panneauQuetes()}
+  <h2>The ranks</h2><ol class="rangs">${(D.jeu.rangs || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
+}
+
+/* ---------- Leçon en étapes ---------- */
+function etapes(l) {
+  const cartes = [{ t: 'intro' }];
+  const paras = [];
+  (l.sections || []).forEach((s, k) => String(s.texte || '').split(/\n\s*\n/).filter(p => p.trim()).forEach((p, i) => paras.push({ t: 'texte', h: i === 0 ? s.titre : '', p, video: k === 0 && i === 0 })));
+  const qs = l.quiz || [], pas = Math.max(2, Math.floor(paras.length / Math.max(1, qs.length)));
+  let qi = 0;
+  paras.forEach((c, i) => { cartes.push(c); if ((i + 1) % pas === 0 && qi < qs.length) cartes.push({ t: 'q', q: qs[qi++] }); });
+  while (qi < qs.length) cartes.push({ t: 'q', q: qs[qi++] });
+  if (l.a_retenir?.length) cartes.push({ t: 'retenir' });
+  cartes.push({ t: 'fin' });
+  return cartes;
+}
+let LE = null;
+function vLeconJeu(id) {
+  const l = L(id); if (!l) return v404();
+  LE = { l, c: etapes(l), i: 0, bons: 0, total: (l.quiz || []).length, rep: false };
+  return `<div class="jeu-l"><div class="jl-top"><a class="retour" href="#parcours" aria-label="Quit the lesson">✕</a><div class="barre jl-bar"><i id="jlBar"></i></div><span class="meta" id="jlN"></span></div><div id="carteL" class="carteL"></div></div>`;
+}
+function carteLecon() {
+  const el = document.getElementById('carteL'); if (!el || !LE) return;
+  const { l, c, i } = LE, k = c[i];
+  document.getElementById('jlBar').style.width = (i / (c.length - 1) * 100) + '%';
+  document.getElementById('jlN').textContent = `${i + 1}/${c.length}`;
+  const suite = (txt = 'Continue') => `<button class="btn suiv" id="jlSuiv">${txt}</button>`;
+  let h = '';
+  if (k.t === 'intro') h = `${figure('lecon:' + l.id, 'hero')}<p class="meta">${esc(D.jeu.chapitres?.[l.chapitre] || '')} · Lesson ${D.lecons.indexOf(l) + 1}</p><h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p><p class="meta">${c.length - 2} cards · ${LE.total} questions · up to ${60 + LE.total * 5} XP</p>${suite('Start')}<p><a class="meta" href="#article-${esc(l.id)}">Prefer to read it as an article?</a></p>`;
+  else if (k.t === 'texte') h = `${k.h ? `<p class="sur">${esc(k.h)}</p>` : ''}<div class="para">${fmt(k.p)}</div>${k.video ? videos('lecon:' + l.id) : ''}${suite()}`;
+  else if (k.t === 'q') { LE.ord = shuffle(k.q.choix.map((_, j) => j)); h = `<p class="sur">Question</p><p class="q">${inl(k.q.q)}</p><div class="choix">${LE.ord.map(j => `<button data-k="${j}">${esc(k.q.choix[j])}</button>`).join('')}</div><div id="jlExp"></div>`; }
+  else if (k.t === 'retenir') h = `<p class="sur">Key points</p><ul class="retenir">${l.a_retenir.map(x => `<li>${inl(x)}</li>`).join('')}</ul>${suite()}`;
+  else if (k.t === 'fin') {
+    const ok = LE.bons >= Math.ceil(LE.total * 0.75), st = S.lecons[l.id] || {}, premiere = ok && !st.fini;
+    st.score = Math.max(st.score || 0, LE.bons); if (ok) st.fini = true; S.lecons[l.id] = st; save();
+    const xp = ok ? (premiere ? 60 : 20) : 10; gainXP(xp); if (ok) evt('lecon'); verifRunes();
+    const next = D.lecons[D.lecons.indexOf(l) + 1];
+    h = `<div class="fin-l ${ok ? 'gagne' : ''}"><p class="sys-h">◆ SYSTEM</p><h1>${ok ? 'Lesson cleared' : 'Not cleared yet'}</h1><p class="score">${LE.bons}/${LE.total}</p><p>+${xp} XP${ok ? '' : ` · You need ${Math.ceil(LE.total * 0.75)} correct answers to clear it.`}</p>
+      <div class="suite">${ok ? (next ? `<a class="btn" href="#lecon-${esc(next.id)}">Next: ${esc(next.titre)}</a>` : '<a class="btn" href="#parcours">Back to the map</a>') : `<button class="btn" id="jlRejouer">Try again</button>`}<a class="btn sec" href="#parcours">Map</a></div></div>
+      ${l.personnages?.length ? `<h3>Characters</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
+      ${l.histoires?.length ? `<h2>Side stories</h2><div class="grille">${l.histoires.map(H).filter(Boolean).map(carteH).join('')}</div>` : ''}
+      ${fiction(l)}${plusLoin('lecon:' + l.id, 'Links and texts')}`;
+  }
+  el.innerHTML = `<div class="carte-in">${h}</div>`; el.scrollTop = 0; window.scrollTo(0, 0);
+  el.onclick = e => {
+    if (e.target.id === 'jlSuiv') { LE.i++; return carteLecon(); }
+    if (e.target.id === 'jlRejouer') { location.hash = ''; location.hash = '#lecon-' + l.id; return; }
+    const b = e.target.closest('.choix button'); if (!b || k.t !== 'q' || b.disabled) return;
+    const bon = +b.dataset.k === k.q.bonne;
+    el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === k.q.bonne) x.classList.add('bon'); });
+    if (bon) { LE.bons++; J.total.bonnes++; gainXP(5, 1); evt('bonnes'); } else b.classList.add('faux');
+    document.getElementById('jlExp').innerHTML = `<p class="expl">${bon ? 'Correct! ' : 'Not quite. '}${inl(k.q.explication || '')}</p>${suite()}`;
+  };
+}
+
+/* ---------- Combats de boss (portails) ---------- */
+const TIERS = ['E', 'D', 'C', 'B', 'A', 'S'];
+const B = id => (D.jeu.boss || []).find(b => b.id === id);
+function bossOuvert(b) { return b.chapitre ? D.lecons.filter(l => l.chapitre === b.chapitre).every(l => S.lecons[l.id]?.fini) : (D.jeu.boss || []).filter(x => x.chapitre).every(x => (J.gates[MYTHO + ':' + x.id] ?? -1) >= 0); }
+function vGate(id) {
+  const b = B(id); if (!b) return v404();
+  const max = J.gates[MYTHO + ':' + b.id] ?? -1, ouvert = bossOuvert(b);
+  const cond = b.chapitre ? `Clear every lesson of chapter ${b.chapitre} (${esc(D.jeu.chapitres?.[b.chapitre] || '')}).` : 'Defeat the four chapter bosses first.';
+  return `<a class="retour" href="#jeux">← Gates</a><section class="gate-in">${figure('perso:' + b.perso, 'hero')}<p class="sur">${esc(b.sous)}</p><h1>${esc(b.nom)}</h1><p class="cri">“${esc(b.cri)}”</p>
+  ${ouvert ? `<p>Pick the gate rank. Higher ranks: more HP, less time, more XP. Clearing a rank opens the next.</p>
+  <div class="tiers">${TIERS.map((t, k) => `<button class="tier g-${t}" data-tier="${k}" ${k > max + 1 ? 'disabled' : ''}><b>${t}</b><small>${k <= max ? 'Cleared' : k === max + 1 ? `${bossHP(k)} HP · ${80 * (k + 1)} XP` : 'Locked'}</small></button>`).join('')}</div>
+  <p class="meta">Your power: ${effets().dmg} dmg · ${effets().temps}s · ${effets().coeurs} hearts · ${effets().astuces} Insight. Raise your stats in the <a href="#statut">Status window</a>.</p>` : `<p class="verrou">🔒 Gate sealed. ${cond}</p>`}</section><div id="combat"></div>`;
+}
+const bossHP = t => Math.round(100 * (1 + 0.7 * t));
+function combat(b, t) {
+  const pool = D.lecons.filter(l => !b.chapitre || l.chapitre === b.chapitre).flatMap(l => l.quiz || []);
+  const e = effets(), hpMax = bossHP(t), temps = Math.max(6, e.temps - t);
+  const C = { hp: hpMax, coeurs: e.coeurs, max: e.coeurs, astuces: e.astuces, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fini: false, timer: null };
+  const zone = document.getElementById('combat'); document.querySelector('.gate-in').classList.add('masque');
+  const tour = () => {
+    if (C.fini) return;
+    if (!C.file.length) C.file = shuffle(pool);
+    const q = C.file.pop(), ord = shuffle(q.choix.map((_, j) => j)); C.n++;
+    zone.innerHTML = `<div class="arene"><div class="boss-hp"><span>${esc(b.nom)} · Rank ${TIERS[t]}</span><div class="hp"><i style="width:${C.hp / hpMax * 100}%"></i></div><small>${Math.max(0, C.hp)}/${hpMax}</small></div>
+      <div class="boss-img">${thumb('perso:' + b.perso)}</div>
+      <div class="joueur"><span class="coeurs">${'❤'.repeat(C.coeurs)}<s>${'❤'.repeat(C.max - C.coeurs)}</s></span>${C.combo > 1 ? `<span class="combo">Combo ×${C.combo}</span>` : ''}<span class="chrono"><i id="chr"></i></span></div>
+      <p class="q">${inl(q.q)}</p><div class="choix">${ord.map(j => `<button data-k="${j}">${esc(q.choix[j])}</button>`).join('')}</div>
+      ${C.astuces ? `<button class="btn sec astuce" id="ast">Insight (${C.astuces})</button>` : ''}<div id="cbMsg"></div></div>`;
+    const chr = document.getElementById('chr'); chr.style.transition = 'none'; chr.style.width = '100%';
+    requestAnimationFrame(() => requestAnimationFrame(() => { chr.style.transition = `width ${temps}s linear`; chr.style.width = '0%'; }));
+    clearTimeout(C.timer); C.timer = setTimeout(() => repond(null), temps * 1000);
+    zone.onclick = ev => {
+      if (ev.target.id === 'ast' && C.astuces) { C.astuces--; let n = 0; zone.querySelectorAll('.choix button').forEach(x => { if (+x.dataset.k !== q.bonne && n < 2 && !x.disabled) { x.disabled = true; x.classList.add('efface'); n++; } }); ev.target.remove(); return; }
+      const bt = ev.target.closest('.choix button'); if (bt && !bt.disabled) repond(+bt.dataset.k, bt);
+    };
+    function repond(k, bt) {
+      if (zone.dataset.lock === '1') return; zone.dataset.lock = '1'; clearTimeout(C.timer);
+      zone.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); });
+      const msg = document.getElementById('cbMsg');
+      if (k === q.bonne) {
+        C.combo++; C.bestCombo = Math.max(C.bestCombo, C.combo); J.total.bonnes++; evt('bonnes'); evt('combo', C.combo);
+        const crit = Math.random() < 0.1 + (J.stats.cun - 10) * 0.01, dmg = Math.round(e.dmg * Math.min(2.5, 1 + 0.25 * (C.combo - 1)) * (crit ? 2 : 1));
+        C.hp -= dmg; msg.innerHTML = `<p class="coup">${crit ? 'CRITICAL! ' : ''}−${dmg} HP</p>`;
+        zone.querySelector('.boss-img').classList.add('touche');
+      } else {
+        if (bt) bt.classList.add('faux'); C.combo = 0; C.coeurs--; C.perdu++;
+        msg.innerHTML = `<p class="aie">${k === null ? 'Too slow!' : 'Wrong!'} −1 ❤ · ${inl(q.explication || '')}</p>`; zone.querySelector('.arene').classList.add('secousse');
+      }
+      setTimeout(() => { zone.dataset.lock = '0'; if (C.hp <= 0) return fin(true); if (C.coeurs <= 0) return fin(false); tour(); }, k === q.bonne ? 900 : 2600);
+    }
+  };
+  const fin = gagne => {
+    C.fini = true; clearTimeout(C.timer);
+    const cle = MYTHO + ':' + b.id, avant = J.gates[cle] ?? -1; let gain = 15, extra = '';
+    if (gagne) {
+      gain = 80 * (t + 1); J.total.boss++; if (t > avant) J.gates[cle] = t;
+      if (!J.titres.includes(b.titre)) { J.titres.push(b.titre); if (!J.titre) J.titre = b.titre; extra = `<p>New title unlocked: <b>“${esc(b.titre)}”</b></p>`; notif('Title acquired', `“${esc(b.titre)}”`); }
+      if (t === 5) { const tt = b.titre + ' · S-Rank'; if (!J.titres.includes(tt)) { J.titres.push(tt); extra += `<p>Title unlocked: <b>“${esc(tt)}”</b></p>`; } }
+      if (b.id === 'surt') { S.ragnarok = Math.max(S.ragnarok, 16); save(); }
+      evt('boss'); if (C.perdu === 0) evt('sansdegat');
+    }
+    saveJ(); gainXP(gain); verifRunes();
+    zone.innerHTML = `<div class="fin-l ${gagne ? 'gagne' : ''}"><p class="sys-h">◆ SYSTEM</p><h1>${gagne ? 'Gate cleared' : 'You fell'}</h1>
+      <p>${gagne ? `${esc(b.nom)} is defeated at rank ${TIERS[t]}.` : `${esc(b.nom)} still stands with ${C.hp} HP.`} Best combo ×${C.bestCombo}. +${gain} XP</p>${extra}
+      <div class="suite"><button class="btn" id="encoreB">${gagne && t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><a class="btn sec" href="#statut">Status</a></div></div>`;
+    zone.querySelector('#encoreB').onclick = () => combat(b, gagne && t < 5 ? t + 1 : t);
+  };
+  tour();
 }
 
 /* ---------- Vues ---------- */
@@ -103,7 +339,7 @@ function vAccueil() {
     ['qui-suis-je', 'Who am I?', 'Guess the character with as few clues as possible', 'perso:loki'],
     ['revision', 'Review', 'Flashcards that come back at the right time', 'perso:mimir'],
     ['frise', 'The great timeline', 'The whole story, in order', 'lecon:creation'],
-    ['ragnarok', 'Ragnarok quiz', '20 questions for the final trial', 'lecon:ragnarok']
+    ['jeux', 'Gates', 'Boss fights against Ymir, Fenrir, Surtr and more', 'perso:fenrir']
   ];
   const fond = media('accueil') || media('lecon:yggdrasil');
   return `<section class="une"${fond ? ` style="background-image:image-set(url('${esc(petit(fond))}') 1x, url('${esc(fond.fichier)}') 2x)"` : ''}>
@@ -111,24 +347,32 @@ function vAccueil() {
       <p class="lead">Short lessons, stories, art and videos, drawn from the two Eddas, plus where the myths show up in games and films. Every lesson you finish earns you a rune.</p>
       <div class="stats"><div class="stat"><b>${finies}/${D.lecons.length}</b><span>lessons</span></div><div class="stat"><b>${runes}/${D.runes.length}</b><span>runes</span></div><div class="stat"><b>${Object.keys(S.histoires).length}</b><span>stories read</span></div></div>
       <div class="barre" aria-hidden="true"><i style="width:${D.lecons.length ? finies / D.lecons.length * 100 : 0}%"></i></div>
-      ${suivante ? `<a class="btn" href="#lecon-${esc(suivante.id)}">${finies ? 'Continue' : 'Start'}: ${esc(suivante.titre)}</a>` : '<a class="btn" href="#ragnarok">Face the Ragnarok quiz</a>'}
+      ${suivante ? `<a class="btn" href="#lecon-${esc(suivante.id)}">${finies ? 'Continue' : 'Start'}: ${esc(suivante.titre)}</a>` : '<a class="btn" href="#gate-surt">Face Surtr at the final gate</a>'}
     </div>
     ${fond ? `<p class="credit">${esc(fond.titre)} · <a href="${esc(fond.source)}" target="_blank" rel="noopener">${esc(fond.licence)}</a></p>` : ''}
   </section>
+  ${panneauQuetes()}<a class="carte-statut" href="#statut"><span class="g g-${grade(niveau().L)}">${grade(niveau().L)}</span><span><b>${esc(J.nom || 'Nameless hunter')} · Lv.${niveau().L} ${esc(rang(niveau().L).nom)}</b><small>${J.pts ? J.pts + ' stat points to spend · ' : ''}Open your status window</small></span></a>
   ${hj ? `<h2 class="orn">Story of the day</h2><div class="vedette">${carteH(hj)}</div>` : ''}
   <h2 class="orn">Explore</h2>
   <div class="grille">${modules.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
-const CHAPITRES = { 1: 'Origins', 2: 'The gods', 3: 'The world of the myths', 4: 'The end of days' };
+let CHAPITRES = {};
 function vParcours() {
   const chap = [...new Set(D.lecons.map(l => l.chapitre))];
-  return `<h1>The path</h1><p>Follow the lessons in order: each takes about five minutes and ends with a short quiz.</p>` +
-    chap.map(c => `<section class="chapitre"><h2>${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><div class="lecons">` +
-      D.lecons.filter(l => l.chapitre === c).map(l => {
-        const i = D.lecons.indexOf(l), r = D.runes[i];
-        return `<a class="ligne ${S.lecons[l.id]?.fini ? 'fini' : ''}" href="#lecon-${esc(l.id)}">${thumb('lecon:' + l.id)}<div><h3>${esc(l.titre)}</h3><p>${esc(l.accroche)}</p></div><span class="etat" title="${S.lecons[l.id]?.fini ? 'Finished' : 'To do'}">${r ? esc(r.rune) : ''}</span></a>`;
-      }).join('') + '</div></section>').join('');
+  let ouvert = true, n = 0;
+  const noeud = (cls, href, ico, titre, sous, k) => `<li class="nd ${cls}" style="--x:${Math.round(Math.sin(k * 0.9) * 34)}%"><a ${href ? `href="${href}"` : 'aria-disabled="true"'} class="nd-b">${ico}</a><div class="nd-t"><b>${titre}</b><small>${sous}</small></div></li>`;
+  return `<h1>The quest map</h1><p>Clear each lesson to open the next. At the end of every chapter, a gate opens on a boss.</p>` +
+    chap.map(c => {
+      const ls = D.lecons.filter(l => l.chapitre === c), b = (D.jeu.boss || []).find(x => x.chapitre === c);
+      const items = ls.map(l => {
+        const i = D.lecons.indexOf(l), fini = S.lecons[l.id]?.fini, etat = fini ? 'fait' : ouvert ? 'courant' : 'ferme';
+        if (!fini) ouvert = false;
+        return noeud(etat, etat === 'ferme' ? '' : '#lecon-' + l.id, etat === 'ferme' ? '🔒' : esc(D.runes[i]?.rune || '•'), esc(l.titre), etat === 'fait' ? `Cleared · ${S.lecons[l.id].score}/${(l.quiz || []).length}` : etat === 'courant' ? 'Start here' : 'Locked', n++);
+      });
+      if (b) { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); items.push(noeud('boss ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + b.id, op ? '☠' : '🔒', 'Boss: ' + esc(b.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'Gate open' : 'Gate sealed', n++)); }
+      return `<section class="chapitre"><h2 class="orn">${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><ol class="qmap">${items.join('')}</ol></section>`;
+    }).join('') + (() => { const f = B('surt'); if (!f) return ''; const max = J.gates[MYTHO + ':surt'] ?? -1, op = bossOuvert(f); return `<section class="chapitre"><h2 class="orn">Ragnarok</h2><ol class="qmap">${noeud('boss final ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-surt', op ? '🔥' : '🔒', 'Final gate: ' + esc(f.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'The end of the world awaits' : 'Defeat the four bosses first', n)}</ol></section>`; })();
 }
 
 function vLecon(id) {
@@ -136,7 +380,7 @@ function vLecon(id) {
   const i = D.lecons.indexOf(l), prev = D.lecons[i - 1], next = D.lecons[i + 1];
   const secs = l.sections || [];
   return `<article class="lecture">
-    ${banniere('lecon:' + l.id, `<a class="retour" href="#parcours">← Path</a>
+    ${banniere('lecon:' + l.id, `<a class="retour" href="#lecon-${esc(l.id)}">← Back to the cards</a>
     <p class="meta">${esc(CHAPITRES[l.chapitre] || '')} · lesson ${i + 1} of ${D.lecons.length} · ${esc(l.duree || 5)} min</p>
     <h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p>`)}
     ${secs.map((s, k) => `<section><h2>${esc(s.titre)}</h2>${fmt(s.texte)}</section>${k === 0 ? videos('lecon:' + l.id) : ''}`).join('')}
@@ -219,7 +463,7 @@ function vCarte() {
 }
 function panneauMonde(id) {
   const m = byId(D.mondes, id); if (!m) return;
-  if (!S.mondes[id]) { S.mondes[id] = 1; save(); verifRunes(); }
+  if (!S.mondes[id]) { S.mondes[id] = 1; save(); gainXP(20); verifRunes(); }
   document.querySelector(`.monde[data-m="${CSS.escape(id)}"] circle`)?.setAttribute('fill', { haut: '#d9ae4f', milieu: '#6f9a5b', bas: '#5a6f86' }[m.niveau]);
   const p = document.getElementById('panneau');
   p.innerHTML = `${figure('monde:' + m.id)}<h2>${esc(m.nom)}</h2><p class="meta">${esc(m.nom_norrois || '')} · ${esc({ haut: 'upper', milieu: 'middle', bas: 'lower' }[m.niveau] || m.niveau)} world</p>${fmt(m.description)}
@@ -271,9 +515,9 @@ function vPerso(id) {
 function vJeux() {
   const j = [['qui-suis-je', 'Who am I?', 'Clues get clearer and clearer: name the character as fast as you can.', 'perso:loki'],
     ['revision', 'Review', 'Flashcards that come back just before you forget them.', 'perso:mimir'],
-    ['ragnarok', 'Ragnarok quiz', '20 questions from the whole path. Get 16 right for the last rune.', 'lecon:ragnarok'],
     ['frise', 'The great timeline', 'The history of the world in order, from creation to rebirth.', 'lecon:creation']];
-  return `<h1>Games and review</h1><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  const gates = (D.jeu.boss || []).map(b => { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); return `<a class="carte gate ${op ? '' : 'scelle'}" href="#gate-${esc(b.id)}">${thumb('perso:' + b.perso)}<div><h3>${op ? '' : '🔒 '}${esc(b.nom)}</h3><p>${esc(b.sous)}</p><span class="badge">${max >= 0 ? 'Cleared · rank ' + TIERS[max] : op ? 'Gate open' : 'Sealed'}</span></div></a>`; }).join('');
+  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 let QSJ = null;
@@ -298,7 +542,7 @@ function qsjTour() {
     if (e.target.id === 'suivant') return qsjTour();
     const b = e.target.closest('.options button'); if (!b || QSJ.fini) return;
     if (b.dataset.p === cible.id) {
-      QSJ.fini = true; b.classList.add('bon'); const pts = Math.max(1, 4 - QSJ.n); QSJ.score += pts; S.qsj++; save(); verifRunes();
+      QSJ.fini = true; b.classList.add('bon'); const pts = Math.max(1, 4 - QSJ.n); QSJ.score += pts; S.qsj++; save(); gainXP(pts * 5); evt('qsj'); verifRunes();
       document.getElementById('qsjTotal').textContent = S.qsj;
       el.querySelector('#qsjFin').innerHTML = `<div class="encadre"><h3>Well done: ${esc(cible.nom)} (+${pts})</h3><p>${esc(cible.role)}</p><a href="#perso-${esc(cible.id)}">See profile</a></div><button class="btn" id="suivant">Next character</button>`;
       el.querySelector('#indice')?.remove();
@@ -337,7 +581,7 @@ function revTour() {
     const c = file[i], st = S.cartes[c.id] || { b: 0 };
     st.b = r === '1' ? Math.min(st.b + 1, INTERVALLES.length - 1) : 0;
     st.due = Date.now() + (r === '1' ? INTERVALLES[st.b] * 864e5 : 10 * 6e4);
-    S.cartes[c.id] = st; S.revues++; save(); verifRunes();
+    S.cartes[c.id] = st; S.revues++; save(); gainXP(3); evt('revue'); verifRunes();
     document.getElementById('nbRev').textContent = S.revues;
     if (++i < file.length) montre(false); else el.innerHTML = `<div class="flash"><div><p>Set finished.</p><button class="btn" id="encore">Another set</button></div></div>`;
   };
@@ -349,7 +593,6 @@ function vFrise() {
   <ol class="frise">${D.frise.map(f => `<li><h3>${esc(f.titre)}</h3><p>${inl(f.texte)}</p>${f.lecon && L(f.lecon) ? `<a href="#lecon-${esc(f.lecon)}">Lesson: ${esc(L(f.lecon).titre)}</a>` : ''}</li>`).join('')}</ol>`;
 }
 
-function vRagnarok() { return `<a class="retour" href="#jeux">← Games</a>${figure('lecon:ragnarok', 'hero')}<h1>Ragnarok quiz</h1><p>20 random questions from the whole path. Get 16 right to win the last rune. Best score: <strong>${S.ragnarok}/20</strong>.</p><div class="quiz" id="quizR"></div>`; }
 
 /* Runes */
 const TRANSLIT = { a: 'ᚨ', b: 'ᛒ', c: 'ᚲ', d: 'ᛞ', e: 'ᛖ', f: 'ᚠ', g: 'ᚷ', h: 'ᚺ', i: 'ᛁ', j: 'ᛃ', k: 'ᚲ', l: 'ᛚ', m: 'ᛗ', n: 'ᚾ', o: 'ᛟ', p: 'ᛈ', q: 'ᚲ', r: 'ᚱ', s: 'ᛊ', t: 'ᛏ', u: 'ᚢ', v: 'ᚹ', w: 'ᚹ', x: 'ᚲᛊ', y: 'ᛁ', z: 'ᛉ', ' ': ' ' };
@@ -387,23 +630,24 @@ const v404 = () => `<h1>Page not found</h1><p><a href="#accueil">Back to home</a
 /* ---------- Routeur ---------- */
 function route() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'accueil';
-  const [, type, id] = h.match(/^(lecon|histoire|perso|groupe)-(.+)$/) || [];
+  const [, type, id] = h.match(/^(lecon|article|histoire|perso|groupe|gate)-(.+)$/) || [];
   let html, apres;
-  if (type === 'lecon') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, l.quiz, { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) st.fini = true; S.lecons[id] = st; save(); verifRunes(); } }); }; }
-  else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (H(id) && !S.histoires[id]) { S.histoires[id] = 1; save(); verifRunes(); } }; }
+  if (type === 'lecon') { html = vLeconJeu(id); apres = carteLecon; }
+  else if (type === 'gate') { html = vGate(id); }
+  else if (type === 'article') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, l.quiz, { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) { const nouv = !st.fini; st.fini = true; gainXP(nouv ? 60 : 20); evt('lecon'); } S.lecons[id] = st; save(); verifRunes(); } }); }; }
+  else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (!H(id)) return; if (!S.histoires[id]) { S.histoires[id] = 1; save(); gainXP(30); verifRunes(); } evt('histoire'); }; }
   else if (type === 'perso') html = vPerso(id);
   else if (type === 'groupe') html = vPersonnages(GROUPES.find(g => g.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === id));
   else {
-    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: vRagnarok, runes: vRunes, sources: vSources };
+    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => vGate('surt'), runes: vRunes, sources: vSources, statut: vStatut };
     html = (vues[h] || v404)();
     apres = { 'qui-suis-je': qsjTour, revision: revTour,
-      ragnarok: () => { const toutes = D.lecons.flatMap(l => l.quiz || []); quiz(document.getElementById('quizR'), shuffle(toutes).slice(0, 20), { titre: 'The trial', seuil: 16, fin: b => { if (b > S.ragnarok) { S.ragnarok = b; save(); } verifRunes(); } }); },
       runes: () => { const i = document.getElementById('prenom'), o = document.getElementById('sortie'); i.oninput = () => o.textContent = enRunes(i.value); },
       histoires: () => { const i = document.getElementById('cherche'), box = document.getElementById('listeH'); i.oninput = () => { const t = i.value.toLowerCase().trim(); box.innerHTML = D.histoires.filter(x => !t || (x.titre + ' ' + x.accroche + ' ' + (x.personnages || []).map(id => P(id)?.nom || '').join(' ')).toLowerCase().includes(t)).map(carteH).join(''); }; }
     }[h];
   }
   app.innerHTML = html;
-  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || !!(type && a.getAttribute('href') === { lecon: '#parcours', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
+  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
   window.scrollTo(0, 0);
   apres?.();
   const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mimir\'s Well';
@@ -415,19 +659,24 @@ app.addEventListener('click', e => {
   if (z) { const d = document.getElementById('loupe'); d.querySelector('img').src = z.dataset.zoom; d.querySelector('img').alt = z.dataset.alt; d.showModal(); return; }
   const b = e.target.closest('.play[data-yt]');
   if (b) { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceWith(f); return; }
+  const st = e.target.closest('[data-stat]'); if (st && J.pts > 0) { J.stats[st.dataset.stat]++; J.pts--; saveJ(); majHud(); app.innerHTML = vStatut(); return; }
+  const ti = e.target.closest('[data-titre]'); if (ti) { J.titre = J.titre === ti.dataset.titre ? '' : ti.dataset.titre; saveJ(); app.innerHTML = vStatut(); return; }
+  const tr = e.target.closest('[data-tier]'); if (tr && !tr.disabled) { const b = B(decodeURIComponent(location.hash.slice(6))); if (b) combat(b, +tr.dataset.tier); return; }
   const m = e.target.closest('.monde'); if (m) panneauMonde(m.dataset.m);
 });
 document.getElementById('loupe')?.addEventListener('click', e => { if (e.target.tagName !== 'BUTTON') e.currentTarget.close(); });
+app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.target.value.trim().slice(0, 24); saveJ(); } });
 app.addEventListener('keydown', e => { const m = e.target.closest?.('.monde'); if (m && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); panneauMonde(m.dataset.m); } });
 
 /* ---------- Chargement ---------- */
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/';
-  [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens] = await Promise.all([
+  [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
-    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON('data/medias.json', { images: {}, liens: {} }), getJSON('data/videos.json', {}), getJSON('data/liens.json', {})]);
-  D.medias.images ??= {}; D.medias.liens ??= {};
+    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON('data/medias.json', { images: {}, liens: {} }), getJSON('data/videos.json', {}), getJSON('data/liens.json', {}), getJSON(b + 'jeu.json', {})]);
+  D.medias.images ??= {}; D.medias.liens ??= {}; CHAPITRES = D.jeu.chapitres || {};
+  quetes(); majHud();
   addEventListener('hashchange', route);
   route();
   S.runesVues = S.runesVues.filter(n => runesEtat().some(r => r.ok && r.nom === n)); save();

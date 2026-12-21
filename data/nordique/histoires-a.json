@@ -22,6 +22,11 @@
         "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
         "note": "In the Jotunheim chapter of Eivor's visions, you play Havi (Odin) and reach Mimir's well, where Mimir tells him he must sacrifice part of himself, and Havi gives up his eye. The game keeps the bargain but changes the motive: Havi is after a way to survive Ragnarok, not wisdom for its own sake."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Mimir's Wells are spots where Thora refills her god powers. A nice nod to the well of wisdom where Odin gave his eye, except that in the game the well gives its power for free."
       }
     ]
   },
@@ -39,14 +44,19 @@
     "source": "Poetic Edda, Havamal st. 138-141",
     "fiction": [
       {
-        "work": "American Gods (2001)",
-        "type": "book",
-        "note": "In Neil Gaiman's novel, Shadow Moon holds a vigil for Mr. Wednesday (Odin) by re-enacting this ordeal: he is tied to a tree in Virginia for nine days. Gaiman moves the sacrifice to modern America and puts a mortal on the tree; in the Havamal, it is Odin who hangs there, offered to himself."
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Each giant Thora fights is named after a rune (Jera, Fe, Isa, Hagalaz, Kaunan), and every level hides a rune she must reach to move on. Odin won the runes by hanging nine nights on the tree; Thora simply finds them on the ground."
       },
       {
         "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "Odin's hunger for knowledge drives the whole plot: he wants an ancient mask he believes will grant limitless knowledge. Same obsession as in the Havamal, but no tree and no self-sacrifice: this Odin gets Atreus to piece the mask together for him."
+      },
+      {
+        "work": "American Gods (2001)",
+        "type": "book",
+        "note": "In Neil Gaiman's novel, Shadow Moon holds a vigil for Mr. Wednesday (Odin) by re-enacting this ordeal: he is tied to a tree in Virginia for nine days. Gaiman moves the sacrifice to modern America and puts a mortal on the tree; in the Havamal, it is Odin who hangs there, offered to himself."
       }
     ]
   },
@@ -133,14 +143,14 @@
         "note": "Brok and Sindri, the bickering dwarf brothers who upgrade Kratos's gear, echo Brokk and his brother Eitri (whom some versions call Sindri). In the game they forged Mjolnir for Thor and also Kratos's Leviathan Axe, originally made for his wife Faye; in the myth, Mjolnir comes out of Loki's wager, and the axe is an invention."
       },
       {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "The extra campaign The Golden Gift follows Brokk and Eitri as they forge a giant golden boar as an offering to Freyr, and (spoiler) a villain steals it and hides it in Loki's fortress. In the myths the same two dwarves make the golden boar Gullinbursti for Freyr, during the contest Loki tries to sabotage."
+      },
+      {
         "work": "Avengers: Infinity War (2018)",
         "type": "film",
         "note": "Thor travels to Nidavellir, where the dwarf king Eitri (Peter Dinklage, shown at giant size) forges him a new weapon, Stormbreaker. The smith's name comes straight from this myth; the giant dwarf and the axe are pure Marvel."
-      },
-      {
-        "work": "Norse Mythology (2017)",
-        "type": "book",
-        "note": "Neil Gaiman's chapter \"The Treasures of the Gods\" retells the whole contest, from Sif's stolen hair to Loki's sewn-up lips."
       }
     ]
   },
@@ -302,9 +312,14 @@
         "note": "(Spoiler) Fenrir is Atreus's beloved pet wolf; when he dies, Atreus and Kratos move his soul into the giant wolf Garm. In the myths, Fenrir is Loki's son with Angrboda, not a pet, and the gods bind him because they fear him. The game's nod: Atreus's giant name is Loki."
       },
       {
-        "work": "Thor: Ragnarok (2017)",
-        "type": "film",
-        "note": "Fenris is Hela's giant wolf, raised from the dead with her ancient army. Marvel makes the wolf her pet; in the myths, Fenrir and Hel are siblings, both children of Loki."
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "In Eivor's visions of Asgard, Odin imprisons Fenrir because the wolf is fated to kill him, and the seeress shows a vision of a man losing his arm before a giant wolf devours him. Fear of the prophecy is true to the myths; in the Eddas, though, the gods bind Fenrir with the ribbon Gleipnir and it is Tyr who loses a hand."
+      },
+      {
+        "work": "Valkyrie Elysium (2022)",
+        "type": "game",
+        "note": "(spoiler) Fenrir is free and secretly working against Odin, and depending on your choices the valkyrie Maria may end up fighting him. In the myths Fenrir stays bound until Ragnarok, when he breaks loose and swallows Odin."
       },
       {
         "work": "Norse Mythology (2017)",
@@ -334,6 +349,11 @@
         "work": "God of War (2018)",
         "type": "game",
         "note": "Idunn Apples are the collectibles hidden in chests that raise Kratos's maximum health, and they return in God of War Ragnarök. A nice nod to the apples that keep the gods young, but in the game they are loot; the myth's kidnapping story plays no part."
+      },
+      {
+        "work": "Jotun (2015)",
+        "type": "game",
+        "note": "Ithunn's Apples are hidden in secret places, and each one permanently increases Thora's health. The same idea as in God of War: the apples that keep the gods young become a health upgrade, and Idunn's kidnapping plays no part."
       },
       {
         "work": "Norse Mythology (2017)",
@@ -391,6 +411,11 @@
         "work": "The Ship of the Dead (2017)",
         "type": "book",
         "note": "In Rick Riordan's third Magnus Chase novel, Njord is the hero's grandfather and helps the crew escape from Aegir's court; later Skadi, described as Njord's ex-wife, rescues them from freezing to death. Riordan picks up the couple where Snorri leaves them: apart, each in their own landscape."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "According to fan guides, an Odin player reaching the Heroic Age must choose between Njord and Skadi as minor gods. A funny echo of a couple who could never agree on where to live."
       }
     ]
   }
