@@ -532,3 +532,4 @@ html[data-mytho=nordique] body{background:radial-gradient(1200px 500px at 85% -1
 .fin-cachee{max-width:760px}
 .nd.secret .nd-b{border-style:dashed}
 @media(max-width:480px){.nom-app{display:none}.hud{padding:5px 9px;gap:6px}}
+.lien-btn{background:none;border:0;padding:0;color:var(--gold2);text-decoration:underline;font-size:inherit}

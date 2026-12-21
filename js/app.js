@@ -53,8 +53,9 @@ function plusLoin(key, titre = 'Further reading') {
 }
 const TYPES = { game: 'Game', film: 'Film', series: 'Series', book: 'Book', comic: 'Comic', music: 'Musical' };
 function fiction(item) {
-  const fs = item?.fiction || []; if (!fs.length) return '';
-  return `<div class="fiction"><h3>In modern fiction</h3><p class="spoil">May contain spoilers.</p><ul>${fs.map(f => `<li><span class="ftype">${esc(TYPES[f.type] || f.type)}</span><strong>${esc(f.work)}</strong><p>${inl(f.note)}</p></li>`).join('')}</ul></div>`;
+  const fs = item?.fiction || []; if (!fs.length || J.pop === false) return '';
+  const img = f => 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(f.work.replace(/\s*\(.*?\)/g, '') + ' ' + (item.nom || item.titre || ''));
+  return `<div class="fiction"><h3>In modern fiction</h3><p class="spoil">May contain spoilers. <button class="lien-btn" data-pop="0">Hide pop culture</button></p><ul>${fs.map(f => `<li><span class="ftype">${esc(TYPES[f.type] || f.type)}</span><strong>${esc(f.work)}</strong><p>${inl(f.note)}</p><a class="meta" href="${esc(img(f))}" target="_blank" rel="noopener">See images ↗</a></li>`).join('')}</ul></div>`;
 }
 const PLAY = '<svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="37" fill="#a3221b"/><path d="M30 23 L56 38 L30 53 Z" fill="#fff"/></svg>';
 function videos(key) {
@@ -206,6 +207,7 @@ function vStatut() {
     <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
     <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
+    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p>
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
     <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${S.monnaie} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
     <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
@@ -714,6 +716,7 @@ app.addEventListener('click', e => {
   if (z) { const d = document.getElementById('loupe'); d.querySelector('img').src = z.dataset.zoom; d.querySelector('img').alt = z.dataset.alt; d.showModal(); return; }
   const b = e.target.closest('.play[data-yt]');
   if (b) { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceWith(f); return; }
+  const po = e.target.closest('[data-pop]'); if (po) { J.pop = po.dataset.pop === '1'; saveJ(); toast(J.pop ? 'Pop culture references on.' : 'Pop culture references off. Turn them back on in the Status window.'); route(); return; }
   const my = e.target.closest('button[data-mytho]'); if (my) { changerMytho(my.dataset.mytho); return; }
   const st = e.target.closest('[data-stat]'); if (st && J.pts > 0) { J.stats[st.dataset.stat]++; J.pts--; saveJ(); majHud(); app.innerHTML = vStatut(); return; }
   const ti = e.target.closest('[data-titre]'); if (ti) { J.titre = J.titre === ti.dataset.titre ? '' : ti.dataset.titre; saveJ(); app.innerHTML = vStatut(); return; }
