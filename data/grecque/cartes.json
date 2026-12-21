@@ -1,0 +1,2402 @@
+{
+ "planches": [
+  {
+   "id": "cosmos",
+   "nom": "Olympus to Tartarus",
+   "sous": "The sky, the flat earth and the world below",
+   "f": "img/cartes/cosmos.jpg",
+   "W": 3000,
+   "H": 4800,
+   "lieux": [
+    {
+     "id": "olympus",
+     "nom": "Olympus",
+     "xy": [
+      1500,
+      444
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The golden hall of Zeus. Hephaestus built each god a house around it. No wind, no rain, no snow ever touches it.",
+     "m": "olympus",
+     "l": [
+      "zeus-hera"
+     ]
+    },
+    {
+     "id": "forge",
+     "nom": "The forge of Hephaestus",
+     "xy": [
+      1946,
+      337
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "The lame god works here, helped by golden servants he made himself. Achilles' shield came from his anvil.",
+     "p": [
+      "hephaestus"
+     ],
+     "h": [
+      "hephaestus-net"
+     ],
+     "l": [
+      "aphrodite-ares-hephaestus"
+     ]
+    },
+    {
+     "id": "gates",
+     "nom": "The gates of cloud",
+     "xy": [
+      1500,
+      841
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "The Seasons open and close these gates for the gods, rolling the clouds back.",
+     "p": [
+      "zeus",
+      "hera"
+     ]
+    },
+    {
+     "id": "muses",
+     "nom": "The dance of the Muses",
+     "xy": [
+      1203,
+      690
+     ],
+     "k": "temple",
+     "n": 3,
+     "t": "The nine daughters of Memory sing here near the peak, and even Zeus relaxes.",
+     "p": [
+      "muses",
+      "mnemosyne"
+     ]
+    },
+    {
+     "id": "delphi",
+     "nom": "Delphi",
+     "xy": [
+      1403,
+      1547
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "The navel of the world, where Zeus's two eagles met.",
+     "m": "delphi",
+     "h": [
+      "apollo-python"
+     ]
+    },
+    {
+     "id": "athens",
+     "nom": "Athens",
+     "xy": [
+      1511,
+      1592
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Athena's city, won with an olive tree.",
+     "m": "athens",
+     "l": [
+      "athena"
+     ]
+    },
+    {
+     "id": "crete",
+     "nom": "Crete",
+     "xy": [
+      1631,
+      1786
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Island of Minos and the Labyrinth.",
+     "m": "crete",
+     "l": [
+      "theseus"
+     ]
+    },
+    {
+     "id": "troy",
+     "nom": "Troy",
+     "xy": [
+      1730,
+      1453
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Ten years of war for one woman and one golden apple.",
+     "m": "troy",
+     "l": [
+      "trojan-war"
+     ]
+    },
+    {
+     "id": "ithaca",
+     "nom": "Ithaca",
+     "xy": [
+      1248,
+      1575
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "The small rocky home Odysseus wants to see again.",
+     "m": "ithaca",
+     "l": [
+      "odyssey"
+     ]
+    },
+    {
+     "id": "taenarum",
+     "nom": "Cape Taenarum",
+     "xy": [
+      1412,
+      1690
+     ],
+     "k": "portail",
+     "n": 3,
+     "t": "A cave at the tip of the Peloponnese. Orpheus and Heracles both went down to the dead from here.",
+     "h": [
+      "orpheus-eurydice",
+      "cerberus"
+     ]
+    },
+    {
+     "id": "atlas",
+     "nom": "Atlas holds the sky",
+     "xy": [
+      762,
+      1593
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "At the western edge, the Titan carries the sky on his shoulders. The Hesperides guard their golden apples close by.",
+     "p": [
+      "atlas"
+     ],
+     "h": [
+      "atlas-apples"
+     ]
+    },
+    {
+     "id": "helios",
+     "nom": "The gates of the Sun",
+     "xy": [
+      2238,
+      1593
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "Every morning Helios drives up from the Ocean in the east. Phaethon should never have borrowed the horses.",
+     "p": [
+      "helios"
+     ],
+     "h": [
+      "phaethon"
+     ]
+    },
+    {
+     "id": "ocean",
+     "nom": "The river Oceanus",
+     "xy": [
+      1500,
+      2122
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "For the oldest poets the earth is a flat disc, and this river runs all around it.",
+     "p": [
+      "oceanus"
+     ]
+    },
+    {
+     "id": "styx",
+     "nom": "The Styx",
+     "xy": [
+      1500,
+      3870
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "The river of the gods' most solemn oath. A god who breaks it lies breathless for a year, then stays banished for nine more.",
+     "l": [
+      "hades-persephone"
+     ]
+    },
+    {
+     "id": "acheron",
+     "nom": "The Acheron",
+     "xy": [
+      791,
+      3446
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "The river of pain. Charon ferries the dead across, if they were buried with a coin.",
+     "l": [
+      "hades-persephone"
+     ]
+    },
+    {
+     "id": "cocytus",
+     "nom": "The Cocytus",
+     "xy": [
+      1220,
+      3680
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "The river of wailing, a branch of the Styx."
+    },
+    {
+     "id": "phlegethon",
+     "nom": "The Phlegethon",
+     "xy": [
+      1771,
+      3656
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "The river of fire. It pours down toward Tartarus."
+    },
+    {
+     "id": "lethe",
+     "nom": "The Lethe",
+     "xy": [
+      2078,
+      3134
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Whoever drinks here forgets. Souls drink from it before they are born again, in Plato and Virgil."
+    },
+    {
+     "id": "gate",
+     "nom": "The gate of Cerberus",
+     "xy": [
+      1080,
+      3251
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "The hound with three heads wags his tail at those who come in, and eats those who try to leave.",
+     "p": [
+      "cerberus"
+     ],
+     "h": [
+      "cerberus"
+     ]
+    },
+    {
+     "id": "judges",
+     "nom": "The three judges",
+     "xy": [
+      1526,
+      3369
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "Minos, Rhadamanthys and Aeacus judge the dead where the road splits. This court is mostly Plato's version."
+    },
+    {
+     "id": "hades",
+     "nom": "The palace of Hades",
+     "xy": [
+      1430,
+      2749
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The king of the dead rules here with Persephone, who spends part of each year beside him.",
+     "m": "underworld",
+     "l": [
+      "hades-persephone"
+     ],
+     "p": [
+      "hades",
+      "persephone"
+     ]
+    },
+    {
+     "id": "asphodel",
+     "nom": "The Fields of Asphodel",
+     "xy": [
+      1395,
+      3491
+     ],
+     "k": "tombe",
+     "n": 2,
+     "t": "Most of the dead drift here as shadows, among pale flowers. Achilles told Odysseus he would rather be a poor man's servant, alive.",
+     "p": [
+      "achilles"
+     ]
+    },
+    {
+     "id": "elysium",
+     "nom": "Elysium",
+     "xy": [
+      2182,
+      3352
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Endless spring for a chosen few. In Homer it lies at the edge of the earth. Later poets moved it down here.",
+     "m": "elysium"
+    },
+    {
+     "id": "orpheus",
+     "nom": "The place where Orpheus turned",
+     "xy": [
+      625,
+      2991
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "Almost at the top, he looked back. Eurydice faded, for the second time.",
+     "h": [
+      "orpheus-eurydice"
+     ],
+     "p": [
+      "orpheus",
+      "eurydice"
+     ]
+    },
+    {
+     "id": "tartarus",
+     "nom": "Tartarus",
+     "xy": [
+      1500,
+      4405
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "As far below Hades as the sky is above the earth. A bronze anvil would fall nine days from the earth and land on the tenth.",
+     "m": "tartarus"
+    },
+    {
+     "id": "titans",
+     "nom": "The prison of the Titans",
+     "xy": [
+      1500,
+      4532
+     ],
+     "k": "tombe",
+     "n": 2,
+     "t": "Kronos and his brothers are shut in here behind bronze gates, guarded by the hundred-handed giants.",
+     "p": [
+      "kronos",
+      "typhon"
+     ],
+     "l": [
+      "titanomachy"
+     ]
+    },
+    {
+     "id": "sisyphus",
+     "nom": "The stone of Sisyphus",
+     "xy": [
+      1162,
+      4396
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "He pushes the rock to the top. It rolls back. He walks down and starts again.",
+     "h": [
+      "sisyphus"
+     ],
+     "p": [
+      "sisyphus"
+     ]
+    },
+    {
+     "id": "tantalus",
+     "nom": "The pool of Tantalus",
+     "xy": [
+      1851,
+      4491
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "The water sinks when he bends to drink, and the branches rise when he reaches for the fruit.",
+     "h": [
+      "tantalus"
+     ]
+    }
+   ],
+   "voyages": [
+    {
+     "id": "soul",
+     "nom": "The journey of a soul",
+     "c": "#cfd6ea",
+     "note": "A mix of Homer, Plato and Virgil. The Greeks never had one official map of the afterlife.",
+     "e": [
+      {
+       "l": "athens",
+       "xy": [
+        1511,
+        1592
+       ],
+       "t": "You die. Your family washes you, puts a coin in your mouth, and buries you. Hermes comes for you."
+      },
+      {
+       "l": "acheron",
+       "xy": [
+        791,
+        3446
+       ],
+       "t": "Charon takes the coin and rows you over. The unburied must wait on the bank."
+      },
+      {
+       "l": "gate",
+       "xy": [
+        1080,
+        3251
+       ],
+       "t": "Cerberus lets you pass. He is only dangerous on the way out."
+      },
+      {
+       "l": "judges",
+       "xy": [
+        1526,
+        3369
+       ],
+       "t": "Three judges look at your life. They were kings, and they cannot be bribed."
+      },
+      {
+       "l": "asphodel",
+       "xy": [
+        1395,
+        3491
+       ],
+       "t": "Nearly everyone ends up here, in the grey fields. In Homer, even the great Achilles does."
+      },
+      {
+       "l": "elysium",
+       "xy": [
+        2182,
+        3352
+       ],
+       "t": "Loved by the gods? You turn right, toward the light."
+      },
+      {
+       "l": "tartarus",
+       "xy": [
+        1500,
+        4405
+       ],
+       "t": "An enemy of the gods? You go down, a very long way."
+      }
+     ]
+    },
+    {
+     "id": "orpheus",
+     "nom": "Orpheus goes down for Eurydice",
+     "c": "#e8b04a",
+     "note": "Virgil, Georgics 4, and Ovid, Metamorphoses 10.",
+     "e": [
+      {
+       "l": "taenarum",
+       "xy": [
+        1412,
+        1690
+       ],
+       "t": "Eurydice has died of a snakebite. Orpheus walks into the cave with nothing but his lyre."
+      },
+      {
+       "l": "acheron",
+       "xy": [
+        791,
+        3446
+       ],
+       "t": "He plays, and the dead gather to hear him, as many as birds in the leaves."
+      },
+      {
+       "l": "gate",
+       "xy": [
+        1080,
+        3251
+       ],
+       "t": "Cerberus stands with his three mouths open, silent."
+      },
+      {
+       "l": "hades",
+       "xy": [
+        1430,
+        2749
+       ],
+       "t": "He sings in front of the throne. Persephone gives in: Eurydice may follow him, if he does not look back."
+      },
+      {
+       "l": "orpheus",
+       "xy": [
+        625,
+        2991
+       ],
+       "t": "One step from daylight, he looks back."
+      }
+     ]
+    },
+    {
+     "id": "persephone",
+     "nom": "Persephone's year",
+     "c": "#b78be0",
+     "note": "Homeric Hymn to Demeter.",
+     "e": [
+      {
+       "xy": [
+        1330,
+        1750
+       ],
+       "t": "She is picking flowers. She pulls at a narcissus, and the ground opens."
+      },
+      {
+       "l": "hades",
+       "xy": [
+        1430,
+        2749
+       ],
+       "t": "Hades makes her his queen. Up above, her mother Demeter lets nothing grow."
+      },
+      {
+       "l": "olympus",
+       "xy": [
+        1500,
+        444
+       ],
+       "t": "People are starving, and no one feeds the gods. Zeus sends Hermes to fetch her."
+      },
+      {
+       "l": "hades",
+       "xy": [
+        1430,
+        2749
+       ],
+       "t": "Hades smiles and gives her some pomegranate seed. She eats it."
+      },
+      {
+       "l": "athens",
+       "xy": [
+        1511,
+        1592
+       ],
+       "t": "She comes back to her mother at Eleusis, near Athens. But because of that seed, she must spend a third of every year below."
+      }
+     ]
+    }
+   ],
+   "note": "Greek poets never agreed on one map of the Underworld. This one mixes Hesiod, Homer, Plato and Virgil."
+  },
+  {
+   "id": "egee",
+   "nom": "The World of Heroes",
+   "sous": "The real Mediterranean, with its legends",
+   "f": "img/cartes/mediterranee.jpg",
+   "W": 3840,
+   "H": 2134,
+   "detail": {
+    "f": "img/cartes/grece.jpg",
+    "r": [
+     1214,
+     814,
+     1038,
+     925
+    ]
+   },
+   "lieux": [
+    {
+     "id": "olympus",
+     "nom": "Mount Olympus",
+     "xy": [
+      1531,
+      1023
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The highest mountain in Greece, 2,917 metres. Its peak is so often in cloud that it is easy to imagine someone living there.",
+     "m": "olympus"
+    },
+    {
+     "id": "delphi",
+     "nom": "Delphi",
+     "xy": [
+      1546,
+      1237
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Apollo killed the serpent Python here and took over the oracle. For about a thousand years, cities asked it for advice before a war or a new colony.",
+     "m": "delphi",
+     "h": [
+      "apollo-python"
+     ]
+    },
+    {
+     "id": "athens",
+     "nom": "Athens",
+     "xy": [
+      1674,
+      1305
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Athena and Poseidon both wanted the city. He offered a salt spring, she offered the olive tree.",
+     "m": "athens",
+     "l": [
+      "athena"
+     ]
+    },
+    {
+     "id": "knossos",
+     "nom": "Knossos",
+     "xy": [
+      1822,
+      1650
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The palace of Minos, with so many rooms that it may have inspired the Labyrinth.",
+     "m": "crete",
+     "l": [
+      "theseus"
+     ],
+     "p": [
+      "minotaur",
+      "ariadne"
+     ]
+    },
+    {
+     "id": "troy",
+     "nom": "Troy",
+     "xy": [
+      1935,
+      1039
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "A real city, destroyed several times. Heinrich Schliemann dug it up in the 1870s, and wrecked a good part of it.",
+     "m": "troy",
+     "l": [
+      "iliad"
+     ]
+    },
+    {
+     "id": "ithaca",
+     "nom": "Ithaca",
+     "xy": [
+      1360,
+      1245
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Odysseus's kingdom, where Penelope waited for twenty years.",
+     "m": "ithaca",
+     "l": [
+      "odyssey"
+     ]
+    },
+    {
+     "id": "thebes",
+     "nom": "Thebes",
+     "xy": [
+      1631,
+      1259
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "Cadmus built it with men who grew from dragon's teeth. Oedipus ruled it. It never had much luck.",
+     "l": [
+      "cadmus",
+      "oedipus",
+      "seven-against-thebes"
+     ],
+     "h": [
+      "dragons-teeth"
+     ]
+    },
+    {
+     "id": "mycenae",
+     "nom": "Mycenae",
+     "xy": [
+      1573,
+      1336
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "Agamemnon's city, behind walls so big that people said the Cyclopes built them. Also the scene of a terrible family dinner.",
+     "l": [
+      "house-of-atreus"
+     ],
+     "h": [
+      "thyestes-feast"
+     ],
+     "p": [
+      "agamemnon",
+      "clytemnestra",
+      "atreus"
+     ]
+    },
+    {
+     "id": "argos",
+     "nom": "Argos",
+     "xy": [
+      1569,
+      1350
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Danae was locked up here in a bronze room. Zeus came in anyway, as golden rain. Their son was Perseus.",
+     "l": [
+      "perseus"
+     ],
+     "p": [
+      "perseus"
+     ]
+    },
+    {
+     "id": "tiryns",
+     "nom": "Tiryns",
+     "xy": [
+      1578,
+      1360
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Heracles lived here while he did his labours for Eurystheus.",
+     "l": [
+      "heracles"
+     ],
+     "p": [
+      "heracles"
+     ]
+    },
+    {
+     "id": "sparta",
+     "nom": "Sparta",
+     "xy": [
+      1539,
+      1421
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "The home of Menelaus and Helen, until Paris came to visit.",
+     "p": [
+      "helen",
+      "paris"
+     ],
+     "l": [
+      "trojan-war"
+     ]
+    },
+    {
+     "id": "corinth",
+     "nom": "Corinth",
+     "xy": [
+      1586,
+      1314
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Sisyphus founded it. Bellerophon was born here. Medea took her revenge here.",
+     "p": [
+      "sisyphus",
+      "medea",
+      "bellerophon"
+     ],
+     "h": [
+      "sisyphus"
+     ]
+    },
+    {
+     "id": "olympia",
+     "nom": "Olympia",
+     "xy": [
+      1456,
+      1348
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Pelops won a bride and a kingdom here in a chariot race. The Olympic Games were held in Zeus's honour, traditionally from 776 BC.",
+     "h": [
+      "pelops-chariot"
+     ],
+     "p": [
+      "pelops",
+      "zeus"
+     ]
+    },
+    {
+     "id": "pylos",
+     "nom": "Pylos",
+     "xy": [
+      1463,
+      1428
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Old Nestor's palace. Baby Hermes hid Apollo's stolen cattle near here.",
+     "h": [
+      "baby-hermes"
+     ],
+     "p": [
+      "hermes"
+     ]
+    },
+    {
+     "id": "nemea",
+     "nom": "Nemea",
+     "xy": [
+      1568,
+      1326
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "First labour: a lion whose skin no blade can cut. Heracles strangles it, and wears it from then on.",
+     "l": [
+      "heracles"
+     ],
+     "p": [
+      "heracles"
+     ]
+    },
+    {
+     "id": "lerna",
+     "nom": "Lerna",
+     "xy": [
+      1569,
+      1363
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "A swamp with a many-headed Hydra. Cut one head, two grow back.",
+     "h": [
+      "hydra"
+     ],
+     "p": [
+      "hydra"
+     ]
+    },
+    {
+     "id": "stymphalos",
+     "nom": "Lake Stymphalos",
+     "xy": [
+      1542,
+      1319
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "Heracles scared the lake's deadly birds into the air with a bronze rattle, then shot them down.",
+     "l": [
+      "heracles"
+     ]
+    },
+    {
+     "id": "erymanthos",
+     "nom": "Mount Erymanthos",
+     "xy": [
+      1477,
+      1305
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "Heracles brought back a giant boar alive. King Eurystheus hid in a big jar.",
+     "l": [
+      "heracles"
+     ]
+    },
+    {
+     "id": "elis",
+     "nom": "Elis",
+     "xy": [
+      1429,
+      1315
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "A mountain of dung in the stables of Augeas. Heracles washed them out in a day by turning two rivers.",
+     "l": [
+      "heracles"
+     ]
+    },
+    {
+     "id": "eleusis",
+     "nom": "Eleusis",
+     "xy": [
+      1654,
+      1296
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "Demeter waited here for her daughter. The secret rites held in her honour were so well kept that we still do not know what happened.",
+     "l": [
+      "hades-persephone"
+     ],
+     "p": [
+      "demeter",
+      "persephone"
+     ]
+    },
+    {
+     "id": "troezen",
+     "nom": "Troezen",
+     "xy": [
+      1636,
+      1367
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Theseus grew up here. He lifted a rock, found his father's sword and sandals, and took the dangerous road to Athens.",
+     "l": [
+      "theseus"
+     ],
+     "p": [
+      "theseus"
+     ]
+    },
+    {
+     "id": "isthmus",
+     "nom": "The Isthmus road",
+     "xy": [
+      1612,
+      1307
+     ],
+     "k": "bataille",
+     "n": 3,
+     "t": "Bandits lived along it: one tore travellers apart with bent pine trees, another kicked them off a cliff. Theseus treated them the same way.",
+     "l": [
+      "theseus"
+     ],
+     "p": [
+      "theseus"
+     ]
+    },
+    {
+     "id": "sounion",
+     "nom": "Cape Sounion",
+     "xy": [
+      1705,
+      1347
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "A popular tradition says old Aegeus watched for his son from here, saw a black sail, and jumped. Pausanias says it was from the Acropolis. The sea is still called Aegean.",
+     "l": [
+      "theseus"
+     ]
+    },
+    {
+     "id": "cithaeron",
+     "nom": "Mount Cithaeron",
+     "xy": [
+      1624,
+      1277
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "Baby Oedipus was meant to die on this mountain.",
+     "l": [
+      "oedipus"
+     ],
+     "p": [
+      "oedipus"
+     ]
+    },
+    {
+     "id": "helicon",
+     "nom": "Mount Helicon",
+     "xy": [
+      1586,
+      1255
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "The Muses taught Hesiod to sing here. Pegasus struck the rock, and a spring came out.",
+     "p": [
+      "muses",
+      "pegasus"
+     ]
+    },
+    {
+     "id": "aulis",
+     "nom": "Aulis",
+     "xy": [
+      1661,
+      1244
+     ],
+     "k": "bataille",
+     "n": 2,
+     "t": "A thousand ships, and no wind. Agamemnon was told to sacrifice his own daughter.",
+     "h": [
+      "iphigenia"
+     ],
+     "p": [
+      "agamemnon"
+     ]
+    },
+    {
+     "id": "iolcus",
+     "nom": "Iolcus",
+     "xy": [
+      1592,
+      1119
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "King Pelias saw a man with one sandal, and was afraid. Jason built the Argo here.",
+     "l": [
+      "jason-argonauts"
+     ],
+     "p": [
+      "jason"
+     ]
+    },
+    {
+     "id": "dodona",
+     "nom": "Dodona",
+     "xy": [
+      1369,
+      1095
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "Zeus's old oracle. The priests listened to the leaves of a sacred oak.",
+     "p": [
+      "zeus"
+     ]
+    },
+    {
+     "id": "taenarum",
+     "nom": "Cape Taenarum",
+     "xy": [
+      1544,
+      1509
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "One of the doors to the Underworld. Heracles went down here to fetch Cerberus.",
+     "h": [
+      "cerberus",
+      "orpheus-eurydice"
+     ]
+    },
+    {
+     "id": "naxos",
+     "nom": "Naxos",
+     "xy": [
+      1853,
+      1421
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Theseus left Ariadne asleep on the beach. Dionysus found her.",
+     "h": [
+      "ariadne-naxos"
+     ],
+     "p": [
+      "ariadne",
+      "dionysus"
+     ]
+    },
+    {
+     "id": "delos",
+     "nom": "Delos",
+     "xy": [
+      1834,
+      1380
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "A floating island, the only place that dared to let Leto give birth. Apollo and Artemis were born here.",
+     "p": [
+      "leto",
+      "apollo",
+      "artemis"
+     ],
+     "l": [
+      "apollo-artemis"
+     ]
+    },
+    {
+     "id": "seriphos",
+     "nom": "Seriphos",
+     "xy": [
+      1754,
+      1411
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "The sea carried Danae and baby Perseus here, shut in a chest.",
+     "l": [
+      "perseus"
+     ],
+     "h": [
+      "graeae-eye"
+     ],
+     "p": [
+      "perseus"
+     ]
+    },
+    {
+     "id": "lemnos",
+     "nom": "Lemnos",
+     "xy": [
+      1827,
+      1047
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Hephaestus landed here when Zeus threw him off Olympus. He fell for a whole day.",
+     "p": [
+      "hephaestus"
+     ],
+     "l": [
+      "aphrodite-ares-hephaestus"
+     ]
+    },
+    {
+     "id": "samothrace",
+     "nom": "Samothrace",
+     "xy": [
+      1868,
+      973
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "From its summit, Poseidon watched the war at Troy.",
+     "p": [
+      "poseidon"
+     ]
+    },
+    {
+     "id": "abdera",
+     "nom": "Abdera, Thrace",
+     "xy": [
+      1803,
+      907
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "King Diomedes fed his horses on human flesh. Heracles fed them Diomedes.",
+     "l": [
+      "heracles"
+     ]
+    },
+    {
+     "id": "hellespont",
+     "nom": "The Hellespont",
+     "xy": [
+      1972,
+      993
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "Helle fell here from the back of the ram with the golden fleece, and gave the strait its name.",
+     "l": [
+      "jason-argonauts"
+     ]
+    },
+    {
+     "id": "icaria",
+     "nom": "Icaria",
+     "xy": [
+      1925,
+      1353
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Icarus fell into the sea near this island.",
+     "h": [
+      "icarus"
+     ],
+     "p": [
+      "icarus",
+      "daedalus"
+     ]
+    },
+    {
+     "id": "rhodes",
+     "nom": "Rhodes",
+     "xy": [
+      2128,
+      1529
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "The island of the Sun. Its bronze Colossus was a statue of Helios.",
+     "p": [
+      "helios"
+     ]
+    },
+    {
+     "id": "cyprus",
+     "nom": "Paphos, Cyprus",
+     "xy": [
+      2575,
+      1719
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Aphrodite came ashore near here, born from the sea foam.",
+     "p": [
+      "aphrodite"
+     ],
+     "l": [
+      "aphrodite-ares-hephaestus"
+     ]
+    },
+    {
+     "id": "sipylus",
+     "nom": "Mount Sipylus",
+     "xy": [
+      2060,
+      1224
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "A rock that looks like a weeping woman: Niobe, who boasted about her children.",
+     "h": [
+      "niobe",
+      "tantalus"
+     ]
+    },
+    {
+     "id": "lydia",
+     "nom": "Colophon",
+     "xy": [
+      2028,
+      1286
+     ],
+     "k": "monstre",
+     "n": 3,
+     "t": "Arachne's father, a dyer, came from here. She lived in little Hypaepa, not far away, and wove so well that she dared to challenge Athena.",
+     "h": [
+      "arachne"
+     ],
+     "p": [
+      "athena"
+     ]
+    },
+    {
+     "id": "pactolus",
+     "nom": "The river Pactolus",
+     "xy": [
+      2121,
+      1236
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Midas washed off his golden touch in it. The river really did carry gold dust.",
+     "h": [
+      "midas"
+     ]
+    },
+    {
+     "id": "lycia",
+     "nom": "Lycia",
+     "xy": [
+      2283,
+      1484
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "Bellerophon flew over the Chimera here on Pegasus. On one hillside, natural flames still burn.",
+     "h": [
+      "bellerophon"
+     ],
+     "p": [
+      "bellerophon",
+      "pegasus"
+     ]
+    },
+    {
+     "id": "joppa",
+     "nom": "Joppa",
+     "xy": [
+      2818,
+      2056
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "Andromeda was chained to a rock for a sea monster. Perseus happened to be flying past. Many ancient writers put the rock here.",
+     "l": [
+      "perseus"
+     ],
+     "p": [
+      "andromeda",
+      "perseus"
+     ]
+    },
+    {
+     "id": "tyre",
+     "nom": "Tyre",
+     "xy": [
+      2864,
+      1905
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Zeus became a white bull and carried off Princess Europa. Her brother Cadmus left to look for her, and never came home.",
+     "l": [
+      "cadmus"
+     ],
+     "p": [
+      "cadmus"
+     ]
+    },
+    {
+     "id": "bosporus",
+     "nom": "The Clashing Rocks",
+     "xy": [
+      2237,
+      867
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "Two rocks that smashed together on every ship. The Argonauts sent a dove first, then rowed for their lives.",
+     "l": [
+      "jason-argonauts"
+     ],
+     "p": [
+      "jason"
+     ]
+    },
+    {
+     "id": "colchis",
+     "nom": "Colchis",
+     "xy": [
+      3534,
+      738
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "The land of the Golden Fleece, guarded by a dragon that never slept. Medea, the king's daughter, was a witch.",
+     "l": [
+      "jason-argonauts"
+     ],
+     "p": [
+      "medea",
+      "jason"
+     ]
+    },
+    {
+     "id": "caucasus",
+     "nom": "The Caucasus",
+     "xy": [
+      3616,
+      568
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "Prometheus was chained here, and an eagle ate his liver every day, for giving us fire.",
+     "l": [
+      "prometheus-pandora"
+     ],
+     "p": [
+      "prometheus"
+     ]
+    },
+    {
+     "id": "themiscyra",
+     "nom": "Themiscyra",
+     "xy": [
+      3051,
+      877
+     ],
+     "k": "bataille",
+     "n": 2,
+     "t": "The city of the Amazons. Heracles came for the belt of Queen Hippolyta.",
+     "l": [
+      "heracles"
+     ]
+    },
+    {
+     "id": "etna",
+     "nom": "Mount Etna",
+     "xy": [
+      768,
+      1334
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "Zeus threw the monster Typhon down and dropped this volcano on him. He is still breathing fire.",
+     "h": [
+      "typhon"
+     ],
+     "p": [
+      "typhon"
+     ]
+    },
+    {
+     "id": "cyclopes",
+     "nom": "The coast of the Cyclopes",
+     "xy": [
+      786,
+      1373
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "Tradition puts Polyphemus's cave in Sicily. The rocks he threw at Odysseus are still shown at Aci Trezza.",
+     "h": [
+      "polyphemus"
+     ],
+     "p": [
+      "polyphemus"
+     ]
+    },
+    {
+     "id": "scylla",
+     "nom": "Scylla and Charybdis",
+     "xy": [
+      835,
+      1269
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "A six-headed monster on one side, a whirlpool on the other. Since antiquity, people have placed them in the Strait of Messina.",
+     "p": [
+      "scylla-charybdis"
+     ],
+     "l": [
+      "odyssey"
+     ]
+    },
+    {
+     "id": "aeolus",
+     "nom": "The islands of Aeolus",
+     "xy": [
+      763,
+      1235
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "The keeper of the winds gave Odysseus a bag with every bad wind tied up inside.",
+     "l": [
+      "odyssey"
+     ]
+    },
+    {
+     "id": "sirens",
+     "nom": "The rocks of the Sirens",
+     "xy": [
+      709,
+      955
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "Tradition puts them on small islands off the Italian coast. No one who stopped to listen ever left.",
+     "h": [
+      "sirens"
+     ]
+    },
+    {
+     "id": "circe",
+     "nom": "Circe's cape",
+     "xy": [
+      566,
+      866
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "Mount Circeo still has her name. She turned Odysseus's men into pigs.",
+     "h": [
+      "circe"
+     ],
+     "p": [
+      "circe"
+     ]
+    },
+    {
+     "id": "avernus",
+     "nom": "Lake Avernus",
+     "xy": [
+      671,
+      919
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "A dark lake in a crater. For the Romans, a door to the Underworld: Aeneas goes down here.",
+     "l": [
+      "hades-persephone"
+     ]
+    },
+    {
+     "id": "eridanus",
+     "nom": "The river Eridanus",
+     "xy": [
+      488,
+      337
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "Phaethon fell burning from the sky into this river, usually said to be the Po.",
+     "h": [
+      "phaethon"
+     ],
+     "p": [
+      "helios"
+     ]
+    },
+    {
+     "id": "lotus",
+     "nom": "The Lotus-Eaters",
+     "xy": [
+      342,
+      1839
+     ],
+     "k": "monstre",
+     "n": 3,
+     "t": "Eat the lotus, and you forget that you ever wanted to go home. Often placed on Djerba.",
+     "l": [
+      "odyssey"
+     ]
+    },
+    {
+     "id": "calypso",
+     "nom": "Calypso's island",
+     "xy": [
+      690,
+      1554
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "The nymph kept Odysseus for seven years and offered to make him immortal. He still wanted Ithaca. Gozo claims the cave.",
+     "l": [
+      "odyssey"
+     ],
+     "p": [
+      "odysseus"
+     ]
+    },
+    {
+     "id": "phaeacia",
+     "nom": "Phaeacia",
+     "xy": [
+      1271,
+      1088
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Princess Nausicaa found Odysseus naked on the beach. Corfu has claimed the story since antiquity.",
+     "l": [
+      "odyssey"
+     ],
+     "p": [
+      "odysseus"
+     ]
+    },
+    {
+     "id": "west",
+     "nom": "The far west",
+     "xy": [
+      36,
+      1248
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "Beyond the edge of the map: the garden of the Hesperides, Atlas under the sky, Geryon's red cattle, and the Gorgons.",
+     "h": [
+      "atlas-apples"
+     ],
+     "p": [
+      "atlas",
+      "medusa"
+     ]
+    }
+   ],
+   "voyages": [
+    {
+     "id": "odysseus",
+     "nom": "The wanderings of Odysseus",
+     "c": "#f0c35a",
+     "note": "Homer's islands cannot really be placed on a map. These are the spots that ancient and later tradition chose.",
+     "e": [
+      {
+       "l": "troy",
+       "xy": [
+        1935,
+        1039
+       ],
+       "t": "Troy has fallen. Odysseus leaves with twelve ships."
+      },
+      {
+       "xy": [
+        1858,
+        911
+       ],
+       "t": "He raids the Cicones in Thrace. He stays too long and loses six men from every ship."
+      },
+      {
+       "l": "lotus",
+       "xy": [
+        342,
+        1839
+       ],
+       "t": "The Lotus-Eaters. He has to drag his men back to the oars in tears.",
+       "via": [
+        [
+         1806,
+         1168
+        ],
+        [
+         1816,
+         1288
+        ],
+        [
+         1744,
+         1393
+        ],
+        [
+         1629,
+         1542
+        ],
+        [
+         1287,
+         1663
+        ],
+        [
+         664,
+         1777
+        ]
+       ]
+      },
+      {
+       "l": "cyclopes",
+       "xy": [
+        786,
+        1373
+       ],
+       "t": "He blinds Polyphemus, and shouts his real name as he sails away. Poseidon hears it.",
+       "via": [
+        [
+         612,
+         1688
+        ],
+        [
+         830,
+         1509
+        ]
+       ]
+      },
+      {
+       "l": "aeolus",
+       "xy": [
+        763,
+        1235
+       ],
+       "t": "The bag of winds. With Ithaca in sight, his crew opens it.",
+       "via": [
+        [
+         815,
+         1327
+        ],
+        [
+         832,
+         1275
+        ]
+       ]
+      },
+      {
+       "xy": [
+        171,
+        849
+       ],
+       "t": "The Laestrygonians, man-eating giants, smash eleven of his twelve ships."
+      },
+      {
+       "l": "circe",
+       "xy": [
+        566,
+        866
+       ],
+       "t": "Circe. One year on her island goes by very quickly."
+      },
+      {
+       "l": "avernus",
+       "xy": [
+        671,
+        919
+       ],
+       "t": "He calls up the dead and speaks with Tiresias, and with his own mother."
+      },
+      {
+       "l": "sirens",
+       "xy": [
+        709,
+        955
+       ],
+       "t": "Wax in the ears of his men, and ropes around him."
+      },
+      {
+       "l": "scylla",
+       "xy": [
+        835,
+        1269
+       ],
+       "t": "He chooses Scylla. She takes six men."
+      },
+      {
+       "xy": [
+        789,
+        1484
+       ],
+       "t": "The island of the Sun. His starving crew kills the sacred cattle. Zeus sinks the last ship.",
+       "via": [
+        [
+         810,
+         1353
+        ]
+       ]
+      },
+      {
+       "l": "calypso",
+       "xy": [
+        690,
+        1554
+       ],
+       "t": "Alone, he washes up on Calypso's island. Seven years."
+      },
+      {
+       "l": "phaeacia",
+       "xy": [
+        1271,
+        1088
+       ],
+       "t": "Shipwrecked again. The Phaeacians listen to his story, and take him home.",
+       "via": [
+        [
+         924,
+         1432
+        ],
+        [
+         1162,
+         1182
+        ]
+       ]
+      },
+      {
+       "l": "ithaca",
+       "xy": [
+        1360,
+        1245
+       ],
+       "t": "Ithaca, after twenty years. His old dog knows him without being told.",
+       "via": [
+        [
+         1297,
+         1155
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "argonauts",
+     "nom": "The voyage of the Argo",
+     "c": "#7fd0c0",
+     "note": "After Apollonius of Rhodes, Argonautica.",
+     "e": [
+      {
+       "l": "iolcus",
+       "xy": [
+        1592,
+        1119
+       ],
+       "t": "About fifty heroes, one ship. The target: the Golden Fleece."
+      },
+      {
+       "l": "lemnos",
+       "xy": [
+        1827,
+        1047
+       ],
+       "t": "An island of women who have killed their husbands. The crew stays rather a long time.",
+       "via": [
+        [
+         1593,
+         1142
+        ],
+        [
+         1629,
+         1166
+        ],
+        [
+         1723,
+         1115
+        ]
+       ]
+      },
+      {
+       "xy": [
+        2104,
+        981
+       ],
+       "t": "Cyzicus. Friends by day, killed by mistake at night.",
+       "via": [
+        [
+         1920,
+         1027
+        ],
+        [
+         1982,
+         977
+        ]
+       ]
+      },
+      {
+       "xy": [
+        2226,
+        973
+       ],
+       "t": "Nymphs pull young Hylas into a spring. Heracles stays behind to look for him."
+      },
+      {
+       "xy": [
+        2122,
+        807
+       ],
+       "t": "They free the blind seer Phineus from the Harpies. He tells them how to pass the rocks.",
+       "via": [
+        [
+         2211,
+         911
+        ],
+        [
+         2226,
+         877
+        ],
+        [
+         2242,
+         849
+        ]
+       ]
+      },
+      {
+       "l": "bosporus",
+       "xy": [
+        2237,
+        867
+       ],
+       "t": "The Clashing Rocks. The dove loses its tail feathers, and the Argo a piece of its stern."
+      },
+      {
+       "l": "colchis",
+       "xy": [
+        3534,
+        738
+       ],
+       "t": "Fire-breathing bulls, warriors from dragon's teeth, a dragon that never sleeps. Medea makes it possible.",
+       "via": [
+        [
+         2480,
+         814
+        ],
+        [
+         2844,
+         717
+        ],
+        [
+         3207,
+         842
+        ]
+       ]
+      },
+      {
+       "l": "circe",
+       "xy": [
+        566,
+        866
+       ],
+       "t": "Apollonius sends them home a very strange way: up the Danube, the Po and the Rhone. Circe washes them clean of a murder.",
+       "via": [
+        [
+         2947,
+         618
+        ],
+        [
+         2294,
+         315
+        ],
+        [
+         1858,
+         504
+        ],
+        [
+         1339,
+         359
+        ],
+        [
+         695,
+         226
+        ],
+        [
+         498,
+         329
+        ],
+        [
+         104,
+         329
+        ],
+        [
+         73,
+         504
+        ],
+        [
+         218,
+         646
+        ]
+       ]
+      },
+      {
+       "l": "phaeacia",
+       "xy": [
+        1271,
+        1088
+       ],
+       "t": "Jason and Medea get married on the Phaeacians' island.",
+       "via": [
+        [
+         695,
+         979
+        ],
+        [
+         820,
+         1222
+        ],
+        [
+         835,
+         1301
+        ],
+        [
+         1027,
+         1261
+        ]
+       ]
+      },
+      {
+       "xy": [
+        1936,
+        1663
+       ],
+       "t": "Crete. The bronze giant Talos throws rocks, until Medea bewitches him. He scrapes his ankle, his one weak spot, and dies.",
+       "via": [
+        [
+         1235,
+         1301
+        ],
+        [
+         976,
+         1814
+        ],
+        [
+         1391,
+         1914
+        ],
+        [
+         1806,
+         1764
+        ]
+       ]
+      },
+      {
+       "l": "iolcus",
+       "xy": [
+        1592,
+        1119
+       ],
+       "t": "Home, with the Fleece. The happy ending does not last.",
+       "via": [
+        [
+         1930,
+         1535
+        ],
+        [
+         1806,
+         1314
+        ],
+        [
+         1785,
+         1195
+        ],
+        [
+         1661,
+         1155
+        ],
+        [
+         1603,
+         1155
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "heracles",
+     "nom": "The twelve labours of Heracles",
+     "c": "#ef8a5a",
+     "note": "In the order of Apollodorus.",
+     "e": [
+      {
+       "l": "tiryns",
+       "xy": [
+        1578,
+        1360
+       ],
+       "t": "To pay for killing his children in a fit of madness sent by Hera, he serves King Eurystheus."
+      },
+      {
+       "l": "nemea",
+       "xy": [
+        1568,
+        1326
+       ],
+       "t": "1. The Nemean lion."
+      },
+      {
+       "l": "lerna",
+       "xy": [
+        1569,
+        1363
+       ],
+       "t": "2. The Hydra."
+      },
+      {
+       "xy": [
+        1510,
+        1284
+       ],
+       "t": "3. The golden-horned hind of Ceryneia. He hunts it for a year, and brings it back alive."
+      },
+      {
+       "l": "erymanthos",
+       "xy": [
+        1477,
+        1305
+       ],
+       "t": "4. The Erymanthian boar."
+      },
+      {
+       "l": "elis",
+       "xy": [
+        1429,
+        1315
+       ],
+       "t": "5. The stables of Augeas."
+      },
+      {
+       "l": "stymphalos",
+       "xy": [
+        1542,
+        1319
+       ],
+       "t": "6. The Stymphalian birds."
+      },
+      {
+       "l": "knossos",
+       "xy": [
+        1822,
+        1650
+       ],
+       "t": "7. The Cretan bull.",
+       "via": [
+        [
+         1588,
+         1432
+        ],
+        [
+         1629,
+         1522
+        ],
+        [
+         1733,
+         1599
+        ]
+       ]
+      },
+      {
+       "l": "abdera",
+       "xy": [
+        1803,
+        907
+       ],
+       "t": "8. The man-eating mares of Diomedes.",
+       "via": [
+        [
+         1827,
+         1522
+        ],
+        [
+         1806,
+         1275
+        ]
+       ]
+      },
+      {
+       "l": "themiscyra",
+       "xy": [
+        3051,
+        877
+       ],
+       "t": "9. The belt of Hippolyta.",
+       "via": [
+        [
+         1920,
+         1027
+        ],
+        [
+         2096,
+         938
+        ],
+        [
+         2231,
+         877
+        ],
+        [
+         2532,
+         773
+        ],
+        [
+         2844,
+         731
+        ]
+       ]
+      },
+      {
+       "l": "west",
+       "xy": [
+        36,
+        1248
+       ],
+       "t": "10. The cattle of Geryon, and 11. the apples of the Hesperides.",
+       "via": [
+        [
+         2844,
+         731
+        ],
+        [
+         2532,
+         773
+        ],
+        [
+         2231,
+         877
+        ],
+        [
+         2096,
+         938
+        ],
+        [
+         1910,
+         1034
+        ],
+        [
+         1795,
+         1301
+        ],
+        [
+         1640,
+         1548
+        ],
+        [
+         872,
+         1586
+        ],
+        [
+         384,
+         1353
+        ]
+       ]
+      },
+      {
+       "l": "taenarum",
+       "xy": [
+        1544,
+        1509
+       ],
+       "t": "12. Cerberus, brought up from the dead, with bare hands.",
+       "via": [
+        [
+         384,
+         1353
+        ],
+        [
+         872,
+         1586
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "theseus",
+     "nom": "Theseus: from bandits to bull",
+     "c": "#9fb7ff",
+     "note": "Apollodorus and Plutarch, Life of Theseus.",
+     "e": [
+      {
+       "l": "troezen",
+       "xy": [
+        1636,
+        1367
+       ],
+       "t": "He finds the sword and sandals under the rock. By sea it would be safe. He walks."
+      },
+      {
+       "xy": [
+        1614,
+        1350
+       ],
+       "t": "Epidaurus. Periphetes hits people with a bronze club. Theseus keeps the club."
+      },
+      {
+       "l": "isthmus",
+       "xy": [
+        1612,
+        1307
+       ],
+       "t": "Sinis bends pine trees. Sciron kicks people into the sea. Not any more."
+      },
+      {
+       "l": "eleusis",
+       "xy": [
+        1654,
+        1296
+       ],
+       "t": "He out-wrestles Cercyon, then fits Procrustes to his own bed."
+      },
+      {
+       "l": "athens",
+       "xy": [
+        1674,
+        1305
+       ],
+       "t": "His father Aegeus recognises the sword just before he drinks poison."
+      },
+      {
+       "l": "knossos",
+       "xy": [
+        1822,
+        1650
+       ],
+       "t": "He sails to Crete with the victims, kills the Minotaur, and follows Ariadne's thread out.",
+       "via": [
+        [
+         1686,
+         1367
+        ],
+        [
+         1744,
+         1522
+        ]
+       ]
+      },
+      {
+       "l": "naxos",
+       "xy": [
+        1853,
+        1421
+       ],
+       "t": "He leaves Ariadne on the beach."
+      },
+      {
+       "l": "delos",
+       "xy": [
+        1834,
+        1380
+       ],
+       "t": "He dances on Delos with those he saved, copying the turns of the Labyrinth."
+      },
+      {
+       "l": "sounion",
+       "xy": [
+        1705,
+        1347
+       ],
+       "t": "He forgets to change the black sail."
+      }
+     ]
+    },
+    {
+     "id": "europa",
+     "nom": "Cadmus and Europa",
+     "c": "#e59ac6",
+     "note": "Apollodorus, Library 3.1-5, and Ovid, Metamorphoses 2-4.",
+     "e": [
+      {
+       "l": "tyre",
+       "xy": [
+        2864,
+        1905
+       ],
+       "t": "A gentle white bull lets Europa climb on his back, then swims out to sea."
+      },
+      {
+       "l": "knossos",
+       "xy": [
+        1822,
+        1650
+       ],
+       "t": "The bull is Zeus. In Crete, Europa becomes the mother of Minos.",
+       "via": [
+        [
+         2636,
+         1802
+        ],
+        [
+         2221,
+         1650
+        ],
+        [
+         1962,
+         1612
+        ]
+       ]
+      },
+      {
+       "l": "delphi",
+       "xy": [
+        1546,
+        1237
+       ],
+       "t": "Her brother Cadmus looks everywhere. The oracle tells him to stop, and to follow a cow.",
+       "via": [
+        [
+         1733,
+         1586
+        ],
+        [
+         1619,
+         1509
+        ],
+        [
+         1411,
+         1406
+        ],
+        [
+         1432,
+         1275
+        ]
+       ]
+      },
+      {
+       "l": "thebes",
+       "xy": [
+        1631,
+        1259
+       ],
+       "t": "Where the cow lies down, he kills a dragon, sows its teeth, and founds Thebes."
+      },
+      {
+       "xy": [
+        1245,
+        731
+       ],
+       "t": "Old and tired of grief, Cadmus and Harmonia go to Illyria and are turned into snakes."
+      }
+     ]
+    }
+   ],
+   "note": "Real relief. Heights are exaggerated."
+  }
+ ]
+}

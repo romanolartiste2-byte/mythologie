@@ -1,0 +1,1492 @@
+{
+ "planches": [
+  {
+   "id": "yggdrasil",
+   "nom": "The Nine Worlds",
+   "sous": "Yggdrasil, as the Eddas describe it",
+   "f": "img/cartes/yggdrasil.jpg",
+   "W": 3000,
+   "H": 4000,
+   "lieux": [
+    {
+     "id": "asgard",
+     "nom": "Asgard",
+     "xy": [
+      1500,
+      639
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Home of the Aesir gods, ringed by a wall that a giant builder almost finished on time.",
+     "m": "asgard",
+     "l": [
+      "ases-vanes"
+     ],
+     "h": [
+      "muraille-asgard"
+     ]
+    },
+    {
+     "id": "vanaheim",
+     "nom": "Vanaheim",
+     "xy": [
+      480,
+      1110
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Land of the Vanir. The sources say almost nothing about how it looks: this green, watery land is the painter's guess.",
+     "m": "vanaheim",
+     "l": [
+      "ases-vanes"
+     ],
+     "p": [
+      "njord",
+      "freyr",
+      "freyja"
+     ]
+    },
+    {
+     "id": "alfheim",
+     "nom": "Alfheim",
+     "xy": [
+      2525,
+      1107
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Land of the light elves, given to Freyr when he cut his first tooth.",
+     "m": "alfheim",
+     "p": [
+      "freyr"
+     ],
+     "l": [
+      "geants-nains-elfes"
+     ]
+    },
+    {
+     "id": "midgard",
+     "nom": "Midgard",
+     "xy": [
+      1500,
+      1888
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The world of humans, fenced off by the gods with Ymir's eyebrows.",
+     "m": "midgard",
+     "l": [
+      "creation"
+     ]
+    },
+    {
+     "id": "jotunheim",
+     "nom": "Jotunheim",
+     "xy": [
+      2480,
+      2053
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The land of the giants, all mountains and magic. Thor spends a lot of time here.",
+     "m": "jotunheim",
+     "l": [
+      "geants-nains-elfes"
+     ]
+    },
+    {
+     "id": "svartalfheim",
+     "nom": "Svartalfheim",
+     "xy": [
+      500,
+      2144
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Where the dwarves live and forge, underground. Snorri sends Loki here to take the gold of the dwarf Andvari.",
+     "m": "svartalfheim",
+     "p": [
+      "brokk-eitri"
+     ],
+     "l": [
+      "geants-nains-elfes"
+     ]
+    },
+    {
+     "id": "niflheim",
+     "nom": "Niflheim",
+     "xy": [
+      530,
+      3094
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The world of ice and mist, older than the earth itself.",
+     "m": "niflheim",
+     "l": [
+      "creation"
+     ]
+    },
+    {
+     "id": "muspelheim",
+     "nom": "Muspelheim",
+     "xy": [
+      2470,
+      3096
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The world of fire. Surt waits at its border with a burning sword.",
+     "m": "muspellheim",
+     "p": [
+      "surt"
+     ],
+     "l": [
+      "creation"
+     ]
+    },
+    {
+     "id": "hel",
+     "nom": "Hel",
+     "xy": [
+      1500,
+      3345
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The realm of the dead, ruled by Loki's daughter, who has the same name.",
+     "m": "hel",
+     "p": [
+      "hel"
+     ],
+     "l": [
+      "enfants-loki"
+     ]
+    },
+    {
+     "id": "valhalla",
+     "nom": "Valhalla",
+     "xy": [
+      1500,
+      411
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Odin's hall, thatched with shields. The chosen dead fight all day here and feast all night, waiting for Ragnarok.",
+     "l": [
+      "valkyries-valhalla"
+     ],
+     "p": [
+      "odin",
+      "valkyries"
+     ]
+    },
+    {
+     "id": "hlidskjalf",
+     "nom": "Hlidskjalf",
+     "xy": [
+      1500,
+      219
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Odin's high seat. Whoever sits here sees into every world. Freyr sat down once, saw Gerd, and lost his heart.",
+     "h": [
+      "freyr-gerd"
+     ],
+     "p": [
+      "odin"
+     ]
+    },
+    {
+     "id": "bilskirnir",
+     "nom": "Bilskirnir",
+     "xy": [
+      1766,
+      610
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Thor's hall in Thrudheim. The poem Grimnismal gives it 540 rooms.",
+     "p": [
+      "thor",
+      "sif"
+     ],
+     "l": [
+      "thor"
+     ]
+    },
+    {
+     "id": "fensalir",
+     "nom": "Fensalir",
+     "xy": [
+      1206,
+      548
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Frigg's home, whose name seems to mean \"marsh halls\".",
+     "p": [
+      "frigg"
+     ],
+     "l": [
+      "frigg"
+     ]
+    },
+    {
+     "id": "glitnir",
+     "nom": "Glitnir",
+     "xy": [
+      1787,
+      504
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Forseti's hall of justice, with gold pillars and a silver roof. Everyone who brings a quarrel here leaves reconciled.",
+     "p": [
+      "forseti"
+     ]
+    },
+    {
+     "id": "folkvang",
+     "nom": "Folkvang",
+     "xy": [
+      1374,
+      740
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Freyja's field, where she takes half of those who die in battle. Her hall is Sessrumnir, \"with many seats\".",
+     "p": [
+      "freyja"
+     ],
+     "l": [
+      "freyja"
+     ]
+    },
+    {
+     "id": "noatun",
+     "nom": "Noatun",
+     "xy": [
+      1654,
+      738
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "\"The harbour\": Njord's home by the water. His wife Skadi could not sleep there because of the gulls.",
+     "p": [
+      "njord",
+      "skadi"
+     ],
+     "h": [
+      "njord-skadi-mariage"
+     ]
+    },
+    {
+     "id": "himinbjorg",
+     "nom": "Himinbjorg",
+     "xy": [
+      1500,
+      892
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Heimdall's post at the end of the rainbow bridge. He needs less sleep than a bird, and hears grass growing.",
+     "p": [
+      "heimdall"
+     ],
+     "l": [
+      "heimdall"
+     ]
+    },
+    {
+     "id": "bifrost",
+     "nom": "Bifrost",
+     "xy": [
+      1017,
+      1386
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "The rainbow bridge between Midgard and the gods. The red in it is burning fire, to keep giants out. It will break at Ragnarok.",
+     "p": [
+      "heimdall"
+     ],
+     "l": [
+      "heimdall"
+     ]
+    },
+    {
+     "id": "urd",
+     "nom": "Urd's Well",
+     "xy": [
+      1283,
+      884
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "The Norns sit here and decide each life. Every day they pour water and white mud over the tree so that it does not rot.",
+     "p": [
+      "nornes"
+     ],
+     "l": [
+      "nornes-destin"
+     ]
+    },
+    {
+     "id": "eagle",
+     "nom": "The eagle in the crown",
+     "xy": [
+      1500,
+      70
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "An eagle sits at the top of the ash, with the hawk Vedrfolnir perched between its eyes.",
+     "h": [
+      "ratatosk"
+     ],
+     "l": [
+      "yggdrasil"
+     ]
+    },
+    {
+     "id": "ratatosk",
+     "nom": "Ratatosk's road",
+     "xy": [
+      1500,
+      1390
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "The squirrel Ratatosk runs up and down the trunk, carrying insults between the eagle and the dragon.",
+     "h": [
+      "ratatosk"
+     ],
+     "p": [
+      "ratatosk"
+     ]
+    },
+    {
+     "id": "stags",
+     "nom": "The four stags",
+     "xy": [
+      2330,
+      560
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "Dain, Dvalin, Duneyr and Durathror wander in the branches and eat the young shoots.",
+     "l": [
+      "yggdrasil"
+     ]
+    },
+    {
+     "id": "yggdrasil",
+     "nom": "Yggdrasil",
+     "xy": [
+      1500,
+      2660
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "The great ash that holds the worlds. Odin hung for nine nights on a windy tree to win the runes: surely this one.",
+     "h": [
+      "odin-runes"
+     ],
+     "l": [
+      "yggdrasil"
+     ]
+    },
+    {
+     "id": "shore",
+     "nom": "The driftwood shore",
+     "xy": [
+      1300,
+      2060
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "Here Odin and his brothers found two pieces of wood and made Ask and Embla, the first humans.",
+     "h": [
+      "ask-embla"
+     ],
+     "p": [
+      "ask-embla"
+     ]
+    },
+    {
+     "id": "jormungand",
+     "nom": "Jormungandr",
+     "xy": [
+      912,
+      1817
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "The World Serpent lies in the ocean around all lands and bites his own tail. Thor hooked him once.",
+     "h": [
+      "peche-thor"
+     ],
+     "p": [
+      "jormungand"
+     ],
+     "l": [
+      "enfants-loki"
+     ]
+    },
+    {
+     "id": "aegirsea",
+     "nom": "The sea of Aegir and Ran",
+     "xy": [
+      1880,
+      2190
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "Aegir brews ale for the gods. Ran catches drowned sailors in her net.",
+     "p": [
+      "aegir",
+      "ran"
+     ],
+     "h": [
+      "lokasenna"
+     ]
+    },
+    {
+     "id": "utgard",
+     "nom": "Utgard",
+     "xy": [
+      2600,
+      2028
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "The fortress of Utgarda-Loki, king of illusions, so tall you must bend your head back to see the top.",
+     "h": [
+      "thor-utgarda-loki"
+     ],
+     "p": [
+      "utgarda-loki"
+     ]
+    },
+    {
+     "id": "thrymheim",
+     "nom": "Thrymheim",
+     "xy": [
+      2715,
+      1867
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "Thjazi's mountain hall. Idunn was held here with her apples. Later it belonged to his daughter Skadi.",
+     "h": [
+      "pommes-idunn"
+     ],
+     "p": [
+      "thjazi",
+      "skadi"
+     ]
+    },
+    {
+     "id": "mimir",
+     "nom": "Mimir's Well",
+     "xy": [
+      2280,
+      2099
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Wisdom lies in this water. Odin left an eye in it for a single drink.",
+     "h": [
+      "oeil-odin"
+     ],
+     "p": [
+      "mimir"
+     ]
+    },
+    {
+     "id": "jarnvid",
+     "nom": "Jarnvid, the Ironwood",
+     "xy": [
+      2430,
+      2188
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "An old giantess raises wolves in this forest, the kin of Fenrir. One of them will catch the moon.",
+     "h": [
+      "soleil-lune-loups"
+     ],
+     "p": [
+      "skoll-hati",
+      "angrboda"
+     ]
+    },
+    {
+     "id": "forges",
+     "nom": "The dwarves' forges",
+     "xy": [
+      500,
+      2202
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Brokk and Eitri made Mjolnir, Draupnir and the golden boar in a forge like this, while a fly kept biting Brokk.",
+     "h": [
+      "tresors-nains"
+     ],
+     "p": [
+      "brokk-eitri"
+     ]
+    },
+    {
+     "id": "hvergelmir",
+     "nom": "Hvergelmir",
+     "xy": [
+      460,
+      3126
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "The roaring spring where all rivers begin. Snakes past counting live in it.",
+     "p": [
+      "nidhogg"
+     ],
+     "l": [
+      "yggdrasil"
+     ]
+    },
+    {
+     "id": "elivagar",
+     "nom": "The Elivagar",
+     "xy": [
+      590,
+      3034
+     ],
+     "k": "eau",
+     "n": 3,
+     "t": "Eleven icy rivers. Their frost met the heat of Muspelheim, and the drops became the giant Ymir.",
+     "p": [
+      "ymir"
+     ],
+     "l": [
+      "creation"
+     ]
+    },
+    {
+     "id": "ginnungagap",
+     "nom": "Ginnungagap",
+     "xy": [
+      1980,
+      2760
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "The gaping void between ice and fire, before there was sand or sea. Everything started here.",
+     "l": [
+      "creation"
+     ],
+     "p": [
+      "ymir",
+      "audhumla"
+     ]
+    },
+    {
+     "id": "nidhogg",
+     "nom": "Nidhogg's root",
+     "xy": [
+      700,
+      3700
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "The dragon Nidhogg gnaws the root from below, while the stags eat from above. The tree suffers more than men know.",
+     "p": [
+      "nidhogg"
+     ],
+     "h": [
+      "ratatosk"
+     ]
+    },
+    {
+     "id": "surt",
+     "nom": "Surt's watch",
+     "xy": [
+      2370,
+      2921
+     ],
+     "k": "bataille",
+     "n": 2,
+     "t": "Surt stands guard here with a flaming sword until the last day, when he burns the world.",
+     "p": [
+      "surt"
+     ],
+     "l": [
+      "ragnarok"
+     ]
+    },
+    {
+     "id": "gjallarbru",
+     "nom": "Gjallarbru",
+     "xy": [
+      1500,
+      3430
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "The gold-roofed bridge over the river Gjoll. The maiden Modgud guards it. She asked Hermod for his name and family.",
+     "h": [
+      "hermod-chez-hel"
+     ]
+    },
+    {
+     "id": "eljudnir",
+     "nom": "Eljudnir",
+     "xy": [
+      1500,
+      3145
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Hel's own hall. Her plate is called Hunger and her knife Famine. Baldr sits in the seat of honour.",
+     "p": [
+      "hel",
+      "baldr",
+      "nanna"
+     ],
+     "l": [
+      "mort-baldr"
+     ]
+    },
+    {
+     "id": "gnipahellir",
+     "nom": "Gnipahellir",
+     "xy": [
+      1742,
+      3333
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "The cave where the hound Garm is chained. When he howls and breaks free, Ragnarok has begun.",
+     "p": [
+      "garm"
+     ],
+     "l": [
+      "ragnarok"
+     ]
+    },
+    {
+     "id": "nastrond",
+     "nom": "Nastrond",
+     "xy": [
+      1270,
+      3270
+     ],
+     "k": "tombe",
+     "n": 3,
+     "t": "The \"corpse shore\": a hall woven of snakes, its doors facing north, where oath-breakers and murderers wade in venom.",
+     "l": [
+      "ragnarok"
+     ]
+    }
+   ],
+   "voyages": [
+    {
+     "id": "utgard",
+     "nom": "Thor's road to Utgard",
+     "c": "#e8b04a",
+     "note": "Gylfaginning 44-47. Snorri gives no map, only the order of the stops.",
+     "e": [
+      {
+       "l": "bilskirnir",
+       "xy": [
+        1766,
+        610
+       ],
+       "t": "Thor leaves home with Loki, in his chariot drawn by two goats."
+      },
+      {
+       "xy": [
+        1500,
+        1891
+       ],
+       "t": "Night at a farm. Thor cooks his goats, and the farmer's son cracks a bone for the marrow. Thjalfi and Roskva become his servants to pay for it."
+      },
+      {
+       "xy": [
+        1880,
+        2010
+       ],
+       "t": "They cross the deep sea and come ashore in the land of giants."
+      },
+      {
+       "xy": [
+        2360,
+        2230
+       ],
+       "t": "Lost in a huge forest, they sleep in an odd house. It turns out to be the glove of a giant called Skrymir."
+      },
+      {
+       "l": "utgard",
+       "xy": [
+        2600,
+        2028
+       ],
+       "t": "At Utgard they lose every contest: eating against fire, running against thought, wrestling against old age."
+      },
+      {
+       "xy": [
+        2560,
+        2150
+       ],
+       "t": "Outside the gates, the king admits it was all illusion. Thor lifts his hammer, and the castle is gone."
+      }
+     ]
+    },
+    {
+     "id": "hermod",
+     "nom": "Hermod's ride to Hel",
+     "c": "#8fc7d8",
+     "note": "Gylfaginning 49.",
+     "e": [
+      {
+       "l": "valhalla",
+       "xy": [
+        1500,
+        411
+       ],
+       "t": "Baldr is dead. Hermod mounts Sleipnir and rides to bring him back."
+      },
+      {
+       "xy": [
+        1130,
+        2560
+       ],
+       "t": "Nine nights through valleys so deep and dark that he sees nothing."
+      },
+      {
+       "l": "gjallarbru",
+       "xy": [
+        1500,
+        3430
+       ],
+       "t": "Modgud stops him on the golden bridge: he alone makes more noise than five troops of the dead."
+      },
+      {
+       "l": "eljudnir",
+       "xy": [
+        1500,
+        3145
+       ],
+       "t": "Sleipnir jumps the gate. Hel agrees to free Baldr, if everything in the world weeps for him."
+      },
+      {
+       "xy": [
+        1500,
+        3240
+       ],
+       "t": "Everything weeps, except one giantess who calls herself Thokk. Baldr stays."
+      },
+      {
+       "l": "valhalla",
+       "xy": [
+        1500,
+        411
+       ],
+       "t": "Asgard keeps only the ring Draupnir. Hermod had brought it back, a gift from Baldr to Odin."
+      }
+     ]
+    },
+    {
+     "id": "odin",
+     "nom": "What Odin paid for wisdom",
+     "c": "#c9a0e8",
+     "note": "Voluspa 28, Gylfaginning 15, Havamal 104-110 and 138-141, Skaldskaparmal.",
+     "e": [
+      {
+       "l": "valhalla",
+       "xy": [
+        1500,
+        411
+       ],
+       "t": "Odin knows that Ragnarok is coming. He wants to know everything else too."
+      },
+      {
+       "l": "mimir",
+       "xy": [
+        2280,
+        2099
+       ],
+       "t": "He asks for a drink from Mimir's Well. The price is one eye."
+      },
+      {
+       "l": "yggdrasil",
+       "xy": [
+        1500,
+        2660
+       ],
+       "t": "He hangs in the tree for nine nights, wounded by a spear, and takes up the runes."
+      },
+      {
+       "xy": [
+        2690,
+        2230
+       ],
+       "t": "He slips into the mountain of the giant Suttung as a snake, and drinks all the mead of poetry in three gulps."
+      },
+      {
+       "l": "asgard",
+       "xy": [
+        1500,
+        639
+       ],
+       "t": "He flies home as an eagle and spits the mead into the gods' vats."
+      }
+     ]
+    },
+    {
+     "id": "ragnarok",
+     "nom": "The road to Ragnarok",
+     "c": "#ef6a4a",
+     "note": "Voluspa and Gylfaginning 51.",
+     "e": [
+      {
+       "l": "gnipahellir",
+       "xy": [
+        1742,
+        3333
+       ],
+       "t": "Garm howls before Gnipahellir. Chains break: Fenrir is free, and Loki too."
+      },
+      {
+       "l": "jormungand",
+       "xy": [
+        912,
+        1817
+       ],
+       "t": "The World Serpent turns in rage and climbs onto the land. The sea follows."
+      },
+      {
+       "l": "surt",
+       "xy": [
+        2370,
+        2921
+       ],
+       "t": "Surt rides out of the south with the sons of Muspell. Fire goes before him and behind him."
+      },
+      {
+       "l": "bifrost",
+       "xy": [
+        1017,
+        1386
+       ],
+       "t": "They ride over Bifrost, and the bridge breaks under them."
+      },
+      {
+       "l": "himinbjorg",
+       "xy": [
+        1500,
+        892
+       ],
+       "t": "Heimdall blows Gjallarhorn with all his strength. The gods wake."
+      },
+      {
+       "l": "valhalla",
+       "xy": [
+        1500,
+        411
+       ],
+       "t": "Odin rides out first, in a gold helmet, to meet the wolf on the plain of Vigrid."
+      },
+      {
+       "l": "midgard",
+       "xy": [
+        1500,
+        1888
+       ],
+       "t": "The earth sinks into the sea. Later it rises again, green, and crops grow in fields that no one sowed."
+      }
+     ]
+    }
+   ],
+   "note": "No Norse text describes the exact position of the nine worlds. The layout is an artist's choice, the details come from the Eddas."
+  },
+  {
+   "id": "viking",
+   "nom": "The Viking World",
+   "sous": "Where the myths were told, carved and written",
+   "f": "img/cartes/viking.jpg",
+   "W": 3600,
+   "H": 2845,
+   "lieux": [
+    {
+     "id": "reykholt",
+     "nom": "Reykholt",
+     "xy": [
+      571,
+      480
+     ],
+     "k": "livre",
+     "n": 1,
+     "t": "The farm of Snorri Sturluson, who wrote the Prose Edda around 1220. Without him, we would have lost most of these myths. He was murdered in his cellar here in 1241.",
+     "l": [
+      "creation"
+     ]
+    },
+    {
+     "id": "thingvellir",
+     "nom": "Thingvellir",
+     "xy": [
+      558,
+      531
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "The Icelandic assembly met here from about 930. In the year 1000, more or less, it voted to become Christian."
+    },
+    {
+     "id": "skalholt",
+     "nom": "Skalholt",
+     "xy": [
+      582,
+      560
+     ],
+     "k": "livre",
+     "n": 1,
+     "t": "In 1643, Bishop Brynjolf Sveinsson got hold of the Codex Regius, the small manuscript that saved the poems of the Poetic Edda.",
+     "l": [
+      "odin"
+     ]
+    },
+    {
+     "id": "surtshellir",
+     "nom": "Surtshellir",
+     "xy": [
+      606,
+      479
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "A huge lava cave, already named after the fire giant Surt in the Middle Ages.",
+     "p": [
+      "surt"
+     ]
+    },
+    {
+     "id": "asbyrgi",
+     "nom": "Asbyrgi",
+     "xy": [
+      876,
+      414
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "A horseshoe-shaped canyon. Folklore says Sleipnir set one of his eight hooves down here.",
+     "p": [
+      "sleipnir"
+     ]
+    },
+    {
+     "id": "faroes",
+     "nom": "Faroe Islands",
+     "xy": [
+      1255,
+      1046
+     ],
+     "k": "livre",
+     "n": 3,
+     "t": "People here still dance to long ballads about Sjurdur, who is Sigurd the dragon-slayer.",
+     "p": [
+      "sigurd"
+     ],
+     "l": [
+      "sigurd-fafnir"
+     ]
+    },
+    {
+     "id": "borg",
+     "nom": "Borg, Lofoten",
+     "xy": [
+      2405,
+      308
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "The longest Viking hall ever found, about 83 metres, once stood here. A hall like this helps to picture Valhalla.",
+     "l": [
+      "valkyries-valhalla"
+     ]
+    },
+    {
+     "id": "lade",
+     "nom": "Lade",
+     "xy": [
+      2288,
+      941
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Seat of the jarls of Hladir, among the last great patrons of the old gods."
+    },
+    {
+     "id": "urnes",
+     "nom": "Urnes",
+     "xy": [
+      2114,
+      1226
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "A stave church carved with a thin animal biting a snake. Some see Nidhogg at the root of Yggdrasil.",
+     "p": [
+      "nidhogg"
+     ],
+     "l": [
+      "yggdrasil"
+     ]
+    },
+    {
+     "id": "hylestad",
+     "nom": "Hylestad",
+     "xy": [
+      2145,
+      1510
+     ],
+     "k": "pierre",
+     "n": 2,
+     "t": "The carved doorway of its lost church shows Sigurd's story: the forge, the dragon, the roasted heart, Regin's death.",
+     "h": [
+      "fafnirs-heart"
+     ],
+     "p": [
+      "sigurd",
+      "regin",
+      "fafnir"
+     ]
+    },
+    {
+     "id": "oseberg",
+     "nom": "Oseberg",
+     "xy": [
+      2325,
+      1474
+     ],
+     "k": "tombe",
+     "n": 2,
+     "t": "Two women were buried here in 834 in a splendid ship, with a cart, four sleighs, beds, and a tapestry full of figures."
+    },
+    {
+     "id": "uppsala",
+     "nom": "Uppsala",
+     "xy": [
+      2781,
+      1341
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Adam of Bremen wrote around 1075 that Thor, Odin and Freyr had their statues in a temple here. How much of it he got right is still debated.",
+     "p": [
+      "thor",
+      "odin",
+      "freyr"
+     ]
+    },
+    {
+     "id": "altuna",
+     "nom": "Altuna stone",
+     "xy": [
+      2746,
+      1351
+     ],
+     "k": "pierre",
+     "n": 3,
+     "t": "A runestone shows Thor fishing for the World Serpent. His foot has gone right through the boat.",
+     "h": [
+      "peche-thor"
+     ],
+     "p": [
+      "thor",
+      "jormungand"
+     ]
+    },
+    {
+     "id": "ramsund",
+     "nom": "Ramsund carving",
+     "xy": [
+      2726,
+      1411
+     ],
+     "k": "pierre",
+     "n": 1,
+     "t": "Around 1030, someone cut Sigurd's story into a rock. You can see the dragon stabbed from below, the birds, and Regin without his head.",
+     "h": [
+      "fafnirs-heart"
+     ],
+     "p": [
+      "sigurd",
+      "fafnir",
+      "regin"
+     ]
+    },
+    {
+     "id": "rok",
+     "nom": "Rok stone",
+     "xy": [
+      2626,
+      1576
+     ],
+     "k": "pierre",
+     "n": 2,
+     "t": "The longest known runic inscription on stone, from the early 800s. Scholars still argue about what it says."
+    },
+    {
+     "id": "bolmso",
+     "nom": "Bolmso",
+     "xy": [
+      2574,
+      1748
+     ],
+     "k": "bataille",
+     "n": 3,
+     "t": "Probably the island Bolm of the saga, home of Arngrim's twelve berserker sons. Angantyr, the eldest, owns the cursed sword Tyrfing.",
+     "l": [
+      "hervor-tyrfing"
+     ],
+     "p": [
+      "angantyr"
+     ]
+    },
+    {
+     "id": "gotland",
+     "nom": "Gotland",
+     "xy": [
+      2901,
+      1634
+     ],
+     "k": "pierre",
+     "n": 2,
+     "t": "Tall picture stones show ships, warriors and a rider on an eight-legged horse. One shows a smith's forge: probably Volund's.",
+     "h": [
+      "volund-escape"
+     ],
+     "p": [
+      "volund",
+      "sleipnir"
+     ]
+    },
+    {
+     "id": "laeso",
+     "nom": "Laeso",
+     "xy": [
+      2381,
+      1734
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Its old name, Hlesey, means \"Hler's island\". Hler is another name for Aegir, the giant of the sea.",
+     "p": [
+      "aegir"
+     ],
+     "h": [
+      "lokasenna"
+     ]
+    },
+    {
+     "id": "samso",
+     "nom": "Samso",
+     "xy": [
+      2366,
+      1919
+     ],
+     "k": "tombe",
+     "n": 1,
+     "t": "The saga calls it Samsey. Angantyr and his eleven brothers were buried here, and Hervor came at night to wake him.",
+     "h": [
+      "waking-of-angantyr"
+     ],
+     "p": [
+      "hervor",
+      "angantyr"
+     ]
+    },
+    {
+     "id": "jelling",
+     "nom": "Jelling",
+     "xy": [
+      2281,
+      1936
+     ],
+     "k": "pierre",
+     "n": 1,
+     "t": "Harald Bluetooth's great stone, about 965, says that he made the Danes Christian. Yes, the wireless Bluetooth is named after him."
+    },
+    {
+     "id": "ribe",
+     "nom": "Ribe",
+     "xy": [
+      2236,
+      1993
+     ],
+     "k": "pierre",
+     "n": 3,
+     "t": "A piece of human skull from the 700s bears a runic charm. It seems to name Odin.",
+     "p": [
+      "odin"
+     ]
+    },
+    {
+     "id": "lejre",
+     "nom": "Lejre",
+     "xy": [
+      2468,
+      1943
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Seat of the legendary Danish kings. Great halls really stood here, from the 500s on."
+    },
+    {
+     "id": "hedeby",
+     "nom": "Hedeby",
+     "xy": [
+      2300,
+      2099
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "One of the biggest trading towns of the Viking world."
+    },
+    {
+     "id": "merseburg",
+     "nom": "Merseburg",
+     "xy": [
+      2516,
+      2488
+     ],
+     "k": "livre",
+     "n": 2,
+     "t": "A German manuscript of the 900s keeps two pagan spells. In one, Wodan heals the leg of Balder's horse.",
+     "p": [
+      "odin",
+      "baldr"
+     ]
+    },
+    {
+     "id": "worms",
+     "nom": "Worms",
+     "xy": [
+      2231,
+      2728
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "In legend, the seat of the Burgundians on the Rhine. Romans and Huns crushed their real kingdom around 436. That memory became Gunnar, Gudrun and Atli.",
+     "h": [
+      "gudrun-revenge"
+     ],
+     "p": [
+      "gunnar",
+      "gudrun",
+      "atli"
+     ]
+    },
+    {
+     "id": "gosforth",
+     "nom": "Gosforth cross",
+     "xy": [
+      1325,
+      2065
+     ],
+     "k": "pierre",
+     "n": 1,
+     "t": "A tall Christian cross from the 900s, carved with Ragnarok. Loki lies bound, and Sigyn holds the bowl over him.",
+     "l": [
+      "chatiment-loki"
+     ],
+     "p": [
+      "loki",
+      "sigyn"
+     ]
+    },
+    {
+     "id": "man",
+     "nom": "Isle of Man",
+     "xy": [
+      1249,
+      2060
+     ],
+     "k": "pierre",
+     "n": 2,
+     "t": "On one cross at Andreas, a wolf bites Odin's leg. On another, Sigurd roasts the dragon's heart.",
+     "l": [
+      "ragnarok"
+     ],
+     "p": [
+      "odin",
+      "fenrir",
+      "sigurd"
+     ]
+    },
+    {
+     "id": "lindisfarne",
+     "nom": "Lindisfarne",
+     "xy": [
+      1465,
+      1919
+     ],
+     "k": "bataille",
+     "n": 2,
+     "t": "Vikings raided this monastery in 793. That shock is often used as the start of the Viking Age."
+    },
+    {
+     "id": "orkney",
+     "nom": "Maeshowe",
+     "xy": [
+      1423,
+      1481
+     ],
+     "k": "pierre",
+     "n": 3,
+     "t": "Norsemen broke into this ancient tomb and covered it with runes, mostly boasts. One mentions a treasure."
+    },
+    {
+     "id": "dublin",
+     "nom": "Dublin",
+     "xy": [
+      1091,
+      2166
+     ],
+     "k": "hall",
+     "n": 3,
+     "t": "A Viking base from 841, then a rich trading town."
+    }
+   ],
+   "voyages": [
+    {
+     "id": "sigurd",
+     "nom": "How Sigurd's story travelled",
+     "c": "#e8b04a",
+     "note": "Real events, objects and manuscripts, from the 400s to today.",
+     "e": [
+      {
+       "l": "worms",
+       "xy": [
+        2231,
+        2728
+       ],
+       "t": "About 436: Romans and Huns destroy the Burgundian kingdom. The memory grows into songs."
+      },
+      {
+       "l": "man",
+       "xy": [
+        1249,
+        2060
+       ],
+       "t": "900s: Vikings on the Isle of Man put him on Christian crosses."
+      },
+      {
+       "l": "ramsund",
+       "xy": [
+        2726,
+        1411
+       ],
+       "t": "About 1030: the dragon-slayer is carved into a Swedish rock."
+      },
+      {
+       "l": "hylestad",
+       "xy": [
+        2145,
+        1510
+       ],
+       "t": "About 1200: his adventures are carved around a church door in Norway."
+      },
+      {
+       "l": "skalholt",
+       "xy": [
+        582,
+        560
+       ],
+       "t": "1200s: Icelanders write down the poems and the Saga of the Volsungs. The Codex Regius survives to tell us."
+      },
+      {
+       "l": "faroes",
+       "xy": [
+        1255,
+        1046
+       ],
+       "t": "Today: Faroese dancers still sing the ballads of Sjurdur, hand in hand."
+      }
+     ]
+    },
+    {
+     "id": "tyrfing",
+     "nom": "Hervor and the cursed sword",
+     "c": "#8fc7d8",
+     "note": "From the Saga of Hervor and Heidrek.",
+     "e": [
+      {
+       "l": "bolmso",
+       "xy": [
+        2574,
+        1748
+       ],
+       "t": "Angantyr and his eleven brothers live here. Tyrfing must kill a man each time it is drawn."
+      },
+      {
+       "l": "uppsala",
+       "xy": [
+        2781,
+        1341
+       ],
+       "t": "One brother asks for the king's daughter at Uppsala. She picks the warrior Hjalmar instead. A duel is set."
+      },
+      {
+       "l": "samso",
+       "xy": [
+        2366,
+        1919
+       ],
+       "t": "All twelve brothers die on Samsey. Hjalmar dies too, of Tyrfing's wounds.",
+       "via": [
+        [
+         2874,
+         1389
+        ],
+        [
+         2886,
+         1703
+        ],
+        [
+         2811,
+         1861
+        ],
+        [
+         2593,
+         1995
+        ],
+        [
+         2514,
+         1874
+        ],
+        [
+         2405,
+         1858
+        ]
+       ]
+      },
+      {
+       "l": "samso",
+       "xy": [
+        2366,
+        1919
+       ],
+       "t": "Years later Hervor, Angantyr's daughter, walks into the fires around the mound and asks her dead father for the sword."
+      }
+     ]
+    }
+   ],
+   "note": "Real relief. Heights are exaggerated."
+  }
+ ]
+}

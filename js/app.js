@@ -207,7 +207,7 @@ function vStatut() {
     <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
     <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
-    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p>${panneauSave()}${panneauHorsLigne()}
+    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSave()}${panneauHorsLigne()}
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
     <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${S.monnaie} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
     <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
@@ -255,7 +255,7 @@ function carteLecon() {
       <div class="suite">${ok ? (next ? `<a class="btn" href="#lecon-${esc(next.id)}">Next: ${esc(next.titre)}</a>` : '<a class="btn" href="#parcours">Back to the map</a>') : `<button class="btn" id="jlRejouer">Try again</button>`}<a class="btn sec" href="#parcours">Map</a></div></div>
       ${l.personnages?.length ? `<h3>Characters</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
       ${l.histoires?.length ? `<h2>Side stories</h2><div class="grille">${l.histoires.map(H).filter(Boolean).map(carteH).join('')}</div>` : ''}
-      ${fiction(l)}${plusLoin('lecon:' + l.id, 'Links and texts')}`;
+      ${fiction(l)}${surCarte('l', l.id)}${plusLoin('lecon:' + l.id, 'Links and texts')}`;
   }
   el.innerHTML = `<div class="carte-in">${h}</div>`; el.scrollTop = 0; window.scrollTo(0, 0);
   el.onclick = e => {
@@ -298,6 +298,7 @@ function combat(b, t, modif) {
   const hpMax = bossHP(t, b) * (modif?.id === 'brut' ? 2 : 1);
   const tBase = Math.max(6, e.temps - t) * (modif?.id === 'temps' ? 0.5 : 1);
   const coeurs = modif?.id === 'coeur1' ? 1 : e.coeurs;
+  son('gong');
   const C = { hp: hpMax, coeurs, max: coeurs, astuces: modif?.id === 'brut' ? 0 : e.astuces, bouclier: e.bouclier, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fautes: 0, coups: 0, fini: false, timer: null, debut: Date.now() };
   const zone = document.getElementById('combat'); document.querySelector('.gate-in').classList.add('masque');
   const tour = () => {
@@ -347,6 +348,7 @@ function combat(b, t, modif) {
   const fin = gagne => {
     C.fini = true; clearTimeout(C.timer);
     const cle = MYTHO + ':' + b.id, avant = J.gates[cle] ?? -1, duree = Date.now() - C.debut; let gain = 15, extra = '', mon = 5;
+    if (!gagne) son('defaite');
     if (gagne) {
       son('victoire');
       gain = 80 * (t + 1); mon = 25 * (t + 1); J.total.boss++;
@@ -387,6 +389,7 @@ function vAccueil() {
     ['qui-suis-je', 'Who am I?', 'Guess the character with as few clues as possible', MOD.qsj],
     ['revision', 'Review', 'Flashcards that come back at the right time', MOD.revision],
     ['frise', 'The great timeline', 'The whole story, in order', MOD.frise],
+    ['galerie', 'Art gallery', 'Every painting, large, with its artist', 'accueil'], ['epopees', 'Sagas', 'Walk beside a hero on the map', D.epopees[0]?.img],
     ['jeux', 'Gates', T('gatesDesc'), MOD.jeux],
     ['collections', 'Talents and cards', 'Your talent tree, card shop, relics and achievements', MOD.personnages]
   ];
@@ -437,7 +440,7 @@ function vLecon(id) {
     ${l.personnages?.length ? `<h3>Characters</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
     ${l.histoires?.length ? `<h2>Related stories</h2><div class="grille">${l.histoires.map(H).filter(Boolean).map(carteH).join('')}</div>` : ''}
     ${fiction(l)}
-    ${plusLoin('lecon:' + l.id, 'Links and texts')}
+    ${surCarte('l', l.id)}${plusLoin('lecon:' + l.id, 'Links and texts')}
     <div class="quiz" id="quiz"></div>
     ${l.sources?.length ? `<p class="sources">Sources: ${l.sources.map(esc).join(' ; ')}</p>` : ''}
     <div class="suite">${prev ? `<a class="btn sec" href="#lecon-${esc(prev.id)}">← ${esc(prev.titre)}</a>` : '<span></span>'}${next ? `<a class="btn sec" href="#lecon-${esc(next.id)}">${esc(next.titre)} →</a>` : ''}</div>
@@ -482,54 +485,13 @@ function vHistoire(id) {
     ${h.le_savais_tu ? `<div class="encadre"><h3>Did you know?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
     ${fiction(h)}
-    ${plusLoin('histoire:' + h.id)}
+    ${surCarte('h', h.id)}${plusLoin('histoire:' + h.id)}
     ${h.source ? `<p class="sources">Source: ${esc(h.source)}</p>` : ''}
     <div class="suite">${h.lecon && L(h.lecon) ? `<a class="btn sec" href="#lecon-${esc(h.lecon)}">Lesson: ${esc(L(h.lecon).titre)}</a>` : '<span></span>'}
     <a class="btn" href="#histoire-${esc(next.id)}" id="lue">Next story →</a></div></article>`;
 }
 
 /* Carte : arbre (nordique) ou monde grec (Olympe, terre et mer, monde souterrain) */
-const DECOR_GREC = `<defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a44"/><stop offset="1" stop-color="#13171b"/></linearGradient><linearGradient id="sous" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1420"/><stop offset="1" stop-color="#0a080d"/></linearGradient></defs>
-    <rect width="600" height="270" rx="14" fill="url(#ciel)"/>
-    <path d="M40 270 L190 120 L250 170 L300 70 L350 160 L420 110 L560 270 Z" fill="#2a3346"/><path d="M300 70 L325 115 L300 105 L280 118 Z" fill="#e8e2d6" opacity=".7"/>
-    <rect y="270" width="600" height="250" fill="#1c2a22"/><path d="M0 430 C 120 400 220 460 340 430 S 520 400 600 430 L600 520 L0 520 Z" fill="#173247"/>
-    <rect y="520" width="600" height="240" rx="14" fill="url(#sous)"/><path d="M0 520 C 150 545 450 545 600 520" stroke="#3a2a40" stroke-width="3" fill="none"/>
-    <path d="M60 640 C 200 610 400 670 540 630" stroke="#2c3a5a" stroke-width="6" fill="none" opacity=".8"/><text x="40" y="700" font-size="13" fill="#7d8aa8" font-family="Cinzel,serif">Styx</text>`;
-
-function vCarte() {
-  const niv = { haut: 150, milieu: 390, bas: 630 };
-  const pos = {};
-  for (const n of Object.keys(niv)) {
-    const ms = D.mondes.filter(m => m.niveau === n);
-    ms.forEach((m, k) => pos[m.id] = [ms.length === 1 ? 300 : (ms.length > 3 ? 70 : 110) + k * ((ms.length > 3 ? 460 : 380) / (ms.length - 1)), niv[n] + (k % 2 ? 30 : 0)]);
-  }
-  const coul = { haut: '#d9ae4f', milieu: '#6f9a5b', bas: '#5a6f86' };
-  const mondes = D.mondes.map(m => { const [x, y] = pos[m.id] || [300, 390]; const vu = S.mondes[m.id];
-    return `<g class="monde" tabindex="0" role="button" data-m="${esc(m.id)}" aria-label="${esc(m.nom)}"><circle cx="${x}" cy="${y}" r="56" fill="${vu ? coul[m.niveau] : '#22272e'}" stroke="${coul[m.niveau] || '#888'}"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-size="17" fill="${vu ? '#111' : '#f1ede6'}">${esc(m.nom)}</text></g>`; }).join('');
-  const arbre = (D.jeu.carte?.decor || 'arbre') === 'arbre';
-  return `<h1>${esc(T('carteTitre'))}</h1><p>Tap a ${esc(T('monde') || 'world')} to explore it. ${Object.keys(S.mondes).length}/${D.mondes.length} explored.</p>
-  <div class="ygg"><svg viewBox="0 0 600 760" role="img" aria-label="${esc(T('carteAria'))}">
-    <rect width="600" height="760" rx="14" fill="#13171b"/>
-    ${arbre ? `    <ellipse cx="300" cy="140" rx="285" ry="125" fill="#1f3326"/>
-    <path d="M280 760 C 270 640 285 560 278 470 C 272 380 262 300 250 200 L 350 200 C 338 300 328 380 322 470 C 315 560 330 640 320 760 Z" fill="#4a3826"/>
-    <path d="M285 650 C 220 690 140 700 60 740 M315 650 C 380 690 460 700 540 740 M300 660 L300 760" stroke="#4a3826" stroke-width="14" fill="none" stroke-linecap="round"/>
-    <path d="M${(pos.midgard||[300])[0]} ${(pos.midgard||[0,390])[1]} Q 300 260 ${(pos.asgard||[300])[0]} ${(pos.asgard||[0,150])[1]}" stroke="url(#arc)" stroke-width="7" fill="none" opacity=".85"/>
-    <defs><linearGradient id="arc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2574c"/><stop offset=".5" stop-color="#d9ae4f"/><stop offset="1" stop-color="#4fa3c6"/></linearGradient></defs>
-    <text x="250" y="300" font-size="13" fill="#d9ae4f" font-family="Cinzel,serif">Bifrost</text>` : DECOR_GREC}
-    ${mondes}
-  </svg><div class="panneau" id="panneau"><h2 style="margin-top:0">Pick a ${esc(T('monde') || 'world')}</h2><p>${esc(T('cartePanneau'))}</p></div></div>`;
-}
-function panneauMonde(id) {
-  const m = byId(D.mondes, id); if (!m) return;
-  if (!S.mondes[id]) { S.mondes[id] = 1; save(); gainXP(20); verifRunes(); }
-  document.querySelector(`.monde[data-m="${CSS.escape(id)}"] circle`)?.setAttribute('fill', { haut: '#d9ae4f', milieu: '#6f9a5b', bas: '#5a6f86' }[m.niveau]);
-  const p = document.getElementById('panneau');
-  p.innerHTML = `${figure('monde:' + m.id)}<h2>${esc(m.nom)}</h2><p class="meta">${esc(m.nom_norrois || '')} · ${esc({ haut: 'upper', milieu: 'middle', bas: 'lower' }[m.niveau] || m.niveau)} ${esc(T('monde') || 'world')}</p>${fmt(m.description)}
-    ${m.habitants ? `<p><strong>Inhabitants:</strong> ${esc(m.habitants)}</p>` : ''}
-    ${m.lieux?.length ? `<p><strong>Places:</strong> ${m.lieux.map(esc).join(', ')}</p>` : ''}
-    ${m.personnages?.length ? `<div class="chips">${m.personnages.map(chipP).join('')}</div>` : ''}${fiction(m)}${plusLoin('monde:' + m.id)}`;
-  if (innerWidth < 820) p.scrollIntoView({ behavior: 'smooth', block: 'start' });
-}
 
 /* Personnages */
 const GROUPES_ = () => D.jeu.groupes || [...new Set(D.personnages.map(p => p.groupe))];
@@ -562,7 +524,7 @@ function vPerso(id) {
     <p><strong>${esc(p.role)}</strong></p>${fmt(p.resume)}
     ${p.attributs?.length ? `<h3>Attributes</h3><ul>${p.attributs.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
     ${fiction(p)}
-    ${plusLoin('perso:' + p.id)}
+    ${surCarte('p', p.id)}${plusLoin('perso:' + p.id)}
     ${p.lecon && L(p.lecon) ? `<a class="btn" href="#lecon-${esc(p.lecon)}">Lesson: ${esc(L(p.lecon).titre)}</a>` : ''}
   </div></div>${arbre}
   ${hs.length ? `<h2>Their stories</h2><div class="grille">${hs.map(carteH).join('')}</div>` : ''}
@@ -644,6 +606,7 @@ function vSources() {
   <h2>Choices made</h2>
   <table class="stack"><thead><tr><th>Topic</th><th>Version kept</th><th>Version set aside</th></tr></thead><tbody>
   ${D.choix.map(c => `<tr><td>${esc(c.sujet)}</td><td>${esc(c.retenu)}</td><td>${esc(c.ecarte)}</td></tr>`).join('')}</tbody></table>
+  <h2>Maps, music and sounds</h2><p>The four maps were drawn for this app. The relief of the two geographic maps uses open elevation data (<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Terrain Tiles by Mapzen</a>: SRTM and GMTED2010 courtesy of the U.S. Geological Survey, ETOPO1 courtesy of NOAA, EU-DEM © European Union, Copernicus Land Monitoring Service). All music, ambience and sound effects were made for this app. One Greek theme quotes the Seikilos epitaph, the oldest complete melody we have, with a free rhythm.</p>
   <h2>Images</h2><p>All come from Wikimedia Commons, under a free licence or in the public domain.</p>
   <ul class="sources">${imgs.map(m => `<li>${esc(m.titre)} · ${esc(m.auteur)} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}</a></li>`).join('')}</ul>
   <h2>Videos</h2><p>Educational YouTube videos, embedded with the official player. They belong to their creators.</p>
@@ -663,7 +626,7 @@ function route() {
   else if (type === 'perso') html = vPerso(id);
   else if (type === 'groupe') html = vPersonnages(GROUPES_().find(g => g.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === id));
   else {
-    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, carte: vCarte, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut, talents: vTalents, boutique: vBoutique, cartes: () => vCollection(), albums: () => vCollection('', 'albums'), reliques: vReliques, succes: vSucces, fin: vFin, defi: vDefi, echos: vEchos, collections: vCentre, expedition: vExpedition, ...VUES_PLUS };
+    const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut, talents: vTalents, boutique: vBoutique, cartes: () => vCollection(), albums: () => vCollection('', 'albums'), reliques: vReliques, succes: vSucces, fin: vFin, defi: vDefi, echos: vEchos, collections: vCentre, expedition: vExpedition, ...VUES_PLUS };
     if (/^cartes-/.test(h)) vues[h] = () => vCollection(h.slice(7));
     html = (vues[h] || v404)();
     apres = { 'qui-suis-je': qsjTour, revision: revTour, echos: echosTour, ...APRES_PLUS, expedition: () => runX()?.combat && combatX(),
@@ -671,8 +634,9 @@ function route() {
       histoires: () => { const i = document.getElementById('cherche'), box = document.getElementById('listeH'); i.oninput = () => { const t = i.value.toLowerCase().trim(); box.innerHTML = D.histoires.filter(x => !t || (x.titre + ' ' + x.accroche + ' ' + (x.personnages || []).map(id => P(id)?.nom || '').join(' ')).toLowerCase().includes(t)).map(carteH).join(''); }; }
     }[h];
   }
+  document.documentElement.dataset.vue = /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : '';
   app.innerHTML = html;
-  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
+  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || (h.startsWith('carte-') && a.getAttribute('href') === '#carte') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
   window.scrollTo(0, 0);
   apres?.();
   const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mimir\'s Well';
@@ -689,22 +653,21 @@ app.addEventListener('click', e => {
   const st = e.target.closest('[data-stat]'); if (st && J.pts > 0) { J.stats[st.dataset.stat]++; J.pts--; saveJ(); majHud(); app.innerHTML = vStatut(); return; }
   const ti = e.target.closest('[data-titre]'); if (ti) { J.titre = J.titre === ti.dataset.titre ? '' : ti.dataset.titre; saveJ(); app.innerHTML = vStatut(); return; }
   const tr = e.target.closest('[data-tier]'); if (tr && !tr.disabled) { const b = B(decodeURIComponent(location.hash.slice(6))); if (b) combat(b, +tr.dataset.tier); return; }
-  const m = e.target.closest('.monde'); if (m) panneauMonde(m.dataset.m);
 });
 document.getElementById('loupe')?.addEventListener('click', e => { if (e.target.tagName !== 'BUTTON') e.currentTarget.close(); });
 app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.target.value.trim().slice(0, 24); saveJ(); } });
-app.addEventListener('keydown', e => { const m = e.target.closest?.('.monde'); if (m && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); panneauMonde(m.dataset.m); } });
 
 /* ---------- Chargement ---------- */
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
+  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', [])]);
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {})]);
   if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
-  D.plus = await getJSON(b + 'plus.json', {});
-  [D.prog, D.echos] = await Promise.all([getJSON(b + 'progression.json', {}), getJSON('data/echos.json', [])]);
+  [D.plus, D.prog, D.echos, D.cartes, D.epopees] = await suite;
+  prepAtlas();
   if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });
   Object.entries(D.prog.media || {}).forEach(([k, m]) => { D.medias.images[k] = m; D.medias.liens[k] = k; });
   prepCartes();

@@ -67,6 +67,18 @@
       "titre": "La Déesse Frigg – Épouse d’Odin – Mythologie Nordique",
       "chaine": "Histoire et Mythologie en BD",
       "langue": "fr"
+    },
+    {
+      "id": "5eN3wNgPARM",
+      "titre": "Frigg and Freyja",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "IOeUDYYOF80",
+      "titre": "The Goddess Frigg – Odin’s Wife – Norse Mythology",
+      "chaine": "See U in History / Mythology",
+      "langue": "en"
     }
   ],
   "lecon:thor": [
@@ -397,6 +409,12 @@
       "titre": "Odin Hangs Himself",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "rTf3Vf98xF4",
+      "titre": "The Hanged God and the Runes | Norse Mythology S3E3",
+      "chaine": "Myths on Clay",
+      "langue": "en"
     }
   ],
   "lecon:tyr": [
@@ -487,6 +505,12 @@
       "titre": "Grimnismal Part 1 - Odin and Frigg Compete for Influence - Northern Myths Podcast 7",
       "chaine": "Northern Myths Podcast",
       "langue": "en"
+    },
+    {
+      "id": "NU294bNbCR4",
+      "titre": "Grímnismál 1-5 in Old Norse, with Analysis",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
     }
   ],
   "histoire:tete-mimir": [
@@ -502,6 +526,12 @@
       "id": "TP4NuHaE_Xs",
       "titre": "Lokasenna: The Norse Poem of Loki's Locker Talk",
       "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "Ys1gdZEAWWg",
+      "titre": "Lokasenna - The Flyting of Loki - Northern Myths Podcast 31",
+      "chaine": "Northern Myths Podcast",
       "langue": "en"
     }
   ],
@@ -547,6 +577,12 @@
       "titre": "Norse Mythology – Otter’s Ransom and the Curse of the Rhinegold | Part 1",
       "chaine": "Skjalden",
       "langue": "en"
+    },
+    {
+      "id": "A6T2qnmPftk",
+      "titre": "Andvari's Cursed Gold | Norse Mythology S2E2",
+      "chaine": "Myths on Clay",
+      "langue": "en"
     }
   ],
   "histoire:ask-embla": [
@@ -554,6 +590,12 @@
       "id": "3Yhvi8UOrGg",
       "titre": "The Norse Creation Myth",
       "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "zu5N2P9rodg",
+      "titre": "The Creation of Ask and Embla, the First Humans from the Voluspa",
+      "chaine": "Northern Myths Podcast",
       "langue": "en"
     }
   ],
@@ -613,6 +655,12 @@
       "titre": "The Saga of the Volsungs, Part 2 (Young Sigurd / Regin's Flashback)",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "XYkmFdZvpig",
+      "titre": "The Saga of the Volsungs in 1 hr 25 min",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
     }
   ],
   "lecon:sigurd-fafnir": [
@@ -647,6 +695,18 @@
       "titre": "The Saga of the Volsungs, Part 4 (Betrayals)",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "dcKbYvf0kgc",
+      "titre": "Brynhild, the Sleeping Valkyrie | Norse Mythology S2E4",
+      "chaine": "Myths on Clay",
+      "langue": "en"
+    },
+    {
+      "id": "ySJyPRIPkBY",
+      "titre": "The Saga of the Volsungs, Part 5 (Die like a drengr)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
     }
   ],
   "lecon:volund": [
@@ -660,6 +720,18 @@
       "id": "fm1WeAtp_fY",
       "titre": "Old Norse \"bedtime reading\": Volund / Wayland (Volundarkvida / Vǫlundarkviða)",
       "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "PJ82q6VnGwE",
+      "titre": "Weland the Smithy, An Anglo-Saxon Legend -  wayland the smithy",
+      "chaine": "Crecganford",
+      "langue": "en"
+    },
+    {
+      "id": "smk9tdGyXkg",
+      "titre": "Volund the Smith | Norse Mythology S2E1",
+      "chaine": "Myths on Clay",
       "langue": "en"
     }
   ],
@@ -675,12 +747,30 @@
       "titre": "An Old Norse reading of \"Hervararkviða\", or \"The Waking of Angantyr\", with English subtitles",
       "chaine": "Ancient Literature Dude",
       "langue": "en"
+    },
+    {
+      "id": "935Vcjhu2u8",
+      "titre": "The Shieldmaiden Hervor",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "bqyONo4gtlE",
+      "titre": "Hervor and the Sword Tyrfing | Norse Mythology S2E6",
+      "chaine": "Myths on Clay",
+      "langue": "en"
     }
   ],
   "histoire:sword-in-barnstokkr": [
     {
       "id": "ckcvuuhjkrk",
       "titre": "The Saga of the Volsungs, Part 1 (Volsung and Sigmund)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "XYkmFdZvpig",
+      "titre": "The Saga of the Volsungs in 1 hr 25 min",
       "chaine": "Jackson Crawford",
       "langue": "en"
     }
@@ -697,6 +787,12 @@
       "titre": "Old Norse \"bedtime reading\": Reginsmál",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "f6C1YERH2TU",
+      "titre": "Sigurd and the Dragon Fafnir | Norse Mythology S2E3",
+      "chaine": "Myths on Clay",
+      "langue": "en"
     }
   ],
   "histoire:ring-of-fire": [
@@ -705,12 +801,24 @@
       "titre": "The Saga of the Volsungs, Part 3 (A Dragon and a Valkyrie)",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "dcKbYvf0kgc",
+      "titre": "Brynhild, the Sleeping Valkyrie | Norse Mythology S2E4",
+      "chaine": "Myths on Clay",
+      "langue": "en"
     }
   ],
   "histoire:gudrun-revenge": [
     {
       "id": "Aj-xFxlOa-4",
       "titre": "The Saga of the Volsungs, Part 6 (Gudrun's Rage)",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "XYkmFdZvpig",
+      "titre": "The Saga of the Volsungs in 1 hr 25 min",
       "chaine": "Jackson Crawford",
       "langue": "en"
     }
@@ -721,6 +829,24 @@
       "titre": "Old Norse \"bedtime reading\": Volund / Wayland (Volundarkvida / Vǫlundarkviða)",
       "chaine": "Jackson Crawford",
       "langue": "en"
+    },
+    {
+      "id": "smk9tdGyXkg",
+      "titre": "Volund the Smith | Norse Mythology S2E1",
+      "chaine": "Myths on Clay",
+      "langue": "en"
+    },
+    {
+      "id": "VmPXB_uVGB8",
+      "titre": "Volund the Smith",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "3WoMt5DOQXk",
+      "titre": "Völundarkviða - The Escape of Volund the Smith - Northern Myths Podcast 36",
+      "chaine": "Northern Myths Podcast",
+      "langue": "en"
     }
   ],
   "histoire:waking-of-angantyr": [
@@ -728,6 +854,60 @@
       "id": "Rx7rWxi3fVQ",
       "titre": "The Waking of Angantýr",
       "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "935Vcjhu2u8",
+      "titre": "The Shieldmaiden Hervor",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "7kU9nzBCzrs",
+      "titre": "The Saga of Hervor and Heidrek",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    }
+  ],
+  "histoire:brisingamen": [
+    {
+      "id": "5eN3wNgPARM",
+      "titre": "Frigg and Freyja",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "ASNKHe4hu4g",
+      "titre": "Freya/Freyja: The Greatest Goddess of Norse Mythology - See U in History",
+      "chaine": "See U in History / Mythology",
+      "langue": "en"
+    }
+  ],
+  "histoire:larmes-freyja": [
+    {
+      "id": "5eN3wNgPARM",
+      "titre": "Frigg and Freyja",
+      "chaine": "Jackson Crawford",
+      "langue": "en"
+    },
+    {
+      "id": "yTA8ath3YL8",
+      "titre": "Freya - The Beautiful Norse Goddess of Fertility",
+      "chaine": "See U in History / Mythology",
+      "langue": "en"
+    }
+  ],
+  "histoire:ratatosk": [
+    {
+      "id": "-H1zEoy8FFg",
+      "titre": "The Eagle, the Squirrel and the Dragon of Norse Mythology – Hræsvelgr, Ratatoskr and Nidhogg",
+      "chaine": "See U in History / Mythology",
+      "langue": "en"
+    },
+    {
+      "id": "uH9FajaHzi0",
+      "titre": "Ratatoskr the Mischievous Messenger - Norse Mythology",
+      "chaine": "Mythology & Fiction Explained",
       "langue": "en"
     }
   ]

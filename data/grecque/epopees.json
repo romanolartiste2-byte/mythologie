@@ -1,0 +1,374 @@
+[
+ {
+  "id": "odysseus",
+  "nom": "Odysseus: the long way home",
+  "sous": "Ten years to get home, one man left",
+  "p": "egee",
+  "img": "perso:odysseus",
+  "intro": "You row with **Odysseus**. He is clever, proud and very far from home. Guess his next move, and Athena will notice you.",
+  "fin": "Odysseus sleeps in the bed that he carved from a living olive tree. Only the two of them and one maid know that secret. Now Penelope is sure it is him.",
+  "source": "Homer, Odyssey 5 and 9-23",
+  "e": [
+   {
+    "l": "cyclopes",
+    "titre": "In the cave",
+    "t": "Polyphemus, a one-eyed giant, has shut you in his cave and eaten several men. He is asleep now.",
+    "q": "Why does Odysseus not kill him?",
+    "c": [
+     "Only the giant can move the rock that blocks the door",
+     "Zeus would punish anyone who kills a sleeping giant",
+     "He has no sword"
+    ],
+    "r": "They would all have died behind that rock. He needs the giant alive, and blind."
+   },
+   {
+    "l": "cyclopes",
+    "titre": "A gift of wine",
+    "t": "Odysseus gives the giant some very strong wine. The giant asks for his name.",
+    "q": "What does he answer?",
+    "c": [
+     "\"Nobody\"",
+     "\"Odysseus, son of Laertes\"",
+     "\"Achilles\""
+    ],
+    "r": "When the blinded giant screams that Nobody is hurting him, the other Cyclopes go back to bed."
+   },
+   {
+    "l": "cyclopes",
+    "titre": "The last word",
+    "t": "The ship is safely away. The giant is roaring on the shore.",
+    "q": "What does Odysseus do?",
+    "c": [
+     "He shouts his real name",
+     "He throws a spear",
+     "He apologises to Poseidon"
+    ],
+    "r": "Now Polyphemus knows whom to curse, and his father is the god of the sea. That sentence will cost him years, and all his men."
+   },
+   {
+    "l": "aeolus",
+    "titre": "The bag",
+    "t": "Aeolus, keeper of the winds, ties up all the bad winds in a bag. After nine days, Ithaca is in sight, and Odysseus falls asleep.",
+    "q": "What goes wrong?",
+    "c": [
+     "The crew opens the bag, looking for treasure",
+     "A mouse eats the rope",
+     "Poseidon steals it, to punish him for the Cyclops"
+    ],
+    "r": "The winds rush out and blow them all the way back. Aeolus refuses to help twice."
+   },
+   {
+    "l": "circe",
+    "titre": "The witch",
+    "t": "Circe has turned half the crew into pigs. Hermes stops Odysseus on the path.",
+    "q": "What does he give him?",
+    "c": [
+     "A plant called moly, against her magic",
+     "A golden bow",
+     "Winged sandals"
+    ],
+    "r": "Her potion does nothing. He draws his sword, she changes the men back, and they all stay for a year."
+   },
+   {
+    "l": "avernus",
+    "titre": "Among the dead",
+    "t": "Odysseus calls up the dead with blood and sacrifices.",
+    "q": "Which seer does he need to talk to?",
+    "c": [
+     "Tiresias",
+     "Calchas",
+     "Cassandra"
+    ],
+    "r": "Tiresias warns him: whatever happens, do not touch the cattle of the Sun. He also finds his own mother there. He did not know that she was dead."
+   },
+   {
+    "l": "sirens",
+    "titre": "The song",
+    "t": "The Sirens sing to every ship. No one who stops to listen ever gets home. Odysseus wants to hear them anyway.",
+    "q": "How?",
+    "c": [
+     "His men tie him to the mast, with wax in their own ears",
+     "He sings louder than they do",
+     "He sails past at night, while the Sirens are asleep in the grass"
+    ],
+    "r": "He begs to be untied. They pull the ropes tighter, as he had ordered."
+   },
+   {
+    "l": "scylla",
+    "titre": "The strait",
+    "t": "On one side, Charybdis swallows the whole sea. On the other, Scylla has six heads.",
+    "q": "Which does he choose?",
+    "c": [
+     "Scylla: he loses six men, not the ship",
+     "Charybdis: he hopes to swim out",
+     "He turns back"
+    ],
+    "r": "He does not tell his crew. Homer makes him say it was the most pitiful thing he ever saw."
+   },
+   {
+    "l": "calypso",
+    "titre": "The offer",
+    "t": "All his men are dead. For seven years the nymph Calypso has kept him on her island. She offers to make him immortal.",
+    "q": "What does he say?",
+    "c": [
+     "No, he wants to go home to Penelope",
+     "Yes, but only for a hundred years",
+     "He asks for a ship made of gold instead"
+    ],
+    "r": "He knows that Penelope is mortal and less beautiful. He wants her all the same. Zeus orders Calypso to let him go."
+   },
+   {
+    "l": "ithaca",
+    "titre": "The bow",
+    "t": "Ithaca, at last. He is disguised as a beggar. Penelope will marry whoever strings Odysseus's bow and shoots through twelve axes.",
+    "q": "What happens?",
+    "c": [
+     "The suitors cannot bend it, and the beggar does it sitting down",
+     "Telemachus wins, and gives the bow back",
+     "Penelope breaks the bow"
+    ],
+    "r": "The next arrow is for Antinous, the worst of the suitors. The doors are already locked."
+   }
+  ]
+ },
+ {
+  "id": "perseus",
+  "nom": "Perseus and the Gorgon",
+  "sous": "A boy, a mirror and a bag",
+  "p": "egee",
+  "img": "perso:perseus",
+  "intro": "You fly with **Perseus**, who promised something stupid at a party. He has good friends on Olympus. Think before you look.",
+  "fin": "Perseus gives the head to Athena, who fixes it on her shield. He becomes king of Tiryns, and Heracles will be his great-grandson.",
+  "source": "Apollodorus, Library 2.4; Ovid, Metamorphoses 4-5",
+  "e": [
+   {
+    "l": "argos",
+    "titre": "The bronze room",
+    "t": "An oracle tells King Acrisius that his daughter's son will kill him. He locks up his daughter Danae.",
+    "q": "How does Zeus reach her?",
+    "c": [
+     "As a shower of gold",
+     "As a swan",
+     "As a bull"
+    ],
+    "r": "Nine months later, little Perseus is born. The king does not believe the part about Zeus."
+   },
+   {
+    "l": "seriphos",
+    "titre": "The chest",
+    "t": "The king dares not kill them himself.",
+    "q": "What does he do with mother and child?",
+    "c": [
+     "He shuts them in a chest and throws it into the sea",
+     "He sells them to pirates",
+     "He leaves them on a mountain, for the wolves and the cold"
+    ],
+    "r": "They wash up on Seriphos, and a fisherman named Dictys takes them in."
+   },
+   {
+    "l": "seriphos",
+    "titre": "A stupid promise",
+    "t": "King Polydectes wants Danae, and her grown-up son is in the way.",
+    "q": "What does Perseus promise to bring him?",
+    "c": [
+     "The head of the Gorgon Medusa",
+     "The Golden Fleece",
+     "A horse with wings"
+    ],
+    "r": "The two other Gorgons are immortal. Medusa is not. But anyone who meets her eyes turns to stone."
+   },
+   {
+    "l": "west",
+    "titre": "Three old sisters",
+    "t": "Hermes and Athena lead him to the Graeae. They were born old, and share one eye and one tooth.",
+    "q": "How does he make them talk?",
+    "c": [
+     "He grabs the eye while they pass it from hand to hand",
+     "He brings them new teeth",
+     "He tells them a riddle, and keeps the answer to himself"
+    ],
+    "r": "They show him the way to the nymphs who hold what he needs."
+   },
+   {
+    "l": "west",
+    "titre": "Equipment",
+    "t": "The nymphs lend him winged sandals, and a bag for the head.",
+    "q": "What else?",
+    "c": [
+     "The cap of Hades, which makes him invisible",
+     "The trident of Poseidon, which can split a mountain",
+     "The lyre of Apollo"
+    ],
+    "r": "Hermes adds a curved blade, hard as diamond."
+   },
+   {
+    "l": "west",
+    "titre": "Medusa",
+    "t": "The Gorgons are asleep. Athena guides his hand.",
+    "q": "How does he avoid her eyes?",
+    "c": [
+     "He looks at her reflection in his bronze shield",
+     "He closes his eyes, and Hermes leads him by the hand",
+     "He walks in backwards"
+    ],
+    "r": "One stroke. From her neck spring the giant Chrysaor and a winged horse: Pegasus."
+   },
+   {
+    "l": "joppa",
+    "titre": "The rock",
+    "t": "Flying home, Perseus sees a girl chained to a cliff. Her mother boasted of being more beautiful than the Nereids, and Poseidon sent a monster.",
+    "q": "What does Perseus ask for before he fights it?",
+    "c": [
+     "Andromeda's hand",
+     "Half of the kingdom",
+     "A faster horse"
+    ],
+    "r": "He kills the monster, and marries her. Her former fiance objects, and is turned to stone, with his friends."
+   },
+   {
+    "l": "seriphos",
+    "titre": "The wedding present",
+    "t": "Back on Seriphos, Danae is hiding from Polydectes at an altar. The king is at table with his friends, and does not believe a word.",
+    "q": "What does Perseus do?",
+    "c": [
+     "He turns away, and takes the head out of the bag",
+     "He challenges the king to a duel",
+     "He runs away with his mother in the middle of the night"
+    ],
+    "r": "They are still there, on Seriphos, in stone. Dictys the fisherman becomes king."
+   },
+   {
+    "l": "argos",
+    "titre": "The oracle",
+    "t": "Perseus takes part in some athletic games, far from Argos. He throws a discus.",
+    "q": "Whom does it hit?",
+    "c": [
+     "His grandfather Acrisius, sitting in the crowd",
+     "A priest of Apollo, on his way back from Delphi",
+     "His own foot"
+    ],
+    "r": "The old man had run away to escape the oracle. He was sitting in just the wrong place."
+   }
+  ]
+ },
+ {
+  "id": "heracles",
+  "nom": "The labours of Heracles",
+  "sous": "Twelve impossible jobs",
+  "p": "egee",
+  "img": "perso:heracles",
+  "intro": "You carry the arrows of **Heracles**. He is the strongest man alive, and he has done something terrible. The oracle at Delphi says: serve King Eurystheus, and do whatever he orders.",
+  "fin": "It is over. Heracles is free. He will still suffer a good deal, but at the end the gods will open the gates of Olympus for him.",
+  "source": "Apollodorus, Library 2.4.12-2.5.12; Theocritus, Idyll 25; Diodorus 4.15",
+  "e": [
+   {
+    "l": "tiryns",
+    "titre": "Why",
+    "t": "Hera hates Heracles because he is a son of Zeus and another woman. She sends him a fit of madness.",
+    "q": "What does he do?",
+    "c": [
+     "He kills his own children",
+     "He burns down Thebes",
+     "He attacks Zeus"
+    ],
+    "r": "When he wakes up, he wants only one thing: to pay for it."
+   },
+   {
+    "l": "nemea",
+    "titre": "The lion",
+    "t": "Arrows bounce off the Nemean lion.",
+    "q": "How does he kill it?",
+    "c": [
+     "He strangles it",
+     "He drowns it",
+     "He starves it out"
+    ],
+    "r": "Nothing can cut its skin, except its own claws. That is how he skins it. He wears it from now on."
+   },
+   {
+    "l": "lerna",
+    "titre": "The Hydra",
+    "t": "Each head he cuts off grows back double. His nephew Iolaus is there.",
+    "q": "What does Iolaus do?",
+    "c": [
+     "He burns each neck with a torch",
+     "He counts the heads out loud",
+     "He feeds it poisoned meat"
+    ],
+    "r": "The last head is immortal. Heracles buries it under a rock, and dips his arrows in the poison. That poison will kill him one day."
+   },
+   {
+    "l": "erymanthos",
+    "titre": "The boar",
+    "t": "He brings the giant boar back alive, on his shoulders.",
+    "q": "Where is King Eurystheus?",
+    "c": [
+     "Hiding in a big jar",
+     "At the city gate, clapping",
+     "On the roof with a bow"
+    ],
+    "r": "Greek painters loved this scene. In Apollodorus, the king has been so scared since the lion that he sends his orders by a herald."
+   },
+   {
+    "l": "elis",
+    "titre": "The stables",
+    "t": "Augeas has huge herds, and his stables are deep in dung. Heracles has one day.",
+    "q": "How does he do it?",
+    "c": [
+     "He turns two rivers through the yard",
+     "He asks the horses to help",
+     "He sets fire to them"
+    ],
+    "r": "Augeas refuses to pay, and Eurystheus refuses to count it, because he had asked for money."
+   },
+   {
+    "l": "abdera",
+    "titre": "The mares",
+    "t": "The mares of King Diomedes eat human flesh.",
+    "q": "How are they calmed?",
+    "c": [
+     "They get to eat Diomedes",
+     "Orpheus sings to them",
+     "They are given lotus flowers"
+    ],
+    "r": "That is the version of Diodorus. In Apollodorus, Heracles simply kills the king. Either way, no one misses him."
+   },
+   {
+    "l": "themiscyra",
+    "titre": "The belt",
+    "t": "Hippolyta, queen of the Amazons, likes Heracles and promises him her belt.",
+    "q": "What spoils it?",
+    "c": [
+     "Hera spreads a rumour that he is kidnapping the queen",
+     "The belt is too small",
+     "Theseus steals it first"
+    ],
+    "r": "The Amazons attack. Heracles thinks it was a trap, and kills Hippolyta."
+   },
+   {
+    "l": "west",
+    "titre": "The apples",
+    "t": "Atlas fetches the golden apples while Heracles holds up the sky. Then Atlas decides that he likes being free.",
+    "q": "How does Heracles get out of it?",
+    "c": [
+     "He asks Atlas to hold it for a moment, while he puts a pad on his head",
+     "He promises to come back every other year, and Atlas believes him",
+     "He calls Zeus"
+    ],
+    "r": "Atlas puts down the apples and takes the sky. Heracles picks up the apples and leaves."
+   },
+   {
+    "l": "taenarum",
+    "titre": "The dog",
+    "t": "Last labour: bring back Cerberus. Hades agrees, on one condition.",
+    "q": "Which one?",
+    "c": [
+     "No weapons",
+     "Bring him back before dawn",
+     "Leave a friend in his place"
+    ],
+    "r": "Heracles puts his arms around the monster's head and squeezes until the dog gives in. Then he shows him to Eurystheus, and takes him home."
+   }
+  ]
+ }
+]

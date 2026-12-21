@@ -1,0 +1,350 @@
+[
+ {
+  "id": "sigurd",
+  "nom": "Sigurd and the dragon",
+  "sous": "Walk with the greatest hero of the North",
+  "p": "viking",
+  "img": "perso:sigurd",
+  "intro": "You walk beside **Sigurd**, last son of the Volsungs. You cannot change his story: it was carved in stone a thousand years ago. But if you guess what he does, his luck rubs off on you.",
+  "fin": "Gold, a cursed ring, and a road that leads to a sleeping valkyrie. The birds told Sigurd everything, except how it ends.",
+  "source": "Volsunga saga 13-21; Poetic Edda, Reginsmal, Fafnismal and Sigrdrifumal",
+  "e": [
+   {
+    "l": "lejre",
+    "titre": "The horse",
+    "t": "Young Sigurd is allowed to choose a horse from the king's herd. On the way he meets an old man with a long beard, whom nobody knows.",
+    "q": "How does Sigurd pick the best horse?",
+    "c": [
+     "They drive the herd into a deep river, and he takes the one that does not turn back",
+     "He takes the largest and blackest one",
+     "He lets the old man ride them all first, and takes the one that never stumbles or bites"
+    ],
+    "r": "All the others swim back to land, except one young grey stallion. This is Grani, of Sleipnir's line. The old man was Odin."
+   },
+   {
+    "l": "lejre",
+    "titre": "The smith's offer",
+    "t": "Regin the smith raises Sigurd. He keeps talking about a dragon, Fafnir, who sleeps on a mountain of gold.",
+    "q": "What does Regin not say straight away?",
+    "c": [
+     "Fafnir is his own brother",
+     "The gold is fake",
+     "He has already sold the gold to the king"
+    ],
+    "r": "Fafnir killed their father for that gold, then turned into a dragon to guard it. Regin wants revenge, and above all his share."
+   },
+   {
+    "l": "ramsund",
+    "titre": "The sword",
+    "t": "Regin forges a sword. Sigurd strikes the anvil and it shatters. Regin forges another. It shatters too.",
+    "q": "What does Sigurd do next?",
+    "c": [
+     "He asks his mother for the pieces of his father's sword",
+     "He asks the dwarves for a hammer",
+     "He gives up on swords and asks Regin to make him a long spear"
+    ],
+    "r": "His father Sigmund's sword was broken by Odin himself. Regin forges it again and calls it Gram. This time, the anvil splits."
+   },
+   {
+    "l": "ramsund",
+    "titre": "First things first",
+    "t": "The sword is ready. Regin says: now, the dragon.",
+    "q": "What does Sigurd do?",
+    "c": [
+     "First he avenges his father",
+     "He leaves for the dragon that very night",
+     "He asks for half of the gold in advance"
+    ],
+    "r": "Sigurd sails against the sons of Hunding, who killed his father. Only then does he keep his promise to Regin."
+   },
+   {
+    "l": "ramsund",
+    "titre": "The trap",
+    "t": "Every day, Fafnir crawls down to the water to drink. Regin tells Sigurd to dig a pit in the track and hide in it. An old man with a beard passes by with a tip.",
+    "q": "What is the tip?",
+    "c": [
+     "Dig several pits, so that the blood can run away",
+     "Attack only at night, when the dragon cannot see you",
+     "Smear yourself with honey"
+    ],
+    "r": "With a single pit, Sigurd could have drowned in the dragon's blood. The old man is Odin, again."
+   },
+   {
+    "l": "ramsund",
+    "titre": "One blow",
+    "t": "The ground shakes. The dragon slides over the pit, spitting venom.",
+    "q": "Where does Sigurd strike?",
+    "c": [
+     "From below, under the left shoulder",
+     "In the eye",
+     "Through the tail, to pin him to the ground"
+    ],
+    "r": "Gram goes in up to the hilt. As he dies, Fafnir warns him: this gold will be the death of you, and of everyone who owns it."
+   },
+   {
+    "l": "hylestad",
+    "titre": "The heart",
+    "t": "Regin drinks the dragon's blood and asks Sigurd to roast the heart for him. Sigurd touches it to see if it is done, burns his finger, and puts it in his mouth.",
+    "q": "What happens?",
+    "c": [
+     "He understands the language of birds",
+     "He grows scales, like a small dragon himself",
+     "He falls asleep for a year"
+    ],
+    "r": "Nuthatches are chatting in the bushes: Regin plans to kill him. Sigurd draws Gram, and Regin loses his head."
+   },
+   {
+    "l": "hylestad",
+    "titre": "The treasure",
+    "t": "Grani carries two huge chests of gold. Among the treasure is a small ring, Andvaranaut.",
+    "q": "What is wrong with it?",
+    "c": [
+     "A dwarf cursed it: it kills whoever owns it",
+     "It is made of lead",
+     "It belongs to Thor, and he is already looking for it"
+    ],
+    "r": "Loki took it by force from the dwarf Andvari. The curse has already killed Regin's father, Fafnir and Regin."
+   },
+   {
+    "l": "worms",
+    "titre": "The mountain of fire",
+    "t": "On a mountain, Sigurd sees a great light, like fire. Inside a wall of shields, a warrior lies asleep in full armour.",
+    "q": "Who is it?",
+    "c": [
+     "A valkyrie, punished by Odin",
+     "Fafnir's daughter",
+     "Baldr"
+    ],
+    "r": "He cuts the armour open, and she wakes. She gave victory to the wrong king, and Odin pricked her with a sleep-thorn. In the saga, she is Brynhild. She teaches him runes, and they swear to marry."
+   }
+  ]
+ },
+ {
+  "id": "utgard",
+  "nom": "Thor against the king of illusions",
+  "sous": "The funniest defeat in the Edda",
+  "p": "yggdrasil",
+  "img": "perso:thor",
+  "intro": "You travel with **Thor**, **Loki**, and two farm children. Thor is sure that he can beat anyone. Watch closely. Nothing here is what it seems.",
+  "fin": "Thor turns around, hammer raised. The castle is gone. There is only a wide green plain. He goes home with one idea in his head: to meet that serpent again.",
+  "source": "Gylfaginning 44-47",
+  "e": [
+   {
+    "l": "midgard",
+    "titre": "Goat stew",
+    "t": "Night falls at a poor farm. Thor kills his two goats, cooks them, and invites everyone to eat.",
+    "q": "What is the only rule?",
+    "c": [
+     "Throw the bones onto the goatskins, unbroken",
+     "Do not eat before Loki",
+     "Save the horns for Odin"
+    ],
+    "r": "In the morning Thor blesses the skins with his hammer, and the goats stand up alive."
+   },
+   {
+    "l": "midgard",
+    "titre": "The limp",
+    "t": "One goat is limping. Someone cracked a thigh bone to get at the marrow.",
+    "q": "What does Thor accept as payment?",
+    "c": [
+     "The farmer's two children, as his servants",
+     "The whole farm, and the field that goes with it",
+     "Two cows"
+    ],
+    "r": "The farmer is so terrified that he offers everything. Thor calms down, and takes the children along: Thjalfi and Roskva. They follow him ever after."
+   },
+   {
+    "l": "jotunheim",
+    "titre": "The strange house",
+    "t": "In a huge dark forest, they find an empty hall, with an entrance as wide as the hall itself. At midnight the earth shakes.",
+    "q": "What is this house?",
+    "c": [
+     "A giant's glove",
+     "A sleeping whale",
+     "A temple of Hel"
+    ],
+    "r": "At dawn they find Skrymir, snoring. They slept in his glove, and hid in the thumb."
+   },
+   {
+    "l": "jotunheim",
+    "titre": "Three blows",
+    "t": "Skrymir's snoring makes the forest tremble. Thor hits him on the head with Mjolnir. Three times, harder and harder.",
+    "q": "What does Skrymir say when he wakes?",
+    "c": [
+     "\"Did a leaf fall on me?\"",
+     "\"Who dares to strike me?\"",
+     "\"Good morning, Thor.\""
+    ],
+    "r": "A leaf, then an acorn, then some twigs, he supposes. Thor starts to worry."
+   },
+   {
+    "l": "utgard",
+    "titre": "Loki eats",
+    "t": "At Utgard, the king says no one may stay without a talent. Loki says that he eats faster than anyone. He faces a certain Logi at a long trough of meat.",
+    "q": "Who wins?",
+    "c": [
+     "Logi, who eats the meat, the bones and the trough",
+     "Loki, by a mouthful, because Logi stops to breathe",
+     "Nobody: the meat runs out"
+    ],
+    "r": "They meet in the middle. But Loki left the bones and the trough."
+   },
+   {
+    "l": "utgard",
+    "titre": "Thjalfi runs",
+    "t": "Thjalfi is the fastest boy in the world. He races a small person called Hugi, three times.",
+    "q": "How does it go?",
+    "c": [
+     "Hugi has time to turn around and wait for him",
+     "Thjalfi wins the last race",
+     "Hugi trips, and they have to start all over again"
+    ],
+    "r": "Each time the gap is bigger. The king is polite about it, which is worse."
+   },
+   {
+    "l": "utgard",
+    "titre": "The drinking horn",
+    "t": "Thor is thirsty. They give him a long horn. Good drinkers empty it in one go, says the king.",
+    "q": "What happens after three huge gulps?",
+    "c": [
+     "The level has gone down only a little",
+     "The horn is empty",
+     "The horn breaks, and the drink runs all over the floor"
+    ],
+    "r": "Thor is out of breath. The king sighs: so you are not as great as they say."
+   },
+   {
+    "l": "utgard",
+    "titre": "A grey cat, an old woman",
+    "t": "Thor is asked to lift the king's cat. Then to wrestle his old nurse, Elli.",
+    "q": "How far does he get?",
+    "c": [
+     "He lifts one paw, and falls on one knee",
+     "He throws the cat, and wins the fight",
+     "He refuses to fight a woman"
+    ],
+    "r": "The hall goes very quiet when that paw leaves the floor. Thor does not understand why."
+   },
+   {
+    "l": "utgard",
+    "titre": "The truth",
+    "t": "In the morning, the king walks them out of the gates and explains everything.",
+    "q": "What was the grey cat?",
+    "c": [
+     "Jormungandr, the World Serpent",
+     "Freyja's cat",
+     "Loki in disguise"
+    ],
+    "r": "Logi was wildfire. Hugi was thought. The horn was joined to the sea, and Thor made the tides. Elli was old age, and nobody beats her. The three blows left three valleys in a mountain."
+   }
+  ]
+ },
+ {
+  "id": "odin",
+  "nom": "Odin: the price of knowing",
+  "sous": "An eye, nine nights and a stolen drink",
+  "p": "yggdrasil",
+  "img": "perso:odin",
+  "intro": "You follow **Odin**, the god who is never satisfied. He already rules everything. Now he wants to know everything. Each answer costs him something.",
+  "fin": "Odin knows the runes, the poems, and the future. He knows how he will die. He keeps gathering warriors anyway.",
+  "source": "Voluspa 28; Havamal 104-110 and 138-141; Grimnismal 20; Gylfaginning 9, 15 and 38; Skaldskaparmal",
+  "e": [
+   {
+    "l": "hlidskjalf",
+    "titre": "The seat",
+    "t": "From Hlidskjalf, Odin can see all the worlds.",
+    "q": "Who brings him news every day besides?",
+    "c": [
+     "Two ravens, Huginn and Muninn",
+     "Two wolves, Geri and Freki",
+     "Heimdall"
+    ],
+    "r": "Their names mean Thought and Memory. They fly over the world every day, and he worries that one day they will not come back."
+   },
+   {
+    "l": "mimir",
+    "titre": "The well",
+    "t": "Under a root of the ash tree, in the land of the giants, lies a well full of wisdom. Mimir guards it, and drinks from it each morning.",
+    "q": "What does he ask for one drink?",
+    "c": [
+     "One of Odin's eyes",
+     "Odin's horse",
+     "A year of service"
+    ],
+    "r": "Odin pays without arguing. His eye is still at the bottom of the well."
+   },
+   {
+    "l": "yggdrasil",
+    "titre": "The tree",
+    "t": "Next, he wants the runes. No one can give them to him.",
+    "q": "How does he win them?",
+    "c": [
+     "He hangs from the tree for nine nights, pierced by a spear",
+     "He steals them from the Norns",
+     "He wins them in a board game against the oldest of the giants"
+    ],
+    "r": "\"Myself given to myself\", says the poem. No bread, no drink. He looks down, takes up the runes screaming, and falls."
+   },
+   {
+    "l": "asgard",
+    "titre": "The mead of poetry",
+    "t": "There is a drink that turns anyone into a poet or a scholar. Two dwarves made it out of honey and something else.",
+    "q": "Out of what?",
+    "c": [
+     "The blood of Kvasir, the wisest of men",
+     "The milk of Heidrun, the goat on the roof of Valhalla",
+     "Water from Mimir's Well"
+    ],
+    "r": "Kvasir could answer any question. The dwarves killed him, then said that he had drowned in his own cleverness."
+   },
+   {
+    "l": "jotunheim",
+    "titre": "The nine mowers",
+    "t": "The giant Suttung now owns the mead. Odin finds nine men cutting hay for Suttung's brother Baugi, and sharpens their scythes with a wonderful whetstone. They all want it.",
+    "q": "What does Odin do?",
+    "c": [
+     "He throws it in the air, and they cut each other's throats",
+     "He sells it for nine gold rings",
+     "He gives it to the youngest"
+    ],
+    "r": "He then offers to do the work of nine men for Baugi, under the name Bolverk. The pay: one drink of the mead."
+   },
+   {
+    "l": "jotunheim",
+    "titre": "Into the mountain",
+    "t": "Suttung refuses to give a single drop. So Baugi drills a hole in the mountain with the drill Rati.",
+    "q": "How does Odin get in?",
+    "c": [
+     "As a snake",
+     "As a fly",
+     "As a thin thread of smoke"
+    ],
+    "r": "Baugi stabs at him with the drill, and misses."
+   },
+   {
+    "l": "jotunheim",
+    "titre": "Gunnlod",
+    "t": "Inside, Suttung's daughter Gunnlod guards the three vats. Odin stays with her for three nights.",
+    "q": "What does she allow him?",
+    "c": [
+     "Three sips of the mead",
+     "One small cup",
+     "Only to smell it"
+    ],
+    "r": "With the first sip he empties the first vat. With the second and third, the other two."
+   },
+   {
+    "l": "asgard",
+    "titre": "The chase",
+    "t": "Odin becomes an eagle and flies for home, his belly full. Suttung becomes an eagle too, and is right behind him.",
+    "q": "What do the gods set out in the courtyard?",
+    "c": [
+     "Vats, for him to spit the mead into",
+     "A net to catch Suttung",
+     "A bright fire, so that Suttung cannot see"
+    ],
+    "r": "He makes it, just. A few drops went out the other end on the way. Anyone may have those: they are the share of bad poets."
+   }
+  ]
+ }
+]

@@ -78,7 +78,7 @@ function questionD() {
 }
 function finD(g) {
   const s = S.duel, [nom, or] = NIVD[DU.n]; DU.fini = true; let gain = 0; if (s.jour !== jourN()) { s.jour = jourN(); s.n = 0; }
-  if (g) { s.v++; s.bat[DU.n]++; gain = gagnerMonnaie(Math.round(or * (s.n++ < 3 ? 1 : .25)), true); son('victoire'); } else s.d++;
+  if (g) { s.v++; s.bat[DU.n]++; gain = gagnerMonnaie(Math.round(or * (s.n++ < 3 ? 1 : .25)), true); son('victoire'); } else { s.d++; son('defaite'); }
   save(); gainXP(g ? 30 + 15 * DU.n : 10); verifSucces();
   const el = document.getElementById('du'); if (el) el.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · ${g ? 'VICTORY' : 'DEFEAT'}</p><h1>${g ? `${nom} defeated` : 'You lost this duel'}</h1><p>${g ? `+${gain} ${MON().ico}` : 'Try cheaper cards in your deck, or answer right for extra energy and cards.'}</p><button class="btn" id="duRe">Back to the deck</button></section>`;
 }

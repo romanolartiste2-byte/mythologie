@@ -149,3 +149,11 @@ C'est volontairement long : la collection se construit sur plusieurs mois. Le Ne
 
 - **Survie :** 1 pièce par bonne réponse, 40 par jour au plus.
 - **Chronologie :** 10 pièces sans faute, 5 avec une ou deux fautes, 5 fois par jour au plus.
+
+## Atlas, sagas et galerie
+
+- **Découvrir un lieu :** 5 XP, 20 XP pour un monde. Une seule fois par lieu.
+- **Carte complète :** 100 XP, 1 paquet et 40 pièces.
+- **Voyage suivi jusqu'au bout :** 25 XP et 10 pièces la première fois.
+- **Saga :** 6 XP par bon choix, puis 80 XP et 40 pièces la première fois, 15 XP et 8 pièces ensuite. Sans faute : 1 paquet.
+- **« Who is it? » :** 3 points si tu trouves au plus près, 2 après un recul, 1 après deux. Gain : 10 XP + les points.

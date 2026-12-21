@@ -70,7 +70,7 @@ function bonus() {
 function gagnerMonnaie(n, quiet) {
   n = Math.round(n * (1 + bonus().monnaie)); if (n <= 0) return 0;
   S.monnaie += n; save(); majHud();
-  if (!quiet) { const f = document.createElement('div'); f.className = 'xpflot mon'; f.textContent = `+${n} ${MON().ico}`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
+  if (!quiet) { son('piece'); const f = document.createElement('div'); f.className = 'xpflot mon'; f.textContent = `+${n} ${MON().ico}`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
   return n;
 }
 
@@ -183,7 +183,7 @@ function ouverture(id, n, gratuit) {
   else { if (S.monnaie < pkInfo.prix * n) return; S.monnaie -= pkInfo.prix * n; }
   save(); majHud();
   const cartes = []; for (let i = 0; i < n; i++) cartes.push(...ouvrirPaquet(pkInfo));
-  const ov = document.createElement('div'); ov.className = 'ouverture'; document.body.append(ov);
+  const ov = document.createElement('div'); ov.className = 'ouverture'; document.body.append(ov); son('paquet');
   let i = 0;
   const fin = () => {
     const nouv = cartes.filter(x => x.nouveau).length;
@@ -386,7 +386,7 @@ function echosTour() {
 
 /* ---------- Sons (Web Audio, rien à télécharger) ---------- */
 let AC = null;
-function son(type, r = 0) {
+function sonSynth(type, r = 0) { // secours quand un fichier son manque
   if (!J.son) return;
   try {
     AC ??= new (window.AudioContext || window.webkitAudioContext)();
@@ -440,7 +440,6 @@ app.addEventListener('click', e => {
 });
 
 /* Bouton son */
-(() => { const b = document.getElementById('son'); if (!b) return; const maj = () => { b.textContent = J.son ? '🔊' : '🔇'; b.setAttribute('aria-pressed', String(J.son)); }; maj(); b.onclick = () => { J.son = !J.son; saveJ(); maj(); son('clic'); }; })();
 
 /* ---------- Mode hors ligne ---------- */
 // Les données sont gardées par le service worker ; ce panneau garde aussi les images, d'un coup.
@@ -451,7 +450,7 @@ function panneauHorsLigne() {
   if (!('caches' in window)) return '<h2>Offline</h2><p class="meta">This browser cannot keep files offline.</p>';
   setTimeout(etatHL, 0);
   return `<h2>Offline</h2><p class="meta">Lessons, stories, cards and gates already work without internet once the app has been opened once. Download the pictures too:</p>
-    <p class="hl-btns"><button class="btn sec" data-hl="petites">Light pictures</button> <button class="btn sec" data-hl="tout">All pictures, full quality</button></p>
+    <p class="hl-btns"><button class="btn sec" data-hl="petites">Light pictures and sounds</button> <button class="btn sec" data-hl="tout">All pictures, full quality</button></p>
     <progress id="hl-barre" max="1" value="0" hidden></progress><p class="meta" id="hl-etat">Checking…</p>
     <p class="meta">Videos always need internet. Tip: “Add to Home screen” in your browser menu installs the app.</p>`;
 }
@@ -459,11 +458,11 @@ async function etatHL() {
   const el = document.getElementById('hl-etat'); if (!el || HL.en_cours) return;
   try {
     const l = await listeHL(), c = await caches.open('mimir-img');
-    const deja = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/img\//, 'img/')));
+    const deja = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/(img|son)\//, '$1/')));
     const n = t => l[t].filter(([p]) => deja.has(p)).length;
     const btn = (t, txt, s) => { const b = document.querySelector(`[data-hl="${t}"]`); if (b) b.textContent = `${txt} · ${mo(s)}`; };
     const reste = t => l[t].filter(([p]) => !deja.has(p)).reduce((a, [, s]) => a + s, 0);
-    btn('petites', 'Light pictures', reste('petites')); btn('tout', 'All pictures, full quality', reste('petites') + reste('grandes'));
+    btn('petites', 'Light pictures and sounds', reste('petites')); btn('tout', 'All pictures, full quality', reste('petites') + reste('grandes'));
     el.textContent = `Saved on this device: ${n('petites')}/${l.petites.length} light pictures, ${n('grandes')}/${l.grandes.length} full pictures.`;
   } catch (e) { el.textContent = 'Connect to the internet once to prepare offline mode.'; }
 }
@@ -473,7 +472,7 @@ async function telechargerHL(mode) {
   try {
     navigator.storage?.persist?.(); // demande au navigateur de ne pas effacer ces fichiers
     const l = await listeHL(), c = await caches.open('mimir-img');
-    const deja = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/img\//, 'img/')));
+    const deja = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/(img|son)\//, '$1/')));
     const a_faire = (mode === 'tout' ? [...l.petites, ...l.grandes] : l.petites).filter(([p]) => !deja.has(p));
     const total = a_faire.reduce((a, [, s]) => a + s, 0) || 1; let fait = 0, err = 0, i = 0;
     if (barre) barre.hidden = false;
@@ -649,7 +648,7 @@ function combatX() {
         r.equipe.forEach(x => { if (x.hp > 0) { const st = S.tcg.c[x.id], av = nivC(x.id); if (!st) return; st.xp = (st.xp || 0) + { fight: 1, elite: 3, boss: 8 }[C.type]; if (nivC(x.id) > av) notif('Card level up', `${esc(CARTE(x.id).nom)} reaches level ${nivC(x.id)}: +3% HP and attack in expeditions`); if (ob('soin')) x.hp = Math.min(x.max, x.hp + 3 * ob('soin')); } });
         if (r.equipe.some(x => x.hp > 0 && x.cap === 'xp')) r.equipe.forEach(x => { if (x.hp > 0) x.hp = Math.min(x.max, x.hp + 5); });
         gainXP(C.type === 'boss' ? 40 : C.type === 'elite' ? 20 : 10, 'Expedition'); toast(`${esc(ce.nom)} is defeated · +${g} ${MON().ico}`); son('victoire');
-      } else if (!vivants(r).length) { r.combat = null; son('faux'); }
+      } else if (!vivants(r).length) { r.combat = null; son('defaite'); }
       save(); route();
     }, k === q.bonne ? 900 : 1700);
   }
