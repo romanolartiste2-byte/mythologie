@@ -114,7 +114,7 @@ const GTYPE = { god: 'God', people: 'People', giant: 'Giant', creature: 'Creatur
 const TYPE_G = { Aesir: 'god', Vanir: 'god', God: 'god', Olympian: 'god', Titan: 'god', Primordial: 'god', Norn: 'god', Giant: 'giant', Creature: 'creature', Monster: 'creature', Dwarf: 'people', Human: 'hero', Hero: 'hero', Mortal: 'hero', Cosmos: 'place' };
 function artCarte(c) {
   const m = c.img ? D.medias.images[c.img] : media(c.image);
-  if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>`;
+  if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.pos ? ` style="object-position:${esc(m.pos)}"` : ''}>`;
   const b = D.collection?.icones?.[c.icone]; if (!b) return ph(c.n);
   return `<span class="emb emb-${c.type}" style="--h:${c.n * 47 % 40 - 20}deg"><svg viewBox="0 0 512 512" aria-hidden="true"><g fill="url(#emb-or)">${b}</g></svg></span>`; // tracés de game-icons.net, vérifiés sans script
 }

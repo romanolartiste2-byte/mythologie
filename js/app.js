@@ -453,7 +453,7 @@ function vParcours() {
       const items = ls.map(l => {
         const i = D.lecons.indexOf(l), fini = S.lecons[l.id]?.fini, etat = fini ? 'fait' : ouvert ? 'courant' : 'ferme';
         if (!fini) ouvert = false;
-        return noeud(etat, etat === 'ferme' ? '' : '#lecon-' + l.id, etat === 'ferme' ? '🔒' : esc(D.runes[i]?.rune || '•'), esc(l.titre), etat === 'fait' ? `Cleared · ${S.lecons[l.id].score}/${(l.quiz || []).length}` : etat === 'courant' ? 'Start here' : 'Locked', n++);
+        return noeud(etat, etat === 'ferme' ? '' : '#lecon-' + l.id, etat === 'ferme' ? '🔒' : esc(D.runes[i % (D.runes.length || 1)]?.rune || '•'), esc(l.titre), etat === 'fait' ? `Cleared · ${S.lecons[l.id].score}/${(l.quiz || []).length}` : etat === 'courant' ? 'Start here' : 'Locked', n++);
       });
       if (b) { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); items.push(noeud('boss ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + b.id, op ? '☠' : '🔒', 'Boss: ' + esc(b.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'Gate open' : 'Gate sealed', n++)); }
       return `<section class="chapitre"><h2 class="orn">${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><ol class="qmap">${items.join('')}</ol></section>`;
