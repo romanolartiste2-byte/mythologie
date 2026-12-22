@@ -163,12 +163,27 @@ function carteHTML(c, opt = {}) {
   return `<button class="tcg r-${c.rarete} ${holo ? 'holo' : ''}" data-carte="${esc(c.id)}" aria-label="${esc(c.nom)}, ${RNOM[c.rarete]}"><span class="tcg-img">${thumb(c.image) || ph(c.n)}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>${RNOM[c.rarete]}</span><span>${'★'.repeat(star)}</span></span>${st?.n ? `<span class="tcg-x">+${st.n}</span>` : ''}${S.tcg.equipe.includes(c.id) ? '<span class="tcg-eq">⚔</span>' : ''}</button>`;
 }
 
+// Paquet gratuit : un toutes les 4 heures, 3 en réserve au plus. S.tcg.rech = moment où la réserve était vide.
+const RECH = 4 * 36e5, RES = 3;
+const rechDe = () => Math.min(Date.now(), Math.max(S.tcg.rech || 0, Date.now() - RES * RECH));
+const nbGratuits = () => Math.floor((Date.now() - rechDe()) / RECH);
+const dansH = ms => { const s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), z = x => String(x).padStart(2, '0'); return h ? `${h} h ${z(m)} min` : `${m}:${z(s % 60)}`; };
+function etatPaquets() {
+  const n = nbGratuits(), b = S.tcg.bonusPack || 0, t = n + b;
+  return `<div class="pq-visu pq-lib ${t ? 'pret' : ''}" aria-hidden="true"><span>${MON().ico}</span><b>${esc(PG().nom_paquet || 'Card pack')}</b><small>5 cards</small></div><div class="pq-t"><p class="sys-h">◆ SYSTEM · FREE PACKS</p>
+    <p class="pq-n"><b>${t}</b> ${t === 1 ? 'pack' : 'packs'} ready${b ? ` <small>(${b} bonus)</small>` : ''}</p><p class="pq-j" aria-hidden="true">${Array.from({ length: RES }, (_, i) => `<i class="${i < n ? 'ok' : ''}" style="${i === n ? `--p:${((Date.now() - rechDe()) % RECH) / RECH * 100}%` : ''}"></i>`).join('')}</p>
+    <p class="meta">${n >= RES ? 'Your reserve is full. Open one to start the next.' : `Next free pack in <b>${dansH(RECH - (Date.now() - rechDe()) % RECH)}</b>`}</p>
+    <div class="pq-btns"><button class="btn" data-ouvrir="std" data-gratuit="1" ${t ? '' : 'disabled'}>Open a pack</button>${t > 1 ? `<button class="btn sec" data-ouvrir="std" data-gratuit="1" data-n="${t}">Open all ${t}</button>` : ''}</div></div>`;
+}
+const panneauPaquets = () => `<section class="syswin pq-panneau" id="pqP">${etatPaquets()}</section>`;
+setInterval(() => { const p = document.getElementById('pqP'); if (!p || document.hidden) return; const n = p.querySelector('.pq-n')?.textContent, x = document.createElement('div'); x.innerHTML = etatPaquets(); if (x.querySelector('.pq-n').textContent !== n) p.innerHTML = x.innerHTML; else { p.querySelector('.meta').innerHTML = x.querySelector('.meta').innerHTML; p.querySelector('.pq-j').innerHTML = x.querySelector('.pq-j').innerHTML; } }, 1000);
+
 function vBoutique() {
-  const r = taux(), sp = pitySeuil(), pi = S.tcg.pity, gratuit = S.tcg.gratuit !== jourN();
+  const r = taux(), sp = pitySeuil(), pi = S.tcg.pity;
   const pk = [{ id: 'std', nom: PG().nom_paquet || 'Standard pack', desc: 'Every card of this mythology.', groupes: [], prix: PRIX.std }, ...(PG().paquets || []).map(p => ({ ...p, prix: PRIX.theme }))];
   return `<h1>Card shop</h1><p>Packs of 5 cards. The fifth card is always Rare or better. Duplicates power up your cards or turn back into ${MON().nom}.</p>
   <div class="boutique-top"><p class="solde">${fmtMon(S.monnaie)} <small>${MON().nom}</small></p><a class="btn sec" href="#cartes">My collection</a></div>
-  ${gratuit || S.tcg.bonusPack ? `<section class="syswin offert"><p class="sys-h">◆ SYSTEM · FREE PACK</p><p>${gratuit ? 'Your free pack of the day is ready.' : ''} ${S.tcg.bonusPack ? `${S.tcg.bonusPack} bonus pack${S.tcg.bonusPack > 1 ? 's' : ''} from your login calendar.` : ''}</p><button class="btn" data-ouvrir="std" data-gratuit="1">Open a free pack</button></section>` : ''}
+  ${panneauPaquets()}
   <div class="paquets">${pk.map(p => `<article class="paquet p-${esc(p.id)}"><div class="pq-visu"><span>${MON().ico}</span><b>${esc(p.nom)}</b><small>5 cards</small></div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>
     <div class="pq-btns">${[1, 5, 10].map(n => `<button class="btn ${n > 1 ? 'sec' : ''}" data-ouvrir="${esc(p.id)}" data-n="${n}" ${S.monnaie < p.prix * n ? 'disabled' : ''}>Open ×${n} · ${MON().ico} ${p.prix * n}</button>`).join('')}</div></div></article>`).join('')}</div>
   <section class="syswin taux"><p class="sys-h">◆ SYSTEM · DROP RATES PER CARD</p><ul>${['common', 'rare', 'epic', 'legendary', 'mythic'].map(k => `<li class="r-${k}"><span>${RNOM[k]}</span><i style="width:${Math.max(1, r[k] * 100)}%"></i><b>${(r[k] * 100).toFixed(r[k] < .01 ? 2 : 1)}%</b></li>`).join('')}</ul>
@@ -179,7 +194,7 @@ function vBoutique() {
 function ouverture(id, n, gratuit) {
   const pkInfo = id === 'std' ? { id: 'std', groupes: [], prix: PRIX.std } : { ...(PG().paquets || []).find(p => p.id === id), prix: PRIX.theme };
   if (!pkInfo) return;
-  if (gratuit) { if (S.tcg.gratuit !== jourN()) S.tcg.gratuit = jourN(); else if (S.tcg.bonusPack) S.tcg.bonusPack--; else return; n = 1; }
+  if (gratuit) { const li = nbGratuits(), b = S.tcg.bonusPack || 0; n = Math.min(n, li + b); if (n < 1) return; const u = Math.min(n, li); if (u) S.tcg.rech = rechDe() + u * RECH; S.tcg.bonusPack = b - (n - u); }
   else { if (S.monnaie < pkInfo.prix * n) return; S.monnaie -= pkInfo.prix * n; }
   save(); majHud();
   const cartes = []; for (let i = 0; i < n; i++) cartes.push(...ouvrirPaquet(pkInfo));
@@ -215,6 +230,7 @@ function vCollection(filtre = '', onglet = 'cartes') {
   const liste = CARTES.filter(c => !filtre || c.rarete === filtre);
   const eq = S.tcg.equipe.map(CARTE).filter(Boolean);
   return `<h1>My collection</h1>
+  ${panneauPaquets()}
   <div class="col-stats"><div><b>${poss}/${CARTES.length}</b><span>cards</span></div><div><b>${CARTES.length ? Math.round(poss / CARTES.length * 100) : 0}%</b><span>complete</span></div><div><b>${doubl}</b><span>duplicates</span></div><div>${fmtMon(S.monnaie)}<span>${MON().nom}</span></div></div>
   <section class="syswin"><p class="sys-h">◆ SYSTEM · BATTLE DECK (${eq.length}/3)</p><p>${eq.length ? eq.map(c => `<b>${esc(c.nom)}</b> (${bonusTxt(c)})`).join(' · ') : 'Tap a card, then “Add to deck”. Up to 3 cards give their bonus in every boss fight of this mythology.'}</p></section>
   <div class="onglets"><a class="chip simple ${onglet === 'cartes' ? 'on' : ''}" href="#cartes">Cards</a><a class="chip simple ${onglet === 'albums' ? 'on' : ''}" href="#albums">Albums</a><a class="chip simple" href="#boutique">Shop</a>
@@ -282,6 +298,8 @@ const SUCCES = [
   ['lv-25', 'Rising', 'Reach level 25.', () => niveau().L >= 25],
   ['lv-50', 'Ascending', 'Reach level 50.', () => niveau().L >= 50],
   ['lv-100', 'Peak', 'Reach level 100.', () => niveau().L >= 100],
+  ['lv-250', 'Beyond the Peak', 'Reach level 250.', () => niveau().L >= 250],
+  ['lv-500', 'No Level Left', 'Reach level 500.', () => niveau().L >= 500],
   ['pack-1', 'First Pack', 'Open a card pack.', () => J.stat2.packs >= 1],
   ['pack-50', 'Collector', 'Open 50 card packs.', () => J.stat2.packs >= 50],
   ['legend', 'Legend Found', 'Own a Legendary card.', () => CARTES.some(c => c.rarete === 'legendary' && S.tcg.c[c.id])],
@@ -422,7 +440,7 @@ function animNiveau(L) {
 
 /* ---------- Pages liées : rendu ---------- */
 function vCentre() { // hub des collections
-  return `<h1>Collections</h1><div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'Card shop', 'Open packs, find Legendary and Mythic cards.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match Norse and Greek figures.'], ['expedition', 'Expedition', 'Take 3 cards on a quiz-powered journey.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}"><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Cards and collections</h1>${panneauPaquets()}<div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'Card shop', 'Open packs, find Legendary and Mythic cards.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match Norse and Greek figures.'], ['expedition', 'Expedition', 'Take 3 cards on a quiz-powered journey.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}"><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 /* Clics propres à la progression */

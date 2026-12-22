@@ -49,7 +49,7 @@ function syFusion(b, l, r) {
     const g = pl > pr ? l : r; o[k] = { ...o[k], prestige: g[k].prestige, talents: g[k].talents, talPool: g[k].talPool, fin: g[k].fin };
     const G = { ...o[jo].gates }; Object.keys(G).forEach(x => { if (x.startsWith(m + ':')) delete G[x]; }); Object.entries(g[jo]?.gates || {}).forEach(([x, v]) => { if (x.startsWith(m + ':')) G[x] = v; }); o[jo] = { ...o[jo], gates: G };
   });
-  if (b?.[jo] && o[jo]) { const n = x => niveau(x[jo]?.xp || 0).L, plus = n(o) - (n(l) + n(r) - n(b)); if (plus && !egal(o[jo], l[jo]) && !egal(o[jo], r[jo])) o[jo] = { ...o[jo], pts: Math.max(0, (o[jo].pts || 0) + 3 * plus) }; }
+  if (b?.[jo] && o[jo]) { const n = x => ptsStat(niveau(x[jo]?.xp || 0).L), plus = n(o) - (n(l) + n(r) - n(b)); if (plus && !egal(o[jo], l[jo]) && !egal(o[jo], r[jo])) o[jo] = { ...o[jo], pts: Math.max(0, (o[jo].pts || 0) + plus) }; }
   return o;
 }
 

@@ -24,7 +24,11 @@ Les bonus d'XP s'additionnent :
 - cartes et albums ;
 - +25 % par étoile de New Game+.
 
-Le niveau 100 demande environ 85 000 XP, soit 6 à 9 mois de jeu régulier.
+Le niveau 100 demande environ 85 000 XP, soit 6 à 9 mois de jeu régulier. Le niveau maximum est 500 (environ 1 045 000 XP). Chaque niveau coûte alors entre 2 000 et 2 800 XP.
+
+**Grade du joueur :** Z au niveau 1, puis une lettre à la fois jusqu'à A (niveau 240), S (280), SS (380), SSS (500). La lettre S de l'alphabet est sautée. Les seuils sont dans `SEUILS` (`js/app.js`), les rangs de chaque mythologie dans `data/rangs.json`.
+
+**Points de statistique :** 3 par niveau jusqu'au niveau 100, puis 1, pour que les combats restent un vrai défi.
 
 ## Monnaie (Hacksilver côté nordique, Drachmes côté grec)
 
@@ -43,10 +47,11 @@ Chaque mythologie a sa propre monnaie, pour que les deux thèmes ne se mélangen
 | Défi du jour (NG+) | 250 et un paquet |
 | Doublon recyclé (C/R/É/L/M) | 3 / 8 / 20 / 60 / 150 |
 
-Pour une journée normale, l'estimation est d'environ 370 pièces : deux gates de rang C, les quêtes, deux leçons et la connexion. Avec le paquet gratuit du jour, cela fait 4 paquets par jour.
+Pour une journée normale, l'estimation est d'environ 370 pièces : deux gates de rang C, les quêtes, deux leçons et la connexion. Avec les paquets gratuits, cela fait 5 à 7 paquets par jour.
 
 ## Cartes
 
+- **Paquets gratuits :** 1 toutes les 4 heures, 3 en réserve au plus, dans chaque mythologie.
 - **Prix :**
   - paquet standard : 120 ;
   - paquet thématique : 180 (plus cher, mais il cible une famille de cartes).
@@ -116,7 +121,7 @@ C'est volontairement long : la collection se construit sur plusieurs mois. Le Ne
   - les cartes holo ;
   - le défi du jour ;
   - les questions de maître.
-- **Grade EX** (au-delà de SSS) : niveau 100 et au moins une vraie fin.
+- **Grade EX** (au-delà de SSS) : niveau 500 et au moins une vraie fin.
 
 ## Expédition (mini-jeu de cartes)
 

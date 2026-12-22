@@ -1,5 +1,6 @@
 /* Le Puits de Mímir : moteur de l'appli. Données dans data/<mythologie>/*.json */
 const MYTHOS = { nordique: 'Norse', grecque: 'Greek' };
+const SIGLE = { nordique: 'ᛗ', grecque: 'Ω' };
 let MYTHO = 'nordique';
 try { const m = localStorage.getItem('mytho-choix'); if (MYTHOS[m]) MYTHO = m; } catch (e) {}
 const T = k => D.jeu.textes?.[k] ?? '';
@@ -7,7 +8,7 @@ const FINAL = () => (D.jeu.boss || []).find(b => !b.chapitre && !b.secret);
 function changerMytho(m) { if (!MYTHOS[m] || m === MYTHO) return; try { localStorage.setItem('mytho-choix', m); } catch (e) {} location.hash = '#accueil'; location.reload(); }
 const choixMytho = () => `<div class="mythos" role="group" aria-label="Choose a mythology">${Object.entries(MYTHOS).map(([k, n]) => `<button data-mytho="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}">${n}</button>`).join('')}</div>`;
 const KEY = 'mytho-' + MYTHO + '-v1';
-const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {}, liens: {}, jeu: {} };
+const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {}, liens: {}, jeu: {}, rangs: {} };
 const app = document.getElementById('app');
 const toastEl = document.getElementById('toast');
 
@@ -111,11 +112,16 @@ try { J = JSON.parse(localStorage.getItem(JKEY)) || {}; } catch (e) { J = {}; }
 J.xp ??= 0; J.pts ??= 0; J.stats ??= { val: 10, wis: 10, vit: 10, cun: 10 }; J.streak ??= 0; J.best ??= 0; J.last ??= null;
 J.daily ??= null; J.titres ??= []; J.titre ??= ''; J.gates ??= {}; J.nom ??= ''; J.total ??= { bonnes: 0, boss: 0, quetes: 0 };
 const saveJ = () => { if (GEL) return; try { localStorage.setItem(JKEY, JSON.stringify(J)); } catch (e) {} };
-const need = L => 30 + 10 * L + Math.floor(L * L / 10);
-function niveau(xp = J.xp) { let L = 1, x = xp; while (L < 100 && x >= need(L)) { x -= need(L); L++; } return { L, x, n: L < 100 ? need(L) : 0 }; }
-const GRADES = [[100, 'SSS'], [80, 'SS'], [60, 'S'], [40, 'A'], [30, 'B'], [20, 'C'], [10, 'D'], [1, 'E']];
-const grade = L => L >= 100 && Object.values(J.fins || {}).some(Boolean) ? 'EX' : GRADES.find(([n]) => L >= n)[1];
-const rang = L => [...(D.jeu.rangs || [])].reverse().find(r => L >= r.niveau) || { nom: 'Hunter', desc: '' };
+const LMAX = 500;
+const need = L => L > 100 ? 2000 + 2 * (L - 100) : 30 + 10 * L + Math.floor(L * L / 10);
+function niveau(xp = J.xp) { let L = 1, x = xp; while (L < LMAX && x >= need(L)) { x -= need(L); L++; } return { L, x, n: L < LMAX ? need(L) : 0 }; }
+// De Z à A (sans le S de l'alphabet, réservé au grand rang), puis S, SS, SSS. Le EX demande en plus une vraie fin.
+const SEUILS = [1, 3, 6, 10, 14, 18, 23, 28, 34, 40, 47, 54, 62, 70, 78, 87, 96, 106, 118, 132, 148, 166, 186, 210, 240];
+const GRADES = [...'ZYXWVUTRQPONMLKJIHGFEDCBA'].map((l, i) => [SEUILS[i], l]).concat([[280, 'S'], [380, 'SS'], [500, 'SSS']]).reverse();
+const ptsStat = L => 3 * (Math.min(L, 100) - 1) + Math.max(0, L - 100); // 3 points par niveau jusqu'à 100, puis 1
+const teinteG = g => { const i = GRADES.findIndex(x => x[1] === g); return i < 3 ? 'S' : 'n' + Math.floor((27 - i) / 5); };
+const grade = L => L >= LMAX && Object.values(J.fins || {}).some(Boolean) ? 'EX' : GRADES.find(([n]) => L >= n)[1];
+const rang = (L, m = MYTHO) => [...(D.rangs[m] || [])].reverse().find(r => L >= r.niveau) || { nom: 'Hunter', desc: '' };
 const STATS = {
   val: ['Valor', 'STR', 'Each point adds damage to your strikes on bosses.'],
   wis: ['Wisdom', 'INT', 'Every 4 points add 1 second to answer in a boss fight.'],
@@ -139,11 +145,11 @@ function gainXP(n, raison) {
   const avant = niveau().L, rAvant = rang(avant).nom;
   J.xp += n; const apres = niveau().L;
   if (apres > avant) {
-    J.pts += 3 * (apres - avant); saveJ();
+    const gain = ptsStat(apres) - ptsStat(avant); J.pts += gain; saveJ();
     if (typeof animNiveau === 'function') animNiveau(apres);
-    notif(`Level up! Lv. ${apres}`, `+${3 * (apres - avant)} stat points to spend. You are getting stronger.`);
+    notif(`Level up! Lv. ${apres}`, `+${gain} stat point${gain > 1 ? 's' : ''} to spend. You are getting stronger.`);
     if (rang(apres).nom !== rAvant) notif(`New rank: ${esc(rang(apres).nom)}`, esc(rang(apres).desc));
-    if (grade(apres) !== grade(avant)) notif(`Hunter grade ${grade(apres)}`, 'Harder gates are now within your reach.');
+    if (grade(apres) !== grade(avant)) notif(`Hunter grade ${grade(apres)}`, 'You climbed one more letter.');
   } else saveJ();
   majHud(); if (typeof verifSucces === 'function') setTimeout(verifSucces, 0);
   if (raison) { const f = document.createElement('div'); f.className = 'xpflot'; f.textContent = `+${n} XP`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
@@ -199,20 +205,35 @@ function panneauQuetes() {
 
 /* HUD dans l'en-tête */
 function majHud() {
-  const h = document.getElementById('hud'); if (!h || !D.jeu.rangs) return;
+  const h = document.getElementById('hud'); if (!h || !D.rangs[MYTHO]) return;
   const { L, x, n } = niveau();
-  h.innerHTML = `<span class="g g-${grade(L)}">${grade(L)}</span><span class="lv">Lv.${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${S.monnaie}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
+  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv">Lv.${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${S.monnaie}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
 }
+
+// Explication des lettres
+function vGrades() {
+  const { L } = niveau(), g = grade(L), ord = [...GRADES].reverse(), pr = ord.find(([n]) => n > L);
+  return `<button class="cx-x" data-grades-x aria-label="Close">✕</button><h2>Hunter grade ${g}</h2><p>The letter shows how far you have come. It grows with your level, from Z up to A, then S, SS and SSS.${pr ? ` Next: <b>${pr[1]}</b> at level <b>${pr[0]}</b>.` : ''}</p>
+    <ol class="echelle">${ord.map(([n, l]) => `<li class="${L >= n ? 'ok' : ''} ${l === g ? 'ici' : ''}"><span class="g g-${teinteG(l)}">${l}</span><small>Lv.${n}</small></li>`).join('')}<li class="${g === 'EX' ? 'ok ici' : ''}"><span class="g g-S">?</span><small>???</small></li></ol>
+    <p class="meta">Below it you see one rank per mythology. They rise with the same level, each with the names of its own world.</p>`;
+}
+document.addEventListener('click', e => {
+  const d = document.getElementById('gradesD'); if (!d) return;
+  if (e.target.closest('[data-grades]')) { d.innerHTML = vGrades(); d.showModal(); d.querySelector('.ici')?.scrollIntoView({ block: 'nearest' }); }
+  else if (e.target === d || e.target.closest('[data-grades-x]')) d.close();
+});
 
 /* Fenêtre de statut */
 function vStatut() {
   const { L, x, n } = niveau(), r = rang(L), e = effets();
-  const proch = (D.jeu.rangs || []).find(k => k.niveau > L);
+  const proch = (D.rangs[MYTHO] || []).find(k => k.niveau > L);
   return `<section class="syswin statut"><p class="sys-h">◆ SYSTEM · STATUS</p>
-    <div class="st-tete"><span class="g big g-${grade(L)}">${grade(L)}</span><div>
+    <div class="st-tete"><button class="g big g-${teinteG(grade(L))}" data-grades aria-label="Hunter grade ${grade(L)}. What is it?">${grade(L)}</button><div>
       <p class="st-nom"><input id="nomJ" maxlength="24" value="${esc(J.nom)}" placeholder="Name your hunter" aria-label="Hunter name"></p>
-      <p class="st-rang">${esc(r.nom)}${J.titre ? ` · <em>“${esc(J.titre)}”</em>` : ''}</p><p class="meta">${esc(r.desc)}</p></div></div>
-    <p class="st-lv">Level <b>${L}</b>${L < 100 ? ` · ${x}/${n} XP to level ${L + 1}` : ' · MAX'}</p><div class="barre sysbar"><i style="width:${n ? x / n * 100 : 100}%"></i></div>
+      ${J.titre ? `<p class="st-rang"><em>“${esc(J.titre)}”</em></p>` : ''}<p class="meta">${esc(r.desc)}</p></div></div>
+    <div class="rangs2">${Object.keys(MYTHOS).map(m => `<div class="rg ${m === MYTHO ? 'on' : ''}"><i aria-hidden="true">${SIGLE[m]}</i><span><small>${MYTHOS[m]} rank</small><b>${esc(rang(L, m).nom)}</b></span></div>`).join('')}</div>
+    <dialog id="gradesD" class="grades" aria-label="Hunter grades"></dialog>
+    <p class="st-lv">Level <b>${L}</b>${L < LMAX ? ` · ${x}/${n} XP to level ${L + 1}` : ' · MAX'}</p><div class="barre sysbar"><i style="width:${n ? x / n * 100 : 100}%"></i></div>
     ${proch ? `<p class="meta">Next rank: <b>${esc(proch.nom)}</b> at level ${proch.niveau}</p>` : ''}
     <h2>Stats ${J.pts ? `<span class="pts">${J.pts} point${J.pts > 1 ? 's' : ''} to spend</span>` : ''}</h2>
     <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
@@ -224,7 +245,7 @@ function vStatut() {
     <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
     <h2>Records</h2><p><a class="btn sec" href="#stats">My statistics</a></p><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
   </section>${panneauQuetes()}
-  <h2>The ranks</h2><ol class="rangs">${(D.jeu.rangs || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
+  <h2>The ranks</h2><ol class="rangs">${(D.rangs[MYTHO] || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
 }
 
 /* ---------- Leçon en étapes ---------- */
@@ -414,7 +435,7 @@ function vAccueil() {
     </div>
     ${fond ? `<p class="credit">${esc(fond.titre)} · <a href="${esc(fond.source)}" target="_blank" rel="noopener">${esc(fond.licence)}</a></p>` : ''}
   </section>
-  ${panneauQuetes()}<a class="carte-statut" href="#statut"><span class="g g-${grade(niveau().L)}">${grade(niveau().L)}</span><span><b>${esc(J.nom || 'Nameless hunter')} · Lv.${niveau().L} ${esc(rang(niveau().L).nom)}</b><small>${J.pts ? J.pts + ' stat points to spend · ' : ''}Open your status window</small></span></a>
+  ${panneauQuetes()}<a class="carte-statut" href="#statut"><span class="g g-${teinteG(grade(niveau().L))}">${grade(niveau().L)}</span><span><b>${esc(J.nom || 'Nameless hunter')} · Lv.${niveau().L} ${esc(rang(niveau().L).nom)}</b><small>${J.pts ? J.pts + ' stat points to spend · ' : ''}Open your status window</small></span></a>
   ${hj ? `<h2 class="orn">Story of the day</h2><div class="vedette">${carteH(hj)}</div>` : ''}
   <h2 class="orn">Explore</h2>
   <div class="grille">${modules.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
@@ -673,9 +694,9 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
 (async () => {
   const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
   const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', [])]);
-  [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu] = await Promise.all([
+  [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu, D.rangs] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
-    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {})]);
+    getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {}), getJSON('data/rangs.json', {})]);
   if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
   [D.plus, D.prog, D.echos, D.cartes, D.epopees] = await suite;
   prepAtlas();

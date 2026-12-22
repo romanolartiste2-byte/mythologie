@@ -1,224 +1,147 @@
 {
-  "chapitres": {
-    "1": "Origins",
-    "2": "The gods",
-    "3": "The world of the myths",
-    "4": "The end of days",
-    "5": "Heroes of the North"
+ "chapitres": {
+  "1": "Origins",
+  "2": "The gods",
+  "3": "The world of the myths",
+  "4": "The end of days",
+  "5": "Heroes of the North"
+ },
+ "boss": [
+  {
+   "id": "ymir",
+   "chapitre": 1,
+   "nom": "Ymir",
+   "sous": "The Primeval Giant",
+   "perso": "ymir",
+   "titre": "Primeval Slayer",
+   "cri": "From my flesh the world was made. Can you unmake it?"
   },
-  "rangs": [
-    {
-      "niveau": 1,
-      "nom": "Thrall",
-      "desc": "A bound servant. Everyone starts here."
-    },
-    {
-      "niveau": 5,
-      "nom": "Karl",
-      "desc": "A free farmer with a voice at the Thing."
-    },
-    {
-      "niveau": 10,
-      "nom": "Drengr",
-      "desc": "A young warrior who has proven his nerve."
-    },
-    {
-      "niveau": 15,
-      "nom": "Skald",
-      "desc": "A poet who carries the memory of the gods."
-    },
-    {
-      "niveau": 20,
-      "nom": "Huscarl",
-      "desc": "A sworn guard of a chieftain's household."
-    },
-    {
-      "niveau": 25,
-      "nom": "Berserkr",
-      "desc": "A fighter whose fury frightens friend and foe."
-    },
-    {
-      "niveau": 30,
-      "nom": "Hersir",
-      "desc": "A local war leader with men at his back."
-    },
-    {
-      "niveau": 35,
-      "nom": "Rune-Carver",
-      "desc": "One who reads and cuts the secret signs."
-    },
-    {
-      "niveau": 40,
-      "nom": "Jarl",
-      "desc": "A great lord who rules a land."
-    },
-    {
-      "niveau": 50,
-      "nom": "Konungr",
-      "desc": "A king, whose name is sung in the halls."
-    },
-    {
-      "niveau": 60,
-      "nom": "Einherjar",
-      "desc": "Chosen by the Valkyries, you feast in Valhalla."
-    },
-    {
-      "niveau": 70,
-      "nom": "Champion of Valhalla",
-      "desc": "First among Odin's chosen dead."
-    },
-    {
-      "niveau": 80,
-      "nom": "Seer of the Well",
-      "desc": "You have drunk from Mimir's well."
-    },
-    {
-      "niveau": 90,
-      "nom": "Demigod",
-      "desc": "Half mortal, half divine. The gods know your name."
-    },
-    {
-      "niveau": 100,
-      "nom": "Ascended Aesir",
-      "desc": "You stand among the gods of Asgard."
-    }
-  ],
-  "boss": [
-    {
-      "id": "ymir",
-      "chapitre": 1,
-      "nom": "Ymir",
-      "sous": "The Primeval Giant",
-      "perso": "ymir",
-      "titre": "Primeval Slayer",
-      "cri": "From my flesh the world was made. Can you unmake it?"
-    },
-    {
-      "id": "utgarda-loki",
-      "chapitre": 2,
-      "nom": "Utgarda-Loki",
-      "sous": "Master of Illusions",
-      "perso": "utgarda-loki",
-      "titre": "Illusion Breaker",
-      "cri": "Nothing in my hall is what it seems. Not even the questions."
-    },
-    {
-      "id": "jormungand",
-      "chapitre": 3,
-      "nom": "Jormungandr",
-      "sous": "The World Serpent",
-      "perso": "jormungand",
-      "titre": "Serpent's Bane",
-      "cri": "I circle all of Midgard. Where will you strike?"
-    },
-    {
-      "id": "fenrir",
-      "chapitre": 4,
-      "nom": "Fenrir",
-      "sous": "The Bound Wolf",
-      "perso": "fenrir",
-      "titre": "Wolf-Binder",
-      "cri": "Gleipnir is breaking. Prove you are worth Tyr's hand."
-    },
-    {
-      "id": "fafnir",
-      "chapitre": 5,
-      "nom": "Fafnir",
-      "sous": "The Dragon of Gnita Heath",
-      "perso": "fafnir",
-      "titre": "Dragon-Slayer",
-      "cri": "The gold is cursed and so am I. Strike from below, if you dare."
-    },
-    {
-      "id": "surt",
-      "chapitre": 0,
-      "nom": "Surtr",
-      "sous": "Final Gate · Ragnarok",
-      "perso": "surt",
-      "titre": "Flame-Defier",
-      "cri": "The world burns at the end. Everything you learned, now."
-    }
-  ],
-  "nom": "Norse",
-  "groupes": [
-    "Aesir",
-    "Vanir",
-    "Giant",
-    "Creature",
-    "Dwarf",
-    "Norn",
-    "Human",
-    "Other"
-  ],
-  "textes": {
-    "sur": "Norse mythology",
-    "h1": "Learn the myths of the Vikings",
-    "lead": "Short lessons, stories, art and videos, drawn from the two Eddas, plus where the myths show up in games and films. Every lesson you finish earns you a rune.",
-    "recompense": "rune",
-    "recompenses": "runes",
-    "Recompenses": "Runes",
-    "histoiresIntro": "Short tales that stay true to the Eddas, two minutes each.",
-    "carteNav": "Yggdrasil",
-    "carteTitre": "Yggdrasil and the nine worlds",
-    "carteModule": "Yggdrasil map",
-    "carteModuleDesc": "Explore the nine worlds hanging from the tree",
-    "carteAria": "Diagram of Yggdrasil and the nine worlds",
-    "cartePanneau": "The gods live at the top, humans in the middle, the dead and the primal forces at the bottom. Bifrost, the rainbow bridge, links Midgard to Asgard.",
-    "monde": "world",
-    "friseIntro": "The whole history of the Norse world, from creation to the rebirth after Ragnarok.",
-    "pied": "Based on the Prose Edda and the Poetic Edda",
-    "runesTitre": "Runes",
-    "runesIntro": "The Elder Futhark has 24 runes. Each lesson you finish unlocks one; the last five reward the games.",
-    "ecrireTitre": "Write your name in runes",
-    "ecrireIntro": "A simple transliteration into the Elder Futhark (the Vikings themselves mostly used the Younger Futhark, with 16 runes).",
-    "runesNote": "Rune names: Proto-Germanic forms reconstructed by linguists.",
-    "finalCond": "Defeat Surtr at the final gate",
-    "modules": {
-      "parcours": "lecon:yggdrasil",
-      "histoires": "histoire:tresors-nains",
-      "carte": "lecon:yggdrasil",
-      "personnages": "perso:odin",
-      "qsj": "perso:loki",
-      "revision": "perso:mimir",
-      "frise": "lecon:creation",
-      "jeux": "perso:fenrir"
-    },
-    "gatesDesc": "Boss fights against Ymir, Fenrir, Surtr and more",
-    "sources": "<p>The Norse myths reached us through 13th-century Icelandic texts, written down after the conversion to Christianity. They don't always agree, and scholars debate many points. The app's rule: <strong>when versions differ, pick one and stick to it everywhere.</strong> Each character only gets the stories of that version.</p><h2>Texts used</h2><ul><li><strong>The Prose Edda</strong> (Snorri Sturluson, c. 1220): the main reference, because it is the most complete account.</li><li><strong>The Poetic Edda</strong> (Codex Regius manuscript, c. 1270): when Snorri does not tell the story.</li><li><strong>Ynglinga saga</strong> (Snorri): for the Aesir-Vanir war and Mimir's head.</li><li>Not used as sources: Saxo Grammaticus, late texts, and all modern retellings. Games, films and series appear only in the \"In modern fiction\" boxes, which say where they follow the myths and where they don't.</li></ul><p class=\"sources\">Chapter and stanza numbers vary between editions: the app follows the most common numbering (Anthony Faulkes's for the Prose Edda). When a number could not be confirmed, only the work is cited.</p>"
+  {
+   "id": "utgarda-loki",
+   "chapitre": 2,
+   "nom": "Utgarda-Loki",
+   "sous": "Master of Illusions",
+   "perso": "utgarda-loki",
+   "titre": "Illusion Breaker",
+   "cri": "Nothing in my hall is what it seems. Not even the questions."
   },
-  "carte": {
-    "decor": "arbre"
+  {
+   "id": "jormungand",
+   "chapitre": 3,
+   "nom": "Jormungandr",
+   "sous": "The World Serpent",
+   "perso": "jormungand",
+   "titre": "Serpent's Bane",
+   "cri": "I circle all of Midgard. Where will you strike?"
   },
-  "translit": {
-    "th": "ᚦ",
-    "ng": "ᛜ",
-    "a": "ᚨ",
-    "b": "ᛒ",
-    "c": "ᚲ",
-    "d": "ᛞ",
-    "e": "ᛖ",
-    "f": "ᚠ",
-    "g": "ᚷ",
-    "h": "ᚺ",
-    "i": "ᛁ",
-    "j": "ᛃ",
-    "k": "ᚲ",
-    "l": "ᛚ",
-    "m": "ᛗ",
-    "n": "ᚾ",
-    "o": "ᛟ",
-    "p": "ᛈ",
-    "q": "ᚲ",
-    "r": "ᚱ",
-    "s": "ᛊ",
-    "t": "ᛏ",
-    "u": "ᚢ",
-    "v": "ᚹ",
-    "w": "ᚹ",
-    "x": "ᚲᛊ",
-    "y": "ᛁ",
-    "z": "ᛉ",
-    " ": " "
+  {
+   "id": "fenrir",
+   "chapitre": 4,
+   "nom": "Fenrir",
+   "sous": "The Bound Wolf",
+   "perso": "fenrir",
+   "titre": "Wolf-Binder",
+   "cri": "Gleipnir is breaking. Prove you are worth Tyr's hand."
   },
-  "exemple": "Odin"
+  {
+   "id": "fafnir",
+   "chapitre": 5,
+   "nom": "Fafnir",
+   "sous": "The Dragon of Gnita Heath",
+   "perso": "fafnir",
+   "titre": "Dragon-Slayer",
+   "cri": "The gold is cursed and so am I. Strike from below, if you dare."
+  },
+  {
+   "id": "surt",
+   "chapitre": 0,
+   "nom": "Surtr",
+   "sous": "Final Gate · Ragnarok",
+   "perso": "surt",
+   "titre": "Flame-Defier",
+   "cri": "The world burns at the end. Everything you learned, now."
+  }
+ ],
+ "nom": "Norse",
+ "groupes": [
+  "Aesir",
+  "Vanir",
+  "Giant",
+  "Creature",
+  "Dwarf",
+  "Norn",
+  "Human",
+  "Other"
+ ],
+ "textes": {
+  "sur": "Norse mythology",
+  "h1": "Learn the myths of the Vikings",
+  "lead": "Short lessons, stories, art and videos, drawn from the two Eddas, plus where the myths show up in games and films. Every lesson you finish earns you a rune.",
+  "recompense": "rune",
+  "recompenses": "runes",
+  "Recompenses": "Runes",
+  "histoiresIntro": "Short tales that stay true to the Eddas, two minutes each.",
+  "carteNav": "Yggdrasil",
+  "carteTitre": "Yggdrasil and the nine worlds",
+  "carteModule": "Yggdrasil map",
+  "carteModuleDesc": "Explore the nine worlds hanging from the tree",
+  "carteAria": "Diagram of Yggdrasil and the nine worlds",
+  "cartePanneau": "The gods live at the top, humans in the middle, the dead and the primal forces at the bottom. Bifrost, the rainbow bridge, links Midgard to Asgard.",
+  "monde": "world",
+  "friseIntro": "The whole history of the Norse world, from creation to the rebirth after Ragnarok.",
+  "pied": "Based on the Prose Edda and the Poetic Edda",
+  "runesTitre": "Runes",
+  "runesIntro": "The Elder Futhark has 24 runes. Each lesson you finish unlocks one; the last five reward the games.",
+  "ecrireTitre": "Write your name in runes",
+  "ecrireIntro": "A simple transliteration into the Elder Futhark (the Vikings themselves mostly used the Younger Futhark, with 16 runes).",
+  "runesNote": "Rune names: Proto-Germanic forms reconstructed by linguists.",
+  "finalCond": "Defeat Surtr at the final gate",
+  "modules": {
+   "parcours": "lecon:yggdrasil",
+   "histoires": "histoire:tresors-nains",
+   "carte": "lecon:yggdrasil",
+   "personnages": "perso:odin",
+   "qsj": "perso:loki",
+   "revision": "perso:mimir",
+   "frise": "lecon:creation",
+   "jeux": "perso:fenrir"
+  },
+  "gatesDesc": "Boss fights against Ymir, Fenrir, Surtr and more",
+  "sources": "<p>The Norse myths reached us through 13th-century Icelandic texts, written down after the conversion to Christianity. They don't always agree, and scholars debate many points. The app's rule: <strong>when versions differ, pick one and stick to it everywhere.</strong> Each character only gets the stories of that version.</p><h2>Texts used</h2><ul><li><strong>The Prose Edda</strong> (Snorri Sturluson, c. 1220): the main reference, because it is the most complete account.</li><li><strong>The Poetic Edda</strong> (Codex Regius manuscript, c. 1270): when Snorri does not tell the story.</li><li><strong>Ynglinga saga</strong> (Snorri): for the Aesir-Vanir war and Mimir's head.</li><li>Not used as sources: Saxo Grammaticus, late texts, and all modern retellings. Games, films and series appear only in the \"In modern fiction\" boxes, which say where they follow the myths and where they don't.</li></ul><p class=\"sources\">Chapter and stanza numbers vary between editions: the app follows the most common numbering (Anthony Faulkes's for the Prose Edda). When a number could not be confirmed, only the work is cited.</p>"
+ },
+ "carte": {
+  "decor": "arbre"
+ },
+ "translit": {
+  "th": "ᚦ",
+  "ng": "ᛜ",
+  "a": "ᚨ",
+  "b": "ᛒ",
+  "c": "ᚲ",
+  "d": "ᛞ",
+  "e": "ᛖ",
+  "f": "ᚠ",
+  "g": "ᚷ",
+  "h": "ᚺ",
+  "i": "ᛁ",
+  "j": "ᛃ",
+  "k": "ᚲ",
+  "l": "ᛚ",
+  "m": "ᛗ",
+  "n": "ᚾ",
+  "o": "ᛟ",
+  "p": "ᛈ",
+  "q": "ᚲ",
+  "r": "ᚱ",
+  "s": "ᛊ",
+  "t": "ᛏ",
+  "u": "ᚢ",
+  "v": "ᚹ",
+  "w": "ᚹ",
+  "x": "ᚲᛊ",
+  "y": "ᛁ",
+  "z": "ᛉ",
+  " ": " "
+ },
+ "exemple": "Odin"
 }
