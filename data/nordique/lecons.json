@@ -194,9 +194,9 @@
       {
         "q": "Who carries insults between the eagle and the dragon?",
         "choix": [
-          "A stag",
-          "A raven",
-          "A wolf",
+          "The raven Muninn",
+          "The wolf Skoll",
+          "The goat Heidrun",
           "The squirrel Ratatoskr"
         ],
         "bonne": 3,
@@ -309,10 +309,10 @@
       {
         "q": "What happens to Mimir's head?",
         "choix": [
-          "It is burned",
-          "It is thrown into the sea",
+          "The gods burn it on a great pyre",
           "It is hidden under Yggdrasil",
-          "Odin preserves it with herbs and consults it"
+          "It is thrown into the deep sea",
+          "Odin preserves it and consults it"
         ],
         "bonne": 3,
         "explication": "According to the Ynglinga saga, Odin keeps it and it tells him secrets."
@@ -672,10 +672,10 @@
       {
         "q": "How does Thor die at Ragnarok?",
         "choix": [
-          "Devoured by Fenrir",
-          "Killed by Surtr",
+          "Devoured by the wolf Fenrir",
+          "Killed by the flames of Surtr",
           "Crushed by Utgarda-Loki",
-          "From Jormungandr's venom, after nine steps"
+          "Poisoned by Jormungandr's venom"
         ],
         "bonne": 3,
         "explication": "He kills the serpent, takes nine steps and dies of its venom."
@@ -1359,10 +1359,10 @@
       {
         "q": "According to Snorri's Edda, where do the dwarves come from?",
         "choix": [
-          "Freyja's tears",
-          "Ymir's flesh, where they squirm like maggots",
-          "Baldr's blood",
-          "The bones of the valkyries"
+          "From Freyja's golden tears",
+          "From maggots in Ymir's flesh",
+          "From drops of Baldr's blood",
+          "From the bones of the valkyries"
         ],
         "bonne": 1,
         "explication": "They start as maggots in Ymir's flesh; the gods then give them understanding and human shape."
@@ -1390,7 +1390,7 @@
         "explication": "Freyr gets Alfheim as a tooth-gift, for cutting his first tooth."
       },
       {
-        "q": "Where do the dwarves live in this version of the myths?",
+        "q": "According to Snorri, in which land do the dwarves live?",
         "choix": [
           "Muspelheim",
           "Asgard",
@@ -1493,10 +1493,10 @@
       {
         "q": "What is Gleipnir made of?",
         "choix": [
-          "Six impossible things, like the sound of a cat's footfall",
+          "Six things that do not exist",
+          "A rope woven by the valkyries",
           "Pure iron hammered by Thor",
-          "Sif's golden hair",
-          "A rope woven by the valkyries"
+          "Golden hair cut from Sif"
         ],
         "bonne": 0,
         "explication": "Gleipnir is made of six things that do not exist, such as a woman's beard."
@@ -1628,7 +1628,7 @@
         "explication": "The boar Saehrimnir is cooked every day and is whole again every evening."
       },
       {
-        "q": "Who receives the other half of the battle-dead?",
+        "q": "Who receives the half of the battle-dead that Odin does not take?",
         "choix": [
           "Frigg",
           "Hel",
@@ -1829,7 +1829,7 @@
     ],
     "quiz": [
       {
-        "q": "What does Frigg forget to make swear?",
+        "q": "Which of these does Frigg not ask to swear an oath?",
         "choix": [
           "Fire",
           "The mistletoe",
@@ -1854,9 +1854,9 @@
         "q": "Which horse does Hermod ride to Hel?",
         "choix": [
           "Svadilfari",
-          "A valkyrie's horse",
+          "Hofvarpnir",
           "Sleipnir",
-          "A wolf named Garm"
+          "Grani"
         ],
         "bonne": 2,
         "explication": "Odin lends him Sleipnir, his eight-legged horse."
@@ -2088,10 +2088,10 @@
       {
         "q": "What happens to Thor after he kills Jormungandr?",
         "choix": [
-          "He returns to Asgard",
-          "He walks nine steps and dies of the venom",
           "He is swallowed by Fenrir",
-          "He binds Loki"
+          "He dies of the serpent's venom",
+          "He goes back to Asgard",
+          "He goes on to fight Surtr"
         ],
         "bonne": 1,
         "explication": "The serpent's venom kills him after nine steps."
@@ -2212,10 +2212,10 @@
       {
         "q": "Who holds Mjolnir in the new world?",
         "choix": [
-          "Vidar",
-          "Heimdall",
+          "Vidar and Vali",
+          "Baldr and Hod",
           "Modi and Magni",
-          "Surtr"
+          "Lif and Lifthrasir"
         ],
         "bonne": 2,
         "explication": "Thor's sons, Modi and Magni, inherit Mjolnir."
@@ -2321,7 +2321,7 @@
       {
         "q": "How does Sigmund escape from the wolf?",
         "choix": [
-          "He bites out its tongue after it licks honey from his face",
+          "He bites out the wolf's tongue",
           "He kills it with a hidden knife",
           "He tames it with a song",
           "Signy's servant scares it away"
@@ -2404,16 +2404,16 @@
       {
         "q": "What is the sword Gram made from?",
         "choix": [
-          "Fafnir's tooth",
-          "A piece of Mjolnir",
-          "Iron from Gnita Heath",
-          "The shards of Sigmund's broken sword"
+          "A tooth of the dragon Fafnir",
+          "A piece of the hammer Mjolnir",
+          "Iron taken from Gnita Heath",
+          "The shards of Sigmund's sword"
         ],
         "bonne": 3,
         "explication": "Hjordis kept the pieces of Sigmund's sword, and Regin reforged them into Gram."
       },
       {
-        "q": "What advice does the old man with the long beard give Sigurd about the pit?",
+        "q": "What advice does the one-eyed old man give Sigurd about the pit?",
         "choix": [
           "Dig several, so the dragon's blood can run off",
           "Dig it in the river",
@@ -2426,10 +2426,10 @@
       {
         "q": "Where does Sigurd strike Fafnir?",
         "choix": [
-          "In the eye",
+          "In the eye, from a tree",
           "In the heart, from below",
-          "In the neck",
-          "On the tail"
+          "In the neck, from behind",
+          "On the tail, as he sleeps"
         ],
         "bonne": 1,
         "explication": "Sigurd hides in the pit and thrusts Gram upward into the dragon's heart as it crawls overhead."
@@ -2437,9 +2437,9 @@
       {
         "q": "How does Sigurd learn of Regin's plot?",
         "choix": [
-          "Fafnir tells him",
-          "He has a dream",
-          "Odin sends a raven",
+          "Odin sends a raven to warn him",
+          "His horse Grani speaks to him",
+          "Regin's plot appears in a dream",
           "He understands the birds after tasting the heart"
         ],
         "bonne": 3,
@@ -2530,23 +2530,23 @@
         "explication": "Odin pricked her with the sleep-thorn as a punishment for letting the wrong king win a battle."
       },
       {
-        "q": "How does Sigurd wake her?",
+        "q": "How does Sigurd wake Brynhild?",
         "choix": [
-          "With a kiss",
-          "He cuts open her armor",
+          "He lights a fire",
+          "He cuts open her armour",
           "He sings the runes",
-          "He lights a fire"
+          "He wakes her with a kiss"
         ],
         "bonne": 1,
-        "explication": "Sigurd slits the armor with Gram, and Brynhild wakes up."
+        "explication": "Sigurd slits the armour with Gram, and Brynhild wakes up."
       },
       {
         "q": "Why does Sigurd marry Gudrun?",
         "choix": [
-          "Odin commands it",
-          "He wants Gjuki's gold",
-          "Grimhild gives him a drink that makes him forget Brynhild",
-          "Brynhild refuses him"
+          "Brynhild has refused to marry him",
+          "He wants the gold of King Gjuki",
+          "A magic drink makes him forget Brynhild",
+          "Odin has ordered him to marry her"
         ],
         "bonne": 2,
         "explication": "The drink erases Sigurd's memory of Brynhild, and he swears brotherhood with Gunnar and Hogni."
@@ -2554,10 +2554,10 @@
       {
         "q": "What proves to Brynhild that she was tricked?",
         "choix": [
-          "Gram's blade",
-          "A letter from Odin",
-          "A dream",
-          "The ring Andvaranaut on Gudrun's hand"
+          "The broken blade of Gram",
+          "A message sent by Odin",
+          "A dream about an eagle",
+          "The ring on Gudrun's hand"
         ],
         "bonne": 3,
         "explication": "Gudrun shows Brynhild the ring that Sigurd took from her on the night of the ride through the fire."
@@ -2629,9 +2629,9 @@
       {
         "q": "What does Nidud do to keep Volund working for him?",
         "choix": [
-          "He chains him in a mine",
-          "He locks him in a tower",
-          "He cuts his hamstrings and leaves him on an island",
+          "He chains him in a deep mine",
+          "He locks him in a high tower",
+          "He has his hamstrings cut",
           "He offers him his daughter"
         ],
         "bonne": 2,
@@ -2640,10 +2640,10 @@
       {
         "q": "What does Volund make from the skulls of Nidud's sons?",
         "choix": [
-          "Torches",
-          "Drinking cups set in silver",
-          "A crown",
-          "Helmets"
+          "Burning oil lamps",
+          "Silver drinking cups",
+          "War helmets",
+          "A royal crown"
         ],
         "bonne": 1,
         "explication": "He sets the skulls in silver and sends them to the king as cups."
@@ -2651,16 +2651,16 @@
       {
         "q": "Who are the women who come to the three brothers at the start of the poem?",
         "choix": [
-          "Norns",
-          "Dwarves' daughters",
-          "Swan-maidens, who are valkyries",
-          "Giantesses"
+          "Giantesses",
+          "Dwarf women",
+          "Swan-maidens",
+          "Norns"
         ],
         "bonne": 2,
         "explication": "They fly in as swans and lay aside their swan-shapes; the poem calls them valkyries."
       },
       {
-        "q": "How does Volund end the poem?",
+        "q": "How does Volund escape from King Nidud?",
         "choix": [
           "He is killed by Nidud's men",
           "He rises into the air and flies away, laughing",
@@ -2732,10 +2732,10 @@
       {
         "q": "Why do the dwarves curse Tyrfing?",
         "choix": [
-          "Odin tells them to",
-          "King Svafrlami forced them to make it",
-          "It was stolen from them",
-          "They wanted to keep it"
+          "Odin told them to curse it",
+          "They were forced to make it",
+          "It was stolen from their forge",
+          "They were paid in false gold"
         ],
         "bonne": 1,
         "explication": "Svafrlami traps the dwarves and forces them to forge the sword, so they curse it in revenge."
@@ -2840,10 +2840,10 @@
       {
         "q": "What was so special about the Peace of Frodi?",
         "choix": [
-          "The gods came down to live among the farmers of Denmark",
-          "No one harmed anyone, and a gold ring could lie untouched on the heath",
-          "Every winter was warm and the fields gave two harvests",
-          "All slaves were set free on the day the king was crowned"
+          "The gods lived among the farmers",
+          "Nobody harmed or robbed anyone",
+          "Every slave in the land was set free",
+          "The fields gave two harvests a year"
         ],
         "bonne": 1,
         "explication": "Snorri says nobody hurt even his father's killer, and a gold ring lay for years on Jelling heath."
@@ -2879,7 +2879,7 @@
           "They refuse to push the stones any more"
         ],
         "bonne": 2,
-        "explication": "They never stop working: they simply grind fire and war for Frodi instead of gold and peace."
+        "explication": "Instead of gold and peace, they grind fire and war for Frodi, until the mill breaks."
       },
       {
         "q": "In a skald's poem, what does \"Frodi's meal\" mean?",
@@ -3206,7 +3206,7 @@
           "Among the king's own daughters"
         ],
         "bonne": 0,
-        "explication": "He builds a harp big enough for the child and travels as a poor musician."
+        "explication": "He builds a harp big enough for the child and travels through the North dressed as a beggar."
       },
       {
         "q": "Whose daughter is Aslaug?",
@@ -3321,7 +3321,7 @@
         "explication": "It was a fast day; Glam says he preferred the customs of heathen times."
       },
       {
-        "q": "What is a ghost like in this kind of saga?",
+        "q": "What is a ghost like in Norse sagas such as Grettis saga?",
         "choix": [
           "A pale light that passes through walls",
           "A voice that is heard only in dreams",

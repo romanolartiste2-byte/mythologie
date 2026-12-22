@@ -158,10 +158,10 @@
       {
         "q": "Why does Kronos swallow his children?",
         "choix": [
-          "He is starving",
-          "He was warned that a son would overthrow him",
-          "Gaia orders him to",
-          "He wants their powers"
+          "He is starving after a long war",
+          "He fears a son will overthrow him",
+          "His mother Gaia has ordered him to",
+          "He wants to take over their powers"
         ],
         "bonne": 1,
         "explication": "Gaia and Uranus warn Kronos that one of his sons will take his throne."
@@ -169,10 +169,10 @@
       {
         "q": "What does Rhea give Kronos instead of baby Zeus?",
         "choix": [
-          "A lamb",
-          "A wooden doll",
-          "A stone wrapped in swaddling clothes",
-          "A sleeping potion"
+          "A lamb wrapped in wool",
+          "A doll carved from wood",
+          "A stone wrapped in cloth",
+          "A cup of sleeping potion"
         ],
         "bonne": 2,
         "explication": "Kronos swallows the stone without noticing the trick."
@@ -191,10 +191,10 @@
       {
         "q": "What do the Curetes do to protect the baby?",
         "choix": [
-          "They guard the cave with fire",
-          "They sing him lullabies",
-          "They disguise him as a goat",
-          "They clash spears on shields to cover his cries"
+          "They guard the cave with a great fire",
+          "They sing lullabies to him all night",
+          "They disguise him as a young goat",
+          "They clash their spears and shields"
         ],
         "bonne": 3,
         "explication": "In Apollodorus, the noise of their weapons keeps Kronos from hearing the crying baby."
@@ -515,7 +515,7 @@
         "explication": "Hesiod lists Metis first, then Themis; Hera comes last."
       },
       {
-        "q": "Which god did Hera have on her own, without Zeus?",
+        "q": "In Hesiod, which god did Hera have on her own, without Zeus?",
         "choix": [
           "Ares",
           "Apollo",
@@ -636,9 +636,9 @@
         "q": "What gift does Poseidon offer Athens?",
         "choix": [
           "An olive tree",
-          "A golden horse",
+          "A fleet of ships",
           "A spring of salt water",
-          "A fleet of ships"
+          "A chest of gold"
         ],
         "bonne": 2,
         "explication": "His salt spring loses to Athena's olive tree."
@@ -849,10 +849,10 @@
       {
         "q": "Why does Zeus swallow Metis?",
         "choix": [
-          "She betrayed him",
-          "A prophecy says her son would overthrow him",
-          "Hera asks him to",
-          "He wants her fire"
+          "She has betrayed him to the Titans",
+          "He fears her son will overthrow him",
+          "Hera has asked him to punish her",
+          "He wants to steal her sacred fire"
         ],
         "bonne": 1,
         "explication": "Zeus fears that Metis will bear a son who will become king of gods and men."
@@ -880,7 +880,7 @@
         "explication": "The owl, a symbol of wisdom, is Athena's bird."
       },
       {
-        "q": "Which hero is Athena's favourite in the Odyssey?",
+        "q": "Which mortal, who thinks much as she does, is Athena's favourite?",
         "choix": [
           "Achilles",
           "Paris",
@@ -1088,10 +1088,10 @@
       {
         "q": "Why does Hera throw Hephaestus from Olympus?",
         "choix": [
-          "He stole her girdle",
-          "He wounded Ares",
-          "He was born lame and she was ashamed",
-          "He freed Prometheus"
+          "He had stolen her magic girdle",
+          "He had wounded his brother Ares",
+          "She was ashamed of his lameness",
+          "He had set Prometheus free"
         ],
         "bonne": 2,
         "explication": "In the Homeric Hymn to Apollo and the Iliad, Hera throws her lame baby into the sea."
@@ -1217,10 +1217,10 @@
       {
         "q": "Who is Dionysus's mother?",
         "choix": [
-          "Hera",
-          "Maia",
-          "Leto",
-          "The mortal princess Semele"
+          "The goddess Hera",
+          "The nymph Maia",
+          "The Titaness Leto",
+          "The princess Semele"
         ],
         "bonne": 3,
         "explication": "Dionysus is the only Olympian born of a mortal mother, Semele of Thebes."
@@ -1447,7 +1447,7 @@
         "explication": "He rejects the Hydra, because Iolaus helped, and the stables, because Heracles asked Augeas for payment."
       },
       {
-        "q": "What is the very last labour?",
+        "q": "In the order given by Apollodorus, what is the very last labour?",
         "choix": [
           "Bringing Cerberus up from the underworld",
           "Killing the Nemean lion",
@@ -1460,10 +1460,10 @@
       {
         "q": "What kills Heracles' mortal body?",
         "choix": [
-          "The Hydra's bite",
-          "A thunderbolt from Zeus",
-          "A robe soaked in the centaur Nessus' poisoned blood",
-          "Hera's madness"
+          "A bite from the dying Hydra",
+          "A thunderbolt thrown by Zeus",
+          "A robe soaked in poisoned blood",
+          "An arrow shot by Eurystheus"
         ],
         "bonne": 2,
         "explication": "Deianira thinks the blood is a love charm, but it carries the Hydra's venom."
@@ -1555,10 +1555,10 @@
       {
         "q": "What does Procrustes do to his guests?",
         "choix": [
-          "Feeds them to a turtle",
-          "Ties them to bent pine trees",
-          "Makes them fit his bed by cutting or stretching them",
-          "Wrestles them to death"
+          "Feeds them to a giant turtle by the sea",
+          "Ties them to pine trees bent to the ground",
+          "Cuts or stretches them to fit his bed",
+          "Makes them wrestle him to the death"
         ],
         "bonne": 2,
         "explication": "Theseus forces Procrustes to fit his own bed."
@@ -1577,10 +1577,10 @@
       {
         "q": "Why does Aegeus throw himself into the sea?",
         "choix": [
-          "Medea curses him",
-          "Minos defeats Athens",
-          "Poseidon calls him to the deep",
-          "He sees black sails and believes Theseus is dead"
+          "He hears that Minos has conquered Athens",
+          "Poseidon calls him down into the deep sea",
+          "Medea lays a curse on him as she flees",
+          "He sees black sails and thinks his son dead"
         ],
         "bonne": 3,
         "explication": "Theseus forgot to swap the black sails for white ones, and the sea took the name Aegean."
@@ -1680,9 +1680,9 @@
       {
         "q": "Who makes Medea fall in love with Jason?",
         "choix": [
-          "Aphrodite's girdle",
-          "Eros, with an arrow",
           "Hermes, with a potion",
+          "Eros, with an arrow",
+          "Circe, with a spell",
           "Apollo, with a song"
         ],
         "bonne": 1,
@@ -1693,8 +1693,8 @@
         "choix": [
           "He runs back to the Argo",
           "He asks Medea to burn them",
-          "He fights them all one by one",
-          "He throws a stone among them so they fight each other"
+          "He fights them one by one",
+          "He throws a stone among them"
         ],
         "bonne": 3,
         "explication": "Each warrior blames another for the stone, and they cut each other down."
@@ -1778,10 +1778,10 @@
       {
         "q": "Who throws the golden apple at the wedding?",
         "choix": [
-          "Aphrodite",
-          "Hera",
-          "Eris, the goddess of strife",
-          "Hermes"
+          "Aphrodite, goddess of love",
+          "Hera, queen of the gods",
+          "Eris, goddess of strife",
+          "Hermes, the messenger god"
         ],
         "bonne": 2,
         "explication": "Eris was the one god not invited, and the apple was her revenge."
@@ -1800,10 +1800,10 @@
       {
         "q": "Why are the Greek kings forced to join the war?",
         "choix": [
-          "Zeus orders them to",
-          "They want Troy's gold",
-          "Agamemnon threatens them",
-          "They swore an oath to defend Helen's husband"
+          "Zeus has ordered them to go",
+          "They need the gold of Troy",
+          "Agamemnon holds their sons",
+          "They are bound by an oath"
         ],
         "bonne": 3,
         "explication": "The oath of the suitors, Odysseus' idea, now binds them all to Menelaus."
@@ -1811,10 +1811,10 @@
       {
         "q": "Why does the fleet stay stuck at Aulis?",
         "choix": [
-          "Poseidon raises a storm",
-          "Artemis is angry at Agamemnon and stops the wind",
-          "Achilles refuses to sail",
-          "The ships are not finished"
+          "Poseidon, in anger, raises a storm",
+          "Artemis, in anger, stops the wind",
+          "Achilles refuses to sail with them",
+          "The ships are not finished in time"
         ],
         "bonne": 1,
         "explication": "Agamemnon killed a deer sacred to Artemis, and the goddess demands his daughter."
@@ -1925,8 +1925,8 @@
         "choix": [
           "With the wooden horse",
           "With the death of Achilles",
-          "With Helen returning to Sparta",
-          "With Priam ransoming Hector's body and Hector's funeral"
+          "With Helen's return to Sparta",
+          "With the funeral of Hector"
         ],
         "bonne": 3,
         "explication": "The poem ends not with a victory but with grief shared by enemies."
@@ -2017,13 +2017,13 @@
       {
         "q": "Is Achilles' heel part of Homer's story?",
         "choix": [
-          "No, it comes from a much later poet",
-          "Yes, it is in the Iliad",
-          "Yes, it is in the Odyssey",
-          "Only in Hesiod"
+          "No, it is a much later addition",
+          "Yes, it is told in the Odyssey",
+          "Yes, it is told in the Iliad",
+          "No, it is found only in Hesiod"
         ],
         "bonne": 0,
-        "explication": "The dip in the Styx is told by Statius, many centuries after Homer."
+        "explication": "Homer never mentions it. Statius tells of the dip in the Styx, and later writers add the heel."
       },
       {
         "q": "Who builds the wooden horse?",
@@ -2161,10 +2161,10 @@
       {
         "q": "What secret proves to Penelope that the beggar is Odysseus?",
         "choix": [
-          "A scar on his leg",
-          "Their bed is built around a living olive tree",
-          "The name of his dog",
-          "The words of a song"
+          "How he got a scar on his leg",
+          "How their bed was built",
+          "The name of his old hunting dog",
+          "The words of their wedding song"
         ],
         "bonne": 1,
         "explication": "Only Odysseus and Penelope know the bed cannot be moved."
@@ -2453,10 +2453,10 @@
       {
         "q": "Why does Polynices march against his own city?",
         "choix": [
-          "Thebes had exiled his father",
-          "Eteocles refused to give up the throne after a year",
-          "Creon stole the crown",
-          "Dionysus ordered it"
+          "Thebes has sent his father into exile",
+          "His brother will not give up the throne",
+          "His uncle Creon has stolen the crown",
+          "The god Dionysus has ordered him to"
         ],
         "bonne": 1,
         "explication": "They agreed to rule in turn, but Eteocles refused to hand over the crown."
@@ -2476,9 +2476,9 @@
         "q": "How does Eriphyle end up sending her husband to war?",
         "choix": [
           "She is promised a throne",
-          "She is bribed with the necklace of Harmonia",
+          "She is bribed with a necklace",
           "She is threatened by Zeus",
-          "She is tricked by Adrastus"
+          "She is tricked by a dream"
         ],
         "bonne": 1,
         "explication": "Polynices gives Eriphyle the cursed necklace, so she forces Amphiaraus to go."
@@ -2815,7 +2815,7 @@
         "explication": "In the dark, Zeus cut the herb himself before Gaia could find it."
       },
       {
-        "q": "What changes in Greek art from about the 4th century BC?",
+        "q": "How does Greek art change the Giants from about the 4th century BC?",
         "choix": [
           "Giants lose one eye",
           "Giants get snakes for legs",
@@ -2913,7 +2913,7 @@
         "explication": "Her arrow hits its back. Meleager gives the final blow."
       },
       {
-        "q": "What will happen when the hidden log is burnt?",
+        "q": "The Fates tie a life to the log Althaea hides. What happens if it burns?",
         "choix": [
           "Calydon will be saved",
           "The boar will return",
