@@ -165,7 +165,7 @@
    "nom": "Kronos' Sickle",
    "boss": "kronos",
    "tier": 3,
-   "desc": "Gaia made a great sickle of grey adamant and gave it to her sons. Kronos took it in his left hand and, with his right, cut off the genitals of Uranus, ending his reign.",
+   "desc": "Gaia made a great sickle of grey adamant and showed her sons her plan. Only Kronos dared, and she put the sickle in his hands. Kronos reached out with his left hand and, with the sickle in his right, cut off the genitals of Uranus, ending his reign.",
    "source": "Hesiod, Theogony 161-181",
    "effet": {
     "dmg": 0.07
@@ -203,7 +203,7 @@
    "nom": "The Tortoise-Shell Lyre",
    "boss": "python",
    "tier": 0,
-   "desc": "On the day he was born, Hermes made the first lyre from a tortoise shell, with strings and arms of reed. He later gave it to Apollo, who made it the instrument of his songs.",
+   "desc": "On the day he was born, Hermes made the first lyre from a tortoise shell, with reeds fixed through the shell, ox hide, two arms and seven strings of sheep gut. He later gave it to Apollo, who made it the instrument of his songs.",
    "source": "Homeric Hymn to Hermes 24-61, 475-512",
    "effet": {
     "xp": 0.06
@@ -317,8 +317,8 @@
    "nom": "The Nemean Lion's Skin",
    "boss": "hydra",
    "tier": 3,
-   "desc": "Heracles' first labour was the lion of Nemea, whose hide no weapon could pierce. He strangled it and wore the skin as armour, its head as a helmet.",
-   "source": "Apollodorus, Library 2.5.1",
+   "desc": "Heracles' first labour was the lion of Nemea, whose hide no weapon could pierce. He strangled it and wore its skin as armour.",
+   "source": "Apollodorus, Library 2.5.1; Theocritus, Idyll 25.276-281",
    "effet": {
     "coeur": 1
    },
@@ -625,8 +625,8 @@
    "nom": "The Necklace of Harmonia",
    "boss": "sphinx",
    "tier": 3,
-   "desc": "Hephaestus made a golden necklace for Harmonia, the bride of Cadmus. It passed down the line of Thebes. Polynices used it to bribe Eriphyle into sending her husband to war, and the Greeks said it doomed everyone who wore it.",
-   "source": "Apollodorus, Library 3.4.2, 3.6.2",
+   "desc": "Hephaestus made a golden necklace for Harmonia, the bride of Cadmus. It passed down the line of Thebes. Polynices used it to bribe Eriphyle into sending her husband to war, and the Roman poet Statius says that it brought ruin to the women who wore it.",
+   "source": "Apollodorus, Library 3.4.2, 3.6.2; Statius, Thebaid 2.265-305",
    "effet": {
     "crit": 0.05
    },

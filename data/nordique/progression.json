@@ -203,7 +203,7 @@
    "nom": "Utgarda-Loki's Drinking Horn",
    "boss": "utgarda-loki",
    "tier": 0,
-   "desc": "Utgarda-Loki's men told Thor to empty a horn in one, two or three draughts. Thor could not, for its tip was in the sea, and the ebb tides are the proof of his huge drinking.",
+   "desc": "Utgarda-Loki told Thor to empty a horn in one, two or three draughts. Thor could not, for its tip was in the sea, and the ebb tides are the proof of his huge drinking.",
    "source": "Snorri's Edda, Gylfaginning ch. 46",
    "effet": {
     "temps": 1
@@ -668,7 +668,7 @@
    "nom": "The Mill Grotti",
    "boss": "glam",
    "tier": 0,
-   "desc": "King Frodi's magic mill grinds out whatever the miller asks for. Fenja and Menja turned it for gold, then for war, and at last for salt at the bottom of the sea.",
+   "desc": "King Frodi's magic mill grinds out whatever the miller asks for. Fenja and Menja turned it for gold, then for war, and at last for salt, until the ship that carried it sank.",
    "source": "Grottasongr; Snorri's Edda, Skaldskaparmal",
    "effet": {
     "monnaie": 0.06
