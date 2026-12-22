@@ -65,7 +65,7 @@ function plusLoin(key, titre = 'Further reading') {
 }
 const TYPES = { game: 'Game', film: 'Film', series: 'Series', book: 'Book', comic: 'Comic', music: 'Musical' };
 // Pop culture : parallèles à part de la vraie histoire, qui ne vient que des sources anciennes.
-const lienDesign = (nom, oeuvre) => 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(`${nom} ${oeuvre ? oeuvre.replace(/\s*\(.*?\)/g, '') : MYTHO === 'grecque' ? 'greek mythology' : 'norse mythology'} character design`);
+const lienDesign = (nom, oeuvre, m = MYTHO) => 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(`${nom} ${oeuvre ? oeuvre.replace(/\s*\(.*?\)/g, '') : m === 'grecque' ? 'greek mythology' : 'norse mythology'} character design`);
 function fiction(item) {
   const fs = item?.fiction || []; if (!fs.length || J.pop === false) return '';
   const vus = new Set(), design = f => item.groupe && !vus.has(f.work) && vus.add(f.work) ? `<a class="meta" href="${esc(lienDesign(item.nom, f.work))}" target="_blank" rel="noopener">See the design ↗</a>` : '';
@@ -665,15 +665,16 @@ function route() {
   else {
     const vues = { accueil: vAccueil, parcours: vParcours, histoires: vHistoires, personnages: () => vPersonnages(), jeux: vJeux, 'qui-suis-je': vQuiSuisJe, revision: vRevision, frise: vFrise, ragnarok: () => FINAL() ? vGate(FINAL().id) : v404(), runes: vRunes, sources: vSources, statut: vStatut, talents: vTalents, boutique: vBoutique, cartes: () => vCollection(), albums: () => vCollection('', 'albums'), reliques: vReliques, succes: vSucces, fin: vFin, defi: vDefi, echos: vEchos, collections: vCentre, expedition: vExpedition, ...VUES_PLUS };
     if (/^cartes-/.test(h)) vues[h] = () => vCollection(h.slice(7));
+    if (/^fiche-/.test(h)) vues[h] = () => vFicheC(h.slice(6));
     html = (vues[h] || v404)();
     apres = { 'qui-suis-je': qsjTour, revision: revTour, echos: echosTour, ...APRES_PLUS, expedition: () => runX()?.combat && combatX(),
       runes: () => { const i = document.getElementById('prenom'), o = document.getElementById('sortie'); i.oninput = () => o.textContent = enRunes(i.value); },
       histoires: () => { const i = document.getElementById('cherche'), box = document.getElementById('listeH'); i.oninput = () => { const t = i.value.toLowerCase().trim(); box.innerHTML = D.histoires.filter(x => !t || (x.titre + ' ' + x.accroche + ' ' + (x.personnages || []).map(id => P(id)?.nom || '').join(' ')).toLowerCase().includes(t)).map(carteH).join(''); }; }
-    }[h];
+    }[h] || (h.startsWith('fiche-') ? apresAutre : null);
   }
   document.documentElement.dataset.vue = /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : '';
   app.innerHTML = html;
-  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || (h.startsWith('carte-') && a.getAttribute('href') === '#carte') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
+  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || (h.startsWith('carte-') && a.getAttribute('href') === '#carte') || (/^(fiche-|cartes|albums|toutes$|vitrine$|etude$|boutique$)/.test(h) && a.getAttribute('href') === '#collections') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
   window.scrollTo(0, 0);
   apres?.();
   const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mythbound';
