@@ -2795,5 +2795,590 @@
         "note": "Tyrfing is the name of a holy weapon in this strategy RPG, whose hero is named Sigurd. The game uses the name inside its own fantasy world and has no Hervor or dwarf-forged curse."
       }
     ]
+  },
+  {
+    "id": "frodi-grotti",
+    "chapitre": 6,
+    "titre": "King Frodi and the Magic Mill",
+    "accroche": "A king owns a mill that grinds out anything he asks for. His only mistake is the two women he puts to work at it.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Ring on the Road",
+        "texte": "Long before any king of Denmark could be dated, says Snorri, there was **Frodi**. He was a great-grandson of Odin: Odin's son **Skjold** ruled Denmark, then Skjold's son Fridleif, then Frodi. The family is called the **Skjoldungs**, and this chapter will meet it again.\n\nHis reign was so calm that people gave it a name, the **Peace of Frodi**. No man hurt another, even if he came face to face with the killer of his father or his brother. There were no thieves either. A gold ring lay for years on the open heath of Jelling, and nobody picked it up.\n\nSnorri, a Christian writing in the 1200s, even places this peace at the time of the emperor Augustus and the birth of Christ. It is a golden age. In Norse stories, a golden age is always about to end."
+      },
+      {
+        "titre": "Two Women for Sale",
+        "texte": "Frodi went to visit King **Fjolnir** in Sweden, and there he bought two slaves, **Fenja and Menja**. He chose them because they were big and strong. He did not ask who their family was.\n\nIn Denmark there was a pair of millstones so huge that nobody could turn them. The mill was called **Grotti**, and it had a magic gift: it ground out whatever the miller asked for. Frodi led the two women to it and gave his order. Grind gold. Grind peace. Grind happiness for Frodi.\n\nThey did. Then they asked for a rest, and the king told them they could sleep no longer than a cuckoo keeps quiet between two calls, or than it takes to sing one song. So they sang one. It is a real poem, and it has survived: **Grottasongr**, the Song of Grotti."
+      },
+      {
+        "titre": "The Song That Turned",
+        "texte": "The song begins kindly, wishing Frodi wealth and sleep on a soft bed. Then the voices change. You were not wise, Frodi, they tell him, when you bought us: you looked at our strength and never asked about our birth.\n\nThey are the kin of mountain giants, of **Hrungnir** and **Thjazi**. As girls they played under the earth and threw boulders around, and Grotti's own stone came from their games. They went to war in Sweden, broke shields and pulled down a prince. Now they stand in the mud and cold, and push a mill for a man who will not let them sleep.\n\nSo they grind something new. They grind fire, and spears, and an army coming to burn Frodi's hall at Lejre. They push in such a rage that the frame shakes, the shafts snap and the heavy stone breaks in two. Frodi, they say, we have ground as long as we meant to."
+      },
+      {
+        "titre": "What the Mill Left Behind",
+        "texte": "In the poem the mill breaks and the curtain falls. Snorri tells it differently: before the song is over, a sea-king named **Mysing** lands in the night, kills Frodi and takes his treasure. The Peace of Frodi is finished. Mysing carries off the mill, still whole, and the two women with it. What he does with them is told in the story **Why the Sea Is Salt**.\n\nThe poets kept the king's name alive in a small joke. In a skald's verse, gold can be called **Frodi's meal**, as if it were flour, because his slaves once ground it.\n\nIt is one of the rare Norse texts where the people at the bottom do the talking. A king has peace, gold and good luck, and all of it rests on two women who are not allowed to sleep."
+      }
+    ],
+    "a_retenir": [
+      "Frodi is a legendary king of Denmark, of the Skjoldung family, whose reign was a golden age of peace.",
+      "He buys two strong slaves in Sweden, Fenja and Menja, without knowing that they are giants.",
+      "The mill Grotti grinds out anything it is asked for: gold, peace, or an army.",
+      "Refused any rest, the two giants grind Frodi's ruin.",
+      "Poets call gold \"Frodi's meal\"."
+    ],
+    "personnages": [
+      "frodi",
+      "fenja-menja",
+      "thjazi"
+    ],
+    "histoires": [
+      "why-the-sea-is-salt",
+      "gefjon-ploughs-zealand"
+    ],
+    "quiz": [
+      {
+        "q": "What was so special about the Peace of Frodi?",
+        "choix": [
+          "The gods came down to live among the farmers of Denmark",
+          "No one harmed anyone, and a gold ring could lie untouched on the heath",
+          "Every winter was warm and the fields gave two harvests",
+          "All slaves were set free on the day the king was crowned"
+        ],
+        "bonne": 1,
+        "explication": "Snorri says nobody hurt even his father's killer, and a gold ring lay for years on Jelling heath."
+      },
+      {
+        "q": "What can the mill Grotti do?",
+        "choix": [
+          "Turn by itself, with nobody pushing it",
+          "Grind iron into swords that never break",
+          "Show the king what his enemies are doing",
+          "Grind out anything at all, if the miller asks"
+        ],
+        "bonne": 3,
+        "explication": "Grotti grinds out anything the miller asks for, but the stones are too heavy for ordinary people."
+      },
+      {
+        "q": "What did Frodi forget to ask when he bought Fenja and Menja?",
+        "choix": [
+          "Who their family was",
+          "What price he would have to pay",
+          "Whether they knew how to sing",
+          "How long they had been slaves"
+        ],
+        "bonne": 0,
+        "explication": "In the poem they tell him he looked only at their strength and never asked about their birth: they are giants."
+      },
+      {
+        "q": "How do the two women turn against the king?",
+        "choix": [
+          "They poison the flour of his household",
+          "They run away with his gold at night",
+          "They grind an army against him",
+          "They refuse to push the stones any more"
+        ],
+        "bonne": 2,
+        "explication": "They never stop working: they simply grind fire and war for Frodi instead of gold and peace."
+      },
+      {
+        "q": "In a skald's poem, what does \"Frodi's meal\" mean?",
+        "choix": [
+          "Gold",
+          "Ale",
+          "Salt",
+          "Peace"
+        ],
+        "bonne": 0,
+        "explication": "Gold is Frodi's meal, or flour, because Fenja and Menja ground it for him."
+      }
+    ],
+    "sources": [
+      "Grottasongr (often printed with the Poetic Edda)",
+      "Snorri's Edda, Skaldskaparmal (why gold is called Frodi's meal)"
+    ],
+    "fiction": [
+      {
+        "work": "The New Grotti Song (Den nya Grottesangen) by Viktor Rydberg (1891)",
+        "type": "book",
+        "note": "A long Swedish poem that turns the mill into an attack on the factories of its own time, where workers were ground down for other people's gold. Rydberg keeps the mill and the anger, and moves the story into the industrial age."
+      }
+    ]
+  },
+  {
+    "id": "helgi-sigrun",
+    "chapitre": 6,
+    "titre": "Helgi and Sigrun",
+    "accroche": "A hero, a valkyrie and a love so stubborn that death does not quite manage to end it.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Born Under a Loud Sky",
+        "texte": "On the night **Helgi** was born, says the poem, eagles screamed and holy water fell from the mountains of heaven. The **Norns** came to the house and twisted the threads of his fate, fastening them under the hall of the moon. He would be the most famous of princes.\n\nOutside, a hungry raven sat in a tree and told another raven the good news. The son of **Sigmund** is one day old and already standing in his mail-coat, he said. His eyes are sharp. He is a friend of wolves. We are going to eat well.\n\nHelgi is therefore a half-brother of Sigurd the dragon-slayer. Many scholars think he first had a legend of his own, and that poets later tied him to the famous family. At fifteen he killed King **Hunding**, an enemy of his house, and got the name he still carries: **Hundingsbane**, the death of Hunding."
+      },
+      {
+        "titre": "The Woman in the Sky",
+        "texte": "After a battle, light flashed over a mountain, and out of the light came riders in helmets, their mail stained with blood, with sparks flying from their spears. They were valkyries. Their leader was **Sigrun**, daughter of King **Hogni**.\n\nShe had not come to fetch the dead. She had come to talk to Helgi. My father has promised me to **Hodbrodd**, son of Granmar, she told him, and I think as much of him as of a kitten. In one of the poems she says plainly that she loved Helgi before she had even seen him.\n\nHelgi gathered a fleet. On the way a storm hit it, with waves that crashed like cliffs breaking, and **Ran**, who catches the drowned, reached for the ships. Sigrun, up in the air, pulled them out of the sea-goddess's hands."
+      },
+      {
+        "titre": "Victory, With a Price",
+        "texte": "The armies met at **Frekastein**, the Wolf Stone. Helgi won. Hodbrodd was dead, and so were Sigrun's father Hogni and all her brothers but one, because they had fought on the other side. She had the man she wanted, and he had killed her family to get to her.\n\nThe last brother, **Dag**, was spared, and he swore loyalty to Helgi. But a son was expected to avenge his father. Dag made a sacrifice to **Odin**, and Odin lent him his own spear. Dag met Helgi at a place called Fjoturlund and ran him through.\n\nOdin does this more than once: he raises a hero up, then hands somebody a weapon. In **The Judgement of Starkad**, one of this lesson's stories, it is another king and another spear, and the same god."
+      },
+      {
+        "titre": "The Curse and the Mound",
+        "texte": "Dag rode home and told his sister himself. He blamed Odin and offered her gold and land. Sigrun answered with a curse. May the ship not sail that sails under you, though the wind is good. May the horse not run that runs under you, though your enemies are behind you. May the sword not bite that you draw, unless it sings around your own head.\n\nHelgi was buried in a mound and went to Valhalla, where Odin asked him to share in his rule. Yet one evening he came riding back. That night has its own story here, **Helgi's Ride from the Mound**.\n\nSigrun did not live long after it. She died of grief. The person who wrote the poems down added a note: people once believed that the dead could be born again, and that Helgi and Sigrun were. He calls it an old wives' tale. He wrote it down anyway."
+      }
+    ],
+    "a_retenir": [
+      "Helgi, son of Sigmund, gets his name Hundingsbane by killing King Hunding at fifteen.",
+      "The valkyrie Sigrun chooses him herself and refuses the husband her father picked.",
+      "Helgi wins her in a battle where her father and all her brothers but Dag die.",
+      "Dag kills Helgi with a spear lent by Odin, and Sigrun curses her brother.",
+      "The prose of the Edda says the two lovers were believed to be born again."
+    ],
+    "personnages": [
+      "helgi",
+      "sigrun",
+      "sigmund",
+      "odin",
+      "ran",
+      "nornes"
+    ],
+    "histoires": [
+      "helgis-ride",
+      "judgement-of-starkad"
+    ],
+    "quiz": [
+      {
+        "q": "Why is Helgi called \"Hundingsbane\"?",
+        "choix": [
+          "He was raised by Hunding",
+          "He owned a hound named Hunding",
+          "He killed King Hunding in battle",
+          "He was cursed by Hunding's widow"
+        ],
+        "bonne": 2,
+        "explication": "\"Bane\" means death or killer: Helgi killed King Hunding when he was fifteen."
+      },
+      {
+        "q": "What does Sigrun tell Helgi when she rides down to him?",
+        "choix": [
+          "That she is promised to a man she despises",
+          "That he has been chosen to die that same day",
+          "That Odin wants him to give back his sword",
+          "That his father Sigmund is still alive"
+        ],
+        "bonne": 0,
+        "explication": "Her father has promised her to Hodbrodd, whom she compares to a kitten."
+      },
+      {
+        "q": "Who saves Helgi's fleet in the storm?",
+        "choix": [
+          "Thor",
+          "Njord",
+          "Dag",
+          "Sigrun"
+        ],
+        "bonne": 3,
+        "explication": "Sigrun protects the ships from above and saves them from Ran, who catches the drowned."
+      },
+      {
+        "q": "Where does Dag get the spear that kills Helgi?",
+        "choix": [
+          "From the grave of his father Hogni",
+          "From Odin, after a sacrifice",
+          "From the dwarves, in exchange for gold",
+          "From Hodbrodd, as he lay dying"
+        ],
+        "bonne": 1,
+        "explication": "Dag sacrifices to Odin to avenge his father, and the god lends him his own spear."
+      },
+      {
+        "q": "What is one of the curses Sigrun puts on Dag?",
+        "choix": [
+          "That he will never again be able to sleep",
+          "That his gold will turn into dry leaves",
+          "That his sword will bite nobody but himself",
+          "That his sons will all die before him"
+        ],
+        "bonne": 2,
+        "explication": "She curses his ship, his horse and his sword, which should only sing around his own head."
+      }
+    ],
+    "sources": [
+      "Poetic Edda, Helgakvida Hundingsbana I",
+      "Poetic Edda, Helgakvida Hundingsbana II",
+      "Volsunga saga, ch. 8-9 (a version that stops at Helgi's victory)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Sigrun is the Valkyrie Queen, an optional opponent known as one of the hardest fights in the game. The name comes from the Edda, but nothing is left of Helgi, Hodbrodd or her love story."
+      },
+      {
+        "work": "The Dresden Files by Jim Butcher (2000 onward)",
+        "type": "book",
+        "note": "The bodyguard who calls herself Miss Gard is really the valkyrie Sigrun, working for a company run by Odin under another name. The novels keep the warrior and give her a completely new life in modern Chicago."
+      }
+    ]
+  },
+  {
+    "id": "hrolf-kraki",
+    "chapitre": 6,
+    "titre": "Hrolf Kraki and the Bear Warrior",
+    "accroche": "The most generous king of the North gathers twelve champions. One of them fights best when he is asleep.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A King Named After a Pole",
+        "texte": "At **Lejre**, on the Danish island of Zealand, stood the hall of **Hrolf**, a king of the Skjoldung family. Snorri says he was the first of the old kings for generosity, courage and modesty. He was also not much to look at.\n\nA poor boy named **Vogg** once came to the hall and stared at him. I had heard that King Hrolf was the greatest man in the North, he said, and here on the high seat sits a thin little pole. The word he used was **kraki**. Hrolf laughed. You have given me a name, he answered, and a gift should come with a name. He gave the boy a gold ring from his arm.\n\nVogg was so happy that he swore an oath: if anyone ever killed Hrolf, he would avenge him. The king smiled and said that Vogg was pleased with very little. Remember that oath."
+      },
+      {
+        "titre": "The Son of the Bear",
+        "texte": "The best of Hrolf's champions was **Bodvar Bjarki**. His father was a prince called **Bjorn**, which means bear, and a queen's spell had made the name true. He was a bear by day and a man at night, until the king's hunters killed him.\n\nHis wife **Bera** had three sons. The first, Elk-Frodi, was an elk below the waist. The second, Thorir, had the feet of a hound. The third looked perfectly normal, and that was Bodvar. **Bjarki** means little bear.\n\nWhen he came to Lejre, Hrolf's hall was full of **berserkers**, fighters famous for their fury, who made every guest admit they were better men than he was. Bodvar picked one up and threw him down. He also found a boy named **Hott** hiding behind a pile of bones, and made a hero of him. That is the story **Hott and the Winged Beast**."
+      },
+      {
+        "titre": "Gold on the Plain",
+        "texte": "Hrolf's mother, **Yrsa**, was married to **Adils**, the rich and greedy king of Uppsala. Adils owed Hrolf a debt and did not intend to pay it, so Hrolf went to collect it himself with his twelve champions.\n\nOn the road they stayed with a farmer called **Hrani**, who advised the king to send most of his men home. The advice was good. They got away from Uppsala alive by throwing gold behind them, as you can read in **Gold on the Fyris Plains**.\n\nOn the way back Hrani offered them weapons. They looked poor, and Hrolf refused them. The farmer was angry. Only later on the road did the king understand: a one-eyed farmer, with good advice and weapons to give. They turned back, but the farm was gone. It had been **Odin**, and Bodvar said that from now on the king should stay away from battles, because his luck in war had left him."
+      },
+      {
+        "titre": "The Bear at the Last Battle",
+        "texte": "The end came from inside the family. **Skuld**, Hrolf's half-sister, was the daughter of an elf-woman and a powerful sorceress. She was tired of seeing her husband **Hjorvard** pay tribute. One Yule they came to Lejre with an army hidden in the camp and weapons packed in the wagons.\n\nIn the fight a huge bear appeared beside King Hrolf. Weapons slid off it, and it did more damage than five champions. But Bodvar was nowhere to be seen. His friend **Hjalti** ran to look for him and found him sitting motionless in the hall. He shouted at him until he got up. Outside, the bear vanished. You have done the king less good than you think, said Bodvar, and he went out to fight as a man.\n\nWithout the bear, Skuld's dead warriors kept rising again. Hrolf fell, and his champions fell around him. The saga says that Vogg kept his word: he came with an army from Sweden and Skuld was put to death. Hrolf was laid in a mound with his sword **Skofnung** in his hand."
+      }
+    ],
+    "a_retenir": [
+      "Hrolf Kraki is a legendary king of Denmark who rules at Lejre and is famous for his generosity.",
+      "His nickname means a thin pole, and he paid the boy who gave it to him with a gold ring.",
+      "Bodvar Bjarki, son of a man turned into a bear, is his greatest champion.",
+      "In the last battle Bodvar fights in the shape of a bear while his body sits still in the hall.",
+      "Hrolf dies at Lejre, betrayed by his half-sister Skuld."
+    ],
+    "personnages": [
+      "hrolf-kraki",
+      "bodvar-bjarki",
+      "hjalti",
+      "skuld-of-lejre",
+      "odin"
+    ],
+    "histoires": [
+      "hott-and-the-beast",
+      "gold-on-fyris-plains"
+    ],
+    "quiz": [
+      {
+        "q": "What does the nickname \"Kraki\" mean?",
+        "choix": [
+          "A great bear",
+          "A generous man",
+          "A crow's feather",
+          "A thin pole"
+        ],
+        "bonne": 3,
+        "explication": "The boy Vogg says that Hrolf looks like a kraki, a thin pole, and the king thanks him with a gold ring."
+      },
+      {
+        "q": "What was unusual about Bodvar Bjarki's father?",
+        "choix": [
+          "He was a man at night and a bear by day",
+          "He was a god who had lost one of his eyes",
+          "He was the king of all the berserkers in Norway",
+          "He was a smith raised by dwarves under a hill"
+        ],
+        "bonne": 0,
+        "explication": "A queen's spell turned Bjorn into a bear by day; the king's hunters killed him."
+      },
+      {
+        "q": "Who is the farmer Hrani, whose gifts Hrolf refuses?",
+        "choix": [
+          "Loki",
+          "Odin",
+          "Adils",
+          "Heimdall"
+        ],
+        "bonne": 1,
+        "explication": "Hrolf understands too late: the farmer was Odin, and his luck in war is gone."
+      },
+      {
+        "q": "Why does the great bear disappear from the last battle?",
+        "choix": [
+          "Skuld cuts off its head with a cursed sword",
+          "Hrolf orders it to protect the hall instead",
+          "Hjalti wakes Bodvar, whose spirit it was",
+          "The sun rises, and the spell on it is broken"
+        ],
+        "bonne": 2,
+        "explication": "The bear was Bodvar's own spirit fighting while his body sat still. Hjalti, meaning well, woke him."
+      },
+      {
+        "q": "Who leads the revolt that kills King Hrolf?",
+        "choix": [
+          "The berserkers he had thrown out of his hall",
+          "His half-sister Skuld and her husband",
+          "King Adils, who wants to get his gold back",
+          "The boy Vogg, once he is a grown man"
+        ],
+        "bonne": 1,
+        "explication": "Skuld, daughter of an elf-woman, pushes her husband Hjorvard to attack Lejre at Yule."
+      }
+    ],
+    "sources": [
+      "Hrolfs saga kraka (the surviving version dates from about 1400)",
+      "Snorri's Edda, Skaldskaparmal (Vogg, King Adils and the gold)"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarok (2022)",
+        "type": "game",
+        "note": "King Hrolf waits as the last of the berserkers, a chain of optional fights against the ghosts of the king and his twelve companions. The game keeps the king and his band of champions and turns the generous ruler into an evil spirit."
+      },
+      {
+        "work": "Hrolf Kraki's Saga by Poul Anderson (1973)",
+        "type": "book",
+        "note": "A fantasy novel that retells the saga from the generation before Hrolf to his last battle. It follows the Icelandic text fairly closely and fills in the feelings the saga leaves out."
+      },
+      {
+        "work": "The Hobbit by J.R.R. Tolkien (1937)",
+        "type": "book",
+        "note": "Beorn, who becomes a great bear and turns up in the last battle, has a close model in Bodvar Bjarki, as the scholar Tom Shippey has pointed out. Unlike Bodvar, Beorn does not leave a sleeping body behind."
+      }
+    ]
+  },
+  {
+    "id": "ragnar-aslaug",
+    "chapitre": 6,
+    "titre": "Ragnar Lodbrok and Aslaug",
+    "accroche": "He wears trousers boiled in pitch. She is the daughter of Sigurd and Brynhild, and nobody knows it.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Snake on the Gold",
+        "texte": "A jarl in Gautland gave his daughter **Thora** a pretty little snake. She put it in a box with a gold coin under it. The snake grew, and the gold grew with it. Soon the snake lay all the way around her house, biting its own tail, and ate an ox at every meal. The jarl promised his daughter to anyone who could kill it.\n\nYoung **Ragnar**, son of the king of Denmark, had some strange clothes made: shaggy trousers and a shaggy cloak, boiled in pitch. He rolled in sand, walked up to the snake at dawn and stabbed it twice. The poisonous blood hit him between the shoulders, and his clothes saved his life.\n\nHe left without giving his name, and the spearhead stayed in the wound. Only his shaft fitted it. He married Thora and got the most famous nickname in the North: **Lodbrok**, shaggy trousers."
+      },
+      {
+        "titre": "The Girl in the Harp",
+        "texte": "Thora died of an illness and left him two sons. Then the saga turns to another child. When **Sigurd** and **Brynhild** died, they left a little girl, **Aslaug**. Her foster-father **Heimir** was afraid for her. He built a harp big enough to hide her in, with some treasure, and walked away through the North dressed as a beggar.\n\nIn Norway he stopped at the farm of an old couple, **Aki and Grima**. They saw something golden sticking out of the harp and murdered him in his sleep. When they broke the harp open, a little girl sat inside it. She would not say a word.\n\nThey kept her as their daughter and gave her the name **Kraka**, crow. She was too beautiful to be theirs, so they covered her head in tar and gave her the hardest work. She grew up like that, the granddaughter of Sigmund, minding goats."
+      },
+      {
+        "titre": "A Queen With a Secret",
+        "texte": "Ragnar's ships came to that shore. His men saw Kraka and forgot the bread they were baking. The king sent for her, with a riddle to see if she was clever, and she solved it. You can read how in **Neither Dressed nor Undressed**. He married her.\n\nThey had sons who became more famous than most kings: **Ivar the Boneless**, who could not walk and was cleverer than all of them, **Bjorn Ironside**, Hvitserk and Rognvald. But Ragnar's friends said that a farm girl was no match for him, and on a visit to Sweden he agreed to marry a king's daughter instead.\n\nWhen he came home, Kraka already knew: three birds had told her. So she told him her real name. I am Aslaug, daughter of Sigurd who killed Fafnir. As proof, she said, the child I am carrying will have the mark of a snake in his eye. He did, and they called him **Sigurd Snake-in-the-Eye**. Ragnar never spoke of the Swedish wedding again."
+      },
+      {
+        "titre": "The Pit",
+        "texte": "His sons became so famous that Ragnar grew jealous. He decided to conquer England with only two ships. Aslaug warned him, and when he would not listen she gave him a shirt that no weapon could cut.\n\nHe lost his army. King **Ella** of Northumbria took him prisoner and had him thrown into a pit full of snakes, and they would not touch him until his shirt was taken off. The little pigs would grunt, he said, if they knew what the old boar is suffering. The pigs were his sons. A later poem, **Krakumal**, gives him one of the great last lines: laughing shall I die.\n\nThe sons did hear of it, and Ella paid with his life. A great army really did take Northumbria in the 860s, and a king named Ella died there. Ivar was probably a real leader. Ragnar himself is another matter: most historians think he is a legend, perhaps built from several men."
+      }
+    ],
+    "a_retenir": [
+      "Ragnar kills the snake around Thora's house in clothes boiled in pitch, and is called Lodbrok, shaggy trousers.",
+      "Aslaug, daughter of Sigurd and Brynhild, grows up as the farm girl Kraka.",
+      "She proves who she is with a son who has a snake in his eye.",
+      "Ragnar dies in the snake pit of King Ella, and his sons avenge him.",
+      "The great army in England is history; Ragnar himself is mostly legend."
+    ],
+    "personnages": [
+      "ragnar",
+      "aslaug",
+      "thora",
+      "sigurd",
+      "brynhild"
+    ],
+    "histoires": [
+      "neither-dressed-nor-undressed"
+    ],
+    "quiz": [
+      {
+        "q": "What does \"Lodbrok\" mean?",
+        "choix": [
+          "Snake-killer",
+          "Shaggy trousers",
+          "Red beard",
+          "Old boar"
+        ],
+        "bonne": 1,
+        "explication": "Ragnar wore shaggy trousers boiled in pitch to protect himself from the snake's venom."
+      },
+      {
+        "q": "Where does Heimir hide the little Aslaug?",
+        "choix": [
+          "Inside a harp he built himself",
+          "Under the floor of a farm",
+          "In a basket on the river",
+          "Among the king's own daughters"
+        ],
+        "bonne": 0,
+        "explication": "He builds a harp big enough for the child and travels as a poor musician."
+      },
+      {
+        "q": "Whose daughter is Aslaug?",
+        "choix": [
+          "Aki and Grima's",
+          "Gunnar and Gudrun's",
+          "King Ella's",
+          "Sigurd and Brynhild's"
+        ],
+        "bonne": 3,
+        "explication": "The saga of Ragnar makes her the daughter of Sigurd the dragon-slayer and Brynhild."
+      },
+      {
+        "q": "How does Aslaug prove that she is telling the truth?",
+        "choix": [
+          "She understands the birds, as her father did",
+          "She pulls Sigurd's sword out of the harp",
+          "Her next son is born with the mark of a snake in his eye",
+          "She walks through a wall of fire"
+        ],
+        "bonne": 2,
+        "explication": "She announces the mark before the birth, and the boy is called Sigurd Snake-in-the-Eye."
+      },
+      {
+        "q": "Why do the snakes not bite Ragnar at first?",
+        "choix": [
+          "He sings a spell to calm them",
+          "They recognize his snake-skin belt",
+          "Aslaug's shirt protects him",
+          "The pit is too cold for them"
+        ],
+        "bonne": 2,
+        "explication": "Aslaug gave him a protective shirt before he left; the snakes bite only once it has been taken from him."
+      }
+    ],
+    "sources": [
+      "Ragnars saga lodbrokar (13th century)",
+      "Krakumal",
+      "Volsunga saga (Aslaug, daughter of Sigurd and Brynhild)"
+    ],
+    "fiction": [
+      {
+        "work": "Vikings (2013-2020)",
+        "type": "series",
+        "note": "Ragnar is the main character of the first seasons and Aslaug one of his wives; she meets him with the riddle, as in the saga. The series turns him from a king's son into a farmer who wants to explore the world."
+      },
+      {
+        "work": "Assassin's Creed Valhalla (2020)",
+        "type": "game",
+        "note": "Ragnar's sons Ivar, Ubba and Halfdan lead the Danes in England after their father's death. The game is closer to the chronicles about the great army than to the saga of the snake and the harp."
+      },
+      {
+        "work": "The Vikings (1958)",
+        "type": "film",
+        "note": "Ernest Borgnine plays Ragnar, whom King Aella has thrown into a pit of wolves instead of snakes. The film keeps the names of Ragnar and Aella and invents nearly everything else."
+      },
+      {
+        "work": "Crusader Kings III (2020)",
+        "type": "game",
+        "note": "If you start the game in the year 867, you can play several men presented as sons of Ragnar, such as Bjorn Ironside and Ivar. The strategy game treats the legendary family tree as real history."
+      }
+    ]
+  },
+  {
+    "id": "grettir-glam",
+    "chapitre": 6,
+    "titre": "Grettir and the Dead Shepherd",
+    "accroche": "The strongest man in Iceland goes looking for a ghost to fight. He wins, and it ruins his life.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Shepherd Who Would Not Fast",
+        "texte": "This one is not set in the time of kings. **Grettis saga**, written in Iceland in the 1300s, tells of farmers who lived shortly after the year 1000, when the country had just become Christian. One of them, **Thorhall**, had a haunted valley and could not keep a shepherd.\n\nA man named **Glam** took the job. He was a big Swede with wolf-grey hair and staring grey eyes, and he was afraid of nothing. He hated church songs. On Christmas Eve people were supposed to fast. Glam asked for his food, and said that he had liked the old customs better, when men were called heathens.\n\nHe ate, went out into a snowstorm, and did not come home. They found him dead in the snow, black and swollen, in a place that looked as if giants had been wrestling. Whatever haunted the valley was never seen again. Glam had killed it. Now something worse would take its place."
+      },
+      {
+        "titre": "The Thing on the Roof",
+        "texte": "Oxen could not move the body to the church. When they brought a priest along, they could not even find it. In the end they buried Glam where he lay, under a heap of stones, and he did not stay there.\n\nHe walked at night. People who saw him fainted or lost their minds. He sat on the roof of the farmhouse and rode it until the beams cracked. The next shepherd was found on Glam's grave with his neck broken. The farm emptied. Nobody dared to ride up the valley.\n\nThe word for such a being is often **draugr**. The saga does not use it for Glam; it calls him a troll or a fiend. A Norse ghost is no mist you can put your hand through. It is a heavy, swollen, angry body, and it can break your back."
+      },
+      {
+        "titre": "Wrestling in the Dark",
+        "texte": "**Grettir**, son of Asmund, was already known as the strongest young man in Iceland, and he was bored. His uncle warned him that luck and strength are two different things. Grettir rode to Thorhall's farm anyway. The second night, Glam killed his horse. The third night, Grettir lay down in the hall, wrapped in a thick cloak, and waited.\n\nThe roof creaked. The door went. A huge head rose under the rafters. Glam came in and pulled at the cloak, and Grettir held on. They tore it in two. Then Grettir jumped at him, and they fought through the hall, smashing benches, while the dead man tried to drag him outside.\n\nGrettir felt that he could not hold him back. So he did the opposite: he pushed. Glam was already pulling toward the door, and he crashed out backwards, taking part of the roof with him, with Grettir on top."
+      },
+      {
+        "titre": "The Eyes",
+        "texte": "At that moment the clouds moved away from the moon, and Glam opened his eyes wide. Grettir said later that it was the only sight that ever frightened him. He lay there and could not lift his sword.\n\nGlam spoke. You are strong, he said, but from now on you will never be any stronger. Until today your deeds have made you famous. After this they will bring you outlawry and killings. You will live alone in the wild, and you will always see these eyes of mine in front of you. It will be hard for you to be alone, and that will bring you to your death.\n\nThen Grettir's strength came back. He cut off Glam's head, and they burned the body and buried the ashes far from any path. But all of it came true. Grettir was an outlaw for some nineteen years, and he was afraid of the dark for the rest of his life. He took his young brother **Illugi** with him to the cliffs of the island **Drangey**, because he could not stand to be alone. Neither of them left it alive."
+      }
+    ],
+    "a_retenir": [
+      "Grettis saga is a late Icelandic saga set just after the coming of Christianity.",
+      "Glam, a shepherd killed by an unknown evil at Christmas, comes back as a walking corpse.",
+      "Norse ghosts are solid bodies: you have to wrestle them.",
+      "Grettir beats Glam, but sees his eyes in the moonlight and is cursed.",
+      "Outlawed and afraid of the dark, Grettir dies on the island of Drangey."
+    ],
+    "personnages": [
+      "grettir",
+      "glam"
+    ],
+    "histoires": [
+      "barrow-of-kar"
+    ],
+    "quiz": [
+      {
+        "q": "What does Glam do on Christmas Eve that shocks the household?",
+        "choix": [
+          "He demands food when others are fasting",
+          "He opens a grave behind the church",
+          "He kills one of the farmer's oxen",
+          "He swears an oath to serve Odin"
+        ],
+        "bonne": 0,
+        "explication": "It was a fast day; Glam says he preferred the customs of heathen times."
+      },
+      {
+        "q": "What is a ghost like in this kind of saga?",
+        "choix": [
+          "A pale light that passes through walls",
+          "A voice that is heard only in dreams",
+          "A shadow with no strength of its own",
+          "A solid, swollen and very heavy body"
+        ],
+        "bonne": 3,
+        "explication": "The Norse walking dead have bodies: Glam breaks roofs, horses and men."
+      },
+      {
+        "q": "How does Grettir get the better of Glam?",
+        "choix": [
+          "He burns down the hall with Glam inside it",
+          "He suddenly pushes instead of pulling back",
+          "He tricks him into staying until sunrise",
+          "He ties him up in the torn cloak"
+        ],
+        "bonne": 1,
+        "explication": "Glam is straining toward the door, so when Grettir throws his weight forward the dead man falls backwards."
+      },
+      {
+        "q": "What part of Glam haunts Grettir for the rest of his life?",
+        "choix": [
+          "His voice",
+          "His hands",
+          "His eyes",
+          "His laughter"
+        ],
+        "bonne": 2,
+        "explication": "Glam curses him to see those eyes forever, and Grettir is afraid of the dark from then on."
+      },
+      {
+        "q": "Why does Grettir take his brother Illugi to Drangey?",
+        "choix": [
+          "Illugi has been outlawed as well",
+          "Illugi is the only one with a boat",
+          "Their mother wants them both gone",
+          "He cannot bear to be alone in the dark"
+        ],
+        "bonne": 3,
+        "explication": "The curse makes solitude in the dark unbearable, so his young brother goes with him and shares his fate."
+      }
+    ],
+    "sources": [
+      "Grettis saga Asmundarsonar, ch. 32-35 (Glam), ch. 69-82 (Drangey)"
+    ],
+    "fiction": [
+      {
+        "work": "The Elder Scrolls V: Skyrim (2011)",
+        "type": "game",
+        "note": "Draugr are the undead that fill the ancient Nord tombs, armed with old weapons and shouting in the language of dragons. They stay in their barrows and guard them, while Glam goes from farm to farm."
+      },
+      {
+        "work": "Eclogue from Iceland by Louis MacNeice (1938)",
+        "type": "book",
+        "note": "In this poem the ghost of Grettir speaks to two travellers from a Europe on the edge of war, and tells them to go home and resist. MacNeice remembers the outlaw who would not give in rather than the fight with Glam."
+      }
+    ]
   }
 ]

@@ -114,6 +114,11 @@
    "type": "illusion",
    "nom": "The Riddle",
    "desc": "The Sphinx never asked a plain question, and her riddle hid its answer in the words, so the answers shuffle once, 1.5 seconds after they appear."
+  },
+  "chimera": {
+   "type": "rage",
+   "nom": "Breath of Blazing Fire",
+   "desc": "Homer says the Chimera breathed out the terrible might of blazing fire, so when she is wounded below half health the flames close in and cost you 3 seconds per question."
   }
  },
  "reliques": [
@@ -652,6 +657,87 @@
      "................"
     ]
    }
+  },
+  {
+   "id": "folded-tablet",
+   "nom": "The Folded Tablet",
+   "boss": "chimera",
+   "tier": 0,
+   "desc": "King Proetus gave Bellerophon a folded tablet full of deadly signs to carry to Lycia. The message asked the king to kill the man who brought it. It is the only letter in all of Homer.",
+   "source": "Homer, Iliad 6.168-170",
+   "effet": {
+    "xp": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "b": "#8a5a2e",
+     "s": "#5e3a1c",
+     "w": "#e0c48a",
+     "k": "#3a2416",
+     "r": "#c8283a",
+     "g": "#f0c33c"
+    },
+    "grid": [
+     "................",
+     "..oooooo.oooooo.",
+     ".obbbbbbobbbbbbo",
+     ".obwwwwbobwwwwbo",
+     ".obwkkwbobwrrwbo",
+     ".obwwwwbobwrrwbo",
+     ".obwkwkgogkwwwbo",
+     ".obwwwwbobwwkwbo",
+     ".obwkkwbobwkkwbo",
+     ".obwwwwbobwwwwbo",
+     ".obwkwkgogwkwkbo",
+     ".obwwwwbobwwwwbo",
+     ".obwwwwbobwwwwbo",
+     ".osssssbobssssso",
+     "..oooooo.oooooo.",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "golden-bridle",
+   "nom": "The Golden Bridle",
+   "boss": "chimera",
+   "tier": 3,
+   "desc": "Bellerophon slept on Athena's altar, and in a dream she gave him a golden bridle. It was lying beside him when he woke up, and with it he tamed Pegasus.",
+   "source": "Pindar, Olympian 13.63-86",
+   "effet": {
+    "dmg": 0.07
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "w": "#f4f1ea",
+     "s": "#c3c0cc",
+     "m": "#8fa6d8",
+     "g": "#f0c33c",
+     "r": "#c8283a",
+     "k": "#1c2a4a",
+     "n": "#5a4a56"
+    },
+    "grid": [
+     "......o.o.......",
+     ".....owowo......",
+     "....mowwwwo.....",
+     "...mmogggggo....",
+     "..mmowwwwwgwo...",
+     "..mmowwwwkgwwo..",
+     ".mmmowwwwwgwwwo.",
+     ".mmowwwwwwggggwo",
+     ".mmowwwwwwgwwgso",
+     ".mmowwwwwogrwgno",
+     "mmmowwwwo.oggwso",
+     "mmowwwwso..osso.",
+     "mmowwwwso.g.oo..",
+     "mmowwwwsog......",
+     "mowwwwwgg.......",
+     "mowwggggso......"
+    ]
+   }
   }
  ],
  "fin": {
@@ -984,6 +1070,102 @@
   {
    "id": "electra",
    "rarete": "rare"
+  },
+  {
+   "id": "enceladus",
+   "rarete": "rare"
+  },
+  {
+   "id": "alcyoneus",
+   "rarete": "rare"
+  },
+  {
+   "id": "porphyrion",
+   "rarete": "rare"
+  },
+  {
+   "id": "atalanta",
+   "rarete": "epic"
+  },
+  {
+   "id": "meleager",
+   "rarete": "rare"
+  },
+  {
+   "id": "althaea",
+   "rarete": "common"
+  },
+  {
+   "id": "calydonian-boar",
+   "rarete": "rare"
+  },
+  {
+   "id": "chimera",
+   "rarete": "legendary"
+  },
+  {
+   "id": "iobates",
+   "rarete": "common"
+  },
+  {
+   "id": "asclepius",
+   "rarete": "epic"
+  },
+  {
+   "id": "coronis",
+   "rarete": "common"
+  },
+  {
+   "id": "chiron",
+   "rarete": "rare"
+  },
+  {
+   "id": "hygieia",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "psyche",
+   "rarete": "epic"
+  },
+  {
+   "id": "daphne",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "pygmalion",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "baucis-philemon",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "alcestis",
+   "rarete": "rare"
+  },
+  {
+   "id": "admetus",
+   "rarete": "common"
+  },
+  {
+   "id": "hippomenes",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "melampus",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "ceyx",
+   "rarete": "common"
+  },
+  {
+   "id": "alcyone",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "aristaeus",
+   "rarete": "uncommon"
   }
  ],
  "cartes_extra": [
@@ -1175,6 +1357,42 @@
     "val": 1
    },
    "titre": "Heir of the Cursed Houses"
+  },
+  {
+   "id": "giants-hunters-lovers",
+   "nom": "Giants, Hunters and Lovers",
+   "cartes": [
+    "enceladus",
+    "alcyoneus",
+    "porphyrion",
+    "atalanta",
+    "meleager",
+    "althaea",
+    "calydonian-boar",
+    "chimera",
+    "iobates",
+    "asclepius",
+    "coronis",
+    "chiron",
+    "hygieia",
+    "psyche",
+    "daphne",
+    "pygmalion",
+    "baucis-philemon",
+    "alcestis",
+    "admetus",
+    "hippomenes",
+    "melampus",
+    "ceyx",
+    "alcyone",
+    "aristaeus",
+    "bellerophon"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.06
+   },
+   "titre": "Hunter of Calydon"
   }
  ],
  "paquets": [

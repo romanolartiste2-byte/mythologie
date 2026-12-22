@@ -72,16 +72,34 @@
     "lecon": "perseus"
   },
   {
+    "id": "bellerophon",
+    "titre": "Bellerophon and the Chimera",
+    "texte": "**Bellerophon** tames **Pegasus** with Athena's golden bridle and kills the **Chimera** from the sky. Then he tries to ride up to the halls of Zeus, and the winged horse throws him.",
+    "lecon": "bellerophon-chimera"
+  },
+  {
     "id": "heracles",
     "titre": "The Twelve Labours",
     "texte": "Driven mad by **Hera**, **Heracles** kills his own children. To atone, he performs twelve labours, from the Nemean Lion to **Cerberus**. At his death, he rises to Olympus as a god.",
     "lecon": "heracles"
   },
   {
+    "id": "gigantomachy",
+    "titre": "The War with the Giants",
+    "texte": "The **Giants**, sons of Gaia, attack the gods from Phlegra. An oracle says that a mortal must help, so **Athena** fetches **Heracles**. The gods strike, his arrows finish the work, and Enceladus ends up under Sicily.",
+    "lecon": "gigantomachy"
+  },
+  {
     "id": "argonauts",
     "titre": "The Golden Fleece",
     "texte": "**Jason** sails the **Argo** with the greatest heroes to fetch the Golden Fleece. The witch **Medea** helps him win it, then flees with him.",
     "lecon": "jason-argonauts"
+  },
+  {
+    "id": "calydon",
+    "titre": "The Boar of Calydon",
+    "texte": "**Artemis**, forgotten at harvest time, sends a giant boar to Calydon. **Atalanta** wounds it first and **Meleager** kills it. The quarrel over its skin costs him his life.",
+    "lecon": "atalanta-calydon"
   },
   {
     "id": "minotaur",

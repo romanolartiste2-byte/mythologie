@@ -2721,5 +2721,631 @@
         "note": "Eugene O'Neill sets the Oresteia in New England just after the American Civil War, with a family cursed by its own history instead of the gods."
       }
     ]
+  },
+  {
+    "id": "gigantomachy",
+    "chapitre": 6,
+    "titre": "The War with the Giants",
+    "accroche": "The gods have won every war so far. Then an oracle tells them they will lose the next one, unless a mortal fights at their side.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Sons of the Earth",
+        "texte": "The **Giants** were children of **Gaia**, the Earth. In Hesiod they grew from the blood of **Uranus** that fell on her, born with shining armour and long spears in their hands. They were not the Titans. The Titans were an older family, and they were already locked in Tartarus.\n\nThat was the problem. Gaia was angry about her Titans, says **Apollodorus**, so she raised the Giants against the gods. They attacked from a place called **Phlegra**, throwing rocks and burning oak trees at the sky.\n\nTwo of them stood out. **Porphyrion** was one of the mightiest. **Alcyoneus** was worse: he could not die at all, as long as he fought on the land where he was born."
+      },
+      {
+        "titre": "The Oracle and the Herb",
+        "texte": "The gods had an oracle, and it was bad news. No Giant could be killed by a god alone. A **mortal** had to fight beside them.\n\nGaia heard about it too. She began to look for a magic herb that would protect her sons even from mortals. If she found it, the war was lost.\n\n**Zeus** moved faster. He forbade the Dawn, the Moon and the Sun to shine, and in the dark he cut the herb himself. Then he sent **Athena** to fetch the mortal: his son **Heracles**."
+      },
+      {
+        "titre": "The Battle",
+        "texte": "Heracles shot Alcyoneus first. The Giant fell, touched the ground, and began to recover. Athena saw why. On her advice, Heracles dragged him beyond the border of his homeland, and there he died.\n\nPorphyrion charged at Heracles and at **Hera**. Zeus hit him with a thunderbolt, and Heracles finished him with an arrow. That was the pattern of the whole war: a god strikes, the mortal ends it.\n\nEvery god had a target. **Dionysus** struck Eurytus with his thyrsus. **Hecate** used her torches, and **Hephaestus** threw red-hot metal. **Hermes** wore the cap of Hades and fought invisible. Even the **Moirai**, the Fates, joined in with bronze clubs.\n\n**Enceladus** ran away. Athena picked up the island of **Sicily** and threw it on top of him. **Poseidon** chased Polybotes across the sea, broke off a piece of the island of Kos and buried him under it."
+      },
+      {
+        "titre": "Why the Greeks Loved This War",
+        "texte": "The Greeks carved this battle everywhere, and it was more than a good fight. It showed order beating chaos. The most famous version is the huge frieze of the **Pergamon Altar**, made in the 2nd century BC and now in Berlin.\n\nLook at the Giants' legs. In early Greek art they are simply warriors in armour. From about the 4th century BC, artists begin to give them **snakes instead of legs**, and Apollodorus describes them with dragon scales for feet.\n\nWhen did it happen? The sources do not agree. Apollodorus tells it soon after the Titans. **Pindar** makes the prophet Tiresias announce it as a future battle for Heracles, and this app follows him. After it, no one threatened Olympus from the plain of Phlegra again."
+      }
+    ],
+    "a_retenir": [
+      "The Giants are sons of Gaia, born from the blood of Uranus. They are not the Titans.",
+      "An oracle says the gods can only kill them with the help of a mortal, so Athena fetches Heracles.",
+      "Alcyoneus cannot die on his native land, so Heracles drags him across the border.",
+      "Athena throws Sicily on Enceladus, and Poseidon buries Polybotes under a piece of Kos."
+    ],
+    "personnages": [
+      "enceladus",
+      "alcyoneus",
+      "porphyrion",
+      "gaia",
+      "uranus",
+      "zeus",
+      "athena",
+      "heracles",
+      "hera",
+      "poseidon",
+      "hecate",
+      "moirai"
+    ],
+    "histoires": [
+      "typhon"
+    ],
+    "quiz": [
+      {
+        "q": "Why do the gods need Heracles in this war?",
+        "choix": [
+          "He owns the only thunderbolt left",
+          "An oracle demands a mortal ally",
+          "Zeus is too old to fight the Giants",
+          "Gaia has asked for him by name"
+        ],
+        "bonne": 1,
+        "explication": "The oracle said no Giant could be killed by the gods alone, so Athena called Heracles."
+      },
+      {
+        "q": "How does Heracles finally kill Alcyoneus?",
+        "choix": [
+          "He cuts off all of his snake heads",
+          "He buries him under a volcano",
+          "He lifts him up high until he suffocates",
+          "He drags him out of his homeland"
+        ],
+        "bonne": 3,
+        "explication": "Alcyoneus was immortal only on the land where he was born."
+      },
+      {
+        "q": "What does Athena throw on Enceladus?",
+        "choix": [
+          "The island of Sicily",
+          "The rock of Delphi",
+          "The whole of Mount Olympus",
+          "A piece of the island of Kos"
+        ],
+        "bonne": 0,
+        "explication": "Apollodorus says she threw Sicily on him as he fled. The piece of Kos was Poseidon's weapon, against Polybotes."
+      },
+      {
+        "q": "How does Zeus stop Gaia from finding the magic herb?",
+        "choix": [
+          "He burns every field with his thunderbolt",
+          "He asks Demeter to make the earth barren",
+          "He forbids the Sun, Moon and Dawn to shine",
+          "He locks Gaia in Tartarus"
+        ],
+        "bonne": 2,
+        "explication": "In the dark, Zeus cut the herb himself before Gaia could find it."
+      },
+      {
+        "q": "What changes in Greek art from about the 4th century BC?",
+        "choix": [
+          "Giants lose one eye",
+          "Giants get snakes for legs",
+          "Giants become allies of the gods",
+          "Giants are shown as Titans"
+        ],
+        "bonne": 1,
+        "explication": "Earlier artists showed the Giants as human warriors in armour."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 183-187",
+      "Apollodorus, Library 1.6.1-2",
+      "Pindar, Nemean 1.67-72"
+    ],
+    "fiction": [
+      {
+        "work": "The Heroes of Olympus (2010-2014)",
+        "type": "book",
+        "note": "Rick Riordan builds five novels on this war: Porphyrion, Alcyoneus, Enceladus and Polybotes rise again, and a Giant can only die if a god and a demigod fight together. In the ancient text the mortal ally is Heracles, not a group of teenagers."
+      },
+      {
+        "work": "Blood of Zeus (2020)",
+        "type": "series",
+        "note": "The animated series makes the war between gods and giants the centre of its plot. Its hero, Heron, is an invented son of Zeus who takes the role that Heracles has in the ancient sources."
+      }
+    ]
+  },
+  {
+    "id": "atalanta-calydon",
+    "chapitre": 6,
+    "titre": "Atalanta and the Boar of Calydon",
+    "accroche": "A king forgets one goddess at harvest time. She sends a boar the size of a nightmare, and the best hunter who answers the call is a woman.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Raised by a Bear",
+        "texte": "**Atalanta**'s father wanted a son. When a girl was born, he left her in the wild. **Apollodorus** says a she-bear came again and again to feed her, until hunters found the child and brought her up.\n\nShe grew up fast, strong and armed, and she decided to stay unmarried, like **Artemis**. When two centaurs, Rhoecus and Hylaeus, attacked her, she shot them both dead.\n\nAt the funeral games of King Pelias she wrestled **Peleus**, the future father of Achilles, and she won. Some lists even put her on the Argo. Others, like Apollonius, say Jason refused to take her because he feared quarrels on board."
+      },
+      {
+        "titre": "The Forgotten Goddess",
+        "texte": "In **Calydon**, King Oeneus offered the first fruits of the harvest to all the gods. He forgot only one: **Artemis**.\n\nShe answered with the **Calydonian boar**, a beast of enormous size and strength. It ruined the fields, killed the cattle and attacked anyone it met. Nobody could sow the land.\n\nOeneus called the best heroes in Greece and promised the skin to the one who killed the boar. **Theseus**, **Jason**, Peleus, **Admetus**, Castor and Polydeuces all came. So did Atalanta."
+      },
+      {
+        "titre": "The Hunt",
+        "texte": "Some of the men refused to hunt beside a woman. The king's son, **Meleager**, had fallen in love with her, and he forced them to accept her.\n\nThe hunt began badly. The boar killed two hunters, and Peleus hit a companion with his javelin by mistake. Then Atalanta drew her bow. Her arrow struck the boar in the back: **first blood**.\n\nAmphiaraus hit it in the eye. Meleager stabbed it in the side and killed it. The skin was his, and he gave it to Atalanta."
+      },
+      {
+        "titre": "The Burning Log",
+        "texte": "His mother's brothers were furious. If Meleager did not want the prize, they said, it belonged to the family, not to a woman. They took it from her. Meleager killed them and gave it back.\n\nHis mother, **Althaea**, now had to mourn her brothers and hate her son. She also had a secret. When Meleager was seven days old, the **Moirai** had come and said: he will live until the log on the fire is burnt. She had pulled it out and hidden it in a chest.\n\nNow she took it out and put it back in the flames. Far away, Meleager suddenly fell and died. When Althaea understood what she had done, she did not survive him long.\n\n**Homer** knew a different story. In the Iliad there is no log and no Atalanta. Althaea curses her son, and Meleager sulks at home while his city is under attack. Old Phoenix tells it to **Achilles** as a warning, and Achilles does not listen."
+      }
+    ],
+    "a_retenir": [
+      "Atalanta is left in the wild, fed by a bear and raised by hunters. She becomes one of the best hunters in Greece.",
+      "Artemis sends the boar because King Oeneus forgot her in his harvest offering.",
+      "Atalanta wounds the boar first, Meleager kills it and gives her the skin.",
+      "Meleager kills his uncles in the quarrel, and his mother Althaea burns the log that holds his life."
+    ],
+    "personnages": [
+      "atalanta",
+      "meleager",
+      "althaea",
+      "calydonian-boar",
+      "artemis",
+      "moirai",
+      "admetus",
+      "theseus",
+      "jason",
+      "achilles"
+    ],
+    "histoires": [
+      "atalanta-race"
+    ],
+    "quiz": [
+      {
+        "q": "Why does Artemis send the boar to Calydon?",
+        "choix": [
+          "A hunter killed her sacred bear",
+          "Atalanta broke a promise to her",
+          "The king forgot her in his offerings",
+          "Meleager boasted that he shot better"
+        ],
+        "bonne": 2,
+        "explication": "Oeneus gave first fruits to all the gods except Artemis."
+      },
+      {
+        "q": "Who wounds the boar first?",
+        "choix": [
+          "Atalanta",
+          "Meleager",
+          "Theseus",
+          "Peleus"
+        ],
+        "bonne": 0,
+        "explication": "Her arrow hits its back. Meleager gives the final blow."
+      },
+      {
+        "q": "What will happen when the hidden log is burnt?",
+        "choix": [
+          "Calydon will be saved",
+          "The boar will return",
+          "Atalanta will marry",
+          "Meleager will die"
+        ],
+        "bonne": 3,
+        "explication": "The Fates tied his life to the log when he was seven days old."
+      },
+      {
+        "q": "Why does Meleager kill his uncles?",
+        "choix": [
+          "They had tried to steal the throne",
+          "They took the skin away from Atalanta",
+          "They wounded him during the hunt",
+          "They burnt the log of the Fates"
+        ],
+        "bonne": 1,
+        "explication": "They said that if he gave up the prize, it belonged to the family."
+      },
+      {
+        "q": "In the Iliad, who hears the story of Meleager as a warning?",
+        "choix": [
+          "Achilles",
+          "Hector",
+          "Odysseus",
+          "Agamemnon"
+        ],
+        "bonne": 0,
+        "explication": "Phoenix tells it to Achilles, who is refusing to fight, just as Meleager did."
+      }
+    ],
+    "sources": [
+      "Apollodorus, Library 1.8.2-3 and 3.9.2",
+      "Homer, Iliad 9.529-599",
+      "Ovid, Metamorphoses 8.260-546",
+      "Apollonius of Rhodes, Argonautica 1.769-773"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "The Kalydonian Boar is one of the legendary beasts you hunt for the Daughters of Artemis. It summons smaller boars to help it, and you fight it without Meleager or Atalanta."
+      },
+      {
+        "work": "Rise of the Argonauts (2008)",
+        "type": "game",
+        "note": "Atalanta joins Jason's crew as a companion with a bow. The game has her raised by centaurs. In Apollodorus it is a bear and then hunters, and centaurs are her enemies."
+      },
+      {
+        "work": "Hercules (2014)",
+        "type": "film",
+        "note": "Atalanta fights beside Hercules as his archer. The film turns her into an Amazon from Scythia, but the ancient Atalanta is Greek."
+      },
+      {
+        "work": "Atalanta (2023)",
+        "type": "book",
+        "note": "Jennifer Saint tells her life in her own voice, from the bear to the Argo and the hunt. She chooses the version where Atalanta does sail with Jason."
+      }
+    ]
+  },
+  {
+    "id": "bellerophon-chimera",
+    "chapitre": 6,
+    "titre": "Bellerophon, Pegasus and the Chimera",
+    "accroche": "You know the flying horse and the monster. Now look closer: a dream in a temple, a letter nobody should open, and a hero who ends up hated by the gods.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Stranger with a Past",
+        "texte": "**Bellerophon** came from **Corinth**, which Homer calls Ephyra. His grandfather was **Sisyphus**, the trickster who still pushes his rock. Homer calls Bellerophon the son of Glaucus. Others whispered that his real father was **Poseidon**.\n\nApollodorus says he had killed someone by accident, his own brother in one version. He had to leave, and King **Proetus** of Tiryns purified him and took him in.\n\nThe queen, whom Homer calls Anteia, wanted him. He refused, and she accused him to her husband. The story *Bellerophon and the Chimera* tells what came next: a folded tablet with deadly signs, and a trip to **Lycia**, in the south of modern Turkey."
+      },
+      {
+        "titre": "The Night in the Temple",
+        "texte": "How do you tame a horse with wings? Homer never mentions Pegasus here. **Pindar** does. Bellerophon had tried again and again by the spring of Pirene, and he had failed.\n\nSo he asked a seer, Polyidus, who told him to sleep on the altar of **Athena**. In the dark, she seemed to stand beside him with a **golden bridle**: wake up, take this charm for the horse, and offer a white bull to Poseidon.\n\nHe jumped to his feet. The bridle was lying beside him. **Pegasus** accepted it at once, and Bellerophon, in full bronze, began to make him dance."
+      },
+      {
+        "titre": "Anatomy of a Monster",
+        "texte": "**Iobates**, king of Lycia, had read the tablet. He sent his guest against the **Chimera**. Homer describes her: a lion in front, a snake behind, a goat in the middle, breathing blazing fire. Hesiod gives her three heads.\n\nShe came from a terrible family. Apollodorus names her parents: **Typhon** and Echidna. That makes **Cerberus** and the **Hydra** her brother and sister. She even had a human keeper, a man named Amisodarus, who had raised her.\n\nBellerophon shot her from the sky, out of reach of the flames. A later story adds a trick: he pushed a lump of lead into her mouth on a spear, and her own fire melted it.\n\nIn Lycia, ancient writers linked her to a mountain where fire came out of the rock. Flames still burn at **Yanartaş** in Turkey today, fed by natural gas."
+      },
+      {
+        "titre": "The Fall",
+        "texte": "After the Chimera came the Solymi, the Amazons and an ambush. He survived them all, and Iobates gave him his daughter and half of his royal honours.\n\nThen he wanted more. Pindar says he tried to ride up to the halls of **Zeus**, and Pegasus threw him. Homer only says that he became hated by the gods and wandered alone on the Aleian plain, 'eating his heart out', far from the paths of men.\n\nHis name still saved a life. At Troy, his grandson Glaucus faced the Greek Diomedes and told him this whole story. Diomedes planted his spear in the ground: their grandfathers had been guest and host. They swapped armour instead of fighting. Glaucus gave gold and got bronze."
+      }
+    ],
+    "a_retenir": [
+      "Bellerophon is a hero of Corinth and a grandson of Sisyphus, sent to Lycia with a secret order for his death.",
+      "In Pindar, Athena gives him a golden bridle while he sleeps on her altar, and he tames Pegasus.",
+      "The Chimera is part lion, part goat and part snake. She breathes fire and is a child of Typhon and Echidna.",
+      "He tries to ride to the halls of Zeus, Pegasus throws him, and he ends his life alone."
+    ],
+    "personnages": [
+      "bellerophon",
+      "pegasus",
+      "chimera",
+      "iobates",
+      "athena",
+      "typhon",
+      "poseidon",
+      "sisyphus",
+      "zeus"
+    ],
+    "histoires": [
+      "bellerophon",
+      "melampus"
+    ],
+    "quiz": [
+      {
+        "q": "How does Bellerophon receive the golden bridle, according to Pindar?",
+        "choix": [
+          "Hephaestus forges it in exchange for a bull",
+          "He finds it at the bottom of a spring",
+          "The king of Lycia gives it as a wedding present",
+          "Athena brings it while he sleeps on her altar"
+        ],
+        "bonne": 3,
+        "explication": "The seer Polyidus had told him to spend the night at her altar."
+      },
+      {
+        "q": "Which three animals make up the Chimera in Homer?",
+        "choix": [
+          "Eagle, lion and bull",
+          "Lion, goat and snake",
+          "Wolf, goat and dragon",
+          "Boar, lion and scorpion"
+        ],
+        "bonne": 1,
+        "explication": "A lion in front, a snake behind and a goat in the middle."
+      },
+      {
+        "q": "Which monster is a parent of the Chimera?",
+        "choix": [
+          "Python",
+          "The Sphinx",
+          "Typhon",
+          "Polyphemus"
+        ],
+        "bonne": 2,
+        "explication": "Apollodorus names Typhon and Echidna, so Cerberus and the Hydra are her siblings."
+      },
+      {
+        "q": "How does Bellerophon's story end in the Iliad?",
+        "choix": [
+          "He wanders alone, hated by the gods",
+          "He becomes a star next to Pegasus",
+          "He dies at Troy, killed by Diomedes",
+          "He rules Corinth until old age"
+        ],
+        "bonne": 0,
+        "explication": "Homer leaves him on the Aleian plain, far from other people."
+      },
+      {
+        "q": "Why do Glaucus and Diomedes refuse to fight at Troy?",
+        "choix": [
+          "Athena stops the battle with a storm",
+          "Both of them are sons of Poseidon",
+          "Their grandfathers were guest and host",
+          "They are afraid of the Chimera's curse"
+        ],
+        "bonne": 2,
+        "explication": "The bond of hospitality, xenia, passed down to them. They exchanged armour."
+      }
+    ],
+    "sources": [
+      "Homer, Iliad 6.119-236",
+      "Pindar, Olympian 13.60-92 and Isthmian 7.44-47",
+      "Hesiod, Theogony 319-325",
+      "Apollodorus, Library 1.9.3 and 2.3.1-2"
+    ],
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "The Chimera is a myth unit you can train if you worship Artemis, and she breathes fire on groups of enemies. In the myth no goddess commands her."
+      },
+      {
+        "work": "The Lightning Thief (2005)",
+        "type": "book",
+        "note": "Rick Riordan's Percy meets the Chimera with her mother Echidna at the top of the Gateway Arch in St. Louis. The family tie is correct, but this time the hero has no flying horse and has to jump."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Chimeras with a lion, a goat and a snake head appear as regular enemies. The myth has only one Chimera, and she belongs to Bellerophon."
+      }
+    ]
+  },
+  {
+    "id": "asclepius",
+    "chapitre": 6,
+    "titre": "Asclepius, the Healer Who Went Too Far",
+    "accroche": "He was so good at medicine that the dead started coming back. Hades complained. Zeus reached for his thunderbolt.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Born from the Fire",
+        "texte": "**Coronis**, a princess of Thessaly, was expecting a child by **Apollo**. Then she fell in love with a mortal, Ischys. **Pindar** says nobody had to tell the god: he knew everything. Others say a raven brought him the news.\n\n**Artemis** punished her with her arrows. But when the funeral fire was already burning around Coronis, Apollo could not let his son die. He stepped through the flames and saved the unborn child: **Asclepius**.\n\nThe god took the baby to **Chiron**, the wisest of the centaurs, who lived on Mount Pelion. Chiron had trained many heroes. He taught this boy to heal with herbs, with songs and with the knife."
+      },
+      {
+        "titre": "The Blood of the Gorgon",
+        "texte": "Asclepius became better than his teacher. **Apollodorus** explains how. **Athena** gave him blood from the veins of the **Gorgon**. From the left side it killed. From the right side it saved.\n\nWith it, he did what no doctor should be able to do. He raised the dead. The ancient lists do not agree on the names, but one of them is Hippolytus, the son of **Theseus**.\n\n**Zeus** saw the danger. If humans learned to escape death, what would separate them from the gods? He struck Asclepius down with a **thunderbolt**. Pindar adds a darker reason: the healer had accepted gold for it."
+      },
+      {
+        "titre": "Apollo's Punishment",
+        "texte": "**Apollo** could not take revenge on his father. So he killed the **Cyclopes**, who had made the thunderbolt.\n\nZeus wanted to throw him into Tartarus. **Leto**, his mother, begged for him, and the sentence was changed. For one year the god of music had to work as the servant of a mortal.\n\nHe was lucky. His master was **Admetus**, king of Pherae, a kind man. Apollo looked after his cattle, and the two became friends. The story of **Alcestis** begins there."
+      },
+      {
+        "titre": "The Hospital of Dreams",
+        "texte": "In **Homer**, Asclepius is not a god yet. He is an excellent doctor, and his two sons, Machaon and Podalirius, treat the wounded at Troy. Later the Greeks worshipped him as the god of medicine.\n\nHis greatest sanctuary was at **Epidaurus**. Patients washed, made an offering, and slept in a special hall. They hoped to see the god in a dream, and he would heal them or tell them the cure. Tame snakes moved around the place.\n\nHis symbol is a staff with **one** snake. It is often confused with the staff of **Hermes**, the caduceus, which has two snakes and wings, and has nothing to do with medicine.\n\nHis daughters carry on his work: **Hygieia** is Health, and gave us the word 'hygiene'. Panacea is the cure for everything. The Hippocratic Oath starts by naming Apollo, Asclepius, Hygieia and Panacea."
+      }
+    ],
+    "a_retenir": [
+      "Asclepius is the son of Apollo and the mortal Coronis, saved from his mother's funeral fire.",
+      "The centaur Chiron teaches him medicine, and Athena gives him the blood of the Gorgon.",
+      "Zeus kills him with a thunderbolt because he brings the dead back to life.",
+      "At Epidaurus, patients slept in his sanctuary and hoped that the god would visit their dreams."
+    ],
+    "personnages": [
+      "asclepius",
+      "coronis",
+      "chiron",
+      "hygieia",
+      "apollo",
+      "artemis",
+      "athena",
+      "zeus",
+      "leto",
+      "medusa",
+      "admetus",
+      "alcestis"
+    ],
+    "histoires": [
+      "alcestis",
+      "aristaeus-bees"
+    ],
+    "quiz": [
+      {
+        "q": "Who teaches Asclepius the art of healing?",
+        "choix": [
+          "The centaur Chiron",
+          "His sister Hygieia",
+          "The goddess Athena",
+          "The seer Tiresias"
+        ],
+        "bonne": 0,
+        "explication": "Apollo gave him the baby, and Chiron raised him on Mount Pelion."
+      },
+      {
+        "q": "Why does Zeus kill Asclepius?",
+        "choix": [
+          "He poisons a king by mistake",
+          "He refuses to heal one of the gods",
+          "He brings dead people back to life",
+          "He steals fire from the Cyclopes"
+        ],
+        "bonne": 2,
+        "explication": "Zeus feared that humans would learn to escape death."
+      },
+      {
+        "q": "What is special about the Gorgon's blood?",
+        "choix": [
+          "It turns any metal into gold",
+          "One side heals, the other kills",
+          "It makes the drinker invisible",
+          "It puts all snakes to sleep"
+        ],
+        "bonne": 1,
+        "explication": "Athena gave it to him. Blood from the left veins harmed, blood from the right veins saved."
+      },
+      {
+        "q": "How do patients look for a cure at Epidaurus?",
+        "choix": [
+          "They wrestle a tame snake",
+          "They drink from the river Styx",
+          "They ask the Pythia a question",
+          "They sleep and wait for a dream"
+        ],
+        "bonne": 3,
+        "explication": "The god was expected to appear in their dreams, in a special sleeping hall."
+      },
+      {
+        "q": "What does the staff of Asclepius look like?",
+        "choix": [
+          "A staff with one snake",
+          "A staff with two snakes and wings",
+          "A trident with a snake around it",
+          "A torch wrapped in laurel leaves"
+        ],
+        "bonne": 0,
+        "explication": "The staff with two snakes is the caduceus of Hermes."
+      }
+    ],
+    "sources": [
+      "Pindar, Pythian 3",
+      "Apollodorus, Library 3.10.3-4",
+      "Homer, Iliad 2.729-733 and 4.193-219",
+      "Pausanias, Description of Greece 2.26-27"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "You can visit the Sanctuary of Asklepios in Argolis, with its patients and priests, and help the doctor Hippokrates. The place is based on the real site of Epidaurus. The god himself does not treat you."
+      },
+      {
+        "work": "The Blood of Olympus (2014)",
+        "type": "book",
+        "note": "Rick Riordan's heroes go to Epidaurus to ask Asclepius for the physician's cure, a potion that can bring back the dead. The idea comes straight from the crime for which Zeus killed him."
+      },
+      {
+        "work": "Fate/Grand Order (2015)",
+        "type": "game",
+        "note": "Asclepius is a summonable hero, a cold doctor obsessed with finding the medicine that revives the dead. The game keeps the core of the myth and invents the personality."
+      }
+    ]
+  },
+  {
+    "id": "eros-psyche",
+    "chapitre": 6,
+    "titre": "Eros and Psyche",
+    "accroche": "She may live with him in a palace, as long as she never sees his face. One night, she lights a lamp.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Late and Latin Tale",
+        "texte": "First, a warning. This love story is not in Hesiod or Homer. The only full ancient version is in the *Metamorphoses*, also called *The Golden Ass*, a **Latin novel** written by **Apuleius** in the 2nd century AD. He calls the lovers Cupid and Psyche. We use the Greek names here.\n\nEven inside the novel, it is a tale: an old woman tells it to comfort a frightened girl. But the couple is older than the book. Greek artists were showing **Eros** with a girl called **Psyche**, often with butterfly wings, centuries before.\n\nIn Greek, *psyche* means 'soul'. It can also mean 'butterfly'. So this is the story of Love and the Soul. In Hesiod, Eros is one of the oldest powers in the world. Here he is the young, winged son of **Aphrodite**."
+      },
+      {
+        "titre": "The Invisible Husband",
+        "texte": "Psyche was a king's youngest daughter, so beautiful that people honoured her instead of **Aphrodite**. The angry goddess ordered her son to make the girl fall in love with the worst man alive. Eros saw her, and he fell in love himself.\n\nAn oracle of **Apollo** told her father to leave her on a rock, dressed for a funeral wedding, for a winged monster. But the gentle West Wind, **Zephyrus**, carried her down to a palace where invisible servants looked after her.\n\nHer husband came only in the dark and left before dawn. He was kind to her, but he set one rule: **never try to see me**. Her jealous sisters came to visit and filled her head with fear. He must be a snake, they said."
+      },
+      {
+        "titre": "The Lamp",
+        "texte": "One night, Psyche took a lamp and a blade and went to look at the monster. She saw **Eros**, asleep, with white wings. She leaned closer. A drop of hot oil fell on his shoulder.\n\nHe woke, saw the lamp and flew away. Love cannot live with suspicion, he told her. The palace was no longer hers. She searched for him everywhere, and in the end she went to the door of Aphrodite."
+      },
+      {
+        "titre": "Four Impossible Tasks",
+        "texte": "**Aphrodite** set her tasks that were meant to break her. First, sort a mountain of mixed seeds before night. An army of **ants** did it for her. Second, bring wool from violent golden sheep. A **reed** told her to wait and pick it from the bushes.\n\nThird, fill a jar with the water of the **Styx**, on a cliff guarded by dragons. The **eagle** of Zeus flew up and filled it. Fourth, go down to the dead and ask **Persephone** for a box with a little of her beauty.\n\nShe did it, and on the way back she opened the box. Inside there was only a deadly **sleep**. She fell. But Eros had healed. He flew to her, wiped the sleep away and put it back in its box.\n\nThen he went to **Zeus**. The king of the gods called an assembly, gave Psyche a cup of **ambrosia** and made her immortal. Their daughter was named Pleasure. It is one of the few love stories in this app that ends well."
+      }
+    ],
+    "a_retenir": [
+      "The only full ancient version of this tale comes from Apuleius, in a Latin novel of the 2nd century AD.",
+      "Psyche means 'soul' in Greek, and also 'butterfly'.",
+      "Psyche breaks her husband's rule, looks at him by lamplight and loses him.",
+      "After four tasks set by Aphrodite, Zeus makes Psyche immortal and she marries Eros."
+    ],
+    "personnages": [
+      "psyche",
+      "eros",
+      "aphrodite",
+      "apollo",
+      "persephone",
+      "zeus"
+    ],
+    "histoires": [
+      "daphne",
+      "pygmalion",
+      "baucis-philemon",
+      "ceyx-alcyone"
+    ],
+    "quiz": [
+      {
+        "q": "Where does the full story of Eros and Psyche come from?",
+        "choix": [
+          "A hymn attributed to Homer",
+          "A tragedy by Euripides",
+          "A Latin novel by Apuleius",
+          "The Theogony of Hesiod"
+        ],
+        "bonne": 2,
+        "explication": "Apuleius wrote it in the 2nd century AD, in his Metamorphoses, or The Golden Ass."
+      },
+      {
+        "q": "What does the Greek word 'psyche' mean?",
+        "choix": [
+          "Beauty",
+          "Soul",
+          "Lamp",
+          "Secret"
+        ],
+        "bonne": 1,
+        "explication": "It can also mean 'butterfly', so artists often gave her butterfly wings."
+      },
+      {
+        "q": "How does Eros wake up when Psyche looks at him?",
+        "choix": [
+          "The blade touches his white wings",
+          "Her sisters shout outside the door",
+          "Zephyrus blows the window open",
+          "Hot oil from the lamp falls on him"
+        ],
+        "bonne": 3,
+        "explication": "A drop from her lamp burns his shoulder, and he flies away."
+      },
+      {
+        "q": "Who sorts the mountain of seeds for Psyche?",
+        "choix": [
+          "Ants",
+          "Bees",
+          "Doves",
+          "Mice"
+        ],
+        "bonne": 0,
+        "explication": "An army of ants takes pity on her and finishes the work before night."
+      },
+      {
+        "q": "What is really inside the box from the underworld?",
+        "choix": [
+          "A drop of Styx water",
+          "A deadly sleep",
+          "The voice of a dead queen",
+          "A golden bridle"
+        ],
+        "bonne": 1,
+        "explication": "She hoped for beauty and fell asleep at once. Eros woke her."
+      }
+    ],
+    "sources": [
+      "Apuleius, Metamorphoses (The Golden Ass) 4.28-6.24",
+      "Hesiod, Theogony 116-122 (the older Eros)"
+    ],
+    "fiction": [
+      {
+        "work": "Till We Have Faces (1956)",
+        "type": "book",
+        "note": "C. S. Lewis tells the tale through one of Psyche's sisters, Orual, who loves her and ruins her life. In Apuleius the sisters are simply jealous."
+      },
+      {
+        "work": "Lore Olympus (2018-2024)",
+        "type": "comic",
+        "note": "(spoiler) Rachel Smythe gives Eros and Psyche a side plot: Aphrodite hides Psyche among her own servants, disguised as a nymph called Ampelus. The lost trust between the lovers is still the heart of it."
+      }
+    ]
   }
 ]

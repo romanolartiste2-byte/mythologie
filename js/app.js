@@ -306,6 +306,7 @@ const TIERS = ['E', 'D', 'C', 'B', 'A', 'S'];
 const B = id => (D.jeu.boss || []).find(b => b.id === id);
 const imgBoss = b => b.image || 'perso:' + b.perso;
 function bossOuvert(b) {
+  if ((J.gates[MYTHO + ':' + b.id] ?? -1) >= 0) return true; // déjà battu : reste ouvert même si un chapitre est ajouté
   if (b.secret) return (J.gates[MYTHO + ':' + FINAL()?.id] ?? -1) >= 4;
   return b.chapitre ? D.lecons.filter(l => l.chapitre === b.chapitre).every(l => S.lecons[l.id]?.fini) : (D.jeu.boss || []).filter(x => x.chapitre).every(x => (J.gates[MYTHO + ':' + x.id] ?? -1) >= 0);
 }

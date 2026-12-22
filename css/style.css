@@ -635,3 +635,9 @@ button.g{border:0;cursor:pointer}button.g:hover{filter:brightness(1.12)}
 .emb svg{position:relative;width:68%;height:68%;max-height:78%;filter:drop-shadow(0 3px 3px rgba(0,0,0,.65))}
 .emb-god{--c1:#7a5a1e;--c2:#1e1408}.emb-people{--c1:#2e6a54;--c2:#081711}.emb-giant{--c1:#3b6d92;--c2:#08131f}.emb-creature{--c1:#8a3420;--c2:#1d0806}.emb-hero{--c1:#7c3a52;--c2:#1b0a13}.emb-object{--c1:#5b5f6e;--c2:#111318}.emb-place{--c1:#3d7a48;--c2:#0a180d}.emb-spell{--c1:#5b3f96;--c2:#120a24}.emb-event{--c1:#a1561b;--c2:#210f05}
 .paquet:nth-child(5) .pq-visu{background:linear-gradient(160deg,#3f8f73,#0f2a22);color:#fff}
+
+/* Comptoir des doubles */
+.solde.ecl{color:#f0a13c}.vend-d{margin:8px 0 14px}.vend-d summary{cursor:pointer;color:var(--gold);padding:10px 0;font-weight:700}
+button.tcg.vide{font:inherit;color:inherit;cursor:pointer}
+.p-x-type .pq-visu{background:linear-gradient(160deg,#4b6fae,#101c33);color:#fff}.p-x-epic .pq-visu{background:linear-gradient(160deg,#8a53cf,#1d0f35);color:#fff}.p-x-neuf .pq-visu{background:linear-gradient(160deg,#c77a22,#351a05);color:#fff}
+#xType{width:100%;padding:10px;border-radius:10px;border:1px solid var(--sys);background:var(--bg2);color:inherit;font:inherit}

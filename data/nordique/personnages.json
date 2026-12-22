@@ -2247,7 +2247,8 @@
     "mere": null,
     "conjoints": [],
     "enfants": [
-      "sigurd"
+      "sigurd",
+      "helgi"
     ],
     "monde": "midgard",
     "indices": [
@@ -2324,7 +2325,9 @@
     "conjoints": [
       "gudrun"
     ],
-    "enfants": [],
+    "enfants": [
+      "aslaug"
+    ],
     "monde": "midgard",
     "indices": [
       "He never knew his father, but he carried his father's sword.",
@@ -2471,7 +2474,9 @@
     "conjoints": [
       "gunnar"
     ],
-    "enfants": [],
+    "enfants": [
+      "aslaug"
+    ],
     "monde": "midgard",
     "indices": [
       "She was put to sleep as a punishment.",
@@ -2731,5 +2736,552 @@
       "Hervararkvida (The Waking of Angantyr)"
     ],
     "fiction": []
+  },
+  {
+    "id": "frodi",
+    "nom": "Frodi",
+    "autres_noms": [
+      "Fróði",
+      "Peace-Frodi"
+    ],
+    "groupe": "Human",
+    "role": "King of Denmark in the golden age of peace",
+    "resume": "**Frodi** is a legendary king of Denmark from the Skjoldung family, a great-grandson of Odin in Snorri's account. In his days nobody robs or kills, and a gold ring can lie on the open road.\n\nHe owns the magic mill **Grotti** and puts two slaves to work at it, **Fenja and Menja**, without letting them rest. They are giants, and they grind out the army that kills him.",
+    "attributs": [
+      "The magic mill Grotti",
+      "The Peace of Frodi"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "In his time you could leave gold on the road.",
+      "He bought two strong women and forgot to ask about their family.",
+      "The king of peace whose magic mill ground out his own death."
+    ],
+    "lecon": "frodi-grotti",
+    "sources": [
+      "Grottasongr",
+      "Snorri's Edda, Skaldskaparmal"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "fenja-menja",
+    "nom": "Fenja and Menja",
+    "autres_noms": [
+      "Menja and Fenja",
+      "Fenia and Menia"
+    ],
+    "groupe": "Giant",
+    "role": "Two enslaved giants who turn the magic mill",
+    "resume": "**Fenja and Menja** are two giant women, kin of Hrungnir and Thjazi. King **Frodi** buys them in Sweden as slaves and sets them to turn the mill Grotti, which grinds out anything it is asked for.\n\nHe lets them sleep no longer than a song. So they sing, and their song, the poem **Grottasongr**, grinds an army against him. In Snorri's version the sea-king Mysing then takes them, and they grind salt until his ship sinks.",
+    "attributs": [
+      "The mill Grotti",
+      "The Song of Grotti"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "jotunheim",
+    "indices": [
+      "We are always named together, and we work without sleep.",
+      "Our song started as a blessing and ended as a war.",
+      "The two giants who ground gold, an army and the salt of the sea."
+    ],
+    "lecon": "frodi-grotti",
+    "sources": [
+      "Grottasongr",
+      "Snorri's Edda, Skaldskaparmal"
+    ],
+    "fiction": [
+      {
+        "work": "The New Grotti Song (Den nya Grottesangen) by Viktor Rydberg (1891)",
+        "type": "book",
+        "note": "Rydberg's poem uses the mill of the two giants as a picture of modern factories. It keeps the exhausted workers and changes the king into the power of money."
+      }
+    ]
+  },
+  {
+    "id": "gefjon",
+    "nom": "Gefjon",
+    "autres_noms": [
+      "Gefjun",
+      "Gefion"
+    ],
+    "groupe": "Aesir",
+    "role": "Goddess who ploughed the island of Zealand out of Sweden",
+    "resume": "**Gefjon** is a goddess of the Aesir. King **Gylfi** of Sweden offers her as much land as four oxen can plough in a day and a night. She turns her four sons, whose father is a giant, into oxen, and tears loose a whole piece of his kingdom.\n\nShe drags it into the sea, where it becomes **Zealand**, the largest island of Denmark. In Ynglinga saga she then marries Skjold, son of Odin, and lives at Lejre. Snorri also says that women who die unmarried go to her.",
+    "attributs": [
+      "A plough",
+      "Four oxen who are her sons"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "asgard",
+    "indices": [
+      "A king thought I was a beggar and gave me a little land.",
+      "My oxen are my own children.",
+      "The goddess who ploughed an island out of Sweden."
+    ],
+    "lecon": "frodi-grotti",
+    "sources": [
+      "Snorri's Edda, Gylfaginning ch. 1 and 35",
+      "Ynglinga saga, ch. 5",
+      "Poetic Edda, Lokasenna"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "helgi",
+    "nom": "Helgi Hundingsbane",
+    "autres_noms": [
+      "Helgi Hundingsbani"
+    ],
+    "groupe": "Human",
+    "role": "Hero loved by the valkyrie Sigrun",
+    "resume": "**Helgi** is a son of **Sigmund** and so a half-brother of Sigurd. The Norns shape his fate on the night he is born. At fifteen he kills King Hunding, and the valkyrie **Sigrun** chooses him.\n\nHe wins her in a battle where her father dies. Her brother Dag takes revenge with a spear lent by **Odin**. Helgi goes to Valhalla, but he comes back to his burial mound for one last night with her.",
+    "attributs": [
+      "A fleet of warships",
+      "A burial mound with an open door"
+    ],
+    "pere": "sigmund",
+    "mere": null,
+    "conjoints": [
+      "sigrun"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "The Norns came on the night I was born.",
+      "A valkyrie saved my ships from the storm.",
+      "The dead king who rode home from Valhalla to see his wife."
+    ],
+    "lecon": "helgi-sigrun",
+    "sources": [
+      "Poetic Edda, Helgakvida Hundingsbana I and II",
+      "Volsunga saga, ch. 8-9"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "sigrun",
+    "nom": "Sigrun",
+    "autres_noms": [
+      "Sigrún"
+    ],
+    "groupe": "Other",
+    "role": "Valkyrie who chose Helgi and cursed his killer",
+    "resume": "**Sigrun** is a king's daughter and a valkyrie who rides through the air. Her father promises her to Hodbrodd, whom she despises, so she goes to find **Helgi** and asks him to fight for her. She protects his ships in the storm.\n\nThe victory costs her a father and brothers. When her last brother, Dag, kills Helgi, she curses him. After one night with her dead husband in his mound, she dies of grief.",
+    "attributs": [
+      "A horse that rides the air",
+      "A helmet and mail-coat"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "helgi"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "I ride above the battles, and I choose my own husband.",
+      "I cursed my brother's ship, his horse and his sword.",
+      "The valkyrie whose tears fell on Helgi in his grave."
+    ],
+    "lecon": "helgi-sigrun",
+    "sources": [
+      "Poetic Edda, Helgakvida Hundingsbana I and II"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Sigrun is the Valkyrie Queen, one of the hardest fights of the game. Only the name and the rank of valkyrie come from the myth."
+      },
+      {
+        "work": "The Dresden Files by Jim Butcher (2000 onward)",
+        "type": "book",
+        "note": "Miss Gard, bodyguard and warrior, is the valkyrie Sigrun under a modern name. Her love story with Helgi does not appear as the Edda tells it."
+      }
+    ]
+  },
+  {
+    "id": "starkad",
+    "nom": "Starkad",
+    "autres_noms": [
+      "Starkaðr",
+      "Starkather (Saxo)"
+    ],
+    "groupe": "Human",
+    "role": "Warrior with three lifetimes and three shameful deeds",
+    "resume": "**Starkad** is a great warrior and poet whose fate is decided by two gods. **Odin** gives him three lifetimes, victory and poetry. **Thor**, who hates his family, adds a shameful deed in each life, terrible wounds and the hatred of ordinary people.\n\nHis first shameful deed is the death of his friend King **Vikar**, hanged in a sacrifice that was meant to be pretend. Saxo Grammaticus tells of his later life, including the gold he takes to kill another lord.",
+    "attributs": [
+      "A reed that turns into a spear",
+      "Poems he cannot remember"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "One god spoiled every gift the other gave me.",
+      "I hanged my best friend, and it was meant to be a game.",
+      "The warrior who was given three lives and a crime for each."
+    ],
+    "lecon": "helgi-sigrun",
+    "sources": [
+      "Gautreks saga, ch. 7 (longer version)",
+      "Saxo Grammaticus, Gesta Danorum, books 6-8"
+    ],
+    "fiction": [
+      {
+        "work": "The Boat of a Million Years by Poul Anderson (1989)",
+        "type": "book",
+        "note": "Starkad appears briefly as a warlord who does not grow old, met by another immortal. The long life remains, and the gods who gave it are gone."
+      }
+    ]
+  },
+  {
+    "id": "hrolf-kraki",
+    "nom": "Hrolf Kraki",
+    "autres_noms": [
+      "Hrólfr Kraki",
+      "Rolf Krake",
+      "Hrothulf (Beowulf)"
+    ],
+    "groupe": "Human",
+    "role": "Generous king of Lejre and lord of twelve champions",
+    "resume": "**Hrolf** is a king of Denmark of the Skjoldung family, famous for his generosity. His nickname, **Kraki**, means a thin pole: a poor boy called Vogg gave it to him and got a gold ring in return.\n\nHe escapes from King Adils of Sweden by sowing gold behind him on the plains of Fyris. Later he refuses the gifts of a farmer who is Odin in disguise, and loses his luck. He dies at Lejre, attacked by his half-sister **Skuld**.",
+    "attributs": [
+      "The sword Skofnung",
+      "Twelve champions",
+      "The ring Sviagris"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "A boy said I looked like a pole, and I thanked him with gold.",
+      "I threw a treasure on the road and made a king bend down.",
+      "The king of Lejre who died with his twelve champions."
+    ],
+    "lecon": "hrolf-kraki",
+    "sources": [
+      "Hrolfs saga kraka",
+      "Snorri's Edda, Skaldskaparmal"
+    ],
+    "fiction": [
+      {
+        "work": "God of War Ragnarok (2022)",
+        "type": "game",
+        "note": "King Hrolf is the last and hardest of the berserkers, ghosts that can be fought at gravestones around the realms. The game makes a cruel enemy of a king the sagas admire."
+      },
+      {
+        "work": "Hrolf Kraki's Saga by Poul Anderson (1973)",
+        "type": "book",
+        "note": "A fantasy novel that retells the Icelandic saga from beginning to end, with Hrolf at its centre."
+      }
+    ]
+  },
+  {
+    "id": "bodvar-bjarki",
+    "nom": "Bodvar Bjarki",
+    "autres_noms": [
+      "Bǫðvarr Bjarki",
+      "Biarco (Saxo)"
+    ],
+    "groupe": "Human",
+    "role": "Champion of King Hrolf who fights as a bear",
+    "resume": "**Bodvar Bjarki** is the son of **Bjorn**, a prince turned into a bear, and of Bera. His two brothers are part elk and part hound. He is the strongest champion of **Hrolf Kraki** and makes a hero of the frightened boy Hott.\n\nIn the last battle at Lejre, a huge bear fights beside the king while Bodvar sits motionless in the hall. When Hjalti wakes him, the bear disappears. He goes out and dies next to his king.",
+    "attributs": [
+      "The shape of a great bear",
+      "A sword that sticks in its sheath"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "My father was a bear by day.",
+      "I caught a bone in the air and threw it back.",
+      "The champion whose spirit fought as a bear while he sat still."
+    ],
+    "lecon": "hrolf-kraki",
+    "sources": [
+      "Hrolfs saga kraka",
+      "Saxo Grammaticus, Gesta Danorum, book 2"
+    ],
+    "fiction": [
+      {
+        "work": "The Hobbit by J.R.R. Tolkien (1937)",
+        "type": "book",
+        "note": "Beorn, the man who becomes a bear, is often compared to Bodvar Bjarki. He lives alone in a wooden hall and serves no king."
+      }
+    ]
+  },
+  {
+    "id": "hjalti",
+    "nom": "Hjalti",
+    "autres_noms": [
+      "Hott",
+      "Hǫttr"
+    ],
+    "groupe": "Human",
+    "role": "Bullied boy who became one of Hrolf's champions",
+    "resume": "**Hjalti** was first called **Hott**. He lived in a corner of Hrolf's hall behind a wall of bones, because the king's men threw them at him. **Bodvar Bjarki** pulled him out, killed the winged beast of Yule and made him drink its blood.\n\nThe king gave him a sword with a golden hilt and a new name: **Hjalti** means hilt. In the last battle he is the one who wakes Bodvar, and without meaning to, he sends the great bear away.",
+    "attributs": [
+      "A sword with a golden hilt",
+      "A wall of bones"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "I hid behind what other people had eaten.",
+      "I got my courage by drinking it.",
+      "The boy named after the hilt of a sword."
+    ],
+    "lecon": "hrolf-kraki",
+    "sources": [
+      "Hrolfs saga kraka"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "skuld-of-lejre",
+    "nom": "Skuld of Lejre",
+    "autres_noms": [
+      "Skuld, half-sister of Hrolf"
+    ],
+    "groupe": "Other",
+    "role": "Sorceress, daughter of an elf-woman, who brought down King Hrolf",
+    "resume": "**Skuld** is the half-sister of **Hrolf Kraki**. In the saga her mother is an elf-woman, and she is a powerful sorceress. She has the same name as one of the three Norns, but she is somebody else.\n\nShe cannot bear to see her husband **Hjorvard** pay tribute to her brother. She hides an army with her magic, attacks Lejre at Yule, and raises her dead warriors again during the fight. She takes the throne and rules badly, until an army from Sweden comes to avenge Hrolf.",
+    "attributs": [
+      "Seidr magic",
+      "Weapons hidden in the wagons"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "I have the name of a Norn, but I am not one.",
+      "My mother was an elf, and my brother was a king.",
+      "The sorceress who attacked Hrolf's hall at Yule."
+    ],
+    "lecon": "hrolf-kraki",
+    "sources": [
+      "Hrolfs saga kraka",
+      "Saxo Grammaticus, Gesta Danorum, book 2"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "ragnar",
+    "nom": "Ragnar Lodbrok",
+    "autres_noms": [
+      "Ragnarr Loðbrók",
+      "Regnar Lodbrog"
+    ],
+    "groupe": "Human",
+    "role": "Viking king who died in a pit of snakes",
+    "resume": "**Ragnar** wins his first wife, **Thora**, by killing the snake that surrounds her house. His clothes, boiled in pitch, protect him from its venom and give him his nickname: Lodbrok means shaggy trousers. His second wife is **Aslaug**, daughter of Sigurd.\n\nHe sails to England with two ships, and King Ella has him thrown into a pit of snakes. His sons avenge him. The sons are partly historical, but most historians think Ragnar himself is a legend.",
+    "attributs": [
+      "Shaggy trousers boiled in pitch",
+      "A spear without its head"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "thora",
+      "aslaug"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "My clothes made me famous, and they were ugly.",
+      "I left my spearhead in a snake and won a wife.",
+      "The viking who died laughing among the snakes."
+    ],
+    "lecon": "ragnar-aslaug",
+    "sources": [
+      "Ragnars saga lodbrokar",
+      "Krakumal",
+      "Saxo Grammaticus, Gesta Danorum, book 9"
+    ],
+    "fiction": [
+      {
+        "work": "Vikings (2013-2020)",
+        "type": "series",
+        "note": "Ragnar, played by Travis Fimmel, starts as a farmer who dreams of sailing west and becomes king. (spoiler) He dies in Ella's pit of snakes, as in the saga."
+      },
+      {
+        "work": "The Vikings (1958)",
+        "type": "film",
+        "note": "Ernest Borgnine plays Ragnar, who jumps into a pit of wolves with a sword in his hand. The film replaces the snakes and gives him other sons."
+      }
+    ]
+  },
+  {
+    "id": "thora",
+    "nom": "Thora",
+    "autres_noms": [
+      "Þóra Borgarhjǫrtr",
+      "Thora Borgarhjort"
+    ],
+    "groupe": "Human",
+    "role": "Jarl's daughter whose pet snake grew too big",
+    "resume": "**Thora** is the daughter of a jarl in Gautland. Her father gives her a little snake, and she lays it on a bed of gold. Snake and gold grow together, until the beast lies all around her house and nobody dares to come near.\n\nHer father promises her to the man who kills it. **Ragnar** does, in his shaggy clothes, and is recognized by his spearhead. They have two sons, Eirik and Agnar. She dies of an illness, still young.",
+    "attributs": [
+      "A snake lying on gold",
+      "A dress embroidered with gold"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "ragnar"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "My father gave me a very small present. It grew.",
+      "I found my husband because his spear had no head.",
+      "The first wife of Ragnar, guarded by a giant snake."
+    ],
+    "lecon": "ragnar-aslaug",
+    "sources": [
+      "Ragnars saga lodbrokar",
+      "Saxo Grammaticus, Gesta Danorum, book 9"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "aslaug",
+    "nom": "Aslaug",
+    "autres_noms": [
+      "Áslaug",
+      "Kraka",
+      "Randalin"
+    ],
+    "groupe": "Human",
+    "role": "Daughter of Sigurd and Brynhild, raised as a farm girl",
+    "resume": "**Aslaug** is the daughter of **Sigurd** and **Brynhild**. Her foster-father hides her in a harp, but he is murdered on a farm in Norway, and the killers raise her under the name **Kraka**, crow. She solves the riddle of King **Ragnar** and marries him.\n\nWhen he wants to leave her for a princess, she reveals who she is. Their son is born with the mark of a snake in his eye, as she had said. After the death of two of Ragnar's sons she leads an army herself.",
+    "attributs": [
+      "A harp big enough to hide in",
+      "A fishing net",
+      "A dog"
+    ],
+    "pere": "sigurd",
+    "mere": "brynhild",
+    "conjoints": [
+      "ragnar"
+    ],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "I travelled across the North inside a musical instrument.",
+      "I came to the king neither dressed nor undressed.",
+      "The daughter of Sigurd who was called Crow."
+    ],
+    "lecon": "ragnar-aslaug",
+    "sources": [
+      "Ragnars saga lodbrokar",
+      "Volsunga saga"
+    ],
+    "fiction": [
+      {
+        "work": "Vikings (2013-2020)",
+        "type": "series",
+        "note": "Aslaug, played by Alyssa Sutherland, is a princess who says she is the daughter of Brynhild and becomes Ragnar's second wife. The series leaves out the harp and the years on the farm."
+      },
+      {
+        "work": "The Fostering of Aslaug by William Morris (1870)",
+        "type": "book",
+        "note": "A long poem from The Earthly Paradise about the girl's childhood and her meeting with Ragnar. It softens the end of the legend."
+      }
+    ]
+  },
+  {
+    "id": "grettir",
+    "nom": "Grettir the Strong",
+    "autres_noms": [
+      "Grettir Ásmundarson"
+    ],
+    "groupe": "Human",
+    "role": "Icelandic outlaw who fought the walking dead",
+    "resume": "**Grettir** is the strongest man in Iceland and one of the most difficult. In Norway he breaks into the grave of **Kar the Old** and wins a fine short sword. At Thorhall's farm he wrestles the dead shepherd **Glam** and beats him, but Glam curses him as he falls.\n\nAfter that he has no luck. He is an outlaw for some nineteen years, longer than any other, and afraid of the dark. He dies on the island of **Drangey** with his young brother Illugi.",
+    "attributs": [
+      "The short sword from Kar's grave",
+      "Fear of the dark"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "I was never happy unless there was a fight.",
+      "I have been afraid of the dark since one winter night.",
+      "The outlaw of Drangey who wrestled Glam."
+    ],
+    "lecon": "grettir-glam",
+    "sources": [
+      "Grettis saga Asmundarsonar"
+    ],
+    "fiction": [
+      {
+        "work": "Eclogue from Iceland by Louis MacNeice (1938)",
+        "type": "book",
+        "note": "The ghost of Grettir talks with two men from a Europe close to war and tells them to go home and fight for what they believe in."
+      }
+    ]
+  },
+  {
+    "id": "glam",
+    "nom": "Glam",
+    "autres_noms": [
+      "Glámr"
+    ],
+    "groupe": "Creature",
+    "role": "Dead shepherd who walks at night",
+    "resume": "**Glam** is a big Swedish shepherd with wolf-grey hair and staring eyes, hired to guard sheep in a haunted valley. He refuses to fast at Christmas, goes out into the snow and is killed by whatever haunts the place.\n\nHe does not stay in his grave. He breaks roofs, animals and men, until **Grettir** wrestles him down. In the moonlight he opens his eyes and curses the winner. The saga calls him a troll rather than a **draugr**, the word most people use for him today.",
+    "attributs": [
+      "Staring grey eyes",
+      "A body too heavy for oxen to move"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": "midgard",
+    "indices": [
+      "I did not like the new religion's rules about food.",
+      "I ride on roofs until the beams crack.",
+      "The dead shepherd whose eyes ruined Grettir's life."
+    ],
+    "lecon": "grettir-glam",
+    "sources": [
+      "Grettis saga Asmundarsonar, ch. 32-35"
+    ],
+    "fiction": [
+      {
+        "work": "The Elder Scrolls V: Skyrim (2011)",
+        "type": "game",
+        "note": "The draugr of the Nord tombs belong to the same family of walking dead. The game gives them weapons and ranks, while Glam only needs his weight and his eyes."
+      }
+    ]
   }
 ]

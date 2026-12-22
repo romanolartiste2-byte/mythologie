@@ -10,7 +10,7 @@ def lire(f, d=None):
     except FileNotFoundError: return d
 def ecrire(f, x): json.dump(x, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 for nom in ('lecons', 'histoires'):
-    parts = [p for p in (lire(B + nom + '-' + s + '.json') for s in 'abc') if p]
+    parts = [p for p in (lire(B + nom + '-' + s + '.json') for s in 'abcd') if p]
     if parts: ecrire(B + nom + '.json', [x for p in parts for x in p])
 L, H, P, M = (lire(B + f + '.json', []) for f in ('lecons', 'histoires', 'personnages', 'mondes'))
 F, R = lire(B + 'frise.json', []), lire(B + 'runes.json', [])

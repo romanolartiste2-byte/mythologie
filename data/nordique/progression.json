@@ -114,6 +114,11 @@
    "type": "regen",
    "nom": "Hoard-Brooder",
    "desc": "He heals 15% health after you miss twice in a row, for the dragon who lies on his gold and will not be moved from it."
+  },
+  "glam": {
+   "type": "malediction",
+   "nom": "Glam's Eyes",
+   "desc": "Every fourth question has half the time, for the dead man's stare in the moonlight, which cursed Grettir and never left him."
   }
  },
  "reliques": [
@@ -657,6 +662,88 @@
      "eeeeeeeeeeeeeeee"
     ]
    }
+  },
+  {
+   "id": "grotti-millstone",
+   "nom": "The Mill Grotti",
+   "boss": "glam",
+   "tier": 0,
+   "desc": "King Frodi's magic mill grinds out whatever the miller asks for. Fenja and Menja turned it for gold, then for war, and at last for salt at the bottom of the sea.",
+   "source": "Grottasongr; Snorri's Edda, Skaldskaparmal",
+   "effet": {
+    "monnaie": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "h": "#c5ccd8",
+     "s": "#8b93a3",
+     "d": "#5b6272",
+     "k": "#2b2f3a",
+     "w": "#6b4423",
+     "W": "#9a6a3a",
+     "g": "#e0b73a",
+     "y": "#fff3c4"
+    },
+    "grid": [
+     "........ww......",
+     "........wW......",
+     "........ww......",
+     "....hhhhwwhh....",
+     "..hhssssWwsshh..",
+     ".hsssskkkksssss.",
+     ".sssssskksssssd.",
+     ".dssssssssssssd.",
+     ".dddssssssssddd.",
+     "..kddddddddddk..",
+     ".hskkkkkkkkkksh.",
+     ".sssssssssssssd.",
+     ".dddssssssgggdd.",
+     "..dddddddddgyg..",
+     "........y..gygy.",
+     "......gygyggygyg"
+    ]
+   }
+  },
+  {
+   "id": "kars-seax",
+   "nom": "The Short Sword of Kar",
+   "boss": "glam",
+   "tier": 3,
+   "desc": "Grettir took this blade from the grave of Kar the Old and earned the right to keep it. With it he cut off Glam's head, and he wore it until the day he died.",
+   "source": "Grettis saga Asmundarsonar, ch. 18-19 and 35",
+   "effet": {
+    "crit": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "h": "#e8f6ff",
+     "s": "#c5ccd8",
+     "d": "#6e7684",
+     "k": "#2b2f3a",
+     "g": "#e0b73a",
+     "y": "#fff3c4",
+     "w": "#6b4423",
+     "W": "#9a6a3a"
+    },
+    "grid": [
+     "..............hh",
+     ".............hsd",
+     "............hssd",
+     "...........hssdd",
+     "..........hssdd.",
+     ".........hssdd..",
+     "........hssdd...",
+     ".......hssdd....",
+     "......hssdd.....",
+     ".....hssdd......",
+     "..ggkssdd.......",
+     "..gyggdd........",
+     "...wwyg.........",
+     "..wWwgg.........",
+     ".gWww...........",
+     ".ggw............"
+    ]
+   }
   }
  ],
  "fin": {
@@ -929,6 +1016,66 @@
   {
    "id": "angantyr",
    "rarete": "common"
+  },
+  {
+   "id": "frodi",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "fenja-menja",
+   "rarete": "rare"
+  },
+  {
+   "id": "gefjon",
+   "rarete": "rare"
+  },
+  {
+   "id": "helgi",
+   "rarete": "rare"
+  },
+  {
+   "id": "sigrun",
+   "rarete": "epic"
+  },
+  {
+   "id": "starkad",
+   "rarete": "rare"
+  },
+  {
+   "id": "hrolf-kraki",
+   "rarete": "epic"
+  },
+  {
+   "id": "bodvar-bjarki",
+   "rarete": "epic"
+  },
+  {
+   "id": "hjalti",
+   "rarete": "common"
+  },
+  {
+   "id": "skuld-of-lejre",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "ragnar",
+   "rarete": "epic"
+  },
+  {
+   "id": "thora",
+   "rarete": "common"
+  },
+  {
+   "id": "aslaug",
+   "rarete": "epic"
+  },
+  {
+   "id": "grettir",
+   "rarete": "epic"
+  },
+  {
+   "id": "glam",
+   "rarete": "legendary"
   }
  ],
  "cartes_extra": [
@@ -1146,6 +1293,32 @@
     "val": 0.06
    },
    "titre": "Saga-Teller"
+  },
+  {
+   "id": "saga-kings",
+   "nom": "Kings, Berserkers and the Restless Dead",
+   "cartes": [
+    "frodi",
+    "fenja-menja",
+    "gefjon",
+    "helgi",
+    "sigrun",
+    "starkad",
+    "hrolf-kraki",
+    "bodvar-bjarki",
+    "hjalti",
+    "skuld-of-lejre",
+    "ragnar",
+    "thora",
+    "aslaug",
+    "grettir",
+    "glam"
+   ],
+   "bonus": {
+    "type": "crit",
+    "val": 0.05
+   },
+   "titre": "Barrow-Breaker"
   }
  ],
  "paquets": [

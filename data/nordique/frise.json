@@ -72,10 +72,22 @@
     "lecon": "tyr"
   },
   {
+    "id": "paix-frodi",
+    "titre": "The Peace of Frodi",
+    "texte": "In Denmark **Frodi**, a descendant of Odin, rules in perfect peace. His magic mill **Grotti** grinds him gold, turned by two enslaved giants, **Fenja and Menja**. He gives them no rest, so they grind an army instead. In Snorri's telling the mill then goes down at sea, and the sea turns salt.",
+    "lecon": "frodi-grotti"
+  },
+  {
     "id": "epee-arbre",
     "titre": "The Sword in the Tree",
     "texte": "At the wedding of **Signy** and King Siggeir, a one-eyed stranger drives a sword into the tree **Barnstokkr**. Only **Sigmund**, son of Volsung, can pull it out. The feud that follows begins the saga of the Volsungs, a human family descended from Odin.",
     "lecon": "volsungs"
+  },
+  {
+    "id": "helgi-sigrun",
+    "titre": "Helgi and Sigrun",
+    "texte": "**Helgi**, a son of Sigmund, is loved by the valkyrie **Sigrun**. He wins her in battle, but her brother kills him with a spear lent by Odin. One evening he rides back from Valhalla to his burial mound, to see her one last time.",
+    "lecon": "helgi-sigrun"
   },
   {
     "id": "sigurd-tue-fafnir",
@@ -88,6 +100,12 @@
     "titre": "The Fall of the Gjukings",
     "texte": "A drink of forgetting, a ride through fire and a quarrel at the river lead to the death of **Sigurd** and **Brynhild**. Years later, **Gudrun** takes revenge for her brothers on **Atli**, king of the Huns, and burns his hall.",
     "lecon": "brynhild"
+  },
+  {
+    "id": "ragnar-aslaug",
+    "titre": "The Daughter of Sigurd",
+    "texte": "**Aslaug**, daughter of Sigurd and Brynhild, grows up in hiding on a farm in Norway. She marries **Ragnar Lodbrok**, who will die in a pit of snakes in England. Their sons lead viking armies: with them, legend begins to touch history.",
+    "lecon": "ragnar-aslaug"
   },
   {
     "id": "mort-baldr",

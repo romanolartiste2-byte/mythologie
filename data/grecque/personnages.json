@@ -3617,5 +3617,826 @@
       "Sophocles, Electra",
       "Apollodorus, Epitome 6.28"
     ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "The Heroes of Olympus (2010-2014)",
+        "type": "book",
+        "note": "In Rick Riordan's first volume, The Lost Hero, Enceladus is a fire-breathing Giant who holds a demigod's father prisoner. The fire fits Virgil's volcano."
+      }
+    ],
+    "id": "enceladus",
+    "nom": "Enceladus",
+    "groupe": "Monster",
+    "role": "The Giant buried under Sicily",
+    "resume": "**Enceladus** is one of the **Giants**, sons of **Gaia**, who attack the gods from Phlegra. When the battle turns, he runs. **Athena** throws the island of **Sicily** on top of him.\n\nLater poets put him under Mount Etna, the volcano. Virgil says the mountain breathes his flames, and that all Sicily shakes when he turns over. Other authors, like Pindar, put **Typhon** there instead.",
+    "attributs": [
+      "The spear of the Giants",
+      "The weight of Sicily"
+    ],
+    "indices": [
+      "He tried to run away from a goddess.",
+      "When he turns over, an island shakes.",
+      "The Giant on whom Athena threw Sicily."
+    ],
+    "lecon": "gigantomachy",
+    "sources": [
+      "Apollodorus, Library 1.6.2",
+      "Virgil, Aeneid 3.578-582"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "The Heroes of Olympus (2010-2014)",
+        "type": "book",
+        "note": "In The Son of Neptune, Alcyoneus has made Alaska his home and cannot be killed there. The heroes use the ancient solution and drag him over the border."
+      }
+    ],
+    "id": "alcyoneus",
+    "nom": "Alcyoneus",
+    "groupe": "Monster",
+    "role": "The Giant who could not die at home",
+    "resume": "**Alcyoneus** is one of the two strongest **Giants**. As long as he fights on the land where he was born, he cannot die.\n\n**Heracles** hits him with an arrow, and he recovers as soon as he touches the ground. **Athena** explains the trick, and Heracles drags him across the border. Do not confuse him with **Alcyone**, the kingfisher queen.",
+    "attributs": [
+      "Immortal on his native soil"
+    ],
+    "indices": [
+      "Travel was very bad for his health.",
+      "Touching his own land brought him back to life.",
+      "The Giant whom Heracles dragged out of his homeland."
+    ],
+    "lecon": "gigantomachy",
+    "sources": [
+      "Apollodorus, Library 1.6.1",
+      "Pindar, Nemean 4.25-30"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "uranus",
+    "mere": "gaia",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "The Heroes of Olympus (2010-2014)",
+        "type": "book",
+        "note": "He is the king of the Giants, born to replace Zeus. Rick Riordan makes each Giant the opposite of one god, an idea that is not ancient."
+      }
+    ],
+    "id": "porphyrion",
+    "nom": "Porphyrion",
+    "groupe": "Monster",
+    "role": "One of the mightiest of the Giants",
+    "resume": "**Porphyrion** stands with Alcyoneus at the head of the **Giants**. Pindar even calls him their king.\n\nIn the middle of the battle he attacks **Heracles** and **Hera** together. **Zeus** strikes him with a thunderbolt, and Heracles kills him with an arrow. In Pindar's version it is **Apollo**'s bow that brings him down.",
+    "attributs": [
+      "Burning oak trees",
+      "The title of king"
+    ],
+    "indices": [
+      "Pindar gives him a crown.",
+      "He attacked a goddess and a hero at the same moment.",
+      "King of the Giants, hit by a thunderbolt and an arrow."
+    ],
+    "lecon": "gigantomachy",
+    "sources": [
+      "Apollodorus, Library 1.6.1-2",
+      "Pindar, Pythian 8.12-18"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "hippomenes"
+    ],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Atalanta is a Greek hero you can recruit if you worship Poseidon, and she is very fast, a nod to the race."
+      },
+      {
+        "work": "Immortals Fenyx Rising (2020)",
+        "type": "game",
+        "note": "Fenyx has to fight the corrupted spirit of Atalanta, who serves Typhon beside Achilles, Heracles and Odysseus. The myth never makes her a villain."
+      },
+      {
+        "work": "Fate/Apocrypha (2012)",
+        "type": "book",
+        "note": "In these Japanese novels, Atalanta is an archer who can put on the skin of the Calydonian boar to become a raging beast. In the myth the skin is just a trophy, and a dangerous one."
+      }
+    ],
+    "id": "atalanta",
+    "nom": "Atalanta",
+    "groupe": "Hero",
+    "role": "Huntress of Arcadia, first to wound the Calydonian boar",
+    "resume": "Left in the wild as a baby because her father wanted a son, **Atalanta** is fed by a bear and raised by hunters. She out-wrestles Peleus and shoots two centaurs who attack her.\n\nIn **Calydon**, her arrow draws the first blood from the boar, and **Meleager** gives her the skin. Later she will marry only a man who can beat her in a race. **Hippomenes** does it with three golden apples from **Aphrodite**. The couple forgets to thank the goddess and ends up as lions.",
+    "attributs": [
+      "The bow",
+      "The boar's skin",
+      "The three golden apples"
+    ],
+    "indices": [
+      "A bear was her first nurse.",
+      "Fruit slowed her down.",
+      "Huntress who wounded the Calydonian boar and lost a race."
+    ],
+    "lecon": "atalanta-calydon",
+    "sources": [
+      "Apollodorus, Library 1.8.2-3, 3.9.2",
+      "Ovid, Metamorphoses 8.260-546, 10.560-707"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": "althaea",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "meleager",
+    "nom": "Meleager",
+    "groupe": "Hero",
+    "role": "Prince of Calydon, killer of the boar",
+    "resume": "**Meleager** is the son of King Oeneus of Calydon and **Althaea**. He leads the hunt, kills the **Calydonian boar** and gives the skin to **Atalanta**. When his uncles take it from her, he kills them.\n\nWhen he was a baby, the **Moirai** tied his life to a log in the fireplace. His mother saved it, and years later she burns it in anger. In the underworld, the poet Bacchylides makes him meet **Heracles**, who cries for him, and hears about his sister **Deianira**.",
+    "attributs": [
+      "The boar spear",
+      "The log of fate"
+    ],
+    "indices": [
+      "His life was kept in a chest.",
+      "He gave away the best trophy in Greece.",
+      "Prince who killed the Calydonian boar and died when a log burnt."
+    ],
+    "lecon": "atalanta-calydon",
+    "sources": [
+      "Homer, Iliad 9.529-599",
+      "Apollodorus, Library 1.8.2-3",
+      "Bacchylides, Ode 5"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [
+      "meleager"
+    ],
+    "monde": null,
+    "fiction": [],
+    "id": "althaea",
+    "nom": "Althaea",
+    "groupe": "Mortal",
+    "role": "Queen of Calydon who burnt the log",
+    "resume": "**Althaea** is the queen of Calydon and the mother of **Meleager**. Seven days after his birth, the **Moirai** say that he will live until the log on the fire is burnt. She puts out the fire and hides the log in a chest.\n\nYears later, Meleager kills her brothers in the quarrel over the boar's skin. She throws the log into the flames, and regrets it too late. In Homer there is no log: she beats the earth and curses him.",
+    "attributs": [
+      "The chest",
+      "The half-burnt log"
+    ],
+    "indices": [
+      "She kept a piece of wood for years.",
+      "She had to choose between her brothers and her son.",
+      "Mother of Meleager, who burnt the log of his life."
+    ],
+    "lecon": "atalanta-calydon",
+    "sources": [
+      "Apollodorus, Library 1.8.2-3",
+      "Homer, Iliad 9.565-572",
+      "Ovid, Metamorphoses 8.445-525"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "The Kalydonian Boar is a legendary animal you can hunt in Phokis, and it calls smaller boars to help it."
+      }
+    ],
+    "id": "calydonian-boar",
+    "nom": "The Calydonian Boar",
+    "groupe": "Monster",
+    "role": "The beast sent by Artemis",
+    "resume": "King Oeneus forgets **Artemis** in his harvest offering, so she sends a huge **boar** to Calydon. It ruins the fields and kills cattle and people.\n\nThe best heroes of Greece hunt it together. It kills two of them before **Atalanta** hits it in the back, Amphiaraus in the eye and **Meleager** in the side. Its skin causes more deaths than its tusks. Do not confuse it with the Erymanthian boar, which Heracles catches alive.",
+    "attributs": [
+      "The tusks",
+      "The skin everybody wanted"
+    ],
+    "indices": [
+      "It is the price of one forgotten offering.",
+      "Its skin was deadlier than its teeth.",
+      "The giant boar hunted by Atalanta and Meleager."
+    ],
+    "lecon": "atalanta-calydon",
+    "sources": [
+      "Homer, Iliad 9.533-546",
+      "Apollodorus, Library 1.8.2"
+    ]
+  },
+  {
+    "autres_noms": [
+      "Chimaera"
+    ],
+    "pere": "typhon",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "A myth unit for players who worship Artemis. She burns whole groups of soldiers with her breath."
+      },
+      {
+        "work": "The Lightning Thief (2005)",
+        "type": "book",
+        "note": "Percy Jackson meets her disguised as a small dog, held on a lead by her mother Echidna. The disguise is new, the family is ancient."
+      },
+      {
+        "work": "God of War III (2010)",
+        "type": "game",
+        "note": "Kratos fights several chimeras, each with the heads of a lion, a goat and a snake."
+      }
+    ],
+    "id": "chimera",
+    "nom": "The Chimera",
+    "groupe": "Monster",
+    "role": "Fire-breathing beast: lion, goat and snake",
+    "resume": "The **Chimera** is a lion in front, a goat in the middle and a snake behind, and she breathes fire. Hesiod gives her three heads. Apollodorus names her parents, **Typhon** and Echidna, so **Cerberus** and the **Hydra** are her siblings.\n\nShe burns the land of **Lycia** until King **Iobates** sends **Bellerophon** against her. He attacks from the sky on **Pegasus** and shoots her down. Today a 'chimera' is an impossible dream, or, in biology, a living being made of cells from two different ones.",
+    "attributs": [
+      "The lion's head",
+      "The goat's head",
+      "The snake tail",
+      "Blazing fire"
+    ],
+    "indices": [
+      "She was three animals at once.",
+      "Her brother guards the gate of the dead.",
+      "The fire-breathing monster killed by Bellerophon."
+    ],
+    "lecon": "bellerophon-chimera",
+    "sources": [
+      "Homer, Iliad 6.179-183, 16.328-329",
+      "Hesiod, Theogony 319-325",
+      "Apollodorus, Library 2.3.1"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "iobates",
+    "nom": "Iobates",
+    "groupe": "Mortal",
+    "role": "King of Lycia who tested Bellerophon",
+    "resume": "**Iobates** is the king of **Lycia** and the father-in-law of Proetus. Homer does not name him. He feasts **Bellerophon** for nine days, and only on the tenth does he read the tablet: kill this man.\n\nHe does not want to kill a guest, so he sends him against the **Chimera**, the Solymi and the Amazons, and then into an ambush. When Bellerophon survives everything, Iobates gives him his daughter and shares his royal honours with him.",
+    "attributs": [
+      "The folded tablet",
+      "Nine days of feasting"
+    ],
+    "indices": [
+      "He waited nine days before he read his mail.",
+      "He would not kill a guest himself.",
+      "King of Lycia who sent Bellerophon against the Chimera."
+    ],
+    "lecon": "bellerophon-chimera",
+    "sources": [
+      "Homer, Iliad 6.171-195",
+      "Apollodorus, Library 2.3.1-2"
+    ]
+  },
+  {
+    "autres_noms": [
+      "Asklepios"
+    ],
+    "pere": "apollo",
+    "mere": "coronis",
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "The Blood of Olympus (2014)",
+        "type": "book",
+        "note": "The heroes find him at Epidaurus and need his cure for death. He is still brilliant, and still watched by Zeus."
+      },
+      {
+        "work": "Fate/Grand Order (2015)",
+        "type": "game",
+        "note": "Asclepius is a summonable hero who wants to recreate his lost medicine for the dead."
+      }
+    ],
+    "id": "asclepius",
+    "nom": "Asclepius",
+    "groupe": "God",
+    "role": "The healer who raised the dead, god of medicine",
+    "resume": "**Asclepius** is the son of **Apollo** and **Coronis**. Apollo saves him from his mother's funeral fire, and the centaur **Chiron** teaches him medicine. **Athena** gives him the blood of the Gorgon.\n\nHe begins to bring back the dead, and **Zeus** strikes him with a thunderbolt. In Homer he is an excellent mortal doctor. Later the Greeks worship him as a god, and the sick come to sleep in his sanctuary at **Epidaurus**.",
+    "attributs": [
+      "A staff with one snake",
+      "The blood of the Gorgon"
+    ],
+    "indices": [
+      "He was born from a fire.",
+      "Hades was losing customers because of him.",
+      "God of medicine, whose staff has a single snake."
+    ],
+    "lecon": "asclepius",
+    "sources": [
+      "Pindar, Pythian 3",
+      "Apollodorus, Library 3.10.3-4",
+      "Homer, Iliad 4.193-219"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "apollo"
+    ],
+    "enfants": [
+      "asclepius"
+    ],
+    "monde": null,
+    "fiction": [],
+    "id": "coronis",
+    "nom": "Coronis",
+    "groupe": "Mortal",
+    "role": "Princess of Thessaly, mother of Asclepius",
+    "resume": "**Coronis** is a princess of Thessaly. She is expecting **Apollo**'s child when she falls in love with a mortal, Ischys. **Artemis** kills her with her arrows, and Apollo saves the baby, **Asclepius**, from the funeral fire.\n\nA raven is said to have brought the god the news. Ravens were white then, and Apollo turned them black. At Epidaurus, people told it differently: Coronis gave birth there in secret, and a goat fed the child.",
+    "attributs": [
+      "The raven"
+    ],
+    "indices": [
+      "A bird told on her.",
+      "Her son was saved from the flames.",
+      "Mother of Asclepius, loved by Apollo."
+    ],
+    "lecon": "asclepius",
+    "sources": [
+      "Pindar, Pythian 3.8-46",
+      "Apollodorus, Library 3.10.3",
+      "Pausanias, Description of Greece 2.26"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "kronos",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Percy Jackson and the Olympians (2005-2009)",
+        "type": "book",
+        "note": "Chiron trains young demigods at Camp Half-Blood and hides his horse half in a wheelchair. The job is the same as 3,000 years ago."
+      },
+      {
+        "work": "Age of Mythology (2002)",
+        "type": "game",
+        "note": "Chiron fights with a bow beside the hero Arkantos in the campaign."
+      }
+    ],
+    "id": "chiron",
+    "nom": "Chiron",
+    "groupe": "Other",
+    "role": "The wise centaur, teacher of heroes",
+    "resume": "Most centaurs are wild and drink too much. **Chiron** is wise and gentle. He is a son of **Kronos**, who had taken the shape of a horse, and he lives in a cave on Mount **Pelion**.\n\nHe teaches healing, music and hunting to **Asclepius**, **Jason** and **Achilles**. **Heracles** wounds him by accident with an arrow poisoned by the Hydra. The wound cannot heal and Chiron cannot die, until he gives up his immortality.",
+    "attributs": [
+      "Healing herbs",
+      "The cave on Mount Pelion"
+    ],
+    "indices": [
+      "His father was a Titan in disguise.",
+      "Half of the heroes of Greece were his students.",
+      "The wise centaur who raised Achilles and Asclepius."
+    ],
+    "lecon": "asclepius",
+    "sources": [
+      "Pindar, Pythian 3 and 4",
+      "Homer, Iliad 11.830-832",
+      "Apollodorus, Library 1.2.4, 2.5.4, 3.10.3"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "asclepius",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "hygieia",
+    "nom": "Hygieia",
+    "groupe": "God",
+    "role": "Goddess of health, daughter of Asclepius",
+    "resume": "**Hygieia** is the daughter of **Asclepius**, and her name simply means 'Health'. Her father cures the sick. She keeps people well.\n\nShe has few stories of her own, but many statues: a calm young woman who lets a snake drink from a bowl. Her sister Panacea is the cure for everything. The word 'hygiene' comes from her, and the Hippocratic Oath names both sisters.",
+    "attributs": [
+      "A bowl",
+      "A snake"
+    ],
+    "indices": [
+      "She would like you to wash your hands.",
+      "She feeds a snake from a bowl.",
+      "Daughter of Asclepius, whose name gave us 'hygiene'."
+    ],
+    "lecon": "asclepius",
+    "sources": [
+      "Hippocratic Oath",
+      "Pausanias, Description of Greece 1.23.4"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "eros"
+    ],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Till We Have Faces (1956)",
+        "type": "book",
+        "note": "C. S. Lewis lets her sister Orual tell the story, and makes Psyche almost too good for this world."
+      },
+      {
+        "work": "Lore Olympus (2018-2024)",
+        "type": "comic",
+        "note": "(spoiler) Aphrodite keeps her close, disguised as a nymph called Ampelus, while Eros misses her."
+      }
+    ],
+    "id": "psyche",
+    "nom": "Psyche",
+    "groupe": "Mortal",
+    "role": "The mortal who married Love and became a goddess",
+    "resume": "**Psyche** is the heroine of a tale in a **Latin novel** by **Apuleius**, from the 2nd century AD. She is so beautiful that **Aphrodite** becomes jealous. **Eros** falls in love with her and marries her in the dark, on one condition: she must not see him.\n\nShe lights a lamp and loses him. To win him back she sorts seeds, gathers golden wool, gets water from the Styx and goes down to **Persephone**. **Zeus** makes her immortal. Her name means 'soul', and artists give her butterfly wings.",
+    "attributs": [
+      "The oil lamp",
+      "Butterfly wings",
+      "The box from the underworld"
+    ],
+    "indices": [
+      "Ants helped her with her homework.",
+      "One drop of hot oil cost her everything.",
+      "The mortal who married Eros, and whose name means 'soul'."
+    ],
+    "lecon": "eros-psyche",
+    "sources": [
+      "Apuleius, Metamorphoses (The Golden Ass) 4.28-6.24"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Daphne (1938)",
+        "type": "music",
+        "note": "The heroine of an opera by Richard Strauss, which ends with her slow change into a tree."
+      }
+    ],
+    "id": "daphne",
+    "nom": "Daphne",
+    "groupe": "Other",
+    "role": "The nymph who became a laurel",
+    "resume": "**Daphne** is a nymph, daughter of the river god Peneus. She loves hunting and wants to stay unmarried. **Eros** hits her with a lead arrow that chases love away, and **Apollo** with a golden one that creates it.\n\nApollo runs after her. When she has no strength left, she asks her father for help and turns into a **laurel** tree. Apollo makes its leaves his crown. Her name is the Greek word for laurel.",
+    "attributs": [
+      "Laurel leaves",
+      "The lead arrow"
+    ],
+    "indices": [
+      "She ran faster than most gods.",
+      "Winners wear her on their heads.",
+      "The nymph who became Apollo's laurel tree."
+    ],
+    "lecon": "eros-psyche",
+    "sources": [
+      "Ovid, Metamorphoses 1.452-567"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "My Fair Lady (1964)",
+        "type": "film",
+        "note": "Based on Shaw's play Pygmalion: a professor 'sculpts' a flower seller by changing the way she speaks."
+      }
+    ],
+    "id": "pygmalion",
+    "nom": "Pygmalion",
+    "groupe": "Mortal",
+    "role": "The sculptor who loved his statue",
+    "resume": "**Pygmalion** is a sculptor on **Cyprus**. He carves an ivory woman so perfect that he falls in love with her, talks to her and brings her presents.\n\nAt the festival of **Aphrodite** he asks for a wife 'like my ivory girl'. The goddess understands, and the statue comes to life under his hands. In Ovid she has no name. 'Galatea' was added much later.",
+    "attributs": [
+      "The ivory statue",
+      "The sculptor's tools"
+    ],
+    "indices": [
+      "He gave shells to someone who could not say thank you.",
+      "His best work got up and walked.",
+      "Sculptor of Cyprus whose statue came to life."
+    ],
+    "lecon": "eros-psyche",
+    "sources": [
+      "Ovid, Metamorphoses 10.243-297"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "Faust, Part Two (1832)",
+        "type": "book",
+        "note": "Goethe borrows their names for an old couple whose home is destroyed by Faust's ambition."
+      }
+    ],
+    "id": "baucis-philemon",
+    "nom": "Baucis and Philemon",
+    "groupe": "Mortal",
+    "role": "The old couple who welcomed the gods",
+    "resume": "**Baucis** and **Philemon** are an old, poor couple in Phrygia. When **Zeus** and **Hermes** come disguised as travellers, a thousand houses stay shut. Theirs opens.\n\nThe gods flood the valley, turn the hut into a temple and offer them a wish. They ask to die in the same hour. At the end of their lives they become two trees, an oak and a linden, side by side.",
+    "attributs": [
+      "The wine bowl that stays full",
+      "The goose",
+      "An oak and a linden"
+    ],
+    "indices": [
+      "Their goose was saved by its guests.",
+      "They asked for only one hour together: the last.",
+      "The old couple who welcomed Zeus and Hermes."
+    ],
+    "lecon": "eros-psyche",
+    "sources": [
+      "Ovid, Metamorphoses 8.611-724"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "admetus"
+    ],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "The Silent Patient (2019)",
+        "type": "book",
+        "note": "Alicia, who has shot her husband and stopped speaking, calls her self-portrait Alcestis."
+      }
+    ],
+    "id": "alcestis",
+    "nom": "Alcestis",
+    "groupe": "Mortal",
+    "role": "The queen who died for her husband",
+    "resume": "**Alcestis** is a daughter of King Pelias. **Admetus** wins her with a chariot pulled by a lion and a boar, thanks to **Apollo**.\n\nWhen the Fates let Admetus live if someone dies for him, only Alcestis accepts. **Heracles** wrestles Death at her tomb and brings her back. In Apollodorus, some say **Persephone** sent her home. Plato says the gods themselves admired her.",
+    "attributs": [
+      "The veil",
+      "Three days of silence"
+    ],
+    "indices": [
+      "She came back and said nothing.",
+      "Everybody else refused. She did not.",
+      "Wife of Admetus, saved from Death by Heracles."
+    ],
+    "lecon": "asclepius",
+    "sources": [
+      "Euripides, Alcestis",
+      "Apollodorus, Library 1.9.15",
+      "Plato, Symposium 179b-d"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "alcestis"
+    ],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "admetus",
+    "nom": "Admetus",
+    "groupe": "Mortal",
+    "role": "King of Pherae, the mortal who employed Apollo",
+    "resume": "**Admetus** is the king of Pherae, in Thessaly. He sails on the Argo and joins the hunt for the Calydonian boar. For one year, **Apollo** is his servant, and the king treats him well.\n\nIn return the god saves him from an early death, but someone else must die in his place. His wife **Alcestis** does it. Admetus opens his door to **Heracles** even on that terrible day, and his guest pays him back in a big way.",
+    "attributs": [
+      "The chariot of the lion and the boar",
+      "An open door"
+    ],
+    "indices": [
+      "He once had a god looking after his cows.",
+      "His hospitality saved his wife.",
+      "King for whom Alcestis agreed to die."
+    ],
+    "lecon": "asclepius",
+    "sources": [
+      "Euripides, Alcestis",
+      "Apollodorus, Library 1.8.2, 1.9.14-16, 3.10.4"
+    ]
+  },
+  {
+    "autres_noms": [
+      "Melanion (in Apollodorus)"
+    ],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "atalanta"
+    ],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "hippomenes",
+    "nom": "Hippomenes",
+    "groupe": "Mortal",
+    "role": "The runner with three golden apples",
+    "resume": "**Hippomenes** watches young men lose the race against **Atalanta**, and their lives with it. He calls them fools, until he sees her run.\n\n**Aphrodite** gives him three **golden apples**, and he throws them one by one to slow Atalanta down. He wins, but he forgets to thank the goddess, and the couple is turned into lions. In Apollodorus the winner is called Melanion.",
+    "attributs": [
+      "Three golden apples"
+    ],
+    "indices": [
+      "He won by throwing his advantage away.",
+      "He forgot to say thank you.",
+      "The man who beat Atalanta with golden apples."
+    ],
+    "lecon": "atalanta-calydon",
+    "sources": [
+      "Ovid, Metamorphoses 10.560-707",
+      "Apollodorus, Library 3.9.2"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "melampus",
+    "nom": "Melampus",
+    "groupe": "Mortal",
+    "role": "The seer who understood animals",
+    "resume": "**Melampus** saves two young snakes, and they clean his ears while he sleeps. When he wakes up, he **understands the language of animals**.\n\nIn prison he hears woodworms say that the roof is about to fall. A vulture tells him how to cure a prince, and he wins the cattle his brother needs. Later he heals the daughters of King Proetus and asks for two thirds of the kingdom, for himself and his brother.",
+    "attributs": [
+      "The two snakes",
+      "The rusty knife"
+    ],
+    "indices": [
+      "Worms saved his life.",
+      "A vulture gave him medical advice.",
+      "The seer whose ears were cleaned by snakes."
+    ],
+    "lecon": "bellerophon-chimera",
+    "sources": [
+      "Apollodorus, Library 1.9.11-12, 2.2.2",
+      "Homer, Odyssey 15.225-242"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "alcyone"
+    ],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "ceyx",
+    "nom": "Ceyx",
+    "groupe": "Mortal",
+    "role": "King of Trachis, lost at sea",
+    "resume": "**Ceyx** is the king of Trachis and the son of the Morning Star. In Ovid he sails to consult an oracle, against the wishes of his wife **Alcyone**, and a storm sinks his ship. He dies with her name on his lips.\n\nThe gods change them both into kingfishers. In Apollodorus they are not so innocent: they called each other Zeus and Hera, and they were punished for it.",
+    "attributs": [
+      "The broken ship"
+    ],
+    "indices": [
+      "His father shines before sunrise.",
+      "He should have listened to his wife about the weather.",
+      "The drowned king who became a kingfisher."
+    ],
+    "lecon": "eros-psyche",
+    "sources": [
+      "Ovid, Metamorphoses 11.410-748",
+      "Apollodorus, Library 1.7.4"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": null,
+    "mere": null,
+    "conjoints": [
+      "ceyx"
+    ],
+    "enfants": [],
+    "monde": null,
+    "fiction": [
+      {
+        "work": "The Book of the Duchess (c. 1370)",
+        "type": "book",
+        "note": "Geoffrey Chaucer opens his dream poem with her story."
+      }
+    ],
+    "id": "alcyone",
+    "nom": "Alcyone",
+    "groupe": "Mortal",
+    "role": "The queen of the halcyon days",
+    "resume": "**Alcyone** is the daughter of **Aeolus**, lord of the winds, and the wife of **Ceyx**. She begs him not to sail, and prays to **Hera** for him long after he has drowned. **Morpheus** comes to tell her the truth in a dream.\n\nShe finds his body on the beach, jumps, and flies: she has become a **kingfisher**, and so does he. In the calm winter days when she sits on her nest, no wind blows. These are the 'halcyon days'.",
+    "attributs": [
+      "Kingfisher feathers",
+      "The calm winter sea"
+    ],
+    "indices": [
+      "Her father kept the winds at home.",
+      "A dream told her the truth.",
+      "The wife of Ceyx, who gave us the halcyon days."
+    ],
+    "lecon": "eros-psyche",
+    "sources": [
+      "Ovid, Metamorphoses 11.410-748",
+      "Apollodorus, Library 1.7.4"
+    ]
+  },
+  {
+    "autres_noms": [],
+    "pere": "apollo",
+    "mere": null,
+    "conjoints": [],
+    "enfants": [],
+    "monde": null,
+    "fiction": [],
+    "id": "aristaeus",
+    "nom": "Aristaeus",
+    "groupe": "God",
+    "role": "The beekeeper god, son of Apollo",
+    "resume": "**Aristaeus** is the son of **Apollo** and the nymph Cyrene. He is a god of the countryside, linked to bees, olives, cheese and flocks.\n\nIn Virgil, he chases **Eurydice** along a river, and she is killed by a snake. His bees die in return. He has to tie up **Proteus**, the shape-changing god of the sea, to learn why, and a sacrifice gives him new bees.",
+    "attributs": [
+      "Beehives",
+      "Olives and cheese"
+    ],
+    "indices": [
+      "He taught people very useful things to eat.",
+      "He had to hold on to a tiger, a snake and a fire.",
+      "The beekeeper who caused the death of Eurydice."
+    ],
+    "lecon": "asclepius",
+    "sources": [
+      "Virgil, Georgics 4.281-558",
+      "Pindar, Pythian 9.59-65"
+    ]
   }
 ]

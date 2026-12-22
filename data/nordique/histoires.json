@@ -934,5 +934,158 @@
         "note": "A Swedish opera that adapts the Hervor section of the saga, with Hervor as its lead character."
       }
     ]
+  },
+  {
+    "id": "why-the-sea-is-salt",
+    "titre": "Why the Sea Is Salt",
+    "accroche": "A sea-king steals a mill that can grind anything. He asks it for the dullest thing in the world.",
+    "temps": 2,
+    "texte": "The hall of King Frodi is burning. **Mysing**, a sea-king, a man with ships and no land, walks through the smoke and looks at what he has won. There is gold, of course. There is also a pair of enormous millstones, with two tall women standing beside them.\n\n\"What does it do?\" he asks.\n\n\"Whatever it is told,\" says **Menja**.\n\nMysing has the stones rolled on board. The mill is called **Grotti**, and it takes the whole crew and both women to move it. **Fenja and Menja** have just ground an army for one king's death. They are not set free. They have only changed masters.\n\nAt sea, Mysing thinks about what to ask for. Gold he already has. He is a practical man, and in the North there is one thing that everybody needs and nobody has enough of. Without it, the fish rots and the meat does not last the winter.\n\n\"Salt,\" he says. \"Grind me salt.\"\n\nSo the two giants lean on the handle, and the stones begin to turn. Salt pours out, white and dry. It covers the planks. It runs between the rowing benches and fills the bottom of the ship. The men laugh and dig their hands into it. The evening goes by, and the stones keep turning.\n\nAt midnight the women stop. \"Mysing,\" they call, \"are you not tired of salt yet?\"\n\nIt is a fair question. The ship lies low, and the waves are touching the rail. A wise man would look at the water. But Mysing has heard only one thing: that the slaves have stopped working.\n\n\"Keep grinding,\" he says.\n\nThey look at each other, and they grind.\n\nIt does not take long. The sea comes in over the side, quietly at first and then all at once, and the ship goes down with Mysing, his gold and his salt. The great mill sinks to the bottom, still turning.\n\nWhere it went down, the water runs into the eye of the millstone, round and round, and there is a whirlpool in that place to this day. And that, says Snorri, is when the sea became salt.\n\nHe does not say what happened to Fenja and Menja. But they were giants, and nobody ever found them.",
+    "le_savais_tu": "In Orkney and Shetland people told of two witches, Grotti Finnie and Grotti Minnie, who turned a mill under the sea and made the Swelkie, a whirlpool in the Pentland Firth. A Norwegian folktale, Why the Sea Is Salt, also has a magic mill that nobody can stop.",
+    "personnages": [
+      "fenja-menja"
+    ],
+    "lecon": "frodi-grotti",
+    "source": "Snorri's Edda, Skaldskaparmal",
+    "fiction": []
+  },
+  {
+    "id": "gefjon-ploughs-zealand",
+    "titre": "Gefjon Ploughs an Island",
+    "accroche": "A king offers a wandering woman as much land as she can plough in a day and a night. He should have asked to see her oxen.",
+    "temps": 3,
+    "texte": "King **Gylfi** ruled the land that is now called Sweden, and he was a friendly man who liked good company. One day a travelling woman came to his hall. She told stories, or perhaps she sang. The old book only says that she entertained him well, and that he wanted to thank her.\n\n\"I will give you land,\" said the king. \"As much as four oxen can plough in a day and a night.\"\n\nIt was a generous gift for a beggar. It would make a nice little farm.\n\nThe woman thanked him politely and went away to fetch her oxen. She went a long way north, all the way to **Jotunheim**, the land of the giants. Her name was **Gefjon**, and she was no beggar. She was one of the Aesir. In the land of the giants she had four sons, and their father was a giant. She turned the four of them into oxen and put them to the plough.\n\nThen she came back to Gylfi's kingdom and set the blade in the ground.\n\nIt did not scratch the soil. It went down, deeper and deeper, until it reached the roots of the land. The four oxen pulled, steam rising from their backs, and with a terrible noise the land came loose. They did not turn a furrow. They tore out a whole piece of the country and dragged it away westward, into the sea, and they did not stop until they reached a strait.\n\nThere Gefjon set the land down and fixed it in place. She gave it a name: **Zealand**. It is the largest island of Denmark, and Copenhagen stands on it now.\n\nBack in Sweden, King Gylfi looked at the place where his fields had been. There was a great hole in the ground, and water was running into it. It became a lake. And if you compare the two, says Snorri, you will see that the bays of the lake match the headlands of the island.\n\nGefjon settled in her new country. She married **Skjold**, a son of Odin, and they lived at Lejre. From Skjold came the kings of Denmark: Frodi with his mill, and later Hrolf Kraki with his champions.\n\nAs for Gylfi, he began to wonder how the Aesir could do such things. So he dressed up as an old man and set out for Asgard to ask them questions. But that is how another book begins.",
+    "le_savais_tu": "That other book is Gylfaginning, the first part of Snorri's Edda, where Gylfi's questions give us most of what we know about the Norse gods. In Copenhagen, the Gefion Fountain of 1908 shows the goddess driving her four oxen.",
+    "personnages": [
+      "gefjon",
+      "frodi"
+    ],
+    "lecon": "frodi-grotti",
+    "source": "Snorri's Edda, Gylfaginning ch. 1 (with a verse by Bragi the Old); Ynglinga saga, ch. 5 (Skjold and Lejre)",
+    "fiction": []
+  },
+  {
+    "id": "helgis-ride",
+    "titre": "Helgi's Ride from the Mound",
+    "accroche": "A servant sees the dead king riding home at dusk. She runs to tell the queen, and the queen runs to the grave.",
+    "temps": 3,
+    "texte": "It is evening. A servant girl walks past the burial mound of King **Helgi** and stops dead. Riders are coming out of the sky, a whole troop of them, straight toward the grave, and the king who was buried there is riding in front.\n\n\"Am I dreaming?\" she says aloud. \"Or is this the end of the world? You are dead men, and you ride your horses hard. Have you been allowed to come home?\"\n\n\"It is no dream,\" says Helgi, \"and not the end of the world. We have been allowed to come home.\"\n\nThe girl runs to find **Sigrun**. \"Go out to the mound,\" she says, \"if you want to see your husband. It is open. Helgi has come back. His wounds are bleeding, and he asks you to come and dry them.\"\n\nSigrun does not stop to think. She goes into the open grave. \"I am as glad to see you,\" she says, \"as the hungry hawks of Odin when they smell fresh meat, or when they see the first light of day, wet with dew. I will kiss you before you take off your bloody mail.\"\n\nThen she looks at him more closely. There is frost in his hair. He is wet all over with the dew of the dead, and his hands are as cold as ice. \"How can I cure you of this?\" she asks.\n\n\"It is you who does this to me,\" says Helgi. \"You cry bitter tears every night before you go to sleep, bright and golden one. Every one of them falls on my chest like blood, cold and heavy with sorrow. But let us drink good drinks tonight. Let nobody sing a sad song, even if you see the wounds on my chest. A king's daughter has come to sit with us, the dead.\"\n\nSigrun makes a bed in the mound. \"I will fall asleep in your arms,\" she says, \"as I would if you were alive.\"\n\n\"Now nothing is impossible any more,\" says Helgi.\n\nBefore the dawn he gets up. \"It is time to ride the red roads,\" he says. \"I must be west of the bridge of the sky before the rooster wakes the men of Valhalla.\"\n\nThe next evening Sigrun waits by the mound. The shadows grow long, and nobody comes. The girl begs her to go home, because the dead are stronger at night. Sigrun looks at the empty sky.\n\nHe never comes back. She does not live much longer.",
+    "le_savais_tu": "A ghost who asks a loved one to stop crying is found in many later songs. The Danish ballad of Sir Aage and Lady Else tells almost the same story: he comes to her from his grave and explains that her tears fill his coffin with blood.",
+    "personnages": [
+      "helgi",
+      "sigrun"
+    ],
+    "lecon": "helgi-sigrun",
+    "source": "Poetic Edda, Helgakvida Hundingsbana II",
+    "fiction": []
+  },
+  {
+    "id": "judgement-of-starkad",
+    "titre": "The Judgement of Starkad",
+    "accroche": "Two gods sit in judgement on one man. One gives him everything, and the other spoils every gift.",
+    "temps": 3,
+    "texte": "King **Vikar**'s fleet is stuck. The wind has been wrong for days. When the men ask the gods for a sign, the answer is that **Odin** wants a man hanged, chosen by lot. They draw lots, and it is the king's that comes out. Nobody knows what to say. They agree to talk about it in the morning.\n\nIn the middle of the night, **Starkad**, the king's best friend, is shaken awake by his foster-father, Grani Horsehair. \"Come with me,\" says the old man.\n\nThey row to an island and walk through a forest to a clearing. Eleven men sit there on eleven chairs. The twelfth is empty. The old man sits down in it, and the others greet him by his real name: Odin.\n\n\"We are here,\" he says, \"to judge the fate of Starkad.\"\n\n**Thor** speaks first. He hates the family: Starkad's grandmother once preferred a giant to him. \"He will have no children,\" says Thor. \"His line ends with him.\"\n\n\"Then I give him three lifetimes,\" says Odin.\n\n\"He will do a shameful deed in each of them.\"\n\n\"I give him the best weapons and clothes.\"\n\n\"He will never own land.\"\n\n\"He will have plenty of money.\"\n\n\"And never feel that he has enough.\"\n\n\"I give him victory in every battle.\"\n\n\"He will be badly wounded in every one.\"\n\n\"I give him the art of poetry.\"\n\n\"He will forget every poem he makes.\"\n\n\"Kings and great men will love him.\"\n\n\"And ordinary people,\" says Thor, \"will hate him, all of them.\"\n\nThe judges agree that all of it shall be so. On the way back, Odin names the price of his gifts. \"Now you will send me the king,\" he says, and he hands Starkad a spear that looks just like a reed.\n\nIn the morning Starkad has a clever idea. They will only pretend. He bends down a thin branch, ties a soft piece of calf's gut to it and puts the loop around the king's neck. \"There is your gallows,\" he says. \"It does not look dangerous.\" Vikar laughs and steps up on a tree stump.\n\nStarkad touches him with the reed. \"Now I give you to Odin,\" he says, and lets go of the branch.\n\nThe reed is a spear. The gut is a strong rope. The stump rolls away, and the branch flies up into the leaves, with the king.\n\nIt was Starkad's first shameful deed. He had two lifetimes left.",
+    "le_savais_tu": "This version comes from the longer text of Gautreks saga, written down in Iceland in the late Middle Ages. The Danish writer Saxo Grammaticus also knew Starkad around 1200, and says that some people thought he had been born with extra arms, which Thor tore off.",
+    "personnages": [
+      "starkad",
+      "odin",
+      "thor"
+    ],
+    "lecon": "helgi-sigrun",
+    "source": "Gautreks saga, ch. 7 (longer version)",
+    "fiction": [
+      {
+        "work": "The Boat of a Million Years by Poul Anderson (1989)",
+        "type": "book",
+        "note": "In one chapter Starkad appears as a man who simply does not grow old, like the heroes of the novel. Anderson turns the three lifetimes granted by Odin into a rare accident of birth."
+      }
+    ]
+  },
+  {
+    "id": "hott-and-the-beast",
+    "titre": "Hott and the Winged Beast",
+    "accroche": "The most frightened boy in Denmark hides behind a wall of bones. A stranger pulls him out and gives him a monster to face.",
+    "temps": 3,
+    "texte": "When **Bodvar Bjarki** walks into King Hrolf's hall for the first time, a hand is sticking out of a pile of bones in the corner. It is black with dirt.\n\nHe grabs it and pulls. Out comes a thin, shaking boy called **Hott**. \"Don't!\" the boy cries. \"You are breaking my shield!\" Every evening the king's men throw the bones from their dinner at him, for fun. He has built himself a wall with them.\n\nBodvar washes him and sits him down at his own side on the bench. The men start again. First come small bones. Then a huge one flies across the hall, straight at the two of them. Bodvar catches it in the air and throws it back, and the man who threw it falls down dead.\n\nKing **Hrolf** hears about it and is not even angry. He is ashamed of his men. He offers Bodvar a place, and Bodvar takes it, for himself and for Hott.\n\nThen Yule comes near, and the hall goes quiet. \"Two winters in a row a beast has come,\" Hott whispers. \"It has wings on its back. No weapon bites on it. The best men never come home.\" That night the king orders everybody to stay inside.\n\nBodvar goes out in secret, and he takes Hott along. When the boy sees the beast he screams that it is going to swallow him. Bodvar throws him down in the moss and tells him to be quiet. He goes forward alone. His sword sticks in its sheath. He tears at it, it comes free, and he drives it under the monster's shoulder, into the heart.\n\nThen he goes back for Hott. \"Drink,\" he says. The boy has to swallow two mouthfuls of the beast's blood and a piece of its heart. After that they wrestle, and they wrestle for a long time. \"You are strong now,\" says Bodvar. \"I do not think you will be afraid of the king's men any more.\"\n\nThey prop the dead beast up as if it were alive.\n\nIn the morning, the guards see it standing near the hall. Who will go? Nobody moves. \"Lend me your sword, my king,\" says Hott, \"and I will.\" He walks up to the monster and knocks it over with one blow.\n\nHrolf looks at Bodvar for a while. He is no fool. \"You have done more than kill a beast,\" he tells him. \"You have made a hero out of Hott.\" Then he gives the boy the sword with the golden hilt, and a new name to go with it: **Hjalti**, the Hilt.",
+    "le_savais_tu": "A hero comes from the land of the Geats to a Danish hall that a monster attacks at night: it sounds like Beowulf, the great Old English poem. Many scholars believe that the two stories are related, and Beowulf even mentions Hrolf, under the name Hrothulf.",
+    "personnages": [
+      "bodvar-bjarki",
+      "hjalti",
+      "hrolf-kraki"
+    ],
+    "lecon": "hrolf-kraki",
+    "source": "Hrolfs saga kraka, ch. 23 (the numbering varies)",
+    "fiction": [
+      {
+        "work": "Hrolf Kraki's Saga by Poul Anderson (1973)",
+        "type": "book",
+        "note": "The novel retells the arrival of Bodvar, the bones and the monster of Yule as part of the whole story of King Hrolf, close to the Icelandic saga."
+      }
+    ]
+  },
+  {
+    "id": "gold-on-fyris-plains",
+    "titre": "Gold on the Fyris Plains",
+    "accroche": "Twelve champions, one king and a hall on fire. The way out is paved with gold, quite literally.",
+    "temps": 2,
+    "texte": "King **Hrolf** rides into Uppsala with only twelve men. He has come to be paid. King **Adils** of Sweden borrowed his champions for a war, won it, and never gave them what he had promised.\n\nHrolf's mother **Yrsa**, who is married to Adils, comes out to welcome them. She takes them to a hall. Then servants arrive and put more wood on the fire, and more, and more again, until the clothes begin to burn on the backs of the guests.\n\n\"Is it true,\" asks a voice, \"that Hrolf and his champions run from neither fire nor iron?\" King Adils has come in to watch.\n\nHrolf gets up. \"Let us make the fire bigger in Adils's house,\" he says. He takes his shield and throws it on the flames. \"He does not run from the fire who jumps over it.\" And he jumps over it. His twelve champions do the same, one after the other. On the other side they pick up the men who have been feeding the fire, and throw them into it.\n\nAdils has already left.\n\nYrsa comes running with a horn full of gold. On top lies a big ring called **Sviagris**, the treasure of the Swedish kings. \"Take it and go,\" she says to her son. \"Ride!\"\n\nThey ride out over the plains by the river Fyris. When they look back, the road behind them is full of armed men on horses, and they are getting closer.\n\nHrolf puts his right hand in the horn and throws the gold over the road, in great handfuls, like a farmer sowing seed. It shines all along the way. The Swedes see it. One stops, then ten, then all of them, and they jump down from their saddles to pick it up.\n\nKing Adils shouts at them to ride on. He himself does not stop. His horse Slongvir is the fastest of all, and soon he is right behind the Danes, alone.\n\nSo Hrolf takes the ring Sviagris and throws it down on the road in front of him.\n\nAdils looks at the ring. He slows down. He leans out of the saddle, bends low, and tries to catch it with the point of his spear.\n\nHrolf turns his horse around and looks at him. \"Now I have made him bend down like a pig,\" he says, \"the most powerful man in Sweden.\"\n\nAnd he rides home.",
+    "le_savais_tu": "This is why gold is called \"Kraki's seed\" in the poetry of the skalds. The later Hrolfs saga kraka is rougher: there Hrolf also strikes the bending king from behind with his sword Skofnung, and takes the ring back.",
+    "personnages": [
+      "hrolf-kraki"
+    ],
+    "lecon": "hrolf-kraki",
+    "source": "Snorri's Edda, Skaldskaparmal",
+    "fiction": []
+  },
+  {
+    "id": "neither-dressed-nor-undressed",
+    "titre": "Neither Dressed nor Undressed",
+    "accroche": "A king sends an impossible order to a farm girl covered in tar. She arrives with a fishing net, a leek and a dog.",
+    "temps": 3,
+    "texte": "The bread is burned black. King **Ragnar** looks at it, then at his cooks. \"What happened?\"\n\nThey were baking on the shore, they say, near a small farm in Norway. Then a girl came out to bring in the goats, and none of them looked at the fire again. She is as beautiful as Thora was, they swear, your wife who died.\n\nRagnar does not believe it. But he is curious, and he is not looking for a pretty face alone. He sends her a message.\n\n\"Tell her to come to my ship,\" he says. \"She must be neither dressed nor undressed. She must be neither hungry nor fed. And she must not come alone, but nobody may come with her.\"\n\nThe old woman at the farm hears the message and shakes her head. \"Your king has lost his mind,\" she says. The girl, whom everyone calls **Kraka**, the crow, thinks it over for a moment. \"He must have a reason,\" she says. \"Tell him I will come tomorrow.\"\n\nShe has washed the tar out of her hair. It is long and shines like silk, and it reaches down to the ground. In the morning she wraps herself in a fishing net and lets her hair fall over it like a cloak. That is not dressed, but nobody can call her undressed. She takes one bite of a leek, so that her breath smells of it: that is no meal, but she has not come without eating. And she calls the farm dog, which trots along beside her. She is not alone, and no human being is with her.\n\nRagnar watches her walk down to the ship. \"Who are you?\" he calls. She answers him in verse.\n\nHe asks her on board. She wants a promise of safety first, for herself and the dog. He gives it. But when he stretches out his hand to her, the dog bites it, and his men kill the animal on the spot. So the promise is broken before she has even sat down.\n\nRagnar offers her a dress embroidered with gold. It belonged to Thora. Kraka refuses it. \"I am called Crow,\" she says, \"and I walk along the shore with goats, in clothes as black as coal. That dress is not for me.\" If he still wants her when he has finished his journey, he can come back.\n\nHe comes back.\n\nOnly years later does he learn whom he married: **Aslaug**, the daughter of Sigurd the dragon-slayer.",
+    "le_savais_tu": "The girl who answers an impossible order with a net, a small bite and an animal is known in folktales all over Europe. The Brothers Grimm have her too, in \"The Peasant's Wise Daughter\", and they noticed the likeness to Aslaug themselves.",
+    "personnages": [
+      "aslaug",
+      "ragnar"
+    ],
+    "lecon": "ragnar-aslaug",
+    "source": "Ragnars saga lodbrokar, ch. 5-6",
+    "fiction": [
+      {
+        "work": "Vikings (2013-2020)",
+        "type": "series",
+        "note": "Ragnar sends Aslaug almost the same riddle at the end of the first season, and she solves it before they meet. In the series she calls herself a princess from the start and is not a farm girl in disguise."
+      },
+      {
+        "work": "The Fostering of Aslaug by William Morris (1870)",
+        "type": "book",
+        "note": "One of the poems of The Earthly Paradise. Morris tells the story of the hidden child and Ragnar as a gentle romance and leaves out the darker parts of the saga."
+      }
+    ]
+  },
+  {
+    "id": "barrow-of-kar",
+    "titre": "The Barrow of Kar the Old",
+    "accroche": "A blue fire burns on a headland at night. For Grettir it means only one thing: somebody down there has treasure.",
+    "temps": 3,
+    "texte": "Long before he meets Glam, young **Grettir** spends a winter in Norway, on an island called Haramarsey. He is bored, and everybody finds him difficult. One evening he sees a fire shoot up on the headland.\n\n\"In my country,\" he says, \"people would say that there is a treasure under that.\"\n\n\"The man who guards it is not one you want to meet,\" answers a farmer named **Audun**. Under the headland lies **Kar the Old**, the father of the lord of the island. Since he died he has walked, and he has scared away all the other farmers. Only those his son protects are left in peace.\n\n\"Good,\" says Grettir. \"Bring a rope and some tools.\"\n\nHe digs all day. In the evening he breaks through the roof beams, ties the rope to a post and lets himself down. Audun holds the other end. Inside it is pitch black, and it smells terrible. Grettir feels around him with his hands. Horse bones. A chair. The shoulders of a man sitting in it, with his feet on a chest of silver.\n\nGrettir takes as much as he can carry. He is halfway back to the rope when something grabs him, and it is very strong.\n\nThey let the treasure fall. They fight from one side of the grave to the other, over the bones of the horse, now one on his knees, now the other. Up on the mound, Audun hears the noise. He drops the rope and runs for his life. At last Kar falls backward with a crash. Grettir draws his sword, a gift from his mother, cuts off the dead man's head and lays it against his thigh, so that he will never walk again.\n\nHe pulls on the rope, and it comes down on him. He has to climb out of the grave by himself, with the treasure on his back.\n\nIn the hall, **Thorfinn**, the lord of the island, looks at the things on the table. They came from his own father's grave. He is not very angry: treasure hidden in the ground does nobody any good. But one piece makes him go silent, a fine short sword. \"My father never gave me that while he lived,\" he says. \"You will have to do something great before you get it from me.\"\n\nLater that winter Grettir does it. While Thorfinn is away, he saves the farm from a gang of berserkers. He carries that short sword for the rest of his life.",
+    "le_savais_tu": "Putting the head next to the dead man's thigh is how you stop a corpse from walking in several sagas, and Grettir will do the same to Glam. When William Morris and Eirikur Magnusson translated this scene in 1869, they called Kar a \"barrow-wight\", a word Tolkien later made famous.",
+    "personnages": [
+      "grettir"
+    ],
+    "lecon": "grettir-glam",
+    "source": "Grettis saga Asmundarsonar, ch. 18-19",
+    "fiction": [
+      {
+        "work": "The Northman (2022)",
+        "type": "film",
+        "note": "Prince Amleth goes down into a burial mound at night and wins a magic sword from the dead warrior who sits there. The scene follows this kind of saga episode closely, though the film's hero comes from the legend of Amleth."
+      },
+      {
+        "work": "The Elder Scrolls V: Skyrim (2011)",
+        "type": "game",
+        "note": "Exploring an old Nord barrow, waking the draugr inside and leaving with its treasure is a large part of the game. It is Grettir's evening on the headland, repeated dozens of times."
+      }
+    ]
   }
 ]

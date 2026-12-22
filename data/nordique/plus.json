@@ -1,356 +1,462 @@
 {
- "suites": [
-  {
-   "titre": "The making of the world",
-   "lien": "lecon-creation",
-   "etapes": [
-    "Ginnungagap yawns between fire and ice",
-    "Ymir comes to life in the melting frost",
-    "Audhumla licks Buri out of the salty ice",
-    "Odin and his brothers kill Ymir",
-    "The gods build the world from his body"
-   ]
-  },
-  {
-   "titre": "The wall of Asgard",
-   "lien": "histoire-muraille-asgard",
-   "etapes": [
-    "A builder offers to raise a wall around Asgard",
-    "He asks for Freyja, the sun and the moon as payment",
-    "His stallion Svadilfari makes the work go far too fast",
-    "Loki turns into a mare and lures the stallion away",
-    "Thor kills the builder",
-    "Loki gives birth to Sleipnir"
-   ]
-  },
-  {
-   "titre": "The treasures of the dwarves",
-   "lien": "histoire-tresors-nains",
-   "etapes": [
-    "Loki cuts off Sif's hair",
-    "The sons of Ivaldi make new hair of gold",
-    "Loki bets his head against Brokk and Eitri",
-    "A fly stings Brokk, and Mjolnir gets a short handle",
-    "The gods judge Mjolnir the best gift of all",
-    "Brokk sews Loki's lips shut"
-   ]
-  },
-  {
-   "titre": "The binding of Fenrir",
-   "lien": "histoire-fenrir-enchaine",
-   "etapes": [
-    "The gods raise the wolf cub in Asgard",
-    "Fenrir breaks two iron chains",
-    "The dwarves make the ribbon Gleipnir",
-    "Tyr puts his hand in the wolf's mouth",
-    "Gleipnir holds, and Tyr loses his hand"
-   ]
-  },
-  {
-   "titre": "Thor the bride",
-   "lien": "histoire-thor-mariee",
-   "etapes": [
-    "Thor wakes up and his hammer is gone",
-    "Thrym asks for Freyja as his price",
-    "Heimdall suggests dressing Thor as the bride",
-    "The bride eats an ox and eight salmon",
-    "The hammer is laid in the bride's lap",
-    "Thor kills Thrym and his household"
-   ]
-  },
-  {
-   "titre": "The apples of Idunn",
-   "lien": "histoire-pommes-idunn",
-   "etapes": [
-    "An eagle stops the gods' ox from cooking",
-    "Loki is dragged through the air and swears an oath",
-    "Loki lures Idunn out of Asgard",
-    "The gods grow old and grey",
-    "Loki flies back with Idunn turned into a nut",
-    "Thjazi burns above the walls of Asgard"
-   ]
-  },
-  {
-   "titre": "The mead of poetry",
-   "lien": "histoire-hydromel-poesie",
-   "etapes": [
-    "The gods make Kvasir from their spittle",
-    "Two dwarves kill Kvasir and brew mead from his blood",
-    "The giant Suttung takes the mead",
-    "Odin spends three nights with Gunnlod",
-    "Odin drinks it all and flies off as an eagle"
-   ]
-  },
-  {
-   "titre": "The death of Baldr",
-   "lien": "histoire-hermod-chez-hel",
-   "etapes": [
-    "Baldr has dark dreams",
-    "Frigg makes everything swear not to harm him",
-    "Loki learns that the mistletoe did not swear",
-    "Hod throws the mistletoe",
-    "Hermod rides to Hel to beg for Baldr",
-    "One giantess refuses to weep, so Baldr stays in Hel"
-   ]
-  },
-  {
-   "titre": "Ragnarok",
-   "lien": "lecon-ragnarok",
-   "etapes": [
-    "Three winters come with no summer between",
-    "The wolf swallows the sun",
-    "Heimdall blows the Gjallarhorn",
-    "Fenrir swallows Odin",
-    "Surt sets the world on fire",
-    "A green earth rises from the sea"
-   ]
-  },
-  {
-   "titre": "Sigurd and the dragon",
-   "lien": "histoire-fafnirs-heart",
-   "etapes": [
-    "Regin forges Gram from the broken sword",
-    "Sigurd digs pits on the dragon's path",
-    "Sigurd stabs Fafnir from below",
-    "He tastes the heart and understands the birds",
-    "Sigurd kills Regin",
-    "He loads the gold on Grani"
-   ]
-  },
-  {
-   "titre": "Brynhild and Gudrun",
-   "lien": "lecon-brynhild",
-   "etapes": [
-    "Sigurd wakes Brynhild on the mountain",
-    "Grimhild's drink makes him forget her",
-    "Sigurd marries Gudrun",
-    "He rides through the fire in Gunnar's shape",
-    "The two queens quarrel over the ring",
-    "Sigurd is murdered"
-   ]
-  },
-  {
-   "titre": "The revenge of Volund",
-   "lien": "histoire-volund-escape",
-   "etapes": [
-    "Volund's swan-maiden wife flies away",
-    "King Nidud captures him in his sleep",
-    "He is hamstrung and left on an island",
-    "He kills the king's two sons",
-    "He takes to the air and laughs"
-   ]
-  }
- ],
- "glossaire": [
-  {
-   "mot": "Aesir",
-   "original": "Æsir",
-   "pron": "EYE-seer",
-   "sens": "The main family of gods: Odin, Thor, Frigg, Tyr. One of them is an \"Ass\".",
-   "lien": "groupe-aesir"
-  },
-  {
-   "mot": "Vanir",
-   "original": "Vanir",
-   "pron": "VAH-neer",
-   "sens": "The other family of gods, tied to wealth and fertility: Njord, Freyr, Freyja.",
-   "lien": "groupe-vanir"
-  },
-  {
-   "mot": "Jotunn",
-   "original": "jǫtunn",
-   "pron": "YUH-tun",
-   "sens": "Usually translated \"giant\", but many are the size of the gods, and marry them.",
-   "lien": "groupe-giant"
-  },
-  {
-   "mot": "Ragnarok",
-   "original": "Ragnarǫk",
-   "pron": "RAG-na-ruk",
-   "sens": "\"Fate of the gods\": the last battle and the end of the world. A later form, Ragnarøkkr, means \"twilight of the gods\".",
-   "lien": "lecon-ragnarok"
-  },
-  {
-   "mot": "Yggdrasil",
-   "original": "Yggdrasill",
-   "pron": "IG-dra-sil",
-   "sens": "The ash tree at the centre of the worlds. Usually explained as \"Ygg's horse\", Ygg being a name of Odin.",
-   "lien": "carte"
-  },
-  {
-   "mot": "Ginnungagap",
-   "original": "Ginnungagap",
-   "pron": "GIN-noon-ga-gap",
-   "sens": "The great void that exists before the world.",
-   "lien": "lecon-creation"
-  },
-  {
-   "mot": "Valhalla",
-   "original": "Valhǫll",
-   "pron": "VAL-hul",
-   "sens": "\"Hall of the slain\", where Odin welcomes half of the dead in battle.",
-   "lien": "perso-odin"
-  },
-  {
-   "mot": "Folkvang",
-   "original": "Fólkvangr",
-   "pron": "FOLK-vang-r",
-   "sens": "Freyja's field, where the other half of the slain go.",
-   "lien": "perso-freyja"
-  },
-  {
-   "mot": "Einherjar",
-   "original": "einherjar",
-   "pron": "AYN-her-yar",
-   "sens": "The dead warriors who train in Valhalla until Ragnarok.",
-   "lien": "lecon-ragnarok"
-  },
-  {
-   "mot": "Valkyrie",
-   "original": "valkyrja",
-   "pron": "VAL-kur-ya",
-   "sens": "\"Chooser of the slain\": women who pick who dies in battle.",
-   "lien": "perso-valkyries"
-  },
-  {
-   "mot": "Norn",
-   "original": "norn",
-   "pron": "norn",
-   "sens": "One of the women who decide the fate of each person.",
-   "lien": "perso-nornes"
-  },
-  {
-   "mot": "Seidr",
-   "original": "seiðr",
-   "pron": "SAY-thr",
-   "sens": "A form of magic linked to fate, taught to the Aesir by Freyja.",
-   "lien": "perso-freyja"
-  },
-  {
-   "mot": "Galdr",
-   "original": "galdr",
-   "pron": "GAL-dr",
-   "sens": "Magic by sung or spoken charms.",
-   "lien": "perso-odin"
-  },
-  {
-   "mot": "Rune",
-   "original": "rún",
-   "pron": "roon",
-   "sens": "A letter of the old alphabet. The word also means \"secret\".",
-   "lien": "runes"
-  },
-  {
-   "mot": "Mjolnir",
-   "original": "Mjǫllnir",
-   "pron": "MYUL-nir",
-   "sens": "Thor's hammer. The meaning of the name is debated.",
-   "lien": "histoire-tresors-nains"
-  },
-  {
-   "mot": "Gungnir",
-   "original": "Gungnir",
-   "pron": "GOONG-nir",
-   "sens": "Odin's spear, made by the sons of Ivaldi.",
-   "lien": "histoire-tresors-nains"
-  },
-  {
-   "mot": "Draupnir",
-   "original": "Draupnir",
-   "pron": "DROWP-nir",
-   "sens": "\"Dripper\": the ring from which eight others drip every ninth night.",
-   "lien": "histoire-tresors-nains"
-  },
-  {
-   "mot": "Brisingamen",
-   "original": "Brísingamen",
-   "pron": "BREE-sing-a-men",
-   "sens": "Freyja's famous necklace.",
-   "lien": "histoire-brisingamen"
-  },
-  {
-   "mot": "Gleipnir",
-   "original": "Gleipnir",
-   "pron": "GLAYP-nir",
-   "sens": "The ribbon that binds Fenrir, made of six impossible things.",
-   "lien": "histoire-fenrir-enchaine"
-  },
-  {
-   "mot": "Gjallarhorn",
-   "original": "Gjallarhorn",
-   "pron": "GYAL-lar-horn",
-   "sens": "Heimdall's horn, heard in all the worlds.",
-   "lien": "perso-heimdall"
-  },
-  {
-   "mot": "Bifrost",
-   "original": "Bifrǫst",
-   "pron": "BIV-rust",
-   "sens": "The burning rainbow bridge that leads to the gods.",
-   "lien": "perso-heimdall"
-  },
-  {
-   "mot": "Fimbulwinter",
-   "original": "fimbulvetr",
-   "pron": "FIM-bul-vet-r",
-   "sens": "\"Mighty winter\": three winters in a row, just before Ragnarok.",
-   "lien": "lecon-ragnarok"
-  },
-  {
-   "mot": "Hel",
-   "original": "Hel",
-   "pron": "hel",
-   "sens": "Both the realm of the dead and the woman who rules it. Not a place of punishment by fire.",
-   "lien": "perso-hel"
-  },
-  {
-   "mot": "Jormungand",
-   "original": "Jǫrmungandr",
-   "pron": "YUR-mun-gand-r",
-   "sens": "The Midgard Serpent, which circles the whole world.",
-   "lien": "perso-jormungand"
-  },
-  {
-   "mot": "Hamingja",
-   "original": "hamingja",
-   "pron": "HAH-ming-ya",
-   "sens": "The luck of a person or a family, sometimes seen as a guardian spirit.",
-   "lien": "sources"
-  },
-  {
-   "mot": "Skald",
-   "original": "skáld",
-   "pron": "skawld",
-   "sens": "A court poet, who composed very precise and difficult verse.",
-   "lien": "histoire-hydromel-poesie"
-  },
-  {
-   "mot": "Kenning",
-   "original": "kenning",
-   "pron": "KEN-ning",
-   "sens": "A poetic riddle-name, such as \"Sif's hair\" for gold.",
-   "lien": "histoire-tresors-nains"
-  },
-  {
-   "mot": "Edda",
-   "original": "Edda",
-   "pron": "ED-da",
-   "sens": "Name of two Icelandic works of the 13th century: the Prose Edda of Snorri, and the collection of older poems called the Poetic Edda.",
-   "lien": "sources"
-  },
-  {
-   "mot": "Saga",
-   "original": "saga",
-   "pron": "SAH-ga",
-   "sens": "\"What is said\": a long prose story from medieval Iceland.",
-   "lien": "lecon-volsungs"
-  },
-  {
-   "mot": "Berserk",
-   "original": "berserkr",
-   "pron": "BER-serk-r",
-   "sens": "A warrior who fights in a wild rage. The word probably means \"bear-shirt\".",
-   "lien": "lecon-hervor-tyrfing"
-  }
- ]
+  "suites": [
+    {
+      "titre": "The making of the world",
+      "lien": "lecon-creation",
+      "etapes": [
+        "Ginnungagap yawns between fire and ice",
+        "Ymir comes to life in the melting frost",
+        "Audhumla licks Buri out of the salty ice",
+        "Odin and his brothers kill Ymir",
+        "The gods build the world from his body"
+      ]
+    },
+    {
+      "titre": "The wall of Asgard",
+      "lien": "histoire-muraille-asgard",
+      "etapes": [
+        "A builder offers to raise a wall around Asgard",
+        "He asks for Freyja, the sun and the moon as payment",
+        "His stallion Svadilfari makes the work go far too fast",
+        "Loki turns into a mare and lures the stallion away",
+        "Thor kills the builder",
+        "Loki gives birth to Sleipnir"
+      ]
+    },
+    {
+      "titre": "The treasures of the dwarves",
+      "lien": "histoire-tresors-nains",
+      "etapes": [
+        "Loki cuts off Sif's hair",
+        "The sons of Ivaldi make new hair of gold",
+        "Loki bets his head against Brokk and Eitri",
+        "A fly stings Brokk, and Mjolnir gets a short handle",
+        "The gods judge Mjolnir the best gift of all",
+        "Brokk sews Loki's lips shut"
+      ]
+    },
+    {
+      "titre": "The binding of Fenrir",
+      "lien": "histoire-fenrir-enchaine",
+      "etapes": [
+        "The gods raise the wolf cub in Asgard",
+        "Fenrir breaks two iron chains",
+        "The dwarves make the ribbon Gleipnir",
+        "Tyr puts his hand in the wolf's mouth",
+        "Gleipnir holds, and Tyr loses his hand"
+      ]
+    },
+    {
+      "titre": "Thor the bride",
+      "lien": "histoire-thor-mariee",
+      "etapes": [
+        "Thor wakes up and his hammer is gone",
+        "Thrym asks for Freyja as his price",
+        "Heimdall suggests dressing Thor as the bride",
+        "The bride eats an ox and eight salmon",
+        "The hammer is laid in the bride's lap",
+        "Thor kills Thrym and his household"
+      ]
+    },
+    {
+      "titre": "The apples of Idunn",
+      "lien": "histoire-pommes-idunn",
+      "etapes": [
+        "An eagle stops the gods' ox from cooking",
+        "Loki is dragged through the air and swears an oath",
+        "Loki lures Idunn out of Asgard",
+        "The gods grow old and grey",
+        "Loki flies back with Idunn turned into a nut",
+        "Thjazi burns above the walls of Asgard"
+      ]
+    },
+    {
+      "titre": "The mead of poetry",
+      "lien": "histoire-hydromel-poesie",
+      "etapes": [
+        "The gods make Kvasir from their spittle",
+        "Two dwarves kill Kvasir and brew mead from his blood",
+        "The giant Suttung takes the mead",
+        "Odin spends three nights with Gunnlod",
+        "Odin drinks it all and flies off as an eagle"
+      ]
+    },
+    {
+      "titre": "The death of Baldr",
+      "lien": "histoire-hermod-chez-hel",
+      "etapes": [
+        "Baldr has dark dreams",
+        "Frigg makes everything swear not to harm him",
+        "Loki learns that the mistletoe did not swear",
+        "Hod throws the mistletoe",
+        "Hermod rides to Hel to beg for Baldr",
+        "One giantess refuses to weep, so Baldr stays in Hel"
+      ]
+    },
+    {
+      "titre": "Ragnarok",
+      "lien": "lecon-ragnarok",
+      "etapes": [
+        "Three winters come with no summer between",
+        "The wolf swallows the sun",
+        "Heimdall blows the Gjallarhorn",
+        "Fenrir swallows Odin",
+        "Surt sets the world on fire",
+        "A green earth rises from the sea"
+      ]
+    },
+    {
+      "titre": "Sigurd and the dragon",
+      "lien": "histoire-fafnirs-heart",
+      "etapes": [
+        "Regin forges Gram from the broken sword",
+        "Sigurd digs pits on the dragon's path",
+        "Sigurd stabs Fafnir from below",
+        "He tastes the heart and understands the birds",
+        "Sigurd kills Regin",
+        "He loads the gold on Grani"
+      ]
+    },
+    {
+      "titre": "Brynhild and Gudrun",
+      "lien": "lecon-brynhild",
+      "etapes": [
+        "Sigurd wakes Brynhild on the mountain",
+        "Grimhild's drink makes him forget her",
+        "Sigurd marries Gudrun",
+        "He rides through the fire in Gunnar's shape",
+        "The two queens quarrel over the ring",
+        "Sigurd is murdered"
+      ]
+    },
+    {
+      "titre": "The revenge of Volund",
+      "lien": "histoire-volund-escape",
+      "etapes": [
+        "Volund's swan-maiden wife flies away",
+        "King Nidud captures him in his sleep",
+        "He is hamstrung and left on an island",
+        "He kills the king's two sons",
+        "He takes to the air and laughs"
+      ]
+    },
+    {
+      "titre": "The mill Grotti",
+      "lien": "lecon-frodi-grotti",
+      "etapes": [
+        "Frodi buys two strong slaves in Sweden",
+        "Fenja and Menja grind gold and peace",
+        "The king refuses to let them sleep",
+        "They grind an army against him",
+        "Mysing carries off the mill on his ship",
+        "The ship sinks and the sea turns salt"
+      ]
+    },
+    {
+      "titre": "The fate of Hrolf Kraki",
+      "lien": "lecon-hrolf-kraki",
+      "etapes": [
+        "Bodvar pulls Hott out of the pile of bones",
+        "Hrolf sows gold on the plains of Fyris",
+        "Hrolf refuses the weapons of the farmer Hrani",
+        "Skuld hides an army and attacks at Yule",
+        "Hjalti wakes Bodvar, and the great bear vanishes",
+        "Hrolf falls with his champions around him"
+      ]
+    },
+    {
+      "titre": "The curse of Glam",
+      "lien": "lecon-grettir-glam",
+      "etapes": [
+        "Glam eats on a day of fasting",
+        "He is found dead in the snow",
+        "He rides the roof of the farm at night",
+        "Grettir wrestles him out through the door",
+        "Glam opens his eyes and speaks his curse",
+        "Grettir dies an outlaw on Drangey"
+      ]
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "Aesir",
+      "original": "Æsir",
+      "pron": "EYE-seer",
+      "sens": "The main family of gods: Odin, Thor, Frigg, Tyr. One of them is an \"Ass\".",
+      "lien": "groupe-aesir"
+    },
+    {
+      "mot": "Vanir",
+      "original": "Vanir",
+      "pron": "VAH-neer",
+      "sens": "The other family of gods, tied to wealth and fertility: Njord, Freyr, Freyja.",
+      "lien": "groupe-vanir"
+    },
+    {
+      "mot": "Jotunn",
+      "original": "jǫtunn",
+      "pron": "YUH-tun",
+      "sens": "Usually translated \"giant\", but many are the size of the gods, and marry them.",
+      "lien": "groupe-giant"
+    },
+    {
+      "mot": "Ragnarok",
+      "original": "Ragnarǫk",
+      "pron": "RAG-na-ruk",
+      "sens": "\"Fate of the gods\": the last battle and the end of the world. A later form, Ragnarøkkr, means \"twilight of the gods\".",
+      "lien": "lecon-ragnarok"
+    },
+    {
+      "mot": "Yggdrasil",
+      "original": "Yggdrasill",
+      "pron": "IG-dra-sil",
+      "sens": "The ash tree at the centre of the worlds. Usually explained as \"Ygg's horse\", Ygg being a name of Odin.",
+      "lien": "carte"
+    },
+    {
+      "mot": "Ginnungagap",
+      "original": "Ginnungagap",
+      "pron": "GIN-noon-ga-gap",
+      "sens": "The great void that exists before the world.",
+      "lien": "lecon-creation"
+    },
+    {
+      "mot": "Valhalla",
+      "original": "Valhǫll",
+      "pron": "VAL-hul",
+      "sens": "\"Hall of the slain\", where Odin welcomes half of the dead in battle.",
+      "lien": "perso-odin"
+    },
+    {
+      "mot": "Folkvang",
+      "original": "Fólkvangr",
+      "pron": "FOLK-vang-r",
+      "sens": "Freyja's field, where the other half of the slain go.",
+      "lien": "perso-freyja"
+    },
+    {
+      "mot": "Einherjar",
+      "original": "einherjar",
+      "pron": "AYN-her-yar",
+      "sens": "The dead warriors who train in Valhalla until Ragnarok.",
+      "lien": "lecon-ragnarok"
+    },
+    {
+      "mot": "Valkyrie",
+      "original": "valkyrja",
+      "pron": "VAL-kur-ya",
+      "sens": "\"Chooser of the slain\": women who pick who dies in battle.",
+      "lien": "perso-valkyries"
+    },
+    {
+      "mot": "Norn",
+      "original": "norn",
+      "pron": "norn",
+      "sens": "One of the women who decide the fate of each person.",
+      "lien": "perso-nornes"
+    },
+    {
+      "mot": "Seidr",
+      "original": "seiðr",
+      "pron": "SAY-thr",
+      "sens": "A form of magic linked to fate, taught to the Aesir by Freyja.",
+      "lien": "perso-freyja"
+    },
+    {
+      "mot": "Galdr",
+      "original": "galdr",
+      "pron": "GAL-dr",
+      "sens": "Magic by sung or spoken charms.",
+      "lien": "perso-odin"
+    },
+    {
+      "mot": "Rune",
+      "original": "rún",
+      "pron": "roon",
+      "sens": "A letter of the old alphabet. The word also means \"secret\".",
+      "lien": "runes"
+    },
+    {
+      "mot": "Mjolnir",
+      "original": "Mjǫllnir",
+      "pron": "MYUL-nir",
+      "sens": "Thor's hammer. The meaning of the name is debated.",
+      "lien": "histoire-tresors-nains"
+    },
+    {
+      "mot": "Gungnir",
+      "original": "Gungnir",
+      "pron": "GOONG-nir",
+      "sens": "Odin's spear, made by the sons of Ivaldi.",
+      "lien": "histoire-tresors-nains"
+    },
+    {
+      "mot": "Draupnir",
+      "original": "Draupnir",
+      "pron": "DROWP-nir",
+      "sens": "\"Dripper\": the ring from which eight others drip every ninth night.",
+      "lien": "histoire-tresors-nains"
+    },
+    {
+      "mot": "Brisingamen",
+      "original": "Brísingamen",
+      "pron": "BREE-sing-a-men",
+      "sens": "Freyja's famous necklace.",
+      "lien": "histoire-brisingamen"
+    },
+    {
+      "mot": "Gleipnir",
+      "original": "Gleipnir",
+      "pron": "GLAYP-nir",
+      "sens": "The ribbon that binds Fenrir, made of six impossible things.",
+      "lien": "histoire-fenrir-enchaine"
+    },
+    {
+      "mot": "Gjallarhorn",
+      "original": "Gjallarhorn",
+      "pron": "GYAL-lar-horn",
+      "sens": "Heimdall's horn, heard in all the worlds.",
+      "lien": "perso-heimdall"
+    },
+    {
+      "mot": "Bifrost",
+      "original": "Bifrǫst",
+      "pron": "BIV-rust",
+      "sens": "The burning rainbow bridge that leads to the gods.",
+      "lien": "perso-heimdall"
+    },
+    {
+      "mot": "Fimbulwinter",
+      "original": "fimbulvetr",
+      "pron": "FIM-bul-vet-r",
+      "sens": "\"Mighty winter\": three winters in a row, just before Ragnarok.",
+      "lien": "lecon-ragnarok"
+    },
+    {
+      "mot": "Hel",
+      "original": "Hel",
+      "pron": "hel",
+      "sens": "Both the realm of the dead and the woman who rules it. Not a place of punishment by fire.",
+      "lien": "perso-hel"
+    },
+    {
+      "mot": "Jormungand",
+      "original": "Jǫrmungandr",
+      "pron": "YUR-mun-gand-r",
+      "sens": "The Midgard Serpent, which circles the whole world.",
+      "lien": "perso-jormungand"
+    },
+    {
+      "mot": "Hamingja",
+      "original": "hamingja",
+      "pron": "HAH-ming-ya",
+      "sens": "The luck of a person or a family, sometimes seen as a guardian spirit.",
+      "lien": "sources"
+    },
+    {
+      "mot": "Skald",
+      "original": "skáld",
+      "pron": "skawld",
+      "sens": "A court poet, who composed very precise and difficult verse.",
+      "lien": "histoire-hydromel-poesie"
+    },
+    {
+      "mot": "Kenning",
+      "original": "kenning",
+      "pron": "KEN-ning",
+      "sens": "A poetic riddle-name, such as \"Sif's hair\" for gold.",
+      "lien": "histoire-tresors-nains"
+    },
+    {
+      "mot": "Edda",
+      "original": "Edda",
+      "pron": "ED-da",
+      "sens": "Name of two Icelandic works of the 13th century: the Prose Edda of Snorri, and the collection of older poems called the Poetic Edda.",
+      "lien": "sources"
+    },
+    {
+      "mot": "Saga",
+      "original": "saga",
+      "pron": "SAH-ga",
+      "sens": "\"What is said\": a long prose story from medieval Iceland.",
+      "lien": "lecon-volsungs"
+    },
+    {
+      "mot": "Berserk",
+      "original": "berserkr",
+      "pron": "BER-serk-r",
+      "sens": "A warrior who fights in a wild rage. The word probably means \"bear-shirt\".",
+      "lien": "lecon-hervor-tyrfing"
+    },
+    {
+      "mot": "Draugr",
+      "original": "draugr",
+      "pron": "DROWG-r",
+      "sens": "One of the walking dead: a solid, heavy corpse that leaves its grave or guards it.",
+      "lien": "lecon-grettir-glam"
+    },
+    {
+      "mot": "Haugbui",
+      "original": "haugbúi",
+      "pron": "HOWG-boo-i",
+      "sens": "\"Mound-dweller\": a dead man who stays inside his burial mound and attacks those who break in.",
+      "lien": "histoire-barrow-of-kar"
+    },
+    {
+      "mot": "Hamr",
+      "original": "hamr",
+      "pron": "HAM-r",
+      "sens": "A shape or skin. Some people can leave their own and travel in another, such as a bear's.",
+      "lien": "perso-bodvar-bjarki"
+    },
+    {
+      "mot": "Skjoldungs",
+      "original": "Skjǫldungar",
+      "pron": "SKYOL-dungs",
+      "sens": "The legendary royal family of Denmark, descended from Odin's son Skjold.",
+      "lien": "perso-hrolf-kraki"
+    },
+    {
+      "mot": "Lejre",
+      "original": "Hleiðr",
+      "pron": "LIE-ruh (modern Danish)",
+      "sens": "The seat of the legendary Danish kings, on the island of Zealand. Archaeologists have found remains of very large halls there.",
+      "lien": "lecon-hrolf-kraki"
+    },
+    {
+      "mot": "Grotti",
+      "original": "Grótti",
+      "pron": "GROT-ti",
+      "sens": "The magic mill of King Frodi, which grinds out whatever it is asked for.",
+      "lien": "lecon-frodi-grotti"
+    },
+    {
+      "mot": "Skofnung",
+      "original": "Skǫfnungr",
+      "pron": "SKOV-nung-r",
+      "sens": "The sword of Hrolf Kraki, buried with him. In later sagas an Icelander takes it from the mound.",
+      "lien": "perso-hrolf-kraki"
+    },
+    {
+      "mot": "Nithing",
+      "original": "níðingr",
+      "pron": "NEETH-ing-r",
+      "sens": "A person who has done something so shameful that nobody respects him any more. The strongest insult in the sagas.",
+      "lien": "histoire-judgement-of-starkad"
+    },
+    {
+      "mot": "Outlawry",
+      "original": "skóggangr",
+      "pron": "SKOHG-gang-r",
+      "sens": "\"Going to the forest\": full outlawry. Anyone may kill the outlaw, and nobody may help him.",
+      "lien": "lecon-grettir-glam"
+    },
+    {
+      "mot": "Legendary saga",
+      "original": "fornaldarsaga",
+      "pron": "FORN-al-dar-sa-ga",
+      "sens": "A saga set in the distant past, before Iceland was settled, with dragons, magic and heroes.",
+      "lien": "lecon-ragnar-aslaug"
+    }
+  ]
 }

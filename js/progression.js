@@ -138,17 +138,18 @@ function taux() {
 const pitySeuil = () => { const k = Math.max(.5, 1 - .1 * S.prestige); return { e: Math.round(10 * k), l: Math.round(40 * k), m: Math.round(120 * k) }; };
 function tirer(pool, rar) { const c = pool.filter(x => x.rarete === rar); return c.length ? c : null; }
 function ouvrirPaquet(pk) {
-  const pool = pk.groupes?.length ? CARTES.filter(c => pk.groupes.includes(c.groupe)) : CARTES;
+  const pool = pk.type ? CARTES.filter(c => c.type === pk.type) : pk.groupes?.length ? CARTES.filter(c => pk.groupes.includes(c.groupe)) : CARTES;
   const r = taux(), sp = pitySeuil(), pi = S.tcg.pity, res = [];
   pi.e++; pi.l++; pi.m++;
   let force = pi.m >= sp.m ? 'mythic' : pi.l >= sp.l ? 'legendary' : pi.e >= sp.e ? 'epic' : null;
   for (let k = 0; k < 5; k++) {
     let rar;
     if (k === 4 && force) rar = force;
-    else { const x = Math.random(); let a = 0; rar = 'common'; for (const q of ['mythic', 'legendary', 'epic', 'rare', 'uncommon', 'common']) { a += r[q]; if (x < a) { rar = q; break; } } if (k === 4 && (rar === 'common' || rar === 'uncommon')) rar = 'rare'; }
+    else { const x = Math.random(); let a = 0; rar = 'common'; for (const q of ['mythic', 'legendary', 'epic', 'rare', 'uncommon', 'common']) { a += r[q]; if (x < a) { rar = q; break; } } if (k === 4 && (rar === 'common' || rar === 'uncommon')) rar = 'rare'; if (k === 4 && pk.min && RARETES.indexOf(rar) < RARETES.indexOf(pk.min)) rar = pk.min; }
     let liste = null; for (let i = RARETES.indexOf(rar); i >= 0 && !liste; i--) { liste = tirer(pool, RARETES[i]); if (liste) rar = RARETES[i]; }
     if (!liste) continue;
-    if (k === 4 && force) { const manque = liste.filter(c => !S.tcg.c[c.id]); if (manque.length) liste = manque; }
+    if (pk.neuf && !liste.some(c => !S.tcg.c[c.id])) { const m = pool.filter(c => !S.tcg.c[c.id]); if (m.length) { rar = RARETES.find(r => m.some(c => c.rarete === r)); liste = m.filter(c => c.rarete === rar); } }
+    if (pk.neuf || (k === 4 && force)) { const manque = liste.filter(c => !S.tcg.c[c.id]); if (manque.length) liste = manque; }
     const c = liste[Math.floor(Math.random() * liste.length)], ri = RARETES.indexOf(rar);
     if (ri >= 3) pi.e = 0; if (ri >= 4) pi.l = 0; if (ri >= 5) pi.m = 0;
     const holo = S.prestige > 0 && Math.random() < Math.min(.15, .03 * S.prestige);
@@ -158,20 +159,29 @@ function ouvrirPaquet(pk) {
     res.push({ c, nouveau, holo });
   }
   S.tcg.ouverts++; J.stat2.packs++; save(); saveJ(); evt('pack'); evtSem('packs');
-  (PG().sets || []).forEach(s => { if (setFini(s) && !J.titres.includes(s.titre)) { J.titres.push(s.titre); saveJ(); notif('Album complete', `${esc(s.nom)} · title “${esc(s.titre)}”`); } });
-  verifSucces();
+  albumsFinis(); verifSucces();
   return res;
 }
-const RECYCLE = { common: 3, uncommon: 5, rare: 8, epic: 20, legendary: 60, mythic: 150 };
+function albumsFinis() { (PG().sets || []).forEach(s => { if (setFini(s) && !J.titres.includes(s.titre)) { J.titres.push(s.titre); saveJ(); notif('Album complete', `${esc(s.nom)} · title “${esc(s.titre)}”`); } }); }
+// Monnaie des doubles : S.tcg.eclat. REVENTE = ce que rapporte un double, ECHANGE = prix d'une carte précise.
+const ECL = () => ({ nordique: { nom: 'Amber', ico: '◈' }, grecque: { nom: 'Obols', ico: '◈' } }[MYTHO]);
+const REVENTE = { common: 1, uncommon: 2, rare: 5, epic: 20, legendary: 80, mythic: 300 };
+const ECHANGE = { common: 15, uncommon: 30, rare: 75, epic: 250, legendary: 800, mythic: 2500 };
+const COMPTOIR = [{ id: 'x-type', nom: "Chooser's Pack", prix: 60, desc: 'Five cards of the kind you choose.' }, { id: 'x-epic', nom: 'Radiant Pack', prix: 200, desc: 'Five cards from everywhere. The last one is Epic or better.', min: 'epic' }, { id: 'x-neuf', nom: "Seeker's Pack", prix: 250, desc: 'Five cards you do not own yet, as long as some are missing.', neuf: true }];
+const eclats = () => S.tcg.eclat || 0;
+function gagnerEclats(n) { if (!n) return; S.tcg.eclat = eclats() + n; save(); son('piece'); const f = document.createElement('div'); f.className = 'xpflot mon'; f.textContent = `+${n} ${ECL().ico}`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
+function enTrop(tout) { return Object.entries(S.tcg.c).reduce((l, [id, st]) => { const c = CARTE(id), k = st.n - (tout || st.star >= 5 ? 0 : 3 * (5 - st.star)); if (c && k > 0) l.push([id, k, k * REVENTE[c.rarete]]); return l; }, []); }
+function vendreLot(tout) { const l = enTrop(tout); l.forEach(([id, k]) => { S.tcg.c[id].n -= k; }); gagnerEclats(l.reduce((a, x) => a + x[2], 0)); }
+function echanger(id) { const c = CARTE(id); if (!c || S.tcg.c[id] || eclats() < ECHANGE[c.rarete]) return; S.tcg.eclat -= ECHANGE[c.rarete]; S.tcg.c[id] = { n: 0, star: 1, holo: false }; save(); son('carte', RARETES.indexOf(c.rarete)); notif('Card obtained', `${esc(c.nom)} joins your collection.`); albumsFinis(); verifSucces(); }
 function recycler(id, tout) {
   const st = S.tcg.c[id], c = CARTE(id); if (!st || !c || st.n <= 0) return 0;
-  const k = tout ? st.n : 1; st.n -= k; save(); return k * RECYCLE[c.rarete];
+  const k = tout ? st.n : 1; st.n -= k; save(); return k * REVENTE[c.rarete];
 }
 function evoluer(id) { const st = S.tcg.c[id]; if (!st || st.n < 3 || st.star >= 5) return; st.n -= 3; st.star++; save(); son('carte', 3); notif('Card evolved', `${esc(CARTE(id).nom)} is now ${'★'.repeat(st.star)}`); verifSucces(); }
 
 function carteHTML(c, opt = {}) {
   const st = S.tcg.c[c.id], a = opt.force || st;
-  if (!a) return `<div class="tcg vide r-${c.rarete}"><span class="tcg-n">#${c.n}</span><span class="tcg-q">?</span><span class="tcg-r">${RNOM[c.rarete]}</span></div>`;
+  if (!a) return `<button class="tcg vide r-${c.rarete}" data-manque="${esc(c.id)}" aria-label="Missing card, ${RNOM[c.rarete]}"><span class="tcg-n">#${c.n}</span><span class="tcg-q">?</span><span class="tcg-r">${RNOM[c.rarete]}</span></button>`;
   const holo = opt.holo ?? st?.holo, star = st?.star || 1;
   return `<button class="tcg r-${c.rarete} ${holo ? 'holo' : ''}" data-carte="${esc(c.id)}" aria-label="${esc(c.nom)}, ${RNOM[c.rarete]}"><span class="tcg-img">${artCarte(c)}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>${RNOM[c.rarete]}</span><span>${'★'.repeat(star)}</span></span>${st?.n ? `<span class="tcg-x">+${st.n}</span>` : ''}${S.tcg.equipe.includes(c.id) ? '<span class="tcg-eq">⚔</span>' : ''}</button>`;
 }
@@ -191,23 +201,29 @@ function etatPaquets() {
 const panneauPaquets = () => `<section class="syswin pq-panneau" id="pqP">${etatPaquets()}</section>`;
 setInterval(() => { const p = document.getElementById('pqP'); if (!p || document.hidden) return; const n = p.querySelector('.pq-n')?.textContent, x = document.createElement('div'); x.innerHTML = etatPaquets(); if (x.querySelector('.pq-n').textContent !== n) p.innerHTML = x.innerHTML; else { p.querySelector('.meta').innerHTML = x.querySelector('.meta').innerHTML; p.querySelector('.pq-j').innerHTML = x.querySelector('.pq-j').innerHTML; } }, 1000);
 
+function vendreHTML() { const s = enTrop().reduce((a, x) => a + x[2], 0), t = enTrop(true).reduce((a, x) => a + x[2], 0); return t ? `<div class="suite vend"><button class="btn" data-vendre="trop" ${s ? '' : 'disabled'}>Sell spare duplicates · +${s} ${ECL().ico}</button><button class="btn sec" data-vendre="tout">Sell all duplicates · +${t} ${ECL().ico}</button></div><p class="meta">“Spare” keeps the copies you still need to reach 5 stars. “All” keeps only one of each card.</p>` : '<p class="meta">No duplicates to sell right now.</p>'; }
 function vBoutique() {
   const r = taux(), sp = pitySeuil(), pi = S.tcg.pity;
   const pk = [{ id: 'std', nom: PG().nom_paquet || 'Standard pack', desc: 'Every card of this mythology.', groupes: [], prix: PRIX.std }, ...(PG().paquets || []).map(p => ({ ...p, prix: PRIX.theme }))];
-  return `<h1>Card shop</h1><p>Packs of 5 cards. The fifth card is always Rare or better. Duplicates power up your cards or turn back into ${MON().nom}.</p>
-  <div class="boutique-top"><p class="solde">${fmtMon(S.monnaie)} <small>${MON().nom}</small></p><a class="btn sec" href="#cartes">My collection</a></div>
+  return `<h1>Card shop</h1><p>Packs of 5 cards. The fifth card is always Rare or better. Duplicates power up your cards, or you can sell them for ${ECL().nom} ${ECL().ico}.</p>
+  <div class="boutique-top"><p class="solde">${fmtMon(S.monnaie)} <small>${MON().nom}</small></p><p class="solde ecl">${ECL().ico} ${eclats()} <small>${ECL().nom}</small></p><a class="btn sec" href="#cartes">My collection</a></div>
   ${panneauPaquets()}
   <div class="paquets">${pk.map(p => `<article class="paquet p-${esc(p.id)}"><div class="pq-visu"><span>${MON().ico}</span><b>${esc(p.nom)}</b><small>5 cards</small></div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>
     <div class="pq-btns">${[1, 5, 10].map(n => `<button class="btn ${n > 1 ? 'sec' : ''}" data-ouvrir="${esc(p.id)}" data-n="${n}" ${S.monnaie < p.prix * n ? 'disabled' : ''}>Open ×${n} · ${MON().ico} ${p.prix * n}</button>`).join('')}</div></div></article>`).join('')}</div>
+  <h2 id="comptoir">Duplicate counter</h2><p>Sell your duplicates for <b>${ECL().nom}</b> ${ECL().ico}, then spend it here. To get one precise card, tap it in your <a href="#cartes">collection</a>, even when it is still a “?”.</p>
+  ${vendreHTML()}
+  <div class="paquets">${COMPTOIR.map(p => `<article class="paquet p-${p.id}"><div class="pq-visu"><span>${ECL().ico}</span><b>${esc(p.nom)}</b><small>5 cards</small></div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>${p.id === 'x-type' ? `<p><select id="xType" aria-label="Kind of card">${Object.entries(CTYPES).map(([k, n]) => `<option value="${k}" ${COL.achat === k ? 'selected' : ''}>${n}</option>`).join('')}</select></p>` : ''}
+    <div class="pq-btns"><button class="btn" data-ouvrir="${p.id}" ${eclats() < p.prix ? 'disabled' : ''}>Open · ${ECL().ico} ${p.prix}</button></div></div></article>`).join('')}</div>
   <section class="syswin taux"><p class="sys-h">◆ SYSTEM · DROP RATES PER CARD</p><ul>${RARETES.map(k => `<li class="r-${k}"><span>${RNOM[k]}</span><i style="width:${Math.max(1, r[k] * 100)}%"></i><b>${(r[k] * 100).toFixed(r[k] < .01 ? 2 : 1)}%</b></li>`).join('')}</ul>
   <p class="meta">Guarantees: an Epic or better within <b>${sp.e - pi.e}</b> packs · a Legendary or better within <b>${sp.l - pi.l}</b> · a Mythic within <b>${sp.m - pi.m}</b>. A guaranteed card is always one you do not own yet, when possible.${S.prestige ? ` New Game+ ${S.prestige}: better Legendary and Mythic odds, shorter guarantees, and shiny holo cards.` : ' New Game+ improves these odds and unlocks holo cards.'}</p></section>`;
 }
 
 /* Ouverture animée */
 function ouverture(id, n, gratuit) {
-  const pkInfo = id === 'std' ? { id: 'std', groupes: [], prix: PRIX.std } : { ...(PG().paquets || []).find(p => p.id === id), prix: PRIX.theme };
+  const cp = COMPTOIR.find(p => p.id === id), pkInfo = cp ? { ...cp, type: id === 'x-type' ? document.getElementById('xType')?.value || 'god' : '' } : id === 'std' ? { id: 'std', groupes: [], prix: PRIX.std } : { ...(PG().paquets || []).find(p => p.id === id), prix: PRIX.theme };
   if (!pkInfo) return;
   if (gratuit) { const li = nbGratuits(), b = S.tcg.bonusPack || 0; n = Math.min(n, li + b); if (n < 1) return; const u = Math.min(n, li); if (u) S.tcg.rech = rechDe() + u * RECH; S.tcg.bonusPack = b - (n - u); }
+  else if (cp) { if (eclats() < cp.prix) return; n = 1; COL.achat = pkInfo.type; S.tcg.eclat -= cp.prix; }
   else { if (S.monnaie < pkInfo.prix * n) return; S.monnaie -= pkInfo.prix * n; }
   save(); majHud();
   const cartes = []; for (let i = 0; i < n; i++) cartes.push(...ouvrirPaquet(pkInfo));
@@ -245,10 +261,10 @@ function vCollection(filtre = '', onglet = 'cartes') {
   const eq = S.tcg.equipe.map(CARTE).filter(Boolean);
   return `<h1>My collection</h1>
   ${panneauPaquets()}
-  <div class="col-stats"><div><b>${poss}/${CARTES.length}</b><span>cards</span></div><div><b>${CARTES.length ? Math.round(poss / CARTES.length * 100) : 0}%</b><span>complete</span></div><div><b>${doubl}</b><span>duplicates</span></div><div>${fmtMon(S.monnaie)}<span>${MON().nom}</span></div></div>
+  <div class="col-stats"><div><b>${poss}/${CARTES.length}</b><span>cards</span></div><div><b>${CARTES.length ? Math.round(poss / CARTES.length * 100) : 0}%</b><span>complete</span></div><div><b>${doubl}</b><span>duplicates</span></div><div>${fmtMon(S.monnaie)}<span>${MON().nom}</span></div><div><b>${eclats()} ${ECL().ico}</b><span>${ECL().nom}</span></div></div>
   <section class="syswin"><p class="sys-h">◆ SYSTEM · BATTLE DECK (${eq.length}/3)</p><p>${eq.length ? eq.map(c => `<b>${esc(c.nom)}</b> (${bonusTxt(c)})`).join(' · ') : 'Tap a card, then “Add to deck”. Up to 3 cards give their bonus in every boss fight of this mythology.'}</p></section>
   <div class="onglets"><a class="chip simple ${onglet === 'cartes' ? 'on' : ''}" href="#cartes">Cards</a><a class="chip simple ${onglet === 'albums' ? 'on' : ''}" href="#albums">Albums</a><a class="chip simple" href="#boutique">Shop</a>
-  ${doubl ? '<button class="chip simple" id="recycTout">Recycle spare duplicates</button>' : ''}</div>
+  </div>${doubl ? `<details class="vend-d"><summary>Sell duplicates</summary>${vendreHTML()}</details>` : ''}
   ${onglet === 'albums' ? `<div class="albums">${(PG().sets || []).map(s => { const k = s.cartes.filter(id => S.tcg.c[id]).length; return `<section class="album ${setFini(s) ? 'ok' : ''}"><h3>${esc(s.nom)} <small>${k}/${s.cartes.length}</small></h3><p class="meta">Reward: title “${esc(s.titre)}” and ${bonusSet(s)} in this mythology.</p><div class="tcg-grille">${s.cartes.map(id => CARTE(id)).filter(Boolean).map(c => carteHTML(c)).join('')}</div></section>`; }).join('')}</div>`
     : `<div class="filtres">${['', ...RARETES].map(r => `<a class="chip simple ${filtre === r ? 'on' : ''} ${r ? 'r-' + r : ''}" href="#cartes${r ? '-' + r : ''}">${r ? RNOM[r] : 'All'}</a>`).join('')}</div>
     <div class="filtres">${[['', 'Every kind'], ...Object.entries(CTYPES)].map(([k, n]) => { const t = CARTES.filter(c => !k || c.type === k); return t.length ? `<button class="chip simple ${COL.type === k ? 'on' : ''}" data-col="type" data-v="${k}">${n} <small>${t.filter(c => a(c.id)).length}/${t.length}</small></button>` : ''; }).join('')}</div>
@@ -260,6 +276,12 @@ const pct = v => Math.round(v * 100) + '%';
 const BTXT = { dmg: v => `+${pct(v)} damage`, crit: v => `+${pct(v)} critical chance`, temps: v => `+${v} s per question`, xp: v => `+${pct(v)} XP`, monnaie: v => `+${pct(v)} currency`, coeur: v => `+${v} heart`, astuce: v => `+${v} Insight` };
 function bonusTxt(c) { const st = S.tcg.c[c.id] || { star: 1 }, v = VAL_CARTE[c.bonus]?.[RARETES.indexOf(c.rarete)] || 0; if (!v) return BTXT[c.bonus] ? 'no bonus at this rarity' : ''; const k = ['temps', 'coeur', 'astuce'].includes(c.bonus) ? v : v * (1 + .2 * (st.star - 1)) * (st.holo ? 1.25 : 1); return BTXT[c.bonus](Math.round(k * 1000) / 1000); }
 const bonusSet = s => BTXT[s.bonus.type]?.(s.bonus.val) || '';
+function ficheManque(id) {
+  const c = CARTE(id), d = document.getElementById('carteD'); if (!c || !d) return; const p = ECHANGE[c.rarete], al = (PG().sets || []).filter(s => s.cartes.includes(id));
+  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><p class="sur">${RNOM[c.rarete]} · ${CTYPES[c.type]} · #${c.n} · missing</p><h2>${esc(c.nom)}</h2>${al.length ? `<p class="meta">In the album${al.length > 1 ? 's' : ''}: ${al.map(s => esc(s.nom)).join(', ')}.</p>` : ''}
+    <p>Find it in a pack, or trade for it now. You have <b>${eclats()} ${ECL().ico}</b> ${ECL().nom}.</p><div class="suite"><button class="btn" data-echange="${esc(id)}" ${eclats() < p ? 'disabled' : ''}>Get this card · ${ECL().ico} ${p}</button><a class="btn sec" href="#boutique">Shop</a></div>`;
+  d.showModal();
+}
 function ficheCarte(id) {
   const c = CARTE(id), st = S.tcg.c[id], d = document.getElementById('carteD'); if (!c || !st || !d) return;
   const eq = S.tcg.equipe.includes(id);
@@ -267,7 +289,7 @@ function ficheCarte(id) {
     <p class="meta">In battle: ${bonusTxt(c)}${c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? '' : ' (+20% per star)'}. Duplicates: ${st.n}.</p>
     <div class="suite">${c.perso ? `<a class="btn sec" href="#perso-${esc(c.perso)}">Profile</a>` : ''}<button class="btn" data-equipe="${esc(id)}">${eq ? 'Remove from deck' : 'Add to deck'}</button>
     ${st.star < 5 ? `<button class="btn sec" data-evol="${esc(id)}" ${st.n < 3 ? 'disabled' : ''}>Evolve (3 duplicates)</button>` : ''}
-    ${st.n ? `<button class="btn sec" data-recyc="${esc(id)}">Recycle 1 · +${Math.round(RECYCLE[c.rarete] * (1 + bonus().monnaie))} ${MON().ico}</button>` : ''}</div></div></div>`;
+    ${st.n ? `<button class="btn sec" data-recyc="${esc(id)}">Sell 1 · +${REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}${st.n > 1 ? `<button class="btn sec" data-recyc="${esc(id)}" data-tout="1">Sell all ${st.n} · +${st.n * REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}</div></div></div>`;
   d.showModal();
 }
 
@@ -469,8 +491,10 @@ app.addEventListener('click', e => {
   const c = e.target.closest('[data-carte]'); if (c && !c.closest('.ouverture') && !c.closest('dialog')) return ficheCarte(c.dataset.carte);
   const q = e.target.closest('[data-equipe]'); if (q) { const id = q.dataset.equipe, i = S.tcg.equipe.indexOf(id); if (i >= 0) S.tcg.equipe.splice(i, 1); else { if (S.tcg.equipe.length >= 3) S.tcg.equipe.shift(); S.tcg.equipe.push(id); } save(); document.getElementById('carteD')?.close(); return route(); }
   const v = e.target.closest('[data-evol]'); if (v && !v.disabled) { evoluer(v.dataset.evol); document.getElementById('carteD')?.close(); return route(); }
-  const r = e.target.closest('[data-recyc]'); if (r) { gagnerMonnaie(recycler(r.dataset.recyc)); document.getElementById('carteD')?.close(); return route(); }
-  if (e.target.id === 'recycTout') { let n = 0; Object.keys(S.tcg.c).forEach(id => { const st = S.tcg.c[id]; const garde = st.star >= 5 ? 0 : 3 * (5 - st.star); if (st.n > garde) { const k = st.n - garde; st.n = garde; n += k * RECYCLE[CARTE(id)?.rarete || 'common']; } }); save(); if (n) gagnerMonnaie(n); else toast('Nothing spare to recycle: duplicates are kept for evolutions.'); return route(); }
+  const r = e.target.closest('[data-recyc]'); if (r) { gagnerEclats(recycler(r.dataset.recyc, !!r.dataset.tout)); document.getElementById('carteD')?.close(); return route(); }
+  const mq = e.target.closest('[data-manque]'); if (mq) return ficheManque(mq.dataset.manque);
+  const ec = e.target.closest('[data-echange]'); if (ec && !ec.disabled) { const y = scrollY; echanger(ec.dataset.echange); document.getElementById('carteD')?.close(); route(); return scrollTo(0, y); }
+  const ve = e.target.closest('[data-vendre]'); if (ve && !ve.disabled) { const tout = ve.dataset.vendre === 'tout'; if (tout && !confirm('Sell every duplicate? You will have to find new copies to evolve your cards.')) return; const y = scrollY; vendreLot(tout); route(); return scrollTo(0, y); }
   if (e.target.id === 'prestige') return prestige();
   if (e.target.id === 'defiGo') { const d = defiDuJour(); return combat(d.b, d.t, d.m); }
 });

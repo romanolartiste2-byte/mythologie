@@ -175,3 +175,10 @@ C'est volontairement long : la collection se construit sur plusieurs mois. Le Ne
 - 24 objectifs à paliers, environ 150 paliers par mythologie.
 - **Gain du palier i (à partir de 1) :** 20 × i pièces, 40 × i XP, et 1 paquet un palier sur deux. Le dernier palier donne un titre.
 - Un palier plus grand que le contenu du jeu est ramené au maximum possible.
+
+## Comptoir des doubles
+
+- **Monnaie :** Amber (nordique) et Obols (grec), une réserve par mythologie. Elle vient seulement des doubles vendus.
+- **Vente d'un double / prix d'une carte précise :** commune 1 / 15, peu commune 2 / 30, rare 5 / 75, épique 20 / 250, légendaire 80 / 800, mythique 300 / 2 500.
+- **Paquets :** genre au choix 60, dernière carte épique ou mieux 200, cinq cartes nouvelles 250.
+- **Repère :** 80 paquets ouverts puis tous les doubles vendus donnent environ 700 à 1 000.
