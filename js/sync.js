@@ -17,7 +17,7 @@ function syEtat() { // ce qui est partagé, lu dans la mémoire de l'appareil
 const egal = (a, b) => { if (a === b) return true; if (!a || !b || typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a) !== Array.isArray(b)) return false; const x = Object.keys(a), y = Object.keys(b); return x.length === y.length && x.every(k => k in b && egal(a[k], b[k])); };
 const SOMME = /^(xp|pts|monnaie|temps|bonnes|boss|quetes|qsj|revues|ouverts|bonusPack|eclat|wins|talPool|pontsPool|flawless|packs|echosParfait)$/;
 const SOMME_CH = /\/(stats|pontsPaye|qs|jours|stat2|semaine\/c)\/|\/tcg\/c\/[^/]+\/(n|xp)$|\/tableaux\/n$|\/duel\/[vd]$/;
-const BLOC = /^(run|epoRun|deck|equipe|choix|combat|titre|nom)$/;
+const BLOC = /^(run|tq|epoRun|deck|equipe|choix|combat|titre|nom)$/;
 function fus(b, l, r, ch = '') {
   if (b !== undefined && egal(r, b)) return l;
   if (b !== undefined && egal(l, b)) return r;

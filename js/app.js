@@ -695,12 +695,12 @@ app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.ta
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
-  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {})]);
+  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {})]);
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu, D.rangs] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {}), getJSON('data/rangs.json', {})]);
   if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
-  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection] = await suite;
+  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection, D.traque] = await suite;
   if (D.collection.sets) (D.prog.sets ||= []).push(...D.collection.sets);
   prepAtlas();
   if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });

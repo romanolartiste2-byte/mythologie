@@ -1,13 +1,13 @@
 // Hors ligne : l'appli et toutes les données sont gardées dès l'installation ;
 // les images sont gardées à la première vue, ou toutes d'un coup avec le bouton « Download for offline ».
-const C = 'mimir-v22';
+const C = 'mimir-v23';
 const IMG = 'mimir-img';   // gardé d'une version à l'autre : les images changent rarement
 const EXT = 'mimir-ext';   // polices Google
 const LISTE = 'data/hors-ligne.json';
 
 async function installer() {
   const c = await caches.open(C);
-  let coeur = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/progression.js', 'js/plus.js', 'js/duel.js', 'js/audio.js', 'js/carte.js', 'js/galerie.js', 'js/tour.js', 'js/sync.js', 'css/carte.css', 'manifest.webmanifest', LISTE];
+  let coeur = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/progression.js', 'js/plus.js', 'js/duel.js', 'js/audio.js', 'js/carte.js', 'js/galerie.js', 'js/tour.js', 'js/traque.js', 'js/sync.js', 'css/carte.css', 'manifest.webmanifest', LISTE];
   try { coeur = [...new Set([...coeur, ...(await (await fetch(LISTE, { cache: 'no-store' })).json()).coeur])]; } catch (e) {}
   // Un fichier en erreur ne doit pas bloquer tout le reste.
   await Promise.all(coeur.map(u => fetch(u, { cache: 'no-store' }).then(r => r.ok && c.put(u, r)).catch(() => {})));

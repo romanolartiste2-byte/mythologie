@@ -29,7 +29,7 @@ function vAtlas(h) {
     <div class="cx-cadre" aria-hidden="true"></div>
     ${p.id === 'viking' || p.id === 'egee' ? `<svg class="cx-rose" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="34" fill="none"/><circle r="29" fill="none"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path transform="rotate(${a})" d="M0 ${a % 90 ? -30 : -44}L${a % 90 ? 4 : 7} -7L0 0Z"/><path class="b" transform="rotate(${a})" d="M0 ${a % 90 ? -30 : -44}L${a % 90 ? -4 : -7} -7L0 0Z"/>`).join('')}<text y="-45">N</text></svg>` : ''}
     <div class="cx-haut">${q ? `<a class="btn sec" href="#epopees">← Sagas</a>` : `<div class="cx-tabs" role="group" aria-label="Choose a map">${D.cartes.planches.map(x => `<a href="#carte-${x.id}" class="${x === p ? 'on' : ''}"${x === p ? ' aria-current="page"' : ''}>${esc(x.nom)}<small>${nVus(x)}/${x.lieux.length}</small></a>`).join('')}</div>
-      <div class="cx-outils"><button data-cx="cherche" aria-label="Search a place">⌕<span> Search</span></button><button data-cx="voyages">⚑<span> Journeys</span></button><button data-cx="legende" aria-label="Legend and filters">☰<span> Legend</span></button></div>`}</div>
+      <div class="cx-outils"><button data-cx="traque" aria-label="The Hunt: hidden monsters and quests">◉<span> Hunt</span> <small>${trNb(p)}/${trM(p).length}</small></button><button data-cx="cherche" aria-label="Search a place">⌕<span> Search</span></button><button data-cx="voyages">⚑<span> Journeys</span></button><button data-cx="legende" aria-label="Legend and filters">☰<span> Legend</span></button></div>`}</div>
     <div class="cx-zoom"><button data-cx="plus" aria-label="Zoom in">+</button><button data-cx="moins" aria-label="Zoom out">−</button><button data-cx="tout" aria-label="Show the whole map">⤢</button></div>
     <div class="cx-mini" aria-hidden="true"><img src="${p.f.replace('.jpg', '-800.jpg')}" alt=""><i></i></div>
     <aside class="cx-pan" aria-live="polite" hidden></aside><div class="cx-voy" hidden></div>
@@ -43,6 +43,7 @@ function apresAtlas() {
     const b = document.createElement('button'); b.className = `cx-m k-${l.k} n${l.n} ${S.lieux[p.id + ':' + l.id] ? 'vu' : ''}`; b.dataset.l = l.id; b.innerHTML = `<i>${KIND[l.k][1]}</i><b>${esc(l.nom)}</b>`; marks.append(b);
     return { l, b, w: b.lastChild.offsetWidth };
   });
+  traqueInit(c);
   const img = c.plan.querySelector('img'); img.onload = () => img.classList.add('pret'); if (img.complete) img.onload();
   c.fx = effetsPlanche(p); gestesAtlas(c);
   const taille = () => { c.L = vp.clientWidth; c.Hh = vp.clientHeight; const d = Math.min(2, devicePixelRatio || 1); c.cv.width = c.L * d; c.cv.height = c.Hh * d; c.d = d; c.min = Math.min(c.L / p.W, c.Hh / p.H); c.max = Math.max(1.6, c.min * 6); vuePlace(c); };
@@ -54,7 +55,7 @@ function apresAtlas() {
   requestAnimationFrame(boucle);
   ambiance(p.id === 'viking' || p.id === 'egee' ? 'mer' : p.id === 'cosmos' ? 'vent' : 'foret');
   if (c.q) debutQ(c); else if (c.lid && lieuDe(p, c.lid)) setTimeout(() => el.isConnected && ouvrirLieu(c.lid), 250);
-  else if (!S.planches[p.id + ':aide']) { S.planches[p.id + ':aide'] = 1; save(); panneau(`<h2>${esc(p.nom)}</h2><p>${esc(p.sous)}.</p><p>Drag to travel, pinch or scroll to zoom. New places appear as you get closer. Each place you discover gives you XP.</p><p class="meta">${esc(p.note)}</p><p><button class="btn" data-cx="suivant">Discover a first place</button> <button class="btn sec" data-cx="voyages">Follow a journey</button></p>`); }
+  else if (!S.planches[p.id + ':aide']) { S.planches[p.id + ':aide'] = 1; save(); panneau(`<h2>${esc(p.nom)}</h2><p>${esc(p.sous)}.</p><p>Drag to travel, pinch or scroll to zoom. New places appear as you get closer. Each place you discover gives you XP. Zoom in: monsters and quests are hidden on this map.</p><p class="meta">${esc(p.note)}</p><p><button class="btn" data-cx="suivant">Discover a first place</button> <button class="btn sec" data-cx="voyages">Follow a journey</button></p>`); }
 }
 
 /* ----- Caméra ----- */
@@ -69,6 +70,7 @@ function vuePlace(c) {
   if (c.p.detail && !c.det && c.k * (devicePixelRatio || 1) > .85) { const [x, y, w, h] = c.p.detail.r, i = c.det = new Image(); i.className = 'detail'; i.alt = ''; i.draggable = false; i.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px`; i.onload = () => i.classList.add('pret'); i.src = c.p.detail.f; c.svg.before(i); }
   if (!c.kl || Math.abs(Math.log(c.k / c.kl)) > .04) tri(c);
   for (const m of c.m) m.b.style.transform = `translate(${c.x + m.l.xy[0] * c.k}px,${c.y + m.l.xy[1] * c.k}px)`;
+  traquePlace(c);
   const mini = c.el.querySelector('.cx-mini'); if (mini && mini.offsetWidth) { const e = mini.offsetWidth / c.p.W, i = mini.lastChild; i.style.cssText = `left:${Math.max(0, -c.x / c.k * e)}px;top:${Math.max(0, -c.y / c.k * e)}px;width:${Math.min(mini.offsetWidth, c.L / c.k * e)}px;height:${Math.min(mini.offsetHeight, c.Hh / c.k * e)}px`; }
 }
 // Montre le plus de lieux possible sans qu'ils se chevauchent, les plus importants d'abord.
@@ -123,10 +125,10 @@ function gestesAtlas(c) {
   const fin = e => {
     if (!pts.delete(e.pointerId)) return; pince = null; if (pts.size) return; vp.classList.remove('tire');
     if (bouge && trace.length > 2) { const a = trace[0], b = trace.at(-1), t = (b[0] - a[0]) / 1000; if (performance.now() - b[0] < 60 && t > .01 && !CALME) c.vit = [(b[1] - a[1]) / t, (b[2] - a[2]) / t]; }
-    if (!bouge && e.type === 'pointerup' && !e.target.closest('.cx-m')) { const t = performance.now(); if (t - dernier < 320) { zoomer(c, 2, ...pos(e), true); dernier = 0; } else dernier = t; }
+    if (!bouge && e.type === 'pointerup' && !e.target.closest('.cx-m,.cx-tr')) { const t = performance.now(); if (t - dernier < 320) { zoomer(c, 2, ...pos(e), true); dernier = 0; } else dernier = t; }
   };
   ['pointerup', 'pointercancel'].forEach(t => vp.addEventListener(t, fin)); addEventListener('pointerup', e => vp.isConnected && pts.has(e.pointerId) && fin(e));
-  vp.addEventListener('click', e => { if (bouge) { bouge = false; e.stopPropagation(); return; } const b = e.target.closest('.cx-m'); if (b && !c.q) ouvrirLieu(b.dataset.l); }, true);
+  vp.addEventListener('click', e => { if (bouge) { bouge = false; e.stopPropagation(); return; } const t = e.target.closest('.cx-tr'); if (t) return trOuvre(t.dataset.tr); const b = e.target.closest('.cx-m'); if (b && !c.q) ouvrirLieu(b.dataset.l); }, true);
   vp.addEventListener('wheel', e => { e.preventDefault(); c.vol = c.vit = null; zoomer(c, Math.exp(-Math.max(-120, Math.min(120, e.deltaY * (e.deltaMode ? 30 : 1))) * (e.ctrlKey ? .01 : .0022)), ...pos(e)); }, { passive: false });
   vp.addEventListener('keydown', e => { const f = { ArrowLeft: [90, 0], ArrowRight: [-90, 0], ArrowUp: [0, 90], ArrowDown: [0, -90] }[e.key]; if (f) { e.preventDefault(); c.vol = null; c.x += f[0]; c.y += f[1]; vuePlace(c); } else if (e.key === '+' || e.key === '=') zoomer(c, 1.4, undefined, undefined, true); else if (e.key === '-') zoomer(c, 1 / 1.4, undefined, undefined, true); });
   vp.addEventListener('focusin', e => { const m = c.m.find(x => x.b === e.target); if (!m || !e.target.matches(':focus-visible')) return; vp.scrollLeft = vp.scrollTop = 0; const x = c.x + m.l.xy[0] * c.k, y = c.y + m.l.xy[1] * c.k; if (x < 40 || y < 90 || x > c.L - 40 || y > c.Hh - 60) voler(c, ...m.l.xy, c.k, .4); });
@@ -140,8 +142,8 @@ function fermerPan() { const c = CX; if (!c || c.q) return; const mk = CLAVIER &
 function ouvrirLieu(id) {
   const c = CX, p = c.p, l = lieuDe(p, id); if (!l) return; const cle = p.id + ':' + id, neuf = !S.lieux[cle], m = l.m && byId(D.mondes, l.m);
   c.sel = l; const mk = c.m.find(x => x.l === l); c.m.forEach(x => x.b.classList.toggle('sel', x === mk));
-  const voys = p.voyages.filter(v => v.e.some(e => e.l === id)), k = imgLieu(l);
-  panneau(`${k ? figure(k) : ''}<p class="meta">${KIND[l.k][1]} ${KIND[l.k][0]}${neuf ? ' · <b class="neuf-l">Discovered!</b>' : ''}</p><h2>${esc(l.nom)}</h2><p class="cx-t">${esc(l.t)}</p>
+  const voys = p.voyages.filter(v => v.e.some(e => e.l === id)), k = imgLieu(l), tq = tqLieu(c, l);
+  panneau(`${tq}${k ? figure(k) : ''}<p class="meta">${KIND[l.k][1]} ${KIND[l.k][0]}${neuf ? ' · <b class="neuf-l">Discovered!</b>' : ''}</p><h2>${esc(l.nom)}</h2><p class="cx-t">${esc(l.t)}</p>
     ${m ? `${fmt(m.description)}${m.habitants ? `<p><strong>Inhabitants:</strong> ${esc(m.habitants)}</p>` : ''}${m.lieux?.length ? `<p><strong>Places:</strong> ${m.lieux.map(esc).join(', ')}</p>` : ''}` : ''}
     ${voys.length && !c.v ? `<div class="cx-liens"><h3>Journeys through here</h3>${voys.map(v => `<button class="cx-j" data-voy="${v.id}" style="--c:${v.c}"><i></i>${esc(v.nom)}</button>`).join('')}</div>` : ''}
     ${l.h?.length ? `<h3>Stories</h3>${l.h.map(H).filter(Boolean).map(carteH).join('')}` : ''}
@@ -311,7 +313,7 @@ app.addEventListener('click', e => {
   if (b = at('[data-qc]')) return choixQ(c, +b.dataset.qc, b);
   if (b = at('[data-qx]')) { const x = b.dataset.qx; if (x === 'debut') { if (S.epoRun && S.epoRun.id !== c.q.id && !confirm('Another saga is in progress. Leave it and start this one?')) return; S.epoRun = { id: c.q.id, i: 0, s: [] }; c.pos = 0; save(); } if (x === 'suite' && S.epoRun.i >= c.q.e.length) return finQ(c); if (x === 'reprendre' && S.epoRun.i >= c.q.e.length) return finQ(c); return etapeQ(c); }
   if (!(b = at('[data-cx]'))) return;
-  ({ plus: () => zoomer(c, 1.6, undefined, undefined, true), moins: () => zoomer(c, 1 / 1.6, undefined, undefined, true), tout: () => voler(c, c.p.W / 2, c.p.H / 2, c.min, .7), fermer: () => c.q ? location.hash = '#epopees' : fermerPan(), cherche: chercheLieu, voyages: () => { if (c.v) finVoyage(); listeVoyages(); }, legende,
+  ({ plus: () => zoomer(c, 1.6, undefined, undefined, true), moins: () => zoomer(c, 1 / 1.6, undefined, undefined, true), tout: () => voler(c, c.p.W / 2, c.p.H / 2, c.min, .7), fermer: () => c.q ? location.hash = '#epopees' : fermerPan(), cherche: chercheLieu, voyages: () => { if (c.v) finVoyage(); listeVoyages(); }, legende, traque: () => { if (c.v) finVoyage(); trListe(); }, tq: tqPanneau,
     suivant: () => { const n = c.p.lieux.filter(l => !S.lieux[c.p.id + ':' + l.id]).sort((a, z) => a.n - z.n)[0]; if (n) ouvrirLieu(n.id); },
     vsuiv: () => etapeV(c, c.i + 1), vprec: () => etapeV(c, c.i - 1), vfin: () => { if (b.classList.contains('btn') && performance.now() - c.tEtape < 450) return; finVoyage(); },
     vauto: () => { if (c.auto) { clearTimeout(c.auto); c.auto = false; carteEtape(c); } else { c.auto = 1; if (c.i >= c.v.e.length - 1) { c.pos = 0; etapeV(c, 0, true); } else etapeV(c, c.i + 1); } } })[b.dataset.cx]?.();

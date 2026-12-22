@@ -1,0 +1,682 @@
+{
+ "monstres": [
+  {
+   "id": "skoll-hati",
+   "p": "yggdrasil",
+   "xy": [
+    2740,
+    330
+   ],
+   "r": "Something runs behind the lights of the sky, high above the elves.",
+   "t": "Two wolves tear across the sky without ever stopping. They have a very old hunt to finish.",
+   "q": [
+    {
+     "q": "What does Skoll chase?",
+     "c": [
+      "The sun",
+      "The rainbow",
+      "The eagle on the ash"
+     ]
+    },
+    {
+     "q": "Where does an old giantess raise wolves like these?",
+     "c": [
+      "In Ironwood",
+      "In Valhalla",
+      "Under the well of Urd"
+     ]
+    },
+    {
+     "q": "What happens to the sun at Ragnarok?",
+     "c": [
+      "A wolf swallows it",
+      "It falls into the sea",
+      "Heimdall hides it"
+     ]
+    }
+   ],
+   "f": "The wolves run on. They will catch their prey one day, but not today.",
+   "s": "Gylfaginning 12, 51; Grimnismal 39"
+  },
+  {
+   "id": "fenrir",
+   "p": "yggdrasil",
+   "xy": [
+    1123,
+    1983
+   ],
+   "r": "On a small island in the western sea, something breathes through a gagged mouth.",
+   "t": "A huge wolf lies on the rock, tied by a ribbon as thin as silk. He watches your hands.",
+   "q": [
+    {
+     "q": "When he was young, which god alone dared to feed him?",
+     "c": [
+      "Tyr",
+      "Baldr",
+      "Bragi"
+     ]
+    },
+    {
+     "q": "Which of these went into his ribbon, Gleipnir?",
+     "c": [
+      "The sound of a cat's footsteps",
+      "A thread from the Norns",
+      "A hair of Sif"
+     ]
+    },
+    {
+     "q": "What keeps his jaws open?",
+     "c": [
+      "A sword",
+      "A ship's mast",
+      "Thor's hammer"
+     ]
+    }
+   ],
+   "f": "You step back. The ribbon holds. It will hold until Ragnarok.",
+   "s": "Gylfaginning 34. The texts put him on the island Lyngvi, in a lake no one can locate."
+  },
+  {
+   "id": "hyrrokkin",
+   "p": "yggdrasil",
+   "xy": [
+    2250,
+    1880
+   ],
+   "r": "In the western cliffs of the giants, someone keeps a wolf the way others keep a horse.",
+   "t": "A giantess comes down the slope. Her reins are alive, and they hiss.",
+   "q": [
+    {
+     "q": "Which ship could only she push into the water?",
+     "c": [
+      "Hringhorni, Baldr's ship",
+      "Naglfar, the ship of nails",
+      "Skidbladnir, Freyr's ship"
+     ]
+    },
+    {
+     "q": "What did she use as reins?",
+     "c": [
+      "Snakes",
+      "Gold chains",
+      "Her own hair"
+     ]
+    },
+    {
+     "q": "What did her push do?",
+     "c": [
+      "Fire flew from the rollers and the ground shook",
+      "The ship split in two",
+      "The sea drew back"
+     ]
+    }
+   ],
+   "f": "She laughs, turns the wolf around and rides home.",
+   "s": "Gylfaginning 49"
+  },
+  {
+   "id": "mokkurkalfi",
+   "p": "yggdrasil",
+   "xy": [
+    2560,
+    2220
+   ],
+   "r": "South of the giants' fortress, a hill has legs. It is said to be shaking.",
+   "t": "A man of clay, nine leagues tall, blocks the whole valley. He looks more frightened than you.",
+   "q": [
+    {
+     "q": "What kind of heart did the giants give him?",
+     "c": [
+      "A mare's heart",
+      "A stone heart",
+      "A wolf's heart"
+     ]
+    },
+    {
+     "q": "Which giant was he made to fight beside?",
+     "c": [
+      "Hrungnir",
+      "Thrym",
+      "Hymir"
+     ]
+    },
+    {
+     "q": "Who brought him down?",
+     "c": [
+      "Thjalfi, Thor's servant",
+      "Loki",
+      "Odin"
+     ]
+    }
+   ],
+   "f": "He falls apart like a wet bank after rain.",
+   "s": "Skaldskaparmal (Thor and Hrungnir)"
+  },
+  {
+   "id": "hafgufa",
+   "p": "yggdrasil",
+   "xy": [
+    1960,
+    1780
+   ],
+   "r": "East of Midgard, sailors saw two rocks that were not there the day before.",
+   "t": "The two rocks move apart. Between them there is no water, only a throat.",
+   "q": [
+    {
+     "q": "How does it catch its fish, according to the King's Mirror?",
+     "c": [
+      "It belches up food and they swim in",
+      "It sings to them",
+      "It freezes the water"
+     ]
+    },
+    {
+     "q": "How many does the King's Mirror think there are?",
+     "c": [
+      "No more than two",
+      "Exactly nine",
+      "One for each sea"
+     ]
+    },
+    {
+     "q": "Which saga hero sails past it?",
+     "c": [
+      "Arrow-Odd",
+      "Grettir",
+      "Ragnar"
+     ]
+    }
+   ],
+   "f": "The rocks sink. The sea closes over them, perfectly flat.",
+   "s": "Konungs skuggsja; Orvar-Odds saga"
+  },
+  {
+   "id": "grafvitnir-snakes",
+   "p": "yggdrasil",
+   "xy": [
+    2200,
+    3600
+   ],
+   "r": "Among the lowest roots, on the side of the fire, the wood is being chewed.",
+   "t": "The roots move. They are not roots. Goin and Moin, sons of Grafvitnir, raise their heads.",
+   "q": [
+    {
+     "q": "Which dragon gnaws the same tree?",
+     "c": [
+      "Nidhogg",
+      "Fafnir",
+      "Jormungandr"
+     ]
+    },
+    {
+     "q": "Who carries insults between that dragon and the eagle at the top?",
+     "c": [
+      "Ratatosk the squirrel",
+      "Huginn the raven",
+      "Heidrun the goat"
+     ]
+    },
+    {
+     "q": "What do the Norns put on the tree to keep it from rotting?",
+     "c": [
+      "Water and white mud",
+      "Honey and ale",
+      "Ash and salt"
+     ]
+    }
+   ],
+   "f": "They slide back under the bark. The chewing starts again.",
+   "s": "Grimnismal 34; Gylfaginning 16"
+  },
+  {
+   "id": "thjazi",
+   "p": "yggdrasil",
+   "xy": [
+    2790,
+    1720
+   ],
+   "r": "Above the highest mountain hall of the giants, an eagle casts too big a shadow.",
+   "t": "The eagle lands, and the ground trembles. This is a giant wearing feathers.",
+   "q": [
+    {
+     "q": "Whom did he force Loki to bring him?",
+     "c": [
+      "Idunn, with her apples",
+      "Freyja, with her cats",
+      "Sif, with her golden hair"
+     ]
+    },
+    {
+     "q": "Loki flew her home in his claws. What shape did she have?",
+     "c": [
+      "A nut",
+      "A ring",
+      "A feather"
+     ]
+    },
+    {
+     "q": "Who is his daughter?",
+     "c": [
+      "Skadi",
+      "Gerd",
+      "Gunnlod"
+     ]
+    }
+   ],
+   "f": "His feathers catch fire at the wall of Asgard, exactly as the story says.",
+   "s": "Skaldskaparmal (Thjazi and Idunn)"
+  },
+  {
+   "id": "glam",
+   "p": "viking",
+   "xy": [
+    660,
+    420
+   ],
+   "r": "In a valley of northern Iceland, roofs creak at night as if someone were riding them.",
+   "t": "A huge dead man fills the doorway. The moon comes out from behind a cloud.",
+   "q": [
+    {
+     "q": "What was his job when he was alive?",
+     "c": [
+      "Shepherd",
+      "Blacksmith",
+      "Priest"
+     ]
+    },
+    {
+     "q": "Who beat him, and how?",
+     "c": [
+      "Grettir, by wrestling",
+      "Sigurd, with a sword",
+      "Egil, with a poem"
+     ]
+    },
+    {
+     "q": "What was his curse?",
+     "c": [
+      "The winner would always see his eyes in the dark",
+      "The winner would turn to stone",
+      "The winner would lose his voice"
+     ]
+    }
+   ],
+   "f": "He falls backwards into the snow. Try not to look at his eyes.",
+   "s": "Grettis saga 32-35"
+  },
+  {
+   "id": "lyngbakr",
+   "p": "viking",
+   "xy": [
+    180,
+    330
+   ],
+   "r": "In the sea west of Iceland, sailors describe an island covered with heather. It is never in the same place.",
+   "t": "A pretty island, soft under your feet. It is warm. Islands are not warm.",
+   "q": [
+    {
+     "q": "What is this island really?",
+     "c": [
+      "A whale",
+      "A sleeping giant",
+      "A sunken ship"
+     ]
+    },
+    {
+     "q": "Which hero's men went ashore on it?",
+     "c": [
+      "Arrow-Odd's",
+      "Erik the Red's",
+      "Ragnar's"
+     ]
+    },
+    {
+     "q": "What happened to them?",
+     "c": [
+      "It dived and they drowned",
+      "They slept for a hundred years",
+      "They turned into seals"
+     ]
+    }
+   ],
+   "f": "You are back in your boat just before the heather goes under.",
+   "s": "Orvar-Odds saga"
+  },
+  {
+   "id": "fafnir",
+   "p": "viking",
+   "xy": [
+    2290,
+    2590
+   ],
+   "r": "A medieval abbot on his way to Rome placed the dragon's heath in Germany, between two big towns. Look north of the Rhine city of kings.",
+   "t": "The path is worn as smooth as a stream bed. Something heavy crawls to water here every day.",
+   "q": [
+    {
+     "q": "What was he before he became a dragon?",
+     "c": [
+      "The son of Hreidmar",
+      "A king of Denmark",
+      "A servant of Hel"
+     ]
+    },
+    {
+     "q": "How did Sigurd kill him?",
+     "c": [
+      "From a pit, stabbing upwards",
+      "With an arrow in the eye",
+      "By poisoning the water"
+     ]
+    },
+    {
+     "q": "What did Sigurd understand after tasting his heart's blood?",
+     "c": [
+      "The speech of birds",
+      "The runes",
+      "The future"
+     ]
+    }
+   ],
+   "f": "He sinks down on his gold and tells you that it will bring you nothing good.",
+   "s": "Fafnismal; Volsunga saga 18; travel guide of Abbot Nikulas"
+  },
+  {
+   "id": "icelands-guardians",
+   "p": "viking",
+   "xy": [
+    1060,
+    470
+   ],
+   "r": "Off the east coast of Iceland, a wizard swimming in disguise met something with wings and scales.",
+   "t": "A dragon comes down the valley, with snakes, toads and lizards behind it. It thinks you are a spy.",
+   "q": [
+    {
+     "q": "What shape did the wizard take?",
+     "c": [
+      "A whale",
+      "A seal",
+      "An eagle"
+     ]
+    },
+    {
+     "q": "Which king had sent him?",
+     "c": [
+      "Harald Bluetooth of Denmark",
+      "Harald Fairhair of Norway",
+      "Hrolf Kraki of Lejre"
+     ]
+    },
+    {
+     "q": "Who guards the other coasts?",
+     "c": [
+      "A bird, a bull and a rock giant",
+      "Three wolves",
+      "Three sisters"
+     ]
+    }
+   ],
+   "f": "The dragon lets you go. All four guardians stand today on Iceland's coat of arms.",
+   "s": "Heimskringla, Olafs saga Tryggvasonar 33",
+   "nom": "The Guardians of Iceland"
+  },
+  {
+   "id": "mara",
+   "p": "viking",
+   "xy": [
+    2800,
+    1260
+   ],
+   "r": "Close to Uppsala, a king went to bed one night and complained that something was riding him.",
+   "t": "You cannot move. Something sits on your chest, and it is getting heavier.",
+   "q": [
+    {
+     "q": "Which king did a mara kill here?",
+     "c": [
+      "Vanlandi",
+      "Aun",
+      "Harald Bluetooth"
+     ]
+    },
+    {
+     "q": "Why was she sent after him?",
+     "c": [
+      "He had left his wife and never came back",
+      "He had burned a temple",
+      "He had stolen a sword"
+     ]
+    },
+    {
+     "q": "Which English word keeps her name?",
+     "c": [
+      "Nightmare",
+      "Marble",
+      "Marsh"
+     ]
+    }
+   ],
+   "f": "You wake up. The window is open.",
+   "s": "Ynglinga saga 13"
+  },
+  {
+   "id": "ragnar",
+   "p": "viking",
+   "xy": [
+    2480,
+    1500
+   ],
+   "r": "In the land of the Geats, an earl gave his daughter a tiny snake. He regrets it.",
+   "t": "The snake lies all around the house, head to tail. Under it there is a great deal of gold.",
+   "q": [
+    {
+     "q": "How did it grow so big?",
+     "c": [
+      "It lay on gold, and both grew",
+      "It drank the sea",
+      "It ate a troll"
+     ]
+    },
+    {
+     "q": "What protected Ragnar from its venom?",
+     "c": [
+      "Shaggy trousers boiled in pitch",
+      "A magic ring",
+      "A shield of ice"
+     ]
+    },
+    {
+     "q": "Whom did he marry after killing it?",
+     "c": [
+      "Thora",
+      "Brynhild",
+      "Hervor"
+     ]
+    }
+   ],
+   "f": "The house has a door again. Someone waves from the window.",
+   "s": "Ragnars saga lodbrokar",
+   "nom": "Thora's Serpent"
+  },
+  {
+   "id": "bodvar-bjarki",
+   "p": "viking",
+   "xy": [
+    2520,
+    1890
+   ],
+   "r": "Every winter at Yule, something flies over the hall of the Danish kings. The king tells his men to stay indoors.",
+   "t": "Wings beat above the roof. In the hall, the bravest men in the North are suddenly very quiet.",
+   "q": [
+    {
+     "q": "Who went out to face it?",
+     "c": [
+      "Bodvar Bjarki",
+      "King Hrolf himself",
+      "Starkad"
+     ]
+    },
+    {
+     "q": "Whom did he drag along?",
+     "c": [
+      "Hott, the frightened boy",
+      "His brother the elk",
+      "A captured troll"
+     ]
+    },
+    {
+     "q": "What did he make that boy do afterwards?",
+     "c": [
+      "Drink its blood and eat its heart",
+      "Bury it",
+      "Wear its skin"
+     ]
+    }
+   ],
+   "f": "The beast lies in the snow. In the morning, someone will prop it up as a joke.",
+   "s": "Hrolfs saga kraka",
+   "nom": "The Winged Beast of Lejre"
+  }
+ ],
+ "quetes": [
+  {
+   "id": "price-of-wisdom",
+   "p": "yggdrasil",
+   "nom": "The Price of Wisdom",
+   "xy": [
+    1760,
+    200
+   ],
+   "intro": "A raven sits alone on a branch. It drops a strip of bark with four lines on it, one for each thing its master gave to know more.",
+   "fin": "You have walked the road of the god who could never know enough. The raven flies off to tell him.",
+   "s": "Gylfaginning 15, 17; Havamal 138-139; Baldrs draumar",
+   "e": [
+    {
+     "l": "hlidskjalf",
+     "d": "One seat, and every world below it. A god in love sat here once without permission.",
+     "t": "From this seat Odin sees everything. Seeing is not the same as understanding, so he goes on."
+    },
+    {
+     "l": "mimir",
+     "d": "I paid for a single drink with part of my face.",
+     "t": "Odin left an eye in the well. Mimir drinks from it every morning, says the poem Voluspa."
+    },
+    {
+     "l": "yggdrasil",
+     "d": "Nine whole nights on the wind, wounded by a spear, given to myself.",
+     "t": "No one gave him bread or a drinking horn. He looked down, took up the runes, screaming, and fell."
+    },
+    {
+     "l": "eljudnir",
+     "d": "I rode down to ask a dead woman about a dream. Inside, the benches were already covered in gold, ready for my son.",
+     "t": "The seeress told him that the ale was brewed for Baldr. Sometimes the price of wisdom is the answer."
+    }
+   ]
+  },
+  {
+   "id": "last-signs",
+   "p": "yggdrasil",
+   "nom": "Signs of the Last Day",
+   "xy": [
+    960,
+    2560
+   ],
+   "intro": "Old runes are cut into the bark here: five signs, in case someone is still awake to read them.",
+   "fin": "Five signs, and then the battle. But the poem does not end there: the earth rises again, green.",
+   "s": "Voluspa 40-57; Gylfaginning 12, 51",
+   "e": [
+    {
+     "l": "jarnvid",
+     "d": "An old woman feeds her cubs among trees of iron. One of them has its eye on the moon.",
+     "t": "The kin of Fenrir grow up here. One of them, in the shape of a troll, will seize the moon."
+    },
+    {
+     "l": "gnipahellir",
+     "d": "I howl in front of my cave, and my chain will not hold for ever.",
+     "t": "Garm howls three times in Voluspa. Each time, the end is closer."
+    },
+    {
+     "l": "surt",
+     "d": "My sword is brighter than the sun. I have been waiting at this border since before there was a world.",
+     "t": "Surt comes from the south with the ruin of branches, which is a poet's name for fire."
+    },
+    {
+     "l": "bifrost",
+     "d": "Three colours and very strong, but I will break under the horses of the sons of Muspell.",
+     "t": "The bridge breaks as they ride over it."
+    },
+    {
+     "l": "himinbjorg",
+     "d": "I sleep less than a bird. When I finally lift my horn, everyone will hear it.",
+     "t": "Heimdall blows the Gjallarhorn, and the gods hold their last council."
+    }
+   ]
+  },
+  {
+   "id": "lost-pages",
+   "p": "viking",
+   "nom": "The Lost Pages",
+   "xy": [
+    420,
+    430
+   ],
+   "intro": "A torn scrap of vellum is stuck between two rocks. Someone listed the places where the old stories almost disappeared.",
+   "fin": "Four thin threads. Most of what you learn in this app hangs from them.",
+   "s": "Prose Edda; Codex Regius; Merseburg charms; the Rok runestone",
+   "e": [
+    {
+     "l": "reykholt",
+     "d": "I wrote a handbook for poets, and died in my own cellar.",
+     "t": "Snorri was killed here in 1241. His book explains images that no one would understand today."
+    },
+    {
+     "l": "skalholt",
+     "d": "A bishop held a small, worn book of poems here, and understood what it was.",
+     "t": "Brynjolf later sent it to the King of Denmark. That is why it is called Codex Regius, the king's book."
+    },
+    {
+     "l": "merseburg",
+     "d": "In a church library, a spell to heal the leg of a god's horse. The language is not Norse.",
+     "t": "The spell was found in 1841, on a blank page of a religious book. It is in Old High German."
+    },
+    {
+     "l": "rok",
+     "d": "A father covered me in runes for his dead son, front, back, sides and top. Scholars have not agreed since.",
+     "t": "Varin carved it for Vamod. In the usual reading, it even names Theodoric, king of the Goths."
+    }
+   ]
+  },
+  {
+   "id": "stones-remember",
+   "p": "viking",
+   "nom": "Stones That Remember",
+   "xy": [
+    2440,
+    1250
+   ],
+   "intro": "A carver left his chisel on a boulder, with four sketches scratched beside it.",
+   "fin": "Before the books, there were these. Stone does not explain, but it does not forget either.",
+   "s": "Altuna stone; Gosforth cross; Gotland picture stones; Thorwald's cross, Andreas",
+   "e": [
+    {
+     "l": "altuna",
+     "d": "A fisherman pulled so hard that his foot went through the boat.",
+     "t": "Snorri tells the same detail two hundred years later: Thor's feet went right through."
+    },
+    {
+     "l": "gosforth",
+     "d": "I am a Christian cross. Look closer: a woman holds a bowl over a bound man.",
+     "t": "Sigyn catches the venom. When she empties the bowl, Loki shakes, and the earth with him."
+    },
+    {
+     "l": "gotland",
+     "d": "An island of tall painted stones. The horse on one of them has too many legs.",
+     "t": "Sleipnir, most likely, with a rider on his way to a feast."
+    },
+    {
+     "l": "man",
+     "d": "An island between two bigger ones. On its cross, a wolf has a god by the leg.",
+     "t": "Thorwald's cross: Odin, his raven and Fenrir on one side, a Christian scene on the other."
+    }
+   ]
+  }
+ ]
+}

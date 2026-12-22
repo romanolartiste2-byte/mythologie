@@ -1,0 +1,724 @@
+{
+ "monstres": [
+  {
+   "id": "ladon",
+   "p": "cosmos",
+   "xy": [
+    900,
+    1450
+   ],
+   "r": "At the western end of the world, a tree seems to have many voices.",
+   "t": "A tree with golden fruit. The trunk is wrapped in coils, and the coils are looking at you.",
+   "q": [
+    {
+     "q": "Whose wedding gift were the golden apples?",
+     "c": [
+      "Hera's",
+      "Aphrodite's",
+      "Thetis's"
+     ]
+    },
+    {
+     "q": "Who sailed past and found him just killed?",
+     "c": [
+      "The Argonauts",
+      "The Trojans",
+      "Odysseus's crew"
+     ]
+    },
+    {
+     "q": "In Apollodorus, who picks the apples for Heracles?",
+     "c": [
+      "Atlas",
+      "Hermes",
+      "Prometheus"
+     ]
+    }
+   ],
+   "f": "The coils loosen. You leave the apples where they are: a wise choice.",
+   "s": "Argonautica 4.1396-1407; Apollodorus 2.5.11"
+  },
+  {
+   "id": "tityos",
+   "p": "cosmos",
+   "xy": [
+    1250,
+    3130
+   ],
+   "r": "Between the river of pain and the king's palace, two birds never stop eating.",
+   "t": "A giant lies on the ground, stretched over nine acres. He cannot lift a hand against the birds.",
+   "q": [
+    {
+     "q": "Whom did he attack?",
+     "c": [
+      "Leto",
+      "Demeter",
+      "Persephone"
+     ]
+    },
+    {
+     "q": "Which birds feed on him?",
+     "c": [
+      "Two vultures",
+      "An eagle",
+      "Three crows"
+     ]
+    },
+    {
+     "q": "Which Titan suffered in a similar way on a mountain?",
+     "c": [
+      "Prometheus",
+      "Atlas",
+      "Kronos"
+     ]
+    }
+   ],
+   "f": "You walk around him. It takes a while.",
+   "s": "Odyssey 11.576-581"
+  },
+  {
+   "id": "erinyes",
+   "p": "cosmos",
+   "xy": [
+    1950,
+    2780
+   ],
+   "r": "East of the palace of the dead, someone is counting the crimes of families.",
+   "t": "Three women with snakes in their hair stand in your way. They know every promise you ever broke.",
+   "q": [
+    {
+     "q": "From what were they born, in Hesiod?",
+     "c": [
+      "The blood of Uranus",
+      "The foam of the sea",
+      "The tears of Demeter"
+     ]
+    },
+    {
+     "q": "Whom do they hunt in the play by Aeschylus?",
+     "c": [
+      "Orestes",
+      "Oedipus",
+      "Jason"
+     ]
+    },
+    {
+     "q": "In which city is that case judged?",
+     "c": [
+      "Athens",
+      "Sparta",
+      "Troy"
+     ]
+    }
+   ],
+   "f": "They let you pass. In Athens, they are called the Kindly Ones, and everyone is careful to mean it.",
+   "s": "Theogony 183-185; Aeschylus, Eumenides"
+  },
+  {
+   "id": "otus-ephialtes",
+   "p": "cosmos",
+   "xy": [
+    900,
+    760
+   ],
+   "r": "On the western slope of the gods' mountain, two boys are moving furniture. The furniture is mountains.",
+   "t": "Two brothers, nine years old and nine fathoms tall. They ask if you could hold a mountain for a moment.",
+   "q": [
+    {
+     "q": "Which mountains did they want to pile up?",
+     "c": [
+      "Ossa and Pelion",
+      "Etna and Ida",
+      "Parnassus and Helicon"
+     ]
+    },
+    {
+     "q": "Which god did they lock in a bronze jar?",
+     "c": [
+      "Ares",
+      "Hermes",
+      "Dionysus"
+     ]
+    },
+    {
+     "q": "Who killed them, in the Odyssey?",
+     "c": [
+      "Apollo",
+      "Zeus",
+      "Heracles"
+     ]
+    }
+   ],
+   "f": "The pile falls down. Olympus stays exactly as high as it was.",
+   "s": "Odyssey 11.305-320; Iliad 5.385-391"
+  },
+  {
+   "id": "medusa",
+   "p": "cosmos",
+   "xy": [
+    1050,
+    2850
+   ],
+   "r": "West of the palace of the dead, Odysseus suddenly decided to leave. He was afraid of a face.",
+   "t": "A shape comes from the queen's house. Do not look up. Look at the ground, and answer.",
+   "q": [
+    {
+     "q": "In the Odyssey, who might send this head against visitors?",
+     "c": [
+      "Persephone",
+      "Hecate",
+      "Charon"
+     ]
+    },
+    {
+     "q": "What did Perseus use to look at her?",
+     "c": [
+      "His polished shield",
+      "A pool of water",
+      "A crystal"
+     ]
+    },
+    {
+     "q": "What sprang from her neck?",
+     "c": [
+      "Pegasus and Chrysaor",
+      "The Hydra",
+      "The Furies"
+     ]
+    }
+   ],
+   "f": "The footsteps fade. You are still made of flesh.",
+   "s": "Odyssey 11.633-635; Theogony 270-283; Apollodorus 2.4.2",
+   "nom": "The Gorgon's Head"
+  },
+  {
+   "id": "hundred-handers",
+   "p": "cosmos",
+   "xy": [
+    1180,
+    4180
+   ],
+   "r": "At the edge of the deepest pit, the guards never put anything down. They have too many hands.",
+   "t": "Three giants rise at the bronze fence. You count fifty heads on the first, and give up.",
+   "q": [
+    {
+     "q": "How many rocks did they throw at the Titans in one volley?",
+     "c": [
+      "Three hundred",
+      "Twelve",
+      "A thousand"
+     ]
+    },
+    {
+     "q": "Who freed them before the battle?",
+     "c": [
+      "Zeus",
+      "Kronos",
+      "Hades"
+     ]
+    },
+    {
+     "q": "Which of these is one of their names?",
+     "c": [
+      "Cottus",
+      "Brontes",
+      "Iapetus"
+     ]
+    }
+   ],
+   "f": "A hundred hands wave goodbye. The Titans are still behind the fence.",
+   "s": "Theogony 147-153, 617-735"
+  },
+  {
+   "id": "thanatos",
+   "p": "cosmos",
+   "xy": [
+    1920,
+    4250
+   ],
+   "r": "Near the great pit stands the house of Night. One of her sons is kind. The other one is home.",
+   "t": "A winged man with a heart of iron opens the door. He has your name on a list, but not for today.",
+   "q": [
+    {
+     "q": "Who is his twin brother?",
+     "c": [
+      "Sleep",
+      "War",
+      "Fear"
+     ]
+    },
+    {
+     "q": "Which king managed to tie him up?",
+     "c": [
+      "Sisyphus",
+      "Midas",
+      "Minos"
+     ]
+    },
+    {
+     "q": "Who wrestled him to bring back Alcestis?",
+     "c": [
+      "Heracles",
+      "Orpheus",
+      "Theseus"
+     ]
+    }
+   ],
+   "f": "He bows politely. He is in no hurry.",
+   "s": "Theogony 758-766; Euripides, Alcestis; Pherecydes fr. 119"
+  },
+  {
+   "id": "sphinx",
+   "p": "egee",
+   "xy": [
+    1608,
+    1236
+   ],
+   "r": "On a hill beside the city of Cadmus, travellers are asked one question. Few of them arrive.",
+   "t": "She sits on her rock, folds her wings, and speaks: “What walks on four legs, then on two, then on three?”",
+   "q": [
+    {
+     "q": "What do you answer?",
+     "c": [
+      "Man",
+      "A horse",
+      "The sun"
+     ]
+    },
+    {
+     "q": "Who sent her to the city, in Apollodorus?",
+     "c": [
+      "Hera",
+      "Athena",
+      "Poseidon"
+     ]
+    },
+    {
+     "q": "What did she do when someone finally answered?",
+     "c": [
+      "She threw herself from the rock",
+      "She flew to Egypt",
+      "She became queen"
+     ]
+    }
+   ],
+   "f": "She is silent for a long time. Then the road is free.",
+   "s": "Apollodorus 3.5.8"
+  },
+  {
+   "id": "minotaur",
+   "p": "egee",
+   "xy": [
+    1860,
+    1675
+   ],
+   "r": "On the island of Minos, builders say that one corridor has no plan. Something breathes at the end of it.",
+   "t": "The corridor turns, and turns again. You smell cattle. You hear a man crying.",
+   "q": [
+    {
+     "q": "What is his real name?",
+     "c": [
+      "Asterion",
+      "Androgeus",
+      "Glaucus"
+     ]
+    },
+    {
+     "q": "Who built his prison?",
+     "c": [
+      "Daedalus",
+      "Hephaestus",
+      "Epeius"
+     ]
+    },
+    {
+     "q": "How did Theseus find the way out?",
+     "c": [
+      "With Ariadne's thread",
+      "By following the stars",
+      "By marking the walls with chalk"
+     ]
+    }
+   ],
+   "f": "You follow your thread back to the light. He stays in the dark, where they put him.",
+   "s": "Apollodorus 3.1.4; Epitome 1.7-9"
+  },
+  {
+   "id": "talos",
+   "p": "egee",
+   "xy": [
+    1960,
+    1690
+   ],
+   "r": "Off the eastern cape of Crete, rocks fall into the sea three times a day, always on time.",
+   "t": "A man of bronze walks along the cliffs, as tall as a tower. He has already picked up a rock.",
+   "q": [
+    {
+     "q": "Where is his weak spot?",
+     "c": [
+      "A vein at the ankle",
+      "His left eye",
+      "The back of his neck"
+     ]
+    },
+    {
+     "q": "Who brought him down in the Argonautica?",
+     "c": [
+      "Medea, with her spells",
+      "Jason, with a spear",
+      "Heracles, with his club"
+     ]
+    },
+    {
+     "q": "What flowed out of him, like melted lead?",
+     "c": [
+      "Ichor",
+      "Wine",
+      "Sea water"
+     ]
+    }
+   ],
+   "f": "The bronze giant sways, and falls with a noise heard all over the island.",
+   "s": "Argonautica 4.1638-1688"
+  },
+  {
+   "id": "harpies",
+   "p": "egee",
+   "xy": [
+    1375,
+    1400
+   ],
+   "r": "In the open sea west of the Peloponnese, a few small rocks smell terrible.",
+   "t": "Something screams, and your lunch is gone. What is left, no one would want to eat.",
+   "q": [
+    {
+     "q": "Which blind man did they torment?",
+     "c": [
+      "Phineus",
+      "Tiresias",
+      "Oedipus"
+     ]
+    },
+    {
+     "q": "Who chased them away?",
+     "c": [
+      "The winged sons of Boreas",
+      "Castor and Pollux",
+      "Perseus and Pegasus"
+     ]
+    },
+    {
+     "q": "Who made the chase stop, with an oath by the Styx?",
+     "c": [
+      "Iris",
+      "Hermes",
+      "Hera"
+     ]
+    }
+   ],
+   "f": "They fly off. These rocks are called the Strophades, the Turning Islands, because the hunters turned back here.",
+   "s": "Argonautica 2.178-300"
+  },
+  {
+   "id": "calydonian-boar",
+   "p": "egee",
+   "xy": [
+    1440,
+    1250
+   ],
+   "r": "Just across the water from Ithaca, on the mainland, the vines have been pulled up by the roots.",
+   "t": "A boar as big as a bull stands in the broken vineyard. Its eyes glow, and so does its breath.",
+   "q": [
+    {
+     "q": "Whom did King Oeneus forget in his offerings?",
+     "c": [
+      "Artemis",
+      "Demeter",
+      "Hestia"
+     ]
+    },
+    {
+     "q": "Who drew first blood?",
+     "c": [
+      "Atalanta",
+      "Theseus",
+      "Peleus"
+     ]
+    },
+    {
+     "q": "Who killed it?",
+     "c": [
+      "Meleager",
+      "Jason",
+      "Nestor"
+     ]
+    }
+   ],
+   "f": "The boar is down. Leave before the hunters start arguing about the skin.",
+   "s": "Iliad 9.533-549; Apollodorus 1.8.2-3"
+  },
+  {
+   "id": "antaeus",
+   "p": "egee",
+   "xy": [
+    1450,
+    2020
+   ],
+   "r": "On the coast of Libya, a wrestler challenges every stranger. He likes to be thrown to the ground.",
+   "t": "He rubs his hands with sand and smiles. Every time he falls, he gets up stronger.",
+   "q": [
+    {
+     "q": "Who is his mother?",
+     "c": [
+      "Gaia, the Earth",
+      "Thetis",
+      "Hera"
+     ]
+    },
+    {
+     "q": "How did Heracles beat him?",
+     "c": [
+      "He held him up in the air",
+      "He drowned him",
+      "He tricked him into sleeping"
+     ]
+    },
+    {
+     "q": "What did he do with his victims' skulls, in Pindar?",
+     "c": [
+      "Roof a temple of Poseidon",
+      "Drink from them",
+      "Throw them at ships"
+     ]
+    }
+   ],
+   "f": "His feet leave the ground, and his strength leaves him.",
+   "s": "Apollodorus 2.5.11; Pindar, Isthmian 4"
+  },
+  {
+   "id": "trojan-sea-monster",
+   "p": "egee",
+   "xy": [
+    1885,
+    1085
+   ],
+   "r": "In front of Troy, long before the war, the waves came with teeth. Someone had not paid his builders.",
+   "t": "A head rises from the sea in front of the walls. On the beach, a girl is chained to a rock.",
+   "q": [
+    {
+     "q": "Which king cheated Poseidon out of his wages?",
+     "c": [
+      "Laomedon",
+      "Priam",
+      "Agamemnon"
+     ]
+    },
+    {
+     "q": "Who is the girl on the rock?",
+     "c": [
+      "Hesione",
+      "Andromeda",
+      "Iphigenia"
+     ]
+    },
+    {
+     "q": "What was Heracles promised for saving her?",
+     "c": [
+      "The king's divine horses",
+      "The walls of Troy",
+      "A golden apple"
+     ]
+    }
+   ],
+   "f": "The monster sinks. The king will not pay this time either, and Troy will regret it.",
+   "s": "Apollodorus 2.5.9; Iliad 5.640-651",
+   "nom": "The Sea Monster of Troy"
+  },
+  {
+   "id": "laestrygonians",
+   "p": "egee",
+   "xy": [
+    625,
+    885
+   ],
+   "r": "On the Italian coast, close to Circe's mountain, there is a perfect harbour. Eleven ships went in.",
+   "t": "The harbour is calm, with high cliffs on both sides. On the cliffs, very large people are choosing rocks.",
+   "q": [
+    {
+     "q": "How many of Odysseus's twelve ships were lost here?",
+     "c": [
+      "Eleven",
+      "Three",
+      "Six"
+     ]
+    },
+    {
+     "q": "Who is their king?",
+     "c": [
+      "Antiphates",
+      "Alcinous",
+      "Polyphemus"
+     ]
+    },
+    {
+     "q": "How did Odysseus save his own ship?",
+     "c": [
+      "He had moored it outside, and cut the cable",
+      "He hid it in a cave",
+      "He gave the giants wine"
+     ]
+    }
+   ],
+   "f": "You row until your arms burn. Behind you, the harbour is not calm any more.",
+   "s": "Odyssey 10.80-132. Romans placed them at Formiae."
+  }
+ ],
+ "quetes": [
+  {
+   "id": "coin-of-the-dead",
+   "p": "cosmos",
+   "nom": "A Coin for the Ferryman",
+   "xy": [
+    2550,
+    1950
+   ],
+   "intro": "An old coin lies in the grass, worn smooth. It was meant for someone's mouth. Follow the road it should have paid for.",
+   "fin": "That is the whole road, from the last cave to the first forgetting. Keep the coin.",
+   "s": "Odyssey 11; Plato, Gorgias 523e-524a, Republic 621a; Virgil, Aeneid 6",
+   "e": [
+    {
+     "l": "taenarum",
+     "d": "At the very tip of the Peloponnese, a cave goes down. A singer and a strong man both used it.",
+     "t": "People here said that the dead of nearby towns could skip the ferry fare. A useful address."
+    },
+    {
+     "l": "acheron",
+     "d": "I carry pain, and an old man in a boat carries you, if you can pay.",
+     "t": "One small coin, the obol, is enough for Charon."
+    },
+    {
+     "l": "gate",
+     "d": "I wag my tail when you arrive. Do not try to leave.",
+     "t": "In Virgil, the Sibyl throws Cerberus a honey cake with a sleeping drug in it."
+    },
+    {
+     "l": "judges",
+     "d": "Three of us sit where the road divides. In life, two of us were kings of islands.",
+     "t": "In Plato, Rhadamanthys takes the souls of Asia, Aeacus those of Europe, and Minos has the last word."
+    },
+    {
+     "l": "lethe",
+     "d": "One sip, and you will not remember this quest.",
+     "t": "Souls drink here before they are born again. The careless ones drink too much, Plato says."
+    }
+   ]
+  },
+  {
+   "id": "gods-prisoners",
+   "p": "cosmos",
+   "nom": "The Prisoners of the Gods",
+   "xy": [
+    560,
+    480
+   ],
+   "intro": "In the moonlight, someone has scratched four names on a rock, then crossed them out. These people will not be coming home.",
+   "fin": "Four prisoners, four ways of losing to Zeus. None of them has an end date.",
+   "s": "Theogony 517-520, 717-735; Odyssey 11.582-600",
+   "e": [
+    {
+     "l": "atlas",
+     "d": "My sentence is heavy, and it has stars on it.",
+     "t": "Atlas holds the sky, not the earth. The mistake is very old, and very common."
+    },
+    {
+     "l": "sisyphus",
+     "d": "Almost there. Almost there. Almost... never mind.",
+     "t": "Homer does not say what his crime was. Later authors do: he cheated death, twice."
+    },
+    {
+     "l": "tantalus",
+     "d": "Water up to my chin, fruit above my head, and I am starving.",
+     "t": "The English word “tantalise” comes from him."
+    },
+    {
+     "l": "titans",
+     "d": "We ruled before the gods. Now a bronze fence and three hundred hands keep us in.",
+     "t": "Poseidon himself fitted the bronze doors, Hesiod says."
+    }
+   ]
+  },
+  {
+   "id": "pride-before-fall",
+   "p": "egee",
+   "nom": "Pride Before the Fall",
+   "xy": [
+    2450,
+    1250
+   ],
+   "intro": "A broken loom weight, a gold flake and a burnt feather lie together on a stone. Three people thought that they were better than a god. There were more.",
+   "fin": "The Greeks had a word for it: hubris. They also had a word for what comes next: nemesis.",
+   "s": "Ovid, Metamorphoses 2, 6, 8, 11; Iliad 24.602-617",
+   "e": [
+    {
+     "l": "lydia",
+     "d": "I weave better than a goddess. I told her so. I still weave, with more legs.",
+     "t": "Arachne's work had no fault, and that is what made Athena furious."
+    },
+    {
+     "l": "sipylus",
+     "d": "I had more children than Leto, and I said it out loud. Now I am a rock that weeps.",
+     "t": "Apollo killed her sons, and Artemis her daughters."
+    },
+    {
+     "l": "pactolus",
+     "d": "I asked for gold and got too much of it. A river took it back.",
+     "t": "Dionysus told Midas to wash at the spring. The gold went into the sand."
+    },
+    {
+     "l": "icaria",
+     "d": "The sky was so beautiful that I forgot what my father said about wax.",
+     "t": "Daedalus buried his son on the island that bears his name."
+    },
+    {
+     "l": "eridanus",
+     "d": "I borrowed my father's chariot for one day. I nearly burned the world.",
+     "t": "Phaethon's sisters wept here until they became poplars, and their tears turned to amber."
+    }
+   ]
+  },
+  {
+   "id": "gods-touched-ground",
+   "p": "egee",
+   "nom": "Where the Gods Touched the Ground",
+   "xy": [
+    1150,
+    520
+   ],
+   "intro": "A shepherd swears that he found a footprint, much too big, and still warm. He knows of four others like it.",
+   "fin": "Four landings, not all of them soft. The Greeks could point to each place on a map.",
+   "s": "Homeric Hymns to Apollo and to Demeter; Iliad 1.590-594; Theogony 188-200",
+   "e": [
+    {
+     "l": "delos",
+     "d": "No land dared to take a woman in labour. I was only a floating rock, so I had nothing to lose.",
+     "t": "Leto held on to a palm tree. After nine days and nine nights, Apollo was born."
+    },
+    {
+     "l": "lemnos",
+     "d": "A god fell for a whole day before he hit me. The people here looked after him.",
+     "t": "Hephaestus tells the story himself in the Iliad, to make his mother laugh."
+    },
+    {
+     "l": "cyprus",
+     "d": "She stepped out of the foam, and grass grew under her feet.",
+     "t": "Hesiod says that she first passed near Cythera, then came ashore here."
+    },
+    {
+     "l": "eleusis",
+     "d": "An old woman sat down by the well and would not laugh. She was no old woman.",
+     "t": "Demeter, looking for her daughter, became a nurse in the king's house, until she was caught holding the baby in the fire."
+    }
+   ]
+  }
+ ]
+}
