@@ -334,7 +334,7 @@ function vGate(id) {
   ${b.secret && b.intro ? `<p>${esc(b.intro)}</p><p class="meta">${esc(b.source || '')}</p>` : ''}
   ${pw ? `<p class="eveil">⚡ Awakened power: <b>${esc(pw.nom)}</b>. ${esc(pw.desc)}</p>` : ''}
   ${ouvert ? `<p>Pick the gate rank. Higher ranks: more HP, less time, more XP. Clearing a rank opens the next.</p>
-  <div class="tiers">${TIERS.map((t, k) => { const rec = S.records[b.id + ':' + k]; return `<button class="tier g-${t}" data-tier="${k}" ${k > max + 1 ? 'disabled' : ''}><b>${t}</b><small>${k <= max ? 'Cleared' : k === max + 1 ? `${bossHP(k, b)} HP · ${80 * (k + 1)} XP` : 'Locked'}</small>${rec ? `<small class="rec">⏱ ${chrono(rec)}</small>` : ''}</button>`; }).join('')}</div>
+  <div class="tiers">${TIERS.map((t, k) => { const rec = S.records[b.id + ':' + k]; return `<button class="tier g-${t}" data-tier="${k}" ${k > max + 1 ? 'disabled' : ''}><b>${t}</b><small>${k <= max ? `Cleared · ${20 * (k + 1)} XP` : k === max + 1 ? `${bossHP(k, b)} HP · ${80 * (k + 1)} XP` : 'Locked'}</small>${rec ? `<small class="rec">⏱ ${chrono(rec)}</small>` : ''}</button>`; }).join('')}</div>
   <p class="meta">Your power: ${effets().dmg} dmg · ${effets().temps}s · ${effets().coeurs} hearts · ${effets().astuces} Insight. Raise it in the <a href="#statut">Status window</a>, the <a href="#talents">talent tree</a> and your <a href="#cartes">battle deck</a>.</p>` : `<p class="verrou">🔒 Gate sealed. ${cond}</p>`}</section><div id="combat"></div>`;
 }
 const bossHP = (t, b) => Math.round(100 * (1 + 0.7 * t) * (b?.secret ? 1.5 : 1) * (1 + 0.5 * S.prestige));
@@ -396,7 +396,8 @@ function combat(b, t, modif) {
     const cle = MYTHO + ':' + b.id, avant = J.gates[cle] ?? -1, duree = Date.now() - C.debut; let gain = 15, extra = '', mon = 5;
     if (!gagne) son('defaite');
     if (gagne) {
-      gain = 80 * (t + 1); mon = 25 * (t + 1); J.total.boss++;
+      const deja = modif ? S.defi?.jour === jourN() : t <= avant; // déjà gagné : un quart de l'XP
+      gain = 80 * (t + 1) * (deja ? .25 : 1); if (deja) extra += '<p class="meta">Already cleared: a quarter of the XP.</p>'; mon = 25 * (t + 1); J.total.boss++;
       if (!modif) {
         if (t > avant) J.gates[cle] = t;
         const rk = b.id + ':' + t; if (!S.records[rk] || duree < S.records[rk]) { if (S.records[rk]) extra += `<p>⏱ New record: <b>${chrono(duree)}</b> (was ${chrono(S.records[rk])})</p>`; S.records[rk] = duree; }

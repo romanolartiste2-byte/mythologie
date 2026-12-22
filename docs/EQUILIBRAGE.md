@@ -9,7 +9,7 @@ Ce fichier donne les chiffres de la progression et la raison de chaque choix. Le
 | Bonne réponse dans une leçon | 5 |
 | Leçon réussie (1re fois / rejouée / ratée) | 60 / 20 / 10 |
 | Histoire lue pour la 1re fois | 30 |
-| Gate gagnée au rang t (E = 0 … S = 5) | 80 × (t + 1) |
+| Gate gagnée au rang t (E = 0 … S = 5) : 1re fois / rang déjà gagné ou défi du jour déjà fait | 80 × (t + 1) / 20 × (t + 1) |
 | Gate perdue | 15 |
 | Quête du jour / les 4 quêtes faites | 40 / +100 |
 | Mission de la semaine | 150 |
