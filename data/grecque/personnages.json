@@ -2200,7 +2200,9 @@
     ],
     "pere": null,
     "mere": null,
-    "conjoints": [],
+    "conjoints": [
+      "ariadne"
+    ],
     "enfants": [],
     "monde": "athens",
     "indices": [
@@ -2436,7 +2438,8 @@
     "pere": null,
     "mere": null,
     "conjoints": [
-      "penelope"
+      "penelope",
+      "circe"
     ],
     "enfants": [],
     "monde": "ithaca",
@@ -2648,7 +2651,8 @@
     "pere": null,
     "mere": null,
     "conjoints": [
-      "dionysus"
+      "dionysus",
+      "theseus"
     ],
     "enfants": [],
     "monde": "crete",
@@ -3125,7 +3129,9 @@
     ],
     "pere": "helios",
     "mere": null,
-    "conjoints": [],
+    "conjoints": [
+      "odysseus"
+    ],
     "enfants": [],
     "monde": null,
     "indices": [

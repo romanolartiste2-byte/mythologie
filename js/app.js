@@ -78,6 +78,7 @@ function videos(key) {
     <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a></p></div>`).join('');
 }
 const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}${esc(p.nom)}</a>` : ''; };
+const tuile = h => { const m = D.medias.images[D.jeu.tuiles?.[h]]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
 const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? '<span class="badge">Read</span>' : `<span class="badge" style="color:var(--mute)">${esc(h.temps || 2)} min</span>`}</div></a>`;
 
 function toast(html) {
@@ -550,7 +551,7 @@ function vPerso(id) {
   const arbre = (f.parents.length || f.conjoints.length || f.enfants.length) ? `<h2>Family</h2><div class="arbre">
     ${f.parents.length ? `<span class="lab">Parents</span><div class="rang">${f.parents.map(x => node(x)).join('')}</div><span class="fl">│</span>` : ''}
     <div class="rang">${node(p, true)}${f.conjoints.map(x => node(x)).join('')}</div>
-    ${f.conjoints.length ? `<span class="lab">${f.conjoints.length > 1 ? 'Spouses' : 'Spouse'}: on the right</span>` : ''}
+    ${f.conjoints.length ? `<span class="lab">${f.conjoints.length > 1 ? 'Partners' : 'Partner'}: on the right</span>` : ''}
     ${f.enfants.length ? `<span class="fl">│</span><span class="lab">Children</span><div class="rang">${f.enfants.map(x => node(x)).join('')}</div>` : ''}</div>` : '';
   return `<a class="retour" href="#personnages">← Gods and creatures</a>
   <div class="fiche"><div>${figure('perso:' + p.id) || ph(p.id)}</div><div>
@@ -573,7 +574,7 @@ function vJeux() {
     ['revision', 'Review', 'Flashcards that come back just before you forget them.', MOD.revision],
     ['frise', 'The great timeline', 'The history of the world in order.', MOD.frise]];
   const gates = (D.jeu.boss || []).filter(b => !b.secret || bossOuvert(b) || (J.gates[MYTHO + ':' + b.id] ?? -1) >= 0).map(b => { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); return `<a class="carte gate ${op ? '' : 'scelle'}" href="#gate-${esc(b.id)}">${thumb(imgBoss(b))}<div><h3>${op ? '' : '🔒 '}${esc(b.secret && !op && max < 0 ? '???' : b.nom)}</h3><p>${esc(b.sous)}</p><span class="badge">${max >= 0 ? 'Cleared · rank ' + TIERS[max] : op ? 'Gate open' : 'Sealed'}</span></div></a>`; }).join('');
-  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Special</h2><div class="grille">${JEUX_PLUS.map(([h, t, d]) => `<a class="carte" href="#${h}"><div><h3>${t}</h3><p>${d}</p></div></a>`).join('')}<a class="carte" href="#defi"><div><h3>${S.prestige ? '' : '🔒 '}Daily challenge</h3><p>A boss, a twist, a big reward. Opens in New Game+.</p></div></a><a class="carte" href="#expedition"><div><h3>Expedition</h3><p>Take 3 of your cards on a journey. Your answers power their attacks.</p></div></a><a class="carte" href="#echos"><div><h3>Echoes</h3><p>Match Norse and Greek figures, and learn what truly differs.</p></div></a><a class="carte" href="#talents"><div><h3>${esc(PG().arbre?.nom || 'Talent tree')}</h3><p>Spend your talent points.</p></div></a></div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Special</h2><div class="grille">${JEUX_PLUS.map(([h, t, d]) => `<a class="carte" href="#${h}">${tuile(h)}<div><h3>${t}</h3><p>${d}</p></div></a>`).join('')}<a class="carte" href="#defi">${tuile('defi')}<div><h3>${S.prestige ? '' : '🔒 '}Daily challenge</h3><p>A boss, a twist, a big reward. Opens in New Game+.</p></div></a><a class="carte" href="#expedition">${tuile('expedition')}<div><h3>Expedition</h3><p>Take 3 of your cards on a journey. Your answers power their attacks.</p></div></a><a class="carte" href="#echos">${tuile('echos')}<div><h3>Echoes</h3><p>Match Norse and Greek figures, and learn what truly differs.</p></div></a><a class="carte" href="#talents">${tuile('talents')}<div><h3>${esc(PG().arbre?.nom || 'Talent tree')}</h3><p>Spend your talent points.</p></div></a></div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 let QSJ = null;

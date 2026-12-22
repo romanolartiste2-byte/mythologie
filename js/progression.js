@@ -113,7 +113,7 @@ const PERSONNES = new Set(['god', 'people', 'giant', 'creature', 'hero']);
 const CTYPES = { god: 'Gods', people: 'Peoples', giant: 'Giants', creature: 'Creatures', hero: 'Heroes', object: 'Objects', place: 'Places', spell: 'Magic', event: 'Events' };
 const GTYPE = { god: 'God', people: 'People', giant: 'Giant', creature: 'Creature', hero: 'Human', object: 'Object', place: 'Place', spell: 'Spell', event: 'Event' };
 const TYPE_G = { Aesir: 'god', Vanir: 'god', God: 'god', Olympian: 'god', Titan: 'god', Primordial: 'god', Norn: 'god', Giant: 'giant', Creature: 'creature', Monster: 'creature', Dwarf: 'people', Human: 'hero', Hero: 'hero', Mortal: 'hero', Cosmos: 'place' };
-// Images personnelles : gardées dans ce navigateur (IndexedDB), jamais publiées ni synchronisées.
+// Verso des cartes (le tableau reste toujours devant) : images personnelles gardées dans ce navigateur (IndexedDB), jamais publiées ni synchronisées.
 const PERSO_IMG = {}, cleImg = id => MYTHO + ':' + id;
 const baseImg = () => new Promise((ok, ko) => { const r = indexedDB.open('mythbound-images', 1); r.onupgradeneeded = () => r.result.createObjectStore('img'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); });
 async function ecrireImg(cle, blob) {
@@ -129,14 +129,20 @@ async function choisirImg(id, f) {
     const b = await createImageBitmap(f), k = Math.min(1, 1200 / Math.max(b.width, b.height)), c = document.createElement('canvas');
     c.width = Math.max(1, Math.round(b.width * k)); c.height = Math.max(1, Math.round(b.height * k)); c.getContext('2d').drawImage(b, 0, 0, c.width, c.height); b.close();
     const bl = await new Promise(r => c.toBlob(r, 'image/jpeg', .88)); if (!bl) throw 0;
-    await ecrireImg(cleImg(id), bl); majImg(id); toast('Picture saved on this device.');
+    await ecrireImg(cleImg(id), bl); majImg(id); toast('Added to the back of the card.');
   } catch (e) { toast('This picture could not be used. Try a JPG or PNG file.'); }
 }
-function majImg(id) { document.querySelectorAll(`[data-carte="${CSS.escape(id)}"] .tcg-img`).forEach(x => { x.innerHTML = artCarte(CARTE(id)); }); if (document.getElementById('carteD')?.open) ficheCarte(id); }
+function majImg(id) { document.querySelectorAll(`[data-carte="${CSS.escape(id)}"]`).forEach(x => { x.querySelector('.tcg-v')?.remove(); x.insertAdjacentHTML('beforeend', marqueVerso(id)); }); if (document.getElementById('carteD')?.open) ficheCarte(id, true); }
+const marqueVerso = id => PERSO_IMG[cleImg(id)] ? '<span class="tcg-v" title="Has a modern side">⟲</span>' : '';
+function versoCarte(c) {
+  const moi = PERSO_IMG[cleImg(c.id)];
+  return `<div class="tcg verso r-${c.rarete}"><span class="tcg-img">${moi ? `<img src="${moi}" alt="${esc(c.nom)}, modern look">` : `<span class="v-vide"><b>⟲</b>Add your modern version of ${esc(c.nom)}</span>`}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>Modern look</span></span></div>`;
+}
+function tourner(v) { const f = document.querySelector('#carteD .flip'); if (!f) return; const t = f.classList.toggle('dos', v); f.querySelector('.recto').inert = t; f.querySelector('.dosv').inert = !t; document.getElementById('flipB').textContent = t ? '⟲ See the painting' : '⟲ Flip the card'; }
+document.addEventListener('click', e => { if (e.target.closest?.('#flipB') || e.target.closest?.('#carteD .flip')) tourner(); });
 document.addEventListener('change', e => { const i = e.target.closest?.('[data-img-carte]'); if (i?.files[0]) choisirImg(i.dataset.imgCarte, i.files[0]); });
-document.addEventListener('click', e => { const b = e.target.closest?.('[data-img-retire]'); if (b) ecrireImg(cleImg(b.dataset.imgRetire), null).then(() => { majImg(b.dataset.imgRetire); toast('Original picture restored.'); }).catch(() => toast('The picture could not be removed.')); });
+document.addEventListener('click', e => { const b = e.target.closest?.('[data-img-retire]'); if (b) ecrireImg(cleImg(b.dataset.imgRetire), null).then(() => { majImg(b.dataset.imgRetire); toast('Picture removed from the back.'); }).catch(() => toast('The picture could not be removed.')); });
 function artCarte(c) {
-  const moi = PERSO_IMG[cleImg(c.id)]; if (moi) return `<img src="${moi}" alt="" style="object-position:50% 15%">`;
   const m = c.img ? D.medias.images[c.img] : media(c.image);
   if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.pos || m.hauteur > m.largeur * 1.35 ? ` style="object-position:${esc(m.pos || '50% 6%')}"` : ''}>`;
   const b = D.collection?.icones?.[c.icone]; if (!b) return ph(c.n);
@@ -156,7 +162,7 @@ const CARTE = id => CARTES.find(c => c.id === id);
 const setFini = s => s.cartes.every(id => S.tcg.c[id]);
 const PRIX = { std: 120, theme: 180 };
 function taux() {
-  const b = bonus(), p = S.prestige, r = { uncommon: .285, rare: .19, epic: .09 * (1 + b.chance), legendary: .028 * (1 + b.chance) * (1 + .25 * p), mythic: .007 * (1 + b.chance) * (1 + .5 * p) };
+  const b = bonus(), p = S.prestige, r = { uncommon: .30, rare: .15, epic: .05 * (1 + b.chance), legendary: .008 * (1 + b.chance) * (1 + .25 * p), mythic: .0015 * (1 + b.chance) * (1 + .5 * p) };
   r.common = Math.max(0, 1 - r.uncommon - r.rare - r.epic - r.legendary - r.mythic); return r;
 }
 const pitySeuil = () => { const k = Math.max(.5, 1 - .1 * S.prestige); return { e: Math.round(10 * k), l: Math.round(40 * k), m: Math.round(120 * k) }; };
@@ -207,7 +213,7 @@ function carteHTML(c, opt = {}) {
   const st = S.tcg.c[c.id], a = opt.force || st;
   if (!a) return `<button class="tcg vide r-${c.rarete}" data-manque="${esc(c.id)}" aria-label="Missing card, ${RNOM[c.rarete]}"><span class="tcg-n">#${c.n}</span><span class="tcg-q">?</span><span class="tcg-r">${RNOM[c.rarete]}</span></button>`;
   const holo = opt.holo ?? st?.holo, star = st?.star || 1;
-  return `<button class="tcg r-${c.rarete} ${holo ? 'holo' : ''}" data-carte="${esc(c.id)}" aria-label="${esc(c.nom)}, ${RNOM[c.rarete]}"><span class="tcg-img">${artCarte(c)}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>${RNOM[c.rarete]}</span><span>${'★'.repeat(star)}</span></span>${st?.n ? `<span class="tcg-x">+${st.n}</span>` : ''}${S.tcg.equipe.includes(c.id) ? '<span class="tcg-eq">⚔</span>' : ''}</button>`;
+  return `<button class="tcg r-${c.rarete} ${holo ? 'holo' : ''}" data-carte="${esc(c.id)}" aria-label="${esc(c.nom)}, ${RNOM[c.rarete]}"><span class="tcg-img">${artCarte(c)}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>${RNOM[c.rarete]}</span><span>${'★'.repeat(star)}</span></span>${st?.n ? `<span class="tcg-x">+${st.n}</span>` : ''}${S.tcg.equipe.includes(c.id) ? '<span class="tcg-eq">⚔</span>' : ''}${marqueVerso(c.id)}</button>`;
 }
 
 // Paquet gratuit : un toutes les 4 heures, 3 en réserve au plus. S.tcg.rech = moment où la réserve était vide.
@@ -251,6 +257,8 @@ function ouverture(id, n, gratuit) {
   else { if (S.monnaie < pkInfo.prix * n) return; S.monnaie -= pkInfo.prix * n; }
   save(); majHud();
   const cartes = []; for (let i = 0; i < n; i++) cartes.push(...ouvrirPaquet(pkInfo));
+  cartes.sort((a, b) => RARETES.indexOf(a.c.rarete) - RARETES.indexOf(b.c.rarete)); // des plus communes aux plus rares, tous paquets confondus
+  const reste = k => `${k ? `<b>${k}</b> card${k > 1 ? 's' : ''} left to flip` : 'Last card flipped'}<i style="--p:${(cartes.length - k) / cartes.length * 100}%"></i>`;
   const ov = document.createElement('div'); ov.className = 'ouverture'; document.body.append(ov); son('paquet');
   let i = 0;
   const fin = () => {
@@ -264,12 +272,12 @@ function ouverture(id, n, gratuit) {
   const montre = () => {
     if (i >= cartes.length) return fin();
     const x = cartes[i], ri = RARETES.indexOf(x.c.rarete);
-    ov.innerHTML = `<p class="ov-compte">${i + 1}/${cartes.length}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><div class="ov-dos"><span>${MON().ico}</span><b>Mythbound</b></div></div>
+    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><div class="ov-dos"><span>${MON().ico}</span><b>Mythbound</b></div></div>
       <p class="ov-aide">Tap the card to flip it</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
     let vu = false;
     el.onclick = () => {
-      if (!vu) { vu = true; el.classList.remove('dos'); el.classList.add('vu'); el.innerHTML = `${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}<p class="ov-r">${RNOM[x.c.rarete]}${x.holo ? ' · HOLO' : ''}</p><p class="ov-t">${esc(x.c.texte || '')}</p>`; son('carte', Math.max(0, ri - 1)); return; }
+      if (!vu) { vu = true; ov.querySelector('.ov-compte').innerHTML = reste(cartes.length - i - 1); el.classList.remove('dos'); el.classList.add('vu'); el.innerHTML = `${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}<p class="ov-r">${RNOM[x.c.rarete]}${x.holo ? ' · HOLO' : ''}</p><p class="ov-t">${esc(x.c.texte || '')}</p>`; son('carte', Math.max(0, ri - 1)); return; }
       i++; montre();
     };
     ov.querySelector('#ovTout').onclick = fin;
@@ -306,16 +314,16 @@ function ficheManque(id) {
     <p>Find it in a pack, or trade for it now. You have <b>${eclats()} ${ECL().ico}</b> ${ECL().nom}.</p><div class="suite"><button class="btn" data-echange="${esc(id)}" ${eclats() < p ? 'disabled' : ''}>Get this card · ${ECL().ico} ${p}</button><a class="btn sec" href="#boutique">Shop</a></div>`;
   d.showModal();
 }
-function ficheCarte(id) {
+function ficheCarte(id, dos = false) {
   const c = CARTE(id), st = S.tcg.c[id], d = document.getElementById('carteD'); if (!c || !st || !d) return;
   const eq = S.tcg.equipe.includes(id);
-  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c">${carteHTML(c)}<div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2><p>${esc(c.texte || '')}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}
+  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c"><div class="flip-z"><div class="flip"><div class="recto">${carteHTML(c)}</div><div class="dosv">${versoCarte(c)}</div></div><button type="button" class="btn sec" id="flipB"></button></div><div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2><p>${esc(c.texte || '')}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}
     <p class="meta">In battle: ${bonusTxt(c)}${c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? '' : ' (+20% per star)'}. Duplicates: ${st.n}.</p>
     <div class="suite">${c.perso ? `<a class="btn sec" href="#perso-${esc(c.perso)}">Profile</a>` : ''}<button class="btn" data-equipe="${esc(id)}">${eq ? 'Remove from deck' : 'Add to deck'}</button>
     ${st.star < 5 ? `<button class="btn sec" data-evol="${esc(id)}" ${st.n < 3 ? 'disabled' : ''}>Evolve (3 duplicates)</button>` : ''}
     ${st.n ? `<button class="btn sec" data-recyc="${esc(id)}">Sell 1 · +${REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}${st.n > 1 ? `<button class="btn sec" data-recyc="${esc(id)}" data-tout="1">Sell all ${st.n} · +${st.n * REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}</div>
-    <div class="mon-img"><p class="meta">Picture</p>${J.pop !== false && PERSONNES.has(c.type) ? `<a class="btn sec" href="${esc(lienDesign(c.nom))}" target="_blank" rel="noopener">Find a design ↗</a>` : ''}<label class="btn sec">Use my picture<input type="file" accept="image/*" data-img-carte="${esc(id)}"></label>${PERSO_IMG[cleImg(id)] ? `<button class="btn sec" data-img-retire="${esc(id)}">Restore original</button>` : ''}<p class="meta">Your picture stays on this device.</p></div></div></div>`;
-  if (!d.open) d.showModal();
+    <div class="mon-img"><p class="meta">Back of the card: your modern version</p>${J.pop !== false && PERSONNES.has(c.type) ? `<a class="btn sec" href="${esc(lienDesign(c.nom))}" target="_blank" rel="noopener">Find a design ↗</a>` : ''}<label class="btn sec">${PERSO_IMG[cleImg(id)] ? 'Change picture' : 'Use my picture'}<input type="file" accept="image/*" data-img-carte="${esc(id)}"></label>${PERSO_IMG[cleImg(id)] ? `<button class="btn sec" data-img-retire="${esc(id)}">Remove</button>` : ''}<p class="meta">The painting stays on the front. Your picture stays on this device.</p></div></div></div>`;
+  tourner(dos); if (!d.open) d.showModal();
 }
 
 /* ---------- Reliques (New Game+ uniquement) ---------- */
@@ -504,7 +512,7 @@ function animNiveau(L) {
 
 /* ---------- Pages liées : rendu ---------- */
 function vCentre() { // hub des collections
-  return `<h1>Cards and collections</h1>${panneauPaquets()}<div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'Card shop', 'Open packs, find Legendary and Mythic cards.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match Norse and Greek figures.'], ['expedition', 'Expedition', 'Take 3 cards on a quiz-powered journey.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}"><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Cards and collections</h1>${panneauPaquets()}<div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'Card shop', 'Open packs, find Legendary and Mythic cards.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match Norse and Greek figures.'], ['expedition', 'Expedition', 'Take 3 cards on a quiz-powered journey.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}">${tuile(h)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 /* Clics propres à la progression */

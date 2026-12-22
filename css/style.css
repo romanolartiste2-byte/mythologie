@@ -476,7 +476,7 @@ html[data-mytho=nordique] body{background:radial-gradient(1200px 500px at 85% -1
 #carteD{max-width:min(720px,94vw);border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);color:var(--ink);padding:20px}
 #carteD::backdrop{background:rgba(0,0,0,.7)}
 .fiche-c{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:start}
-@media(max-width:560px){.fiche-c{grid-template-columns:1fr}.fiche-c>.tcg{max-width:200px}}
+@media(max-width:560px){.fiche-c{grid-template-columns:1fr}.flip-z{max-width:260px;width:100%;margin:0 auto}}
 /* Boutique */
 .boutique-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.solde{font-size:26px;margin:0}
 .paquets{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}
@@ -491,7 +491,7 @@ html[data-mytho=nordique] body{background:radial-gradient(1200px 500px at 85% -1
 .taux li b{text-align:right;font-variant-numeric:tabular-nums}
 /* Ouverture */
 .ouverture{position:fixed;inset:0;z-index:70;background:radial-gradient(circle at 50% 40%,rgba(var(--sysrgb),.18),transparent 60%),#07090c;display:grid;place-items:center;align-content:center;gap:14px;padding:20px;overflow:auto}
-.ov-compte{position:absolute;top:16px;left:20px;font:700 22px var(--serif)}
+.ov-compte{margin:0;width:min(62vw,260px);text-align:center;font-size:16px}.ov-compte b{font:700 26px var(--serif);color:var(--gold2)}.ov-compte i{display:block;height:5px;margin-top:8px;border-radius:9px;background:linear-gradient(90deg,var(--gold2) var(--p),rgba(255,255,255,.15) var(--p))}
 .ov-carte{width:min(62vw,260px);aspect-ratio:5/7;cursor:pointer;position:relative;display:grid;place-items:center}
 .ov-carte.dos .ov-dos{width:100%;height:100%;border-radius:14px;display:grid;place-items:center;align-content:center;gap:8px;background:repeating-linear-gradient(45deg,var(--bg3) 0 8px,var(--bg2) 8px 16px);border:3px solid var(--gold);box-shadow:0 0 30px rgba(var(--sysrgb),.3);animation:flotte 2.4s ease-in-out infinite}
 .ov-dos span{font:700 64px var(--serif);color:var(--gold2)}.ov-dos b{font:700 14px var(--serif);letter-spacing:.15em}
@@ -643,3 +643,9 @@ button.tcg.vide{font:inherit;color:inherit;cursor:pointer}
 #xType{width:100%;padding:10px;border-radius:10px;border:1px solid var(--sys);background:var(--bg2);color:inherit;font:inherit}
 .mon-img{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}.mon-img .meta{flex-basis:100%;margin:0}.mon-img .btn{min-height:44px;padding:8px 14px;font-size:14px;margin:0}
 .mon-img label{position:relative;cursor:pointer}.mon-img input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.mon-img label:focus-within{outline:2px solid var(--gold2);outline-offset:2px}
+.flip-z{perspective:1100px}.flip{position:relative;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.4,.1,.2,1);cursor:pointer}.flip.dos{transform:rotateY(180deg)}
+.flip>*{backface-visibility:hidden;-webkit-backface-visibility:hidden}.dosv{position:absolute;inset:0;transform:rotateY(180deg)}.dosv .tcg{height:100%}.flip .tcg{content-visibility:visible}
+.verso .tcg-img img{object-position:50% 15%}.v-vide{display:grid;place-content:center;justify-items:center;gap:10px;padding:14px;text-align:center;font-size:14px;color:var(--mute)}.v-vide b{font-size:34px;color:var(--gold2)}
+.flip-z .btn{width:100%;margin:12px 0 0;min-height:44px;padding:8px 12px;font-size:14px}.tcg-v{position:absolute;top:34px;right:8px;background:rgba(0,0,0,.75);color:var(--gold2);border-radius:999px;padding:0 7px;font-size:14px}
+/* Pendant l'ouverture d'un paquet, les messages passent en haut et ne bloquent jamais un appui */
+body:has(>.ouverture) #toast{pointer-events:none;bottom:auto;top:12px;transform:translateX(-50%) translateY(-200%)}body:has(>.ouverture) #toast.vu{transform:translateX(-50%)}

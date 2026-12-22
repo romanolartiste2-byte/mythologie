@@ -153,5 +153,26 @@
     "z": "ᛉ",
     " ": " "
   },
-  "exemple": "Odin"
+  "exemple": "Odin",
+  "tuiles": {
+    "talents": "yggdrasil-heine",
+    "boutique": "c-freyja-in-the-dwarfs-cave-a9fa",
+    "cartes": "walhall-doepler2",
+    "reliques": "c-cuerdale-hoard-viking-silver-british-museum-6ed0",
+    "succes": "thor-winge3b",
+    "runes": "c-u-240-lingsberg-593a",
+    "echos": "c-asen-gegen-die-wanen-by-karl-ehrenberg-c3a6",
+    "expedition": "c-osebergskipet-2016-3efa",
+    "fin": "apres-doepler2",
+    "defi": "surt-dollman2",
+    "duel": "hrungnir-pietsch",
+    "survie": "ragnarok-gehrts",
+    "chronologie": "nornes-gehrts2",
+    "tour": "c-walhalla-1896-by-max-bruckner-cbcd",
+    "epopees": "sigurd-fafnir-rackham",
+    "galerie": "c-midvinterblot-carl-larsson-nationalmuseum-edited-7a28",
+    "qui": "odin-hrafnar",
+    "glossaire": "c-manuscript-gylfi-b921",
+    "arbre": "c-die-nornen-urd-werdanda-skuld-unter-der-welteich-a39d"
+  }
 }

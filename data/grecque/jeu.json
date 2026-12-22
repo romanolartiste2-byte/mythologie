@@ -156,5 +156,26 @@
     "z": "ζ",
     " ": " "
   },
-  "exemple": "Athena"
+  "exemple": "Athena",
+  "tuiles": {
+    "talents": "c-apollo-and-daphne-waterhouse-2b2e",
+    "boutique": "c-ancient-gold-objects-from-vani-georgia-67c1",
+    "cartes": "parnassus-raphael",
+    "reliques": "mask-agamemnon",
+    "succes": "c-winged-goddess-louvre-f32-6713",
+    "runes": "c-orphic-gold-tablet-petelia-british-museum-london-90c1",
+    "echos": "echo-narcissus-waterhouse",
+    "expedition": "c-constantine-volanakis-argo-a48d",
+    "fin": "elysium",
+    "defi": "typhon-vase",
+    "duel": "achilles-david",
+    "survie": "sisyphus-titian",
+    "chronologie": "moirai-mosaic",
+    "tour": "olympus",
+    "epopees": "perseus-cellini",
+    "galerie": "venus-botticelli",
+    "qui": "oedipus-moreau",
+    "glossaire": "delphi-delacroix",
+    "arbre": "feast-gods-bellini"
+  }
 }

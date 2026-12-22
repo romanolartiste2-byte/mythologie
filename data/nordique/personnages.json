@@ -29,7 +29,9 @@
       "tyr",
       "vidar",
       "vali",
-      "hermod"
+      "hermod",
+      "heimdall",
+      "bragi"
     ],
     "monde": "asgard",
     "indices": [
@@ -498,7 +500,7 @@
       "Gulltoppr, a golden-maned horse",
       "Himinbjorg, his hall"
     ],
-    "pere": null,
+    "pere": "odin",
     "mere": null,
     "conjoints": [],
     "enfants": [],
@@ -512,7 +514,8 @@
     "sources": [
       "Snorri's Edda, Gylfaginning ch. 27, 51",
       "Snorri's Edda, Skaldskaparmal (Brisingamen)",
-      "Poetic Edda, Rigsthula, prose introduction"
+      "Poetic Edda, Rigsthula, prose introduction",
+      "Snorri's Edda, Skaldskaparmal ch. 8"
     ],
     "fiction": [
       {
@@ -547,7 +550,7 @@
     "attributs": [
       "A gift for words"
     ],
-    "pere": null,
+    "pere": "odin",
     "mere": null,
     "conjoints": [
       "idunn"
@@ -562,7 +565,8 @@
     "lecon": "odin",
     "sources": [
       "Snorri's Edda, Gylfaginning ch. 26",
-      "Poetic Edda, Lokasenna"
+      "Poetic Edda, Lokasenna",
+      "Snorri's Edda, Skaldskaparmal ch. 10"
     ],
     "fiction": [
       {
@@ -2323,7 +2327,8 @@
     "pere": "sigmund",
     "mere": null,
     "conjoints": [
-      "gudrun"
+      "gudrun",
+      "brynhild"
     ],
     "enfants": [
       "aslaug"
@@ -2472,7 +2477,8 @@
     "pere": null,
     "mere": null,
     "conjoints": [
-      "gunnar"
+      "gunnar",
+      "sigurd"
     ],
     "enfants": [
       "aslaug"
