@@ -754,7 +754,8 @@
  },
  "cartes": [
   {
-   "id": "odin", "img": "c-georg-von-rosen-oden-som-vandringsman-1886-odin-40f1",
+   "id": "odin",
+   "img": "c-georg-von-rosen-oden-som-vandringsman-1886-odin-40f1",
    "rarete": "legendary"
   },
   {
@@ -1133,7 +1134,10 @@
     "heimdall",
     "bragi",
     "idunn",
-    "vidar"
+    "vidar",
+    "forseti",
+    "ull",
+    "hermod"
    ],
    "bonus": {
     "type": "dmg",
@@ -1149,7 +1153,8 @@
     "freyr",
     "freyja",
     "gerd",
-    "skadi"
+    "skadi",
+    "skadis-choice"
    ],
    "bonus": {
     "type": "monnaie",
@@ -1166,7 +1171,10 @@
     "fenrir",
     "jormungand",
     "hel",
-    "sleipnir"
+    "sleipnir",
+    "farbauti",
+    "laufey",
+    "sigyn"
    ],
    "bonus": {
     "type": "crit",
@@ -1205,7 +1213,11 @@
     "borr",
     "bestla",
     "ask-embla",
-    "ginnungagap"
+    "ginnungagap",
+    "vili-ve",
+    "lodur",
+    "hoenir",
+    "bergelmir"
    ],
    "bonus": {
     "type": "xp",
@@ -1222,7 +1234,11 @@
     "ratatosk",
     "mimisbrunnr",
     "nornes",
-    "mimir"
+    "mimir",
+    "four-stags",
+    "grafvitnir-snakes",
+    "grafvitnir",
+    "ofnir-and-svafnir"
    ],
    "bonus": {
     "type": "coeur",
@@ -1240,7 +1256,9 @@
     "modi",
     "brokk-eitri",
     "thrym",
-    "utgarda-loki"
+    "utgarda-loki",
+    "megingjord",
+    "thors-hammer-sign"
    ],
    "bonus": {
     "type": "dmg",
@@ -1263,7 +1281,11 @@
     "vidar",
     "vali",
     "magni",
-    "modi"
+    "modi",
+    "gjallarhorn",
+    "naglfar",
+    "hrym",
+    "vigrid"
    ],
    "bonus": {
     "type": "xp",
@@ -1286,7 +1308,10 @@
     "atli",
     "volund",
     "hervor",
-    "angantyr"
+    "angantyr",
+    "nidud",
+    "olrun",
+    "egil-archer"
    ],
    "bonus": {
     "type": "monnaie",
@@ -1312,7 +1337,8 @@
     "thora",
     "aslaug",
     "grettir",
-    "glam"
+    "glam",
+    "grotti"
    ],
    "bonus": {
     "type": "crit",

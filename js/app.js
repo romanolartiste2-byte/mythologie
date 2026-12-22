@@ -187,7 +187,10 @@ function quetes() {
     q: [QPOOL[0], ...autres].map(q => ({ id: q.id, txt: q.txt, n: ['lecon', 'boss', 'histoire', 'deux', 'echos', 'pack'].includes(q.id) ? q.n : Math.round(q.n * mult), p: 0 })) };
   saveJ(); return J.daily;
 }
+// Ce qui a été fait aujourd'hui, par mythologie (page du jour).
+const faitJour = () => { S.fait ??= {}; const n = jourN(); Object.keys(S.fait).forEach(k => { if (+k < n - 2) delete S.fait[k]; }); return S.fait[n] ??= {}; };
 function evt(id, k = 1) {
+  const fj = faitJour(); fj[id] = (fj[id] || 0) + 1; save();
   const d = quetes(); let chg = false;
   d.q.forEach(q => { if (q.id === id && q.p < q.n) { q.p = id === 'combo' ? Math.max(q.p, k) : Math.min(q.n, q.p + k); chg = true; if (q.p >= q.n) { J.total.quetes++; notif('Quest complete', esc(q.txt.replace('{n}', q.n)) + ' · +40 XP'); gainXP(40); gagnerMonnaie(15, true); } } });
   if (id === 'sansdegat' && d.penalite && !d.penalite.fait) { d.penalite.fait = true; chg = true; notif('Penalty quest cleared', 'Your streak is saved.'); J.last = jourN() - 1; }
@@ -439,7 +442,7 @@ function vAccueil() {
     </div>
     ${fond ? `<p class="credit">${esc(fond.titre)} · <a href="${esc(fond.source)}" target="_blank" rel="noopener">${esc(fond.licence)}</a></p>` : ''}
   </section>
-  ${panneauQuetes()}<a class="carte-statut" href="#statut"><span class="g g-${teinteG(grade(niveau().L))}">${grade(niveau().L)}</span><span><b>${esc(J.nom || 'Nameless hunter')} · Lv.${niveau().L} ${esc(rang(niveau().L).nom)}</b><small>${J.pts ? J.pts + ' stat points to spend · ' : ''}Open your status window</small></span></a>
+  ${bandeauJour()}${panneauQuetes()}<a class="carte-statut" href="#statut"><span class="g g-${teinteG(grade(niveau().L))}">${grade(niveau().L)}</span><span><b>${esc(J.nom || 'Nameless hunter')} · Lv.${niveau().L} ${esc(rang(niveau().L).nom)}</b><small>${J.pts ? J.pts + ' stat points to spend · ' : ''}Open your status window</small></span></a>
   ${hj ? `<h2 class="orn">Story of the day</h2><div class="vedette">${carteH(hj)}</div>` : ''}
   <h2 class="orn">Explore</h2>
   <div class="grille">${modules.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
@@ -520,7 +523,7 @@ function vHistoire(id) {
     ${videos('histoire:' + h.id)}
     ${h.le_savais_tu ? `<div class="encadre"><h3>Did you know?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
-    ${fiction(h)}
+    ${h.cartes?.length ? `<h2>Cards of this story</h2><div class="tcg-grille">${h.cartes.map(CARTE).filter(Boolean).map(c => carteHTML(c, { nav: true })).join('')}</div>` : ''}${fiction(h)}
     ${surCarte('h', h.id)}${plusLoin('histoire:' + h.id)}
     ${h.source ? `<p class="sources">Source: ${esc(h.source)}</p>` : ''}
     <div class="suite">${h.lecon && L(h.lecon) ? `<a class="btn sec" href="#lecon-${esc(h.lecon)}">Lesson: ${esc(L(h.lecon).titre)}</a>` : '<span></span>'}

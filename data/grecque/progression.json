@@ -1237,7 +1237,9 @@
     "mnemosyne",
     "atlas",
     "prometheus",
-    "epimetheus"
+    "epimetheus",
+    "phoebe",
+    "tethys"
    ],
    "bonus": {
     "type": "xp",
@@ -1253,7 +1255,11 @@
     "gaia",
     "uranus",
     "eros",
-    "tartarus"
+    "tartarus",
+    "erebus",
+    "pontus",
+    "ourea",
+    "physis"
    ],
    "bonus": {
     "type": "temps",

@@ -41,6 +41,7 @@ function cartesRev() {
     c.push({ id: 'p:' + p.id, q: `Who is ${p.nom}?`, choix: [p.role, ...r], bonne: 0, lien: 'perso-' + p.id });
   });
   if (vus.size) (PL().glossaire || []).forEach(g => c.push({ id: 'g:' + g.mot, q: `What does “${g.mot}” mean?`, choix: [g.sens, ...autres(PL().glossaire.map(x => x.sens), g.sens)], bonne: 0, lien: 'glossaire' }));
+  CARTES.forEach(x => { if (S.tcg.c[x.id] && S.cartes['c:' + x.id]) c.push({ id: 'c:' + x.id, carte: x, lien: 'fiche-' + x.id }); }); // cartes déjà étudiées
   return c;
 }
 function fileRev() {
@@ -62,14 +63,15 @@ function revTour() {
   let i = 0, bons = 0, rejoue = new Set();
   const montre = () => {
     if (i >= file.length) { el.innerHTML = `<div class="encadre"><h2>Set finished</h2><p class="score">${bons}/${file.length}</p><button class="btn" id="encore">Another set</button></div>`; el.querySelector('#encore').onclick = () => route(); return; }
-    const c = file[i], ord = shuffle(c.choix.map((_, j) => j)); let fait = false;
+    const c = file[i]; if (c.carte && !c.q) { const q = questionC(c.carte); if (!q) { i++; return montre(); } Object.assign(c, { q: q.q, choix: q.choix, bonne: q.choix.indexOf(q.bon), expl: c.carte.texte }); }
+    const ord = shuffle(c.choix.map((_, j) => j)); let fait = false;
     el.innerHTML = `<p class="meta">Question ${i + 1} of ${file.length}${S.cartes[c.id]?.b === 0 ? ' · you missed this one before' : ''}</p><p class="q">${inl(c.q)}</p>${choixHTML(c.choix, ord)}<div id="revX"></div>`;
     el.onclick = e => {
       if (e.target.id === 'revS') { i++; return montre(); }
       const b = e.target.closest('.choix button'); if (!b || fait) return; fait = true;
       const ok = +b.dataset.k === c.bonne;
       el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === c.bonne) x.classList.add('bon'); }); if (!ok) b.classList.add('faux');
-      const deja = rejoue.has(c.id); if (!deja) { noteId(c.id, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } S.revues++; save(); gainXP(ok ? 4 : 2, 1); evt('revue'); verifRunes(); }
+      const deja = rejoue.has(c.id); if (!deja) { noteId(c.id, ok); if (c.carte) etudiee(c.carte, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } S.revues++; save(); gainXP(ok ? 4 : 2, 1); evt('revue'); verifRunes(); }
       if (ok && !deja) bons++; else if (!ok && !deja) { rejoue.add(c.id); file.push({ ...c }); } // reposée en fin de série
       const st = S.cartes[c.id], j = INTERVALLES[st.b];
       el.querySelector('#revX').innerHTML = `<p class="expl">${ok ? `Correct.${deja ? '' : ` Back in ${j || 1} day${j > 1 ? 's' : ''}.`}` : 'Not quite. It comes back at the end of this set.'} ${inl(c.expl || '')} <a href="#${esc(c.lien)}">See more</a></p><button class="btn" id="revS">Continue</button>`;

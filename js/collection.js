@@ -28,7 +28,7 @@ function vFicheC(cle) {
   const st = X.S.tcg.c[id], ici = m === MYTHO, retour = `<a class="retour" href="#${ici ? 'cartes' : 'toutes'}">← ${ici ? 'My collection' : 'Both mythologies'}</a>`;
   if (!st) return `${retour}<h1>Card #${c.n}</h1><div class="fc"><div class="flip-z">${carteHTML(c, { fixe: true })}</div><div><p><strong>You do not own this card yet.</strong></p><p>It is ${/^[aeiou]/i.test(RNOM[c.rarete]) ? 'an' : 'a'} ${RNOM[c.rarete]} card of the ${MYTHOS[m]} collection. Open packs to find it${ici ? `, or get it for ${ECHANGE[c.rarete]} ${ECL().ico} ${ECL().nom}` : ''}.</p>${ici ? `<button class="btn" data-manque="${esc(id)}">Exchange counter</button><dialog id="carteD"></dialog>` : ''}</div></div>`;
   const p = c.perso && byId(X.D.personnages, c.perso), lien = (h, t) => ici ? `<a class="chip simple" href="#${esc(h)}">${esc(t)}</a>` : `<button class="chip simple" data-vers="${esc(m)}" data-h="${esc(h)}">${esc(t)}</button>`;
-  const hs = X.D.histoires.filter(h => p ? (h.personnages || []).includes(p.id) : cite(h.texte + ' ' + h.titre, c)).slice(0, 8);
+  const hs = X.D.histoires.filter(h => (h.cartes || []).includes(id) || (p ? (h.personnages || []).includes(p.id) : cite(h.texte + ' ' + h.titre, c))).slice(0, 8);
   const ls = X.D.lecons.filter(l => p?.lecon === l.id || (!p && (l.sections || []).some(s => cite((s.titre || '') + ' ' + (s.texte || ''), c)))).slice(0, 5);
   const alb = X.sets.filter(s => s.cartes.includes(id));
   const pr = [...new Set([...X.C.filter(x => x !== c && (cite(c.texte || '', x) || cite(x.texte || '', c))), ...alb.flatMap(s => s.cartes.map(i => X.C.find(y => y.id === i)).filter(x => x && x !== c))])].slice(0, 6);
@@ -63,7 +63,10 @@ function vVitrine() {
 /* ---------- 3. Étudier : une bonne réponse vaut un double ---------- */
 const auj = () => new Date().toLocaleDateString('sv'), ETMAX = 10;
 const etJour = () => { const e = S.etude ??= { jour: '', n: 0, ok: 0 }; if (e.jour !== auj()) { e.jour = auj(); e.n = 0; e.ok = 0; } return e; };
-const peutEtudier = c => { const st = S.tcg.c[c.id]; return !!st && st.star < 5 && st.et !== auj() && etJour().n < ETMAX; };
+// Chaque carte étudiée suit le même calendrier que la révision (S.cartes['c:<id>']) : ratée = demain, sue = 1, 3, 7, 16, 35 puis 90 jours.
+const memo = c => S.cartes['c:' + c.id];
+const peutEtudier = c => { const st = S.tcg.c[c.id], m = memo(c); return !!st && st.et !== auj() && etJour().n < ETMAX && (m ? m.due <= Date.now() : st.star < 5); };
+const etudiee = (c, ok) => { const st = S.tcg.c[c.id]; if (!st) return; st.et = auj(); if (ok && st.star < 5) st.s = (st.s || 0) + 1; save(); };
 const masque = (t, c) => { const p = c.perso && P(c.perso); [...motsNom(c), c.nom, ...(p?.autres_noms || [])].sort((a, b) => b.length - a.length).forEach(n => { if (n.length > 2) t = t.split(n).join('…'); }); return t; };
 function questionC(c) {
   const p = c.perso && P(c.perso), pairs = CARTES.filter(x => x.id !== c.id && x.type === c.type && x.texte && !cite(c.texte, x)), f = [];
@@ -75,26 +78,27 @@ function questionC(c) {
   const pere = p?.pere && P(p.pere); if (pere) { const nn = [p.mere, ...(p.conjoints || []), ...(p.enfants || [])], l = D.personnages.filter(x => x.id !== p.id && x.id !== pere.id && !nn.includes(x.id) && !(x.enfants || []).includes(p.id) && x.groupe === pere.groupe); if (l.length >= 3) f.push(() => mk(`Who is the father of **${p.nom}**?`, pere.nom, trois(l).map(x => x.nom))); }
   const ok = f.map(x => x()).filter(q => new Set(q.choix).size === 4); return ok.length ? ok[Math.floor(Math.random() * ok.length)] : null;
 }
-const filetude = () => shuffle(CARTES.filter(peutEtudier)).sort((a, b) => S.tcg.c[a.id].star - S.tcg.c[b.id].star).slice(0, ETMAX - etJour().n);
+const rangE = c => { const m = memo(c); return !m ? 2 : m.b ? 1 : 0; }; // d'abord les ratées, puis celles à revoir, puis les nouvelles
+const filetude = () => shuffle(CARTES.filter(peutEtudier)).sort((a, b) => rangE(a) - rangE(b) || S.tcg.c[a.id].star - S.tcg.c[b.id].star).slice(0, ETMAX - etJour().n);
 function poserQ(el, liste, fin) {
   const c = liste.shift(), q = c && questionC(c); if (!c) return fin(); if (!q) return poserQ(el, liste, fin);
   el.innerHTML = `<section class="syswin et"><p class="sys-h">◆ SYSTEM · STUDY ${etJour().n + 1}/${ETMAX}</p><p class="q">${inl(q.q)}</p><div class="choix">${q.choix.map((x, i) => `<button data-i="${i}">${esc(x)}</button>`).join('')}</div><div class="et-r" role="status"></div></section>`;
   el.querySelector('.choix').onclick = e => {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
-    const juste = q.choix[+b.dataset.i] === q.bon, st = S.tcg.c[c.id], j = etJour(); j.n++; st.et = auj(); if (juste) { j.ok++; st.s = (st.s || 0) + 1; } save(); son(juste ? 'bon' : 'faux');
+    const juste = q.choix[+b.dataset.i] === q.bon, st = S.tcg.c[c.id], j = etJour(), av = rangE(c), pt = st.star < 5; j.n++; if (juste) j.ok++; noteId('c:' + c.id, juste); etudiee(c, juste); evt('etude'); if (juste) { J.total.bonnes++; evt('bonnes'); } const dans = INTERVALLES[memo(c).b]; son(juste ? 'bon' : 'faux');
     el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (q.choix[+x.dataset.i] === q.bon) x.classList.add('bon'); }); if (!juste) b.classList.add('faux');
     if (juste) gainXP(5);
-    const pret = st.n + (st.s || 0) >= 3;
-    el.querySelector('.et-r').innerHTML = `<div class="et-c">${carteHTML(c, { nav: true })}<div><p><b>${juste ? 'Right! +1 study point.' : 'Not this time. This card comes back tomorrow.'}</b></p><p>${esc(c.texte)}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}<p class="meta">Next star: ${Math.min(3, st.n + (st.s || 0))}/3</p><div class="suite">${pret ? `<button class="btn" data-et-evol="${esc(c.id)}">Evolve now ★</button>` : ''}<button class="btn sec" data-suivant>${liste.length ? 'Next card' : 'Finish'}</button></div></div></div>`;
+    const pret = st.star < 5 && st.n + (st.s || 0) >= 3;
+    el.querySelector('.et-r').innerHTML = `<div class="et-c">${carteHTML(c, { nav: true })}<div><p><b>${juste ? `${av === 0 ? 'You got it back!' : 'Right!'}${pt ? ' +1 study point.' : ''} Next time in ${dans || 1} day${dans > 1 ? 's' : ''}.` : 'Not this time. This card comes back tomorrow, first in line.'}</b></p><p>${esc(c.texte)}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}${st.star < 5 ? `<p class="meta">Next star: ${Math.min(3, st.n + (st.s || 0))}/3</p>` : ''}<div class="suite">${pret ? `<button class="btn" data-et-evol="${esc(c.id)}">Evolve now ★</button>` : ''}<button class="btn sec" data-suivant>${liste.length ? 'Next card' : 'Finish'}</button></div></div></div>`;
     el.querySelector('[data-suivant]').onclick = () => poserQ(el, liste, fin);
     const ev = el.querySelector('[data-et-evol]'); if (ev) ev.onclick = () => { evoluer(c.id); ev.disabled = true; ev.textContent = 'Evolved ' + '★'.repeat(st.star); };
     el.querySelector('[data-suivant]').focus({ preventScroll: true });
   };
 }
 function vEtude() {
-  const e = etJour(), l = filetude(), pretes = CARTES.filter(c => { const s = S.tcg.c[c.id]; return s && s.star < 5 && s.n + (s.s || 0) >= 3; });
-  return `<a class="retour" href="#collections">← Cards and collections</a><h1>Study your cards</h1><p>Ten questions a day about the cards you own. A right answer counts like a duplicate: three of them, and the card gains a star. What you know makes you stronger, not only luck.</p>
-  <div class="col-stats"><div><b>${e.n}/${ETMAX}</b><span>studied today</span></div><div><b>${e.ok}</b><span>right answers</span></div><div><b>${pretes.length}</b><span>ready to evolve</span></div></div>
+  const e = etJour(), l = filetude(), rt = l.filter(c => rangE(c) === 0).length, pretes = CARTES.filter(c => { const s = S.tcg.c[c.id]; return s && s.star < 5 && s.n + (s.s || 0) >= 3; });
+  return `<a class="retour" href="#collections">← Cards and collections</a><h1>Study your cards</h1><p>Ten questions a day about the cards you own. A right answer counts like a duplicate: three of them, and the card gains a star. What you know makes you stronger, not only luck.</p><p class="meta">Missed cards come back the next day. The better you know a card, the longer it stays away: 1, 3, 7, 16, 35, then 90 days. They also come back in <a href="#revision">Review</a>.</p>
+  <div class="col-stats"><div><b>${e.n}/${ETMAX}</b><span>studied today</span></div><div><b>${e.ok}</b><span>right answers</span></div>${rt ? `<div><b>${rt}</b><span>to fix</span></div>` : ''}<div><b>${pretes.length}</b><span>ready to evolve</span></div></div>
   <div id="etZ">${l.length ? '<button class="btn" id="etGo">Start studying</button>' : `<p class="meta">${e.n >= ETMAX ? 'That is all for today. Come back tomorrow!' : 'No card to study yet: open a pack first.'}</p>`}</div>
   ${pretes.length ? `<h2>Ready to evolve</h2><div class="tcg-grille">${pretes.slice(0, 24).map(c => carteHTML(c, { nav: true })).join('')}</div>` : ''}`;
 }
@@ -120,6 +124,27 @@ function vToutes() {
 }
 const apresToutes = () => { apresAutre(); const i = document.getElementById('ttQ'); if (i) i.oninput = () => { TT.txt = i.value.trim(); TT.max = 120; document.getElementById('ttG').innerHTML = grilleTT(); }; };
 
+/* ---------- 5. Aujourd'hui ---------- */
+function etapesJour() {
+  const f = faitJour(), fini = D.lecons.find(l => !S.lecons[l.id]?.fini), nl = D.histoires.filter(h => !S.histoires[h.id]), hi = nl.length ? nl[jourN() % nl.length] : null;
+  const e = etJour(), le = filetude().length, rv = fileRev(), nr = rv.ratees.length + rv.dues.length, pq = nbGratuits() + (S.tcg.bonusPack || 0);
+  return [
+    { ok: !!f.lecon || !fini, t: 'Learn', d: f.lecon ? 'A lesson done today' : fini ? fini.titre : 'Every lesson is done', h: fini ? 'lecon-' + fini.id : 'parcours', b: 'Start the lesson' },
+    { ok: !!f.histoire || !hi, t: 'Read', d: f.histoire ? 'A story read today' : hi ? hi.titre : 'Every story is read', h: hi ? 'histoire-' + hi.id : 'histoires', b: 'Read the story' },
+    { ok: !pq, t: 'Open your packs', d: pq ? `${pq} free pack${pq > 1 ? 's' : ''} ready` : `Next one in ${dansH(RECH - (Date.now() - rechDe()) % RECH)}`, h: 'cartes', b: 'Open' },
+    { ok: e.n >= ETMAX || (!le && (e.n > 0 || nbC() > 0)), t: 'Study your cards', d: nbC() ? `${e.n}/${ETMAX} questions, ${e.ok} right` : 'Open a pack to get your first cards', h: 'etude', b: 'Study' },
+    { ok: !nr, t: 'Review', d: nr ? `${nr} question${nr > 1 ? 's' : ''} to see again` : 'Nothing to review right now', h: 'revision', b: 'Review' }];
+}
+const nbC = () => Object.keys(S.tcg.c).length;
+function vAujourdhui() {
+  const l = etapesJour(), n = l.filter(x => x.ok).length, suite = l.find(x => !x.ok), q = quetes(), autre = AUTRE();
+  return `<h1>Today</h1><p>${suite ? `${n} of ${l.length} done in the ${MYTHOS[MYTHO]} world. Next: ${esc(suite.t.toLowerCase())}.` : `All done in the ${MYTHOS[MYTHO]} world. See you tomorrow!`}</p>
+  <div class="barre"><i style="width:${n / l.length * 100}%"></i></div>
+  <ol class="jourl">${l.map(x => `<li class="${x.ok ? 'ok' : x === suite ? 'suite1' : ''}"><span class="jo" aria-label="${x.ok ? 'Done' : 'To do'}">${x.ok ? '✓' : ''}</span><div><b>${x.t}</b><small>${esc(x.d)}</small></div>${x.ok ? '' : `<a class="btn ${x === suite ? '' : 'sec'}" href="#${esc(x.h)}">${x.b}</a>`}</li>`).join('')}</ol>
+  ${panneauQuetes()}<p class="suite"><button class="btn sec" data-vers="${autre}" data-h="aujourdhui">See today in the ${MYTHOS[autre]} world</button></p>`;
+}
+const bandeauJour = () => { const l = etapesJour(), n = l.filter(x => x.ok).length, s = l.find(x => !x.ok); return `<a class="jour-b" href="#aujourdhui"><span class="jour-n"><b>${n}</b>/${l.length}</span><span><b>Today</b><small>${s ? 'Next: ' + esc(s.t.toLowerCase()) + ' · ' + esc(s.d) : 'All done. See you tomorrow!'}</small></span><span aria-hidden="true">→</span></a>`; };
+
 /* ---------- Clics et routes ---------- */
 app.addEventListener('click', e => {
   const q = s => e.target.closest(s); let b;
@@ -131,4 +156,4 @@ app.addEventListener('click', e => {
   if (b = q('[data-vit-x]')) { VIT()[b.dataset.vitX] = ''; saveJ(); route(); return; }
   if (b = q('[data-etude]')) { const c = CARTE(b.dataset.etude), z = document.getElementById('etC'); if (c && z && peutEtudier(c)) { b.remove(); poserQ(z, [c], route); z.scrollIntoView({ behavior: 'smooth', block: 'center' }); } }
 });
-VUES_PLUS.toutes = vToutes; APRES_PLUS.toutes = apresToutes; VUES_PLUS.vitrine = vVitrine; APRES_PLUS.vitrine = apresAutre; VUES_PLUS.etude = vEtude; APRES_PLUS.etude = apresEtude;
+VUES_PLUS.toutes = vToutes; APRES_PLUS.toutes = apresToutes; VUES_PLUS.vitrine = vVitrine; APRES_PLUS.vitrine = apresAutre; VUES_PLUS.aujourdhui = vAujourdhui; VUES_PLUS.etude = vEtude; APRES_PLUS.etude = apresEtude;

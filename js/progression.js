@@ -63,7 +63,7 @@ function bonus() {
   J.ponts.forEach(id => add(PONTS[id]?.e));
   S.reliques.forEach(id => add(byId(PG().reliques || [], id)?.effet));
   S.tcg.equipe.forEach(id => { const c = CARTE(id), st = S.tcg.c[id]; if (c && st) { const v = VAL_CARTE[c.bonus]?.[RARETES.indexOf(c.rarete)] || 0; add({ [c.bonus]: c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? v : v * (1 + .2 * (st.star - 1)) * (st.holo ? 1.25 : 1) }); } });
-  (PG().sets || []).forEach(s => { if (setFini(s)) add({ [s.bonus.type]: s.bonus.val }); });
+  (PG().sets || []).forEach(s => { if (s.bonus && setFini(s)) add({ [s.bonus.type]: s.bonus.val }); });
   b.xp += .25 * S.prestige; b.monnaie += .25 * S.prestige; b.chance += .15 * S.prestige;
   return b;
 }
@@ -160,7 +160,7 @@ function fabriquerCartes(prog, K, P, m) {
 }
 const prepCartes = () => { CARTES = fabriquerCartes(PG(), D.collection || {}, P, MYTHO); };
 const CARTE = id => CARTES.find(c => c.id === id);
-const setFini = s => s.cartes.every(id => S.tcg.c[id]);
+const setFini = s => J.titres.includes(s.titre) || s.cartes.every(id => S.tcg.c[id]); // un album fini le reste, même si on lui ajoute des cartes
 const PRIX = { std: 120, theme: 180 };
 function taux() {
   const b = bonus(), p = S.prestige, r = { uncommon: .30, rare: .15, epic: .05 * (1 + b.chance), legendary: .008 * (1 + b.chance) * (1 + .25 * p), mythic: .0015 * (1 + b.chance) * (1 + .5 * p) };
@@ -168,8 +168,13 @@ function taux() {
 }
 const pitySeuil = () => { const k = Math.max(.5, 1 - .1 * S.prestige); return { e: Math.round(10 * k), l: Math.round(40 * k), m: Math.round(120 * k) }; };
 function tirer(pool, rar) { const c = pool.filter(x => x.rarete === rar); return c.length ? c : null; }
+// Paquets à thème : un thème réunit plusieurs albums. S.tcg.vise = thème choisi pour les paquets gratuits.
+const THEMES = () => D.collection?.themes || [];
+const idsTheme = t => new Set((PG().sets || []).filter(s => t.albums.includes(s.id)).flatMap(s => s.cartes));
+const pkTheme = id => { const t = THEMES().find(x => 't-' + x.id === id); return t && { id, nom: t.nom, ids: idsTheme(t) }; };
+const partTheme = t => { const l = [...idsTheme(t)]; return `${l.filter(i => S.tcg.c[i]).length}/${l.length}`; };
 function ouvrirPaquet(pk) {
-  const pool = pk.type ? CARTES.filter(c => c.type === pk.type) : pk.groupes?.length ? CARTES.filter(c => pk.groupes.includes(c.groupe)) : CARTES;
+  const pool = pk.ids ? CARTES.filter(c => pk.ids.has(c.id)) : pk.type ? CARTES.filter(c => c.type === pk.type) : pk.groupes?.length ? CARTES.filter(c => pk.groupes.includes(c.groupe)) : CARTES;
   const r = taux(), sp = pitySeuil(), pi = S.tcg.pity, res = [];
   pi.e++; pi.l++; pi.m++;
   let force = pi.m >= sp.m ? 'mythic' : pi.l >= sp.l ? 'legendary' : pi.e >= sp.e ? 'epic' : null;
@@ -193,7 +198,7 @@ function ouvrirPaquet(pk) {
   albumsFinis(); verifSucces();
   return res;
 }
-function albumsFinis() { (PG().sets || []).forEach(s => { if (setFini(s) && !J.titres.includes(s.titre)) { J.titres.push(s.titre); saveJ(); notif('Album complete', `${esc(s.nom)} · title “${esc(s.titre)}”`); } }); }
+function albumsFinis() { (PG().sets || []).forEach(s => { if (setFini(s) && !J.titres.includes(s.titre)) { J.titres.push(s.titre); saveJ(); if (!s.bonus) { S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1; save(); } notif('Album complete', `${esc(s.nom)} · title “${esc(s.titre)}”${s.bonus ? '' : ' · 1 free pack'}`); } }); }
 // Monnaie des doubles : S.tcg.eclat. REVENTE = ce que rapporte un double, ECHANGE = prix d'une carte précise.
 const ECL = () => ({ nordique: { nom: 'Amber', ico: '◈' }, grecque: { nom: 'Obols', ico: '◈' } }[MYTHO]);
 const REVENTE = { common: 1, uncommon: 2, rare: 5, epic: 20, legendary: 80, mythic: 300 };
@@ -227,9 +232,11 @@ function etatPaquets() {
   return `<div class="pq-visu pq-lib ${t ? 'pret' : ''}" aria-hidden="true"><span>${MON().ico}</span><b>${esc(PG().nom_paquet || 'Card pack')}</b><small>5 cards</small></div><div class="pq-t"><p class="sys-h">◆ SYSTEM · FREE PACKS</p>
     <p class="pq-n"><b>${t}</b> ${t === 1 ? 'pack' : 'packs'} ready${b ? ` <small>(${b} bonus)</small>` : ''}</p><p class="pq-j" aria-hidden="true">${Array.from({ length: RES }, (_, i) => `<i class="${i < n ? 'ok' : ''}" style="${i === n ? `--p:${((Date.now() - rechDe()) % RECH) / RECH * 100}%` : ''}"></i>`).join('')}</p>
     <p class="meta">${n >= RES ? 'Your reserve is full. Open one to start the next.' : `Next free pack in <b>${dansH(RECH - (Date.now() - rechDe()) % RECH)}</b>`}</p>
+    ${THEMES().length ? `<label class="pq-vise">Look for <select data-vise><option value="">every card</option>${THEMES().map(x => `<option value="t-${esc(x.id)}" ${S.tcg.vise === 't-' + x.id ? 'selected' : ''}>${esc(x.nom)} (${partTheme(x)})</option>`).join('')}</select></label>` : ''}
     <div class="pq-btns"><button class="btn" data-ouvrir="std" data-gratuit="1" ${t ? '' : 'disabled'}>Open a pack</button>${t > 1 ? `<button class="btn sec" data-ouvrir="std" data-gratuit="1" data-n="${t}">Open all ${t}</button>` : ''}</div></div>`;
 }
 const panneauPaquets = () => `<section class="syswin pq-panneau" id="pqP">${etatPaquets()}</section>`;
+app.addEventListener('change', e => { const v = e.target.closest?.('[data-vise]'); if (v) { S.tcg.vise = v.value; save(); } });
 setInterval(() => { const p = document.getElementById('pqP'); if (!p || document.hidden) return; const n = p.querySelector('.pq-n')?.textContent, x = document.createElement('div'); x.innerHTML = etatPaquets(); if (x.querySelector('.pq-n').textContent !== n) p.innerHTML = x.innerHTML; else { p.querySelector('.meta').innerHTML = x.querySelector('.meta').innerHTML; p.querySelector('.pq-j').innerHTML = x.querySelector('.pq-j').innerHTML; } }, 1000);
 
 function vendreHTML() { const s = enTrop().reduce((a, x) => a + x[2], 0), t = enTrop(true).reduce((a, x) => a + x[2], 0); return t ? `<div class="suite vend"><button class="btn" data-vendre="trop" ${s ? '' : 'disabled'}>Sell spare duplicates · +${s} ${ECL().ico}</button><button class="btn sec" data-vendre="tout">Sell all duplicates · +${t} ${ECL().ico}</button></div><p class="meta">“Spare” keeps the copies you still need to reach 5 stars. “All” keeps only one of each card.</p>` : '<p class="meta">No duplicates to sell right now.</p>'; }
@@ -241,6 +248,7 @@ function vBoutique() {
   ${panneauPaquets()}
   <div class="paquets">${pk.map(p => `<article class="paquet p-${esc(p.id)}"><div class="pq-visu"><span>${MON().ico}</span><b>${esc(p.nom)}</b><small>5 cards</small></div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>
     <div class="pq-btns">${[1, 5, 10].map(n => `<button class="btn ${n > 1 ? 'sec' : ''}" data-ouvrir="${esc(p.id)}" data-n="${n}" ${S.monnaie < p.prix * n ? 'disabled' : ''}>Open ×${n} · ${MON().ico} ${p.prix * n}</button>`).join('')}</div></div></article>`).join('')}</div>
+  ${THEMES().length ? `<h2>Themed packs</h2><p>Five cards from one story or one family of beings. Same odds, but you choose where to look. You can also point your free packs at a theme, above.</p><div class="themes">${THEMES().map(t => `<article class="theme"><h3>${esc(t.nom)}</h3><p>${esc(t.desc)}</p><p class="meta">${partTheme(t)} cards owned</p><button class="btn" data-ouvrir="t-${esc(t.id)}" ${S.monnaie < PRIX.theme ? 'disabled' : ''}>Open · ${MON().ico} ${PRIX.theme}</button></article>`).join('')}</div>` : ''}
   <h2 id="comptoir">Duplicate counter</h2><p>Sell your duplicates for <b>${ECL().nom}</b> ${ECL().ico}, then spend it here. To get one precise card, tap it in your <a href="#cartes">collection</a>, even when it is still a “?”.</p>
   ${vendreHTML()}
   <div class="paquets">${COMPTOIR.map(p => `<article class="paquet p-${p.id}"><div class="pq-visu"><span>${ECL().ico}</span><b>${esc(p.nom)}</b><small>5 cards</small></div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>${p.id === 'x-type' ? `<p><select id="xType" aria-label="Kind of card">${Object.entries(CTYPES).map(([k, n]) => `<option value="${k}" ${COL.achat === k ? 'selected' : ''}>${n}</option>`).join('')}</select></p>` : ''}
@@ -251,7 +259,7 @@ function vBoutique() {
 
 /* Ouverture animée */
 function ouverture(id, n, gratuit) {
-  const cp = COMPTOIR.find(p => p.id === id), pkInfo = cp ? { ...cp, type: id === 'x-type' ? document.getElementById('xType')?.value || 'god' : '' } : id === 'std' ? { id: 'std', groupes: [], prix: PRIX.std } : { ...(PG().paquets || []).find(p => p.id === id), prix: PRIX.theme };
+  const cp = COMPTOIR.find(p => p.id === id), th = pkTheme(gratuit ? S.tcg.vise : id), pkInfo = th ? { ...th, prix: PRIX.theme } : cp ? { ...cp, type: id === 'x-type' ? document.getElementById('xType')?.value || 'god' : '' } : id === 'std' ? { id: 'std', groupes: [], prix: PRIX.std } : { ...(PG().paquets || []).find(p => p.id === id), prix: PRIX.theme };
   if (!pkInfo) return;
   if (gratuit) { const li = nbGratuits(), b = S.tcg.bonusPack || 0; n = Math.min(n, li + b); if (n < 1) return; const u = Math.min(n, li); if (u) S.tcg.rech = rechDe() + u * RECH; S.tcg.bonusPack = b - (n - u); }
   else if (cp) { if (eclats() < cp.prix) return; n = 1; COL.achat = pkInfo.type; S.tcg.eclat -= cp.prix; }
@@ -298,7 +306,7 @@ function vCollection(filtre = '', onglet = 'cartes') {
   <section class="syswin"><p class="sys-h">◆ SYSTEM · BATTLE DECK (${eq.length}/3)</p><p>${eq.length ? eq.map(c => `<b>${esc(c.nom)}</b> (${bonusTxt(c)})`).join(' · ') : 'Tap a card, then “Add to deck”. Up to 3 cards give their bonus in every boss fight of this mythology.'}</p></section>
   <div class="onglets"><a class="chip simple ${onglet === 'cartes' ? 'on' : ''}" href="#cartes">Cards</a><a class="chip simple ${onglet === 'albums' ? 'on' : ''}" href="#albums">Albums</a><a class="chip simple" href="#boutique">Shop</a><a class="chip simple" href="#etude">Study</a><a class="chip simple" href="#vitrine">Showcase</a><a class="chip simple" href="#toutes">Both mythologies</a>
   </div>${doubl ? `<details class="vend-d"><summary>Sell duplicates</summary>${vendreHTML()}</details>` : ''}
-  ${onglet === 'albums' ? `<div class="albums">${(PG().sets || []).map(s => { const k = s.cartes.filter(id => S.tcg.c[id]).length; return `<section class="album ${setFini(s) ? 'ok' : ''}"><h3>${esc(s.nom)} <small>${k}/${s.cartes.length}</small></h3><p class="meta">Reward: title “${esc(s.titre)}” and ${bonusSet(s)} in this mythology.</p><div class="tcg-grille">${s.cartes.map(id => CARTE(id)).filter(Boolean).map(c => carteHTML(c)).join('')}</div></section>`; }).join('')}</div>`
+  ${onglet === 'albums' ? `<p>${(PG().sets || []).filter(setFini).length} of ${(PG().sets || []).length} albums complete. The ones closest to the end come first.</p><div class="albums">${(PG().sets || []).map(s => ({ s, k: s.cartes.filter(id => S.tcg.c[id]).length })).sort((x, y) => setFini(x.s) - setFini(y.s) || y.k / y.s.cartes.length - x.k / x.s.cartes.length).map(({ s, k }, n) => { return `<details class="album ${setFini(s) ? 'ok' : ''}" ${n < 2 ? 'open' : ''}><summary><h3>${esc(s.nom)} <small>${k}/${s.cartes.length}</small></h3><span class="barre" aria-hidden="true"><i style="width:${k / s.cartes.length * 100}%"></i></span></summary><p class="meta">Reward: title “${esc(s.titre)}” and ${bonusSet(s)}.</p><div class="tcg-grille">${s.cartes.map(id => CARTE(id)).filter(Boolean).map(c => carteHTML(c)).join('')}</div></details>`; }).join('')}</div>`
     : `<div class="filtres">${['', ...RARETES].map(r => `<a class="chip simple ${filtre === r ? 'on' : ''} ${r ? 'r-' + r : ''}" href="#cartes${r ? '-' + r : ''}">${r ? RNOM[r] : 'All'}</a>`).join('')}</div>
     <div class="filtres">${[['', 'Every kind'], ...Object.entries(CTYPES)].map(([k, n]) => { const t = CARTES.filter(c => !k || c.type === k); return t.length ? `<button class="chip simple ${COL.type === k ? 'on' : ''}" data-col="type" data-v="${k}">${n} <small>${t.filter(c => a(c.id)).length}/${t.length}</small></button>` : ''; }).join('')}</div>
     <div class="filtres">${[['', 'Owned and missing'], ['own', 'Owned'], ['miss', 'Missing']].map(([k, n]) => `<button class="chip simple ${COL.q === k ? 'on' : ''}" data-col="q" data-v="${k}">${n}</button>`).join('')}</div>
@@ -308,7 +316,7 @@ function vCollection(filtre = '', onglet = 'cartes') {
 const pct = v => Math.round(v * 100) + '%';
 const BTXT = { dmg: v => `+${pct(v)} damage`, crit: v => `+${pct(v)} critical chance`, temps: v => `+${v} s per question`, xp: v => `+${pct(v)} XP`, monnaie: v => `+${pct(v)} currency`, coeur: v => `+${v} heart`, astuce: v => `+${v} Insight` };
 function bonusTxt(c) { const st = ctxM(c.m || MYTHO).S.tcg.c[c.id] || { star: 1 }, v = VAL_CARTE[c.bonus]?.[RARETES.indexOf(c.rarete)] || 0; if (!v) return BTXT[c.bonus] ? 'no bonus at this rarity' : ''; const k = ['temps', 'coeur', 'astuce'].includes(c.bonus) ? v : v * (1 + .2 * (st.star - 1)) * (st.holo ? 1.25 : 1); return BTXT[c.bonus](Math.round(k * 1000) / 1000); }
-const bonusSet = s => BTXT[s.bonus.type]?.(s.bonus.val) || '';
+const bonusSet = s => s.bonus ? `${BTXT[s.bonus.type]?.(s.bonus.val) || ''} in this mythology` : 'one free pack';
 function ficheManque(id) {
   const c = CARTE(id), d = document.getElementById('carteD'); if (!c || !d) return; const p = ECHANGE[c.rarete], al = (PG().sets || []).filter(s => s.cartes.includes(id));
   d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><p class="sur">${RNOM[c.rarete]} · ${CTYPES[c.type]} · #${c.n} · missing</p><h2>${esc(c.nom)}</h2>${al.length ? `<p class="meta">In the album${al.length > 1 ? 's' : ''}: ${al.map(s => esc(s.nom)).join(', ')}.</p>` : ''}
