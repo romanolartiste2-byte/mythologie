@@ -142,7 +142,7 @@ function tourner(v) { const f = document.querySelector('#carteD .flip, .fc .flip
 document.addEventListener('click', e => { if (e.target.closest?.('#flipB') || e.target.closest?.('#carteD .flip, .fc .flip')) tourner(); });
 document.addEventListener('change', e => { const i = e.target.closest?.('[data-img-carte]'); if (i?.files[0]) choisirImg(i.dataset.imgCarte, i.files[0]); });
 document.addEventListener('click', e => { const b = e.target.closest?.('[data-img-retire]'); if (b) ecrireImg(cleImg(b.dataset.imgRetire), null).then(() => { majImg(b.dataset.imgRetire); toast('Picture removed from the back.'); }).catch(() => toast('The picture could not be removed.')); });
-const legendeCarte = c => { const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image); return m ? `<p class="meta">Picture: ${c.lien && (!c.exact || m.ou && !m.titre.includes(c.lien)) ? esc(c.lien) + '. ' : ''}${esc(m.titre)}${c.lien && !c.exact ? ' (closest work found, no free picture of the subject itself)' : ''}</p>` : ''; };
+const legendeCarte = c => { const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image); return m ? `<p class="meta">Picture: ${c.lien && !m.titre.includes(c.lien) && (!c.exact || m.ou) ? esc(c.lien) + '. ' : ''}${esc(m.titre)}${c.lien && !c.exact ? ' (closest work found, no free picture of the subject itself)' : ''}</p>` : ''; };
 function artCarte(c) {
   const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image);
   if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.pos || m.hauteur > m.largeur * 1.35 ? ` style="object-position:${esc(m.pos || '50% 6%')}"` : ''}>`;
@@ -683,7 +683,7 @@ const tireObjets = () => shuffle(Object.keys(EFFETS)).slice(0, 3);
 function offreX(r) { return `<h1>Choose an item</h1><p>It stays with you until the end of this expedition.</p><div class="grille">${r.offre.map(k => `<button class="carte xp-node" data-xobj="${k}"><div><h3>${esc(OBJETS[MYTHO][k][0])}</h3><p>${esc(OBJETS[MYTHO][k][1])}</p><p><b>${EFFETS[k]}</b></p></div></button>`).join('')}</div>${partieX(r)}${sacX(r)}`; }
 function acteX(r) { const a = r.acte || 1; return `<h1>Act ${a} cleared</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · A CHOICE</p><p>You carry <b>${r.gain}</b> ${MON().ico}. Go home now and keep everything, or go deeper: fallen cards come back with 40% of their HP, the others heal 50%, but the enemies are stronger. If you fall, you lose half.</p><p class="hl-btns"><button class="btn" id="xpPlus">Go to act ${a + 1}</button><button class="btn sec" id="xpHome">Go home</button></p></section>${partieX(r)}${sacX(r)}`; }
 function eventX(r) {
-  const ev = RENCONTRES[MYTHO][r.event.i], q = r.event.q !== undefined && D.lecons.flatMap(l => l.quiz || [])[r.event.q];
+  const ev = RENCONTRES[MYTHO][r.event.i], q = r.event.q !== undefined && toutesQ()[r.event.q];
   const bas = r.event.txt ? `<p class="xp-res">${esc(r.event.txt)}</p><button class="btn" id="xpSuite">Continue</button>` : q ? `<p class="q">${inl(q.q)}</p><div class="choix">${r.event.ord.map(j => `<button data-xq="${j}">${esc(q.choix[j])}</button>`).join('')}</div>` : `<div class="choix">${ev.slice(2).map((c, i) => `<button data-xev="${i}" ${/or-(\d+)/.test(c[1]) && r.gain < +c[1].match(/or-(\d+)/)[1] ? 'disabled' : ''}>${esc(c[0])}<small>${descX(c[1])}</small></button>`).join('')}</div>`;
   return `<h1>${esc(ev[0])}</h1><p class="accroche">${esc(ev[1])}</p>${bas}${partieX(r)}<p class="meta">Coins so far: ${r.gain} ${MON().ico}</p>`;
 }
@@ -781,11 +781,11 @@ app.addEventListener('click', e => {
   if (o && R?.offre) { R.objets.push(o.dataset.xobj); R.offre = null; son('carte', 2); save(); return route(); }
   if (v && R?.event && !v.disabled) {
     const c = RENCONTRES[MYTHO][R.event.i][2 + +v.dataset.xev];
-    if (c[1] === 'q') { const t = D.lecons.flatMap(l => l.quiz || []), q = shuffle(poolQ())[0]; R.event.q = t.indexOf(q); R.event.ord = shuffle(q.choix.map((_, j) => j)); }
+    if (c[1] === 'q') { const t = toutesQ(), q = shuffle(poolQ())[0]; R.event.q = t.indexOf(q); R.event.ord = shuffle(q.choix.map((_, j) => j)); }
     else { const op = c[1].split('|'), n = op.length > 1 && Math.random() < .5 ? 1 : 0; effetX(R, op[n]); R.event.txt = Array.isArray(c[2]) ? c[2][n] : c[2]; }
     save(); return route();
   }
-  if (z && R?.event?.q !== undefined) { const q = D.lecons.flatMap(l => l.quiz || [])[R.event.q], ok = +z.dataset.xq === q.bonne; noteRep(q, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } effetX(R, ok ? 'objet' : 'pv-20'); R.event.txt = ok ? 'Correct. Your knowledge earns you a gift.' : `Wrong: the answer was “${q.choix[q.bonne]}”.`; delete R.event.q; son(ok ? 'hit' : 'faux'); save(); return route(); }
+  if (z && R?.event?.q !== undefined) { const q = toutesQ()[R.event.q], ok = +z.dataset.xq === q.bonne; noteRep(q, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } effetX(R, ok ? 'objet' : 'pv-20'); R.event.txt = ok ? 'Correct. Your knowledge earns you a gift.' : `Wrong: the answer was “${q.choix[q.bonne]}”.`; delete R.event.q; son(ok ? 'hit' : 'faux'); save(); return route(); }
   if (e.target.id === 'xpSuite' && R) { R.event = null; save(); return route(); }
   if (e.target.id === 'xpHome' && R) { R.rentre = true; save(); return route(); }
   if (e.target.id === 'xpPlus' && R) { R.acte = (R.acte || 1) + 1; R.etape = 0; R.pris = []; R.carte = carteX(); R.equipe.forEach(f => { f.hp = f.hp > 0 ? Math.min(f.max, f.hp + Math.round(f.max * .5)) : Math.round(f.max * .4); }); save(); return route(); }

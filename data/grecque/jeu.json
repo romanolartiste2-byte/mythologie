@@ -158,6 +158,8 @@
   },
   "exemple": "Athena",
   "tuiles": {
+    "qui-a-dit": "x-phoenix-the-tutor",
+    "ou-est-ce": "c-cape-matapan-a841",
     "talents": "c-apollo-and-daphne-waterhouse-2b2e",
     "boutique": "c-ancient-gold-objects-from-vani-georgia-67c1",
     "cartes": "parnassus-raphael",

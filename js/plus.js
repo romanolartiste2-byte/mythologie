@@ -6,7 +6,7 @@ const part100 = (a, b) => b ? Math.round(a / b * 100) : 0;
 
 /* ---------- Suivi des réponses (révision et statistiques) ---------- */
 let QIDS = null;
-const qid = q => { if (!QIDS) { QIDS = new Map(); D.lecons.forEach(l => (l.quiz || []).forEach((x, k) => QIDS.set(x.q, `q:${l.id}:${k}`))); } return QIDS.get(q?.q); };
+const qid = q => { if (!QIDS) { QIDS = new Map(); D.lecons.forEach(l => (l.quiz || []).forEach((x, k) => QIDS.set(x.q, `q:${l.id}:${k}`))); D.histoires.forEach(h => (h.quiz || []).forEach((x, k) => QIDS.set(x.q, `h:${h.id}:${k}`))); } return QIDS.get(q?.q); };
 function noteId(id, ok) {
   const n = jourN(), j = J.jours[n] ??= [0, 0]; j[0]++; if (ok) j[1]++;
   Object.keys(J.jours).forEach(k => { if (k < n - 60) delete J.jours[k]; }); saveJ();
@@ -25,7 +25,7 @@ setInterval(() => { if (document.visibilityState === 'visible') { J.temps += 30;
 function poolQ() {
   let p = D.lecons.filter(l => S.lecons[l.id]?.fini).flatMap(l => l.quiz || []);
   if (p.length < 12) p = D.lecons.slice(0, 5).flatMap(l => l.quiz || []);
-  return p;
+  return [...p, ...D.histoires.filter(h => S.histoires[h.id]).flatMap(h => h.quiz || [])];
 }
 const choixHTML = (ch, ord) => `<div class="choix">${ord.map(j => `<button data-k="${j}">${esc(ch[j])}</button>`).join('')}</div>`;
 
@@ -34,6 +34,8 @@ function autres(liste, bon, n = 3) { return shuffle([...new Set(liste)].filter(x
 function cartesRev() {
   const c = [];
   D.lecons.forEach(l => (l.quiz || []).forEach((q, k) => { const id = `q:${l.id}:${k}`; if (S.lecons[l.id]?.fini || S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'lecon-' + l.id }); }));
+  D.histoires.forEach(h => (h.quiz || []).forEach((q, k) => { const id = `h:${h.id}:${k}`; if (S.histoires[h.id] || S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'histoire-' + h.id }); }));
+  PAROLES().forEach(d => { if (S.cartes['d:' + d.id]) c.push({ id: 'd:' + d.id, q: `Who says: “${citeP(d.t)}”`, choix: [d.qui, ...d.a], bonne: 0, expl: d.ctx, lien: d.lien || 'qui-a-dit' }); });
   const vus = new Set(D.lecons.filter(l => S.lecons[l.id]?.fini).flatMap(l => l.personnages || []));
   D.personnages.filter(p => vus.has(p.id) || S.cartes['p:' + p.id]).forEach(p => {
     const pr = D.personnages.filter(x => x.id !== p.id && x.groupe === p.groupe).map(x => x.role), r = autres(pr, p.role);
@@ -134,7 +136,7 @@ function vStats() {
     const ids = D.lecons.filter(l => String(l.chapitre) === n).flatMap(l => (l.quiz || []).map((_, k) => `q:${l.id}:${k}`)); let b = 0, f = 0, m = 0;
     ids.forEach(i => { const s = S.qs[i]; if (s) { b += s[0]; f += s[1]; } if ((S.cartes[i]?.b || 0) >= 3) m++; }); return { nom, total: ids.length, b, f, m };
   });
-  const faibles = Object.entries(S.qs).filter(([, s]) => s[1]).map(([id, s]) => { const [t, l, k] = id.split(':'); return { q: t === 'q' ? L(l)?.quiz?.[k]?.q : t === 'p' ? `Who is ${P(l)?.nom}?` : `What does “${l}” mean?`, s, lien: t === 'q' ? 'lecon-' + l : t === 'p' ? 'perso-' + l : 'glossaire' }; }).filter(x => x.q && x.s[1] >= x.s[0]).sort((a, b) => b.s[1] - a.s[1]).slice(0, 8);
+  const faibles = Object.entries(S.qs).filter(([id, s]) => s[1] && /^[qhpg]:/.test(id)).map(([id, s]) => { const [t, l, k] = id.split(':'); return { q: t === 'q' ? L(l)?.quiz?.[k]?.q : t === 'h' ? H(l)?.quiz?.[k]?.q : t === 'p' ? `Who is ${P(l)?.nom}?` : `What does “${l}” mean?`, s, lien: t === 'q' ? 'lecon-' + l : t === 'h' ? 'histoire-' + l : t === 'p' ? 'perso-' + l : 'glossaire' }; }).filter(x => x.q && x.s[1] >= x.s[0]).sort((a, b) => b.s[1] - a.s[1]).slice(0, 8);
   const n = jourN(), jours = Array.from({ length: 14 }, (_, i) => J.jours[n - 13 + i] || [0, 0]), max = Math.max(1, ...jours.map(j => j[0])), tb = Object.values(S.qs).reduce((a, s) => a + s[0], 0), tf = Object.values(S.qs).reduce((a, s) => a + s[1], 0);
   const m = chap.filter(c => c.b + c.f >= 5).sort((a, b) => part100(a.b, a.b + a.f) - part100(b.b, b.b + b.f));
   return `<a class="retour" href="#statut">← Status</a><h1>Statistics</h1><p class="chiffres"><span><b>${tb + tf ? part100(tb, tb + tf) + '%' : '–'}</b> right answers</span><span><b>${tb + tf}</b> answers</span><span><b>${duree(J.temps)}</b> played</span><span><b>${J.streak}</b> day streak</span></p>

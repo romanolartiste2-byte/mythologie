@@ -155,6 +155,8 @@
   },
   "exemple": "Odin",
   "tuiles": {
+    "qui-a-dit": "loki-bragi",
+    "ou-est-ce": "c-viking-longship-66fd",
     "talents": "yggdrasil-heine",
     "boutique": "c-freyja-in-the-dwarfs-cave-a9fa",
     "cartes": "walhall-doepler2",

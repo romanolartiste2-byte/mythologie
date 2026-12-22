@@ -87,7 +87,7 @@ function videos(key) {
 }
 const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}${esc(p.nom)}</a>` : ''; };
 const tuile = h => { const m = D.medias.images[D.jeu.tuiles?.[h]]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
-const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? '<span class="badge">Read</span>' : `<span class="badge" style="color:var(--mute)">${esc(h.temps || 2)} min</span>`}</div></a>`;
+const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? `<span class="badge">Read${S.hq?.[h.id] ? ` · ${S.hq[h.id]}/3` : ''}</span>` : `<span class="badge" style="color:var(--mute)">${esc(h.temps || 2)} min</span>`}</div></a>`;
 
 function toast(html) {
   toastEl.innerHTML = html; toastEl.classList.add('vu');
@@ -267,10 +267,11 @@ function etapes(l) {
   const cartes = [{ t: 'intro' }];
   const paras = [];
   (l.sections || []).forEach((s, k) => String(s.texte || '').split(/\n\s*\n/).filter(p => p.trim()).forEach((p, i) => paras.push({ t: 'texte', h: i === 0 ? s.titre : '', p, video: k === 0 && i === 0 })));
-  const qs = l.quiz || [], pas = Math.max(2, Math.floor(paras.length / Math.max(1, qs.length)));
+  const qs = tirage(l), pas = Math.max(2, Math.floor(paras.length / Math.max(1, qs.length)));
   let qi = 0;
   paras.forEach((c, i) => { cartes.push(c); if ((i + 1) % pas === 0 && qi < qs.length) cartes.push({ t: 'q', q: qs[qi++] }); });
   while (qi < qs.length) cartes.push({ t: 'q', q: qs[qi++] });
+  cartes.push(...exosLecon(l));
   if (l.a_retenir?.length) cartes.push({ t: 'retenir' });
   cartes.push({ t: 'fin' });
   return cartes;
@@ -278,7 +279,7 @@ function etapes(l) {
 let LE = null;
 function vLeconJeu(id) {
   const l = L(id); if (!l) return v404();
-  LE = { l, c: etapes(l), i: 0, bons: 0, total: (l.quiz || []).length, rep: false };
+  LE = { l, c: etapes(l), i: 0, bons: 0, total: nQ(l), rep: false };
   return `<div class="jeu-l"><div class="jl-top"><a class="retour" href="#parcours" aria-label="Quit the lesson">✕</a><div class="barre jl-bar"><i id="jlBar"></i></div><span class="meta" id="jlN"></span></div><div id="carteL" class="carteL"></div></div>`;
 }
 function carteLecon() {
@@ -303,7 +304,9 @@ function carteLecon() {
       ${l.histoires?.length ? `<h2>Side stories</h2><div class="grille">${l.histoires.map(H).filter(Boolean).map(carteH).join('')}</div>` : ''}
       ${fiction(l)}${surCarte('l', l.id)}${plusLoin('lecon:' + l.id, 'Links and texts')}`;
   }
+  else if (k.t === 'exo') h = `<p class="sur">${TITRE_EXO[k.k]}</p><div class="ex-c"></div><div id="jlExp"></div>`;
   el.innerHTML = `<div class="carte-in">${h}</div>`; el.scrollTop = 0; window.scrollTo(0, 0);
+  if (k.t === 'exo') EXO[k.k](el.querySelector('.ex-c'), k.v, (ok, expl) => { gainExo(ok); document.getElementById('jlExp').innerHTML = `<p class="expl">${ok ? 'Correct! ' : 'Not quite. '}${expl}</p>${suite()}`; });
   el.onclick = e => {
     if (e.target.id === 'jlSuiv') { LE.i++; return carteLecon(); }
     if (e.target.id === 'jlRejouer') { location.hash = ''; location.hash = '#lecon-' + l.id; return; }
@@ -468,7 +471,7 @@ function vParcours() {
       const items = ls.map(l => {
         const i = D.lecons.indexOf(l), fini = S.lecons[l.id]?.fini, etat = fini ? 'fait' : ouvert ? 'courant' : 'ferme';
         if (!fini) ouvert = false;
-        return noeud(etat, etat === 'ferme' ? '' : '#lecon-' + l.id, etat === 'ferme' ? '🔒' : esc(D.runes[i % (D.runes.length || 1)]?.rune || '•'), esc(l.titre), etat === 'fait' ? `Cleared · ${S.lecons[l.id].score}/${(l.quiz || []).length}` : etat === 'courant' ? 'Start here' : 'Locked', n++);
+        return noeud(etat, etat === 'ferme' ? '' : '#lecon-' + l.id, etat === 'ferme' ? '🔒' : esc(D.runes[i % (D.runes.length || 1)]?.rune || '•'), esc(l.titre), etat === 'fait' ? `Cleared · ${S.lecons[l.id].score}/${nQ(l)}` : etat === 'courant' ? 'Start here' : 'Locked', n++);
       });
       if (b) { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); items.push(noeud('boss ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + b.id, op ? '☠' : '🔒', 'Boss: ' + esc(b.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'Gate open' : 'Gate sealed', n++)); }
       return `<section class="chapitre"><h2 class="orn">${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><ol class="qmap">${items.join('')}</ol></section>`;
@@ -533,6 +536,7 @@ function vHistoire(id) {
     ${h.le_savais_tu ? `<div class="encadre"><h3>Did you know?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
     ${h.cartes?.length ? `<h2>Cards of this story</h2><div class="tcg-grille">${h.cartes.map(CARTE).filter(Boolean).map(c => carteHTML(c, { nav: true })).join('')}</div>` : ''}${fiction(h)}
+    <div class="quiz" id="quizH"></div>
     ${surCarte('h', h.id)}${plusLoin('histoire:' + h.id)}
     ${h.source ? `<p class="sources">Source: ${esc(h.source)}</p>` : ''}
     <div class="suite">${h.lecon && L(h.lecon) ? `<a class="btn sec" href="#lecon-${esc(h.lecon)}">Lesson: ${esc(L(h.lecon).titre)}</a>` : '<span></span>'}
@@ -670,8 +674,8 @@ function route() {
   let html, apres;
   if (type === 'lecon') { html = vLeconJeu(id); apres = carteLecon; }
   else if (type === 'gate') { html = vGate(id); }
-  else if (type === 'article') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, l.quiz, { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) { const nouv = !st.fini; st.fini = true; gainXP(nouv ? 60 : 20); evt('lecon'); evtSem('lecons'); gagnerMonnaie(nouv ? 15 : 4, true); } S.lecons[id] = st; save(); verifRunes(); } }); }; }
-  else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (!H(id)) return; if (!S.histoires[id]) { S.histoires[id] = 1; save(); gainXP(30); gagnerMonnaie(8, true); verifRunes(); } evt('histoire'); }; }
+  else if (type === 'article') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, tirage(l), { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) { const nouv = !st.fini; st.fini = true; gainXP(nouv ? 60 : 20); evt('lecon'); evtSem('lecons'); gagnerMonnaie(nouv ? 15 : 4, true); } S.lecons[id] = st; save(); verifRunes(); } }); }; }
+  else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (!H(id)) return; if (!S.histoires[id]) { S.histoires[id] = 1; save(); gainXP(30); gagnerMonnaie(8, true); verifRunes(); } evt('histoire'); quizRecit(id); }; }
   else if (type === 'perso') html = vPerso(id);
   else if (type === 'groupe') html = vPersonnages(GROUPES_().find(g => g.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === id));
   else {
@@ -711,12 +715,13 @@ app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.ta
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
-  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {}), getJSON('data/glossaire.json', {})]);
+  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {}), getJSON('data/glossaire.json', {}), getJSON(b + 'exercices.json', {})]);
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu, D.rangs] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {}), getJSON('data/rangs.json', {})]);
   if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
-  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection, D.traque, D.noms] = await suite;
+  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection, D.traque, D.noms, D.exos] = await suite;
+  prepExos();
   if (D.collection.sets) (D.prog.sets ||= []).push(...D.collection.sets);
   prepAtlas();
   if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });

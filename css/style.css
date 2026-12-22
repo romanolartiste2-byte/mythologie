@@ -741,3 +741,12 @@ details.album>summary{cursor:pointer;display:flex;align-items:center;gap:16px;mi
 .rq span{min-width:0}.rq small{color:var(--gold);margin-left:4px}.rq em{display:block;font-style:normal;font-size:.92em;color:var(--mute);overflow-wrap:anywhere}
 @media(max-width:480px){.top{gap:6px}.top .son-b{width:34px;height:34px}.hud{gap:5px;padding:5px 8px;min-width:0;overflow:hidden}.hud .xpb,.hud .fl,.hud .lv i{display:none}.hud>:not(.xpb){flex:none}}
 .lv i{font-style:normal}
+/* Exercices */
+.dit{font-size:1.15rem;line-height:1.55;font-style:italic;border-left:3px solid var(--gold);margin:0 0 16px;padding:6px 0 6px 16px}
+.ex-z{max-width:640px}
+.ex-carte{position:relative;aspect-ratio:var(--r);width:min(100%,calc(56vh*var(--r)));margin:0 auto;background-size:100% 100%;border-radius:12px;border:1px solid var(--line);overflow:hidden}
+.ex-carte button,.ex-carte button.bon,.ex-carte button.faux{position:absolute;opacity:1;transform:translate(-50%,-50%);width:44px;height:44px;padding:0;border:0;background:none;color:#fff;cursor:pointer}
+.ex-carte i{display:grid;place-items:center;width:32px;height:32px;margin:6px;border-radius:50%;background:#10141ce6;border:2px solid #f2dca6;font:700 .95rem/1 var(--txt,inherit);font-style:normal}
+.ex-carte button:hover:not(:disabled) i{background:#6b4d12}.ex-carte button:focus-visible{outline:3px solid #fff;border-radius:50%}
+.ex-carte .bon{z-index:2}.ex-carte .bon i{background:#1f7a3b;border-color:#b9f5c8}.ex-carte .faux i{background:#9b2d25;border-color:#ffc4bd}
+.ex-carte b{position:absolute;top:38px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.78rem;color:#fff;background:#10141ce6;padding:2px 7px;border-radius:6px}
