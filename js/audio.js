@@ -49,7 +49,7 @@ function volumes() {
   SO.bus.amb.gain.setTargetAtTime(J.son && !film ? J.vol.amb : 0, t, .3);
   SO.bus.fx.gain.setTargetAtTime(J.son ? J.vol.fx : 0, t, .05);
 }
-const MUS_VUE = [[/^(gate|duel|survie|defi|ragnarok)/, 'combat'], [/^(carte($|-)|expedition|epopee|histoire)/, 'voyage'], [/^(revision|arbre|perso|galerie|tableaux|qui-suis-je|echos|frise|chronologie)/, 'fond']];
+const MUS_VUE = [[/^(gate|duel|survie|defi|ragnarok)/, 'combat-doux'], [/^(carte($|-)|expedition|epopee|histoire)/, 'voyage-doux'], [/^(revision|arbre|perso|galerie|tableaux|qui-suis-je|echos|frise|chronologie)/, 'fond']];
 const AMB_VUE = [[/^gate/, ['vent', 'orage']], [/^(expedition|defi)/, ['foret', 'cigales']], [/^(histoire|epopee)/, ['feu', 'mer']], [/^(revision|arbre)/, ['grotte', 'grotte']], [/^(accueil|parcours|lecon|article|jeux|statut)/, ['feu', 'cigales']], [/^(perso|personnages|groupe)/, ['foret', 'cigales']]];
 // Appelé à chaque changement de page ; la carte peut imposer l'ambiance du lieu choisi.
 function ambiance(lieu) {
@@ -57,7 +57,7 @@ function ambiance(lieu) {
   if (!SO.geste) return;
   if (!J.son) { piste('mus', null); piste('amb', null); return volumes(); }
   const h = decodeURIComponent(location.hash.slice(1)) || 'accueil', g = G_() ? 1 : 0;
-  const m = MUS_VUE.find(([r]) => r.test(h))?.[1] || 'foyer', a = SO.lieu || AMB_VUE.find(([r]) => r.test(h))?.[1][g];
+  const m = MUS_VUE.find(([r]) => r.test(h))?.[1] || (g ? 'foyer-doux' : 'foyer'), a = SO.lieu || AMB_VUE.find(([r]) => r.test(h))?.[1][g];
   piste('mus', J.vol.mus > 0 ? (g ? 'grec-' : 'nord-') + (m === 'fond' ? (g ? 'enfers' : 'racines') : m) : null);
   piste('amb', J.vol.amb > 0 && a ? 'amb-' + a : null);
   volumes();
