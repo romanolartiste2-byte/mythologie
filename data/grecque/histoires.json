@@ -1157,5 +1157,358 @@
         "note": "Yorgos Lanthimos' dark comedy is about a beekeeper who kidnaps the head of a big company, because he thinks she is an alien. There is no Aristaeus in it, but the title is the ancient word for bees born from a dead ox."
       }
     ]
+  },
+  {
+    "id": "dolon-rhesus",
+    "titre": "Two Spies in the Dark",
+    "accroche": "Two camps send out spies on the same night. Only one side will get its men back.",
+    "temps": 2,
+    "texte": "Night over the plain of Troy. The Trojans are winning, and their campfires burn close to the Greek ships. In both camps, someone has the same idea: send a spy.\n\nOn the Greek side, **Diomedes** volunteers. For a partner he picks **Odysseus**, the cleverest man he knows. Odysseus puts on a strange cap, covered on the outside with the white teeth of a boar. His grandfather Autolycus stole it long ago. As they set off, a heron cries in the dark. They cannot see it, but Odysseus is glad: it is a sign from **Athena**.\n\nOn the Trojan side, **Hector** promises a chariot and the best horses of the Greeks to anyone brave enough to go. A man called **Dolon** steps forward. He is not handsome, but he runs fast. And he wants a huge price: the horses of Achilles. Hector swears that he will have them.\n\nDolon throws a grey wolf skin over his shoulders, pulls on a ferret-skin cap and hurries towards the ships.\n\nHe runs straight past two men lying among the dead.\n\nOdysseus and Diomedes let him go by, then jump up behind him. Dolon hears footsteps and stops. Friends, he thinks, sent to call him back. When he understands, he runs for his life, but they have cut him off from Troy. A spear flies over his shoulder and sticks in the ground. He freezes, his teeth chattering.\n\nHe offers a ransom. Odysseus tells him to cheer up and not to think about death. Then he asks his questions, one after another. And Dolon tells him everything: where Hector is, who is on guard, who is asleep. He even adds a gift. At the far edge of the camp lie the Thracians, who have just arrived with their king, **Rhesus**. His horses are whiter than snow and as fast as the wind.\n\nDolon hopes that this will save him. It does not. Diomedes will not leave a spy alive to come back another night.\n\nThe two Greeks creep up to the Thracians. The men are sleeping deeply, worn out, their weapons in neat rows. Diomedes kills twelve of them, then Rhesus himself, who never wakes. Odysseus pulls the bodies aside, so that the white horses will not be frightened, and leads them out. He whistles: time to go.\n\nDiomedes would like to stay and do more. Athena warns him to leave before some other god wakes the Trojans.\n\nOld **Nestor** is the first to hear the hoofbeats. He is still worrying aloud when the two men ride in, on horses that shine like the rays of the sun.",
+    "le_savais_tu": "Dolon's story fills Book 10 of the Iliad, often called the Doloneia. Many scholars, ancient and modern, have suspected that it was a separate poem added to the Iliad later, because the rest of the epic never mentions this night again.",
+    "personnages": [
+      "athena",
+      "hector",
+      "odysseus"
+    ],
+    "lecon": "iliad",
+    "source": "Homer, Iliad 10.219-579",
+    "cartes": [
+      "dolon",
+      "rhesus",
+      "boars-tusk-helmet",
+      "diomedes",
+      "odysseus",
+      "nestor",
+      "hector",
+      "autolycus"
+    ]
+  },
+  {
+    "id": "antilochus-race",
+    "titre": "The Boy Who Cut In",
+    "accroche": "He has the slowest horses in the race, a clever father and a very dangerous idea.",
+    "temps": 2,
+    "texte": "**Achilles** has buried his best friend, Patroclus. Now he honours him with games, and the first event is a chariot race.\n\nFive men step up. **Eumelus** has the fastest mares. **Diomedes** has horses captured from Aeneas. **Menelaus** drives Aethe, a splendid mare who belongs to his brother Agamemnon. The youngest is **Antilochus**, son of old **Nestor**. His horses are the slowest of nearly all.\n\nNestor takes his son aside. You don't win with strength, he tells him, you win with your head. Stay close to the turning post. So close that your wheel seems to graze it. But never touch it.\n\nThey are off. Dust rises like a storm cloud. On the last stretch, the gods start to cheat. **Apollo** knocks the whip out of Diomedes' hand. **Athena** gives it back, then breaks the yoke of Eumelus' chariot. Eumelus is thrown to the ground beside his wheel. Diomedes flies ahead.\n\nBehind him comes Menelaus, and behind Menelaus, Antilochus, shouting at his horses. Are you going to let a mare beat you?\n\nThen he sees it. Winter rain has washed away part of the road, and there is only room for one chariot. Menelaus is already there. Antilochus swerves off the track and drives up beside him.\n\nMenelaus yells at him to hold back, the road will soon be wider, they are both going to crash! Antilochus whips his horses harder, as if he had not heard. For a moment the chariots run side by side. Then Menelaus slows down, for fear of a crash.\n\nDiomedes wins. Antilochus is second, with Menelaus right at his back.\n\nSecond prize is a mare. Achilles, who feels sorry for Eumelus, wants to give it to him instead. Antilochus refuses: anyone who wants her will have to fight him. Achilles smiles, for he likes this young man, and finds another prize for Eumelus.\n\nBut Menelaus stands up, furious. He tells Antilochus to put his hand on his horses and swear by Poseidon that he did not cheat.\n\nAntilochus could lie. He does not. I am young, he says, and young men act too fast. Take the mare. I would give you more, rather than lose your friendship and do wrong before the gods.\n\nAnd the anger of Menelaus melts, Homer says, like dew on ripening corn. He remembers all that Antilochus, his brother and his father have suffered in this war, for his sake. He gives the mare back.",
+    "le_savais_tu": "Antilochus never went home. The Odyssey says that he was killed by the son of the Dawn, that is, the Ethiopian king Memnon. In that poem his younger brother still weeps for him at the table of Menelaus, ten years after the war.",
+    "personnages": [
+      "achilles",
+      "athena",
+      "apollo",
+      "agamemnon"
+    ],
+    "lecon": "iliad",
+    "source": "Homer, Iliad 23.257-615; Odyssey 4.186-188",
+    "cartes": [
+      "antilochus",
+      "aethe",
+      "nestor",
+      "menelaus",
+      "diomedes",
+      "funeral-games",
+      "achilles",
+      "athena"
+    ]
+  },
+  {
+    "id": "proteus-menelaus",
+    "titre": "Wrestling the Old Man of the Sea",
+    "accroche": "Four men, four stinking seal skins, and a god who can turn into anything.",
+    "temps": 2,
+    "texte": "Years after the fall of Troy, **Menelaus** is still not home. His ships are stuck on Pharos, a small island off Egypt. For twenty days there has been no wind. The food is almost gone, and his men wander along the shore, fishing with bent hooks.\n\nA goddess takes pity on him. Her name is **Eidothea**, and she asks him bluntly: are you stupid, stranger, or do you enjoy suffering?\n\nThen she tells him what to do. Her father, **Proteus**, the Old Man of the Sea, knows the depths of every ocean. He can explain which god is angry and how to get home. But he will not talk to just anyone. You have to catch him. And he can become anything he likes.\n\nAt dawn Menelaus arrives with his three best men. Eidothea has brought four fresh seal skins from the sea. She digs hollows in the sand, makes the men lie down and covers them up.\n\nThe smell is horrible. Who would choose to lie next to a sea beast? Menelaus says that it would have finished them, if she had not put **ambrosia**, the sweet food of the gods, under each man's nose.\n\nThey wait all morning. The seals come out of the water and settle in rows. At noon Proteus appears. He counts his seals, like a shepherd counting sheep, and he counts the four Greeks first. He notices nothing. Then he lies down to sleep.\n\nWith a shout, they throw themselves on him.\n\nThe old man becomes a lion with a great mane. Then a snake. Then a leopard. Then a huge boar. He becomes running water. He becomes a tall tree covered in leaves. They hold on.\n\nAt last he is tired of it, and he speaks. Menelaus forgot to make offerings to the gods before he sailed, he says. He must go back to Egypt and do it properly.\n\nMenelaus asks what happened to the other Greeks. It is the wrong question. Ajax the Lesser has drowned, because he boasted that he had escaped the sea in spite of the gods. **Agamemnon**, Menelaus' own brother, reached home, and was murdered at a feast. Menelaus sits down on the sand and weeps.\n\nThere is one more. **Odysseus** is alive, crying on the island of Calypso, with no ship.\n\nAnd Menelaus himself? He will not die like other men, Proteus says. The gods will send him to the **Elysian** plain, where there is no snow and no storm. He is, after all, the husband of **Helen**, daughter of Zeus.",
+    "le_savais_tu": "The English word \"protean\", for something that keeps changing shape, comes from the name of Proteus. Virgil used the same trick in his Georgics: there it is the beekeeper Aristaeus who has to hold on to the old god.",
+    "personnages": [
+      "agamemnon",
+      "odysseus",
+      "helen"
+    ],
+    "lecon": "odyssey",
+    "source": "Homer, Odyssey 4.351-586",
+    "cartes": [
+      "proteus",
+      "eidothea",
+      "menelaus",
+      "ambrosia",
+      "ajax-the-lesser",
+      "aegisthus",
+      "elysium",
+      "odysseus"
+    ]
+  },
+  {
+    "id": "nausicaa",
+    "titre": "The Princess and the Castaway",
+    "accroche": "She came to the river to do the laundry. She found a naked man covered in salt.",
+    "temps": 2,
+    "texte": "**Odysseus** has lost everything: his ships, his men, even his clothes. After twenty days at sea he has crawled ashore on an unknown island and fallen asleep under some bushes.\n\nHe is on **Scheria**, the land of the Phaeacians. And **Athena** has a plan.\n\nIn the night she slips into the dream of **Nausicaa**, the king's daughter, disguised as one of her friends. What a mess your clothes are in, she says. You will be married soon. Go and wash them!\n\nIn the morning the princess asks her father, King **Alcinous**, for a wagon. She talks about clean clothes for him and for her brothers, who love dancing. She is too shy to say the word marriage. He understands perfectly well, and says yes.\n\nAt the river, Nausicaa and her maids wash the clothes, spread them on the pebbles and have a picnic. Then they play ball. Nausicaa throws, a maid misses, and the ball drops into deep water. Everyone screams.\n\nOdysseus wakes up. He breaks off a leafy branch to cover himself and walks out, dirty with salt, like a hungry lion coming down from the hills. The girls run in all directions.\n\nNausicaa stays where she is. Athena has put courage in her heart.\n\nOdysseus hesitates. A man who begs for help should clasp her knees. But like this? He keeps his distance and chooses his words. Is she a goddess, or a human girl? Only once has he seen anything so lovely: a young palm tree, beside Apollo's altar on Delos. He asks for a rag to wear and the way to the city, and he wishes her a home where husband and wife think with one heart.\n\nShe calls her maids back. Strangers and beggars come from Zeus, she tells them. Give him food, and something to wear.\n\nHe washes and dresses, and Athena makes him taller and more handsome. Nausicaa looks at him and tells her maids that she would like a husband like that.\n\nBut she is careful too. If people see them together, they will talk. So she tells him to walk into the city alone, and to go past the king, straight to her mother, Queen **Arete**. Win her over, and he will see his home again.\n\nThe plan works. Before he sails, Nausicaa stands by a pillar of the hall and says goodbye. Remember me sometimes, she asks, because you owe me your life.\n\nOdysseus promises to pray to her, as to a goddess, for the rest of his days.",
+    "le_savais_tu": "Homer never says what became of Nausicaa. Later Greeks wanted more: according to some ancient writers, she married Telemachus, the son of Odysseus.",
+    "personnages": [
+      "odysseus",
+      "athena"
+    ],
+    "lecon": "odyssey",
+    "source": "Homer, Odyssey 6 and 8.457-468",
+    "cartes": [
+      "nausicaa",
+      "odysseus",
+      "scheria",
+      "phaeacians",
+      "alcinous",
+      "arete",
+      "supplication",
+      "palm-of-delos"
+    ]
+  },
+  {
+    "id": "telephus",
+    "titre": "Healed by the Spear That Hurt Him",
+    "accroche": "No doctor can close his wound. An oracle says that only the one who made it can.",
+    "temps": 2,
+    "texte": "The first time the Greeks set out for Troy, they got lost.\n\nThey landed in Mysia, thought it was Troy, and started to plunder it. The king of Mysia was **Telephus**, a son of **Heracles**, and he did not take it quietly. He armed his people and chased the invaders back to their ships, killing many of them.\n\nThen **Achilles** came at him. Telephus turned and ran. His foot caught in a vine, and the spear of Achilles struck his thigh.\n\nThe Greeks sailed away, and a storm scattered them back to their own countries. The war would have to start all over again.\n\nBut the wound of Telephus did not heal. In the end he asked **Apollo** what to do. The answer was strange: you will be cured when the one who wounded you becomes your doctor.\n\nSo Telephus had to go and ask his enemies for help. He put on rags and travelled to Argos, where the Greek chiefs were gathering again.\n\nFrom here the storytellers disagree. In the simplest version, he begs. In the one told by Hyginus, he does something much more desperate. On the advice of Queen **Clytemnestra**, he snatches her own baby son, **Orestes**, from the cradle. Heal me, he tells **Agamemnon**, or the child dies.\n\nLuckily for everyone, the Greeks have received an oracle too. They will never take Troy unless Telephus shows them the way. Suddenly the two sides need each other, and they make peace.\n\nOne problem is left. Achilles is baffled. He is a fighter, he says. He knows nothing about medicine.\n\nIt is **Odysseus** who solves the riddle. The god did not mean you, he says. What made the wound? The spear.\n\nThis is no ordinary weapon. It is the great spear of Pelion that the centaur **Chiron** gave to the father of Achilles. They scrape it, and put the rust from the metal on the wound. And the wound closes.\n\nTelephus keeps his part of the bargain. He tells the Greeks which course to steer, and the seer Calchas checks it with his own art: it is correct. This time they will not miss Troy.\n\nBut when they ask Telephus to come and fight beside them, he says no. His wife is a daughter of **Priam**, the king of Troy. He will pay his debt by pointing out the road, and nothing more. Then he goes home, on two good legs.",
+    "le_savais_tu": "Euripides put Telephus on stage as a king dressed in rags, in a play now lost. Athenians found those rags so famous that Aristophanes made fun of them in his comedy The Acharnians, where a man visits Euripides to borrow the costume.",
+    "personnages": [
+      "achilles",
+      "agamemnon",
+      "clytemnestra",
+      "orestes",
+      "odysseus",
+      "apollo",
+      "heracles"
+    ],
+    "lecon": "trojan-war",
+    "source": "Hyginus, Fabulae 101; Apollodorus, Epitome 3.17-20",
+    "cartes": [
+      "telephus",
+      "spear-of-pelion",
+      "achilles",
+      "agamemnon",
+      "clytemnestra",
+      "orestes",
+      "odysseus",
+      "calchas"
+    ]
+  },
+  {
+    "id": "philoctetes-bow",
+    "titre": "The Man They Left Behind",
+    "accroche": "For ten years he lived alone with a wound and a bow. Now the men who dumped him need him.",
+    "temps": 2,
+    "texte": "Ten years ago the Greeks left a man on the shore of **Lemnos**.\n\nHis name was **Philoctetes**. A snake had bitten his foot, and the wound smelled so bad, and he screamed so loudly, that the army could not even pray in peace. So, on the orders of the generals, **Odysseus** left him there while he was asleep, with some rags and a little food. In the play by Sophocles, nobody else lives on the island.\n\nBut he still had his bow. It had belonged to **Heracles**, and its arrows never miss. With it he shot birds, and dragged himself across the rocks to pick them up.\n\nNow a Trojan seer, Helenus, has said that Troy will not fall without Philoctetes and that bow. So Odysseus is back. He stays well hidden, because the archer would kill him on sight. He has brought **Neoptolemus**, the young son of Achilles, and he gives him a job: lie to him.\n\nNeoptolemus hates the idea. He would rather fail honestly than win by a trick. One day of shame, Odysseus answers, and then you can be good for the rest of your life.\n\nThe lie works far too well. Philoctetes is overjoyed to hear someone speak Greek. When Neoptolemus promises to take him home, he trusts him completely. Then the pain comes back, so terrible that he begs the boy to cut off his foot. Before he collapses into sleep, he hands over his bow. Keep it safe for me.\n\nNeoptolemus has what he came for. He could leave now. He stays, and when the sick man wakes and thanks him, he cannot bear it. He confesses everything.\n\nPhiloctetes begs for his bow. Odysseus steps out and orders the boy away. They go.\n\nThen Neoptolemus comes back. He has done something wrong, he says, and he is going to undo it. Odysseus puts a hand on his sword. So does he. Odysseus backs down, and the bow returns to its owner.\n\nAt once Philoctetes aims at Odysseus. Neoptolemus holds his arm. He tries one last time, with the truth: come to Troy, there are healers there. No, never. All right, says the young man. Then I will take you home, as I promised.\n\nThey are already leaving when a voice stops them. It is Heracles, now a god. Go to Troy, he tells his old friend. You will be healed, and you will bring down **Paris** with my bow.\n\nFrom him, Philoctetes accepts it. He says goodbye to his cave, and sails.",
+    "le_savais_tu": "Sophocles was over eighty when he staged Philoctetes in 409 BC, and it won first prize. Aeschylus and Euripides had written plays on the same story, but only his has survived.",
+    "personnages": [
+      "odysseus",
+      "heracles",
+      "paris"
+    ],
+    "lecon": "fall-of-troy",
+    "source": "Sophocles, Philoctetes",
+    "cartes": [
+      "philoctetes",
+      "neoptolemus",
+      "lemnos",
+      "odysseus",
+      "heracles",
+      "helenus"
+    ]
+  },
+  {
+    "id": "ring-of-minos",
+    "titre": "A Ring at the Bottom of the Sea",
+    "accroche": "Prove that your father is a god, says the king. And he throws his ring overboard.",
+    "temps": 2,
+    "texte": "A ship is running south towards Crete, with a good north wind behind it. On board are the young Athenians who will be given to the Minotaur. **Theseus** is with them. So is **Minos**, king of Crete, who has come to fetch them himself.\n\nOne of the girls, **Eriboea**, pleases the king, and he will not leave her alone. She cries out. Theseus stands up and tells him to stop. You may be a son of Zeus, he says, but I am the son of a god too: my father is **Poseidon**. Touch any of them, and you will have to fight me.\n\nThe sailors are amazed that anyone would dare. Minos is furious. He looks up at the sky and prays to Zeus. If I am really your son, and Europa really my mother, send me a sign.\n\nLightning flashes.\n\nMinos turns to Theseus in triumph. Your turn. He pulls a gold ring off his finger and throws it into the sea. If Poseidon is your father, go down to his house and bring it back.\n\nIt is a trap with no way out. If Theseus refuses, he is a liar. If he jumps, he drowns.\n\nTheseus jumps.\n\nEven Minos is shaken. But he orders the ship to keep going, straight ahead, before the wind. The young Athenians weep. They think that their last hope has just gone under.\n\nUnder the water, dolphins are carrying Theseus down. They bring him to the hall of the sea gods. There he sees the daughters of **Nereus**, so bright that they shine like fire. They have gold ribbons in their hair, and they are dancing. He is struck with awe.\n\nThen he sees **Amphitrite**, Poseidon's queen. She wraps him in a purple cloak and places a wreath on his thick hair, dark with roses. It was Aphrodite's gift to her on her wedding day.\n\nUp above, the ship is still racing on. And suddenly there he is, beside the stern. He has come out of the sea, and he is not even wet.\n\nThe sea nymphs shout for joy. The young Athenians sing. And Minos has no more questions.\n\nWhat about the ring? The poet Bacchylides, who tells the story this way, forgets to mention it again. Other writers are more careful: they say that Theseus came back with the crown on his head and the ring as well.",
+    "le_savais_tu": "Hyginus reports that Theseus later gave this underwater crown to Ariadne, and that it became the constellation Corona, the Northern Crown. As for the poem by Bacchylides, it was lost for centuries, until a papyrus from Egypt brought it back in the 1890s.",
+    "personnages": [
+      "theseus",
+      "zeus",
+      "poseidon",
+      "ariadne",
+      "aphrodite"
+    ],
+    "lecon": "theseus",
+    "source": "Bacchylides, Ode 17; Pausanias 1.17.3; Hyginus, Astronomica 2.5",
+    "cartes": [
+      "theseus",
+      "ring-of-minos",
+      "minos",
+      "amphitrite",
+      "nereids",
+      "europa",
+      "crown-of-ariadne",
+      "poseidon"
+    ]
+  },
+  {
+    "id": "cephalus-procris",
+    "titre": "The Spear That Never Missed",
+    "accroche": "He called to the breeze as if it were a girl. Somebody was listening.",
+    "temps": 2,
+    "texte": "On the island of Aegina, a young prince admires a visitor's javelin. It has a gold point, and a shaft of wood that he cannot name. It never misses, someone tells him, and it flies back on its own.\n\nIts owner, **Cephalus** of Athens, starts to cry. I wish I had never touched it, he says. And he tells his story.\n\nHe had been married to **Procris** for two months, and they were happy. Then the goddess of the Dawn saw him out hunting and carried him off. He talked about nothing but his wife. In the end the goddess sent him home, angry. Keep your Procris, she said. One day you will wish that you had never had her.\n\nThose words worked like poison. Was his wife faithful? Cephalus came home in disguise and offered her presents, more and more of them. She refused again and again. At last, before one enormous gift, she hesitated. He threw off the disguise and called her a traitor.\n\nAshamed and hurt, Procris ran away to the mountains and hunted there with **Artemis**. Cephalus begged her to forgive him. He admitted that he would have done the same. She came back, and she brought him two gifts from the goddess: a hound faster than any other, and the javelin.\n\nThe hound had its hour of glory at Thebes. A monstrous fox was eating the flocks, and no net could stop it. Cephalus let the dog go. They raced across the plain, one always about to bite, the other always just out of reach. He looked down to prepare his javelin, looked up again, and saw two marble statues. Some god had decided that neither should lose.\n\nThen came the good years. Every morning Cephalus hunted alone. When he was hot and tired, he lay down in the shade and called to the breeze, aura in Latin. Come, Aura. Come and comfort me, you are my delight.\n\nSomeone heard him and thought that Aura was a girl. He ran to tell Procris. She fainted, she wept, but she refused to believe it unless she saw it herself.\n\nThe next day Cephalus called the breeze again. He heard a rustle in the leaves. An animal, he thought, and he threw.\n\nIt never missed.\n\nHe found Procris with the spear in her breast. As she died in his arms, she asked him one thing: not to let Aura take her place. Only then did he understand. He told her the truth, and it seemed to him that she died with a calmer face.",
+    "le_savais_tu": "In Ovid, some unnamed god turns the fox and the hound to stone. Apollodorus explains why: the fox was fated never to be caught and the dog fated to catch everything, so Zeus ended the contradiction himself.",
+    "personnages": [
+      "artemis"
+    ],
+    "lecon": "apollo-artemis",
+    "source": "Ovid, Metamorphoses 7.661-865",
+    "cartes": [
+      "cephalus-procris",
+      "javelin-of-procris",
+      "laelaps",
+      "teumessian-fox",
+      "artemis",
+      "eos"
+    ]
+  },
+  {
+    "id": "erysichthon",
+    "titre": "The Man Who Could Not Stop Eating",
+    "accroche": "He cut down a sacred oak. The goddess of bread sent him the opposite of bread.",
+    "temps": 2,
+    "texte": "In a grove that belongs to **Demeter** stands an oak so large that it looks like a forest on its own. People have hung garlands and tablets on it, to thank the goddess for answering their prayers. Tree nymphs, the **dryads**, hold hands and dance around its trunk.\n\n**Erysichthon** has no respect for any god. He orders his men to cut it down.\n\nThey hesitate. He grabs an axe himself. I don't care if the goddess loves this tree, he says. Even if it were the goddess, it is coming down.\n\nThe oak groans. Its leaves and acorns turn pale. At the first blow, blood runs out of the bark. One man tries to stop him, and Erysichthon strikes him dead. Then a voice speaks from inside the wood. A nymph lives here, loved by Demeter. She is dying, and she promises that he will be punished.\n\nHe goes on chopping. The great tree falls and flattens the woods around it.\n\nThe dryads put on black and go to Demeter. The goddess nods, and the harvest trembles in the fields. She has thought of the perfect punishment: **Famine**. But Demeter makes things grow, and Fate does not allow the two of them ever to meet. So she sends a mountain nymph instead, in a chariot pulled by dragons.\n\nThe nymph finds Famine in the frozen north, in a field of stones, pulling at a few weeds with her nails and teeth. Her eyes are hollow, her skin is stretched over her bones. The nymph shouts her message from a safe distance, and still she begins to feel hungry. She flees.\n\nThat night Famine flies to Erysichthon's house, wraps her wings around him as he sleeps, and breathes into him.\n\nHe dreams of a feast and chews the air. Then he wakes up, starving. He calls for food, and more food. With full tables in front of him, he complains that he is hungry. What could feed a city, or a whole people, is not enough. Like the sea that drinks every river, like a fire that wants more wood, he is made emptier by everything he eats.\n\nHe eats his fortune. Then only his daughter **Mestra** is left, and he sells her.\n\nShe calls to **Poseidon**, who gives her the power to change shape. She escapes her buyer as a fisherman. So her father sells her again and again, and each time she comes back: a mare, a bird, a cow, a deer.\n\nEven that is not enough. In the end, with nothing left to eat, Erysichthon turns his teeth on himself.",
+    "le_savais_tu": "The Greek poet Callimachus told the story before Ovid, almost as a dark comedy. In his Hymn to Demeter, Erysichthon wants the wood for a banquet hall, and his embarrassed mother invents excuses for every dinner invitation he misses.",
+    "personnages": [
+      "demeter",
+      "poseidon"
+    ],
+    "lecon": "hades-persephone",
+    "source": "Ovid, Metamorphoses 8.738-878",
+    "cartes": [
+      "erysichthon",
+      "limos",
+      "dryads",
+      "demeter",
+      "oreads",
+      "poseidon"
+    ]
+  },
+  {
+    "id": "midas-ears",
+    "titre": "The King With Donkey's Ears",
+    "accroche": "Only one man knows what the king hides under his turban. And he has to tell someone.",
+    "temps": 2,
+    "texte": "You would think that King **Midas** had learned something from the golden touch. Now he hates riches. He lives in the woods and fields, and follows **Pan**, the goat-footed god of the mountains.\n\nBut his judgement, Ovid says, is as bad as ever.\n\nOne day, on Mount Tmolus, Pan is playing his reed pipe for the nymphs and showing off. He goes too far. Next to my music, he says, **Apollo**'s is nothing.\n\nSo there will be a contest. The judge is the mountain itself, old Tmolus. He sits down on his own summit and clears the trees away from his ears, to hear better. A crown of oak leaves stays on his blue-grey hair, with acorns hanging at his temples.\n\nPan goes first. He blows a wild country tune, and Midas, who happens to be there, loves it.\n\nThen Tmolus turns towards Apollo, and the whole forest turns with him. The god wears laurel on his golden hair and a long purple robe that sweeps the ground. In his left hand he holds a lyre set with gems and ivory. He touches the strings.\n\nIt is over. Tmolus tells Pan to lower his pipe before the lyre. Everybody agrees.\n\nEverybody except Midas. That is unfair, he complains.\n\nApollo decides that ears so foolish do not deserve to look human. He pulls them out, long, longer, fills them with grey hair and makes them twitch at the base. The rest of Midas is still a man. But he has the ears of a donkey.\n\nThe king wraps his head in a purple turban, and nobody knows. Nobody, except the servant who cuts his hair.\n\nThe poor man has seen everything. He does not dare to talk. But he cannot keep quiet either. The secret is burning him.\n\nSo he digs a hole in the ground and whispers into it, very softly, what kind of ears his master has. Then he fills the hole with earth and walks away without a sound. Done. Buried.\n\nBut in that spot, reeds begin to grow. In a year they are tall. And when the south wind passes gently through them, they repeat the words that were planted there, for anyone who wants to hear: the king has donkey's ears.\n\nApollo punished Midas for listening badly. In the end it was a barber and a few reeds that told the world.",
+    "le_savais_tu": "A real King Midas ruled Phrygia, in what is now Turkey. Herodotus says that he gave his royal throne as a present to Delphi, the sanctuary of Apollo, the same god who gives him the donkey's ears in the myth.",
+    "personnages": [
+      "apollo"
+    ],
+    "lecon": "apollo-artemis",
+    "source": "Ovid, Metamorphoses 11.146-193",
+    "cartes": [
+      "midas",
+      "whispering-reeds",
+      "pan",
+      "apollo",
+      "notus"
+    ]
+  },
+  {
+    "id": "io-argus",
+    "titre": "The Cow With a Name",
+    "accroche": "A hundred eyes watch her day and night. She has no voice left, only a hoof and some dust.",
+    "temps": 2,
+    "texte": "**Io** is the daughter of **Inachus**, a river god of Argos. **Zeus** sees her walking home from her father's stream, and he wants her. She runs. He covers the land with thick cloud, catches her, and takes her against her will.\n\nFrom the sky, **Hera** notices a patch of darkness in the middle of a bright day. She knows her husband. She comes down.\n\nBy then Zeus has turned Io into a cow, white as milk. What a lovely animal, says Hera. Whose is it? She just came out of the earth, he lies. Then give her to me, says Hera. To refuse would be to confess. He hands her over.\n\nHera still does not trust him. She gives the cow to **Argus**, who has a hundred eyes around his head. Two of them sleep at a time. The others stay open.\n\nSo Io eats leaves and bitter grass and sleeps on the bare ground with a rope around her neck. She tries to hold out her arms to Argus, and she has no arms. She tries to complain, and she moos. Her own voice frightens her.\n\nOne day she reaches her father's river. She sees her horns in the water and jumps back. Her sisters pat her without knowing who she is. Old Inachus offers her some grass. She licks his hand and cries.\n\nThen she has an idea. With her hoof, she traces her name in the dust.\n\nInachus throws his arms around her neck. He has searched for her everywhere. But Argus comes and drives her away.\n\nAt last Zeus sends **Hermes**, dressed as a shepherd and playing a reed pipe. Argus likes the tune and invites him to sit down. Hermes plays. Some of the eyes close, but not all. So he starts a story: how **Pan** chased the nymph **Syrinx**, and how she was changed into reeds at the edge of a river. Pan sighed over the reeds, the air inside them sang, and he made them into the first pan pipes.\n\nHermes never reaches the end. All the eyes are shut. He strikes, and Argus is dead.\n\nHera takes the hundred eyes and sets them in the tail of her bird, the peacock. Then she sends a Fury to drive Io across the whole world.\n\nIo stops only at the Nile. There she kneels and lifts her head to the stars. Zeus swears to Hera that she has nothing more to fear from Io, and Hera lets her go. Horns, hooves and hide disappear. Io stands up on two feet, and for a long time she is afraid to speak, in case she moos.",
+    "le_savais_tu": "In the play Prometheus Bound, Io is chased by a gadfly, and Prometheus tells her that a strait will be named after her passage: the Bosporus. The Greeks understood the name as \"the cow's crossing\".",
+    "personnages": [
+      "zeus",
+      "hera",
+      "hermes",
+      "erinyes"
+    ],
+    "lecon": "zeus-hera",
+    "source": "Ovid, Metamorphoses 1.568-750",
+    "cartes": [
+      "io",
+      "argus-panoptes",
+      "inachus",
+      "syrinx",
+      "pan",
+      "hermes",
+      "hera",
+      "nilus"
+    ]
+  },
+  {
+    "id": "polyidus-glaucus",
+    "titre": "The Boy in the Honey Jar",
+    "accroche": "The king locks him in with a dead child. The order is simple: bring him back to life.",
+    "temps": 2,
+    "texte": "**Glaucus** is a little boy, the son of **Minos**, king of Crete. One day he runs after a mouse, and he falls into a great jar of honey. Nobody sees it happen. He drowns.\n\nAll the king knows is that his son has disappeared. He searches everywhere. He asks every seer he can find.\n\nIt is the **Kouretes** who give him an answer, and it is a riddle. In your herds, they tell him, there is a cow of three colours. Find the man who can best say what that cow is like. He will give you back your son alive.\n\nThe seers gather, and one of them finds the right words. **Polyidus** compares the cow to the fruit of the bramble. A blackberry, as it ripens, changes from white to red to black.\n\nHe has won. That turns out to be bad luck.\n\nFirst he must find the boy, and he does, by reading signs. But Glaucus is dead. And Minos remembers exactly what he was promised. Alive, they said. He has Polyidus shut up with the body, until he brings the child back.\n\nPolyidus is a seer. He can find lost things. He has no idea how to wake the dead.\n\nAs he stands there, at a loss, he sees a snake sliding towards the boy. He throws a stone and kills it. If anything happens to that body, he thinks, I am a dead man too.\n\nThen a second snake comes. It finds the first one lying still, and it goes away. A little later it returns, carrying a herb. It lays the herb over the dead snake.\n\nAnd the dead snake moves.\n\nPolyidus stares. Then he takes the same herb and lays it on the body of Glaucus. The boy comes back to life.\n\nNow, surely, he can go home to Argos? Not yet. Minos has his son again, but he wants more. Polyidus may not leave until he has taught Glaucus the art of seeing the future.\n\nHe has no choice. He teaches him everything.\n\nAt last he is allowed to go. The ship is ready. Before he sails, Polyidus asks his pupil for one last thing: spit into my mouth.\n\nIt is an odd request, but Glaucus does it. And at that moment, everything that he has learned is gone.\n\nYou can force a man to teach. But Polyidus did not leave his lesson behind.",
+    "le_savais_tu": "Another tradition, also reported by Apollodorus, says that it was Asclepius who brought Glaucus back to life. He raised so many of the dead that Zeus, afraid that humans would learn the secret, struck him down with a thunderbolt.",
+    "personnages": [
+      "asclepius"
+    ],
+    "lecon": "asclepius",
+    "source": "Apollodorus, Library 3.3.1-2 and 3.10.3-4",
+    "cartes": [
+      "polyidus",
+      "minos",
+      "kouretes",
+      "asclepius"
+    ]
+  },
+  {
+    "id": "palamedes",
+    "titre": "The Man Who Outsmarted Odysseus",
+    "accroche": "He won one battle of wits against Odysseus. It cost him his life, and then many others.",
+    "temps": 2,
+    "texte": "**Odysseus** does not want to go to Troy. He has a wife, **Penelope**, a baby son, **Telemachus**, and an island that he loves. So when the messengers come to Ithaca to collect him for the war, they find a madman.\n\nAt least, that is what it looks like. He raves, and it is very convincing.\n\nOne of the visitors is not convinced. **Palamedes**, the son of **Nauplius**, follows him and watches. Then he snatches little Telemachus from his mother's arms, draws his sword, and makes as if to kill him.\n\nA real madman would not care. Odysseus cries out: stop, he was only pretending.\n\nSo he has to go to war. And he does not forget.\n\nAt Troy, Odysseus takes a Trojan prisoner and forces him to write a letter. It seems to come from King **Priam**, it is addressed to Palamedes, and it is full of treason. Then Odysseus buries gold in Palamedes' own quarters, and drops the letter in the camp, where somebody is sure to find it.\n\nIt reaches **Agamemnon**. He reads it. And in Palamedes' quarters, there is the gold. What more proof could you ask for?\n\nAgamemnon hands Palamedes over to the army, and the army stones him as a traitor. Palamedes dies for a crime that he did not commit.\n\nHis father hears the news. Nauplius sails to Troy and demands justice for his son. He gets nothing. Everyone takes the side of Agamemnon.\n\nSo he makes his own justice. He sails along the coasts of Greece, from one palace to the next. While the kings are away, he pushes their wives to find other men. **Clytemnestra**, the wife of Agamemnon, is one of them, and that story will end in murder.\n\nBut the worst is still to come. After ten years, Troy falls, and the Greek ships are on their way home. Night and bad weather drive them towards the island of Euboea, with its cruel rocks at Cape Caphereus.\n\nThen the sailors see a light on the headland. A beacon! That must be a harbour. They steer straight for it.\n\nIt is Nauplius who has lit the fire. There is no harbour. The ships break on the rocks, and many men drown, almost home.\n\nIt had all begun with a man who wanted to stay with his family, and with another who was a little too clever.",
+    "le_savais_tu": "Hyginus describes the fake madness: Odysseus put on a cap and ploughed with a horse and an ox yoked together. Palamedes laid the baby in front of the plough. Homer never tells this story, and never even mentions Palamedes.",
+    "personnages": [
+      "odysseus",
+      "penelope",
+      "agamemnon",
+      "clytemnestra"
+    ],
+    "lecon": "trojan-war",
+    "source": "Apollodorus, Epitome 3.6-8 and 6.7-11; Hyginus, Fabulae 95",
+    "cartes": [
+      "palamedes",
+      "nauplius",
+      "odysseus",
+      "telemachus",
+      "penelope",
+      "priam",
+      "agamemnon",
+      "clytemnestra"
+    ]
+  },
+  {
+    "id": "hypermnestra",
+    "titre": "Forty-Nine Daggers",
+    "accroche": "Fifty brides receive a dagger from their father. One of them decides not to use it.",
+    "temps": 2,
+    "texte": "**Danaus** has fifty daughters. His twin brother Egyptus has fifty sons. The two brothers have quarrelled over a kingdom, and Danaus is afraid of all those nephews.\n\n**Athena** gives him advice. He builds a ship, the first man ever to do so, says Apollodorus. He takes his daughters on board and flees from Africa across the sea.\n\nThey land at Argos, where the king gives up his throne to him. But the land is dry. **Poseidon** is angry, because the river god **Inachus** said that this country belonged to Hera, not to him. So he has dried up all the springs.\n\nThen a sail appears. The fifty sons of Egyptus have followed them. They come with friendly words. Let us forget the quarrel, they say, and let us marry your daughters.\n\nDanaus does not believe them. He has not forgotten his exile either. But he says yes. The couples are chosen, most of them by drawing lots. The eldest, **Hypermnestra**, is given to **Lynceus**.\n\nThere is a great wedding feast. And before the night, Danaus gives each of his daughters a dagger.\n\nThey all know what it is for.\n\nIn the dark, forty-nine brides obey their father. Forty-nine husbands never wake up.\n\nIn one room, nothing happens. Lynceus has respected Hypermnestra and has not forced himself on her. She lets him live, and he slips away into the night.\n\nBut is he safe? The people of Argos told the traveller Pausanias how she found out. The two had agreed on a signal. When Lynceus reached a safe place, in the hills outside the city, he lit a fire. On the heights of Argos, Hypermnestra lit another, to tell him that she too was out of danger. The Argives kept a festival of torches every year in memory of it.\n\nIn fact her danger was not over. Danaus was furious. One daughter had disobeyed, and one nephew was alive to take revenge. He locked her up and brought her before a court.\n\nThe people of Argos judged her. They let her go free. She thanked **Aphrodite**, goddess of love, with a statue: the Bringer of Victory.\n\nIn the end Danaus gave way, and Hypermnestra and Lynceus were husband and wife again. Lynceus became king after him. From their family, a few generations later, came a boy who would cut off the head of Medusa: **Perseus**.\n\nHe exists because one girl, on one night, put down a dagger.",
+    "le_savais_tu": "What happened to the forty-nine others? Apollodorus says that Athena and Hermes purified them on the orders of Zeus. A different tradition, famous in Roman poetry, sends them to the Underworld, where they must fill a leaking jar with water for ever.",
+    "personnages": [
+      "athena",
+      "poseidon",
+      "aphrodite",
+      "perseus"
+    ],
+    "lecon": "perseus",
+    "source": "Apollodorus, Library 2.1.4-2.2.1; Pausanias 2.19.6 and 2.25.4",
+    "cartes": [
+      "danaids",
+      "danaus",
+      "athena",
+      "poseidon",
+      "inachus",
+      "aphrodite",
+      "perseus"
+    ]
+  },
+  {
+    "id": "arion-dolphin",
+    "titre": "The Singer and the Dolphin",
+    "accroche": "The sailors want his money. He asks for one thing before he dies: to sing.",
+    "temps": 2,
+    "texte": "**Arion** is the best singer of his time. Nobody plays the lyre like him. He lives in Corinth, at the court of **Periander**, the ruler of the city.\n\nOne day he decides to sail to Italy and Sicily. There he makes a fortune. Then he wants to go home. At the port of Taras he looks for a ship, and he chooses a crew from Corinth. If there is anyone he can trust, he thinks, it is Corinthians.\n\nOut on the open sea, the crew make a plan. A rich man, alone, with no witnesses. They will throw him overboard and share the money.\n\nArion finds out. He begs them. Take it all, he says, but let me live.\n\nThey will not. They give him a choice, if you can call it that. He can kill himself here, and they will bury him on land. Or he can jump into the sea, right now.\n\nThen Arion asks for a last favour. Let him put on his full stage costume, stand on the deck and sing once more. After that, he will do what they want.\n\nThe sailors are delighted. They are going to hear the best singer in the world, for free! They move back from the stern to the middle of the ship to leave him room.\n\nArion dresses as if for a great festival. He takes his lyre. He stands on the deck, and he sings a high, solemn song, from beginning to end.\n\nThen he jumps, just as he is, in all his finery.\n\nThe ship sails on to Corinth. But a **dolphin** has slipped under the singer. It lifts him onto its back and carries him all the way to land, to **Cape Taenarum**, at the southern tip of Greece.\n\nFrom there Arion makes his way to Corinth, still in his costume, and tells the whole story. Periander does not believe a word. He keeps Arion under guard, and he waits for the ship.\n\nIt arrives. Periander sends for the sailors. Any news of Arion? Oh yes, they say. He is safe and well in Italy. We left him at Taras, and he is doing very nicely.\n\nAt that moment Arion steps out, dressed exactly as he was when he leapt into the sea.\n\nThe sailors are struck dumb. There is nothing left to deny.\n\nHerodotus says that he heard the tale from the people of Corinth and of Lesbos, and that they agreed. And at Taenarum, he adds, there is a small bronze statue: a man riding on a dolphin.",
+    "le_savais_tu": "According to Herodotus, Arion was also the first to compose and name the dithyramb, a hymn sung by a chorus, and he taught it at Corinth. Such hymns were sung for Dionysus, and Aristotle thought that Greek tragedy grew out of them.",
+    "personnages": [],
+    "lecon": "poseidon",
+    "source": "Herodotus, Histories 1.23-24",
+    "cartes": [
+      "arions-dolphin",
+      "cape-taenarum"
+    ]
   }
 ]

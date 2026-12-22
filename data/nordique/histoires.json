@@ -1087,5 +1087,296 @@
         "note": "Exploring an old Nord barrow, waking the draugr inside and leaving with its treasure is a large part of the game. It is Grettir's evening on the headland, repeated dozens of times."
       }
     ]
+  },
+  {
+    "id": "kettle-a-mile-deep",
+    "titre": "The Kettle a Mile Deep",
+    "accroche": "The gods want beer. The only pot big enough belongs to a giant who breaks beams by looking at them.",
+    "temps": 2,
+    "texte": "The gods have plenty to eat and nothing to drink. So they decide that **Aegir**, lord of the sea, will brew ale for them. Thor looks him straight in the eye and gives him the order.\n\nAegir does not like being ordered about. He plans a small revenge. \"Then bring me a kettle,\" he tells Thor, \"one that can hold ale for all of you.\"\n\nNo god owns such a thing. But **Tyr** knows who does. His father, the giant **Hymir**, lives in the far east, at the end of the sky, and his kettle is a mile deep.\n\nThor and Tyr set out. They leave Thor's goats with a man called Egil and go on to the giant's hall. The welcome is strange. First comes Tyr's grandmother, whom he cannot stand: she has nine hundred heads. Then comes his mother, bright and covered in gold, with a beer for her son. She hides the two gods behind a beam, under the kettles. Her husband is not kind to guests.\n\nLate in the evening Hymir comes in from hunting, with icicles rattling in his beard. He hears that he has visitors. He looks toward their hiding place, and the beam cracks. Eight kettles crash down. Only one stays whole.\n\nHymir serves three oxen. Thor eats two of them. The next day they have to go fishing for their supper, and Thor even hooks the World Serpent, but that is another story.\n\nHymir is still not impressed. \"A man is only strong,\" he says, \"if he can break my cup.\" Thor throws it at the stone pillars. The pillars break. The cup does not.\n\nThen Tyr's mother whispers a piece of advice. \"Throw it at Hymir's head. Nothing is harder.\" Thor throws with all his strength. The giant's forehead is fine. The cup is in pieces.\n\n\"Take the kettle, then,\" says Hymir, \"if you can carry it.\" Tyr tries twice, and it does not move. Thor grabs the rim, swings the kettle onto his head and walks out, with the handles knocking against his heels.\n\nThey have not gone far when he looks back. Hymir is coming, with a crowd of many-headed giants. Thor puts down the kettle, takes **Mjolnir** and leaves none of them standing.\n\nAnd that is how the gods got their ale, every autumn, in Aegir's hall.",
+    "le_savais_tu": "This story comes from the poem Hymiskvida. It is the only text that makes the giant Hymir the father of Tyr: Snorri calls Tyr a son of Odin.",
+    "personnages": [
+      "thor",
+      "tyr",
+      "aegir"
+    ],
+    "lecon": "thor",
+    "source": "Poetic Edda, Hymiskvida st. 1-40",
+    "cartes": [
+      "hymirs-cauldron",
+      "hymir",
+      "tyrs-mother",
+      "nine-hundred-heads",
+      "egil-of-the-goats",
+      "mjolnir"
+    ]
+  },
+  {
+    "id": "riddles-in-the-giants-hall",
+    "titre": "The Guest Who Bet His Head",
+    "accroche": "Odin walks into the hall of the wisest giant alive. The loser of this quiz will not go home.",
+    "temps": 2,
+    "texte": "\"Tell me what you think, Frigg,\" says **Odin**. \"I want to visit **Vafthrudnir** and see how wise he is.\"\n\nFrigg would rather keep him at home. She knows of no giant as strong as that one. But Odin has made up his mind, so she wishes him a safe road there and a safe road back.\n\nOdin walks into the giant's great hall. \"I have come to look at you,\" he says. \"Are you really wise?\"\n\n\"Who is talking to me like that?\" asks Vafthrudnir. \"You will not leave this place alive unless you know more than I do.\"\n\nOdin says that his name is **Gagnrad**, and that he is thirsty after a long walk. The giant offers him a seat. Odin prefers to stay standing. So the giant tests him where he is, on the floor.\n\nWhich horse pulls the day? Skinfaxi, whose mane shines. Which horse pulls the night? Hrimfaxi, and the foam from his bit is the morning dew. Which river runs between gods and giants? Ifing, and it never freezes. Where will the last battle be? On the plain of Vigrid.\n\nFour questions, four good answers. The giant is impressed. \"Come and sit beside me,\" he says. \"Let us bet our heads.\"\n\nNow it is Odin's turn. He asks where the earth came from, and the moon, and winter, and the wind. Vafthrudnir knows it all. The wind, he explains, comes from the wings of a giant in the shape of an eagle, at the end of the sky. He has travelled through nine worlds, down to the place where the dead live.\n\nThen the questions grow darker. Who will survive the great winter? Lif and Lifthrasir, hidden in a wood. Will there still be a sun? Yes: she will have a daughter. And how will Odin die? The wolf will swallow him, says the giant, and Vidar will avenge him. The guest listens to his own death and simply goes on.\n\nOne question is left. \"What did Odin whisper in his son's ear before the funeral fire was lit?\"\n\nVafthrudnir understands at last. Only one person can know that, and he is sitting next to him. \"Nobody can tell what you said to your son,\" he answers. \"I have talked about the end of the gods with a mouth that must die. I have competed with Odin, and you will always be the wiser one.\"",
+    "le_savais_tu": "The poem stops there. It never says that the giant's head was cut off, and it never tells us what Odin whispered to Baldr.",
+    "personnages": [
+      "odin",
+      "frigg"
+    ],
+    "lecon": "odin",
+    "source": "Poetic Edda, Vafthrudnismal st. 1-55",
+    "cartes": [
+      "vafthrudnir",
+      "gagnrad",
+      "skinfaxi",
+      "hrimfaxi",
+      "ifing",
+      "vigrid",
+      "hraesvelgr",
+      "suns-daughter"
+    ]
+  },
+  {
+    "id": "dwarf-who-knew-every-word",
+    "titre": "The Dwarf Who Knew Every Word",
+    "accroche": "Alviss has come for his bride. Her father has just thirteen questions first, and the night is getting short.",
+    "temps": 2,
+    "texte": "A pale dwarf arrives in the night, in a hurry. He has come to fetch his bride. \"Get the benches ready,\" he says. \"We are leaving for home at once.\"\n\nThe bride is the daughter of **Thor**. And the man standing in front of the dwarf, looking like a tramp, is Thor.\n\n\"What are you?\" asks Thor. \"Why is your nose so pale? Did you sleep next to a corpse?\"\n\n\"I am **Alviss**,\" says the dwarf, whose name means All-Wise. \"I live under the earth, below the stones. The girl was promised to me, and the gods should keep their word.\"\n\n\"I will break that word,\" answers Thor. \"I was not at home when it was given. She is my daughter, and I decide.\"\n\nNow Alviss knows who he is talking to. He changes his tone. He would like Thor's permission, please. He wants this girl, white as snow, and he does not want to live without her.\n\nThor could reach for his hammer. For once, he does something else. \"You may have her,\" he says, \"if you can answer everything I ask about every world.\"\n\nAnd he begins. What is the earth called, in each world? What is the sky called? The moon? The sun?\n\nAlviss answers without stopping for breath. Men say \"clouds\", but the Vanir say \"kites of the wind\". Men say \"sea\", but for the giants it is \"the home of eels\". The wood is \"the mane of the field\" to the gods and \"the seaweed of the hills\" in the land of the dead. And the night? The dwarves call it \"the weaver of dreams\".\n\nHe is brilliant, and he knows it. Thor keeps asking. The wind, the calm, the fire, the grain. Thirteen questions, thirteen perfect answers. The last one is about ale, and Alviss knows five other names for it.\n\n\"I have never seen so much old wisdom in one chest,\" says Thor. \"But I have tricked you. The day has caught you, dwarf. The sun is shining into the hall.\"\n\nThere the poem ends. It does not need to say more. Dwarves who live under the stones cannot bear the sun, and Alviss has talked the whole night away.\n\nOne of his own answers should have warned him. What do the dwarves call the sun? \"The deceiver of **Dvalin**.\" Dvalin was a dwarf too.",
+    "le_savais_tu": "The poem does not name the bride, but Thor has only one known daughter: Thrud, whose name means Strength. In northern stories, sunlight turns dwarves to stone.",
+    "personnages": [
+      "thor"
+    ],
+    "lecon": "geants-nains-elfes",
+    "source": "Poetic Edda, Alvissmal st. 1-35",
+    "cartes": [
+      "alviss",
+      "thrud",
+      "dvalin",
+      "dwarves"
+    ]
+  },
+  {
+    "id": "ferryman-who-said-no",
+    "titre": "The Ferryman Who Said No",
+    "accroche": "Thor needs a boat. The old man on the other side has one, and he would much rather argue.",
+    "temps": 2,
+    "texte": "**Thor** is walking home from the land of the giants. He has a basket on his back and herrings and porridge in his stomach. Then he reaches a stretch of water. On the far side stands a ferryman with a boat.\n\n\"Take me across,\" calls Thor, \"and I will share my food with you.\"\n\n\"You are proud of your breakfast,\" the man calls back, \"but you do not know what is waiting for you. I believe your mother is dead. And look at you. Bare feet, a beggar's clothes. You do not even own trousers.\"\n\nThor asks whose boat it is. It belongs to **Hildolf**, says the ferryman, and he has orders not to carry robbers or horse thieves. \"So tell me your name.\"\n\nThor tells him proudly. Son of Odin, brother of Meili, father of Magni. \"And you?\"\n\n\"**Harbard**,\" says the man. It means Greybeard. \"I seldom hide my name.\"\n\nNow the two of them start to compare their lives across the water. Thor killed the giant Hrungnir, whose head was made of stone. What was Harbard doing at that time? Winning the hearts of seven sisters. Thor fought off the sons of Svarang, who threw stones at him by a river. And Harbard? He had a secret meeting with a girl who wore gold.\n\nThen Harbard tells of a giant called **Hlebard**, who gave him a magic wand. In return, Harbard stole his wits.\n\n\"You paid back a good gift with a bad heart,\" says Thor.\n\n\"One oak grows by what it takes from another,\" answers Harbard. \"Everyone looks after himself.\"\n\nHe has worse to come. He reminds Thor of the night he hid in a glove, too frightened to sneeze. He tells him that Sif has a lover at home. Thor shouts that he would hit him with the hammer, if only his arm could reach over the water. It cannot.\n\n\"You could have been far away by now,\" says Harbard, \"if you had taken the boat.\"\n\nIn the end Thor gives up and asks for the way around. It is long: past the logs, past the stones, then left. With hard work he may get there today.\n\n\"If we ever meet again, I will pay you for this,\" says Thor. The ferryman wishes him nothing but evil. So Thor has to walk, and the poem never says that he found out who was standing on the other side.",
+    "le_savais_tu": "The poem never tells who the ferryman really is. But in another poem of the Edda, Grimnismal, Odin gives a long list of his false names, and Harbard is one of them.",
+    "personnages": [
+      "thor",
+      "odin"
+    ],
+    "lecon": "thor",
+    "source": "Poetic Edda, Harbardsljod st. 1-60",
+    "cartes": [
+      "harbard",
+      "hildolf",
+      "meili",
+      "hlebard",
+      "sons-of-svarang",
+      "hrungnir",
+      "skrymirs-glove"
+    ]
+  },
+  {
+    "id": "nine-charms-one-gate",
+    "titre": "Nine Charms and One Locked Gate",
+    "accroche": "His stepmother sends him where nobody can go. So he wakes the one person who can help him: his dead mother.",
+    "temps": 2,
+    "texte": "\"Wake up, Groa! Wake up, good mother! I am calling you at the door of the dead.\"\n\nYoung **Svipdag** is standing at a grave. His mother once told him to come here if he needed her help. Now he does. His stepmother has given him an impossible task: to find a woman named **Menglod**, in a place that nobody can reach.\n\n\"The road is long,\" says the voice from the grave, \"but love lasts long too.\" Then Groa stands in her stone doorway and sings nine charms over her son. One is against rivers that rise. One opens chains. One keeps off the frost of the high mountains, one calms the sea. The ninth gives him good words, in case he has to argue with a giant.\n\nHe will need that one most.\n\nAt last Svipdag sees a hall surrounded by flames. In front of it stands the giant **Fjolsvid**, the Very Wise. \"Go away,\" says the giant. \"There is no welcome here.\"\n\nSvipdag gives a false name and starts asking questions. What is this gate? It is Thrymgjol, and it grips anyone who lifts the latch. And these dogs? Gif and Geri. They never sleep at the same time.\n\nCan they be tricked with food? Only with the wings of Vidofnir, the golden rooster in the tree. How can one kill the rooster? Only with Laevatein, a weapon that Loki made with runes. And where is it? In a chest with nine locks, guarded by the giantess Sinmora. She will lend it to anyone who brings her a shining feather. The feather comes from the tail of the rooster.\n\nSo nobody can get the weapon without the bird, and nobody can kill the bird without the weapon. The circle is closed.\n\nSvipdag has one more question. \"Is there any man who may sleep in Menglod's arms?\"\n\n\"None,\" says the giant, \"except one. His name is Svipdag.\"\n\n\"Then open the gate. I am Svipdag.\"\n\nThe dogs wag their tails. The house opens by itself. Menglod threatens the giant with the gallows if he is lying, and she asks the stranger for his name and his family. Then she kisses him.\n\n\"I have sat on this hill for a long time,\" she says, \"waiting for you day after day.\" Every lock was impossible, and not one of them was meant for him.",
+    "le_savais_tu": "This story is told in two poems, known only from paper copies made in the 1600s or later. Today they are often printed as one: Svipdagsmal, \"the ballad of Svipdag\".",
+    "personnages": [],
+    "lecon": "geants-nains-elfes",
+    "source": "Poetic Edda, Svipdagsmal st. 1-66 (Grogaldr and Fjolsvinnsmal)",
+    "cartes": [
+      "svipdag-menglod",
+      "groas-nine-charms",
+      "fjolsvid",
+      "thrymgjol",
+      "gif-and-geri",
+      "vidofnir",
+      "laevatein",
+      "sinmora"
+    ]
+  },
+  {
+    "id": "giantess-at-sunrise",
+    "titre": "The Giantess Who Talked Too Long",
+    "accroche": "She wants to sink the ships. The man on watch has no magic, only a sharp tongue and plenty of time.",
+    "temps": 2,
+    "texte": "It is night in a fjord in the north. King **Helgi** is asleep, and his ships lie side by side, with shields along the rails. His friend **Atli** is on watch.\n\nThis Helgi is not the famous Helgi who loved Sigrun, but an earlier hero with the same name. He has killed the giant **Hati**, whom he found sitting on a mountain. Now somebody has come about that.\n\n\"Who are you, in there behind the shields?\" calls a voice from the water. \"What is your king's name?\"\n\n\"Helgi,\" says Atli, \"and you cannot touch him. Our ships have iron on them, and no witch can harm us. Who is your father?\"\n\n\"I am **Hrimgerd**. My father was Hati, the strongest of the giants, until your Helgi cut him down.\"\n\nAtli knows what she has been doing. She lay across the mouth of the fjord, he says, and wanted to give the king's men to Ran, the goddess who takes the drowned. Hrimgerd is not ashamed. She has drowned men before.\n\nThey trade insults across the dark water, and some of them are very rude. She dares him to come ashore and fight. Atli is not stupid. He will not leave the ships until the men wake up.\n\nSo Hrimgerd calls for Helgi himself. She wants a price for her dead father: one night at the king's side. Helgi answers that she can marry a certain ogre who lives on an island. He would suit her better.\n\n\"You prefer the other one,\" she says bitterly. \"The girl with the gold, who came out of the sea last night and guarded your ships. Without her I would have killed your men.\"\n\nHelgi wants to know more. Was she alone?\n\n\"There were three times nine of them,\" says Hrimgerd. \"One rode in front, white under her helmet. Their horses shook themselves, and dew fell from their manes into the deep valleys, and hail on the high woods. I hated to see it.\"\n\nShe has told him what he wanted to know. The night is almost over.\n\n\"Look east now, Hrimgerd,\" says Atli.\n\nThe sun is up. Atli has kept her talking until the morning, and daylight is the end of her. Where she stood, there is only a rock. Helgi tells her what she is good for now: sailors will use her as a landmark, and laugh.",
+    "le_savais_tu": "Helgi's protector among the valkyries is Svava, a king's daughter. When he was a silent boy without a name, she was the one who called him Helgi.",
+    "personnages": [
+      "valkyries",
+      "ran"
+    ],
+    "lecon": "valkyries-valhalla",
+    "source": "Poetic Edda, Helgakvida Hjorvardssonar st. 12-30 and prose",
+    "cartes": [
+      "hrimgerd",
+      "hati-the-giant",
+      "dew-riders",
+      "svava"
+    ]
+  },
+  {
+    "id": "brother-they-left-behind",
+    "titre": "The Brother They Left on the Road",
+    "accroche": "Two brothers ride out in armour that no blade can cut. They have already made their one mistake.",
+    "temps": 2,
+    "texte": "**Svanhild** was the daughter of Sigurd and **Gudrun**, and she had her father's eyes. Few people could look straight into them.\n\nThe old king **Jormunrek** wanted to marry her. He sent his son **Randver** to fetch her, along with an adviser named Bikki. On the ship, Bikki told Randver that he would make a better husband than the old man. Then he ran to the king and accused the two of them.\n\nJormunrek sent his own son to the gallows. On the way, Randver plucked all the feathers from his hawk and sent it to his father. The king understood. Without his son he was like that bird. He called for the hanging to stop, but Bikki had already seen to it.\n\nThen Svanhild was condemned to die under the hooves of horses. She looked at them, and they did not dare to move. So Bikki had her head covered.\n\nWhen Gudrun hears the news, she turns to her sons, **Hamdir and Sorli**. \"Why are you sitting here chatting?\" she asks. \"My brothers would have avenged her.\" They know that they will not come back, and they say so. She gives them armour that no iron can bite. She has only one warning: stay away from stones.\n\nOn the road they meet their brother **Erp**. \"How will you help us?\" they ask.\n\n\"As one hand helps the other,\" he says, \"or one foot the other.\"\n\nThey think this is no help at all, and they kill him.\n\nA little later Hamdir trips and catches himself with his hand. Then Sorli slips, and his other foot saves him. They admit that they did wrong. Erp had told the truth, and it is too late.\n\nThey reach the king's hall and attack at once. Hamdir takes the king's hands and Sorli takes his feet. \"His head would be off too,\" says Hamdir, \"if Erp were alive.\" But there is no third brother, and the king's men come running.\n\nSwords and spears slide off the armour. The brothers hold their ground. Then an old man with one eye walks in. \"If iron cannot hurt them,\" he says, \"use stones.\"\n\nAnd so the last sons of Gudrun die, under stones thrown from every side. The saga does not name the old man. Nobody who has followed this family from the beginning needs to be told.",
+    "le_savais_tu": "Behind Jormunrek stands a real king of the Goths, Ermanaric, from the 300s. In the 500s the historian Jordanes already wrote that two brothers attacked him to avenge their sister Sunilda.",
+    "personnages": [
+      "gudrun",
+      "odin"
+    ],
+    "lecon": "brynhild",
+    "source": "Volsunga saga, ch. 40-43 (Morris); Poetic Edda, Hamdismal",
+    "cartes": [
+      "svanhild",
+      "randver",
+      "hamdir-sorli",
+      "erp"
+    ]
+  },
+  {
+    "id": "battle-without-end",
+    "titre": "The Battle That Starts Again Every Day",
+    "accroche": "At dawn the dead stand up, take their weapons and fight again. One woman makes sure of it.",
+    "temps": 2,
+    "texte": "King **Hogni** is away at a meeting of kings. When he comes home, his land has been raided and his daughter **Hild** is gone. A king named **Hedin** has taken her.\n\nHogni gathers his ships and goes after them. He follows the coast up to Norway and hears that Hedin has sailed west. He follows him over the sea to the Orkney Islands. There, on the island of Hoy, Hedin is waiting with his army.\n\nHild walks out to meet her father. She brings a necklace, a gift from Hedin, and an offer of peace. But she adds something. If Hogni says no, Hedin is ready to fight, and he will show no mercy. It does not sound much like a peace offer.\n\nHogni answers her harshly. She goes back to Hedin and tells him to get ready.\n\nThe two armies line up on the island. Hedin tries once more. He calls across to Hogni, his father-in-law, and offers him gold and friendship.\n\n\"You ask too late,\" says Hogni. \"I have already drawn **Dainsleif**.\" The dwarves made this sword. Every time it leaves its sheath, it must kill a man. It never misses, and nobody recovers from even a scratch.\n\n\"You are boasting about a sword,\" answers Hedin, \"not about a victory. I call any sword good if it is loyal to its master.\"\n\nThen they fight. They fight the whole day, and in the evening the two kings go back to their ships, and the dead stay behind on the field.\n\nIn the night, Hild walks out among them. She knows magic, and she wakes them, every one.\n\nIn the morning the kings return, and the men who fell yesterday are standing there again, ready. They fight until dark. All who fall, and all the weapons and shields on the ground, turn to stone. At dawn they are flesh and iron again, and it all goes on.\n\nDay follows day like this. Nobody wins. Nobody goes home. The songs say that it will last until **Ragnarok**.\n\nWhy does Hild do it? Snorri does not explain. The old poet Bragi made verses about her, and he had no doubt that she wanted this war. She held out the necklace like a woman who asks for peace, he says, while she was driving the men on.",
+    "le_savais_tu": "A Danish writer, Saxo, gives another reason: Hild missed her husband Hedin so much that she woke the fighters by magic. Her name simply means \"battle\", and one of the valkyries has it too. This Hogni is not Gudrun's brother.",
+    "personnages": [],
+    "lecon": "ragnarok",
+    "source": "Snorri's Edda, Skaldskaparmal (the Hjadnings' Strife, with verses by Bragi)",
+    "cartes": [
+      "hild",
+      "dainsleif",
+      "hjadningavig",
+      "ragnarok"
+    ]
+  },
+  {
+    "id": "table-you-must-not-touch",
+    "titre": "Do Not Eat, Do Not Touch",
+    "accroche": "Three hundred men sail past the edge of the world. Their guide has a short list of rules. Few listen.",
+    "temps": 2,
+    "texte": "King **Gorm** of Denmark does not dream of war. He dreams of finding out. People tell him of a land beyond the sun and the stars, where a certain **Geirrod** lives among huge treasures. So he sails north with three hundred men and a guide, **Thorkill**, who knows the way.\n\nThorkill's first rule is simple. On an island they find herds of cattle, so tame that they come to look at the ships. \"Take only what you need for one meal,\" he says. The hungry sailors fill the ships with meat. That night monsters surround them. A giant with a club wades out and names his price: one man for each of the three ships.\n\nIn a land of endless cold, a very tall man greets them by name. This is **Gudmund**, Geirrod's brother, and he invites them home. On the way they see a river with a bridge of gold. They would love to cross it. \"No,\" says Gudmund. \"The river divides the world of men from the world of monsters.\"\n\nAt his table, twelve handsome sons and twelve beautiful daughters are waiting. Thorkill whispers his next rules. Do not eat their food. Do not touch the people. Whoever does will forget everything and never leave.\n\nGudmund is hurt that nobody eats. Thorkill has a polite excuse ready: strange food makes travellers ill. Then the host offers the king his daughter, and wives for his men too. Four Danes say yes, and they lose their memory and their minds.\n\nGudmund gives up and takes the others across the river. They reach a dark, rotting town. In a hall under the rock sits old Geirrod, pierced through the body, with three broken women beside him. Long ago they had quarrelled with **Thor**, says Thorkill, and this is what was left of them.\n\nAround them lies the treasure, and here comes the last rule. Touch nothing.\n\nOne man takes a bracelet, and it turns into a snake. One takes a horn, and it becomes a serpent. One lifts a tusk, and it becomes a sword. Three men are dead.\n\nThen they see a royal cloak, more splendid than all the rest. And the man who reaches for it is Thorkill himself.\n\nThe hall shakes. The women scream, and the monsters jump up from their seats. Only twenty men fight their way out. Gudmund takes them back over the river. King Gorm had wanted to know what was there. Now he did.",
+    "le_savais_tu": "Saxo wrote this down in Latin around 1200. An Icelandic saga also knows Gudmund: it says that he ruled Glasisvellir, the Shining Fields, a place where sickness and old age fell away.",
+    "personnages": [
+      "thor"
+    ],
+    "lecon": "geants-nains-elfes",
+    "source": "Saxo Grammaticus, Gesta Danorum, book 8 (Gorm and Thorkill)",
+    "cartes": [
+      "gudmund-of-glasisvellir",
+      "gudmunds-golden-bridge",
+      "geirrod-giant",
+      "gjalp-greip"
+    ]
+  },
+  {
+    "id": "king-who-solved-every-riddle",
+    "titre": "The King Who Solved Every Riddle",
+    "accroche": "Beat the king at riddles and you go free. Nobody ever has. Then a man arrives who looks like Gestumblindi.",
+    "temps": 2,
+    "texte": "On Yule Eve a great boar is led into the hall of King **Heidrek**. Men lay their hands on its bristles and swear oaths. The king swears one too: whoever has wronged him may go free, if he can ask a riddle that the king cannot solve.\n\nNobody has ever managed it. So when a man named **Gestumblindi** is called to court, he is afraid. He has done plenty of wrong, and he is not clever. He makes an offering to Odin and asks for help.\n\nOne evening a stranger knocks. He says that his name is Gestumblindi too, and nobody could tell the two men apart. They change clothes. The real one hides, and the stranger goes to the king.\n\n\"Judges or riddles?\" asks Heidrek.\n\n\"Riddles,\" says the guest. A chair is brought, and the hall goes quiet.\n\n\"I left home and saw a road of roads. There was a road below me, a road above me, and a road on every side.\"\n\n\"A good riddle,\" says the king, \"and I have guessed it. You stood on a bridge. The fish had their road below you, and the birds had theirs all around.\"\n\n\"What swallows lakes and pools, fears the wind but not men, and fights the sun?\" Fog, says the king. \"What lives in the high mountains? What falls in the deep valleys? What lives without breath? What is never silent?\" The raven, the dew, the fish and the waterfall.\n\nIt goes on for a long time. Heidrek solves them all, but he begins to wonder. This man is supposed to be a fool. \"Who are you?\" he asks. He quietly gives a sign, and the doors are shut.\n\n\"Who are the two that have ten feet, three eyes and one tail?\"\n\nThat is Odin on his horse Sleipnir. The horse has eight legs, and Odin has one eye.\n\n\"Then tell me one last thing,\" says the guest. \"What did Odin whisper to Baldr before he was laid on the fire?\"\n\nNow Heidrek understands. \"Only you know that!\" He draws his cursed sword, **Tyrfing**, and strikes. But Odin is already a falcon, flying out through the window. The blade only catches the end of his tail. That is why falcons have had short tails ever since.\n\nThe king has struck at a god, and the god is angry. That same night, his slaves break into his room, and he is dead before morning.",
+    "le_savais_tu": "The last riddle is not a riddle at all, since only Odin can answer it. In the Poetic Edda he uses the very same question to beat the giant Vafthrudnir.",
+    "personnages": [
+      "odin",
+      "sleipnir"
+    ],
+    "lecon": "hervor-tyrfing",
+    "source": "Hervarar saga ok Heidreks, ch. 10-12 (Kershaw)",
+    "cartes": [
+      "heidrek",
+      "odins-last-riddle",
+      "boar-oath",
+      "tyrfing"
+    ]
+  },
+  {
+    "id": "two-locks-of-hair",
+    "titre": "Two Locks of Hair",
+    "accroche": "Forty men attack a house with one defender. He needs a new bowstring, and only his wife can give it to him.",
+    "temps": 2,
+    "texte": "**Gunnar** of Hlidarendi is the best fighter in Iceland, and he should not be there. The court has sent him abroad for killing. But on the way to the ship his horse stumbled, he looked back at his farm, and he found it too beautiful to leave. Now anyone may kill him.\n\nForty men want to. They wait until autumn, when his people are away at the hay. First they must deal with **Sam**, his Irish hound, who can see in any face whether a man is a friend. They force a neighbour to lure the dog off. Sam understands too late, and he dies with one great howl.\n\nGunnar wakes up. \"They have hurt you, Sam, my friend,\" he says. \"Perhaps it will not be long between your death and mine.\"\n\nA man climbs the roof to see if Gunnar is at home. Gunnar strikes through the window with his long **bill**, the weapon that sings before it kills. The man slides back down to his friends. \"Well, is Gunnar in?\" they ask. \"Find that out yourselves,\" he says. \"But his bill is at home.\" And he falls dead.\n\nGunnar shoots so well that they are driven back again and again. They pull the whole roof off the house with ropes, and still they cannot get near him. Then one man jumps up and cuts his bowstring.\n\nGunnar turns to his wife, **Hallgerda**. \"Give me two locks of your hair. You and my mother can twist them into a new string.\"\n\n\"Does anything depend on it?\" she asks.\n\n\"My life,\" he says.\n\n\"Then I will remind you of the slap you gave me,\" says Hallgerda. Years before, she had food stolen, and he hit her in front of guests. She had promised him then that she would remember.\n\n\"Everyone has their own way to win fame,\" says Gunnar. \"I will not ask you again.\"\n\nHe fights on without the bow until he is too tired to stand. They kill him, and even his enemies say that this defence will be remembered as long as people live in the land.\n\nThey bury him sitting up. One moonlit night his son and a friend see the mound open. Four lights burn in it and throw no shadow. Gunnar is looking at the moon, happy, and singing that he would rather die than give way.",
+    "le_savais_tu": "In the saga, Gunnar got his bill from a viking he defeated. A spell lay on it, and people said that a loud note rang inside it whenever it was about to kill a man.",
+    "personnages": [],
+    "lecon": "grettir-glam",
+    "source": "Njal's saga, ch. 30, 48, 70 and 75-78 (Dasent's numbering)",
+    "cartes": [
+      "sam",
+      "gunnars-bill",
+      "hallgerdas-hair",
+      "gunnar-in-his-mound"
+    ]
+  },
+  {
+    "id": "snows-daughter",
+    "titre": "Snow's Daughter Waits Ten Years",
+    "accroche": "A king promises to come back in three winters. After ten, his wife sends for a witch.",
+    "temps": 2,
+    "texte": "In Finland lives an old king whose name is **Snow**. One winter he has a guest, **Vanlandi**, king of the Swedes, a great warrior who has travelled over half the world. Snow has a daughter called **Drifa**, which means Snowdrift. Vanlandi marries her.\n\nIn spring he leaves. \"I will be back before three winters have passed,\" he says.\n\nThree winters pass. Then four, then five. The king has a rich hall at Uppsala, and he does not come. After ten years Drifa stops waiting. She sends their son Visbur away to his father in Sweden. Then she goes to see a witch.\n\nThe witch is named **Huld**, and the two women agree on a price. Huld must pull Vanlandi back to Finland with her magic. If she cannot do that, she must kill him.\n\nFar away in Uppsala, the king suddenly feels a great wish to go to Finland. His friends are sure that they know why. \"This is Finnish witchcraft,\" they tell him, and they hold him back.\n\nThey mean well. But now only the second half of the bargain is left.\n\nVanlandi grows heavy with sleep. He lies down, and he has hardly closed his eyes when he cries out. The **mara** is treading on him! His men run to help. They hold his head, and she tramples his legs until they almost break. They run to his legs, and she presses down on his head. They cannot be at both ends at once. And so he dies, in his own bed, with all his men around him.\n\nThe Swedes burn his body by a river and set up stones for him.\n\nThe story might have ended there. But Visbur, the boy from Finland, becomes king, and he does what his father did. He leaves his first wife, with their two sons, and he keeps the gold necklace that he owes her. When the boys are twelve and thirteen, they come to ask for it. He says no.\n\nSo the boys go to Huld, the same witch. She can help them against their father, she says. But there is a condition. From that day on, there will always be killers of their own blood in this family. The boys agree.\n\nOne night they set fire to their father's house while he is asleep. And the curse goes on down the line of the kings.",
+    "le_savais_tu": "The word \"nightmare\" still has this spirit in it. It has nothing to do with horses: the \"mare\" is the mara, who sits on sleeping people and takes their breath away.",
+    "personnages": [],
+    "lecon": "nornes-destin",
+    "source": "Snorri, Heimskringla, Ynglinga saga ch. 16-17 (ch. 13-14 in other editions)",
+    "cartes": [
+      "snaer",
+      "drifa",
+      "huld",
+      "mara",
+      "hulds-curse"
+    ]
+  },
+  {
+    "id": "what-broke-so-loudly",
+    "titre": "What Broke So Loudly?",
+    "accroche": "The finest ship in Norway stands alone against three fleets. Then something snaps next to the mast.",
+    "temps": 2,
+    "texte": "Three rulers stand on an island and watch the sails go by. The king of Denmark, the king of Sweden and the Norwegian **Earl Eirik** are waiting for one ship.\n\nA large one passes. \"That must be the **Long Serpent**!\" say the kings. \"No,\" says Eirik, who knows better. Another passes, larger still. No again. At last a ship appears with a golden dragon's head, thirty-four benches of rowers and high sides. Nobody needs to ask any more.\n\nOn board is **Olaf Tryggvason**, king of Norway. The year is 1000. His men see the enemy fleet and beg him to sail on. \"Take down the sails,\" says Olaf. \"I have never fled from a battle.\"\n\nHe has his ships tied together, with the Long Serpent in the middle, and he stands high at the back in a red coat and a golden helmet, where everyone can see him.\n\nThe Danes attack and are thrown back. The Swedes attack and are thrown back. But Earl Eirik goes to work patiently from the outside. He clears one ship, cuts it loose and moves on to the next. In the end only the Long Serpent is left, and the earl lies right beside it.\n\nBy the mast stands **Einar**, one of the best archers alive. He is only eighteen, too young by the rules of this crew. His first arrow hits the wood just above the earl's head. His second flies between the earl's arm and his side.\n\n\"Shoot that tall man by the mast,\" says Eirik to one of his archers. The arrow strikes the middle of Einar's bow just as he is drawing it. The bow breaks in two.\n\n\"What broke so loudly?\" calls King Olaf.\n\n\"Norway, king, out of your hands,\" answers Einar.\n\n\"Surely it was not as bad as that,\" says the king. \"Take my bow.\" Einar pulls it, right past the tip of the arrow. \"Too weak, too weak for a great king,\" he says. He throws it away and picks up his sword and shield.\n\nBut he was right about the noise. Earl Eirik's men climb aboard, and fewer and fewer defenders are left. Olaf jumps into the sea in his armour and pulls his shield over his head. For years people said that he had swum to safety under the ships. But he never came back to Norway.",
+    "le_savais_tu": "The crew was carefully chosen: nobody under twenty or over sixty. Snorri notes that Einar was only eighteen. He survived the battle and became one of the most powerful men in Norway.",
+    "personnages": [],
+    "lecon": "ragnar-aslaug",
+    "source": "Snorri, Heimskringla, Olaf Tryggvason's saga ch. 95-122 (Laing's numbering)",
+    "cartes": [
+      "long-serpent",
+      "einars-broken-bow"
+    ]
+  },
+  {
+    "id": "ship-that-understood",
+    "titre": "The Ship That Understood Words",
+    "accroche": "Two kings pay two witches for a storm. They forgot to ask what kind of ship was sailing into it.",
+    "temps": 2,
+    "texte": "**Frithiof** loves **Ingibiorg**, and her brothers, the kings Helgi and Halfdan, think that he is not good enough. When they go off to war, they shut her up in **Baldr's Meads**, a holy place where nobody would dare to make trouble.\n\nFrithiof dares. \"I care more for Ingibiorg's love than for Baldr's anger,\" he says. He rows across the fjord to see her, again and again, and they exchange rings and promises.\n\nThe kings come home furious. As a punishment, Frithiof must sail to the Orkney Islands and collect their taxes. They swear that his farm will be safe. He has hardly left the fjord when they burn it down. Then they pay two witches to raise a storm that will drown him and all his men. The witches climb onto their high platform and begin to sing.\n\nOut at sea, the sky goes dark. Snow falls so thickly that nobody can see from one end of the ship to the other. Eighteen men bail out water without a rest. Frithiof makes up songs about Ingibiorg, and his friend Biorn tells him that this is not the moment.\n\nA great wave takes four men. Now Frithiof thinks that they will all sleep in the house of **Ran**, the goddess of the drowned. Nobody should arrive there poor, he says. He cuts Ingibiorg's gold ring into pieces and gives a piece to each man.\n\nThen he climbs the mast. When he comes down, he has seen something strange. A huge whale is swimming in circles around the ship, keeping them from land, and two women are riding on its back.\n\nBut Frithiof's ship is no ordinary ship. She is **Ellidi**, his father's ship, and she understands human speech. He runs to the front and calls out to her: \"Jump, Ellidi! Break the witches!\"\n\nEllidi hears him. She smashes into one of the women, and Frithiof strikes the other with a beam. The whale dives and is never seen again. The wind drops.\n\nAt that same moment, far away in Norway, the two witches fall from their high platform in the middle of their song and break their backs.\n\nEllidi reaches the Orkneys, full of water. The men are too weak to walk. Frithiof carries eight of them to the beach himself.",
+    "le_savais_tu": "This saga was written in Iceland around 1300 or later. In 1825 the Swedish poet Esaias Tegner turned it into a long poem that was translated all over Europe, and Frithiof became famous again.",
+    "personnages": [
+      "ran",
+      "baldr"
+    ],
+    "lecon": "mort-baldr",
+    "source": "Frithiof's saga, ch. 2-6 and 8 (Morris and Magnusson)",
+    "cartes": [
+      "frithiof",
+      "baldrs-meads",
+      "ellidi",
+      "storm-of-heid"
+    ]
+  },
+  {
+    "id": "whale-who-was-a-spy",
+    "titre": "The Whale Who Was a Spy",
+    "accroche": "The king of Denmark wants to attack Iceland. First he sends a wizard to look around, dressed as a whale.",
+    "temps": 2,
+    "texte": "It begins with a shipwreck and some very rude poems. An Icelandic ship runs aground in Denmark, and the Danes keep everything on board. The Icelanders are far away, but they have poets. They pass a law: the country will make as many insulting verses about King **Harald** as there are headlands on its coast. In one of them the king is turned into a horse.\n\nHarald is not amused. He is in Norway with his fleet, and he wants to sail on to Iceland and take his revenge. But what is waiting for him there? He sends a wizard to find out. The man changes his shape and swims off as a **whale**.\n\nHe reaches Iceland and goes along the north coast. Every mountain and every hill is full of **land-spirits**, big ones and small ones. He keeps going until he finds a good fjord in the east, and turns in toward the shore.\n\nDown the valley comes a huge dragon, and behind it come snakes, toads and lizards, all blowing poison at him. The whale turns around.\n\nHe swims west and tries the next great fjord. A bird flies out against him. It is so big that its wings touch the mountains on both sides, and many other birds are following it. The whale turns around again.\n\nFarther west, then south, into the wide bay of Breidafjord. A great grey bull wades into the sea toward him, roaring terribly, with a crowd of land-spirits behind it. No landing here either.\n\nHe goes around the last corner and tries the south. There stands a giant from the mountains, with an iron staff in his hand. His head is higher than the hills, and many other giants walk behind him.\n\nAfter that the whale swims east along the coast. He sees nothing but sand, empty land and heavy waves, and the open sea outside, so wide that he does not think warships could cross it.\n\nSo he goes back and tells the king. And Harald, who had an army, a fleet and a very good reason to be angry, turns his ships around and sails home to Denmark.\n\nSnorri then names four powerful chieftains, one near each of the places where the whale tried to land. Perhaps that is his quiet way of explaining it. But the story leaves little doubt about who really guarded the shore.",
+    "le_savais_tu": "The dragon, the bird, the bull and the giant hold the shield on Iceland's coat of arms. Old Icelandic law even told sailors to take the dragon heads off their ships near land, so as not to frighten the spirits.",
+    "personnages": [],
+    "lecon": "geants-nains-elfes",
+    "source": "Snorri, Heimskringla, Olaf Tryggvason's saga ch. 36-37 (ch. 33 in other editions)",
+    "cartes": [
+      "icelands-guardians",
+      "land-spirits"
+    ]
   }
 ]
