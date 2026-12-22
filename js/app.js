@@ -77,10 +77,13 @@ function fiction(item) {
   return `<div class="fiction"><h3>Parallels with games and films</h3><p class="spoil">The real story is the one above, from the ancient texts. These are modern versions, compared with it. May contain spoilers. <button class="lien-btn" data-pop="0">Hide pop culture</button></p><ul>${fs.map(f => `<li><span class="ftype">${esc(TYPES[f.type] || f.type)}</span><strong>${esc(f.work)}</strong><p>${inl(f.note)}</p>${design(f)}</li>`).join('')}</ul></div>`;
 }
 const PLAY = '<svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="37" fill="#a3221b"/><path d="M30 23 L56 38 L30 53 Z" fill="#fff"/></svg>';
+// Chaînes tenues par un universitaire, un musée ou un théâtre. Toutes les autres portent l'étiquette « vulgarisation ».
+const CHAINES_PRO = new Set(['Jackson Crawford', 'JORVIK Viking Centre', 'The Fitzwilliam Museum', 'National Theatre']);
+const VULG = '<span class="vulg">For a general audience</span>';
 function videos(key) {
   return (D.videos[key] || []).map(v => `<div class="video">
     <button class="play" data-yt="${esc(v.id)}" aria-label="Play video: ${esc(v.titre)}">${PLAY}<span>${esc(v.titre)}</span></button>
-    <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a></p></div>`).join('');
+    <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a>${CHAINES_PRO.has(v.chaine) ? '' : `<br>${VULG} If it differs from the text here, trust the text.`}</p></div>`).join('');
 }
 const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}${esc(p.nom)}</a>` : ''; };
 const tuile = h => { const m = D.medias.images[D.jeu.tuiles?.[h]]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
@@ -654,8 +657,8 @@ function vSources() {
   <h2>Images</h2><p>All come from Wikimedia Commons, under a free licence or in the public domain.</p>
   <ul class="sources">${imgs.map(m => `<li>${esc(m.titre)} · ${esc(m.auteur)} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}</a></li>`).join('')}</ul>
   <h2>Card emblems</h2><p>Emblems by the artists of <a href="https://game-icons.net" target="_blank" rel="noopener">game-icons.net</a> (Lorc, Delapouite and contributors), under the <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> licence, recoloured for this app.</p>
-  <h2>Videos</h2><p>Educational YouTube videos, embedded with the official player. They belong to their creators.</p>
-  <ul class="sources">${vids.map(v => `<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.titre)}</a> · ${esc(v.chaine)}</li>`).join('')}</ul></article>`;
+  <h2>Videos</h2><p>Educational YouTube videos, embedded with the official player. They belong to their creators. The label ${VULG} marks the videos that do not come from a scholar, a museum or a theatre: they are good introductions, but they may simplify.</p>
+  <ul class="sources">${vids.map(v => `<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.titre)}</a> · ${esc(v.chaine)}${CHAINES_PRO.has(v.chaine) ? '' : ' ' + VULG}</li>`).join('')}</ul></article>`;
 }
 const v404 = () => `<h1>Page not found</h1><p><a href="#accueil">Back to home</a></p>`;
 
