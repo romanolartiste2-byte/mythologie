@@ -53,9 +53,9 @@ function acheterPont(id) {
 }
 
 /* ---------- Tous les bonus actifs dans la mythologie en cours ---------- */
-const RARETES = ['common', 'rare', 'epic', 'legendary', 'mythic'];
-const RNOM = { common: 'Common', rare: 'Rare', epic: 'Epic', legendary: 'Legendary', mythic: 'Mythic' };
-const VAL_CARTE = { dmg: [.02, .03, .05, .08, .12], crit: [.01, .015, .02, .03, .05], temps: [0, 0, 1, 1, 2], xp: [.02, .03, .05, .08, .12], monnaie: [.03, .05, .08, .12, .18], coeur: [0, 0, 0, 1, 1], astuce: [0, 0, 1, 1, 1] };
+const RARETES = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic'];
+const RNOM = { common: 'Common', uncommon: 'Uncommon', rare: 'Rare', epic: 'Epic', legendary: 'Legendary', mythic: 'Mythic' };
+const VAL_CARTE = { dmg: [.02, .025, .03, .05, .08, .12], crit: [.01, .0125, .015, .02, .03, .05], temps: [0, 0, 0, 1, 1, 2], xp: [.02, .025, .03, .05, .08, .12], monnaie: [.03, .04, .05, .08, .12, .18], coeur: [0, 0, 0, 0, 1, 1], astuce: [0, 0, 0, 1, 1, 1] };
 function bonus() {
   const b = { xp: 0, dmg: 0, temps: 0, coeur: 0, crit: 0, astuce: 0, monnaie: 0, chance: 0, bouclier: 0, soin: 0, echos: 0, double: 0 };
   const add = e => Object.entries(e || {}).forEach(([k, v]) => { if (k in b) b[k] += v; });
@@ -109,18 +109,31 @@ const panneauLogin = () => `<section class="syswin login"><p class="sys-h">◆ S
 /* ---------- Cartes ---------- */
 const BONUS_GROUPE = { Aesir: 'dmg', Vanir: 'monnaie', Giant: 'temps', Creature: 'crit', Dwarf: 'astuce', Human: 'xp', Norn: 'temps', Other: 'xp', Olympian: 'dmg', God: 'monnaie', Titan: 'temps', Primordial: 'coeur', Monster: 'crit', Hero: 'crit', Mortal: 'xp' };
 let CARTES = [];
+const CTYPES = { god: 'Gods', people: 'Peoples', giant: 'Giants', creature: 'Creatures', hero: 'Heroes', object: 'Objects', place: 'Places', spell: 'Magic', event: 'Events' };
+const GTYPE = { god: 'God', people: 'People', giant: 'Giant', creature: 'Creature', hero: 'Human', object: 'Object', place: 'Place', spell: 'Spell', event: 'Event' };
+const TYPE_G = { Aesir: 'god', Vanir: 'god', God: 'god', Olympian: 'god', Titan: 'god', Primordial: 'god', Norn: 'god', Giant: 'giant', Creature: 'creature', Monster: 'creature', Dwarf: 'people', Human: 'hero', Hero: 'hero', Mortal: 'hero', Cosmos: 'place' };
+function artCarte(c) {
+  const m = c.img ? D.medias.images[c.img] : media(c.image);
+  if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>`;
+  const b = D.collection?.icones?.[c.icone]; if (!b) return ph(c.n);
+  return `<span class="emb emb-${c.type}" style="--h:${c.n * 47 % 40 - 20}deg"><svg viewBox="0 0 512 512" aria-hidden="true"><g fill="url(#emb-or)">${b}</g></svg></span>`; // tracés de game-icons.net, vérifiés sans script
+}
 function prepCartes() {
   const out = [];
   (PG().cartes || []).forEach(c => { const p = P(c.id); if (!p) return; out.push({ id: c.id, nom: p.nom, rarete: c.rarete, groupe: p.groupe, texte: p.role, image: 'perso:' + p.id, bonus: c.bonus || BONUS_GROUPE[p.groupe] || 'xp', perso: p.id }); });
   (PG().cartes_extra || []).forEach(c => out.push({ id: c.id, nom: c.nom, rarete: c.rarete || 'mythic', groupe: 'Cosmos', texte: c.texte, image: c.image, bonus: c.bonus || 'coeur' }));
-  CARTES = out.map((c, i) => ({ ...c, n: i + 1 }));
+  // Cartes de la grande collection : un tableau quand il existe, sinon un emblème.
+  const K = D.collection || {}, vus = new Map(out.map(c => [c.id, c]));
+  Object.entries(K.persos || {}).forEach(([id, ic]) => { const c = vus.get(id); if (c) c.icone = ic; });
+  (K.cartes || []).forEach(c => { const d = vus.get(c.id); if (d) { d.icone = c.icone; d.source = c.source; d.type = c.type; } else out.push({ id: c.id, nom: c.nom, rarete: c.rarete, type: c.type, groupe: GTYPE[c.type], texte: c.texte, source: c.source, img: c.image, icone: c.icone, bonus: c.bonus }); });
+  CARTES = out.map((c, i) => ({ ...c, type: c.type || TYPE_G[c.groupe] || 'hero', n: i + 1 }));
 }
 const CARTE = id => CARTES.find(c => c.id === id);
 const setFini = s => s.cartes.every(id => S.tcg.c[id]);
 const PRIX = { std: 120, theme: 180 };
 function taux() {
-  const b = bonus(), p = S.prestige, r = { rare: .28, epic: .09 * (1 + b.chance), legendary: .025 * (1 + b.chance) * (1 + .25 * p), mythic: .005 * (1 + b.chance) * (1 + .5 * p) };
-  r.common = Math.max(0, 1 - r.rare - r.epic - r.legendary - r.mythic); return r;
+  const b = bonus(), p = S.prestige, r = { uncommon: .285, rare: .19, epic: .09 * (1 + b.chance), legendary: .028 * (1 + b.chance) * (1 + .25 * p), mythic: .007 * (1 + b.chance) * (1 + .5 * p) };
+  r.common = Math.max(0, 1 - r.uncommon - r.rare - r.epic - r.legendary - r.mythic); return r;
 }
 const pitySeuil = () => { const k = Math.max(.5, 1 - .1 * S.prestige); return { e: Math.round(10 * k), l: Math.round(40 * k), m: Math.round(120 * k) }; };
 function tirer(pool, rar) { const c = pool.filter(x => x.rarete === rar); return c.length ? c : null; }
@@ -132,12 +145,12 @@ function ouvrirPaquet(pk) {
   for (let k = 0; k < 5; k++) {
     let rar;
     if (k === 4 && force) rar = force;
-    else { const x = Math.random(); let a = 0; rar = 'common'; for (const q of ['mythic', 'legendary', 'epic', 'rare', 'common']) { a += r[q]; if (x < a) { rar = q; break; } } if (k === 4 && rar === 'common') rar = 'rare'; }
+    else { const x = Math.random(); let a = 0; rar = 'common'; for (const q of ['mythic', 'legendary', 'epic', 'rare', 'uncommon', 'common']) { a += r[q]; if (x < a) { rar = q; break; } } if (k === 4 && (rar === 'common' || rar === 'uncommon')) rar = 'rare'; }
     let liste = null; for (let i = RARETES.indexOf(rar); i >= 0 && !liste; i--) { liste = tirer(pool, RARETES[i]); if (liste) rar = RARETES[i]; }
     if (!liste) continue;
     if (k === 4 && force) { const manque = liste.filter(c => !S.tcg.c[c.id]); if (manque.length) liste = manque; }
     const c = liste[Math.floor(Math.random() * liste.length)], ri = RARETES.indexOf(rar);
-    if (ri >= 2) pi.e = 0; if (ri >= 3) pi.l = 0; if (ri >= 4) pi.m = 0;
+    if (ri >= 3) pi.e = 0; if (ri >= 4) pi.l = 0; if (ri >= 5) pi.m = 0;
     const holo = S.prestige > 0 && Math.random() < Math.min(.15, .03 * S.prestige);
     const st = S.tcg.c[c.id], nouveau = !st;
     if (nouveau) S.tcg.c[c.id] = { n: 0, star: 1, holo }; else { st.n++; if (holo) st.holo = true; }
@@ -149,7 +162,7 @@ function ouvrirPaquet(pk) {
   verifSucces();
   return res;
 }
-const RECYCLE = { common: 3, rare: 8, epic: 20, legendary: 60, mythic: 150 };
+const RECYCLE = { common: 3, uncommon: 5, rare: 8, epic: 20, legendary: 60, mythic: 150 };
 function recycler(id, tout) {
   const st = S.tcg.c[id], c = CARTE(id); if (!st || !c || st.n <= 0) return 0;
   const k = tout ? st.n : 1; st.n -= k; save(); return k * RECYCLE[c.rarete];
@@ -160,7 +173,7 @@ function carteHTML(c, opt = {}) {
   const st = S.tcg.c[c.id], a = opt.force || st;
   if (!a) return `<div class="tcg vide r-${c.rarete}"><span class="tcg-n">#${c.n}</span><span class="tcg-q">?</span><span class="tcg-r">${RNOM[c.rarete]}</span></div>`;
   const holo = opt.holo ?? st?.holo, star = st?.star || 1;
-  return `<button class="tcg r-${c.rarete} ${holo ? 'holo' : ''}" data-carte="${esc(c.id)}" aria-label="${esc(c.nom)}, ${RNOM[c.rarete]}"><span class="tcg-img">${thumb(c.image) || ph(c.n)}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>${RNOM[c.rarete]}</span><span>${'★'.repeat(star)}</span></span>${st?.n ? `<span class="tcg-x">+${st.n}</span>` : ''}${S.tcg.equipe.includes(c.id) ? '<span class="tcg-eq">⚔</span>' : ''}</button>`;
+  return `<button class="tcg r-${c.rarete} ${holo ? 'holo' : ''}" data-carte="${esc(c.id)}" aria-label="${esc(c.nom)}, ${RNOM[c.rarete]}"><span class="tcg-img">${artCarte(c)}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>${RNOM[c.rarete]}</span><span>${'★'.repeat(star)}</span></span>${st?.n ? `<span class="tcg-x">+${st.n}</span>` : ''}${S.tcg.equipe.includes(c.id) ? '<span class="tcg-eq">⚔</span>' : ''}</button>`;
 }
 
 // Paquet gratuit : un toutes les 4 heures, 3 en réserve au plus. S.tcg.rech = moment où la réserve était vide.
@@ -186,7 +199,7 @@ function vBoutique() {
   ${panneauPaquets()}
   <div class="paquets">${pk.map(p => `<article class="paquet p-${esc(p.id)}"><div class="pq-visu"><span>${MON().ico}</span><b>${esc(p.nom)}</b><small>5 cards</small></div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>
     <div class="pq-btns">${[1, 5, 10].map(n => `<button class="btn ${n > 1 ? 'sec' : ''}" data-ouvrir="${esc(p.id)}" data-n="${n}" ${S.monnaie < p.prix * n ? 'disabled' : ''}>Open ×${n} · ${MON().ico} ${p.prix * n}</button>`).join('')}</div></div></article>`).join('')}</div>
-  <section class="syswin taux"><p class="sys-h">◆ SYSTEM · DROP RATES PER CARD</p><ul>${['common', 'rare', 'epic', 'legendary', 'mythic'].map(k => `<li class="r-${k}"><span>${RNOM[k]}</span><i style="width:${Math.max(1, r[k] * 100)}%"></i><b>${(r[k] * 100).toFixed(r[k] < .01 ? 2 : 1)}%</b></li>`).join('')}</ul>
+  <section class="syswin taux"><p class="sys-h">◆ SYSTEM · DROP RATES PER CARD</p><ul>${RARETES.map(k => `<li class="r-${k}"><span>${RNOM[k]}</span><i style="width:${Math.max(1, r[k] * 100)}%"></i><b>${(r[k] * 100).toFixed(r[k] < .01 ? 2 : 1)}%</b></li>`).join('')}</ul>
   <p class="meta">Guarantees: an Epic or better within <b>${sp.e - pi.e}</b> packs · a Legendary or better within <b>${sp.l - pi.l}</b> · a Mythic within <b>${sp.m - pi.m}</b>. A guaranteed card is always one you do not own yet, when possible.${S.prestige ? ` New Game+ ${S.prestige}: better Legendary and Mythic odds, shorter guarantees, and shiny holo cards.` : ' New Game+ improves these odds and unlocks holo cards.'}</p></section>`;
 }
 
@@ -216,18 +229,19 @@ function ouverture(id, n, gratuit) {
     const el = ov.querySelector('.ov-carte');
     let vu = false;
     el.onclick = () => {
-      if (!vu) { vu = true; el.classList.remove('dos'); el.classList.add('vu'); el.innerHTML = `${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}<p class="ov-r">${RNOM[x.c.rarete]}${x.holo ? ' · HOLO' : ''}</p><p class="ov-t">${esc(x.c.texte || '')}</p>`; son('carte', ri); return; }
+      if (!vu) { vu = true; el.classList.remove('dos'); el.classList.add('vu'); el.innerHTML = `${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}<p class="ov-r">${RNOM[x.c.rarete]}${x.holo ? ' · HOLO' : ''}</p><p class="ov-t">${esc(x.c.texte || '')}</p>`; son('carte', Math.max(0, ri - 1)); return; }
       i++; montre();
     };
     ov.querySelector('#ovTout').onclick = fin;
-    ov.querySelector('#ovEpic').onclick = () => { const k = cartes.findIndex((y, j) => j > i && RARETES.indexOf(y.c.rarete) >= 2); if (k < 0) return fin(); i = k; montre(); };
+    ov.querySelector('#ovEpic').onclick = () => { const k = cartes.findIndex((y, j) => j > i && RARETES.indexOf(y.c.rarete) >= 3); if (k < 0) return fin(); i = k; montre(); };
   };
   montre();
 }
 
+const COL = { type: '', q: '' };
 function vCollection(filtre = '', onglet = 'cartes') {
   const poss = CARTES.filter(c => S.tcg.c[c.id]).length, doubl = Object.values(S.tcg.c).reduce((a, s) => a + s.n, 0);
-  const liste = CARTES.filter(c => !filtre || c.rarete === filtre);
+  const a = id => !!S.tcg.c[id], liste = CARTES.filter(c => (!filtre || c.rarete === filtre) && (!COL.type || c.type === COL.type) && (!COL.q || (COL.q === 'own') === a(c.id)));
   const eq = S.tcg.equipe.map(CARTE).filter(Boolean);
   return `<h1>My collection</h1>
   ${panneauPaquets()}
@@ -236,7 +250,10 @@ function vCollection(filtre = '', onglet = 'cartes') {
   <div class="onglets"><a class="chip simple ${onglet === 'cartes' ? 'on' : ''}" href="#cartes">Cards</a><a class="chip simple ${onglet === 'albums' ? 'on' : ''}" href="#albums">Albums</a><a class="chip simple" href="#boutique">Shop</a>
   ${doubl ? '<button class="chip simple" id="recycTout">Recycle spare duplicates</button>' : ''}</div>
   ${onglet === 'albums' ? `<div class="albums">${(PG().sets || []).map(s => { const k = s.cartes.filter(id => S.tcg.c[id]).length; return `<section class="album ${setFini(s) ? 'ok' : ''}"><h3>${esc(s.nom)} <small>${k}/${s.cartes.length}</small></h3><p class="meta">Reward: title “${esc(s.titre)}” and ${bonusSet(s)} in this mythology.</p><div class="tcg-grille">${s.cartes.map(id => CARTE(id)).filter(Boolean).map(c => carteHTML(c)).join('')}</div></section>`; }).join('')}</div>`
-    : `<div class="filtres">${['', ...RARETES].map(r => `<a class="chip simple ${filtre === r ? 'on' : ''} ${r ? 'r-' + r : ''}" href="#cartes${r ? '-' + r : ''}">${r ? RNOM[r] : 'All'}</a>`).join('')}</div><div class="tcg-grille">${liste.map(c => carteHTML(c)).join('')}</div>`}
+    : `<div class="filtres">${['', ...RARETES].map(r => `<a class="chip simple ${filtre === r ? 'on' : ''} ${r ? 'r-' + r : ''}" href="#cartes${r ? '-' + r : ''}">${r ? RNOM[r] : 'All'}</a>`).join('')}</div>
+    <div class="filtres">${[['', 'Every kind'], ...Object.entries(CTYPES)].map(([k, n]) => { const t = CARTES.filter(c => !k || c.type === k); return t.length ? `<button class="chip simple ${COL.type === k ? 'on' : ''}" data-col="type" data-v="${k}">${n} <small>${t.filter(c => a(c.id)).length}/${t.length}</small></button>` : ''; }).join('')}</div>
+    <div class="filtres">${[['', 'Owned and missing'], ['own', 'Owned'], ['miss', 'Missing']].map(([k, n]) => `<button class="chip simple ${COL.q === k ? 'on' : ''}" data-col="q" data-v="${k}">${n}</button>`).join('')}</div>
+    <p class="meta">${liste.length} cards</p><div class="tcg-grille">${liste.map(c => carteHTML(c)).join('')}</div>`}
   <dialog id="carteD"></dialog>`;
 }
 const pct = v => Math.round(v * 100) + '%';
@@ -246,7 +263,7 @@ const bonusSet = s => BTXT[s.bonus.type]?.(s.bonus.val) || '';
 function ficheCarte(id) {
   const c = CARTE(id), st = S.tcg.c[id], d = document.getElementById('carteD'); if (!c || !st || !d) return;
   const eq = S.tcg.equipe.includes(id);
-  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c">${carteHTML(c)}<div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2><p>${esc(c.texte || '')}</p>
+  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c">${carteHTML(c)}<div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2><p>${esc(c.texte || '')}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}
     <p class="meta">In battle: ${bonusTxt(c)}${c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? '' : ' (+20% per star)'}. Duplicates: ${st.n}.</p>
     <div class="suite">${c.perso ? `<a class="btn sec" href="#perso-${esc(c.perso)}">Profile</a>` : ''}<button class="btn" data-equipe="${esc(id)}">${eq ? 'Remove from deck' : 'Add to deck'}</button>
     ${st.star < 5 ? `<button class="btn sec" data-evol="${esc(id)}" ${st.n < 3 ? 'disabled' : ''}>Evolve (3 duplicates)</button>` : ''}
@@ -447,6 +464,7 @@ function vCentre() { // hub des collections
 app.addEventListener('click', e => {
   const t = e.target.closest('[data-talent]'); if (t) return acheterNoeud(t.dataset.talent);
   const p = e.target.closest('[data-pont]'); if (p) return acheterPont(p.dataset.pont);
+  const co = e.target.closest('[data-col]'); if (co) { const y = scrollY; COL[co.dataset.col] = co.dataset.v; route(); scrollTo(0, y); return; }
   const o = e.target.closest('[data-ouvrir]'); if (o && !o.disabled) return ouverture(o.dataset.ouvrir, +o.dataset.n || 1, !!o.dataset.gratuit);
   const c = e.target.closest('[data-carte]'); if (c && !c.closest('.ouverture') && !c.closest('dialog')) return ficheCarte(c.dataset.carte);
   const q = e.target.closest('[data-equipe]'); if (q) { const id = q.dataset.equipe, i = S.tcg.equipe.indexOf(id); if (i >= 0) S.tcg.equipe.splice(i, 1); else { if (S.tcg.equipe.length >= 3) S.tcg.equipe.shift(); S.tcg.equipe.push(id); } save(); document.getElementById('carteD')?.close(); return route(); }
@@ -506,7 +524,7 @@ app.addEventListener('click', e => { const b = e.target.closest('[data-hl]'); if
 // 3 cartes de ta collection avancent sur un chemin de 8 étapes. Chaque bonne réponse fait frapper la carte active,
 // chaque erreur la fait frapper par l'ennemi. Récompenses pleines pour 2 expéditions par jour, puis réduites.
 S.exped ??= { run: null, best: 0, wins: 0, jour: 0, n: 0, packJour: 0 };
-const RSTAT = { common: [22, 4], rare: [28, 5], epic: [34, 6], legendary: [42, 8], mythic: [52, 10] };
+const RSTAT = { common: [22, 4], uncommon: [25, 4], rare: [28, 5], epic: [34, 6], legendary: [42, 8], mythic: [52, 10] };
 const CAPA = { dmg: ['Might', '+30% damage'], crit: ['Fury', '25% chance of a double hit'], temps: ['Endurance', 'takes 30% less damage'], coeur: ['Resilience', 'heals 3 HP on each right answer'], astuce: ['Cunning', 'dodges the first hit of each fight'], monnaie: ['Fortune', '+25% coins from the expedition'], xp: ['Wisdom', 'heals the whole party 5 HP after each victory'] };
 const NOEUD_X = { fight: ['⚔', 'Fight'], elite: ['☠', 'Elite'], rest: ['🔥', 'Rest'], treasure: ['◆', 'Treasure'], boss: ['♛', 'Boss'], event: ['?', 'Encounter'] };
 // Seuls les vrais adversaires des dieux et des héros servent d'ennemis (pas Pégase, Audhumla ou Ratatosk).
@@ -563,11 +581,11 @@ function ennemi(type, etape, atkMoy) {
 const runX = () => S.exped.run;
 const vivants = r => r.equipe.filter(f => f.hp > 0);
 function vExpedition() {
-  const mes = Object.keys(S.tcg.c).filter(id => CARTE(id));
+  const mes = Object.keys(S.tcg.c).filter(id => CARTE(id) && !['place', 'event', 'spell', 'object'].includes(CARTE(id).type)); // seuls les êtres vivants partent en expédition
   const r = runX();
   if (r?.combat) return `<div id="xp-zone"></div>`;
   if (r) return vCheminX(r);
-  if (mes.length < 3) return `<h1>Expedition</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 3 cards. Open packs in the <a href="#boutique">card shop</a>.</p></section>`;
+  if (mes.length < 3) return `<h1>Expedition</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 3 cards of living beings (gods, heroes, giants, creatures…). Open packs in the <a href="#boutique">card shop</a>.</p></section>`;
   const deck = S.tcg.equipe.filter(id => mes.includes(id)), choix = S.exped.choix?.filter(id => mes.includes(id)) || deck;
   S.exped.choix = choix.slice(0, 3);
   const plein = S.exped.jour !== jourN() || S.exped.n < 2;
@@ -590,7 +608,7 @@ function vCheminX(r) {
     <h2>Where next?</h2><div class="grille">${r.carte[r.etape].map(t => `<button class="carte xp-node" data-xnode="${t}"><div><h3>${NOEUD_X[t][0]} ${NOEUD_X[t][1]}</h3><p>${{ fight: 'A monster blocks the way. +8 coins.', elite: 'A dangerous foe. +20 coins and an item.', event: 'You never know who you will meet.', rest: 'Heal every card 40% of its HP.', treasure: 'Pick an item.', boss: 'The end of the act. +50 coins and an item.' }[t]}</p></div></button>`).join('')}</div>
     <p class="meta">Coins so far: ${r.gain} ${MON().ico} · <button class="lien-btn" id="xpStop">Give up (keep half)</button></p>`;
 }
-const partieX = r => `<div class="xp-equipe petit">${r.equipe.map((f, i) => `<button class="xp-f ${f.hp <= 0 ? 'ko' : ''} ${r.actif === i ? 'actif' : ''}" data-xactif="${i}" ${f.hp <= 0 ? 'disabled' : ''}><span class="xp-mini">${thumb(CARTE(f.id).image)}</span><b>${esc(CARTE(f.id).nom)}</b><span class="hp"><i style="width:${Math.max(0, f.hp) / f.max * 100}%"></i></span><small>${Math.max(0, f.hp)}/${f.max} · ${CAPA[f.cap][0]}</small></button>`).join('')}</div>`;
+const partieX = r => `<div class="xp-equipe petit">${r.equipe.map((f, i) => `<button class="xp-f ${f.hp <= 0 ? 'ko' : ''} ${r.actif === i ? 'actif' : ''}" data-xactif="${i}" ${f.hp <= 0 ? 'disabled' : ''}><span class="xp-mini">${artCarte(CARTE(f.id))}</span><b>${esc(CARTE(f.id).nom)}</b><span class="hp"><i style="width:${Math.max(0, f.hp) / f.max * 100}%"></i></span><small>${Math.max(0, f.hp)}/${f.max} · ${CAPA[f.cap][0]}</small></button>`).join('')}</div>`;
 const sacX = r => r.objets?.length ? `<p class="xp-sac">${[...new Set(r.objets)].map(k => `<span title="${esc(OBJETS[MYTHO][k][1])}"><b>${esc(OBJETS[MYTHO][k][0])}${ob(k) > 1 ? ' ×' + ob(k) : ''}</b> ${EFFETS[k]}</span>`).join('')}</p>` : '';
 const tireObjets = () => shuffle(Object.keys(EFFETS)).slice(0, 3);
 function offreX(r) { return `<h1>Choose an item</h1><p>It stays with you until the end of this expedition.</p><div class="grille">${r.offre.map(k => `<button class="carte xp-node" data-xobj="${k}"><div><h3>${esc(OBJETS[MYTHO][k][0])}</h3><p>${esc(OBJETS[MYTHO][k][1])}</p><p><b>${EFFETS[k]}</b></p></div></button>`).join('')}</div>${partieX(r)}${sacX(r)}`; }
@@ -631,7 +649,7 @@ function combatX() {
   if (r.equipe[r.actif]?.hp <= 0) r.actif = r.equipe.findIndex(f => f.hp > 0);
   zone.innerHTML = `<h1>${NOEUD_X[C.type][0]} ${NOEUD_X[C.type][1]} · step ${r.etape + 1}/${ETAPES}</h1>
     <div class="arene"><div class="boss-hp"><span>${esc(ce.nom)}</span><div class="hp"><i style="width:${Math.max(0, e.hp) / e.max * 100}%"></i></div><small>${Math.max(0, e.hp)}/${e.max} · ATK ${e.atk}</small></div>
-    <div class="boss-img">${thumb(ce.image)}</div>${partieX(r)}
+    <div class="boss-img">${artCarte(ce)}</div>${partieX(r)}
     <div class="joueur">${C.combo > 1 ? `<span class="combo">Combo ×${C.combo}</span>` : ''}<span class="chrono"><i id="chr"></i></span></div>
     <p class="q">${inl(q.q)}</p><div class="choix">${ord.map(j => `<button data-k="${j}">${esc(q.choix[j])}</button>`).join('')}</div><div id="cbMsg"></div></div>`;
   const chr = document.getElementById('chr'); chr.style.transition = 'none'; chr.style.width = '100%';

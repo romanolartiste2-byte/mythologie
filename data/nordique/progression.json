@@ -1,1182 +1,1196 @@
 {
-  "arbre": {
-    "nom": "Yggdrasil",
-    "intro": "The great ash that holds up the nine worlds: grow from its roots to its crown.",
-    "noeuds": {
-      "r1a": {
-        "nom": "Urd's Spring",
-        "desc": "+5% XP. The Norns draw water from the spring of Urd to keep Yggdrasil green; what has been learned feeds what grows."
-      },
-      "r1b": {
-        "nom": "Spear of Ash",
-        "desc": "+5% damage. Ash is the wood of the world tree and of Ask, the first man; a keen shaft of it flies true."
-      },
-      "r1c": {
-        "nom": "Verdandi's Moment",
-        "desc": "+1 second per question. Verdandi is the Norn of what is happening now; she gives you one more breath."
-      },
-      "r2a": {
-        "nom": "Mimir's Sip",
-        "desc": "+5% XP. A single draught from Mimir's well, where Odin bought wisdom."
-      },
-      "r2b": {
-        "nom": "Rune of Tyr",
-        "desc": "+3% critical chance. Tyr's rune is cut on swords for victory, as the Sigrdrifumal teaches."
-      },
-      "r2c": {
-        "nom": "Heart of Ask",
-        "desc": "+1 heart. Ask, the first man, was shaped from a tree; you share his sturdy wood."
-      },
-      "r3a": {
-        "nom": "Draupnir's Drip",
-        "desc": "+10% currency. Every ninth night eight rings as heavy as itself drip from Odin's ring Draupnir."
-      },
-      "r3b": {
-        "nom": "Iron Gloves",
-        "desc": "+10% damage. Thor needs his iron gloves, Jarngreipr, to grip the hammer Mjolnir."
-      },
-      "r3c": {
-        "nom": "Hanging Wisdom",
-        "desc": "+1 Insight. Odin hung nine nights on the windswept tree to take up the runes."
-      },
-      "r4a": {
-        "nom": "Skuld's Lots",
-        "desc": "+10% card luck. The Norns choose the lives of men; Skuld is the Norn of what shall be."
-      },
-      "r4b": {
-        "nom": "Svalin's Shield",
-        "desc": "Shield: the first wrong answer in each fight costs no heart. Svalin stands in front of the sun and if it fell, mountains and sea would burn."
-      },
-      "r4c": {
-        "nom": "Sleipnir's Stride",
-        "desc": "+2 seconds per question. Odin's eight-legged horse outruns every other steed, so time bends for his rider."
-      },
-      "r5a": {
-        "nom": "Eye in the Well",
-        "desc": "+10% XP. Odin left an eye in Mimir's well as the price of his knowledge."
-      },
-      "r5b": {
-        "nom": "Idunn's Apple",
-        "desc": "Second wind: every 5-hit combo heals 1 heart. Idunn's apples keep the gods young until Ragnarok."
-      },
-      "r5c": {
-        "nom": "Heidrun's Mead",
-        "desc": "+1 heart. The goat Heidrun stands on Valhalla's roof and gives mead enough to fill every cup."
-      },
-      "cap": {
-        "nom": "Crown of Yggdrasil",
-        "desc": "Capstone: +15% damage and +5% XP. The world tree holds all nine worlds; you stand at its crown."
-      }
-    }
+ "arbre": {
+  "nom": "Yggdrasil",
+  "intro": "The great ash that holds up the nine worlds: grow from its roots to its crown.",
+  "noeuds": {
+   "r1a": {
+    "nom": "Urd's Spring",
+    "desc": "+5% XP. The Norns draw water from the spring of Urd to keep Yggdrasil green; what has been learned feeds what grows."
+   },
+   "r1b": {
+    "nom": "Spear of Ash",
+    "desc": "+5% damage. Ash is the wood of the world tree and of Ask, the first man; a keen shaft of it flies true."
+   },
+   "r1c": {
+    "nom": "Verdandi's Moment",
+    "desc": "+1 second per question. Verdandi is the Norn of what is happening now; she gives you one more breath."
+   },
+   "r2a": {
+    "nom": "Mimir's Sip",
+    "desc": "+5% XP. A single draught from Mimir's well, where Odin bought wisdom."
+   },
+   "r2b": {
+    "nom": "Rune of Tyr",
+    "desc": "+3% critical chance. Tyr's rune is cut on swords for victory, as the Sigrdrifumal teaches."
+   },
+   "r2c": {
+    "nom": "Heart of Ask",
+    "desc": "+1 heart. Ask, the first man, was shaped from a tree; you share his sturdy wood."
+   },
+   "r3a": {
+    "nom": "Draupnir's Drip",
+    "desc": "+10% currency. Every ninth night eight rings as heavy as itself drip from Odin's ring Draupnir."
+   },
+   "r3b": {
+    "nom": "Iron Gloves",
+    "desc": "+10% damage. Thor needs his iron gloves, Jarngreipr, to grip the hammer Mjolnir."
+   },
+   "r3c": {
+    "nom": "Hanging Wisdom",
+    "desc": "+1 Insight. Odin hung nine nights on the windswept tree to take up the runes."
+   },
+   "r4a": {
+    "nom": "Skuld's Lots",
+    "desc": "+10% card luck. The Norns choose the lives of men; Skuld is the Norn of what shall be."
+   },
+   "r4b": {
+    "nom": "Svalin's Shield",
+    "desc": "Shield: the first wrong answer in each fight costs no heart. Svalin stands in front of the sun and if it fell, mountains and sea would burn."
+   },
+   "r4c": {
+    "nom": "Sleipnir's Stride",
+    "desc": "+2 seconds per question. Odin's eight-legged horse outruns every other steed, so time bends for his rider."
+   },
+   "r5a": {
+    "nom": "Eye in the Well",
+    "desc": "+10% XP. Odin left an eye in Mimir's well as the price of his knowledge."
+   },
+   "r5b": {
+    "nom": "Idunn's Apple",
+    "desc": "Second wind: every 5-hit combo heals 1 heart. Idunn's apples keep the gods young until Ragnarok."
+   },
+   "r5c": {
+    "nom": "Heidrun's Mead",
+    "desc": "+1 heart. The goat Heidrun stands on Valhalla's roof and gives mead enough to fill every cup."
+   },
+   "cap": {
+    "nom": "Crown of Yggdrasil",
+    "desc": "Capstone: +15% damage and +5% XP. The world tree holds all nine worlds; you stand at its crown."
+   }
+  }
+ },
+ "boss_secret": {
+  "id": "nidhogg-reborn",
+  "nom": "Nidhogg Reborn",
+  "sous": "The Dark Dragon of Nidafjoll",
+  "cri": "The world is green again. I am still hungry.",
+  "titre": "Dragon-Witness",
+  "image": "perso:nidhogg",
+  "intro": "The Voluspa's last stanza shows the world risen, then a dark dragon flying up from the Nidafjoll with corpses in its wings, and the seeress sinks. The poem never says what the dragon does next, which is why this fight, played after Ragnarok, is the game's own answer and not the poem's. It is the true final because the Eddas end with him, not with Surtr.",
+  "source": "Poetic Edda, Voluspa last stanza (st. 66 in the app's numbering); Grimnismal st. 32; Snorri's Edda, Gylfaginning ch. 15-16"
+ },
+ "pouvoirs": {
+  "ymir": {
+   "type": "armure",
+   "nom": "Rime-Flesh",
+   "desc": "The first giant is frost and bone, so your first three hits do half damage; his flesh became the earth and his bones the hills."
   },
-  "boss_secret": {
-    "id": "nidhogg-reborn",
-    "nom": "Nidhogg Reborn",
-    "sous": "The Dark Dragon of Nidafjoll",
-    "cri": "The world is green again. I am still hungry.",
-    "titre": "Dragon-Witness",
-    "image": "perso:nidhogg",
-    "intro": "The Voluspa's last stanza shows the world risen, then a dark dragon flying up from the Nidafjoll with corpses in its wings, and the seeress sinks. The poem never says what the dragon does next, which is why this fight, played after Ragnarok, is the game's own answer and not the poem's. It is the true final because the Eddas end with him, not with Surtr.",
-    "source": "Poetic Edda, Voluspa last stanza (st. 66 in the app's numbering); Grimnismal st. 32; Snorri's Edda, Gylfaginning ch. 15-16"
+  "utgarda-loki": {
+   "type": "illusion",
+   "nom": "Glamour of Utgard",
+   "desc": "The answers shuffle once, because Utgarda-Loki fooled Thor with illusions: the cat, the horn and old age were all something else."
   },
-  "pouvoirs": {
-    "ymir": {
-      "type": "armure",
-      "nom": "Rime-Flesh",
-      "desc": "The first giant is frost and bone, so your first three hits do half damage; his flesh became the earth and his bones the hills."
-    },
-    "utgarda-loki": {
-      "type": "illusion",
-      "nom": "Glamour of Utgard",
-      "desc": "The answers shuffle once, because Utgarda-Loki fooled Thor with illusions: the cat, the horn and old age were all something else."
-    },
-    "jormungand": {
-      "type": "malediction",
-      "nom": "Venom of the Serpent",
-      "desc": "Every fourth question has half the time, for the World Serpent's venom, which kills Thor nine steps after he slays it."
-    },
-    "fenrir": {
-      "type": "rage",
-      "nom": "Wolf's Fury",
-      "desc": "Below half health he strikes harder, taking 3 seconds off each question, as Fenrir does once Gleipnir finally snaps."
-    },
-    "surt": {
-      "type": "malediction",
-      "nom": "Fire of Muspell",
-      "desc": "Every fourth question has half the time, as the fire giant's flames sweep over the worlds and burn them down."
-    },
-    "nidhogg-reborn": {
-      "type": "regen",
-      "nom": "Corpse-Feeder",
-      "desc": "He heals 15% health after you miss twice in a row, for the dragon that sucks the dead and flies on."
-    },
-    "fafnir": {
-      "type": "regen",
-      "nom": "Hoard-Brooder",
-      "desc": "He heals 15% health after you miss twice in a row, for the dragon who lies on his gold and will not be moved from it."
-    }
+  "jormungand": {
+   "type": "malediction",
+   "nom": "Venom of the Serpent",
+   "desc": "Every fourth question has half the time, for the World Serpent's venom, which kills Thor nine steps after he slays it."
   },
-  "reliques": [
-    {
-      "id": "mimirs-draught",
-      "nom": "Draught from Mimir's Well",
-      "boss": "ymir",
-      "tier": 0,
-      "desc": "Mimir guards a well at the root of Yggdrasil that runs through the land of the frost giants, the people of Ymir. Whoever drinks from it gains great knowledge.",
-      "source": "Snorri's Edda, Gylfaginning ch. 15; Poetic Edda, Voluspa st. 28",
-      "effet": {
-        "xp": 0.05
-      },
-      "pixel": {
-        "palette": {
-          "s": "#c5ccd8",
-          "b": "#5fb4e6",
-          "w": "#e8f6ff",
-          "d": "#4a4f5c",
-          "k": "#2b2f3a"
-        },
-        "grid": [
-          "................",
-          "................",
-          "...ssssssssss...",
-          "...swwwwwwwws...",
-          "...sbwwbbbbbs...",
-          "...sbwwbbbbbs...",
-          "...sbbbbbbbbs...",
-          "...sbbbbbbbks...",
-          "....ssssssss....",
-          ".....ssssss.....",
-          "......ssss......",
-          ".......ss.......",
-          ".......ss.......",
-          "......dddd......",
-          ".....dddddd.....",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "odins-eye",
-      "nom": "Odin's Pledged Eye",
-      "boss": "ymir",
-      "tier": 3,
-      "desc": "Odin gave one of his eyes to Mimir as the price of a drink from the well. The seeress says it lies hidden in the well, and that Mimir drinks mead from the Father of the Slain's pledge each morning.",
-      "source": "Poetic Edda, Voluspa st. 28; Snorri's Edda, Gylfaginning ch. 15",
-      "effet": {
-        "astuce": 1
-      },
-      "pixel": {
-        "palette": {
-          "k": "#20242c",
-          "w": "#e8eef5",
-          "f": "#4fb5e6",
-          "p": "#101418",
-          "a": "#4fd1a0"
-        },
-        "grid": [
-          "................",
-          "................",
-          "................",
-          "................",
-          "....kkkkkkkk....",
-          "..kwwffffffwwk..",
-          ".kwwwfwppffwwwk.",
-          ".kwwwwppppfwwwk.",
-          ".kwwwfppppfwwwk.",
-          ".kwwwffppffwwwk.",
-          "..kwwffffffwwk..",
-          "....kkkkkkkk....",
-          ".......aa.......",
-          ".......aa.......",
-          ".......aa.......",
-          ".......a........"
-        ]
-      }
-    },
-    {
-      "id": "utgarda-horn",
-      "nom": "Utgarda-Loki's Drinking Horn",
-      "boss": "utgarda-loki",
-      "tier": 0,
-      "desc": "Utgarda-Loki's men told Thor to empty a horn in one, two or three draughts. Thor could not, for its tip was in the sea, and the ebb tides are the proof of his huge drinking.",
-      "source": "Snorri's Edda, Gylfaginning ch. 46",
-      "effet": {
-        "temps": 1
-      },
-      "pixel": {
-        "palette": {
-          "s": "#c5ccd8",
-          "b": "#5fb4e6",
-          "w": "#e8f6ff",
-          "i": "#e6dcc2",
-          "d": "#9a8c6a",
-          "k": "#5a4e36"
-        },
-        "grid": [
-          "................",
-          "...........sssss",
-          "..........wsbwbs",
-          "..........wiiiii",
-          "..........wiiiii",
-          "..........wiiiii",
-          "..........wiiiid",
-          ".........wiiiiid",
-          ".........wiiiid.",
-          "........wiiiidd.",
-          "........wiiidd..",
-          ".......wiiidd...",
-          ".....iwiiidd....",
-          "...iiiiidd......",
-          "..kkdddd........",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "megingjord",
-      "nom": "Megingjord",
-      "boss": "utgarda-loki",
-      "tier": 3,
-      "desc": "The belt of strength that doubles Thor's might when he girds it. He wears it together with his iron gloves and his hammer Mjolnir.",
-      "source": "Snorri's Edda, Gylfaginning ch. 21",
-      "effet": {
-        "dmg": 0.05
-      },
-      "pixel": {
-        "palette": {
-          "w": "#6b4423",
-          "h": "#8a5a2f",
-          "g": "#e0b73a",
-          "s": "#c5ccd8",
-          "k": "#3a2412"
-        },
-        "grid": [
-          "................",
-          "................",
-          ".....gggggg.....",
-          ".....gkkkkg.....",
-          ".....gkggkg.....",
-          "hhhhhgkkkkghhhhh",
-          "wwwwwgkggkgwwwww",
-          "wswsggksgkggswsw",
-          "wswsggkggkggswsw",
-          "wwwwwgkggkgwwwww",
-          "kkkkkgkkkkgkkkkk",
-          ".....gkggkg.....",
-          ".....gkkkkg.....",
-          ".....gggggg.....",
-          "................",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "hymirs-hook",
-      "nom": "Ox-Head Hook",
-      "boss": "jormungand",
-      "tier": 0,
-      "desc": "Thor fished for the World Serpent using the head of Hymir's best ox as bait. The serpent bit, and Thor hauled it up to the boat's side before Hymir cut the line.",
-      "source": "Poetic Edda, Hymiskvida st. 21-24; Snorri's Edda, Gylfaginning ch. 48",
-      "effet": {
-        "crit": 0.03
-      },
-      "pixel": {
-        "palette": {
-          "s": "#c5ccd8",
-          "d": "#6e7684",
-          "r": "#8a5a2f",
-          "i": "#e6dcc2",
-          "k": "#2b2f3a",
-          "h": "#e8f6ff"
-        },
-        "grid": [
-          "........r.......",
-          "..i.....r....i..",
-          "...ii...r...ii..",
-          ".....iiiiiii....",
-          ".....ikiiiki....",
-          ".....iiiiiii....",
-          ".....idddddi....",
-          "......dkdkd.....",
-          "........s.......",
-          "........s.......",
-          "...sh...s.......",
-          "....sd..s.......",
-          ".....s..ss......",
-          ".....s..ss......",
-          "......sss.......",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "mjolnir",
-      "nom": "Mjolnir",
-      "boss": "jormungand",
-      "tier": 3,
-      "desc": "The hammer forged by the dwarf brothers Brokk and Eitri, always returning to Thor's hand. At Ragnarok Thor kills the World Serpent with it and then dies of its venom.",
-      "source": "Snorri's Edda, Skaldskaparmal ch. 35; Gylfaginning ch. 51; Poetic Edda, Voluspa st. 56",
-      "effet": {
-        "dmg": 0.08
-      },
-      "pixel": {
-        "palette": {
-          "s": "#c5ccd8",
-          "d": "#6e7684",
-          "k": "#2b2f3a",
-          "w": "#6b4423",
-          "g": "#e0b73a",
-          "h": "#e8f6ff"
-        },
-        "grid": [
-          "................",
-          "................",
-          "..kkkkkkkkkkkk..",
-          "..khhhhgghhhhk..",
-          "..kssssggssssk..",
-          "..kssssggssssk..",
-          "..kddddggddddk..",
-          "..kkkkkkkkkkkk..",
-          ".......ww.......",
-          ".......ww.......",
-          ".......wk.......",
-          ".......ww.......",
-          ".......wk.......",
-          ".......ww.......",
-          ".......gg.......",
-          ".......kk......."
-        ]
-      }
-    },
-    {
-      "id": "dromi",
-      "nom": "Chain Dromi",
-      "boss": "fenrir",
-      "tier": 0,
-      "desc": "The gods bound Fenrir twice, first with the chain Leyding, then with the stronger Dromi. He broke both, and only then did they send for the dwarves' ribbon.",
-      "source": "Snorri's Edda, Gylfaginning ch. 34",
-      "effet": {
-        "monnaie": 0.06
-      },
-      "pixel": {
-        "palette": {
-          "s": "#c5ccd8",
-          "d": "#6e7684",
-          "k": "#2b2f3a",
-          "h": "#e8f6ff"
-        },
-        "grid": [
-          "................",
-          ".hhhhhh.........",
-          ".s....s.........",
-          ".d...hhhh.......",
-          ".dddds..s.......",
-          ".....s..s.......",
-          ".....s..s.......",
-          ".....s.hhhhhh...",
-          ".....dds....s...",
-          ".......s...hhhh.",
-          ".......dddds..s.",
-          "...........s..s.",
-          "...........s..s.",
-          "...........s..s.",
-          "...........dddd.",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "gleipnir",
-      "nom": "Gleipnir",
-      "boss": "fenrir",
-      "tier": 3,
-      "desc": "The thin ribbon made by dwarves from six things: the sound of a cat's footfall, a woman's beard, the roots of a mountain, a bear's sinews, a fish's breath and a bird's spittle. Fenrir let it be put on him only because Tyr laid his hand in his mouth.",
-      "source": "Snorri's Edda, Gylfaginning ch. 34",
-      "effet": {
-        "crit": 0.05
-      },
-      "pixel": {
-        "palette": {
-          "a": "#4fd1a0",
-          "b": "#5fb4e6",
-          "w": "#e8f6ff",
-          "d": "#2e7d6a"
-        },
-        "grid": [
-          "................",
-          "................",
-          "................",
-          "................",
-          ".........w......",
-          "........aa......",
-          ".......abba.....",
-          ".....wab..a...w.",
-          ".....ab.wab...a.",
-          "....ab..ab...ad.",
-          "...ab..ab...ab..",
-          ".wab...ba.wab...",
-          ".ab.....baab....",
-          ".d.......bb.....",
-          "................",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "andvaranaut",
-      "nom": "Andvaranaut, the Cursed Ring",
-      "boss": "fafnir",
-      "tier": 0,
-      "desc": "The dwarf Andvari hid this ring from Loki and laid a curse on it: whoever owns it will die. It passed from Hreidmar to Fafnir, who guarded it on Gnita Heath, and then to Sigurd.",
-      "source": "Poetic Edda, Reginsmal, Fafnismal; Snorri's Edda, Skaldskaparmal, ch. 39-40",
-      "effet": {
-        "monnaie": 0.06
-      },
-      "pixel": {
-        "palette": {
-          "g": "#e0b73a",
-          "h": "#fff3c4",
-          "d": "#9c7a1a",
-          "k": "#3a2a0c",
-          "r": "#c0283a",
-          "p": "#ff8a8a"
-        },
-        "grid": [
-          "................",
-          "......kkkk......",
-          ".....krprrk.....",
-          ".....krrrrk.....",
-          ".....kddddk.....",
-          ".....kggggk.....",
-          "....khhhhhgk....",
-          "...khhkkkkggk...",
-          "..kggk....kggk..",
-          "..kggk....kggk..",
-          "..kggk....kgdk..",
-          "..kggk....kddk..",
-          "...kggkkkkddk...",
-          "....kggggddk....",
-          ".....kkgdkk.....",
-          ".......kk......."
-        ]
-      }
-    },
-    {
-      "id": "gram",
-      "nom": "Gram, the Dragon-Slayer's Sword",
-      "boss": "fafnir",
-      "tier": 3,
-      "desc": "Regin reforged this blade from the shards of Sigmund's sword. Sigurd split an anvil with it, killed Fafnir from a pit, and later cut down the smith who made it.",
-      "source": "Poetic Edda, Reginsmal, Fafnismal; Volsunga saga, ch. 15-19",
-      "effet": {
-        "dmg": 0.07
-      },
-      "pixel": {
-        "palette": {
-          "s": "#c5ccd8",
-          "d": "#6e7684",
-          "h": "#e8f6ff",
-          "k": "#2b2f3a",
-          "g": "#e0b73a",
-          "w": "#6b4423",
-          "r": "#c0283a"
-        },
-        "grid": [
-          "..............ks",
-          ".............khs",
-          "............kssk",
-          "...........khsk.",
-          "..........kssk..",
-          ".........khsk...",
-          "..k.....kssk....",
-          ".kgk...khrk.....",
-          "..kgkkksrk......",
-          "...kgghsk.......",
-          "....kggk........",
-          "...kwkgk........",
-          "..kwk.kgk.......",
-          ".kwk...k........",
-          "kgk.............",
-          ".k.............."
-        ]
-      }
-    },
-    {
-      "id": "gjallarhorn",
-      "nom": "Gjallarhorn",
-      "boss": "surt",
-      "tier": 0,
-      "desc": "The horn of Heimdall, who blows it at the coming of Ragnarok so that all the gods wake and gather.",
-      "source": "Poetic Edda, Voluspa st. 46; Snorri's Edda, Gylfaginning ch. 51",
-      "effet": {
-        "temps": 1
-      },
-      "pixel": {
-        "palette": {
-          "g": "#e0b73a",
-          "i": "#e6dcc2",
-          "d": "#9a8c6a",
-          "s": "#c5ccd8",
-          "k": "#5a4e36",
-          "h": "#fff3c4",
-          "y": "#b8862a"
-        },
-        "grid": [
-          "................",
-          "...........sssss",
-          ".........hgggggg",
-          "..........hggggg",
-          "..........hggggg",
-          "..........hsssgg",
-          ".........hgsssgy",
-          ".........hgsssgy",
-          ".........hggggy.",
-          "........hgggggy.",
-          ".......hsssggy..",
-          "......hhsssgy...",
-          ".....ssgssyy....",
-          "...gsssgyy......",
-          "..kyyyyy........",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "surtrs-sword",
-      "nom": "Surtr's Flaming Sword",
-      "boss": "surt",
-      "tier": 3,
-      "desc": "Surtr comes from the south with fire, and his sword shines brighter than the sun. With it he and the sons of Muspell ride over Bifrost, which breaks beneath them, and burn the whole world.",
-      "source": "Poetic Edda, Voluspa st. 52; Snorri's Edda, Gylfaginning ch. 51",
-      "effet": {
-        "dmg": 0.07
-      },
-      "pixel": {
-        "palette": {
-          "f": "#ff7a1a",
-          "y": "#ffd23a",
-          "r": "#d6361a",
-          "s": "#c5ccd8",
-          "k": "#2b2f3a",
-          "w": "#6b4423"
-        },
-        "grid": [
-          ".......yf.......",
-          ".......yf.......",
-          "......yyff......",
-          "......ryf.......",
-          ".......yfr......",
-          ".....r.yf.......",
-          "......fyf.r.....",
-          ".......yff......",
-          "......ryf.......",
-          ".......yf.......",
-          ".......yf.......",
-          "...rkkkkkkkkr...",
-          ".......ww.......",
-          ".......kw.......",
-          ".......ww.......",
-          ".......rr......."
-        ]
-      }
-    },
-    {
-      "id": "idunns-apples",
-      "nom": "Idunn's Apples",
-      "boss": "nidhogg-reborn",
-      "tier": 0,
-      "desc": "The goddess Idunn keeps the apples that the gods eat whenever they grow old, which makes them young again. They stay young until Ragnarok.",
-      "source": "Snorri's Edda, Gylfaginning ch. 26; Skaldskaparmal ch. 1",
-      "effet": {
-        "coeur": 1
-      },
-      "pixel": {
-        "palette": {
-          "y": "#e0b73a",
-          "g": "#f6df7a",
-          "h": "#fff7cf",
-          "l": "#4fd1a0",
-          "w": "#6b4423",
-          "o": "#b8862a"
-        },
-        "grid": [
-          "................",
-          "........w.lll...",
-          "..h.....wllll...",
-          "........wlll....",
-          ".......ow.......",
-          ".....yyyyyyy....",
-          "....yyggyyyyy...",
-          "...yyhhyyyyyyy..",
-          "...yyhhyyyyyyy..",
-          "...yghyyyyyyyy..",
-          "...yyyyyyyyyoy..",
-          "...yyyyyyyyoyy..",
-          "....yyyyyyyoy...",
-          ".....yyyyooo.h..",
-          "........o.o.....",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "golden-tablets",
-      "nom": "Golden Game Pieces",
-      "boss": "nidhogg-reborn",
-      "tier": 3,
-      "desc": "After the world rises again, the gods who survive find the golden game pieces in the grass, the same ones the poem says they owned in days of old.",
-      "source": "Poetic Edda, Voluspa st. 61 (Voluspa st. 8 for the first golden age)",
-      "effet": {
-        "xp": 0.08
-      },
-      "pixel": {
-        "palette": {
-          "g": "#e0b73a",
-          "h": "#fff3c4",
-          "d": "#9c7a1a",
-          "k": "#4a3a10",
-          "e": "#2e7d3a",
-          "l": "#4fd1a0"
-        },
-        "grid": [
-          "................",
-          "................",
-          "................",
-          "........hhhhhd..",
-          "........hggggd..",
-          "........hgkdgd..",
-          "..hhhhhdhgddkd..",
-          "..hggggdhgddgd..",
-          "..hgkdgdhgddkd..",
-          "..hgddgdhgdkgd..",
-          "..hgdkgdhggggd..",
-          "..hggggddddddd..",
-          "leddddddlelelele",
-          "eeeeeeeeeeeeeeee",
-          "eeeeeeeeeeeeeeee",
-          "eeeeeeeeeeeeeeee"
-        ]
-      }
-    }
-  ],
-  "fin": {
-    "titre": "The New Dawn",
-    "texte": "The fire has died and the sea has closed over the ruins. Then the earth rises from the water, green again, and an eagle flies over the waterfalls, hunting fish on the mountain.\n\nThe surviving gods meet on the plain of Idavollr: **Vidar** and **Vali**, sons of Odin who were spared by the flames, and **Modi** and **Magni**, who now hold Mjolnir. **Baldr** and **Hod** return from Hel, no longer enemies, and dwell together in the hall of Hropt, a name of Odin.\n\nIn the wood of Hoddmimir, **Lif** and **Lifthrasir** step out. They fed on the morning dew while the world burned, and from them the new people will come. A new sun, daughter of the old one, climbs the sky.\n\nIn the grass the gods find the **golden game pieces** they played with in the beginning.\n\nThen a shadow crosses the plain. From the dark Nidafjoll the dragon **Nidhogg** comes flying, with corpses in his wings. The seeress says no more about him, and the poem does not tell us whether he is beaten. The fight is the game's own. And the seeress sinks.",
-    "titre_ultime": "Witness of the New Dawn",
-    "source": "Poetic Edda, Voluspa st. 59-66; Vafthrudnismal st. 44-51; Snorri's Edda, Gylfaginning ch. 53"
+  "fenrir": {
+   "type": "rage",
+   "nom": "Wolf's Fury",
+   "desc": "Below half health he strikes harder, taking 3 seconds off each question, as Fenrir does once Gleipnir finally snaps."
   },
-  "cartes": [
-    {
-      "id": "odin",
-      "rarete": "legendary"
-    },
-    {
-      "id": "frigg",
-      "rarete": "epic"
-    },
-    {
-      "id": "thor",
-      "rarete": "legendary"
-    },
-    {
-      "id": "sif",
-      "rarete": "rare"
-    },
-    {
-      "id": "loki",
-      "rarete": "legendary"
-    },
-    {
-      "id": "sigyn",
-      "rarete": "common"
-    },
-    {
-      "id": "baldr",
-      "rarete": "epic"
-    },
-    {
-      "id": "nanna",
-      "rarete": "common"
-    },
-    {
-      "id": "hod",
-      "rarete": "common"
-    },
-    {
-      "id": "tyr",
-      "rarete": "epic"
-    },
-    {
-      "id": "heimdall",
-      "rarete": "epic"
-    },
-    {
-      "id": "bragi",
-      "rarete": "rare"
-    },
-    {
-      "id": "idunn",
-      "rarete": "rare"
-    },
-    {
-      "id": "vidar",
-      "rarete": "epic"
-    },
-    {
-      "id": "vali",
-      "rarete": "common"
-    },
-    {
-      "id": "forseti",
-      "rarete": "common"
-    },
-    {
-      "id": "ull",
-      "rarete": "rare"
-    },
-    {
-      "id": "hermod",
-      "rarete": "rare"
-    },
-    {
-      "id": "njord",
-      "rarete": "epic"
-    },
-    {
-      "id": "freyr",
-      "rarete": "epic"
-    },
-    {
-      "id": "freyja",
-      "rarete": "legendary"
-    },
-    {
-      "id": "skadi",
-      "rarete": "rare"
-    },
-    {
-      "id": "gerd",
-      "rarete": "common"
-    },
-    {
-      "id": "hel",
-      "rarete": "legendary"
-    },
-    {
-      "id": "fenrir",
-      "rarete": "legendary"
-    },
-    {
-      "id": "jormungand",
-      "rarete": "legendary"
-    },
-    {
-      "id": "sleipnir",
-      "rarete": "epic"
-    },
-    {
-      "id": "huginn-muninn",
-      "rarete": "rare"
-    },
-    {
-      "id": "ymir",
-      "rarete": "mythic"
-    },
-    {
-      "id": "audhumla",
-      "rarete": "rare"
-    },
-    {
-      "id": "buri",
-      "rarete": "common"
-    },
-    {
-      "id": "borr",
-      "rarete": "common"
-    },
-    {
-      "id": "bestla",
-      "rarete": "common"
-    },
-    {
-      "id": "surt",
-      "rarete": "legendary"
-    },
-    {
-      "id": "mimir",
-      "rarete": "epic"
-    },
-    {
-      "id": "thjazi",
-      "rarete": "rare"
-    },
-    {
-      "id": "thrym",
-      "rarete": "rare"
-    },
-    {
-      "id": "utgarda-loki",
-      "rarete": "epic"
-    },
-    {
-      "id": "aegir",
-      "rarete": "rare"
-    },
-    {
-      "id": "ran",
-      "rarete": "common"
-    },
-    {
-      "id": "nornes",
-      "rarete": "epic"
-    },
-    {
-      "id": "valkyries",
-      "rarete": "epic"
-    },
-    {
-      "id": "nidhogg",
-      "rarete": "epic"
-    },
-    {
-      "id": "ratatosk",
-      "rarete": "common"
-    },
-    {
-      "id": "kvasir",
-      "rarete": "rare"
-    },
-    {
-      "id": "brokk-eitri",
-      "rarete": "rare"
-    },
-    {
-      "id": "angrboda",
-      "rarete": "common"
-    },
-    {
-      "id": "farbauti",
-      "rarete": "common"
-    },
-    {
-      "id": "laufey",
-      "rarete": "common"
-    },
-    {
-      "id": "magni",
-      "rarete": "common"
-    },
-    {
-      "id": "modi",
-      "rarete": "common"
-    },
-    {
-      "id": "garm",
-      "rarete": "common"
-    },
-    {
-      "id": "ask-embla",
-      "rarete": "common"
-    },
-    {
-      "id": "skoll-hati",
-      "rarete": "common"
-    },
-    {
-      "id": "sigmund",
-      "rarete": "rare"
-    },
-    {
-      "id": "signy",
-      "rarete": "rare"
-    },
-    {
-      "id": "sigurd",
-      "rarete": "epic"
-    },
-    {
-      "id": "regin",
-      "rarete": "rare"
-    },
-    {
-      "id": "fafnir",
-      "rarete": "legendary"
-    },
-    {
-      "id": "brynhild",
-      "rarete": "epic"
-    },
-    {
-      "id": "gudrun",
-      "rarete": "rare"
-    },
-    {
-      "id": "gunnar",
-      "rarete": "common"
-    },
-    {
-      "id": "atli",
-      "rarete": "common"
-    },
-    {
-      "id": "volund",
-      "rarete": "epic"
-    },
-    {
-      "id": "hervor",
-      "rarete": "rare"
-    },
-    {
-      "id": "angantyr",
-      "rarete": "common"
-    }
-  ],
-  "cartes_extra": [
-    {
-      "id": "yggdrasil",
-      "nom": "Yggdrasil",
-      "rarete": "mythic",
-      "texte": "The great ash that holds up the nine worlds, with the Norns tending its roots and a dragon gnawing at them.",
-      "image": "lecon:yggdrasil",
-      "bonus": "xp"
-    },
-    {
-      "id": "ginnungagap",
-      "nom": "Ginnungagap",
-      "rarete": "mythic",
-      "texte": "The yawning gap between the fire of Muspell and the ice of Niflheim, where Ymir and the cow Audhumla came to be.",
-      "image": "lecon:creation",
-      "bonus": "temps"
-    },
-    {
-      "id": "bifrost",
-      "nom": "Bifrost",
-      "rarete": "mythic",
-      "texte": "The burning rainbow bridge between Asgard and Midgard, watched by Heimdall, which breaks when Surtr's host rides over it.",
-      "image": "lecon:heimdall",
-      "bonus": "crit"
-    },
-    {
-      "id": "ragnarok",
-      "nom": "Ragnarok",
-      "rarete": "mythic",
-      "texte": "The fate of the powers: the great battle where the gods fight the giants and monsters, and the world sinks, then rises green.",
-      "image": "lecon:ragnarok",
-      "bonus": "dmg"
-    },
-    {
-      "id": "mimisbrunnr",
-      "nom": "Mimir's Well",
-      "rarete": "mythic",
-      "texte": "The well of wisdom at the root of Yggdrasil, where Odin left his eye to drink from its water.",
-      "image": "histoire:tete-mimir",
-      "bonus": "astuce"
-    }
-  ],
-  "sets": [
-    {
-      "id": "aesir",
-      "nom": "The Aesir",
-      "cartes": [
-        "odin",
-        "frigg",
-        "thor",
-        "baldr",
-        "tyr",
-        "heimdall",
-        "bragi",
-        "idunn",
-        "vidar"
-      ],
-      "bonus": {
-        "type": "dmg",
-        "val": 0.05
-      },
-      "titre": "Guest of Asgard"
-    },
-    {
-      "id": "vanir",
-      "nom": "The Vanir and Their Kin",
-      "cartes": [
-        "njord",
-        "freyr",
-        "freyja",
-        "gerd",
-        "skadi"
-      ],
-      "bonus": {
-        "type": "monnaie",
-        "val": 0.05
-      },
-      "titre": "Friend of Vanaheim"
-    },
-    {
-      "id": "loki-kin",
-      "nom": "Loki's Kin",
-      "cartes": [
-        "loki",
-        "angrboda",
-        "fenrir",
-        "jormungand",
-        "hel",
-        "sleipnir"
-      ],
-      "bonus": {
-        "type": "crit",
-        "val": 0.04
-      },
-      "titre": "Trickster's Heir"
-    },
-    {
-      "id": "jotnar",
-      "nom": "The Jotnar",
-      "cartes": [
-        "ymir",
-        "bestla",
-        "surt",
-        "thjazi",
-        "thrym",
-        "utgarda-loki",
-        "aegir",
-        "ran",
-        "skadi",
-        "gerd"
-      ],
-      "bonus": {
-        "type": "temps",
-        "val": 1
-      },
-      "titre": "Giant-Tamer"
-    },
-    {
-      "id": "first-beings",
-      "nom": "The First Beings",
-      "cartes": [
-        "ymir",
-        "audhumla",
-        "buri",
-        "borr",
-        "bestla",
-        "ask-embla",
-        "ginnungagap"
-      ],
-      "bonus": {
-        "type": "xp",
-        "val": 0.06
-      },
-      "titre": "Witness of the Dawn"
-    },
-    {
-      "id": "world-tree",
-      "nom": "The Roots of the Tree",
-      "cartes": [
-        "yggdrasil",
-        "nidhogg",
-        "ratatosk",
-        "mimisbrunnr",
-        "nornes",
-        "mimir"
-      ],
-      "bonus": {
-        "type": "coeur",
-        "val": 1
-      },
-      "titre": "Keeper of the Tree"
-    },
-    {
-      "id": "thors-household",
-      "nom": "Thor's Household",
-      "cartes": [
-        "thor",
-        "sif",
-        "magni",
-        "modi",
-        "brokk-eitri",
-        "thrym",
-        "utgarda-loki"
-      ],
-      "bonus": {
-        "type": "dmg",
-        "val": 0.04
-      },
-      "titre": "Hammer-Bearer"
-    },
-    {
-      "id": "ragnarok-set",
-      "nom": "The Twilight of the Gods",
-      "cartes": [
-        "ragnarok",
-        "bifrost",
-        "surt",
-        "fenrir",
-        "jormungand",
-        "garm",
-        "skoll-hati",
-        "heimdall",
-        "vidar",
-        "vali",
-        "magni",
-        "modi"
-      ],
-      "bonus": {
-        "type": "xp",
-        "val": 0.08
-      },
-      "titre": "Survivor of Ragnarok"
-    },
-    {
-      "id": "volsung-saga",
-      "nom": "The Heroes of the North",
-      "cartes": [
-        "sigmund",
-        "signy",
-        "sigurd",
-        "regin",
-        "fafnir",
-        "brynhild",
-        "gudrun",
-        "gunnar",
-        "atli",
-        "volund",
-        "hervor",
-        "angantyr"
-      ],
-      "bonus": {
-        "type": "monnaie",
-        "val": 0.06
-      },
-      "titre": "Saga-Teller"
-    }
-  ],
-  "paquets": [
-    {
-      "id": "gods",
-      "nom": "Gods of the North",
-      "desc": "The Aesir and the Vanir, the gods of Asgard and Vanaheim.",
-      "groupes": [
-        "Aesir",
-        "Vanir"
-      ]
-    },
-    {
-      "id": "monsters",
-      "nom": "Giants and Beasts",
-      "desc": "Giants, wolves, serpents and other creatures that threaten the gods.",
-      "groupes": [
-        "Giant",
-        "Creature"
-      ]
-    },
-    {
-      "id": "fates",
-      "nom": "Fates, Dwarves and Mortals",
-      "desc": "The Norns, the dwarf smiths, the first humans, and those who stand between worlds.",
-      "groupes": [
-        "Norn",
-        "Dwarf",
-        "Human",
-        "Other"
-      ]
-    }
-  ]
+  "surt": {
+   "type": "malediction",
+   "nom": "Fire of Muspell",
+   "desc": "Every fourth question has half the time, as the fire giant's flames sweep over the worlds and burn them down."
+  },
+  "nidhogg-reborn": {
+   "type": "regen",
+   "nom": "Corpse-Feeder",
+   "desc": "He heals 15% health after you miss twice in a row, for the dragon that sucks the dead and flies on."
+  },
+  "fafnir": {
+   "type": "regen",
+   "nom": "Hoard-Brooder",
+   "desc": "He heals 15% health after you miss twice in a row, for the dragon who lies on his gold and will not be moved from it."
+  }
+ },
+ "reliques": [
+  {
+   "id": "mimirs-draught",
+   "nom": "Draught from Mimir's Well",
+   "boss": "ymir",
+   "tier": 0,
+   "desc": "Mimir guards a well at the root of Yggdrasil that runs through the land of the frost giants, the people of Ymir. Whoever drinks from it gains great knowledge.",
+   "source": "Snorri's Edda, Gylfaginning ch. 15; Poetic Edda, Voluspa st. 28",
+   "effet": {
+    "xp": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "s": "#c5ccd8",
+     "b": "#5fb4e6",
+     "w": "#e8f6ff",
+     "d": "#4a4f5c",
+     "k": "#2b2f3a"
+    },
+    "grid": [
+     "................",
+     "................",
+     "...ssssssssss...",
+     "...swwwwwwwws...",
+     "...sbwwbbbbbs...",
+     "...sbwwbbbbbs...",
+     "...sbbbbbbbbs...",
+     "...sbbbbbbbks...",
+     "....ssssssss....",
+     ".....ssssss.....",
+     "......ssss......",
+     ".......ss.......",
+     ".......ss.......",
+     "......dddd......",
+     ".....dddddd.....",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "odins-eye",
+   "nom": "Odin's Pledged Eye",
+   "boss": "ymir",
+   "tier": 3,
+   "desc": "Odin gave one of his eyes to Mimir as the price of a drink from the well. The seeress says it lies hidden in the well, and that Mimir drinks mead from the Father of the Slain's pledge each morning.",
+   "source": "Poetic Edda, Voluspa st. 28; Snorri's Edda, Gylfaginning ch. 15",
+   "effet": {
+    "astuce": 1
+   },
+   "pixel": {
+    "palette": {
+     "k": "#20242c",
+     "w": "#e8eef5",
+     "f": "#4fb5e6",
+     "p": "#101418",
+     "a": "#4fd1a0"
+    },
+    "grid": [
+     "................",
+     "................",
+     "................",
+     "................",
+     "....kkkkkkkk....",
+     "..kwwffffffwwk..",
+     ".kwwwfwppffwwwk.",
+     ".kwwwwppppfwwwk.",
+     ".kwwwfppppfwwwk.",
+     ".kwwwffppffwwwk.",
+     "..kwwffffffwwk..",
+     "....kkkkkkkk....",
+     ".......aa.......",
+     ".......aa.......",
+     ".......aa.......",
+     ".......a........"
+    ]
+   }
+  },
+  {
+   "id": "utgarda-horn",
+   "nom": "Utgarda-Loki's Drinking Horn",
+   "boss": "utgarda-loki",
+   "tier": 0,
+   "desc": "Utgarda-Loki's men told Thor to empty a horn in one, two or three draughts. Thor could not, for its tip was in the sea, and the ebb tides are the proof of his huge drinking.",
+   "source": "Snorri's Edda, Gylfaginning ch. 46",
+   "effet": {
+    "temps": 1
+   },
+   "pixel": {
+    "palette": {
+     "s": "#c5ccd8",
+     "b": "#5fb4e6",
+     "w": "#e8f6ff",
+     "i": "#e6dcc2",
+     "d": "#9a8c6a",
+     "k": "#5a4e36"
+    },
+    "grid": [
+     "................",
+     "...........sssss",
+     "..........wsbwbs",
+     "..........wiiiii",
+     "..........wiiiii",
+     "..........wiiiii",
+     "..........wiiiid",
+     ".........wiiiiid",
+     ".........wiiiid.",
+     "........wiiiidd.",
+     "........wiiidd..",
+     ".......wiiidd...",
+     ".....iwiiidd....",
+     "...iiiiidd......",
+     "..kkdddd........",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "megingjord",
+   "nom": "Megingjord",
+   "boss": "utgarda-loki",
+   "tier": 3,
+   "desc": "The belt of strength that doubles Thor's might when he girds it. He wears it together with his iron gloves and his hammer Mjolnir.",
+   "source": "Snorri's Edda, Gylfaginning ch. 21",
+   "effet": {
+    "dmg": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "w": "#6b4423",
+     "h": "#8a5a2f",
+     "g": "#e0b73a",
+     "s": "#c5ccd8",
+     "k": "#3a2412"
+    },
+    "grid": [
+     "................",
+     "................",
+     ".....gggggg.....",
+     ".....gkkkkg.....",
+     ".....gkggkg.....",
+     "hhhhhgkkkkghhhhh",
+     "wwwwwgkggkgwwwww",
+     "wswsggksgkggswsw",
+     "wswsggkggkggswsw",
+     "wwwwwgkggkgwwwww",
+     "kkkkkgkkkkgkkkkk",
+     ".....gkggkg.....",
+     ".....gkkkkg.....",
+     ".....gggggg.....",
+     "................",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "hymirs-hook",
+   "nom": "Ox-Head Hook",
+   "boss": "jormungand",
+   "tier": 0,
+   "desc": "Thor fished for the World Serpent using the head of Hymir's best ox as bait. The serpent bit, and Thor hauled it up to the boat's side before Hymir cut the line.",
+   "source": "Poetic Edda, Hymiskvida st. 21-24; Snorri's Edda, Gylfaginning ch. 48",
+   "effet": {
+    "crit": 0.03
+   },
+   "pixel": {
+    "palette": {
+     "s": "#c5ccd8",
+     "d": "#6e7684",
+     "r": "#8a5a2f",
+     "i": "#e6dcc2",
+     "k": "#2b2f3a",
+     "h": "#e8f6ff"
+    },
+    "grid": [
+     "........r.......",
+     "..i.....r....i..",
+     "...ii...r...ii..",
+     ".....iiiiiii....",
+     ".....ikiiiki....",
+     ".....iiiiiii....",
+     ".....idddddi....",
+     "......dkdkd.....",
+     "........s.......",
+     "........s.......",
+     "...sh...s.......",
+     "....sd..s.......",
+     ".....s..ss......",
+     ".....s..ss......",
+     "......sss.......",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "mjolnir",
+   "nom": "Mjolnir",
+   "boss": "jormungand",
+   "tier": 3,
+   "desc": "The hammer forged by the dwarf brothers Brokk and Eitri, always returning to Thor's hand. At Ragnarok Thor kills the World Serpent with it and then dies of its venom.",
+   "source": "Snorri's Edda, Skaldskaparmal ch. 35; Gylfaginning ch. 51; Poetic Edda, Voluspa st. 56",
+   "effet": {
+    "dmg": 0.08
+   },
+   "pixel": {
+    "palette": {
+     "s": "#c5ccd8",
+     "d": "#6e7684",
+     "k": "#2b2f3a",
+     "w": "#6b4423",
+     "g": "#e0b73a",
+     "h": "#e8f6ff"
+    },
+    "grid": [
+     "................",
+     "................",
+     "..kkkkkkkkkkkk..",
+     "..khhhhgghhhhk..",
+     "..kssssggssssk..",
+     "..kssssggssssk..",
+     "..kddddggddddk..",
+     "..kkkkkkkkkkkk..",
+     ".......ww.......",
+     ".......ww.......",
+     ".......wk.......",
+     ".......ww.......",
+     ".......wk.......",
+     ".......ww.......",
+     ".......gg.......",
+     ".......kk......."
+    ]
+   }
+  },
+  {
+   "id": "dromi",
+   "nom": "Chain Dromi",
+   "boss": "fenrir",
+   "tier": 0,
+   "desc": "The gods bound Fenrir twice, first with the chain Leyding, then with the stronger Dromi. He broke both, and only then did they send for the dwarves' ribbon.",
+   "source": "Snorri's Edda, Gylfaginning ch. 34",
+   "effet": {
+    "monnaie": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "s": "#c5ccd8",
+     "d": "#6e7684",
+     "k": "#2b2f3a",
+     "h": "#e8f6ff"
+    },
+    "grid": [
+     "................",
+     ".hhhhhh.........",
+     ".s....s.........",
+     ".d...hhhh.......",
+     ".dddds..s.......",
+     ".....s..s.......",
+     ".....s..s.......",
+     ".....s.hhhhhh...",
+     ".....dds....s...",
+     ".......s...hhhh.",
+     ".......dddds..s.",
+     "...........s..s.",
+     "...........s..s.",
+     "...........s..s.",
+     "...........dddd.",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "gleipnir",
+   "nom": "Gleipnir",
+   "boss": "fenrir",
+   "tier": 3,
+   "desc": "The thin ribbon made by dwarves from six things: the sound of a cat's footfall, a woman's beard, the roots of a mountain, a bear's sinews, a fish's breath and a bird's spittle. Fenrir let it be put on him only because Tyr laid his hand in his mouth.",
+   "source": "Snorri's Edda, Gylfaginning ch. 34",
+   "effet": {
+    "crit": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "a": "#4fd1a0",
+     "b": "#5fb4e6",
+     "w": "#e8f6ff",
+     "d": "#2e7d6a"
+    },
+    "grid": [
+     "................",
+     "................",
+     "................",
+     "................",
+     ".........w......",
+     "........aa......",
+     ".......abba.....",
+     ".....wab..a...w.",
+     ".....ab.wab...a.",
+     "....ab..ab...ad.",
+     "...ab..ab...ab..",
+     ".wab...ba.wab...",
+     ".ab.....baab....",
+     ".d.......bb.....",
+     "................",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "andvaranaut",
+   "nom": "Andvaranaut, the Cursed Ring",
+   "boss": "fafnir",
+   "tier": 0,
+   "desc": "The dwarf Andvari hid this ring from Loki and laid a curse on it: whoever owns it will die. It passed from Hreidmar to Fafnir, who guarded it on Gnita Heath, and then to Sigurd.",
+   "source": "Poetic Edda, Reginsmal, Fafnismal; Snorri's Edda, Skaldskaparmal, ch. 39-40",
+   "effet": {
+    "monnaie": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "g": "#e0b73a",
+     "h": "#fff3c4",
+     "d": "#9c7a1a",
+     "k": "#3a2a0c",
+     "r": "#c0283a",
+     "p": "#ff8a8a"
+    },
+    "grid": [
+     "................",
+     "......kkkk......",
+     ".....krprrk.....",
+     ".....krrrrk.....",
+     ".....kddddk.....",
+     ".....kggggk.....",
+     "....khhhhhgk....",
+     "...khhkkkkggk...",
+     "..kggk....kggk..",
+     "..kggk....kggk..",
+     "..kggk....kgdk..",
+     "..kggk....kddk..",
+     "...kggkkkkddk...",
+     "....kggggddk....",
+     ".....kkgdkk.....",
+     ".......kk......."
+    ]
+   }
+  },
+  {
+   "id": "gram",
+   "nom": "Gram, the Dragon-Slayer's Sword",
+   "boss": "fafnir",
+   "tier": 3,
+   "desc": "Regin reforged this blade from the shards of Sigmund's sword. Sigurd split an anvil with it, killed Fafnir from a pit, and later cut down the smith who made it.",
+   "source": "Poetic Edda, Reginsmal, Fafnismal; Volsunga saga, ch. 15-19",
+   "effet": {
+    "dmg": 0.07
+   },
+   "pixel": {
+    "palette": {
+     "s": "#c5ccd8",
+     "d": "#6e7684",
+     "h": "#e8f6ff",
+     "k": "#2b2f3a",
+     "g": "#e0b73a",
+     "w": "#6b4423",
+     "r": "#c0283a"
+    },
+    "grid": [
+     "..............ks",
+     ".............khs",
+     "............kssk",
+     "...........khsk.",
+     "..........kssk..",
+     ".........khsk...",
+     "..k.....kssk....",
+     ".kgk...khrk.....",
+     "..kgkkksrk......",
+     "...kgghsk.......",
+     "....kggk........",
+     "...kwkgk........",
+     "..kwk.kgk.......",
+     ".kwk...k........",
+     "kgk.............",
+     ".k.............."
+    ]
+   }
+  },
+  {
+   "id": "gjallarhorn",
+   "nom": "Gjallarhorn",
+   "boss": "surt",
+   "tier": 0,
+   "desc": "The horn of Heimdall, who blows it at the coming of Ragnarok so that all the gods wake and gather.",
+   "source": "Poetic Edda, Voluspa st. 46; Snorri's Edda, Gylfaginning ch. 51",
+   "effet": {
+    "temps": 1
+   },
+   "pixel": {
+    "palette": {
+     "g": "#e0b73a",
+     "i": "#e6dcc2",
+     "d": "#9a8c6a",
+     "s": "#c5ccd8",
+     "k": "#5a4e36",
+     "h": "#fff3c4",
+     "y": "#b8862a"
+    },
+    "grid": [
+     "................",
+     "...........sssss",
+     ".........hgggggg",
+     "..........hggggg",
+     "..........hggggg",
+     "..........hsssgg",
+     ".........hgsssgy",
+     ".........hgsssgy",
+     ".........hggggy.",
+     "........hgggggy.",
+     ".......hsssggy..",
+     "......hhsssgy...",
+     ".....ssgssyy....",
+     "...gsssgyy......",
+     "..kyyyyy........",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "surtrs-sword",
+   "nom": "Surtr's Flaming Sword",
+   "boss": "surt",
+   "tier": 3,
+   "desc": "Surtr comes from the south with fire, and his sword shines brighter than the sun. With it he and the sons of Muspell ride over Bifrost, which breaks beneath them, and burn the whole world.",
+   "source": "Poetic Edda, Voluspa st. 52; Snorri's Edda, Gylfaginning ch. 51",
+   "effet": {
+    "dmg": 0.07
+   },
+   "pixel": {
+    "palette": {
+     "f": "#ff7a1a",
+     "y": "#ffd23a",
+     "r": "#d6361a",
+     "s": "#c5ccd8",
+     "k": "#2b2f3a",
+     "w": "#6b4423"
+    },
+    "grid": [
+     ".......yf.......",
+     ".......yf.......",
+     "......yyff......",
+     "......ryf.......",
+     ".......yfr......",
+     ".....r.yf.......",
+     "......fyf.r.....",
+     ".......yff......",
+     "......ryf.......",
+     ".......yf.......",
+     ".......yf.......",
+     "...rkkkkkkkkr...",
+     ".......ww.......",
+     ".......kw.......",
+     ".......ww.......",
+     ".......rr......."
+    ]
+   }
+  },
+  {
+   "id": "idunns-apples",
+   "nom": "Idunn's Apples",
+   "boss": "nidhogg-reborn",
+   "tier": 0,
+   "desc": "The goddess Idunn keeps the apples that the gods eat whenever they grow old, which makes them young again. They stay young until Ragnarok.",
+   "source": "Snorri's Edda, Gylfaginning ch. 26; Skaldskaparmal ch. 1",
+   "effet": {
+    "coeur": 1
+   },
+   "pixel": {
+    "palette": {
+     "y": "#e0b73a",
+     "g": "#f6df7a",
+     "h": "#fff7cf",
+     "l": "#4fd1a0",
+     "w": "#6b4423",
+     "o": "#b8862a"
+    },
+    "grid": [
+     "................",
+     "........w.lll...",
+     "..h.....wllll...",
+     "........wlll....",
+     ".......ow.......",
+     ".....yyyyyyy....",
+     "....yyggyyyyy...",
+     "...yyhhyyyyyyy..",
+     "...yyhhyyyyyyy..",
+     "...yghyyyyyyyy..",
+     "...yyyyyyyyyoy..",
+     "...yyyyyyyyoyy..",
+     "....yyyyyyyoy...",
+     ".....yyyyooo.h..",
+     "........o.o.....",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "golden-tablets",
+   "nom": "Golden Game Pieces",
+   "boss": "nidhogg-reborn",
+   "tier": 3,
+   "desc": "After the world rises again, the gods who survive find the golden game pieces in the grass, the same ones the poem says they owned in days of old.",
+   "source": "Poetic Edda, Voluspa st. 61 (Voluspa st. 8 for the first golden age)",
+   "effet": {
+    "xp": 0.08
+   },
+   "pixel": {
+    "palette": {
+     "g": "#e0b73a",
+     "h": "#fff3c4",
+     "d": "#9c7a1a",
+     "k": "#4a3a10",
+     "e": "#2e7d3a",
+     "l": "#4fd1a0"
+    },
+    "grid": [
+     "................",
+     "................",
+     "................",
+     "........hhhhhd..",
+     "........hggggd..",
+     "........hgkdgd..",
+     "..hhhhhdhgddkd..",
+     "..hggggdhgddgd..",
+     "..hgkdgdhgddkd..",
+     "..hgddgdhgdkgd..",
+     "..hgdkgdhggggd..",
+     "..hggggddddddd..",
+     "leddddddlelelele",
+     "eeeeeeeeeeeeeeee",
+     "eeeeeeeeeeeeeeee",
+     "eeeeeeeeeeeeeeee"
+    ]
+   }
+  }
+ ],
+ "fin": {
+  "titre": "The New Dawn",
+  "texte": "The fire has died and the sea has closed over the ruins. Then the earth rises from the water, green again, and an eagle flies over the waterfalls, hunting fish on the mountain.\n\nThe surviving gods meet on the plain of Idavollr: **Vidar** and **Vali**, sons of Odin who were spared by the flames, and **Modi** and **Magni**, who now hold Mjolnir. **Baldr** and **Hod** return from Hel, no longer enemies, and dwell together in the hall of Hropt, a name of Odin.\n\nIn the wood of Hoddmimir, **Lif** and **Lifthrasir** step out. They fed on the morning dew while the world burned, and from them the new people will come. A new sun, daughter of the old one, climbs the sky.\n\nIn the grass the gods find the **golden game pieces** they played with in the beginning.\n\nThen a shadow crosses the plain. From the dark Nidafjoll the dragon **Nidhogg** comes flying, with corpses in his wings. The seeress says no more about him, and the poem does not tell us whether he is beaten. The fight is the game's own. And the seeress sinks.",
+  "titre_ultime": "Witness of the New Dawn",
+  "source": "Poetic Edda, Voluspa st. 59-66; Vafthrudnismal st. 44-51; Snorri's Edda, Gylfaginning ch. 53"
+ },
+ "cartes": [
+  {
+   "id": "odin",
+   "rarete": "legendary"
+  },
+  {
+   "id": "frigg",
+   "rarete": "epic"
+  },
+  {
+   "id": "thor",
+   "rarete": "legendary"
+  },
+  {
+   "id": "sif",
+   "rarete": "rare"
+  },
+  {
+   "id": "loki",
+   "rarete": "legendary"
+  },
+  {
+   "id": "sigyn",
+   "rarete": "common"
+  },
+  {
+   "id": "baldr",
+   "rarete": "epic"
+  },
+  {
+   "id": "nanna",
+   "rarete": "common"
+  },
+  {
+   "id": "hod",
+   "rarete": "common"
+  },
+  {
+   "id": "tyr",
+   "rarete": "epic"
+  },
+  {
+   "id": "heimdall",
+   "rarete": "epic"
+  },
+  {
+   "id": "bragi",
+   "rarete": "rare"
+  },
+  {
+   "id": "idunn",
+   "rarete": "rare"
+  },
+  {
+   "id": "vidar",
+   "rarete": "epic"
+  },
+  {
+   "id": "vali",
+   "rarete": "common"
+  },
+  {
+   "id": "forseti",
+   "rarete": "common"
+  },
+  {
+   "id": "ull",
+   "rarete": "rare"
+  },
+  {
+   "id": "hermod",
+   "rarete": "rare"
+  },
+  {
+   "id": "njord",
+   "rarete": "epic"
+  },
+  {
+   "id": "freyr",
+   "rarete": "epic"
+  },
+  {
+   "id": "freyja",
+   "rarete": "legendary"
+  },
+  {
+   "id": "skadi",
+   "rarete": "rare"
+  },
+  {
+   "id": "gerd",
+   "rarete": "common"
+  },
+  {
+   "id": "hel",
+   "rarete": "legendary"
+  },
+  {
+   "id": "fenrir",
+   "rarete": "legendary"
+  },
+  {
+   "id": "jormungand",
+   "rarete": "legendary"
+  },
+  {
+   "id": "sleipnir",
+   "rarete": "epic"
+  },
+  {
+   "id": "huginn-muninn",
+   "rarete": "rare"
+  },
+  {
+   "id": "ymir",
+   "rarete": "mythic"
+  },
+  {
+   "id": "audhumla",
+   "rarete": "rare"
+  },
+  {
+   "id": "buri",
+   "rarete": "common"
+  },
+  {
+   "id": "borr",
+   "rarete": "common"
+  },
+  {
+   "id": "bestla",
+   "rarete": "common"
+  },
+  {
+   "id": "surt",
+   "rarete": "legendary"
+  },
+  {
+   "id": "mimir",
+   "rarete": "epic"
+  },
+  {
+   "id": "thjazi",
+   "rarete": "rare"
+  },
+  {
+   "id": "thrym",
+   "rarete": "rare"
+  },
+  {
+   "id": "utgarda-loki",
+   "rarete": "epic"
+  },
+  {
+   "id": "aegir",
+   "rarete": "rare"
+  },
+  {
+   "id": "ran",
+   "rarete": "common"
+  },
+  {
+   "id": "nornes",
+   "rarete": "epic"
+  },
+  {
+   "id": "valkyries",
+   "rarete": "epic"
+  },
+  {
+   "id": "nidhogg",
+   "rarete": "epic"
+  },
+  {
+   "id": "ratatosk",
+   "rarete": "common"
+  },
+  {
+   "id": "kvasir",
+   "rarete": "rare"
+  },
+  {
+   "id": "brokk-eitri",
+   "rarete": "rare"
+  },
+  {
+   "id": "angrboda",
+   "rarete": "common"
+  },
+  {
+   "id": "farbauti",
+   "rarete": "common"
+  },
+  {
+   "id": "laufey",
+   "rarete": "common"
+  },
+  {
+   "id": "magni",
+   "rarete": "common"
+  },
+  {
+   "id": "modi",
+   "rarete": "common"
+  },
+  {
+   "id": "garm",
+   "rarete": "common"
+  },
+  {
+   "id": "ask-embla",
+   "rarete": "common"
+  },
+  {
+   "id": "skoll-hati",
+   "rarete": "common"
+  },
+  {
+   "id": "sigmund",
+   "rarete": "rare"
+  },
+  {
+   "id": "signy",
+   "rarete": "rare"
+  },
+  {
+   "id": "sigurd",
+   "rarete": "epic"
+  },
+  {
+   "id": "regin",
+   "rarete": "rare"
+  },
+  {
+   "id": "fafnir",
+   "rarete": "legendary"
+  },
+  {
+   "id": "brynhild",
+   "rarete": "epic"
+  },
+  {
+   "id": "gudrun",
+   "rarete": "rare"
+  },
+  {
+   "id": "gunnar",
+   "rarete": "common"
+  },
+  {
+   "id": "atli",
+   "rarete": "common"
+  },
+  {
+   "id": "volund",
+   "rarete": "epic"
+  },
+  {
+   "id": "hervor",
+   "rarete": "rare"
+  },
+  {
+   "id": "angantyr",
+   "rarete": "common"
+  }
+ ],
+ "cartes_extra": [
+  {
+   "id": "yggdrasil",
+   "nom": "Yggdrasil",
+   "rarete": "mythic",
+   "texte": "The great ash that holds up the nine worlds, with the Norns tending its roots and a dragon gnawing at them.",
+   "image": "lecon:yggdrasil",
+   "bonus": "xp"
+  },
+  {
+   "id": "ginnungagap",
+   "nom": "Ginnungagap",
+   "rarete": "mythic",
+   "texte": "The yawning gap between the fire of Muspell and the ice of Niflheim, where Ymir and the cow Audhumla came to be.",
+   "image": "lecon:creation",
+   "bonus": "temps"
+  },
+  {
+   "id": "bifrost",
+   "nom": "Bifrost",
+   "rarete": "mythic",
+   "texte": "The burning rainbow bridge between Asgard and Midgard, watched by Heimdall, which breaks when Surtr's host rides over it.",
+   "image": "lecon:heimdall",
+   "bonus": "crit"
+  },
+  {
+   "id": "ragnarok",
+   "nom": "Ragnarok",
+   "rarete": "mythic",
+   "texte": "The fate of the powers: the great battle where the gods fight the giants and monsters, and the world sinks, then rises green.",
+   "image": "lecon:ragnarok",
+   "bonus": "dmg"
+  },
+  {
+   "id": "mimisbrunnr",
+   "nom": "Mimir's Well",
+   "rarete": "mythic",
+   "texte": "The well of wisdom at the root of Yggdrasil, where Odin left his eye to drink from its water.",
+   "image": "histoire:tete-mimir",
+   "bonus": "astuce"
+  }
+ ],
+ "sets": [
+  {
+   "id": "aesir",
+   "nom": "The Aesir",
+   "cartes": [
+    "odin",
+    "frigg",
+    "thor",
+    "baldr",
+    "tyr",
+    "heimdall",
+    "bragi",
+    "idunn",
+    "vidar"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.05
+   },
+   "titre": "Guest of Asgard"
+  },
+  {
+   "id": "vanir",
+   "nom": "The Vanir and Their Kin",
+   "cartes": [
+    "njord",
+    "freyr",
+    "freyja",
+    "gerd",
+    "skadi"
+   ],
+   "bonus": {
+    "type": "monnaie",
+    "val": 0.05
+   },
+   "titre": "Friend of Vanaheim"
+  },
+  {
+   "id": "loki-kin",
+   "nom": "Loki's Kin",
+   "cartes": [
+    "loki",
+    "angrboda",
+    "fenrir",
+    "jormungand",
+    "hel",
+    "sleipnir"
+   ],
+   "bonus": {
+    "type": "crit",
+    "val": 0.04
+   },
+   "titre": "Trickster's Heir"
+  },
+  {
+   "id": "jotnar",
+   "nom": "The Jotnar",
+   "cartes": [
+    "ymir",
+    "bestla",
+    "surt",
+    "thjazi",
+    "thrym",
+    "utgarda-loki",
+    "aegir",
+    "ran",
+    "skadi",
+    "gerd"
+   ],
+   "bonus": {
+    "type": "temps",
+    "val": 1
+   },
+   "titre": "Giant-Tamer"
+  },
+  {
+   "id": "first-beings",
+   "nom": "The First Beings",
+   "cartes": [
+    "ymir",
+    "audhumla",
+    "buri",
+    "borr",
+    "bestla",
+    "ask-embla",
+    "ginnungagap"
+   ],
+   "bonus": {
+    "type": "xp",
+    "val": 0.06
+   },
+   "titre": "Witness of the Dawn"
+  },
+  {
+   "id": "world-tree",
+   "nom": "The Roots of the Tree",
+   "cartes": [
+    "yggdrasil",
+    "nidhogg",
+    "ratatosk",
+    "mimisbrunnr",
+    "nornes",
+    "mimir"
+   ],
+   "bonus": {
+    "type": "coeur",
+    "val": 1
+   },
+   "titre": "Keeper of the Tree"
+  },
+  {
+   "id": "thors-household",
+   "nom": "Thor's Household",
+   "cartes": [
+    "thor",
+    "sif",
+    "magni",
+    "modi",
+    "brokk-eitri",
+    "thrym",
+    "utgarda-loki"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.04
+   },
+   "titre": "Hammer-Bearer"
+  },
+  {
+   "id": "ragnarok-set",
+   "nom": "The Twilight of the Gods",
+   "cartes": [
+    "ragnarok",
+    "bifrost",
+    "surt",
+    "fenrir",
+    "jormungand",
+    "garm",
+    "skoll-hati",
+    "heimdall",
+    "vidar",
+    "vali",
+    "magni",
+    "modi"
+   ],
+   "bonus": {
+    "type": "xp",
+    "val": 0.08
+   },
+   "titre": "Survivor of Ragnarok"
+  },
+  {
+   "id": "volsung-saga",
+   "nom": "The Heroes of the North",
+   "cartes": [
+    "sigmund",
+    "signy",
+    "sigurd",
+    "regin",
+    "fafnir",
+    "brynhild",
+    "gudrun",
+    "gunnar",
+    "atli",
+    "volund",
+    "hervor",
+    "angantyr"
+   ],
+   "bonus": {
+    "type": "monnaie",
+    "val": 0.06
+   },
+   "titre": "Saga-Teller"
+  }
+ ],
+ "paquets": [
+  {
+   "id": "gods",
+   "nom": "Gods of the North",
+   "desc": "The Aesir and the Vanir, the gods of Asgard and Vanaheim.",
+   "groupes": [
+    "Aesir",
+    "Vanir",
+    "God"
+   ]
+  },
+  {
+   "id": "monsters",
+   "nom": "Giants and Beasts",
+   "desc": "Giants, wolves, serpents and other creatures that threaten the gods.",
+   "groupes": [
+    "Giant",
+    "Creature"
+   ]
+  },
+  {
+   "id": "fates",
+   "nom": "Fates, Dwarves and Mortals",
+   "desc": "The Norns, the dwarf smiths, the first humans, and those who stand between worlds.",
+   "groupes": [
+    "Norn",
+    "Dwarf",
+    "Human",
+    "Other",
+    "People"
+   ]
+  },
+  {
+   "id": "relics",
+   "nom": "Relics and Wonders",
+   "desc": "Weapons and treasures, spells and oaths, far places and great events.",
+   "groupes": [
+    "Object",
+    "Spell",
+    "Place",
+    "Event",
+    "Cosmos"
+   ]
+  }
+ ]
 }

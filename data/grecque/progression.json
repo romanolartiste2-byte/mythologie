@@ -1,1225 +1,1241 @@
 {
-  "arbre": {
-    "nom": "The Olympian Laurel",
-    "intro": "Like a laurel wreath, each leaf you earn is a gift from the gods of Olympus, from Hesiod's Muses to Heracles' seat among the immortals.",
-    "noeuds": {
-      "r1a": {
-        "nom": "Muses' Whisper",
-        "desc": "+5% XP. The Muses breathed song into Hesiod on Mount Helicon."
-      },
-      "r1b": {
-        "nom": "Hephaestus' Forge",
-        "desc": "+5% damage. The smith god hammered out the weapons and armour of Olympus."
-      },
-      "r1c": {
-        "nom": "Gift of the Hours",
-        "desc": "+1 second per question. The Hours, daughters of Zeus and Themis, keep the seasons in order."
-      },
-      "r2a": {
-        "nom": "Mnemosyne's Memory",
-        "desc": "+5% XP. Memory is the mother of the nine Muses."
-      },
-      "r2b": {
-        "nom": "Apollo's Aim",
-        "desc": "+3% critical chance. Homer calls Apollo the god of the silver bow, who never misses far away."
-      },
-      "r2c": {
-        "nom": "Hestia's Hearth",
-        "desc": "+1 heart. The hearth fire was the heart of every Greek home."
-      },
-      "r3a": {
-        "nom": "Midas' Touch",
-        "desc": "+10% currency. In Ovid's tale, King Midas turned everything he touched into gold."
-      },
-      "r3b": {
-        "nom": "Cyclopes' Thunder",
-        "desc": "+10% damage. The Cyclopes forged Zeus's thunderbolt (Hesiod, Theogony)."
-      },
-      "r3c": {
-        "nom": "Delphic Oracle",
-        "desc": "+1 Insight. At Delphi, Apollo's priestess answered the questions of mortals."
-      },
-      "r4a": {
-        "nom": "Tyche's Favour",
-        "desc": "+10% card luck. Hesiod lists Tyche, Fortune, among the daughters of Oceanus."
-      },
-      "r4b": {
-        "nom": "Aegis of Athena",
-        "desc": "Shield: your first wrong answer in each fight costs no heart. Athena's aegis, Homer says, no thunderbolt could break."
-      },
-      "r4c": {
-        "nom": "Penelope's Loom",
-        "desc": "+2 seconds per question. Penelope bought time for years by unweaving her shroud each night (Odyssey)."
-      },
-      "r5a": {
-        "nom": "Prometheus' Fire",
-        "desc": "+10% XP. Prometheus carried fire to mankind hidden in a fennel stalk (Hesiod)."
-      },
-      "r5b": {
-        "nom": "Ambrosia",
-        "desc": "Second wind: every 5-hit combo heals 1 heart. Ambrosia is the food of the gods in Homer."
-      },
-      "r5c": {
-        "nom": "Golden Apple of the Hesperides",
-        "desc": "+1 heart. Gaia's wedding gift to Hera grew in a distant garden guarded by a dragon."
-      },
-      "cap": {
-        "nom": "Seat on Olympus",
-        "desc": "+15% damage and +5% XP. Heracles, after his trials, was welcomed among the gods and married Hebe."
-      }
-    }
-  },
-  "boss_secret": {
-    "id": "gigantes",
-    "nom": "The Giants",
-    "sous": "Sons of Gaia · The Last Rebellion",
-    "cri": "Earth bore us from the blood of Uranus. No god can kill us. Are you only a mortal?",
-    "titre": "Giant-Slayer",
-    "image": "boss:gigantes",
-    "intro": "After the old Titans and the monster Typhon comes the last war for the throne of Zeus. In Hesiod, the Giants rose from the blood of Uranus that fell on Gaia, born already in armour with long spears. Apollodorus adds an oracle: the gods could not destroy them without the help of a mortal. Pindar (Nemean 1) has Tiresias foretell that Heracles would fight beside the gods on the plain of Phlegra and then win eternal peace on Olympus, so this app follows Pindar's timing in the age of heroes, though Apollodorus places the battle earlier. You are that mortal ally.",
-    "source": "Hesiod, Theogony 183-187; Apollodorus, Library 1.6.1-2; Pindar, Nemean 1.67-72"
-  },
-  "pouvoirs": {
-    "kronos": {
-      "type": "malediction",
-      "nom": "Ouranos' Curse",
-      "desc": "Ouranos foretold that his sons would be punished and that vengeance would come, and the curse of fear followed Kronos: every fourth question you are rushed with half the time."
-    },
-    "python": {
-      "type": "rage",
-      "nom": "Wounded Coils",
-      "desc": "Struck by Apollo's arrow, the serpent writhed and thrashed in agony in the Homeric Hymn, so below half health Python lashes out and you lose 3 seconds per question."
-    },
-    "hydra": {
-      "type": "regen",
-      "nom": "Heads That Grow Back",
-      "desc": "When one head was cut off, two grew in its place until Iolaus burned the stumps, so after you miss twice in a row the Hydra heals 15% of its health."
-    },
-    "polyphemus": {
-      "type": "illusion",
-      "nom": "Nobody",
-      "desc": "Odysseus fooled the Cyclops with a false name, and now Polyphemus fools you: the answers shuffle once, 1.5 seconds after they appear."
-    },
-    "typhon": {
-      "type": "rage",
-      "nom": "Storm of a Hundred Heads",
-      "desc": "Hesiod's Typhon had a hundred snake heads and fire in his eyes, and when he is hurt below half health the storm breaks and costs you 3 seconds per question."
-    },
-    "gigantes": {
-      "type": "armure",
-      "nom": "Unkillable by the Gods",
-      "desc": "The oracle said no god could kill the Giants, so your first 3 hits only do half damage."
-    },
-    "sphinx": {
-      "type": "illusion",
-      "nom": "The Riddle",
-      "desc": "The Sphinx never asked a plain question, and her riddle hid its answer in the words, so the answers shuffle once, 1.5 seconds after they appear."
-    }
-  },
-  "reliques": [
-    {
-      "id": "swaddled-stone",
-      "nom": "The Swaddled Stone",
-      "boss": "kronos",
-      "tier": 0,
-      "desc": "Rhea gave Kronos a great stone wrapped in baby clothes, and he swallowed it thinking it was her newborn Zeus. Later Zeus set the stone at Pytho, under Parnassus, as a marvel for mortals to see.",
-      "source": "Hesiod, Theogony 485-500",
-      "effet": {
-        "xp": 0.05
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "b": "#8f949a",
-          "c": "#c9ced4",
-          "d": "#efe3c4",
-          "e": "#b79a63"
-        },
-        "grid": [
-          "................",
-          "................",
-          "...........oo...",
-          ".....ooooooedo..",
-          "....obbbbbbddeo.",
-          "...occcccbbdddo.",
-          "..obcccccddedbo.",
-          "..obccccdeedbeo.",
-          "..obbbbdeedeebo.",
-          "..obbddedbeebbo.",
-          "..obdeedbebbbbo.",
-          "..odeedeebbbbbo.",
-          "..oedbeebbbbbo..",
-          "...ooebbbbbbo...",
-          ".....ooooooo....",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "kronos-sickle",
-      "nom": "Kronos' Sickle",
-      "boss": "kronos",
-      "tier": 3,
-      "desc": "Gaia made a great sickle of grey adamant and gave it to her sons. Kronos took it in his left hand and, with his right, cut off the genitals of Uranus, ending his reign.",
-      "source": "Hesiod, Theogony 161-181",
-      "effet": {
-        "dmg": 0.07
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "b": "#9aa3ad",
-          "c": "#e4eaf0",
-          "w": "#6b4423",
-          "g": "#e5b93c"
-        },
-        "grid": [
-          ".....ooooo......",
-          "....occccco.....",
-          "...ocbbbbbco....",
-          "..ocbbbbbbbco...",
-          ".ocbbbooobbbco..",
-          "ocbbbo...obbbco.",
-          "ocbbo.....obbco.",
-          "ocbbo.....obbco.",
-          "ocbbo......obbo.",
-          "ocbbbo....obbbo.",
-          ".ocoo.....ogggo.",
-          "..o........owwo.",
-          "..........owwwo.",
-          "..........owwo..",
-          "..........owwo..",
-          "..........oggo.."
-        ]
-      }
-    },
-    {
-      "id": "tortoise-lyre",
-      "nom": "The Tortoise-Shell Lyre",
-      "boss": "python",
-      "tier": 0,
-      "desc": "On the day he was born, Hermes made the first lyre from a tortoise shell, with strings and arms of reed. He later gave it to Apollo, who made it the instrument of his songs.",
-      "source": "Homeric Hymn to Hermes 24-61, 475-512",
-      "effet": {
-        "xp": 0.06
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "m": "#8a5a2b",
-          "n": "#5c3a1c",
-          "g": "#f0c33c",
-          "i": "#f4ecd6"
-        },
-        "grid": [
-          "................",
-          "....o.......o...",
-          "...ogooooooogo..",
-          "...ogggggggggo..",
-          "..oggoioioioggo.",
-          "..ogooioioioogo.",
-          "..ogooioioioogo.",
-          "..ogooioioioogo.",
-          "..ogooioioioogo.",
-          "...ogoioioiogo..",
-          "...ogmimimimgo..",
-          "...ogmmnmmmmgo..",
-          "...ommnmmmmmmo..",
-          "....ommmmnmmo...",
-          "....ommmmmmmo...",
-          ".....ooomooo...."
-        ]
-      }
-    },
-    {
-      "id": "silver-bow",
-      "nom": "Apollo's Silver Bow",
-      "boss": "python",
-      "tier": 3,
-      "desc": "Homer calls Apollo the lord of the silver bow. In the Homeric Hymn to Apollo, he kills the great serpent at Delphi with an arrow and founds his oracle there.",
-      "source": "Iliad 1.37-52; Homeric Hymn to Apollo 300-374",
-      "effet": {
-        "dmg": 0.06
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "b": "#d6dde5",
-          "s": "#f4ecd6",
-          "w": "#b0793a",
-          "g": "#f0c33c"
-        },
-        "grid": [
-          "..........oobbo.",
-          "........oobbboso",
-          ".......obbooooso",
-          "......obbo...oso",
-          ".....obbo....oso",
-          ".....obo.....oso",
-          "...o.obo.....owo",
-          "..ogogboooooooso",
-          "..ogwwwwwwwwwgwo",
-          "...oooboooooooso",
-          ".....obo.....oso",
-          ".....obbo....oso",
-          "......obbo...oso",
-          ".......obbooooso",
-          "........oobbboso",
-          "..........oobbo."
-        ]
-      }
-    },
-    {
-      "id": "hydra-gall",
-      "nom": "Gall of the Hydra",
-      "boss": "hydra",
-      "tier": 0,
-      "desc": "After killing the Hydra of Lerna, Heracles dipped his arrows in its gall, and from then on every wound they made was deadly.",
-      "source": "Apollodorus, Library 2.5.2",
-      "effet": {
-        "crit": 0.04
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "v": "#7a5a38",
-          "k": "#b0793a",
-          "l": "#6bc24a",
-          "h": "#d7f5a8"
-        },
-        "grid": [
-          "................",
-          "................",
-          "......ooooo.o...",
-          ".....okkkkkolo..",
-          "......ovvvoolo..",
-          "......ovvvoolo..",
-          "......ovvvoolo..",
-          ".....ovvvvvoo...",
-          "...oovvhvvvvo...",
-          "..olvvhlllvvvo..",
-          "..olvvlllllvvo..",
-          "...ovlllllllvo..",
-          "...ovvlllllvvo..",
-          "....ovvlllvvo...",
-          ".....ovvvvvo....",
-          "......ooooo....."
-        ]
-      }
-    },
-    {
-      "id": "nemean-lion-skin",
-      "nom": "The Nemean Lion's Skin",
-      "boss": "hydra",
-      "tier": 3,
-      "desc": "Heracles' first labour was the lion of Nemea, whose hide no weapon could pierce. He strangled it and wore the skin as armour, its head as a helmet.",
-      "source": "Apollodorus, Library 2.5.1",
-      "effet": {
-        "coeur": 1
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "m": "#a8561f",
-          "t": "#e3b25a",
-          "k": "#2a1a10",
-          "n": "#7d3a1c",
-          "w": "#f4ecd6"
-        },
-        "grid": [
-          "................",
-          ".....ooooooo....",
-          "..o.ommmmmmmoo..",
-          ".omottmmmmmttmo.",
-          "..ottttmmmtttto.",
-          ".ommtttttttttmmo",
-          ".ommmtttttttmmmo",
-          "ommmmkktttkkmmmo",
-          ".ommtttttttttmmo",
-          ".ommtttnnntttmmo",
-          ".ommwttnnnttwmmo",
-          ".ommmwttkttwmmmo",
-          ".ommmtktktktmmo.",
-          "..oommtktktmmo..",
-          "....ommmmmmmo...",
-          ".....ooooooo...."
-        ]
-      }
-    },
-    {
-      "id": "wineskin-maron",
-      "nom": "The Wineskin of Maron",
-      "boss": "polyphemus",
-      "tier": 0,
-      "desc": "Maron, priest of Apollo, gave Odysseus strong dark wine in a goatskin. Odysseus offered it to Polyphemus, who drank until he fell asleep, and then the Greeks blinded him.",
-      "source": "Homer, Odyssey 9.196-215, 345-374",
-      "effet": {
-        "astuce": 1
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "v": "#a0703a",
-          "h": "#d9a868",
-          "g": "#e5b93c",
-          "r": "#a3202e",
-          "d": "#7a5028"
-        },
-        "grid": [
-          "................",
-          "......oooooo....",
-          ".....ovvvvvro...",
-          "......ovvvooro..",
-          "......ovvvooro..",
-          "..oo..ovvvooro..",
-          ".ovvoogggggovvo.",
-          "..ooovgggggvoo..",
-          "...ovvvvvvvvvo..",
-          "..ovvvhvvdvvvvo.",
-          "..ovvvhvvdvvvvo.",
-          "..ovvhvvvvdvvvo.",
-          "..oovvvvdvdvvo..",
-          ".ovvovvvvdvvvvo.",
-          ".ovvoovvvvvovvo.",
-          "..oo..ooooo.oo.."
-        ]
-      }
-    },
-    {
-      "id": "odysseus-bow",
-      "nom": "The Bow of Odysseus",
-      "boss": "polyphemus",
-      "tier": 3,
-      "desc": "Odysseus left his great bow at home in Ithaca. On his return, only he could string it and shoot an arrow through twelve axe heads, the test that began the end of Penelope's suitors.",
-      "source": "Homer, Odyssey 21.404-423",
-      "effet": {
-        "crit": 0.05
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "w": "#5a3a1c",
-          "v": "#8c5a2c",
-          "s": "#e9dec0",
-          "g": "#f0c33c",
-          "r": "#c8553d"
-        },
-        "grid": [
-          "...oooooo.......",
-          "..oswwwwwoo.....",
-          "..osoooowwvo....",
-          "..oso...owwvo...",
-          "..oso....owwvo..",
-          "..osooo...owwvo.",
-          "..osorro...ogvo.",
-          "..osoooooooogggo",
-          "..ossrrsssssgggo",
-          "..osoooooooogvo.",
-          "..oso.....owvvo.",
-          "..oso....owvvo..",
-          "..oso...owvvo...",
-          "..osoooowvvo....",
-          "..oswwwwwoo.....",
-          "...oooooo......."
-        ]
-      }
-    },
-    {
-      "id": "winged-sandals",
-      "nom": "Hermes' Winged Sandals",
-      "boss": "typhon",
-      "tier": 0,
-      "desc": "Hermes wears beautiful golden sandals that carry him over sea and endless land as swiftly as the wind. Perseus, for his quest against Medusa, receives winged sandals of his own from the nymphs.",
-      "source": "Homer, Odyssey 5.43-46; Apollodorus, Library 2.4.2",
-      "effet": {
-        "temps": 1
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "g": "#f0c33c",
-          "b": "#b0793a",
-          "i": "#f4ecd6",
-          "j": "#9fc7e0"
-        },
-        "grid": [
-          "...ooo..........",
-          ".oojiio.........",
-          "oiijijo.........",
-          "ojiijjo.........",
-          "ojjijjo.........",
-          "iijiijo.........",
-          "ooogggo.........",
-          "..obbbbo........",
-          "..oggggo........",
-          "..obbbbooooo....",
-          "..ogggggggggoo..",
-          "..ogggbbbbbbbgo.",
-          "..ogggggggggggo.",
-          "...oooooooooooo.",
-          "..obbbbbbbbbbbbo",
-          "..obbbbbbbbbbbo."
-        ]
-      }
-    },
-    {
-      "id": "thunderbolt",
-      "nom": "The Thunderbolt of Zeus",
-      "boss": "typhon",
-      "tier": 3,
-      "desc": "The Cyclopes, freed by Zeus, gave him thunder, lightning and the thunderbolt. With it he struck Typhon down, scorching the earth and boiling the sea, and hurled him into Tartarus.",
-      "source": "Hesiod, Theogony 501-506, 853-868",
-      "effet": {
-        "dmg": 0.08
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "g": "#d98a1c",
-          "y": "#f7d94c",
-          "w": "#fff6c8",
-          "u": "#6fb4d8"
-        },
-        "grid": [
-          ".........oggo...",
-          ".........oygo.o.",
-          "........ogyo.ouo",
-          "..o....ogwwo..o.",
-          ".ouo..ogwyo.....",
-          "..o...owwgooo...",
-          ".....ogwyyyggo..",
-          "....ogwyyyyggo..",
-          "...oggggyyggo...",
-          ".o..ooogyggo....",
-          "ouo...ogygo.....",
-          ".o....oygo....o.",
-          ".....oggo....ouo",
-          ".....ogo......o.",
-          "......o.........",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "heracles-arrows",
-      "nom": "The Arrows of Heracles",
-      "boss": "gigantes",
-      "tier": 0,
-      "desc": "In the Gigantomachy, Heracles shot Alcyoneus with an arrow, and his arrows finished off many other Giants. Pindar foretells Heracles' arrows defiling the Giants' hair with dust.",
-      "source": "Apollodorus, Library 1.6.1-2; Pindar, Nemean 1.67-69",
-      "effet": {
-        "dmg": 0.05
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "s": "#7a5028",
-          "b": "#c58a42",
-          "h": "#f0c33c",
-          "f": "#c8553d"
-        },
-        "grid": [
-          "ffo........obbbo",
-          "ffo.......obbhbo",
-          "offo.......obbbo",
-          "offso......osbo.",
-          ".oosso....osso..",
-          "...osso..osso...",
-          "....ossoosso....",
-          ".....osssso.....",
-          "......osso......",
-          ".....osssso.....",
-          "....ossoosso....",
-          "...osso..osso...",
-          ".oosso....ossoo.",
-          "offso......obbbo",
-          "fffo.......obhbo",
-          "ffo........obbbo"
-        ]
-      }
-    },
-    {
-      "id": "helm-of-darkness",
-      "nom": "The Helm of Hades",
-      "boss": "gigantes",
-      "tier": 3,
-      "desc": "Hades owns a helm that makes its wearer invisible, made by the Cyclopes. Athena put it on in the Iliad to hide from Ares, and in the Gigantomachy Hermes wore it to kill the Giant Hippolytus.",
-      "source": "Homer, Iliad 5.844-845; Apollodorus, Library 1.2.1, 1.6.2",
-      "effet": {
-        "astuce": 1
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "k": "#2c2c3a",
-          "h": "#70708a",
-          "e": "#6fe0ff",
-          "v": "#5a3f8a",
-          "b": "#b0793a"
-        },
-        "grid": [
-          "....ovvvvvvo....",
-          "...ovvvvvvvvo...",
-          "....ovvvvvvo....",
-          "....ohkkkkkko...",
-          "...ohkkkkkkkko..",
-          "..ohkkkkkkkkkko.",
-          "..ohkkkkkkkkkko.",
-          ".obbbbbbbbbbbbo.",
-          ".obbbbbbbbbbbbo.",
-          "..okeeekkeeeko..",
-          "..oheeekkeeeko..",
-          "..ohkkkkkkkkko..",
-          "..ohkkkhhkkkko..",
-          "..ohkkkhhkkkko..",
-          "..okhkkkkkkko...",
-          "...ooooooooo...."
-        ]
-      }
-    },
-    {
-      "id": "sown-teeth",
-      "nom": "The Dragon's Teeth",
-      "boss": "sphinx",
-      "tier": 0,
-      "desc": "Athena told Cadmus to pull the teeth from the dragon of Ares and sow them in the ground. Armed men rose from the earth, and the survivors became the first families of Thebes.",
-      "source": "Apollodorus, Library 3.4.1",
-      "effet": {
-        "temps": 1
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "i": "#f4ecd6",
-          "s": "#c9b98f",
-          "d": "#7a5028",
-          "e": "#a0703a"
-        },
-        "grid": [
-          "........o.......",
-          ".......oio......",
-          "...o...oio......",
-          "..oio..oio..o...",
-          "..oio..oio.oso..",
-          "..oio.oiisooso..",
-          "..oio.oiisooso..",
-          "..oio.oiisooso..",
-          ".oiisooiisoiiso.",
-          ".oiisooiisoiiso.",
-          ".oiisoiiiisiiso.",
-          "odddeddddeddddeo",
-          "oddeddddeddddedo",
-          "odeddddeddddeddo",
-          ".oooooooooooooo.",
-          "................"
-        ]
-      }
-    },
-    {
-      "id": "necklace-of-harmonia",
-      "nom": "The Necklace of Harmonia",
-      "boss": "sphinx",
-      "tier": 3,
-      "desc": "Hephaestus made a golden necklace for Harmonia, the bride of Cadmus. It passed down the line of Thebes. Polynices used it to bribe Eriphyle into sending her husband to war, and the Greeks said it doomed everyone who wore it.",
-      "source": "Apollodorus, Library 3.4.2, 3.6.2",
-      "effet": {
-        "crit": 0.05
-      },
-      "pixel": {
-        "palette": {
-          "o": "#15110e",
-          "g": "#f0c33c",
-          "r": "#c8283a",
-          "e": "#3fae6a",
-          "w": "#c7f3d9"
-        },
-        "grid": [
-          "................",
-          ".o............o.",
-          "oro..........ogo",
-          "ogo..........ogo",
-          "ogo..........oro",
-          ".ogo........ogo.",
-          ".oro........ogo.",
-          ".ogo........ogo.",
-          ".oggo......ogro.",
-          "..oro......ogo..",
-          "...ogooooooro...",
-          "....ogrggggo....",
-          ".....oeeeeo.....",
-          ".....oeweeo.....",
-          "......oooo......",
-          "................"
-        ]
-      }
-    }
-  ],
-  "fin": {
-    "titre": "The Plain of Phlegra",
-    "texte": "The battle is over. Where the Giants fell, the plain of Phlegra is quiet at last. They were born from the blood of Uranus that fell on **Gaia**, already armed with long spears (Hesiod), and they came close to taking the sky.\n\nAn oracle had warned the gods that they could not kill the Giants alone, and that it would take the hand of a **mortal** (Apollodorus). When Gaia searched for a herb that would protect her sons even from mortals, Zeus forbade the Sun, the Moon and the Dawn to shine, and cut the herb himself. Then Athena called on Heracles, and you stood where he stood.\n\nEach god had a Giant. **Athena** threw the island of Sicily on Enceladus. **Poseidon** broke off a piece of Kos to bury Polybotes. **Hephaestus** hit Mimas with red-hot metal, **Dionysus** struck Eurytus with his thyrsus, and **Hecate** burned Clytius with her torches. Alcyoneus could not die on his native soil, so Heracles dragged him out of his homeland before the end.\n\nPindar looks beyond this day. The seer Tiresias foretold that after the Giants fell, Heracles would win **eternal peace** on Olympus, with Hebe as his bride.\n\nYou have no Hebe and no throne, but you were the mortal hand that the oracle demanded. From the Chaos of Hesiod to the plain of Phlegra, everything you learned led here.",
-    "titre_ultime": "Ally of Olympus",
-    "source": "Hesiod, Theogony 183-187; Apollodorus, Library 1.6.1-2; Pindar, Nemean 1.67-72"
-  },
-  "cartes": [
-    {
-      "id": "chaos",
-      "rarete": "mythic"
-    },
-    {
-      "id": "gaia",
-      "rarete": "mythic"
-    },
-    {
-      "id": "uranus",
-      "rarete": "mythic"
-    },
-    {
-      "id": "kronos",
-      "rarete": "legendary"
-    },
-    {
-      "id": "rhea",
-      "rarete": "rare"
-    },
-    {
-      "id": "oceanus",
-      "rarete": "rare"
-    },
-    {
-      "id": "themis",
-      "rarete": "common"
-    },
-    {
-      "id": "mnemosyne",
-      "rarete": "common"
-    },
-    {
-      "id": "atlas",
-      "rarete": "rare"
-    },
-    {
-      "id": "prometheus",
-      "rarete": "rare"
-    },
-    {
-      "id": "epimetheus",
-      "rarete": "common"
-    },
-    {
-      "id": "metis",
-      "rarete": "common"
-    },
-    {
-      "id": "leto",
-      "rarete": "common"
-    },
-    {
-      "id": "helios",
-      "rarete": "common"
-    },
-    {
-      "id": "zeus",
-      "rarete": "legendary"
-    },
-    {
-      "id": "hera",
-      "rarete": "epic"
-    },
-    {
-      "id": "poseidon",
-      "rarete": "legendary"
-    },
-    {
-      "id": "demeter",
-      "rarete": "epic"
-    },
-    {
-      "id": "athena",
-      "rarete": "legendary"
-    },
-    {
-      "id": "apollo",
-      "rarete": "legendary"
-    },
-    {
-      "id": "artemis",
-      "rarete": "epic"
-    },
-    {
-      "id": "ares",
-      "rarete": "epic"
-    },
-    {
-      "id": "aphrodite",
-      "rarete": "epic"
-    },
-    {
-      "id": "hephaestus",
-      "rarete": "epic"
-    },
-    {
-      "id": "hermes",
-      "rarete": "epic"
-    },
-    {
-      "id": "dionysus",
-      "rarete": "epic"
-    },
-    {
-      "id": "hades",
-      "rarete": "legendary"
-    },
-    {
-      "id": "hestia",
-      "rarete": "rare"
-    },
-    {
-      "id": "persephone",
-      "rarete": "rare"
-    },
-    {
-      "id": "eros",
-      "rarete": "rare"
-    },
-    {
-      "id": "hecate",
-      "rarete": "rare"
-    },
-    {
-      "id": "muses",
-      "rarete": "rare"
-    },
-    {
-      "id": "moirai",
-      "rarete": "rare"
-    },
-    {
-      "id": "erinyes",
-      "rarete": "rare"
-    },
-    {
-      "id": "typhon",
-      "rarete": "legendary"
-    },
-    {
-      "id": "python",
-      "rarete": "epic"
-    },
-    {
-      "id": "cerberus",
-      "rarete": "rare"
-    },
-    {
-      "id": "medusa",
-      "rarete": "rare"
-    },
-    {
-      "id": "pegasus",
-      "rarete": "common"
-    },
-    {
-      "id": "minotaur",
-      "rarete": "rare"
-    },
-    {
-      "id": "hydra",
-      "rarete": "epic"
-    },
-    {
-      "id": "scylla-charybdis",
-      "rarete": "common"
-    },
-    {
-      "id": "polyphemus",
-      "rarete": "epic"
-    },
-    {
-      "id": "sphinx",
-      "rarete": "legendary"
-    },
-    {
-      "id": "perseus",
-      "rarete": "epic"
-    },
-    {
-      "id": "heracles",
-      "rarete": "legendary"
-    },
-    {
-      "id": "theseus",
-      "rarete": "rare"
-    },
-    {
-      "id": "jason",
-      "rarete": "rare"
-    },
-    {
-      "id": "bellerophon",
-      "rarete": "common"
-    },
-    {
-      "id": "achilles",
-      "rarete": "epic"
-    },
-    {
-      "id": "hector",
-      "rarete": "rare"
-    },
-    {
-      "id": "odysseus",
-      "rarete": "epic"
-    },
-    {
-      "id": "orpheus",
-      "rarete": "common"
-    },
-    {
-      "id": "pandora",
-      "rarete": "common"
-    },
-    {
-      "id": "semele",
-      "rarete": "common"
-    },
-    {
-      "id": "andromeda",
-      "rarete": "common"
-    },
-    {
-      "id": "ariadne",
-      "rarete": "common"
-    },
-    {
-      "id": "daedalus",
-      "rarete": "common"
-    },
-    {
-      "id": "icarus",
-      "rarete": "common"
-    },
-    {
-      "id": "medea",
-      "rarete": "common"
-    },
-    {
-      "id": "eurydice",
-      "rarete": "common"
-    },
-    {
-      "id": "oedipus",
-      "rarete": "common"
-    },
-    {
-      "id": "paris",
-      "rarete": "common"
-    },
-    {
-      "id": "helen",
-      "rarete": "common"
-    },
-    {
-      "id": "agamemnon",
-      "rarete": "common"
-    },
-    {
-      "id": "penelope",
-      "rarete": "common"
-    },
-    {
-      "id": "sisyphus",
-      "rarete": "common"
-    },
-    {
-      "id": "circe",
-      "rarete": "common"
-    },
-    {
-      "id": "cadmus",
-      "rarete": "epic"
-    },
-    {
-      "id": "harmonia",
-      "rarete": "rare"
-    },
-    {
-      "id": "jocasta",
-      "rarete": "rare"
-    },
-    {
-      "id": "antigone",
-      "rarete": "epic"
-    },
-    {
-      "id": "tiresias",
-      "rarete": "rare"
-    },
-    {
-      "id": "polynices",
-      "rarete": "common"
-    },
-    {
-      "id": "eteocles",
-      "rarete": "common"
-    },
-    {
-      "id": "creon",
-      "rarete": "common"
-    },
-    {
-      "id": "pelops",
-      "rarete": "rare"
-    },
-    {
-      "id": "atreus",
-      "rarete": "rare"
-    },
-    {
-      "id": "clytemnestra",
-      "rarete": "epic"
-    },
-    {
-      "id": "orestes",
-      "rarete": "epic"
-    },
-    {
-      "id": "electra",
-      "rarete": "rare"
-    }
-  ],
-  "cartes_extra": [
-    {
-      "id": "olympus",
-      "nom": "Mount Olympus",
-      "rarete": "mythic",
-      "texte": "The home of the gods, which Homer says is never touched by wind, rain or snow, but lit by a clear, white radiance.",
-      "image": "monde:olympus",
-      "bonus": "xp"
-    },
-    {
-      "id": "tartarus",
-      "nom": "Tartarus",
-      "rarete": "mythic",
-      "texte": "The deepest pit of the world, as far below the earth as the sky is above it, where Zeus locked up the defeated Titans.",
-      "image": "monde:tartarus",
-      "bonus": "crit"
-    },
-    {
-      "id": "styx",
-      "nom": "The River Styx",
-      "rarete": "mythic",
-      "texte": "The great river of the underworld, by whose water even the gods swore their most binding oaths.",
-      "image": "monde:underworld",
-      "bonus": "astuce"
-    },
-    {
-      "id": "elysium",
-      "nom": "Elysium",
-      "rarete": "mythic",
-      "texte": "The Elysian plain at the edge of the world, where Homer says life is easy for the heroes chosen by the gods, with no snow, storm or rain.",
-      "image": "monde:elysium",
-      "bonus": "coeur"
-    }
-  ],
-  "sets": [
-    {
-      "id": "olympians",
-      "nom": "The Twelve Olympians",
-      "cartes": [
-        "zeus",
-        "hera",
-        "poseidon",
-        "demeter",
-        "athena",
-        "apollo",
-        "artemis",
-        "ares",
-        "aphrodite",
-        "hephaestus",
-        "hermes",
-        "dionysus"
-      ],
-      "bonus": {
-        "type": "dmg",
-        "val": 0.06
-      },
-      "titre": "Guest of Olympus"
-    },
-    {
-      "id": "titans",
-      "nom": "The Titans",
-      "cartes": [
-        "kronos",
-        "rhea",
-        "oceanus",
-        "themis",
-        "mnemosyne",
-        "atlas",
-        "prometheus",
-        "epimetheus"
-      ],
-      "bonus": {
-        "type": "xp",
-        "val": 0.05
-      },
-      "titre": "Keeper of the Elder Age"
-    },
-    {
-      "id": "beginning",
-      "nom": "In the Beginning",
-      "cartes": [
-        "chaos",
-        "gaia",
-        "uranus",
-        "eros",
-        "tartarus"
-      ],
-      "bonus": {
-        "type": "temps",
-        "val": 1
-      },
-      "titre": "Witness of the Beginning"
-    },
-    {
-      "id": "monsters",
-      "nom": "Monsters of Myth",
-      "cartes": [
-        "typhon",
-        "python",
-        "cerberus",
-        "medusa",
-        "hydra",
-        "scylla-charybdis",
-        "polyphemus",
-        "sphinx",
-        "minotaur"
-      ],
-      "bonus": {
-        "type": "crit",
-        "val": 0.04
-      },
-      "titre": "Monster-Hunter"
-    },
-    {
-      "id": "argonauts",
-      "nom": "Crew of the Argo",
-      "cartes": [
-        "jason",
-        "medea",
-        "orpheus",
-        "heracles"
-      ],
-      "bonus": {
-        "type": "dmg",
-        "val": 0.04
-      },
-      "titre": "Argonaut"
-    },
-    {
-      "id": "troy",
-      "nom": "The Trojan War",
-      "cartes": [
-        "achilles",
-        "hector",
-        "paris",
-        "helen",
-        "agamemnon",
-        "odysseus",
-        "penelope"
-      ],
-      "bonus": {
-        "type": "monnaie",
-        "val": 0.06
-      },
-      "titre": "Veteran of Troy"
-    },
-    {
-      "id": "underworld",
-      "nom": "The Realm of Hades",
-      "cartes": [
-        "hades",
-        "persephone",
-        "cerberus",
-        "eurydice",
-        "sisyphus",
-        "styx",
-        "tartarus",
-        "elysium"
-      ],
-      "bonus": {
-        "type": "coeur",
-        "val": 1
-      },
-      "titre": "Guest of the Dead"
-    },
-    {
-      "id": "cursed-houses",
-      "nom": "The Cursed Houses",
-      "cartes": [
-        "cadmus",
-        "harmonia",
-        "jocasta",
-        "antigone",
-        "tiresias",
-        "polynices",
-        "eteocles",
-        "creon",
-        "pelops",
-        "atreus",
-        "clytemnestra",
-        "orestes",
-        "electra",
-        "oedipus"
-      ],
-      "bonus": {
-        "type": "astuce",
-        "val": 1
-      },
-      "titre": "Heir of the Cursed Houses"
-    }
-  ],
-  "paquets": [
-    {
-      "id": "gods",
-      "nom": "Gods and Powers",
-      "desc": "Primordial beings, Titans and the gods of Olympus.",
-      "groupes": [
-        "Primordial",
-        "Titan",
-        "Olympian",
-        "God"
-      ]
-    },
-    {
-      "id": "monsters",
-      "nom": "Monsters",
-      "desc": "Serpents, giants and beasts of the old tales.",
-      "groupes": [
-        "Monster"
-      ]
-    },
-    {
-      "id": "heroes",
-      "nom": "Heroes and Mortals",
-      "desc": "Heroes, kings, lovers and the unlucky.",
-      "groupes": [
-        "Hero",
-        "Mortal",
-        "Other"
-      ]
-    }
-  ],
-  "media": {
-    "boss:gigantes": {
-      "fichier": "img/grec/gigantomachy.jpg",
-      "petit": "img/grec/gigantomachy-800.jpg",
-      "largeur": 1920,
-      "hauteur": 1336,
-      "titre": "Gigantomachy relief from Aphrodisias (Istanbul Archaeology Museums)",
-      "auteur": "Kissmegoodbye22 (photograph of an ancient marble relief)",
-      "licence": "CC0 (public domain dedication)",
-      "source": "https://commons.wikimedia.org/wiki/File:Gigantomachy_relief_battle_between_the_gods_and_the_giants.jpg",
-      "alt": "A marble relief of the gods fighting the Giants, who have snake-tailed legs and are driven down by robed goddesses",
-      "nb": false
-    }
+ "arbre": {
+  "nom": "The Olympian Laurel",
+  "intro": "Like a laurel wreath, each leaf you earn is a gift from the gods of Olympus, from Hesiod's Muses to Heracles' seat among the immortals.",
+  "noeuds": {
+   "r1a": {
+    "nom": "Muses' Whisper",
+    "desc": "+5% XP. The Muses breathed song into Hesiod on Mount Helicon."
+   },
+   "r1b": {
+    "nom": "Hephaestus' Forge",
+    "desc": "+5% damage. The smith god hammered out the weapons and armour of Olympus."
+   },
+   "r1c": {
+    "nom": "Gift of the Hours",
+    "desc": "+1 second per question. The Hours, daughters of Zeus and Themis, keep the seasons in order."
+   },
+   "r2a": {
+    "nom": "Mnemosyne's Memory",
+    "desc": "+5% XP. Memory is the mother of the nine Muses."
+   },
+   "r2b": {
+    "nom": "Apollo's Aim",
+    "desc": "+3% critical chance. Homer calls Apollo the god of the silver bow, who never misses far away."
+   },
+   "r2c": {
+    "nom": "Hestia's Hearth",
+    "desc": "+1 heart. The hearth fire was the heart of every Greek home."
+   },
+   "r3a": {
+    "nom": "Midas' Touch",
+    "desc": "+10% currency. In Ovid's tale, King Midas turned everything he touched into gold."
+   },
+   "r3b": {
+    "nom": "Cyclopes' Thunder",
+    "desc": "+10% damage. The Cyclopes forged Zeus's thunderbolt (Hesiod, Theogony)."
+   },
+   "r3c": {
+    "nom": "Delphic Oracle",
+    "desc": "+1 Insight. At Delphi, Apollo's priestess answered the questions of mortals."
+   },
+   "r4a": {
+    "nom": "Tyche's Favour",
+    "desc": "+10% card luck. Hesiod lists Tyche, Fortune, among the daughters of Oceanus."
+   },
+   "r4b": {
+    "nom": "Aegis of Athena",
+    "desc": "Shield: your first wrong answer in each fight costs no heart. Athena's aegis, Homer says, no thunderbolt could break."
+   },
+   "r4c": {
+    "nom": "Penelope's Loom",
+    "desc": "+2 seconds per question. Penelope bought time for years by unweaving her shroud each night (Odyssey)."
+   },
+   "r5a": {
+    "nom": "Prometheus' Fire",
+    "desc": "+10% XP. Prometheus carried fire to mankind hidden in a fennel stalk (Hesiod)."
+   },
+   "r5b": {
+    "nom": "Ambrosia",
+    "desc": "Second wind: every 5-hit combo heals 1 heart. Ambrosia is the food of the gods in Homer."
+   },
+   "r5c": {
+    "nom": "Golden Apple of the Hesperides",
+    "desc": "+1 heart. Gaia's wedding gift to Hera grew in a distant garden guarded by a dragon."
+   },
+   "cap": {
+    "nom": "Seat on Olympus",
+    "desc": "+15% damage and +5% XP. Heracles, after his trials, was welcomed among the gods and married Hebe."
+   }
   }
+ },
+ "boss_secret": {
+  "id": "gigantes",
+  "nom": "The Giants",
+  "sous": "Sons of Gaia · The Last Rebellion",
+  "cri": "Earth bore us from the blood of Uranus. No god can kill us. Are you only a mortal?",
+  "titre": "Giant-Slayer",
+  "image": "boss:gigantes",
+  "intro": "After the old Titans and the monster Typhon comes the last war for the throne of Zeus. In Hesiod, the Giants rose from the blood of Uranus that fell on Gaia, born already in armour with long spears. Apollodorus adds an oracle: the gods could not destroy them without the help of a mortal. Pindar (Nemean 1) has Tiresias foretell that Heracles would fight beside the gods on the plain of Phlegra and then win eternal peace on Olympus, so this app follows Pindar's timing in the age of heroes, though Apollodorus places the battle earlier. You are that mortal ally.",
+  "source": "Hesiod, Theogony 183-187; Apollodorus, Library 1.6.1-2; Pindar, Nemean 1.67-72"
+ },
+ "pouvoirs": {
+  "kronos": {
+   "type": "malediction",
+   "nom": "Ouranos' Curse",
+   "desc": "Ouranos foretold that his sons would be punished and that vengeance would come, and the curse of fear followed Kronos: every fourth question you are rushed with half the time."
+  },
+  "python": {
+   "type": "rage",
+   "nom": "Wounded Coils",
+   "desc": "Struck by Apollo's arrow, the serpent writhed and thrashed in agony in the Homeric Hymn, so below half health Python lashes out and you lose 3 seconds per question."
+  },
+  "hydra": {
+   "type": "regen",
+   "nom": "Heads That Grow Back",
+   "desc": "When one head was cut off, two grew in its place until Iolaus burned the stumps, so after you miss twice in a row the Hydra heals 15% of its health."
+  },
+  "polyphemus": {
+   "type": "illusion",
+   "nom": "Nobody",
+   "desc": "Odysseus fooled the Cyclops with a false name, and now Polyphemus fools you: the answers shuffle once, 1.5 seconds after they appear."
+  },
+  "typhon": {
+   "type": "rage",
+   "nom": "Storm of a Hundred Heads",
+   "desc": "Hesiod's Typhon had a hundred snake heads and fire in his eyes, and when he is hurt below half health the storm breaks and costs you 3 seconds per question."
+  },
+  "gigantes": {
+   "type": "armure",
+   "nom": "Unkillable by the Gods",
+   "desc": "The oracle said no god could kill the Giants, so your first 3 hits only do half damage."
+  },
+  "sphinx": {
+   "type": "illusion",
+   "nom": "The Riddle",
+   "desc": "The Sphinx never asked a plain question, and her riddle hid its answer in the words, so the answers shuffle once, 1.5 seconds after they appear."
+  }
+ },
+ "reliques": [
+  {
+   "id": "swaddled-stone",
+   "nom": "The Swaddled Stone",
+   "boss": "kronos",
+   "tier": 0,
+   "desc": "Rhea gave Kronos a great stone wrapped in baby clothes, and he swallowed it thinking it was her newborn Zeus. Later Zeus set the stone at Pytho, under Parnassus, as a marvel for mortals to see.",
+   "source": "Hesiod, Theogony 485-500",
+   "effet": {
+    "xp": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "b": "#8f949a",
+     "c": "#c9ced4",
+     "d": "#efe3c4",
+     "e": "#b79a63"
+    },
+    "grid": [
+     "................",
+     "................",
+     "...........oo...",
+     ".....ooooooedo..",
+     "....obbbbbbddeo.",
+     "...occcccbbdddo.",
+     "..obcccccddedbo.",
+     "..obccccdeedbeo.",
+     "..obbbbdeedeebo.",
+     "..obbddedbeebbo.",
+     "..obdeedbebbbbo.",
+     "..odeedeebbbbbo.",
+     "..oedbeebbbbbo..",
+     "...ooebbbbbbo...",
+     ".....ooooooo....",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "kronos-sickle",
+   "nom": "Kronos' Sickle",
+   "boss": "kronos",
+   "tier": 3,
+   "desc": "Gaia made a great sickle of grey adamant and gave it to her sons. Kronos took it in his left hand and, with his right, cut off the genitals of Uranus, ending his reign.",
+   "source": "Hesiod, Theogony 161-181",
+   "effet": {
+    "dmg": 0.07
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "b": "#9aa3ad",
+     "c": "#e4eaf0",
+     "w": "#6b4423",
+     "g": "#e5b93c"
+    },
+    "grid": [
+     ".....ooooo......",
+     "....occccco.....",
+     "...ocbbbbbco....",
+     "..ocbbbbbbbco...",
+     ".ocbbbooobbbco..",
+     "ocbbbo...obbbco.",
+     "ocbbo.....obbco.",
+     "ocbbo.....obbco.",
+     "ocbbo......obbo.",
+     "ocbbbo....obbbo.",
+     ".ocoo.....ogggo.",
+     "..o........owwo.",
+     "..........owwwo.",
+     "..........owwo..",
+     "..........owwo..",
+     "..........oggo.."
+    ]
+   }
+  },
+  {
+   "id": "tortoise-lyre",
+   "nom": "The Tortoise-Shell Lyre",
+   "boss": "python",
+   "tier": 0,
+   "desc": "On the day he was born, Hermes made the first lyre from a tortoise shell, with strings and arms of reed. He later gave it to Apollo, who made it the instrument of his songs.",
+   "source": "Homeric Hymn to Hermes 24-61, 475-512",
+   "effet": {
+    "xp": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "m": "#8a5a2b",
+     "n": "#5c3a1c",
+     "g": "#f0c33c",
+     "i": "#f4ecd6"
+    },
+    "grid": [
+     "................",
+     "....o.......o...",
+     "...ogooooooogo..",
+     "...ogggggggggo..",
+     "..oggoioioioggo.",
+     "..ogooioioioogo.",
+     "..ogooioioioogo.",
+     "..ogooioioioogo.",
+     "..ogooioioioogo.",
+     "...ogoioioiogo..",
+     "...ogmimimimgo..",
+     "...ogmmnmmmmgo..",
+     "...ommnmmmmmmo..",
+     "....ommmmnmmo...",
+     "....ommmmmmmo...",
+     ".....ooomooo...."
+    ]
+   }
+  },
+  {
+   "id": "silver-bow",
+   "nom": "Apollo's Silver Bow",
+   "boss": "python",
+   "tier": 3,
+   "desc": "Homer calls Apollo the lord of the silver bow. In the Homeric Hymn to Apollo, he kills the great serpent at Delphi with an arrow and founds his oracle there.",
+   "source": "Iliad 1.37-52; Homeric Hymn to Apollo 300-374",
+   "effet": {
+    "dmg": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "b": "#d6dde5",
+     "s": "#f4ecd6",
+     "w": "#b0793a",
+     "g": "#f0c33c"
+    },
+    "grid": [
+     "..........oobbo.",
+     "........oobbboso",
+     ".......obbooooso",
+     "......obbo...oso",
+     ".....obbo....oso",
+     ".....obo.....oso",
+     "...o.obo.....owo",
+     "..ogogboooooooso",
+     "..ogwwwwwwwwwgwo",
+     "...oooboooooooso",
+     ".....obo.....oso",
+     ".....obbo....oso",
+     "......obbo...oso",
+     ".......obbooooso",
+     "........oobbboso",
+     "..........oobbo."
+    ]
+   }
+  },
+  {
+   "id": "hydra-gall",
+   "nom": "Gall of the Hydra",
+   "boss": "hydra",
+   "tier": 0,
+   "desc": "After killing the Hydra of Lerna, Heracles dipped his arrows in its gall, and from then on every wound they made was deadly.",
+   "source": "Apollodorus, Library 2.5.2",
+   "effet": {
+    "crit": 0.04
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "v": "#7a5a38",
+     "k": "#b0793a",
+     "l": "#6bc24a",
+     "h": "#d7f5a8"
+    },
+    "grid": [
+     "................",
+     "................",
+     "......ooooo.o...",
+     ".....okkkkkolo..",
+     "......ovvvoolo..",
+     "......ovvvoolo..",
+     "......ovvvoolo..",
+     ".....ovvvvvoo...",
+     "...oovvhvvvvo...",
+     "..olvvhlllvvvo..",
+     "..olvvlllllvvo..",
+     "...ovlllllllvo..",
+     "...ovvlllllvvo..",
+     "....ovvlllvvo...",
+     ".....ovvvvvo....",
+     "......ooooo....."
+    ]
+   }
+  },
+  {
+   "id": "nemean-lion-skin",
+   "nom": "The Nemean Lion's Skin",
+   "boss": "hydra",
+   "tier": 3,
+   "desc": "Heracles' first labour was the lion of Nemea, whose hide no weapon could pierce. He strangled it and wore the skin as armour, its head as a helmet.",
+   "source": "Apollodorus, Library 2.5.1",
+   "effet": {
+    "coeur": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "m": "#a8561f",
+     "t": "#e3b25a",
+     "k": "#2a1a10",
+     "n": "#7d3a1c",
+     "w": "#f4ecd6"
+    },
+    "grid": [
+     "................",
+     ".....ooooooo....",
+     "..o.ommmmmmmoo..",
+     ".omottmmmmmttmo.",
+     "..ottttmmmtttto.",
+     ".ommtttttttttmmo",
+     ".ommmtttttttmmmo",
+     "ommmmkktttkkmmmo",
+     ".ommtttttttttmmo",
+     ".ommtttnnntttmmo",
+     ".ommwttnnnttwmmo",
+     ".ommmwttkttwmmmo",
+     ".ommmtktktktmmo.",
+     "..oommtktktmmo..",
+     "....ommmmmmmo...",
+     ".....ooooooo...."
+    ]
+   }
+  },
+  {
+   "id": "wineskin-maron",
+   "nom": "The Wineskin of Maron",
+   "boss": "polyphemus",
+   "tier": 0,
+   "desc": "Maron, priest of Apollo, gave Odysseus strong dark wine in a goatskin. Odysseus offered it to Polyphemus, who drank until he fell asleep, and then the Greeks blinded him.",
+   "source": "Homer, Odyssey 9.196-215, 345-374",
+   "effet": {
+    "astuce": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "v": "#a0703a",
+     "h": "#d9a868",
+     "g": "#e5b93c",
+     "r": "#a3202e",
+     "d": "#7a5028"
+    },
+    "grid": [
+     "................",
+     "......oooooo....",
+     ".....ovvvvvro...",
+     "......ovvvooro..",
+     "......ovvvooro..",
+     "..oo..ovvvooro..",
+     ".ovvoogggggovvo.",
+     "..ooovgggggvoo..",
+     "...ovvvvvvvvvo..",
+     "..ovvvhvvdvvvvo.",
+     "..ovvvhvvdvvvvo.",
+     "..ovvhvvvvdvvvo.",
+     "..oovvvvdvdvvo..",
+     ".ovvovvvvdvvvvo.",
+     ".ovvoovvvvvovvo.",
+     "..oo..ooooo.oo.."
+    ]
+   }
+  },
+  {
+   "id": "odysseus-bow",
+   "nom": "The Bow of Odysseus",
+   "boss": "polyphemus",
+   "tier": 3,
+   "desc": "Odysseus left his great bow at home in Ithaca. On his return, only he could string it and shoot an arrow through twelve axe heads, the test that began the end of Penelope's suitors.",
+   "source": "Homer, Odyssey 21.404-423",
+   "effet": {
+    "crit": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "w": "#5a3a1c",
+     "v": "#8c5a2c",
+     "s": "#e9dec0",
+     "g": "#f0c33c",
+     "r": "#c8553d"
+    },
+    "grid": [
+     "...oooooo.......",
+     "..oswwwwwoo.....",
+     "..osoooowwvo....",
+     "..oso...owwvo...",
+     "..oso....owwvo..",
+     "..osooo...owwvo.",
+     "..osorro...ogvo.",
+     "..osoooooooogggo",
+     "..ossrrsssssgggo",
+     "..osoooooooogvo.",
+     "..oso.....owvvo.",
+     "..oso....owvvo..",
+     "..oso...owvvo...",
+     "..osoooowvvo....",
+     "..oswwwwwoo.....",
+     "...oooooo......."
+    ]
+   }
+  },
+  {
+   "id": "winged-sandals",
+   "nom": "Hermes' Winged Sandals",
+   "boss": "typhon",
+   "tier": 0,
+   "desc": "Hermes wears beautiful golden sandals that carry him over sea and endless land as swiftly as the wind. Perseus, for his quest against Medusa, receives winged sandals of his own from the nymphs.",
+   "source": "Homer, Odyssey 5.43-46; Apollodorus, Library 2.4.2",
+   "effet": {
+    "temps": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "g": "#f0c33c",
+     "b": "#b0793a",
+     "i": "#f4ecd6",
+     "j": "#9fc7e0"
+    },
+    "grid": [
+     "...ooo..........",
+     ".oojiio.........",
+     "oiijijo.........",
+     "ojiijjo.........",
+     "ojjijjo.........",
+     "iijiijo.........",
+     "ooogggo.........",
+     "..obbbbo........",
+     "..oggggo........",
+     "..obbbbooooo....",
+     "..ogggggggggoo..",
+     "..ogggbbbbbbbgo.",
+     "..ogggggggggggo.",
+     "...oooooooooooo.",
+     "..obbbbbbbbbbbbo",
+     "..obbbbbbbbbbbo."
+    ]
+   }
+  },
+  {
+   "id": "thunderbolt",
+   "nom": "The Thunderbolt of Zeus",
+   "boss": "typhon",
+   "tier": 3,
+   "desc": "The Cyclopes, freed by Zeus, gave him thunder, lightning and the thunderbolt. With it he struck Typhon down, scorching the earth and boiling the sea, and hurled him into Tartarus.",
+   "source": "Hesiod, Theogony 501-506, 853-868",
+   "effet": {
+    "dmg": 0.08
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "g": "#d98a1c",
+     "y": "#f7d94c",
+     "w": "#fff6c8",
+     "u": "#6fb4d8"
+    },
+    "grid": [
+     ".........oggo...",
+     ".........oygo.o.",
+     "........ogyo.ouo",
+     "..o....ogwwo..o.",
+     ".ouo..ogwyo.....",
+     "..o...owwgooo...",
+     ".....ogwyyyggo..",
+     "....ogwyyyyggo..",
+     "...oggggyyggo...",
+     ".o..ooogyggo....",
+     "ouo...ogygo.....",
+     ".o....oygo....o.",
+     ".....oggo....ouo",
+     ".....ogo......o.",
+     "......o.........",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "heracles-arrows",
+   "nom": "The Arrows of Heracles",
+   "boss": "gigantes",
+   "tier": 0,
+   "desc": "In the Gigantomachy, Heracles shot Alcyoneus with an arrow, and his arrows finished off many other Giants. Pindar foretells Heracles' arrows defiling the Giants' hair with dust.",
+   "source": "Apollodorus, Library 1.6.1-2; Pindar, Nemean 1.67-69",
+   "effet": {
+    "dmg": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "s": "#7a5028",
+     "b": "#c58a42",
+     "h": "#f0c33c",
+     "f": "#c8553d"
+    },
+    "grid": [
+     "ffo........obbbo",
+     "ffo.......obbhbo",
+     "offo.......obbbo",
+     "offso......osbo.",
+     ".oosso....osso..",
+     "...osso..osso...",
+     "....ossoosso....",
+     ".....osssso.....",
+     "......osso......",
+     ".....osssso.....",
+     "....ossoosso....",
+     "...osso..osso...",
+     ".oosso....ossoo.",
+     "offso......obbbo",
+     "fffo.......obhbo",
+     "ffo........obbbo"
+    ]
+   }
+  },
+  {
+   "id": "helm-of-darkness",
+   "nom": "The Helm of Hades",
+   "boss": "gigantes",
+   "tier": 3,
+   "desc": "Hades owns a helm that makes its wearer invisible, made by the Cyclopes. Athena put it on in the Iliad to hide from Ares, and in the Gigantomachy Hermes wore it to kill the Giant Hippolytus.",
+   "source": "Homer, Iliad 5.844-845; Apollodorus, Library 1.2.1, 1.6.2",
+   "effet": {
+    "astuce": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "k": "#2c2c3a",
+     "h": "#70708a",
+     "e": "#6fe0ff",
+     "v": "#5a3f8a",
+     "b": "#b0793a"
+    },
+    "grid": [
+     "....ovvvvvvo....",
+     "...ovvvvvvvvo...",
+     "....ovvvvvvo....",
+     "....ohkkkkkko...",
+     "...ohkkkkkkkko..",
+     "..ohkkkkkkkkkko.",
+     "..ohkkkkkkkkkko.",
+     ".obbbbbbbbbbbbo.",
+     ".obbbbbbbbbbbbo.",
+     "..okeeekkeeeko..",
+     "..oheeekkeeeko..",
+     "..ohkkkkkkkkko..",
+     "..ohkkkhhkkkko..",
+     "..ohkkkhhkkkko..",
+     "..okhkkkkkkko...",
+     "...ooooooooo...."
+    ]
+   }
+  },
+  {
+   "id": "sown-teeth",
+   "nom": "The Dragon's Teeth",
+   "boss": "sphinx",
+   "tier": 0,
+   "desc": "Athena told Cadmus to pull the teeth from the dragon of Ares and sow them in the ground. Armed men rose from the earth, and the survivors became the first families of Thebes.",
+   "source": "Apollodorus, Library 3.4.1",
+   "effet": {
+    "temps": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "i": "#f4ecd6",
+     "s": "#c9b98f",
+     "d": "#7a5028",
+     "e": "#a0703a"
+    },
+    "grid": [
+     "........o.......",
+     ".......oio......",
+     "...o...oio......",
+     "..oio..oio..o...",
+     "..oio..oio.oso..",
+     "..oio.oiisooso..",
+     "..oio.oiisooso..",
+     "..oio.oiisooso..",
+     ".oiisooiisoiiso.",
+     ".oiisooiisoiiso.",
+     ".oiisoiiiisiiso.",
+     "odddeddddeddddeo",
+     "oddeddddeddddedo",
+     "odeddddeddddeddo",
+     ".oooooooooooooo.",
+     "................"
+    ]
+   }
+  },
+  {
+   "id": "necklace-of-harmonia",
+   "nom": "The Necklace of Harmonia",
+   "boss": "sphinx",
+   "tier": 3,
+   "desc": "Hephaestus made a golden necklace for Harmonia, the bride of Cadmus. It passed down the line of Thebes. Polynices used it to bribe Eriphyle into sending her husband to war, and the Greeks said it doomed everyone who wore it.",
+   "source": "Apollodorus, Library 3.4.2, 3.6.2",
+   "effet": {
+    "crit": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "g": "#f0c33c",
+     "r": "#c8283a",
+     "e": "#3fae6a",
+     "w": "#c7f3d9"
+    },
+    "grid": [
+     "................",
+     ".o............o.",
+     "oro..........ogo",
+     "ogo..........ogo",
+     "ogo..........oro",
+     ".ogo........ogo.",
+     ".oro........ogo.",
+     ".ogo........ogo.",
+     ".oggo......ogro.",
+     "..oro......ogo..",
+     "...ogooooooro...",
+     "....ogrggggo....",
+     ".....oeeeeo.....",
+     ".....oeweeo.....",
+     "......oooo......",
+     "................"
+    ]
+   }
+  }
+ ],
+ "fin": {
+  "titre": "The Plain of Phlegra",
+  "texte": "The battle is over. Where the Giants fell, the plain of Phlegra is quiet at last. They were born from the blood of Uranus that fell on **Gaia**, already armed with long spears (Hesiod), and they came close to taking the sky.\n\nAn oracle had warned the gods that they could not kill the Giants alone, and that it would take the hand of a **mortal** (Apollodorus). When Gaia searched for a herb that would protect her sons even from mortals, Zeus forbade the Sun, the Moon and the Dawn to shine, and cut the herb himself. Then Athena called on Heracles, and you stood where he stood.\n\nEach god had a Giant. **Athena** threw the island of Sicily on Enceladus. **Poseidon** broke off a piece of Kos to bury Polybotes. **Hephaestus** hit Mimas with red-hot metal, **Dionysus** struck Eurytus with his thyrsus, and **Hecate** burned Clytius with her torches. Alcyoneus could not die on his native soil, so Heracles dragged him out of his homeland before the end.\n\nPindar looks beyond this day. The seer Tiresias foretold that after the Giants fell, Heracles would win **eternal peace** on Olympus, with Hebe as his bride.\n\nYou have no Hebe and no throne, but you were the mortal hand that the oracle demanded. From the Chaos of Hesiod to the plain of Phlegra, everything you learned led here.",
+  "titre_ultime": "Ally of Olympus",
+  "source": "Hesiod, Theogony 183-187; Apollodorus, Library 1.6.1-2; Pindar, Nemean 1.67-72"
+ },
+ "cartes": [
+  {
+   "id": "chaos",
+   "rarete": "mythic"
+  },
+  {
+   "id": "gaia",
+   "rarete": "mythic"
+  },
+  {
+   "id": "uranus",
+   "rarete": "mythic"
+  },
+  {
+   "id": "kronos",
+   "rarete": "legendary"
+  },
+  {
+   "id": "rhea",
+   "rarete": "rare"
+  },
+  {
+   "id": "oceanus",
+   "rarete": "rare"
+  },
+  {
+   "id": "themis",
+   "rarete": "common"
+  },
+  {
+   "id": "mnemosyne",
+   "rarete": "common"
+  },
+  {
+   "id": "atlas",
+   "rarete": "rare"
+  },
+  {
+   "id": "prometheus",
+   "rarete": "rare"
+  },
+  {
+   "id": "epimetheus",
+   "rarete": "common"
+  },
+  {
+   "id": "metis",
+   "rarete": "common"
+  },
+  {
+   "id": "leto",
+   "rarete": "common"
+  },
+  {
+   "id": "helios",
+   "rarete": "common"
+  },
+  {
+   "id": "zeus",
+   "rarete": "legendary"
+  },
+  {
+   "id": "hera",
+   "rarete": "epic"
+  },
+  {
+   "id": "poseidon",
+   "rarete": "legendary"
+  },
+  {
+   "id": "demeter",
+   "rarete": "epic"
+  },
+  {
+   "id": "athena",
+   "rarete": "legendary"
+  },
+  {
+   "id": "apollo",
+   "rarete": "legendary"
+  },
+  {
+   "id": "artemis",
+   "rarete": "epic"
+  },
+  {
+   "id": "ares",
+   "rarete": "epic"
+  },
+  {
+   "id": "aphrodite",
+   "rarete": "epic"
+  },
+  {
+   "id": "hephaestus",
+   "rarete": "epic"
+  },
+  {
+   "id": "hermes",
+   "rarete": "epic"
+  },
+  {
+   "id": "dionysus",
+   "rarete": "epic"
+  },
+  {
+   "id": "hades",
+   "rarete": "legendary"
+  },
+  {
+   "id": "hestia",
+   "rarete": "rare"
+  },
+  {
+   "id": "persephone",
+   "rarete": "rare"
+  },
+  {
+   "id": "eros",
+   "rarete": "rare"
+  },
+  {
+   "id": "hecate",
+   "rarete": "rare"
+  },
+  {
+   "id": "muses",
+   "rarete": "rare"
+  },
+  {
+   "id": "moirai",
+   "rarete": "rare"
+  },
+  {
+   "id": "erinyes",
+   "rarete": "rare"
+  },
+  {
+   "id": "typhon",
+   "rarete": "legendary"
+  },
+  {
+   "id": "python",
+   "rarete": "epic"
+  },
+  {
+   "id": "cerberus",
+   "rarete": "rare"
+  },
+  {
+   "id": "medusa",
+   "rarete": "rare"
+  },
+  {
+   "id": "pegasus",
+   "rarete": "common"
+  },
+  {
+   "id": "minotaur",
+   "rarete": "rare"
+  },
+  {
+   "id": "hydra",
+   "rarete": "epic"
+  },
+  {
+   "id": "scylla-charybdis",
+   "rarete": "common"
+  },
+  {
+   "id": "polyphemus",
+   "rarete": "epic"
+  },
+  {
+   "id": "sphinx",
+   "rarete": "legendary"
+  },
+  {
+   "id": "perseus",
+   "rarete": "epic"
+  },
+  {
+   "id": "heracles",
+   "rarete": "legendary"
+  },
+  {
+   "id": "theseus",
+   "rarete": "rare"
+  },
+  {
+   "id": "jason",
+   "rarete": "rare"
+  },
+  {
+   "id": "bellerophon",
+   "rarete": "common"
+  },
+  {
+   "id": "achilles",
+   "rarete": "epic"
+  },
+  {
+   "id": "hector",
+   "rarete": "rare"
+  },
+  {
+   "id": "odysseus",
+   "rarete": "epic"
+  },
+  {
+   "id": "orpheus",
+   "rarete": "common"
+  },
+  {
+   "id": "pandora",
+   "rarete": "common"
+  },
+  {
+   "id": "semele",
+   "rarete": "common"
+  },
+  {
+   "id": "andromeda",
+   "rarete": "common"
+  },
+  {
+   "id": "ariadne",
+   "rarete": "common"
+  },
+  {
+   "id": "daedalus",
+   "rarete": "common"
+  },
+  {
+   "id": "icarus",
+   "rarete": "common"
+  },
+  {
+   "id": "medea",
+   "rarete": "common"
+  },
+  {
+   "id": "eurydice",
+   "rarete": "common"
+  },
+  {
+   "id": "oedipus",
+   "rarete": "common"
+  },
+  {
+   "id": "paris",
+   "rarete": "common"
+  },
+  {
+   "id": "helen",
+   "rarete": "common"
+  },
+  {
+   "id": "agamemnon",
+   "rarete": "common"
+  },
+  {
+   "id": "penelope",
+   "rarete": "common"
+  },
+  {
+   "id": "sisyphus",
+   "rarete": "common"
+  },
+  {
+   "id": "circe",
+   "rarete": "common"
+  },
+  {
+   "id": "cadmus",
+   "rarete": "epic"
+  },
+  {
+   "id": "harmonia",
+   "rarete": "rare"
+  },
+  {
+   "id": "jocasta",
+   "rarete": "rare"
+  },
+  {
+   "id": "antigone",
+   "rarete": "epic"
+  },
+  {
+   "id": "tiresias",
+   "rarete": "rare"
+  },
+  {
+   "id": "polynices",
+   "rarete": "common"
+  },
+  {
+   "id": "eteocles",
+   "rarete": "common"
+  },
+  {
+   "id": "creon",
+   "rarete": "common"
+  },
+  {
+   "id": "pelops",
+   "rarete": "rare"
+  },
+  {
+   "id": "atreus",
+   "rarete": "rare"
+  },
+  {
+   "id": "clytemnestra",
+   "rarete": "epic"
+  },
+  {
+   "id": "orestes",
+   "rarete": "epic"
+  },
+  {
+   "id": "electra",
+   "rarete": "rare"
+  }
+ ],
+ "cartes_extra": [
+  {
+   "id": "olympus",
+   "nom": "Mount Olympus",
+   "rarete": "mythic",
+   "texte": "The home of the gods, which Homer says is never touched by wind, rain or snow, but lit by a clear, white radiance.",
+   "image": "monde:olympus",
+   "bonus": "xp"
+  },
+  {
+   "id": "tartarus",
+   "nom": "Tartarus",
+   "rarete": "mythic",
+   "texte": "The deepest pit of the world, as far below the earth as the sky is above it, where Zeus locked up the defeated Titans.",
+   "image": "monde:tartarus",
+   "bonus": "crit"
+  },
+  {
+   "id": "styx",
+   "nom": "The River Styx",
+   "rarete": "mythic",
+   "texte": "The great river of the underworld, by whose water even the gods swore their most binding oaths.",
+   "image": "monde:underworld",
+   "bonus": "astuce"
+  },
+  {
+   "id": "elysium",
+   "nom": "Elysium",
+   "rarete": "mythic",
+   "texte": "The Elysian plain at the edge of the world, where Homer says life is easy for the heroes chosen by the gods, with no snow, storm or rain.",
+   "image": "monde:elysium",
+   "bonus": "coeur"
+  }
+ ],
+ "sets": [
+  {
+   "id": "olympians",
+   "nom": "The Twelve Olympians",
+   "cartes": [
+    "zeus",
+    "hera",
+    "poseidon",
+    "demeter",
+    "athena",
+    "apollo",
+    "artemis",
+    "ares",
+    "aphrodite",
+    "hephaestus",
+    "hermes",
+    "dionysus"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.06
+   },
+   "titre": "Guest of Olympus"
+  },
+  {
+   "id": "titans",
+   "nom": "The Titans",
+   "cartes": [
+    "kronos",
+    "rhea",
+    "oceanus",
+    "themis",
+    "mnemosyne",
+    "atlas",
+    "prometheus",
+    "epimetheus"
+   ],
+   "bonus": {
+    "type": "xp",
+    "val": 0.05
+   },
+   "titre": "Keeper of the Elder Age"
+  },
+  {
+   "id": "beginning",
+   "nom": "In the Beginning",
+   "cartes": [
+    "chaos",
+    "gaia",
+    "uranus",
+    "eros",
+    "tartarus"
+   ],
+   "bonus": {
+    "type": "temps",
+    "val": 1
+   },
+   "titre": "Witness of the Beginning"
+  },
+  {
+   "id": "monsters",
+   "nom": "Monsters of Myth",
+   "cartes": [
+    "typhon",
+    "python",
+    "cerberus",
+    "medusa",
+    "hydra",
+    "scylla-charybdis",
+    "polyphemus",
+    "sphinx",
+    "minotaur"
+   ],
+   "bonus": {
+    "type": "crit",
+    "val": 0.04
+   },
+   "titre": "Monster-Hunter"
+  },
+  {
+   "id": "argonauts",
+   "nom": "Crew of the Argo",
+   "cartes": [
+    "jason",
+    "medea",
+    "orpheus",
+    "heracles"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.04
+   },
+   "titre": "Argonaut"
+  },
+  {
+   "id": "troy",
+   "nom": "The Trojan War",
+   "cartes": [
+    "achilles",
+    "hector",
+    "paris",
+    "helen",
+    "agamemnon",
+    "odysseus",
+    "penelope"
+   ],
+   "bonus": {
+    "type": "monnaie",
+    "val": 0.06
+   },
+   "titre": "Veteran of Troy"
+  },
+  {
+   "id": "underworld",
+   "nom": "The Realm of Hades",
+   "cartes": [
+    "hades",
+    "persephone",
+    "cerberus",
+    "eurydice",
+    "sisyphus",
+    "styx",
+    "tartarus",
+    "elysium"
+   ],
+   "bonus": {
+    "type": "coeur",
+    "val": 1
+   },
+   "titre": "Guest of the Dead"
+  },
+  {
+   "id": "cursed-houses",
+   "nom": "The Cursed Houses",
+   "cartes": [
+    "cadmus",
+    "harmonia",
+    "jocasta",
+    "antigone",
+    "tiresias",
+    "polynices",
+    "eteocles",
+    "creon",
+    "pelops",
+    "atreus",
+    "clytemnestra",
+    "orestes",
+    "electra",
+    "oedipus"
+   ],
+   "bonus": {
+    "type": "astuce",
+    "val": 1
+   },
+   "titre": "Heir of the Cursed Houses"
+  }
+ ],
+ "paquets": [
+  {
+   "id": "gods",
+   "nom": "Gods and Powers",
+   "desc": "Primordial beings, Titans and the gods of Olympus.",
+   "groupes": [
+    "Primordial",
+    "Titan",
+    "Olympian",
+    "God"
+   ]
+  },
+  {
+   "id": "monsters",
+   "nom": "Monsters",
+   "desc": "Serpents, giants and beasts of the old tales.",
+   "groupes": [
+    "Monster",
+    "Giant",
+    "Creature"
+   ]
+  },
+  {
+   "id": "heroes",
+   "nom": "Heroes and Mortals",
+   "desc": "Heroes, kings, lovers and the unlucky.",
+   "groupes": [
+    "Hero",
+    "Mortal",
+    "Other",
+    "People",
+    "Human"
+   ]
+  },
+  {
+   "id": "relics",
+   "nom": "Relics and Wonders",
+   "desc": "Weapons and treasures, spells and oaths, far places and great events.",
+   "groupes": [
+    "Object",
+    "Spell",
+    "Place",
+    "Event",
+    "Cosmos"
+   ]
+  }
+ ],
+ "media": {
+  "boss:gigantes": {
+   "fichier": "img/grec/gigantomachy.jpg",
+   "petit": "img/grec/gigantomachy-800.jpg",
+   "largeur": 1920,
+   "hauteur": 1336,
+   "titre": "Gigantomachy relief from Aphrodisias (Istanbul Archaeology Museums)",
+   "auteur": "Kissmegoodbye22 (photograph of an ancient marble relief)",
+   "licence": "CC0 (public domain dedication)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gigantomachy_relief_battle_between_the_gods_and_the_giants.jpg",
+   "alt": "A marble relief of the gods fighting the Giants, who have snake-tailed legs and are driven down by robed goddesses",
+   "nb": false
+  }
+ }
 }

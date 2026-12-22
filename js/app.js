@@ -641,6 +641,7 @@ function vSources() {
   <h2>Maps, music and sounds</h2><p>The four maps were drawn for this app. The relief of the two geographic maps uses open elevation data (<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Terrain Tiles by Mapzen</a>: SRTM and GMTED2010 courtesy of the U.S. Geological Survey, ETOPO1 courtesy of NOAA, EU-DEM © European Union, Copernicus Land Monitoring Service). All music, ambience and sound effects were made for this app. One Greek theme quotes the Seikilos epitaph, the oldest complete melody we have, with a free rhythm.</p>
   <h2>Images</h2><p>All come from Wikimedia Commons, under a free licence or in the public domain.</p>
   <ul class="sources">${imgs.map(m => `<li>${esc(m.titre)} · ${esc(m.auteur)} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}</a></li>`).join('')}</ul>
+  <h2>Card emblems</h2><p>Emblems by the artists of <a href="https://game-icons.net" target="_blank" rel="noopener">game-icons.net</a> (Lorc, Delapouite and contributors), under the <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> licence, recoloured for this app.</p>
   <h2>Videos</h2><p>Educational YouTube videos, embedded with the official player. They belong to their creators.</p>
   <ul class="sources">${vids.map(v => `<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.titre)}</a> · ${esc(v.chaine)}</li>`).join('')}</ul></article>`;
 }
@@ -693,12 +694,13 @@ app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.ta
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
-  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', [])]);
+  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {})]);
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu, D.rangs] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {}), getJSON('data/rangs.json', {})]);
   if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
-  [D.plus, D.prog, D.echos, D.cartes, D.epopees] = await suite;
+  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection] = await suite;
+  if (D.collection.sets) (D.prog.sets ||= []).push(...D.collection.sets);
   prepAtlas();
   if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });
   Object.entries(D.prog.media || {}).forEach(([k, m]) => { D.medias.images[k] = m; D.medias.liens[k] = k; });

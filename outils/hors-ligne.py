@@ -5,8 +5,8 @@ os.chdir(os.path.join(os.path.dirname(__file__), '..'))
 coeur = ['./', 'index.html', 'css/style.css', 'css/tex/ecorce.jpg', 'css/tex/bois.jpg', 'css/tex/argile.jpg', 'css/tex/vernis.jpg', 'js/app.js', 'js/progression.js', 'js/plus.js', 'js/duel.js', 'js/audio.js', 'js/carte.js', 'js/galerie.js', 'js/tour.js', 'js/sync.js', 'css/carte.css', 'son/sons.json', 'manifest.webmanifest', 'img/mythbound-192.png', 'img/mythbound-512.png', 'img/mythbound-masque-512.png', 'img/mythbound-ios-180.png']
 for d, _, fs in sorted(os.walk('data')):
     for f in sorted(fs):
-        # Les fichiers partiels (-a, -b, -c) servent seulement à fabriquer les fichiers fusionnés.
-        if f.endswith('.json') and f != 'hors-ligne.json' and not f[:-5].endswith(('-a', '-b', '-c')):
+        # Les fichiers partiels (-a, -b, -c, -d) servent seulement à fabriquer les fichiers fusionnés.
+        if f.endswith('.json') and f != 'hors-ligne.json' and not f[:-5].endswith(('-a', '-b', '-c', '-d')):
             coeur.append(os.path.join(d, f))
 petites, grandes = [], []
 for d, _, fs in sorted(os.walk('img')):

@@ -1,7 +1,7 @@
 /* Duel : bataille de cartes au tour par tour contre l'ordinateur.
    Le moteur (DM) ne touche pas à la page : outils/simule.js s'en sert pour vérifier l'équilibre. */
 const DM = {
-  BASE: { common: [1, 2, 2], rare: [2, 3, 3], epic: [3, 4, 5], legendary: [4, 6, 6], mythic: [5, 7, 8] }, // coût, attaque, vie
+  BASE: { common: [1, 2, 2], uncommon: [2, 2, 4], rare: [2, 3, 3], epic: [3, 4, 5], legendary: [4, 6, 6], mythic: [5, 7, 8] }, // coût, attaque, vie
   carte(c, star = 1) { const [cout, atk, pv] = DM.BASE[c.rarete], v = pv + Math.floor((star - 1) / 2) + (c.bonus === 'temps' ? 1 : 0); return { id: c.id, cout: cout - (c.bonus === 'monnaie' ? 1 : 0), atk: atk + (c.bonus === 'dmg' ? 1 : 0), pv: v, max: v, cap: c.bonus }; },
   melange(a, R) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; },
   creer(d0, d1, R = Math.random) { const c = d => ({ pv: 20, mana: 0, plein: 0, pioche: DM.melange(d, R), main: [], lignes: [null, null, null], deck: d }); const e = { j: [c(d0), c(d1)], tour: 0, R }; for (let k = 0; k < 3; k++) { DM.pioche(e, 0); DM.pioche(e, 1); } DM.pioche(e, 1); return e; },
@@ -37,12 +37,12 @@ const NIVD = [['Novice', 20, .1], ['Veteran', 35, .4], ['Champion', 60, .7]];
 let DU = null;
 const mesCartes = () => Object.keys(S.tcg.c).map(CARTE).filter(Boolean);
 function deckAuto() { // une courbe équilibrée : pas seulement les cartes les plus chères
-  const t = mesCartes().sort((a, b) => S.tcg.c[b.id].star - S.tcg.c[a.id].star), v = { common: 3, rare: 3, epic: 2, legendary: 1, mythic: 1 }, d = [];
+  const t = mesCartes().sort((a, b) => S.tcg.c[b.id].star - S.tcg.c[a.id].star), v = { common: 2, uncommon: 2, rare: 2, epic: 2, legendary: 1, mythic: 1 }, d = [];
   Object.entries(v).forEach(([r, n]) => d.push(...t.filter(c => c.rarete === r).slice(0, n)));
   t.forEach(c => { if (d.length < 10 && !d.includes(c)) d.push(c); }); return d.slice(0, 10).map(c => c.id);
 }
 function deckIA(n) {
-  const v = [{ common: 8, rare: 2 }, { common: 4, rare: 3, epic: 2, legendary: 1 }, { common: 2, rare: 3, epic: 3, legendary: 1, mythic: 1 }][n], d = [];
+  const v = [{ common: 7, uncommon: 2, rare: 1 }, { common: 3, uncommon: 2, rare: 2, epic: 2, legendary: 1 }, { common: 1, uncommon: 2, rare: 2, epic: 3, legendary: 1, mythic: 1 }][n], d = [];
   Object.entries(v).forEach(([r, k]) => d.push(...shuffle(CARTES.filter(c => c.rarete === r)).slice(0, k)));
   shuffle(CARTES).forEach(c => { if (d.length < 10 && !d.includes(c)) d.push(c); }); return d;
 }
@@ -56,7 +56,7 @@ function vDuel() {
     <h2>Your deck <small class="meta">${d.length}/10 cards · average cost ${cout.toFixed(1)}</small></h2><p class="meta">8 to 10 cards. Strong cards cost more energy: keep some cheap ones to survive the first turns. <button class="lien-btn" id="deckA">Build it for me</button></p>
     <div class="du-main choix-d">${m.sort((a, b) => DM.BASE[a.rarete][0] - DM.BASE[b.rarete][0] || a.nom.localeCompare(b.nom)).map(c => carteD(DM.carte(c, S.tcg.c[c.id].star), `data-dk="${esc(c.id)}" aria-pressed="${d.includes(c.id)}"`, d.includes(c.id) ? 'choisi' : '')).join('')}</div>`;
 }
-function carteD(k, attr = '', cls = '') { const c = CARTE(k.id); return `<button class="du-c r-${c.rarete} ${cls}" ${attr} title="${esc(c.nom)} · ${DCAP[k.cap]?.join(': ') || ''}"><span class="du-i">${thumb(c.image)}</span><span class="du-k">${k.cout}</span><b>${esc(c.nom)}</b><small>${DCAP[k.cap]?.[0] || ''}</small><span class="du-s"><i>⚔ ${k.atk}</i><i>❤ ${k.pv}</i></span></button>`; }
+function carteD(k, attr = '', cls = '') { const c = CARTE(k.id); return `<button class="du-c r-${c.rarete} ${cls}" ${attr} title="${esc(c.nom)} · ${DCAP[k.cap]?.join(': ') || ''}"><span class="du-i">${artCarte(c)}</span><span class="du-k">${k.cout}</span><b>${esc(c.nom)}</b><small>${DCAP[k.cap]?.[0] || ''}</small><span class="du-s"><i>⚔ ${k.atk}</i><i>❤ ${k.pv}</i></span></button>`; }
 function duelGo(n) { DU = { e: DM.creer(S.duel.deck.map(id => DM.carte(CARTE(id), S.tcg.c[id].star)), deckIA(n).map(c => DM.carte(c, 1 + n))), n, sel: null, occ: true, log: 'Your opponent is ready.', fini: false }; route(); }
 function duelTour() { if (DU.pause) { dessineD(); return; } DU.pause = true; questionD(); }
 function dessineD(extra = '') {

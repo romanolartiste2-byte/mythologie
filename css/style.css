@@ -625,3 +625,13 @@ button.g{border:0;cursor:pointer}button.g:hover{filter:brightness(1.12)}
 .gq{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}.gq li{padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);display:flex;flex-direction:column;gap:8px}.gq li.pret{border-color:var(--gold);box-shadow:0 0 18px rgba(217,174,79,.22)}.gq li.fini{opacity:.55}.gq h3,.gq p{margin:0}.gq-t,.gq-b{display:flex;justify-content:space-between;align-items:center;gap:10px}.gq-b{margin-top:auto}.gq-b small{color:var(--mute)}.gq-b .btn{min-height:40px;padding:6px 16px}
 .gq-p{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}.gq-p i{width:9px;height:9px;transform:rotate(45deg);border:1px solid var(--gold);opacity:.5}.gq-p i.ok{background:var(--gold);opacity:1}.gq-p i.du{background:var(--sys);opacity:1}
 .gq-l{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:12px 16px;border:1px solid rgba(var(--sysrgb),.35);border-radius:10px;text-decoration:none;color:var(--ink)}.gq-l span{color:var(--mute)}.gq-l.pret{border-color:var(--gold)}.gq-l.pret span{color:var(--gold);font-weight:700}
+
+/* Grande collection : emblèmes et rareté peu commune */
+.tcg.r-uncommon,.du-c.r-uncommon{--rc:#5fc47a}.chip.r-uncommon{border-color:#5fc47a}.taux li.r-uncommon i{background:#5fc47a}
+.tcg{content-visibility:auto;contain-intrinsic-size:132px 185px}.filtres small{opacity:.7}
+.emb{--c1:#40536e;--c2:#0e1420;position:relative;display:grid;place-items:center;overflow:hidden;filter:hue-rotate(var(--h,0deg));background:radial-gradient(circle at 50% 42%,var(--c1),var(--c2) 78%)}
+.emb::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 45%,rgba(255,240,200,.09) 0 6deg,transparent 6deg 18deg);mask:radial-gradient(circle at 50% 45%,transparent 26%,#000 40%,transparent 82%)}
+.emb::after{content:"";position:absolute;inset:5px;border:1px solid rgba(240,205,130,.5);border-radius:6px;box-shadow:inset 0 0 0 3px rgba(0,0,0,.25),inset 0 0 26px rgba(0,0,0,.55)}
+.emb svg{position:relative;width:68%;height:68%;max-height:78%;filter:drop-shadow(0 3px 3px rgba(0,0,0,.65))}
+.emb-god{--c1:#7a5a1e;--c2:#1e1408}.emb-people{--c1:#2e6a54;--c2:#081711}.emb-giant{--c1:#3b6d92;--c2:#08131f}.emb-creature{--c1:#8a3420;--c2:#1d0806}.emb-hero{--c1:#7c3a52;--c2:#1b0a13}.emb-object{--c1:#5b5f6e;--c2:#111318}.emb-place{--c1:#3d7a48;--c2:#0a180d}.emb-spell{--c1:#5b3f96;--c2:#120a24}.emb-event{--c1:#a1561b;--c2:#210f05}
+.paquet:nth-child(5) .pq-visu{background:linear-gradient(160deg,#3f8f73,#0f2a22);color:#fff}
