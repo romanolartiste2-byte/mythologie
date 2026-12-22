@@ -5,7 +5,7 @@
     "nom_norrois": "Ὄλυμπος",
     "niveau": "haut",
     "habitants": "The Olympian gods, the Muses, the Seasons",
-    "description": "**Mount Olympus** is the highest mountain in Greece, and its summit, lost in the clouds, is the home of the gods. **Hephaestus** built each god a bronze palace there, and **Zeus** holds court in the greatest hall.\n\nHomer says no wind shakes it, no rain soaks it and no snow falls on it: only clear, shining light. The gods feast on **nectar** and **ambrosia** while the **Muses** sing. When the brothers divided the world, Olympus stayed shared by all three, the meeting point of heaven, sea and underworld.",
+    "description": "**Mount Olympus** is the highest mountain in Greece, and its summit, lost in the clouds, is the home of the gods. **Hephaestus** built each god a palace there, and **Zeus** holds court in the greatest hall.\n\nHomer says no wind shakes it, no rain soaks it and no snow falls on it: only clear, shining light. The gods feast on **nectar** and **ambrosia** while the **Muses** sing. When the brothers divided the world, Olympus stayed shared by all three, and so did the earth.",
     "personnages": [
       "zeus",
       "hera",
@@ -148,7 +148,7 @@
     "nom_norrois": "Τροία",
     "niveau": "milieu",
     "habitants": "King Priam, Hector, Paris, the Trojans",
-    "description": "**Troy**, also called Ilion, is a rich city near the Hellespont, in Asia Minor. Its walls were built by **Poseidon** and **Apollo**, and no army could break them.\n\nFor ten years the Greeks camp on the beach to get **Helen** back. **Achilles** kills **Hector** under its walls; then the Greeks pretend to leave and leave behind a **wooden horse**. The Trojans drag it into the city. That night the city burns.",
+    "description": "**Troy**, also called Ilion, is a rich city near the Hellespont, in Asia Minor. Its walls were built by **Poseidon** and **Apollo**, and for years the Greeks cannot break them.\n\nFor ten years the Greeks camp on the beach to get **Helen** back. **Achilles** kills **Hector** under its walls; then the Greeks pretend to leave and leave behind a **wooden horse**. The Trojans drag it into the city. That night the city burns.",
     "personnages": [
       "hector",
       "paris",

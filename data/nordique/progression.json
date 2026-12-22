@@ -76,7 +76,7 @@
   "cri": "The world is green again. I am still hungry.",
   "titre": "Dragon-Witness",
   "image": "perso:nidhogg",
-  "intro": "The Voluspa's last stanza shows the world risen, then a dark dragon flying up from the Nidafjoll with corpses in its wings, and the seeress sinks. The poem never says what the dragon does next, which is why this fight, played after Ragnarok, is the game's own answer and not the poem's. It is the true final because the Eddas end with him, not with Surtr.",
+  "intro": "The Voluspa's last stanza shows the world risen, then a dark dragon flying up from the Nidafjoll with corpses in its wings, and the seeress sinks. The poem never says what the dragon does next, which is why this fight, played after Ragnarok, is the game's own answer and not the poem's. It is the true final because the Voluspa ends with him, not with Surtr.",
   "source": "Poetic Edda, Voluspa last stanza (st. 66 in the app's numbering); Grimnismal st. 32; Snorri's Edda, Gylfaginning ch. 15-16"
  },
  "pouvoirs": {
@@ -88,7 +88,7 @@
   "utgarda-loki": {
    "type": "illusion",
    "nom": "Glamour of Utgard",
-   "desc": "The answers shuffle once, because Utgarda-Loki fooled Thor with illusions: the cat, the horn and old age were all something else."
+   "desc": "The answers shuffle once, because Utgarda-Loki fooled Thor with illusions: the cat, the horn and the old woman were all something else."
   },
   "jormungand": {
    "type": "malediction",

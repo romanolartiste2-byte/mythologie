@@ -21,7 +21,7 @@
    },
    "r2b": {
     "nom": "Apollo's Aim",
-    "desc": "+3% critical chance. Homer calls Apollo the god of the silver bow, who never misses far away."
+    "desc": "+3% critical chance. Homer calls Apollo the god of the silver bow, who strikes from far away."
    },
    "r2c": {
     "nom": "Hestia's Hearth",
@@ -76,7 +76,7 @@
   "cri": "Earth bore us from the blood of Uranus. No god can kill us. Are you only a mortal?",
   "titre": "Giant-Slayer",
   "image": "boss:gigantes",
-  "intro": "After the old Titans and the monster Typhon comes the last war for the throne of Zeus. In Hesiod, the Giants rose from the blood of Uranus that fell on Gaia, born already in armour with long spears. Apollodorus adds an oracle: the gods could not destroy them without the help of a mortal. Pindar (Nemean 1) has Tiresias foretell that Heracles would fight beside the gods on the plain of Phlegra and then win eternal peace on Olympus, so this app follows Pindar's timing in the age of heroes, though Apollodorus places the battle earlier. You are that mortal ally.",
+  "intro": "After the old Titans and the monster Typhon comes the last war for the throne of Zeus. In Hesiod, the Giants rose from the blood of Uranus that fell on Gaia, born already in armour with long spears. Apollodorus adds an oracle: the gods could not destroy them without the help of a mortal. Pindar (Nemean 1) has Tiresias foretell that Heracles would fight beside the gods on the plain of Phlegra and then win eternal peace on Olympus, so this app follows Pindar's timing in the age of heroes, and Apollodorus too brings Heracles to Phlegra after his labours. You are that mortal ally.",
   "source": "Hesiod, Theogony 183-187; Apollodorus, Library 1.6.1-2; Pindar, Nemean 1.67-72"
  },
  "pouvoirs": {
