@@ -469,7 +469,7 @@
       {
         "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
-        "note": "In the Asgard visions, Eivor's brother Sigurd is revealed as a rebirth of Tyr, while Eivor is Odin."
+        "note": "(spoiler) Late in the game, Eivor's brother Sigurd is revealed as a rebirth of Tyr, while Eivor is Odin."
       },
       {
         "work": "Age of Mythology (2002)",
@@ -1017,7 +1017,7 @@
       {
         "work": "Norse Mythology by Neil Gaiman (2017)",
         "type": "book",
-        "note": "'The Story of Gerd and Frey' tells Skirnir's mission and keeps the uncomfortable threats from the Skirnismal."
+        "note": "'The Story of Gerd and Frey' tells Skirnir's mission as a gentle love story, without the uncomfortable threats of the Skirnismal."
       }
     ]
   },
@@ -1105,7 +1105,7 @@
       {
         "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
-        "note": "In the Asgard visions, Odin (Havi) defeats Fenrir and binds him with Gleipnir. The sources give the binding to the gods as a group, with Tyr's sacrifice at its heart."
+        "note": "In the Asgard visions, Odin (Havi) defeats Fenrir and binds him with Gleipnir. As in the sources, Tyr loses his hand in the process, though there the gods bind the wolf as a group."
       },
       {
         "work": "Valkyrie Elysium (2022)",
@@ -1233,7 +1233,7 @@
         "note": "Odin's ravens are hidden all over the realms as glowing spectral birds that Kratos can destroy. Making them a spy network everywhere is a fair reading of the sources, though there are dozens, not two."
       },
       {
-        "work": "Valheim (2021)",
+        "work": "Valheim (2021, early access)",
         "type": "game",
         "note": "Hugin, a talking raven sent by Odin, is the tutorial guide who pops up with tips. A nice nod to the raven as Odin's messenger."
       },
@@ -1832,7 +1832,7 @@
       {
         "work": "God of War (2018) / God of War Ragnarök (2022)",
         "type": "game",
-        "note": "A sarcastic talking squirrel who tends Yggdrasil and helps Kratos travel between realms. The game invents several spectral 'aspects' of him; the sources just make him an insult courier."
+        "note": "A polite, eager-to-please talking squirrel who tends Yggdrasil and helps Kratos travel between realms. The game invents several spectral 'aspects' of him; the sources just make him an insult courier."
       },
       {
         "work": "Smite (2014)",
@@ -1879,7 +1879,7 @@
       {
         "work": "Assassin's Creed Valhalla (2020)",
         "type": "game",
-        "note": "In the Jotunheim dream, Odin (as Havi) steals a precious mead of knowledge from the giant Suttungr, guarded by Gunnlod, and (spoiler) must fight Suttungr to escape. This follows Odin's theft of the mead made from Kvasir's blood, though the game puts Loki at Suttungr's side."
+        "note": "In the Jotunheim dream, Odin (as Havi) steals a precious magical mead from the giant Suttungr, guarded by Gunnlod, and (spoiler) must fight Suttungr to escape. This follows Odin's theft of the mead made from Kvasir's blood, though the game puts Loki at Suttungr's side."
       }
     ]
   },
@@ -1919,7 +1919,7 @@
       {
         "work": "Age of Mythology (2002)",
         "type": "game",
-        "note": "Brokk and Eitri appear as two dwarf brothers who help the hero Arkantos, and the 'Golden Gift' expansion (2003) is about their rivalry to forge a golden boar for Freyr, a nod to Gullinbursti."
+        "note": "Brokk and Eitri appear as two dwarf brothers who help the hero Arkantos, and the free 'Golden Gift' campaign (2003) is about their rivalry to forge a golden boar for Freyr, a nod to Gullinbursti."
       },
       {
         "work": "Northgard (2018)",
@@ -2265,7 +2265,7 @@
       {
         "work": "Die Walkure by Richard Wagner (1870)",
         "type": "music",
-        "note": "Siegmund is the hero of the second Ring opera. He pulls a sword out of a tree at Sieglinde's wedding, and Wotan shatters it in his last fight, as Odin does here. Wagner makes him Wotan's own son and Sieglinde his twin and lover, not his enemy's wife."
+        "note": "Siegmund is the hero of the second Ring opera. He pulls a sword out of a tree at Sieglinde's wedding, and Wotan shatters it in his last fight, as Odin does here. Wagner makes him Wotan's own son and Sieglinde his twin, his lover and the wife of his enemy Hunding."
       }
     ]
   },
@@ -2492,7 +2492,7 @@
       {
         "work": "The Ring of the Nibelung by Richard Wagner (1876)",
         "type": "music",
-        "note": "Brunnhilde is the heroine of the last two operas: Wotan's daughter, punished with sleep on a fire-ringed rock, woken by Siegfried and later betrayed. She ends the cycle by riding into his pyre. Wagner makes her Wotan's daughter, not just a valkyrie."
+        "note": "Brunnhilde is the heroine of the last three operas: Wotan's daughter, punished with sleep on a fire-ringed rock, woken by Siegfried and later betrayed. She ends the cycle by riding into his pyre. Wagner makes her Wotan's daughter, not just a valkyrie."
       },
       {
         "work": "Record of Ragnarok (2017)",
@@ -2981,7 +2981,7 @@
     ],
     "fiction": [
       {
-        "work": "God of War Ragnarok (2022)",
+        "work": "God of War Ragnarök (2022)",
         "type": "game",
         "note": "King Hrolf is the last and hardest of the berserkers, ghosts that can be fought at gravestones around the realms. The game makes a cruel enemy of a king the sagas admire."
       },
@@ -3243,7 +3243,7 @@
     ],
     "fiction": [
       {
-        "work": "Eclogue from Iceland by Louis MacNeice (1938)",
+        "work": "Eclogue from Iceland by Louis MacNeice (1937)",
         "type": "book",
         "note": "The ghost of Grettir talks with two men from a Europe close to war and tells them to go home and fight for what they believe in."
       }

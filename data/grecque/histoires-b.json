@@ -18,7 +18,7 @@
       {
         "work": "Hades (2020)",
         "type": "game",
-        "note": "The boss of Asphodel is Lernie, the Bone Hydra, a skeletal version of the monster that Zagreus fights again and again. Its extra heads return in harder runs, a nice nod to the heads that grow back. In the myth, it is Heracles who kills the Hydra, and it lives in a swamp, not in a lava field of the underworld."
+        "note": "The boss of Asphodel is Lernie, the Bone Hydra, a skeletal version of the monster that Zagreus fights again and again. Extra heads join in as the fight goes on, a nice nod to the heads that grow back. In the myth, it is Heracles who kills the Hydra, and it lives in a swamp, not in a lava field of the underworld."
       },
       {
         "work": "God of War (2005)",
@@ -62,7 +62,7 @@
         "note": "Hagrid's three-headed dog Fluffy guards a trapdoor and falls asleep when he hears music. The music trick comes from the story of Orpheus, not Heracles, who simply strangles Cerberus into obeying."
       },
       {
-        "work": "Percy Jackson: The Lightning Thief (2005)",
+        "work": "The Lightning Thief by Rick Riordan (2005)",
         "type": "book",
         "note": "(spoiler) To get past Cerberus at the gates of the underworld, Annabeth plays fetch with him using a red rubber ball. A playful twist: in the myth, nobody plays with the hound, Heracles chokes him."
       }
@@ -88,7 +88,7 @@
       {
         "work": "Ariadne (2021)",
         "type": "book",
-        "note": "Jennifer Saint retells the whole story from Ariadne's side, from the Labyrinth to her life with Dionysus on Naxos. It follows the myth closely but gives Ariadne the thoughts and anger the ancient texts never let her speak."
+        "note": "Jennifer Saint retells the story through Ariadne and her sister Phaedra, from the Labyrinth to her life with Dionysus on Naxos. It follows the myth closely but gives Ariadne the thoughts and anger the ancient texts never let her speak."
       },
       {
         "work": "Inception (2010)",
@@ -117,7 +117,7 @@
     "source": "Apollodorus, Epitome 3.1-3; Homer, Iliad 24.25-30",
     "fiction": [
       {
-        "work": "Hades II (2024)",
+        "work": "Hades II (2025)",
         "type": "game",
         "note": "Eris, goddess of strife, is the boss of the Rift of Thessaly, a reckless troublemaker whose attacks grow more dangerous the longer the fight lasts. The game keeps her love of chaos but has nothing to do with the apple or the wedding."
       },
@@ -203,14 +203,14 @@
     "source": "Homer, Odyssey 9",
     "fiction": [
       {
-        "work": "Hades II (2024)",
+        "work": "Hades II (2025)",
         "type": "game",
         "note": "Polyphemus is the boss of the city of Ephyra on the surface, a hungry cyclops guarding the port who calls in more enemies during the fight. The game keeps his size and appetite, but Melinoe, not Odysseus, is the one who fights him."
       },
       {
         "work": "EPIC: The Musical (2022-2024)",
         "type": "music",
-        "note": "The Cyclops Saga retells the cave, the wine and the \"Nobody\" trick in songs, and ends on Odysseus shouting his real name, which turns Poseidon against him. The songs make the boasting moment the turning point of the whole story, which is faithful to Homer."
+        "note": "The Cyclops Saga retells the cave, the wine and the \"Nobody\" trick in songs, and builds up to Odysseus shouting his real name, which turns Poseidon against him. The songs make the boasting moment the turning point of the whole story, which is faithful to Homer."
       },
       {
         "work": "O Brother, Where Art Thou? (2000)",
@@ -262,7 +262,7 @@
     "source": "Homer, Odyssey 10.135-574",
     "fiction": [
       {
-        "work": "Hades II (2024)",
+        "work": "Hades II (2025)",
         "type": "game",
         "note": "Circe is a friendly witch Melinoe can meet on her island in the Rift of Thessaly, where she offers strange changes, including making Melinoe bigger or smaller. The game keeps her as a mistress of transformation, but turns her into an old acquaintance of Melinoe rather than a trap for sailors."
       },
@@ -274,7 +274,7 @@
       {
         "work": "EPIC: The Musical (2022-2024)",
         "type": "music",
-        "note": "The Circe Saga follows Homer closely: Hermes gives Odysseus the moly, Circe's magic fails, and she ends up helping him. The songs give her a fiercer, more protective side, defending her island against intruders."
+        "note": "The Circe Saga keeps Homer's outline: Hermes gives Odysseus the moly, Circe's magic fails, and she ends up helping him. But here he refuses her bed, unlike in Homer. The songs give her a fiercer, more protective side, defending her island against intruders."
       }
     ]
   },
@@ -339,7 +339,7 @@
       {
         "work": "Percy Jackson and the Olympians: The Sea of Monsters (2006)",
         "type": "book",
-        "note": "Tantalus is let out of the underworld to run Camp Half-Blood for a while, and his food still flies away whenever he reaches for it. Rick Riordan keeps the eternal hunger as a running gag and turns the sinner into a nasty camp director."
+        "note": "Tantalus is let out of the underworld to run Camp Half-Blood for a while, and his food still flies away whenever he reaches for it. Rick Riordan keeps the eternal hunger as a running gag and turns the sinner into a nasty activities director."
       }
     ]
   },
