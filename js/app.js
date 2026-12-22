@@ -200,7 +200,7 @@ function panneauQuetes() {
   return `<section class="syswin" id="panQ"><p class="sys-h">◆ SYSTEM · DAILY QUESTS</p>
   <ul class="qlist">${d.q.map(q => `<li class="${q.p >= q.n ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))}</span><b>${q.p}/${q.n}</b><i style="width:${q.p / q.n * 100}%"></i></li>`).join('')}</ul>
   ${d.penalite ? `<p class="penal ${d.penalite.fait ? 'ok' : ''}">⚠ PENALTY QUEST: you missed a day. Clear a gate without losing a single heart to save your ${J.streak}-day streak.${d.penalite.fait ? ' · CLEARED' : ''}</p>` : ''}
-  <p class="sys-pied">${d.bonus ? 'All clear. Come back tomorrow for new quests.' : 'Clear all four: +100 XP, +1 stat point, and your streak grows.'} · Streak 🔥 ${J.streak}</p></section>`;
+  <p class="sys-pied">${d.bonus ? 'All clear. Come back tomorrow for new quests.' : 'Clear all four: +100 XP, +1 stat point, and your streak grows.'} · Streak 🔥 ${J.streak}</p>${lienQuetes()}</section>`;
 }
 
 /* HUD dans l'en-tête */

@@ -162,3 +162,16 @@ C'est volontairement long : la collection se construit sur plusieurs mois. Le Ne
 - **Voyage suivi jusqu'au bout :** 25 XP et 10 pièces la première fois.
 - **Saga :** 6 XP par bon choix, puis 80 XP et 40 pièces la première fois, 15 XP et 8 pièces ensuite. Sans faute : 1 paquet.
 - **« Who is it? » :** 3 points si tu trouves au plus près, 2 après un recul, 1 après deux. Gain : 10 XP + les points.
+
+## Tour infinie
+
+- **Points de vie d'un étage n :** 24 + 4n + n²/30 + n³/1500, × 1,8 tous les 10 étages (boss).
+- **Temps par question :** celui du joueur + 2 s, moins 1 s tous les 25 étages, jamais moins de 6 s.
+- **Camps :** tous les 10 étages. On peut repartir du dernier camp. Un cadeau au choix tous les 5 étages.
+- **Gains :** 2 + n/10 pièces par étage, 30 + n/2 et 1 paquet pour un boss, un titre tous les 50 étages. Un étage déjà battu rapporte 25 %, sans paquet.
+
+## Grandes quêtes
+
+- 24 objectifs à paliers, environ 150 paliers par mythologie.
+- **Gain du palier i (à partir de 1) :** 20 × i pièces, 40 × i XP, et 1 paquet un palier sur deux. Le dernier palier donne un titre.
+- Un palier plus grand que le contenu du jeu est ramené au maximum possible.

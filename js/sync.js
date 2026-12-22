@@ -67,7 +67,7 @@ async function syOuvre(gist) {
   if (!propre(d) || typeof d?.['mytho-joueur-v1'] !== 'object') throw new Error('format');
   return { id: p.id, d };
 }
-const SY_CALME = /^(accueil|parcours|histoires|personnages|jeux|statut|collections|galerie|stats|cartes.*|frise|runes|sources|glossaire|talents|reliques|succes)?$/;
+const SY_CALME = /^(accueil|parcours|histoires|personnages|jeux|statut|collections|galerie|stats|quetes|cartes.*|frise|runes|sources|glossaire|talents|reliques|succes)?$/;
 const syCalme = () => SY_CALME.test(location.hash.slice(1)) && !document.querySelector('dialog[open]') && !['INPUT', 'SELECT'].includes(document.activeElement?.tagName);
 
 // Rend true si la page va se recharger avec la progression venue d'ailleurs.
