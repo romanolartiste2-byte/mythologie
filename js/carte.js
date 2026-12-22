@@ -138,7 +138,7 @@ function gestesAtlas(c) {
 let CLAVIER = false; // dernier geste fait au clavier : le focus suit alors le panneau
 addEventListener('keydown', e => { CLAVIER = true; if (e.key === 'Escape' && CX?.el?.isConnected && !document.querySelector('dialog[open]')) fermerPan(); }, true); addEventListener('pointerdown', () => { CLAVIER = false; }, true);
 function panneau(html) { const p = CX.pan; p.innerHTML = `<button class="cx-x" data-cx="fermer" aria-label="Close">✕</button><div class="cx-corps">${html}</div>`; p.hidden = false; CX.el.classList.add('ouvert'); p.querySelector('.cx-corps').scrollTop = 0; if (CLAVIER) p.querySelector('.cx-x').focus({ preventScroll: true }); }
-function fermerPan() { const c = CX; if (!c || c.q) return; const mk = CLAVIER && c.pan.contains(document.activeElement) && c.m.find(x => x.l === c.sel); c.pan.hidden = true; if (mk) mk.b.focus({ preventScroll: true }); c.el.classList.remove('ouvert'); c.m.forEach(m => m.b.classList.remove('sel')); c.sel = null; tri(c); vuePlace(c); }
+function fermerPan() { const c = CX; if (!c || c.q) return; if (c.duelT) { c.duelT = null; finBoss(); } const mk = CLAVIER && c.pan.contains(document.activeElement) && c.m.find(x => x.l === c.sel); c.pan.hidden = true; if (mk) mk.b.focus({ preventScroll: true }); c.el.classList.remove('ouvert'); c.m.forEach(m => m.b.classList.remove('sel')); c.sel = null; tri(c); vuePlace(c); }
 function ouvrirLieu(id) {
   const c = CX, p = c.p, l = lieuDe(p, id); if (!l) return; const cle = p.id + ':' + id, neuf = !S.lieux[cle], m = l.m && byId(D.mondes, l.m);
   c.sel = l; const mk = c.m.find(x => x.l === l); c.m.forEach(x => x.b.classList.toggle('sel', x === mk));

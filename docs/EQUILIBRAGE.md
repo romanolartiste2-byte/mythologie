@@ -51,7 +51,7 @@ Pour une journée normale, l'estimation est d'environ 370 pièces : deux gates d
 
 ## Cartes
 
-- **Paquets gratuits :** 1 toutes les 4 heures, 3 en réserve au plus, dans chaque mythologie.
+- **Paquets gratuits :** 1 par heure, 10 en réserve au plus, dans chaque mythologie.
 - **Prix :**
   - paquet standard : 120 ;
   - paquet thématique : 180 (plus cher, mais il cible une famille de cartes).

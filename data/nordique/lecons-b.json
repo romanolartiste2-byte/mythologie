@@ -3,24 +3,24 @@
     "id": "geants-nains-elfes",
     "chapitre": 3,
     "titre": "Giants, Dwarves and Elves: The Gods' Neighbours",
-    "accroche": "The gods never had the cosmos to themselves. Giants, dwarves and elves crowd around them: serving them, cheating them, marrying them and, in the end, coming to kill them.",
+    "accroche": "Giants, dwarves and elves live around the gods: they serve them, trick them, marry them and, at the end, fight them.",
     "duree": 5,
     "sections": [
       {
         "titre": "Giants: The Oldest Neighbours",
-        "texte": "Everything starts with a giant. **Ymir** is the first living being, and the gods kill him and build the world out of his body. But giants are hard to get rid of. One couple, **Bergelmir** and his wife, rides out the flood of Ymir's blood, and their descendants fill **Jotunheim**, the giant-land on the edge of the world.\n\nDon't picture a race of dim brutes. Some giants are wiser than the gods; others are master builders, gifted thieves or brides worth crossing the world for. And the family tree is tangled. Odin's mother, **Bestla**, is a giantess. Loki's father, **Farbauti**, is a giant. **Skadi** and **Gerd** are giantesses who marry gods. Between the two camps it's a constant mix of weddings, tricks and hammer blows."
+        "texte": "The story begins with a giant. **Ymir** is the first living being, and the gods kill him and build the world from his body. The giants nevertheless survive. One couple, **Bergelmir** and his wife, escapes the flood of Ymir's blood, and their descendants fill **Jotunheim**, the land of the giants at the edge of the world.\n\nThe giants are not simply stupid brutes. Some are wiser than the gods, and others are master builders, skilled thieves or brides worth crossing the world for. The two families are also closely linked.\n\nOdin's mother, **Bestla**, is a giantess. Loki's father, **Farbauti**, is a giant. **Skadi** and **Gerd** are giantesses who marry gods. Between the two sides there are constant marriages, tricks and hammer blows."
       },
       {
         "titre": "Dwarves: Smiths Under the Stone",
-        "texte": "According to Snorri's Edda, the dwarves start out as maggots squirming in Ymir's flesh. The gods give them understanding and human shape, and they settle in the earth and the rocks, in **Svartalfheim**.\n\nFour of them, **Nordri, Sudri, Austri and Vestri**, hold up the sky at the four corners of the world. But their real fame is the forge: nobody in the nine worlds makes better things. The brothers **Brokk** and **Eitri** hammer out **Mjolnir**. Other dwarves craft **Gleipnir**, the ribbon that holds Fenrir.\n\nThe catch? A dwarven treasure is never quite free. There is always a wager, a ransom or a revenge waiting at the end of the deal."
+        "texte": "According to Snorri's Edda, a book written in Iceland around 1220, the dwarves begin as maggots moving in Ymir's flesh. The gods give them understanding and human shape, and they settle in the earth and the rocks, in **Svartalfheim**.\n\nFour of them, **Nordri, Sudri, Austri and Vestri**, hold up the sky at the four corners of the world. They are most famous, however, as smiths: nobody in the nine worlds makes finer things. The brothers **Brokk** and **Eitri** forge **Mjolnir**, Thor's hammer. Other dwarves make **Gleipnir**, the ribbon that holds the wolf Fenrir.\n\nA dwarf's treasure is never entirely free. A wager, a ransom or a revenge always comes with the bargain."
       },
       {
         "titre": "Elves: The Quiet Ones",
-        "texte": "Elves are mentioned everywhere and described almost nowhere. In the poems, \"the Aesir and the elves\" is a stock phrase meaning roughly \"all the divine powers\". The god **Freyr** receives **Alfheim**, the elf-world, as a tooth-gift, a present for cutting his first tooth.\n\nSnorri splits them in two. The light elves live in Alfheim and are fairer than the sun to look at. The dark elves live underground and are blacker than pitch. Snorri often blurs them with the dwarves, which is why the dwarves end up in Svartalfheim, literally \"the home of the dark elves\".\n\nTo be honest, the texts say very little. One poem calls the smith Volund \"greatest of elves\", but no text explains what that means. Most of what you have heard about elves comes from later folklore and fantasy."
+        "texte": "Elves are mentioned very often but hardly ever described. In the poems, \"the Aesir and the elves\" is a fixed expression that means roughly \"all the divine powers\". The god **Freyr** receives **Alfheim**, the world of the elves, as a present for cutting his first tooth.\n\nSnorri divides them into two kinds. The light elves live in Alfheim and are more beautiful to look at than the sun. The dark elves live under the ground and are blacker than pitch. Snorri often confuses them with the dwarves, and so the dwarves live in Svartalfheim, which means \"the home of the dark elves\".\n\nThe texts, in fact, say very little. One poem calls the smith Volund \"greatest of elves\", but no text explains what this means. Most popular ideas about elves come from later folklore and fantasy."
       },
       {
         "titre": "Allies, Rivals, In-Laws",
-        "texte": "Every camp needs the others. The gods need the dwarves for their weapons and jewels. They need the giants too: for wives, and sometimes for knowledge. Odin goes in disguise to the giant **Vafthrudnir** and stakes his head on a contest of lore.\n\nYet the giants are also the great threat. Thor spends his life fighting them, and at the end of time they will march on **Asgard**.\n\nSo there are no clean good guys and bad guys here. There are neighbours who fear each other, marry each other, rob each other and lie to each other. That messy web is what keeps Norse myth alive."
+        "texte": "Each side needs the others. The gods need the dwarves for their weapons and jewels. They also need the giants, for wives and sometimes for knowledge. Odin goes in disguise to the giant **Vafthrudnir** and bets his head on a contest of ancient knowledge.\n\nYet the giants are also the great threat. Thor spends his life fighting them, and at the end of time they will march on **Asgard**, the home of the gods.\n\nThere is therefore no clear line between good and evil here. These neighbours fear, marry, rob and lie to one another, and these tangled ties keep Norse myth alive."
       }
     ],
     "a_retenir": [
@@ -121,28 +121,28 @@
     "id": "enfants-loki",
     "chapitre": 3,
     "titre": "Loki's Children: A Wolf, a Serpent and a Queen of the Dead",
-    "accroche": "Loki fathers three of the most terrifying beings in the cosmos, and mothers an eight-legged horse. The gods will try to deal with every one of them.",
+    "accroche": "Loki has three fearsome children and also gives birth to an eight-legged horse. The gods must deal with each of them.",
     "duree": 5,
     "sections": [
       {
         "titre": "Three Worrying Children",
-        "texte": "Loki is married to **Sigyn**, and they have two sons, Narfi and Vali. But his famous children come from someone else: the giantess **Angrboda**. With her he has three: the wolf **Fenrir**, the serpent **Jormungandr** and a daughter, **Hel**.\n\nAccording to Snorri's Edda, the gods learn from prophecies that these three will bring them great harm. Their father is Loki, their mother a giantess: everyone expects the worst. So Odin has them brought before him, and each gets a different fate."
+        "texte": "Loki is married to **Sigyn**, and they have two sons, Narfi and Vali. His famous children, however, have another mother, the giantess **Angrboda**. With her he has three: the wolf **Fenrir**, the serpent **Jormungandr** and a daughter, **Hel**.\n\nAccording to Snorri's Edda, a book written in Iceland around 1220, the gods learn from prophecies that these three will do them great harm. With Loki as their father and a giantess as their mother, everyone expects the worst. Odin therefore has them brought before him, and each receives a different fate."
       },
       {
         "titre": "Fenrir: The Wolf They Chain",
-        "texte": "The wolf grows up among the gods, and only **Tyr** dares to feed him. But he gets so huge that the gods panic. They propose a game: let's see if you can break these chains. He snaps them one after another.\n\nSo a messenger goes to the dwarves, who make a binding called **Gleipnir**. It is as smooth and soft as a silk ribbon, and it is made of six things that do not exist: the sound of a cat's footfall, a woman's beard, the roots of a mountain, the sinews of a bear, the breath of a fish and the spittle of a bird.\n\nFenrir smells a trap. He agrees only if a god puts a hand in his jaws as a pledge. Only Tyr steps forward. The ribbon holds. Everyone laughs except Tyr, who loses his hand."
+        "texte": "The wolf grows up among the gods, and only **Tyr** dares to feed him. He becomes so huge that the gods are frightened. They challenge him to break their chains, as a game, and he snaps them one after another.\n\nA messenger then goes to the dwarves, who make a binding called **Gleipnir**. It is as smooth and soft as a silk ribbon, and it is made of six things that do not exist:\n\n- the sound of a cat's footstep;\n- the beard of a woman;\n- the roots of a mountain;\n- the sinews of a bear;\n- the breath of a fish;\n- the spit of a bird.\n\nFenrir suspects a trap. He agrees only if a god puts a hand in his jaws as a pledge. Only Tyr steps forward. The ribbon holds, and everyone laughs except Tyr, who loses his hand."
       },
       {
         "titre": "Jormungandr: The Midgard Serpent",
-        "texte": "Odin throws the serpent into the deep sea that surrounds **Midgard**. There it keeps growing until it lies around the whole earth, biting its own tail. That is why it is called the Midgard Serpent.\n\nIt has one sworn enemy: **Thor**. One day the god goes fishing with the giant **Hymir**, baits his hook with an ox head and hooks the serpent. The monster thrashes so hard the boat shakes. Terrified, Hymir cuts the line and the serpent sinks back down. It is not dead. The two of them have a date at Ragnarok."
+        "texte": "Odin throws the serpent into the deep sea that surrounds **Midgard**, the world of humans. There it continues to grow until it lies around the whole earth, biting its own tail. For this reason it is called the Midgard Serpent.\n\nIt has one sworn enemy, **Thor**. One day the god goes fishing with the giant **Hymir**, baits his hook with the head of an ox and catches the serpent. The monster struggles so violently that the boat shakes. Hymir is terrified and cuts the line, and the serpent sinks back into the sea. It is not dead, and the two will meet again at Ragnarok, the final battle."
       },
       {
         "titre": "Hel: Half Living, Half Corpse",
-        "texte": "Hel is easy to recognise. Half of her body has the colour of living flesh; the other half is blue-black, like a corpse.\n\nOdin throws her into **Niflheim** and gives her a realm that bears her name: **Hel**. There she receives everyone who dies of sickness or old age. Snorri describes her home with grim humour: her hall is called Eljudnir, her dish is called Hunger and her knife is called Famine.\n\nHel is no warrior. She is a queen who keeps hold of her dead, as the gods will learn when a messenger comes to ask for Baldr back."
+        "texte": "Hel is easy to recognise. Half of her body has the colour of living flesh, and the other half is blue-black, like a corpse.\n\nOdin throws her into **Niflheim**, the world of mist and ice, and gives her a kingdom that bears her name, **Hel**. There she receives all those who die of sickness or old age. Snorri describes her home with dark humour: her hall is called Eljudnir, her dish is called Hunger and her knife is called Famine.\n\nHel is not a warrior. She is a queen who keeps her dead, as the gods will learn when a messenger comes to ask for Baldr back."
       },
       {
         "titre": "Sleipnir: The Child Loki Bore",
-        "texte": "Loki has one last child, a much friendlier one. The gods hire a giant to build the wall of Asgard, and his stallion **Svadilfari** does most of the heavy lifting. To stop him, Loki turns himself into a mare. The stallion runs after her, and the job falls behind schedule.\n\nSome time later, Loki gives birth to a grey foal with eight legs: **Sleipnir**. He gives it to Odin, and Snorri calls it the best of all horses. Later, Hermod will ride it all the way to Hel. So Loki is the father of three monsters, and the mother of a legendary horse."
+        "texte": "Loki has one more child, a much friendlier one. The gods hire a giant to build the wall of Asgard, and his stallion **Svadilfari** does most of the heavy work. To stop the horse, Loki turns himself into a mare. The stallion runs after her, and the work falls behind.\n\nSome time later, Loki gives birth to a grey foal with eight legs, **Sleipnir**. He gives it to Odin, and Snorri calls it the best of all horses. Later the god Hermod will ride it all the way to Hel. Loki is thus the father of three monsters and the mother of a legendary horse."
       }
     ],
     "a_retenir": [
@@ -248,24 +248,24 @@
     "id": "valkyries-valhalla",
     "chapitre": 3,
     "titre": "Valkyries and Valhalla: The Dead Odin Is Waiting For",
-    "accroche": "Armed riders pick who dies on the battlefield. The chosen fight all day and feast all night, killing time until the last battle.",
+    "accroche": "The valkyries choose who dies in battle, and the chosen warriors prepare in Valhalla for the last fight.",
     "duree": 5,
     "sections": [
       {
         "titre": "Choosers of the Slain",
-        "texte": "The valkyries are Odin's servants. Their name means \"choosers of the slain\", and they ride out with helmet, shield and spear.\n\nAccording to Snorri's Edda, Odin sends them to every battle with a double job: choose who will die, and decide who will win. The poems name several of them: Hrist, Mist, Skogul, Hild, Gondul, Reginleif.\n\nFor a Norse warrior, being chosen was no curse. It was an honour. The one the valkyrie marks will be welcomed by a god, in a hall bigger than anything on earth."
+        "texte": "The valkyries are Odin's servants. Their name means \"choosers of the slain\", that is, of those killed in battle. They ride out with helmet, shield and spear.\n\nAccording to Snorri's Edda, a book written in Iceland around 1220, Odin sends them to every battle with two tasks: to choose who will die and to decide who will win. The poems name several of them: Hrist, Mist, Skogul, Hild, Gondul and Reginleif.\n\nFor a Norse warrior, being chosen was not a curse but an honour. The man marked by a valkyrie will be welcomed by a god, in a hall greater than anything on earth."
       },
       {
         "titre": "Valhalla: Odin's Hall",
-        "texte": "**Valhalla**, \"the hall of the slain\", is Odin's home in Asgard. Its rafters are spear-shafts and its roof is thatched with shields. A wolf prowls by the western door and an eagle hovers above.\n\nThe hall has **540 doors**. The poem Grimnismal says eight hundred warriors can march out of each one side by side, and they will, all together, on the day they go to fight the wolf: Fenrir, at Ragnarok.\n\nOdin receives half of those who fall in battle. These warriors are the **einherjar**, \"the great champions\", and they are there for one very specific reason: to train for the end of the world."
+        "texte": "**Valhalla**, \"the hall of the slain\", is Odin's home in Asgard. Its beams are spear shafts and its roof is covered with shields. A wolf prowls by the western door and an eagle hovers above.\n\nThe hall has **540 doors**. According to the Grimnismal, a poem spoken by Odin, eight hundred warriors can march side by side out of each one. They will do so all together on the day they go to fight the wolf, Fenrir, at Ragnarok.\n\nOdin receives half of those who fall in battle. These warriors are the **einherjar**, \"the great champions\", and they are there for a precise reason: to train for the end of the world."
       },
       {
         "titre": "Fight by Day, Feast by Night",
-        "texte": "Every morning the einherjar arm themselves, march into the yard and cut each other to pieces. Then, as if by magic, they are healed and ride back to the hall to eat and drink.\n\nDinner is always ready. The boar **Saehrimnir** is cooked every day and is whole again every evening. To drink, there is mead flowing from the udders of the goat **Heidrun**, who grazes on the leaves of a tree above the hall. The valkyries carry the horns.\n\nOdin himself eats nothing. He gives his meat to his two wolves, Geri and Freki. Wine is all he needs."
+        "texte": "Every morning the einherjar take up their weapons, march into the yard and cut one another to pieces. Then they are healed, as if by magic, and ride back to the hall to eat and drink.\n\nThe meal is always ready. The boar **Saehrimnir** is cooked every day and is whole again every evening. To drink, there is mead, a honey drink, which flows from the udders of the goat **Heidrun**. She grazes on the leaves of a tree above the hall. The valkyries carry the drinking horns.\n\nOdin himself eats nothing. He gives his meat to his two wolves, Geri and Freki, for wine is all that he needs."
       },
       {
         "titre": "The Other Half Goes to Freyja",
-        "texte": "Not every fallen warrior goes to Odin. The other half belongs to **Freyja**. She has her own home in **Folkvang**, and her hall is called Sessrumnir. According to Grimnismal, every day she chooses half the slain, and Odin keeps the rest.\n\nSo Hel is not where heroes go. Hel receives those who die of sickness or old age. Warriors killed in battle are split between two great halls: Odin's Valhalla and Freyja's Folkvang.\n\nThe sources say little about life in Folkvang. Valhalla, on the other hand, is described in loving detail."
+        "texte": "Not every fallen warrior goes to Odin. The other half belong to the goddess **Freyja**. She has her own home in **Folkvang**, where her hall is called Sessrumnir. According to the Grimnismal, she chooses half of the dead every day, and Odin keeps the rest.\n\nHeroes therefore do not go to Hel, the realm that receives those who die of sickness or old age. Warriors killed in battle are divided between two great halls, Odin's Valhalla and Freyja's Folkvang.\n\nThe sources say little about life in Folkvang. Valhalla, on the other hand, is described in loving detail."
       }
     ],
     "a_retenir": [
@@ -363,28 +363,28 @@
     "id": "nornes-destin",
     "chapitre": 3,
     "titre": "The Norns and Fate: Even the Gods Must Obey",
-    "accroche": "At the foot of Yggdrasil, three women decide how lives will go. Not even the gods can slip out of what they set.",
+    "accroche": "At the foot of Yggdrasil, three women decide the course of lives, and even the gods cannot escape it.",
     "duree": 5,
     "sections": [
       {
         "titre": "At the Foot of the Tree",
-        "texte": "**Yggdrasil**, the great ash, has three roots. Under the one that reaches towards the Aesir lies a sacred well: the **Well of Urd**. According to Snorri's Edda, this is where the gods hold their court every day, riding there over the bridge **Bifrost**.\n\nThe place is ancient and still. Its water is so pure that anything dipped in it turns white. Two swans live there, and from them come all the swans in the world.\n\nBut the well is not alone. Three women keep watch beside it, and they are what makes this place matter."
+        "texte": "**Yggdrasil**, the great ash tree, has three roots. Under the root that reaches towards the Aesir, the family of Odin, lies a sacred spring, the **Well of Urd**. According to Snorri's Edda, a book written in Iceland around 1220, the gods hold their court there every day and ride to it over the bridge **Bifrost**.\n\nThe place is ancient and calm. Its water is so pure that anything dipped into it turns white. Two swans live there, and all the swans in the world come from them. Three women also keep watch beside the well, and they give the place its importance."
       },
       {
         "titre": "Urd, Verdandi, Skuld",
-        "texte": "The three great Norns are **Urd**, **Verdandi** and **Skuld**. The Voluspa shows them as three maidens coming from the water under the tree. They lay down laws, they choose the lives of the children of men, and they speak fate.\n\nSome scholars link their names to three ideas: what was, what is becoming, what shall be. That is a modern reading, not a line from the texts. What is certain is that these women are neither war goddesses nor death gods. They are fate itself, sitting at the root of the world tree."
+        "texte": "The three great Norns are **Urd**, **Verdandi** and **Skuld**. The Voluspa, a poem told by a seeress, shows them as three maidens who come from the water under the tree. They make laws, they choose the lives of human children and they speak their fate.\n\nSome scholars connect their names with three ideas: what was, what is becoming and what will be. This is a modern reading and is not stated in the texts. What is certain is that these women are neither war goddesses nor goddesses of death. They are fate itself, seated at the root of the world tree."
       },
       {
         "titre": "Gardeners of the World Tree",
-        "texte": "Every day the Norns draw water from the well, mix it with the white clay around it and pour it over Yggdrasil, so that its branches will not rot or wither.\n\nThe tree needs it. A dragon, **Nidhogg**, gnaws at its roots. Deer chew its leaves. A squirrel, **Ratatoskr**, scurries up and down the trunk carrying insults between the eagle at the top and the dragon at the bottom. The Norns are stubborn gardeners: their work never ends, but it keeps the world standing, at least until Ragnarok."
+        "texte": "Every day the Norns draw water from the well, mix it with the white clay around it and pour it over Yggdrasil, so that its branches will not rot or wither. The tree needs this care. A dragon, **Nidhogg**, gnaws at its roots, and deer eat its leaves. A squirrel, **Ratatoskr**, runs up and down the trunk, carrying insults between the eagle at the top and the dragon at the bottom. The work of the Norns never ends, but it keeps the world standing, at least until Ragnarok."
       },
       {
         "titre": "A Norn for Every Birth",
-        "texte": "Snorri adds a twist: there are more than three Norns. Others come to every child that is born to shape the length of its life. Some are of the family of the gods, others of the elves, others are daughters of dwarves.\n\nThat, says Snorri, is where good and bad fortune come from. Good Norns give a happy life. When a person meets misery, it is the bad Norns who willed it. Everyone gets a Norn at birth, and she decides their share of luck."
+        "texte": "Snorri adds that there are more than three Norns. Others come to every child who is born and decide the length of its life. Some belong to the family of the gods, others to the elves, and others are daughters of dwarves.\n\nAccording to Snorri, this is the origin of good and bad fortune. Good Norns give a happy life. When a person suffers misfortune, bad Norns have willed it. Everyone receives a Norn at birth, and she decides their share of luck."
       },
       {
         "titre": "Even the Gods",
-        "texte": "The gods are strong, but they bow to fate too. Baldr dreams of his own death, and he dies. Ragnarok has been foretold for ages, and nothing stops it.\n\nOne goddess knows it all: **Frigg**. According to the Lokasenna, she knows the fate of every being, but she keeps it to herself.\n\nNorse gods are neither all-powerful nor eternal, and they know it. That is exactly why they gather heroes in Valhalla: they are preparing for a battle they cannot avoid."
+        "texte": "The gods are powerful, but they too must accept fate. Baldr dreams of his own death, and he dies. Ragnarok, the destruction of the world, has been foretold for a very long time, and nothing can stop it.\n\nOne goddess knows all of this: **Frigg**, Odin's wife. According to the Lokasenna, a poem in which Loki insults the gods, she knows the fate of every being but keeps it to herself.\n\nThe Norse gods are neither all-powerful nor eternal, and they know it. For this very reason they gather heroes in Valhalla, to prepare for a battle that they cannot avoid."
       }
     ],
     "a_retenir": [
@@ -473,28 +473,28 @@
     "id": "mort-baldr",
     "chapitre": 4,
     "titre": "The Death of Baldr: The Gods' Greatest Disaster",
-    "accroche": "Everything in the world swore never to harm Baldr. Everything except one small plant. Loki knows which one, and Hod is blind.",
+    "accroche": "Everything in the world swears not to harm Baldr, except one small plant, and Loki learns which one.",
     "duree": 6,
     "sections": [
       {
         "titre": "Ominous Dreams",
-        "texte": "**Baldr** is the son of Odin and **Frigg**: beautiful, wise and gentle, the god everyone loves. Then he starts having heavy dreams that his life is in danger. He tells the gods, and they are alarmed.\n\nThey decide to protect him. Frigg, his mother, goes to every single thing in the world and asks for an oath: never harm Baldr. She makes fire and water swear, iron and every metal, stones, earth, trees, diseases, beasts, birds, poisons and snakes.\n\nEverything swears. The gods believe their friend is safe. According to Snorri's Edda, that is when they start to play."
+        "texte": "**Baldr** is the son of Odin and **Frigg**. He is beautiful, wise and gentle, and everyone loves him. Then he begins to have troubling dreams which warn that his life is in danger. He tells the gods, and they are alarmed.\n\nThey decide to protect him. His mother Frigg goes to everything in the world and asks for an oath never to harm Baldr. She takes this oath from fire and water, iron and every metal, stones, earth, trees, diseases, beasts, birds, poisons and snakes.\n\nEverything swears, and the gods believe that their friend is safe. According to Snorri's Edda, a book written in Iceland around 1220, they then begin to play."
       },
       {
         "titre": "A Game Gone Wrong",
-        "texte": "The game is simple. Baldr stands in the middle of the assembly while the others throw stones at him, shoot arrows, swing swords. Nothing hurts him. The gods laugh. They think it is wonderful.\n\nOnly **Loki** is in a foul mood. He turns himself into an old woman and goes to Fensalir, Frigg's hall, to ask what the gods are up to. Frigg says nothing can hurt Baldr: everything has sworn. Well, everything except a little shoot growing west of Valhalla, the **mistletoe**. It seemed too young to ask for an oath.\n\nLoki asks nothing more. He leaves."
+        "texte": "In this game, Baldr stands in the middle of the assembly while the others throw stones at him, shoot arrows and strike him with swords. Nothing hurts him. The gods laugh and find it wonderful.\n\nOnly **Loki** is displeased. He takes the shape of an old woman and goes to Fensalir, Frigg's hall, to ask what the gods are doing. Frigg says that nothing can hurt Baldr, because everything has sworn.\n\nThere is only one exception, a small shoot that grows west of Valhalla, the **mistletoe**. It seemed too young to be asked for an oath. Loki asks nothing more and leaves."
       },
       {
         "titre": "The Mistletoe and the Blind God",
-        "texte": "Loki pulls up the mistletoe, shapes it into a dart and heads back to the assembly.\n\nOne god stands apart at the edge of the circle: **Hod**, who is blind. Loki asks why he isn't throwing anything at Baldr. Hod answers that he can't see where Baldr is, and he has no weapon. Loki hands him the mistletoe and offers to guide his aim.\n\nHod throws. The dart goes straight through Baldr, who falls dead. The gods are struck speechless, and none can take revenge on the spot, because the assembly ground is sacred. Snorri calls it the worst disaster ever to befall gods and men."
+        "texte": "Loki pulls up the mistletoe, shapes it into a dart and returns to the assembly. One god stands apart at the edge of the circle: **Hod**, who is blind. Loki asks him why he is not throwing anything at Baldr. Hod answers that he cannot see where Baldr is and has no weapon. Loki hands him the mistletoe and offers to guide his aim.\n\nHod throws. The dart goes right through Baldr, who falls dead. The gods are unable to speak, and none of them can take revenge at once, because the place of assembly is sacred. Snorri calls it the worst disaster that ever struck gods and men."
       },
       {
         "titre": "Hermod Rides to Hel",
-        "texte": "Frigg asks who will ride to Hel, offer a ransom and bring Baldr home. **Hermod** volunteers, and Odin lends him **Sleipnir**. He rides nine nights through dark, deep valleys, crosses the bridge over the river Gjoll and leaps clean over the gate of Hel. Inside, he finds Baldr in the seat of honour.\n\nHel names her price: if everything in the world weeps for Baldr, he may return. The gods send messengers everywhere, and everything weeps: people, animals, stones, trees. But in a cave sits a giantess named **Thokk**, who refuses to shed a tear. \"Let Hel keep what she has,\" she says. People believe it was Loki in disguise."
+        "texte": "Frigg asks who will ride to Hel, the realm of the dead, offer a ransom and bring Baldr home. **Hermod** volunteers, and Odin lends him his horse **Sleipnir**. He rides for nine nights through dark and deep valleys, crosses the bridge over the river Gjoll and leaps over the gate of Hel. Inside, he finds Baldr in the seat of honour.\n\nHel, the queen of this realm, sets her condition: if everything in the world weeps for Baldr, he may return. The gods send messengers everywhere, and everything weeps, people, animals, stones and trees. In a cave, however, sits a giantess named **Thokk**, who refuses to shed a tear. \"Let Hel keep what she has,\" she says. People believe that she was Loki in disguise."
       },
       {
         "titre": "The Pyre and the Revenge",
-        "texte": "The gods give Baldr a royal funeral. He is laid on his ship, Hringhorni, the greatest of all ships. His wife, **Nanna**, dies of grief and is laid beside him. Thor hallows the pyre with Mjolnir, and Odin places his ring Draupnir on it.\n\nOdin has another son, **Vali**, born to avenge Baldr. According to the Voluspa, he is one night old when he kills Hod. He will not wash his hands or comb his hair until he has brought Baldr's killer to the pyre.\n\nAs for Loki, he has not been punished yet. But the gods have long memories."
+        "texte": "The gods give Baldr a royal funeral. He is laid on his ship, Hringhorni, the greatest of all ships. His wife, **Nanna**, dies of grief and is laid beside him. Thor blesses the pyre, the funeral fire, with his hammer Mjolnir, and Odin places his ring Draupnir on it.\n\nOdin has another son, **Vali**, who is born to avenge Baldr. According to the Voluspa, a poem told by a seeress, he is one night old when he kills Hod. He does not wash his hands or comb his hair until he has brought Baldr's killer to the pyre. Loki has not yet been punished, but the gods do not forget."
       }
     ],
     "a_retenir": [
@@ -591,28 +591,28 @@
     "id": "chatiment-loki",
     "chapitre": 4,
     "titre": "The Punishment of Loki: Bound Until the End of the World",
-    "accroche": "After Aegir's feast and Baldr's death, the gods finally catch up with Loki. His sentence will last until Ragnarok.",
+    "accroche": "After Aegir's feast and the death of Baldr, the gods capture Loki and bind him until Ragnarok.",
     "duree": 5,
     "sections": [
       {
         "titre": "Aegir's Feast",
-        "texte": "**Aegir**, a giant of the sea, invites the gods to a great feast where the ale serves itself. Loki, jealous of the praise everyone heaps on the servant Fimafeng, kills him. The gods throw Loki out. He comes back.\n\nThis is the start of the **Lokasenna**, \"Loki's Flyting\", a poem that is basically one long roast. Loki works his way around the hall, reminding each god of their failures, their shames, their weak spots. He mocks Tyr for losing a hand. He reminds Odin that they swore blood-brotherhood in the old days, so Odin gives him a seat. But the insults keep coming."
+        "texte": "**Aegir**, a giant of the sea, invites the gods to a great feast at which the ale serves itself. The guests praise the servant Fimafeng, and Loki, who is jealous, kills him. The gods throw Loki out, but he comes back.\n\nThis is how the **Lokasenna**, \"Loki's Flyting\", begins. A flyting is a contest of insults, and this poem is one long attack. Loki goes round the hall, reminding each god of their failures, their shames and their weaknesses.\n\nHe mocks Tyr for losing a hand. He reminds Odin that long ago they swore to be blood-brothers, and Odin therefore gives him a seat. The insults nevertheless continue."
       },
       {
         "titre": "Enter Thor",
-        "texte": "One by one, gods and goddesses try to shut him up. **Sif** offers him a horn of mead. **Skadi** tells him he will soon be bound. Loki answers every one of them and gives no ground.\n\nThen **Thor** arrives, back from a journey, and threatens Loki with his hammer. Loki fires off a few more lines, then realises Thor means it, and leaves the hall. On his way out he lays a curse: may fire soon burn everything Aegir owns.\n\nThe gods now know he will never leave them in peace. The manhunt begins."
+        "texte": "One after another, gods and goddesses try to silence him. **Sif** offers him a drinking horn full of mead. **Skadi** tells him that he will soon be bound. Loki answers each of them and gives no ground.\n\nThen **Thor** returns from a journey and threatens Loki with his hammer. Loki makes a few more remarks, then understands that Thor is serious and leaves the hall. As he goes, he utters a curse: may fire soon burn everything that Aegir owns. The gods now know that he will never leave them in peace, and they begin to hunt him."
       },
       {
         "titre": "The Salmon in the Waterfall",
-        "texte": "Loki flees into the mountains and builds a house with four doors, so he can watch every direction. By day he turns into a salmon and hides in the waterfall of **Franang**.\n\nSnorri says that is when he invents the fishing net, knotting it from twine. But the gods are closing in. Loki throws his net into the fire and dives into the river as a salmon. The gods spot the net's pattern in the ashes and make one of their own. They drag the river; Loki leaps over the net, and **Thor** grabs him by the tail. That, people say, is why salmon have such narrow tails."
+        "texte": "Loki flees into the mountains and builds a house with four doors, so that he can watch in every direction. During the day he takes the shape of a salmon and hides in the waterfall of **Franang**.\n\nSnorri, an Icelandic writer of about 1220, says that Loki then invents the fishing net by knotting it from thread. The gods, however, are coming closer. Loki throws his net into the fire and dives into the river as a salmon.\n\nThe gods see the pattern of the net in the ashes and make a net of their own. They drag it through the river, Loki leaps over it, and **Thor** catches him by the tail. This, people say, is why salmon have such narrow tails."
       },
       {
         "titre": "The Bonds and the Serpent",
-        "texte": "The gods take Loki to a cave and set up three great stones. They bring his sons: one of them, Vali, is turned into a wolf and tears his brother Narfi apart. (This Vali is Loki's son; don't mix him up with Odin's son of the same name.)\n\nWith Narfi's entrails, the gods bind Loki across the stones, and the bonds turn to iron. **Skadi** fastens a venomous snake above his face. The poison drips.\n\nBut Loki is not alone. His wife **Sigyn** stays by his side, holding a bowl to catch the venom. When the bowl is full she goes to empty it, and in that moment the venom falls on Loki's face and he writhes in agony."
+        "texte": "The gods take Loki to a cave and set up three large stones. They bring his sons. One of them, Vali, is turned into a wolf and tears his brother Narfi apart. This Vali is the son of Loki, not the son of Odin who has the same name.\n\nWith Narfi's entrails, the gods bind Loki across the stones, and these bonds turn into iron. **Skadi** fastens a poisonous snake above his face, and its venom drips down.\n\nLoki is not alone, however. His wife **Sigyn** stays beside him and holds a bowl to catch the venom. When the bowl is full, she goes to empty it. During that moment the venom falls on Loki's face, and he twists in agony."
       },
       {
         "titre": "Until Ragnarok",
-        "texte": "When Loki jerks against his bonds, the whole earth shakes. That is what people call earthquakes: this is how the myth explains them.\n\nHe will stay bound like this until Ragnarok. The Voluspa already sees him lying bound in a grove, with Sigyn sitting by him, joyless. When the end comes, his bonds will break and he will join the enemies of the gods.\n\nLoki is both the gods' closest companion and their worst enemy: Odin's blood brother and Baldr's killer. He is punished, and he will break free. His ending is already written in fate."
+        "texte": "When Loki struggles against his bonds, the whole earth shakes. This is how the myth explains earthquakes.\n\nHe will remain bound in this way until Ragnarok. The Voluspa, a poem told by a seeress, already sees him lying bound in a grove, with Sigyn sitting beside him without joy. When the end comes, his bonds will break and he will join the enemies of the gods.\n\nLoki is both the closest companion of the gods and their worst enemy, the blood-brother of Odin and the killer of Baldr. He is punished, and he will break free. Fate has already decided his end."
       }
     ],
     "a_retenir": [
@@ -703,28 +703,28 @@
     "id": "ragnarok",
     "chapitre": 4,
     "titre": "Ragnarok: The Battle at the End of Time",
-    "accroche": "Three winters with no summer, wolves swallowing the sky, giants on the march: the gods' last battle has been foretold, and it is coming.",
+    "accroche": "After three winters without summer, the giants march and the gods fight the last battle that fate foretold.",
     "duree": 6,
     "sections": [
       {
         "titre": "The Signs",
-        "texte": "It begins with three winters in a row and no summer in between: the **Fimbulwinter**. People fight everywhere. Brothers kill brothers. The world loses its rules.\n\nThen the wolves catch their prey. **Skoll** swallows the sun and **Hati** swallows the moon. The stars vanish. The earth quakes, trees are torn up, mountains collapse. Every bond breaks: **Fenrir** is free, and so is **Loki**.\n\nAccording to Snorri's Edda, which follows the Voluspa here, none of this is an accident. It is exactly what fate foretold."
+        "texte": "It begins with the **Fimbulwinter**, three winters in a row with no summer between them. People fight everywhere, brothers kill brothers and the world loses its rules.\n\nThen the wolves catch their prey. **Skoll** swallows the sun and **Hati** swallows the moon. The stars disappear. The earth quakes, trees are torn from the ground and mountains collapse. Every bond breaks, so that **Fenrir** is free, and so is **Loki**.\n\nAccording to Snorri's Edda, a book written in Iceland around 1220, none of this happens by chance. It is exactly what fate foretold, and Snorri here follows the Voluspa, a poem told by a seeress."
       },
       {
         "titre": "The Armies Gather",
-        "texte": "Fenrir advances with his jaws gaping: the upper jaw scrapes the sky, the lower one the earth. **Jormungandr** surges out of the sea spewing venom, and the waves flood the land. **Naglfar**, a ship made of dead men's nails, breaks loose.\n\nFrom the south ride **Surtr** and the sons of Muspell, his sword brighter than the sun. They ride over Bifrost, and the bridge shatters beneath them. The giants come too, with Loki.\n\nThey all gather on the plain of **Vigrid**, a hundred leagues wide in every direction. The battlefield is ready."
+        "texte": "Fenrir advances with his mouth wide open, his upper jaw touching the sky and his lower jaw the earth. **Jormungandr** rises out of the sea, spitting venom, and the waves flood the land. **Naglfar**, a ship made from the nails of dead men, breaks loose.\n\nFrom the south come **Surtr** and the sons of Muspell, the people of the land of fire. Surtr's sword is brighter than the sun. They ride over the bridge Bifrost, which breaks beneath them. The giants come too, with Loki. All of them gather on the plain of **Vigrid**, which is a hundred leagues wide in every direction."
       },
       {
         "titre": "Heimdall Sounds the Alarm",
-        "texte": "**Heimdall** rises and blows **Gjallarhorn**. Every god hears it. They meet and arm themselves, and the einherjar pour out of Valhalla's 540 doors.\n\nOdin rides at the front, in a golden helmet, with his spear **Gungnir**, straight at Fenrir. Thor is beside him but has his hands full: he must face Jormungandr.\n\n**Freyr** goes up against Surtr without his good sword, which he gave to Skirnir to win Gerd. **Tyr** faces the hound **Garm**. The battle is everywhere, and nobody backs down."
+        "texte": "**Heimdall**, the watchman of the gods, rises and blows his horn, **Gjallarhorn**. Every god hears it. They meet and arm themselves, and the einherjar, Odin's fallen warriors, pour out through the 540 doors of Valhalla.\n\nOdin rides at the front, wearing a golden helmet and carrying his spear **Gungnir**, straight towards Fenrir. Thor is beside him but cannot help, for he must face Jormungandr.\n\n**Freyr** meets Surtr without his good sword, which he gave to Skirnir to win Gerd. **Tyr** faces the hound **Garm**. The fighting is everywhere, and nobody retreats."
       },
       {
         "titre": "The Great Falls",
-        "texte": "Thor kills Jormungandr, walks nine steps and drops dead, poisoned by the serpent's venom. Freyr is killed by Surtr. Tyr and Garm kill each other.\n\nFenrir swallows Odin. But Odin's son **Vidar** strides forward, plants his foot, in its famously thick shoe, on the wolf's lower jaw, grabs the upper one and tears the beast's mouth apart. Fenrir dies, and Odin is avenged.\n\nLoki and Heimdall fight, and each kills the other.\n\nFinally, Surtr flings fire over the earth. Everything burns, and the world sinks into the sea."
+        "texte": "Thor kills Jormungandr, walks nine steps and falls dead, poisoned by the serpent's venom. Surtr kills Freyr. Tyr and Garm kill each other.\n\nFenrir swallows Odin. Odin's son **Vidar** then steps forward and places his foot, in its famously thick shoe, on the wolf's lower jaw. He seizes the upper jaw and tears the beast's mouth apart. Fenrir dies, and Odin is avenged. Loki and Heimdall fight, and each kills the other.\n\nFinally, Surtr throws fire over the earth. Everything burns, and the world sinks into the sea."
       },
       {
         "titre": "An Ending, Not the End",
-        "texte": "Why tell a story like this? Because Norse gods are not eternal. They know it, and they fight anyway. That is the heart of the myth: you don't always win, but you can still stand your ground.\n\nAnd Ragnarok is not quite the end of everything. A few gods survive, and a new world rises from the sea. That is the next lesson.\n\nThe main sources are the Voluspa, a prophetic poem, and Snorri's Edda, which retells it in prose. Almost everything in this lesson comes from those two texts."
+        "texte": "The Norse gods are not eternal. They know this, and they fight nevertheless. This is the heart of the myth: victory is not always possible, but one can still stand firm.\n\nRagnarok is also not quite the end of everything. A few gods survive, and a new world rises from the sea. That is the subject of the next lesson.\n\nThe main sources are the Voluspa, a poem of prophecy, and Snorri's Edda, which retells it in prose. Almost everything in this lesson comes from these two texts."
       }
     ],
     "a_retenir": [
@@ -831,28 +831,28 @@
     "id": "monde-apres",
     "chapitre": 4,
     "titre": "The World After: Green Earth and Survivors",
-    "accroche": "After the fire and the flood, the land comes back. A handful of gods, two humans and a brand-new sun start over.",
+    "accroche": "After the fire and the flood, the earth returns, and a few gods and two humans begin again.",
     "duree": 5,
     "sections": [
       {
         "titre": "The Earth Rises from the Sea",
-        "texte": "When Surtr's fire dies down, the earth rises out of the sea again, green and lovely. Waterfalls tumble, and an eagle glides above them, hunting fish. Fields bear grain that nobody sowed.\n\nThe Voluspa, the poem behind this scene, speaks of a mended world where all ills are healed, and Snorri retells it in chapter 53 of Gylfaginning. Ragnarok destroyed everything, but it clears the way for a second creation. The Norse world does not end in the void."
+        "texte": "When Surtr's fire dies down, the earth rises out of the sea again, green and beautiful. Waterfalls flow, and an eagle flies above them, hunting fish. Fields produce grain that nobody has sown.\n\nThe Voluspa, the poem behind this scene, speaks of a restored world in which all ills are healed. Snorri, an Icelandic writer of about 1220, retells it in chapter 53 of the Gylfaginning, a part of his Edda. Ragnarok destroyed everything, but it opens the way to a second creation. The Norse world does not end in emptiness."
       },
       {
         "titre": "The Gods Who Remain",
-        "texte": "A few gods have survived. **Vidar** and **Vali** were untouched by both the sea and Surtr's fire, and they settle on Idavoll, where Asgard once stood. Thor's sons, **Modi** and **Magni**, join them, and they have Mjolnir.\n\nThen comes a miracle: **Baldr** and **Hod** come back from Hel. They sit down with the others, talk over the old stories and remember Odin's runes. In the grass they find the golden pieces of a board game the gods once played. The dead come back, and the killer and his victim sit side by side."
+        "texte": "A few gods have survived. Neither the sea nor Surtr's fire harmed **Vidar** and **Vali**, and they settle on Idavoll, where Asgard once stood. Thor's sons, **Modi** and **Magni**, join them, and they have the hammer Mjolnir.\n\nThen **Baldr** and **Hod** return from Hel, the realm of the dead. They sit down with the others, talk about the old stories and remember Odin's runes, the letters of the old northern alphabet. In the grass they find the golden pieces of a board game that the gods once played. The dead return, and the killer and his victim sit side by side."
       },
       {
         "titre": "Lif and Lifthrasir",
-        "texte": "Humanity survived too, but only just: two people. During Ragnarok, a woman and a man hid in the wood of **Hoddmimir**: **Lif** and **Lifthrasir**, whose names mean roughly \"life\" and \"one who clings to life\".\n\nThey live on the morning dew, and from their children will come all the people of the new world. Like Ask and Embla long before them, they start from almost nothing. Vafthrudnismal names them too: they are the new beginning. A couple becomes a people."
+        "texte": "Humanity also survives, but only in two people. During Ragnarok a woman and a man hid in the wood of **Hoddmimir**. They are **Lif** and **Lifthrasir**, whose names mean roughly \"life\" and \"one who clings to life\".\n\nThey live on the morning dew, and all the people of the new world will descend from their children. Like Ask and Embla long before them, they start from almost nothing. The poem Vafthrudnismal also names them as the new beginning. From one couple a people will grow."
       },
       {
         "titre": "A New Sun",
-        "texte": "The wolf Skoll swallowed the sun. But the sun did not die childless. Before she was devoured, she bore a daughter, as beautiful as her mother.\n\nThe sun's daughter takes over her mother's road. She drives the chariot across the sky, and light returns. Vafthrudnismal and Snorri both say so.\n\nSo the Norse world renews itself in the simplest way there is: life goes on through children. The gods die, but the sky is repopulated, and the light passes to a new generation."
+        "texte": "The wolf Skoll swallowed the sun. Before she was devoured, however, she gave birth to a daughter who is as beautiful as her mother.\n\nThe daughter takes over her mother's path. She drives the chariot across the sky, and light returns. Both the Vafthrudnismal and Snorri say this.\n\nThe Norse world thus renews itself in a very simple way, for life continues through children. Gods have died, but the sky has a new sun, and the light passes to a new generation."
       },
       {
         "titre": "Gimle and Nastrond",
-        "texte": "There is also an answer to the big question: what happens after death? Snorri describes **Gimle**, a hall fairer than the sun and roofed with gold, where good people will live forever.\n\nThe Voluspa also describes **Nastrond**, \"the shore of corpses\", a hall woven of serpents' spines and dripping with venom, where oath-breakers, murderers and men who seduce other men's wives wade through poison streams. The dragon **Nidhogg** sucks the bodies of the dead there.\n\nThese two halls close the story. They show that the new world has a moral order: there is room for the just, and none for traitors."
+        "texte": "The texts also give an answer to the question of what happens after death. Snorri describes **Gimle**, a hall more beautiful than the sun and roofed with gold, where good people will live forever.\n\nThe Voluspa also describes **Nastrond**, \"the shore of corpses\". There stands a hall woven from the spines of serpents and dripping with venom. Oath-breakers, murderers and men who seduce other men's wives wade through rivers of poison there. The dragon **Nidhogg** sucks the bodies of the dead.\n\nThese two halls close the story. They show that the new world has a moral order, with a place for the just and none for traitors."
       }
     ],
     "a_retenir": [

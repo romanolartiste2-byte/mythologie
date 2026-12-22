@@ -5,7 +5,12 @@ let MYTHO = 'nordique';
 try { const m = localStorage.getItem('mytho-choix'); if (MYTHOS[m]) MYTHO = m; } catch (e) {}
 const T = k => D.jeu.textes?.[k] ?? '';
 const FINAL = () => (D.jeu.boss || []).find(b => !b.chapitre && !b.secret);
-function changerMytho(m) { if (!MYTHOS[m] || m === MYTHO) return; try { localStorage.setItem('mytho-choix', m); } catch (e) {} location.hash = '#accueil'; location.reload(); }
+function changerMytho(m, garder) { // garder : on reste sur la même page si elle existe dans les deux mythologies
+  if (!MYTHOS[m] || m === MYTHO) return; try { localStorage.setItem('mytho-choix', m); } catch (e) {}
+  const h = location.hash.slice(1), g = garder && h.match(/^(lecon|article|histoire|perso|groupe|gate|carte|epopee|fiche|cartes|albums)-/)?.[1];
+  if (!garder || g) location.hash = '#' + (g ? { lecon: 'parcours', article: 'parcours', histoire: 'histoires', perso: 'personnages', groupe: 'personnages', gate: 'jeux', carte: 'carte', epopee: 'carte', fiche: 'cartes', cartes: 'cartes', albums: 'albums' }[g] : 'accueil');
+  location.reload();
+}
 const choixMytho = () => `<div class="mythos" role="group" aria-label="Choose a mythology">${Object.entries(MYTHOS).map(([k, n]) => `<button data-mytho="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}">${n}</button>`).join('')}</div>`;
 const KEY = 'mytho-' + MYTHO + '-v1';
 const D = { lecons: [], histoires: [], personnages: [], mondes: [], frise: [], runes: [], choix: [], medias: { images: {}, liens: {} }, videos: {}, liens: {}, jeu: {}, rangs: {} };
@@ -23,7 +28,7 @@ const save = () => { if (GEL) return; try { localStorage.setItem(KEY, JSON.strin
 /* ---------- Outils ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-const fmt = t => String(t ?? '').split(/\n\s*\n/).filter(p => p.trim()).map(p => '<p>' + inl(p).replace(/\n/g, '<br>') + '</p>').join('');
+const fmt = t => String(t ?? '').split(/\n\s*\n/).filter(p => p.trim()).map(p => p.split(/\n(?=- )|(?<=\n- .*)\n(?!- )/).reduce((h, l) => /^- /.test(l) ? h.replace(/<\/ul>$/, '') + (h.endsWith('</ul>') ? '' : '<ul>') + '<li>' + inl(l.slice(2)) + '</li></ul>' : h + '<p>' + inl(l).replace(/\n/g, '<br>') + '</p>', '')).join('');
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const byId = (list, id) => list.find(x => x.id === id);
 const P = id => byId(D.personnages, id);
@@ -337,7 +342,6 @@ function combat(b, t, modif) {
   const hpMax = bossHP(t, b) * (modif?.id === 'brut' ? 2 : 1);
   const tBase = Math.max(6, e.temps - t) * (modif?.id === 'temps' ? 0.5 : 1);
   const coeurs = modif?.id === 'coeur1' ? 1 : e.coeurs;
-  son('gong');
   const C = { hp: hpMax, coeurs, max: coeurs, astuces: modif?.id === 'brut' ? 0 : e.astuces, bouclier: e.bouclier, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fautes: 0, coups: 0, fini: false, timer: null, debut: Date.now() };
   const zone = document.getElementById('combat'); document.querySelector('.gate-in').classList.add('masque');
   const tour = () => {
@@ -385,11 +389,10 @@ function combat(b, t, modif) {
     }
   };
   const fin = gagne => {
-    C.fini = true; clearTimeout(C.timer);
+    C.fini = true; clearTimeout(C.timer); finBoss();
     const cle = MYTHO + ':' + b.id, avant = J.gates[cle] ?? -1, duree = Date.now() - C.debut; let gain = 15, extra = '', mon = 5;
     if (!gagne) son('defaite');
     if (gagne) {
-      son('victoire');
       gain = 80 * (t + 1); mon = 25 * (t + 1); J.total.boss++;
       if (!modif) {
         if (t > avant) J.gates[cle] = t;
@@ -407,9 +410,11 @@ function combat(b, t, modif) {
     zone.innerHTML = `<div class="fin-l ${gagne ? 'gagne' : ''}"><p class="sys-h">◆ SYSTEM</p><h1>${gagne ? 'Gate cleared' : 'You fell'}</h1>
       <p>${gagne ? `${esc(b.nom)} is defeated at rank ${TIERS[t]} in ${chrono(duree)}.` : `${esc(b.nom)} still stands with ${C.hp} HP.`} Best combo ×${C.bestCombo}. +${gain} XP · +${mg} ${MON().ico}</p>${extra}
       <div class="suite"><button class="btn" id="encoreB">${modif ? 'Fight again' : gagne && t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><a class="btn sec" href="#statut">Status</a></div></div>`;
-    zone.querySelector('#encoreB').onclick = () => combat(b, !modif && gagne && t < 5 ? t + 1 : t, modif);
+    const encore = () => combat(b, !modif && gagne && t < 5 ? t + 1 : t, modif);
+    zone.querySelector('#encoreB').onclick = encore;
+    if (gagne) triomphe({ nom: b.nom, sous: `Gate cleared · Rank ${TIERS[t]}`, img: thumb(imgBoss(b)), butin: [[gain, 'XP'], [mg, MON().nom || 'coins'], ['×' + C.bestCombo, 'Best combo'], [chrono(duree), 'Time']], extra, boutons: `<button class="btn" data-tri="encore">${modif ? 'Fight again' : t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><button class="btn sec" data-tri="">Continue</button>`, apres: a => { if (a) encore(); } });
   };
-  tour();
+  entreeBoss(b.nom, `Gate · Rank ${TIERS[t]}`, thumb(imgBoss(b)), () => { if (document.body.contains(zone) && !C.fini) { C.debut = Date.now(); tour(); } });
 }
 
 /* ---------- Vues ---------- */
@@ -702,17 +707,17 @@ app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.ta
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
-  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {})]);
+  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {}), getJSON('data/glossaire.json', {})]);
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu, D.rangs] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {}), getJSON('data/rangs.json', {})]);
   if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
-  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection, D.traque] = await suite;
+  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection, D.traque, D.noms] = await suite;
   if (D.collection.sets) (D.prog.sets ||= []).push(...D.collection.sets);
   prepAtlas();
   if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });
   Object.entries(D.prog.media || {}).forEach(([k, m]) => { D.medias.images[k] = m; D.medias.liens[k] = k; });
-  prepCartes();
+  prepCartes(); D.glossaire = D.noms.mots; D.communs = D.noms.communs;
   D.medias.images ??= {}; D.medias.liens ??= {}; CHAPITRES = D.jeu.chapitres || {};
   if (await syncDemarrage()) return;
   quetes(); connexion(); majHud(); verifSucces();
@@ -721,7 +726,7 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   document.documentElement.dataset.mytho = MYTHO;
   addEventListener('hashchange', () => { if (!lienEntrant()) route(); });
   await Promise.race([imgsPretes, new Promise(r => setTimeout(r, 800))]);
-  lienEntrant(); route();
+  lienEntrant(); prepNoms(); route(); tutoPage();
   S.runesVues = S.runesVues.filter(n => runesEtat().some(r => r.ok && r.nom === n)); save();
 })();
 

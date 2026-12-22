@@ -35,21 +35,22 @@ function trRencontre(m) {
 }
 function trQuestion() {
   const d = CX.duelT, m = d.m, q = m.q[d.i];
-  panneau(`<p class="cx-prog" aria-label="Question ${d.i + 1} of 3">${m.q.map((_, i) => `<i class="${i < d.i ? (d.s[i] ? 'ok' : 'ko') : i === d.i ? 'ici' : ''}"></i>`).join('')}</p><p class="meta">${esc(trNom(m))}</p><h2>${esc(q.q)}</h2><div class="options cx-ch">${shuffle([0, 1, 2]).map(k => `<button data-trc="${k}">${esc(q.c[k])}</button>`).join('')}</div><div class="cx-rep"></div>`);
+  panneau(`<div class="tr-duel"><div class="tr-im">${artCarte(CARTE(m.id))}</div><div class="hp" aria-hidden="true"><i style="width:${Math.max(0, 2 - d.ok) * 50}%"></i></div></div><p class="cx-prog" aria-label="Question ${d.i + 1} of 3">${m.q.map((_, i) => `<i class="${i < d.i ? (d.s[i] ? 'ok' : 'ko') : i === d.i ? 'ici' : ''}"></i>`).join('')}</p><p class="meta">${esc(trNom(m))}</p><h2>${esc(q.q)}</h2><div class="options cx-ch">${shuffle([0, 1, 2]).map(k => `<button data-trc="${k}">${esc(q.c[k])}</button>`).join('')}</div><div class="cx-rep"></div>`);
 }
 function trReponse(k, b) {
   const c = CX, d = c.duelT, z = c.pan.querySelector('.cx-ch'); if (!d || z.dataset.fait) return; z.dataset.fait = 1; const ok = k === 0; (d.s ??= [])[d.i] = ok; d.i++; if (ok) { d.ok++; J.total.bonnes++; evt('bonnes'); saveJ(); }
-  z.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.trc === '0') x.classList.add('bon'); }); if (!ok) b.classList.add('faux'); son(ok ? 'hit' : 'faux');
+  z.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.trc === '0') x.classList.add('bon'); }); if (!ok) b.classList.add('faux'); son(ok ? 'crit' : 'faux'); const du = c.pan.querySelector('.tr-duel'); du.classList.add(ok ? 'coup' : 'rate'); du.querySelector('.hp i').style.width = Math.max(0, 2 - d.ok) * 50 + '%';
   const r = c.pan.querySelector('.cx-rep'); r.innerHTML = `<p class="expl"><b>${ok ? 'Right.' : 'Wrong.'}</b></p><p><button class="btn" data-trx="suite">${d.i < 3 ? 'Next question' : 'See what happens'}</button></p>`; r.scrollIntoView({ block: 'nearest', behavior: CALME ? 'auto' : 'smooth' });
 }
-function trSuite() { const d = CX.duelT; if (!d) return; d.i < 3 ? (d.s ??= [], trQuestion()) : trFin(d); }
+function trSuite() { const d = CX.duelT; if (!d) return; if (!d.i && !d.s) { d.s = []; return entreeBoss(trNom(d.m), 'Hidden monster', artCarte(CARTE(d.m.id)), () => CX?.duelT === d && trQuestion()); } d.i < 3 ? trQuestion() : trFin(d); }
 function trFin({ m, ok }) {
-  const c = CX, t = c.tr.find(x => x.o === m), carte = CARTE(m.id); c.duelT = null;
+  const c = CX, t = c.tr.find(x => x.o === m), carte = CARTE(m.id); c.duelT = null; finBoss();
   if (ok < 2) { c.fuite.add(m.id); traquePlace(c); son('faux'); return panneau(`${trImage(m)}<p class="meta">${ok}/3</p><h2>It slips away</h2><p>${esc(trNom(m))} disappears. Open this map again and it will be back in the same place.</p><p class="meta">To read before next time: ${esc(m.s)}</p><p><button class="btn" data-cx="traque">Other rumours</button></p>`); }
   S.traque[m.id] = 1; const st = S.tcg.c[m.id]; if (st) st.n++; else S.tcg.c[m.id] = { n: 0, star: 1, holo: false };
   const l = trM(c.p), tout = l.every(x => S.traque[x.id]); if (tout) S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1;
-  save(); trHabille(t); trBadge(c); son('victoire'); gainXP(30, 'Hidden monster'); const g = gagnerMonnaie(15, true);
+  save(); trHabille(t); trBadge(c); gainXP(30, 'Hidden monster'); const g = gagnerMonnaie(15, true);
   panneau(`${trImage(m)}<p class="meta">${ok}/3 · Hidden monster</p><h2>${esc(trNom(m))}</h2><p class="cx-t">${esc(m.f)}</p><p><b>${st ? 'One more copy of the card' : 'New card'}: ${esc(carte.nom)}</b> · +30 XP · +${g} ${MON().ico}</p><p class="meta">Based on: ${esc(m.s)}</p><p><button class="btn" data-carte="${esc(m.id)}">See the card</button> <button class="btn sec" data-cx="traque">Other rumours</button></p>`);
+  triomphe({ nom: trNom(m), sous: `Hidden monster · ${ok}/3`, img: artCarte(carte), butin: [[30, 'XP'], [g, MON().nom || 'coins'], [st ? '×' + (st.n + 1) : 'New', st ? 'Copies of the card' : 'Card won']], carte: carteHTML(carte, { fixe: true }), extra: tout ? '<p>Every monster of this map is found: <b>1 card pack</b> is waiting for you.</p>' : `<p class="meta">${l.filter(x => S.traque[x.id]).length} of ${l.length} hidden monsters found on this map</p>` });
   if (tout) notif('Hunt complete', `${esc(c.p.nom)} · every hidden monster found · 1 card pack`); albumsFinis(); verifSucces();
 }
 

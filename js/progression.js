@@ -142,6 +142,7 @@ function tourner(v) { const f = document.querySelector('#carteD .flip, .fc .flip
 document.addEventListener('click', e => { if (e.target.closest?.('#flipB') || e.target.closest?.('#carteD .flip, .fc .flip')) tourner(); });
 document.addEventListener('change', e => { const i = e.target.closest?.('[data-img-carte]'); if (i?.files[0]) choisirImg(i.dataset.imgCarte, i.files[0]); });
 document.addEventListener('click', e => { const b = e.target.closest?.('[data-img-retire]'); if (b) ecrireImg(cleImg(b.dataset.imgRetire), null).then(() => { majImg(b.dataset.imgRetire); toast('Picture removed from the back.'); }).catch(() => toast('The picture could not be removed.')); });
+const legendeCarte = c => { const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image); return m ? `<p class="meta">Picture: ${c.lien && !c.exact ? esc(c.lien) + '. ' : ''}${esc(m.titre)}${c.lien && !c.exact ? ' (closest work found, no free picture of the subject itself)' : ''}</p>` : ''; };
 function artCarte(c) {
   const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image);
   if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.pos || m.hauteur > m.largeur * 1.35 ? ` style="object-position:${esc(m.pos || '50% 6%')}"` : ''}>`;
@@ -156,6 +157,8 @@ function fabriquerCartes(prog, K, P, m) {
   const vus = new Map(out.map(c => [c.id, c]));
   Object.entries(K.persos || {}).forEach(([id, ic]) => { const c = vus.get(id); if (c) c.icone = ic; });
   (K.cartes || []).forEach(c => { const d = vus.get(c.id); if (d) { d.icone = c.icone; d.source = c.source; d.type = c.type; } else out.push({ id: c.id, nom: c.nom, rarete: c.rarete, type: c.type, groupe: GTYPE[c.type], texte: c.texte, source: c.source, img: c.image, icone: c.icone, bonus: c.bonus }); });
+  // Sans tableau du sujet lui-même : l'œuvre la plus proche dans le même récit, annoncée comme telle sur la fiche.
+  Object.entries(K.vues || {}).forEach(([id, v]) => { const c = vus.get(id) || out.find(x => x.id === id); if (c) { c.img = v[0]; c.lien = v[1]; c.exact = !!v[2]; } });
   return out.map((c, i) => ({ ...c, m, type: c.type || TYPE_G[c.groupe] || 'hero', n: i + 1 }));
 }
 const prepCartes = () => { CARTES = fabriquerCartes(PG(), D.collection || {}, P, MYTHO); };
@@ -222,8 +225,8 @@ function carteHTML(c, opt = {}) {
   return `<button class="tcg r-${c.rarete} ${holo ? 'holo' : ''}" ${opt.fixe ? '' : cle || `data-carte="${esc(c.id)}"`} aria-label="${esc(c.nom)}, ${RNOM[c.rarete]}">${sig}<span class="tcg-img">${artCarte(c)}</span><span class="tcg-nom">${esc(c.nom)}</span><span class="tcg-pied"><span>${RNOM[c.rarete]}</span><span>${'★'.repeat(star)}</span></span>${st?.n ? `<span class="tcg-x">+${st.n}</span>` : ''}${T.equipe.includes(c.id) ? '<span class="tcg-eq">⚔</span>' : ''}${marqueVerso(c.m + ':' + c.id)}</button>`;
 }
 
-// Paquet gratuit : un toutes les 4 heures, 3 en réserve au plus. S.tcg.rech = moment où la réserve était vide.
-const RECH = 4 * 36e5, RES = 3;
+// Paquet gratuit : un par heure, 10 en réserve au plus. S.tcg.rech = moment où la réserve était vide.
+const RECH = 36e5, RES = 10;
 const rechDe = () => Math.min(Date.now(), Math.max(S.tcg.rech || 0, Date.now() - RES * RECH));
 const nbGratuits = () => Math.floor((Date.now() - rechDe()) / RECH);
 const dansH = ms => { const s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), z = x => String(x).padStart(2, '0'); return h ? `${h} h ${z(m)} min` : `${m}:${z(s % 60)}`; };
@@ -281,7 +284,7 @@ function ouverture(id, n, gratuit) {
   const montre = () => {
     if (i >= cartes.length) return fin();
     const x = cartes[i], ri = RARETES.indexOf(x.c.rarete);
-    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><div class="ov-dos"><span>${MON().ico}</span><b>Mythbound</b></div></div>
+    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><span>${MON().ico}</span><b>Mythbound</b></div></div>
       <p class="ov-aide">Tap the card to flip it</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
     let vu = false;
@@ -326,7 +329,7 @@ function ficheManque(id) {
 function ficheCarte(id, dos = false) {
   const c = CARTE(id), st = S.tcg.c[id], d = document.getElementById('carteD'); if (!c || !st || !d) return;
   const eq = S.tcg.equipe.includes(id);
-  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c"><div class="flip-z"><div class="flip"><div class="recto">${carteHTML(c)}</div><div class="dosv">${versoCarte(c)}</div></div><button type="button" class="btn sec" id="flipB"></button></div><div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2><p>${esc(c.texte || '')}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}
+  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c"><div class="flip-z"><div class="flip"><div class="recto">${carteHTML(c)}</div><div class="dosv">${versoCarte(c)}</div></div><button type="button" class="btn sec" id="flipB"></button></div><div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2><p>${esc(c.texte || '')}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}${legendeCarte(c)}
     <p class="meta">In battle: ${bonusTxt(c)}${c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? '' : ' (+20% per star)'}. Duplicates: ${st.n}.</p>
     <div class="suite"><a class="btn sec" href="#fiche-${esc(id)}">Full page</a><button class="btn" data-equipe="${esc(id)}">${eq ? 'Remove from deck' : 'Add to deck'}</button>
     ${st.star < 5 ? `<button class="btn sec" data-evol="${esc(id)}" ${st.n + (st.s || 0) < 3 ? 'disabled' : ''}>Evolve · ${Math.min(3, st.n + (st.s || 0))}/3</button>` : ''}
@@ -708,6 +711,7 @@ function noeudX(t) {
 }
 function combatX() {
   const r = runX(), C = r.combat, zone = document.getElementById('xp-zone'); if (!zone || !C) return;
+  if (C.type === 'boss' && !C.vu) { C.vu = true; const n = CARTE(C.e.id); return entreeBoss(n.nom, 'Expedition · Guardian of the act', artCarte(n), combatX); }
   let pool = D.lecons.filter(l => S.lecons?.[l.id]?.fini).flatMap(l => l.quiz || []);
   if (pool.length < 12) pool = D.lecons.flatMap(l => l.quiz || []);
   if (S.prestige > 0) pool = pool.concat(shuffle(questionsMaitre()).slice(0, Math.round(pool.length * .3)));
@@ -749,8 +753,8 @@ function combatX() {
         const g = { fight: 8, elite: 20, boss: 50 }[C.type]; r.gain += g; r.combat = null; r.etape++; if (C.type !== 'fight') r.offre = tireObjets();
         r.equipe.forEach(x => { if (x.hp > 0) { const st = S.tcg.c[x.id], av = nivC(x.id); if (!st) return; st.xp = (st.xp || 0) + { fight: 1, elite: 3, boss: 8 }[C.type]; if (nivC(x.id) > av) notif('Card level up', `${esc(CARTE(x.id).nom)} reaches level ${nivC(x.id)}: +3% HP and attack in expeditions`); if (ob('soin')) x.hp = Math.min(x.max, x.hp + 3 * ob('soin')); } });
         if (r.equipe.some(x => x.hp > 0 && x.cap === 'xp')) r.equipe.forEach(x => { if (x.hp > 0) x.hp = Math.min(x.max, x.hp + 5); });
-        gainXP(C.type === 'boss' ? 40 : C.type === 'elite' ? 20 : 10, 'Expedition'); toast(`${esc(ce.nom)} is defeated · +${g} ${MON().ico}`); son('victoire');
-      } else if (!vivants(r).length) { r.combat = null; son('defaite'); }
+        gainXP(C.type === 'boss' ? 40 : C.type === 'elite' ? 20 : 10, 'Expedition'); toast(`${esc(ce.nom)} is defeated · +${g} ${MON().ico}`); if (C.type === 'boss') triomphe({ nom: ce.nom, sous: 'Expedition · Guardian of the act', img: artCarte(ce), butin: [[40, 'XP'], [g, MON().nom || 'coins']] }); else son('victoire');
+      } else if (!vivants(r).length) { r.combat = null; finBoss(); son('defaite'); }
       save(); route();
     }, k === q.bonne ? 900 : 1700);
   }

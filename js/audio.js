@@ -14,7 +14,7 @@ function charger(n) {
   if (!SO.b.has(n)) SO.b.set(n, fetch(`son/${n}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(a => ctxAudio().decodeAudioData(a)).catch(() => { SO.b.delete(n); return null; }));
   return SO.b.get(n);
 }
-const FX = { hit: 1, crit: 1, faux: 1, clic: 1, victoire: 1, niveau: 1, succes: 1, defaite: 1, decouvre: 1, gong: 1, bete: 1 };
+const FX = { hit: 1, crit: 1, faux: 1, clic: 1, victoire: 1, niveau: 1, succes: 1, defaite: 1, decouvre: 1, gong: 1, bete: 1, triomphe: 1 };
 async function son(type, r = 0) {
   if (!J.son) return;
   const n = FX[type] ? `fx-${G_() ? 'g' : 'n'}-${type}` : type === 'carte' ? (r >= 3 ? 'fx-paquet' : 'fx-carte') : 'fx-' + type;
@@ -39,7 +39,7 @@ async function piste(canal, n) {
   if (!b) { SO.piste[canal] = null; return; }
   const s = c.createBufferSource(), g = c.createGain(), long = d[n];
   s.buffer = b; if (long) { s.loop = true; s.loopStart = .3; s.loopEnd = .3 + long; }
-  g.gain.value = 0; g.gain.setTargetAtTime(1, c.currentTime + .1, canal === 'mus' ? 1.4 : .9);
+  g.gain.value = 0; g.gain.setTargetAtTime(1, c.currentTime + .1, /-boss$/.test(n) ? .25 : canal === 'mus' ? 1.4 : .9);
   s.connect(g); g.connect(SO.bus[canal]); s.start(); neuf.s = s; neuf.g = g;
 }
 function volumes() {
@@ -57,7 +57,7 @@ function ambiance(lieu) {
   if (!SO.geste) return;
   if (!J.son) { piste('mus', null); piste('amb', null); return volumes(); }
   const h = decodeURIComponent(location.hash.slice(1)) || 'accueil', g = G_() ? 1 : 0;
-  const m = MUS_VUE.find(([r]) => r.test(h))?.[1] || (g ? 'foyer-doux' : 'foyer'), a = SO.lieu || AMB_VUE.find(([r]) => r.test(h))?.[1][g];
+  const m = SO.boss ? 'boss' : MUS_VUE.find(([r]) => r.test(h))?.[1] || (g ? 'foyer-doux' : 'foyer'), a = SO.boss ? 'orage' : SO.lieu || AMB_VUE.find(([r]) => r.test(h))?.[1][g];
   piste('mus', J.vol.mus > 0 ? (g ? 'grec-' : 'nord-') + (m === 'fond' ? (g ? 'enfers' : 'racines') : m) : null);
   piste('amb', J.vol.amb > 0 && a ? 'amb-' + a : null);
   volumes();
