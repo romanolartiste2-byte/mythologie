@@ -1053,7 +1053,7 @@
     ],
     "groupe": "Olympian",
     "role": "Goddess of love, desire and beauty",
-    "resume": "In Hesiod, **Aphrodite** is born of the sea: when Kronos throws his father's severed parts into the waves, a white foam forms, and from it rises the goddess. She comes ashore at Cythera, then at Cyprus.\n\nShe rules desire, and no one, not even Zeus, fully resists her. She is married to the lame smith **Hephaestus**, but loves **Ares**, and the affair ends in the famous net. She also starts the Trojan War: she promises **Paris** the most beautiful woman alive, **Helen**, in exchange for the golden apple.",
+    "resume": "In Hesiod, **Aphrodite** is born of the sea: when Kronos throws his father's severed parts into the waves, a white foam forms, and from it rises the goddess. She comes ashore at Cythera, then at Cyprus.\n\nShe rules desire, and even Zeus falls under her spell. Only Athena, Artemis and Hestia resist her. She is married to the lame smith **Hephaestus**, but loves **Ares**, and the affair ends in the famous net. She also starts the Trojan War: she promises **Paris** the most beautiful woman alive, **Helen**, in exchange for the golden apple.",
     "attributs": [
       "The dove",
       "The myrtle",
@@ -1354,7 +1354,7 @@
     ],
     "groupe": "God",
     "role": "Queen of the underworld, daughter of Demeter",
-    "resume": "**Persephone** is the daughter of **Zeus** and **Demeter**. One day, picking flowers in a meadow, she reaches for a dazzling narcissus; the earth opens, and **Hades** carries her off in his chariot, with Zeus's agreement.\n\nDemeter's grief starves the world until Zeus orders her return. But Persephone has eaten **pomegranate seeds** below, so she must spend a third of every year in the underworld. When she comes up, spring returns. Below, she is a feared and respected queen who judges the dead beside her husband.",
+    "resume": "**Persephone** is the daughter of **Zeus** and **Demeter**. One day, picking flowers in a meadow, she reaches for a dazzling narcissus; the earth opens, and **Hades** carries her off in his chariot, with Zeus's agreement.\n\nDemeter's grief starves the world until Zeus orders her return. But Persephone has eaten **pomegranate seeds** below, so she must spend a third of every year in the underworld. When she comes up, spring returns. Below, she is a feared and respected queen who rules the dead beside her husband.",
     "attributs": [
       "The pomegranate",
       "Flowers",
@@ -1664,7 +1664,7 @@
     ],
     "groupe": "Monster",
     "role": "Monstrous serpent killed by Apollo at Delphi",
-    "resume": "Near a spring at **Delphi** lives a huge, fierce she-serpent who brings death to every creature she meets. The Homeric Hymn calls her a bloated dragon; later Greeks call her **Python**.\n\nThe young **Apollo** shoots her with his arrows. She dies writhing, and her body rots in the sun, which, says the Hymn, is where the name Python comes from (from the Greek for 'to rot'). On that spot Apollo founds his famous oracle.",
+    "resume": "Near a spring at **Delphi** lives a huge, fierce she-serpent who brings death to every creature she meets. The Homeric Hymn calls her a bloated dragon; later Greeks call her **Python**.\n\nThe young **Apollo** shoots her with his arrows. She dies writhing, and her body rots in the sun, which, says the Hymn, is where the place got its old name, Pytho (from the Greek for 'to rot'). On that spot Apollo founds his famous oracle.",
     "attributs": [
       "Coils and poison",
       "The spring at Delphi"
@@ -1676,7 +1676,7 @@
     "monde": "delphi",
     "indices": [
       "She lived by a spring and killed everything that came close.",
-      "Her name comes from the way her body rotted.",
+      "Her body rotted in the sun and gave the place its old name.",
       "Serpent killed by Apollo where he founded his oracle."
     ],
     "lecon": "apollo-artemis",
@@ -2349,7 +2349,7 @@
     "sources": [
       "Homer, Iliad 1, 9, 16-24",
       "Apollodorus, Epitome 5.3",
-      "Statius, Achilleid 1.269 (the heel)"
+      "Statius, Achilleid 1.269 (the dip in the Styx)"
     ],
     "fiction": [
       {
@@ -2380,7 +2380,7 @@
     "autres_noms": [],
     "groupe": "Hero",
     "role": "Prince and defender of Troy",
-    "resume": "**Hector** is the eldest son of King Priam and the great defender of **Troy**. He fights for his city, not for glory, and Homer gives him one of the most human scenes of the Iliad: saying goodbye to his wife Andromache and laughing when his baby son is frightened by his helmet's crest.\n\nHe kills **Patroclus**, and that seals his fate. **Achilles** chases him three times around the walls and kills him. The Iliad ends with Hector's funeral, after Priam walks alone into the Greek camp to beg for his son's body.",
+    "resume": "**Hector** is the eldest son of King Priam and the great defender of **Troy**. He fights for his city, his family and his honour, and Homer gives him one of the most human scenes of the Iliad: saying goodbye to his wife Andromache and laughing when his baby son is frightened by his helmet's crest.\n\nHe kills **Patroclus**, and that seals his fate. **Achilles** chases him three times around the walls and kills him. The Iliad ends with Hector's funeral, after Priam drives into the Greek camp at night to beg for his son's body.",
     "attributs": [
       "The shining helmet",
       "The walls of Troy"
@@ -2858,7 +2858,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "King of Thebes who fulfilled the worst prophecy",
-    "resume": "An oracle warns King Laius of **Thebes** that his son will kill him and marry his mother. So the baby **Oedipus** is left on a mountain to die, but he is saved and raised as a prince of Corinth. Hearing the same prophecy as a young man, he flees Corinth.\n\nAt a crossroads he kills an old man in a quarrel: Laius. At Thebes he answers the **Sphinx**'s riddle, becomes king and marries the widowed queen, Jocasta, his own mother. When the truth comes out, Jocasta hangs herself and Oedipus blinds himself.",
+    "resume": "An oracle warns King Laius of **Thebes** that his son will kill him. So the baby **Oedipus** is left on a mountain to die, but he is saved and raised as a prince of Corinth. As a young man, he hears that he will kill his father and marry his mother, and he flees Corinth.\n\nAt a crossroads he kills an old man in a quarrel: Laius. At Thebes he answers the **Sphinx**'s riddle, becomes king and marries the widowed queen, Jocasta, his own mother. When the truth comes out, Jocasta hangs herself and Oedipus blinds himself.",
     "attributs": [
       "The swollen feet",
       "The answer to the Sphinx's riddle"
@@ -3323,7 +3323,7 @@
     "nom": "Tiresias",
     "groupe": "Mortal",
     "role": "Blind seer of Thebes, who had lived as both man and woman",
-    "resume": "**Tiresias** is the great seer of Thebes. According to Hesiod, he was turned into a woman for striking two snakes, and became a man again seven years later. When Zeus and Hera argued about it, Hera struck him blind, and Zeus gave him prophecy in return.\n\nHe appears in the story of **Oedipus**, in **Antigone**, and even after death in the **Odyssey**, where his ghost tells Odysseus how to get home.",
+    "resume": "**Tiresias** is the great seer of Thebes. According to Hesiod, he was turned into a woman for striking two snakes, and later became a man again. When Zeus and Hera argued about it, Hera struck him blind, and Zeus gave him prophecy in return.\n\nHe appears in the story of **Oedipus**, in **Antigone**, and even after death in the **Odyssey**, where his ghost tells Odysseus how to get home.",
     "attributs": [
       "A staff",
       "Blind eyes",
@@ -3353,7 +3353,7 @@
     "nom": "Polynices",
     "groupe": "Mortal",
     "role": "Son of Oedipus who led the Argives against Thebes",
-    "resume": "**Polynices** is the elder son of **Oedipus**. After his father's fall, he agrees to share the throne of Thebes with his brother **Eteocles**, one year each. When Eteocles refuses to hand over the crown, Polynices goes to Argos and gathers an army.\n\nHe marches on Thebes with the Seven, carrying the cursed necklace of **Harmonia**. At the seventh gate he and his brother kill each other. **Creon** forbids his burial, and **Antigone** defies the ban.",
+    "resume": "**Polynices** is the elder son of **Oedipus**. After his father's fall, he agrees to share the throne of Thebes with his brother **Eteocles**, one year each. When Eteocles refuses to hand over the crown, Polynices goes to Argos and gathers an army.\n\nHe bribes Eriphyle with the cursed necklace of **Harmonia**, so that her husband joins the war, and marches on Thebes with the Seven. At the seventh gate he and his brother kill each other. **Creon** forbids his burial, and **Antigone** defies the ban.",
     "attributs": [
       "The necklace of Harmonia",
       "A shield with a lion",

@@ -184,7 +184,7 @@
     ],
     "groupe": "Aesir",
     "role": "Goddess, Thor's wife, famous for her golden hair",
-    "resume": "**Sif** is **Thor's** wife and the owner of the most famous hair in Norse myth. One day **Loki**, out of pure spite, shaves it all off. Thor threatens to break every bone in his body.\n\nTo save his skin, Loki goes to the **sons of Ivaldi**, dwarf smiths who forge her new hair from real gold that grows like the living thing. According to Snorri, Sif is also the mother of the archer **Ullr**, by an earlier husband.",
+    "resume": "**Sif** is **Thor's** wife and the owner of the most famous hair in Norse myth. One day **Loki**, out of pure spite, shaves it all off. Thor threatens to break every bone in his body.\n\nTo save his skin, Loki goes to the **sons of Ivaldi**, dwarf smiths who forge her new hair from real gold that grows like the living thing. According to Snorri, Sif is also the mother of the archer **Ullr**, whose father is not Thor.",
     "attributs": [
       "Golden hair forged by dwarves"
     ],
@@ -439,8 +439,8 @@
       "Týr"
     ],
     "groupe": "Aesir",
-    "role": "God of war and justice, guarantor of oaths",
-    "resume": "**Tyr** is the bravest of the gods, and according to Snorri a son of **Odin**. He is the only one who dares to feed the wolf **Fenrir**. When the gods try to bind the beast with the magic ribbon **Gleipnir**, Fenrir smells a trap and demands a pledge: one of them must put a hand in his mouth.\n\nTyr places his right hand between the jaws. The wolf cannot break free, and bites. From then on Tyr has one hand, and the reputation of a god who keeps his word whatever it costs. At **Ragnarok** he and the hound **Garm** kill each other.",
+    "role": "God of war and courage",
+    "resume": "**Tyr** is the bravest of the gods, and according to Snorri a son of **Odin**. He is the only one who dares to feed the wolf **Fenrir**. When the gods try to bind the beast with the magic ribbon **Gleipnir**, Fenrir smells a trap and demands a pledge: one of them must put a hand in his mouth.\n\nTyr places his right hand between the jaws. The wolf cannot break free, and bites. From then on Tyr has one hand, and Snorri adds that nobody thinks of him as a peacemaker. At **Ragnarok** he and the hound **Garm** kill each other.",
     "attributs": [
       "A single hand",
       "His pledge in Fenrir's jaws"
@@ -1692,7 +1692,7 @@
     "enfants": [],
     "monde": "asgard",
     "indices": [
-      "They are three sisters who look after a tree.",
+      "They are three women who look after a tree.",
       "Their names mean something like past, present and future.",
       "They decide everyone's fate by Urd's Well."
     ],
@@ -2259,7 +2259,7 @@
     "lecon": "volsungs",
     "sources": [
       "Volsunga saga, ch. 3-12, 17",
-      "Poetic Edda, Fafnismal (prose), the story of Sigmund's sword"
+      "Poetic Edda, Fra dauda Sinfjotla (prose)"
     ],
     "fiction": [
       {
@@ -2408,7 +2408,7 @@
     ],
     "groupe": "Creature",
     "role": "Dragon who guards the cursed gold on Gnita Heath",
-    "resume": "**Fafnir** is the son of the dwarf Hreidmar. When the gods paid Hreidmar a ransom for his son **Otr**, Fafnir killed his father for the gold and the cursed ring. He took the gold to Gnita Heath and lay down on it, and greed turned him into a dragon.\n\n**Sigurd** kills him from a pit beneath the path. Dying, Fafnir warns that the gold brings death, and he speaks of the Norns and the end of the world. His heart gives Sigurd the knowledge of birds.",
+    "resume": "**Fafnir** is the son of Hreidmar, a man skilled in magic. When the gods paid Hreidmar a ransom for his son **Otr**, Fafnir killed his father for the gold and the cursed ring. He took the gold to Gnita Heath and lay down on it, and greed turned him into a dragon.\n\n**Sigurd** kills him from a pit beneath the path. Dying, Fafnir warns that the gold brings death, and he speaks of the Norns and the end of the world. His heart gives Sigurd the knowledge of birds.",
     "attributs": [
       "A dragon's body and venom",
       "The helmet of terror",
@@ -2712,7 +2712,7 @@
       "Angantýr"
     ],
     "groupe": "Human",
-    "role": "Berserker king whose ghost gave up the sword Tyrfing",
+    "role": "Berserker whose ghost gave up the sword Tyrfing",
     "resume": "**Angantyr** is the eldest of the twelve sons of the berserker **Arngrim**, who inherits the cursed sword **Tyrfing**. When Ingeborg chooses the hero Hjalmar over him, he challenges Hjalmar to a duel. All twelve brothers fall on the island of Samsey, and Hjalmar dies too.\n\nHe is buried in a burning mound with the sword. Years later his daughter **Hervor** wakes him and demands Tyrfing. He warns her that the sword is cursed, then gives it up, and tells her she will bear a son who will carry it.",
     "attributs": [
       "Tyrfing, buried with him",
