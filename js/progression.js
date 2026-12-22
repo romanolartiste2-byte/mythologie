@@ -196,7 +196,7 @@ function ouverture(id, n, gratuit) {
   const montre = () => {
     if (i >= cartes.length) return fin();
     const x = cartes[i], ri = RARETES.indexOf(x.c.rarete);
-    ov.innerHTML = `<p class="ov-compte">${i + 1}/${cartes.length}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><div class="ov-dos"><span>${MON().ico}</span><b>Mimir's Well</b></div></div>
+    ov.innerHTML = `<p class="ov-compte">${i + 1}/${cartes.length}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><div class="ov-dos"><span>${MON().ico}</span><b>Mythbound</b></div></div>
       <p class="ov-aide">Tap the card to flip it</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
     let vu = false;

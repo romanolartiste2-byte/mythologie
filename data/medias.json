@@ -983,6 +983,30 @@
    "source": "https://commons.wikimedia.org/wiki/File:Wayland_the_Smith,_wearing_the_wings_of_he_had_fashined_-.jpg",
    "alt": "The smith Wayland in a feather coat and a bird-head cap, with huge black wings, perched on a stone tower before he flies away",
    "nb": false
+  },
+  "forseti-doepler": {
+   "fichier": "img/forseti-doepler.jpg",
+   "petit": "img/forseti-doepler-800.jpg",
+   "largeur": 802,
+   "hauteur": 692,
+   "titre": "Forseti Sitting in Judgement, by Carl Emil Doepler (1882)",
+   "auteur": "Carl Emil Doepler",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Forseti_zu_Gericht_sitzend.jpg",
+   "alt": "Forseti, the god of justice, sits on a high seat and points as men stand before him to have a dispute judged",
+   "nb": true
+  },
+  "vali-doepler": {
+   "fichier": "img/vali-doepler.jpg",
+   "petit": "img/vali-doepler-800.jpg",
+   "largeur": 783,
+   "hauteur": 855,
+   "titre": "Váli, by Carl Emil Doepler",
+   "auteur": "Carl Emil Doepler",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wali_by_C._E._Doepler.jpg",
+   "alt": "The young god Váli walks through a forest with a bow in his hand, his head ringed by a halo of light",
+   "nb": true
   }
  },
  "liens": {
@@ -1108,6 +1132,8 @@
   "perso:angantyr": "hervor-death-arbo",
   "lecon:volund": "volund-wings-marshall",
   "histoire:volund-escape": "volund-wings-marshall",
-  "perso:volund": "volund-wings-marshall"
+  "perso:volund": "volund-wings-marshall",
+  "perso:forseti": "forseti-doepler",
+  "perso:vali": "vali-doepler"
  }
 }

@@ -266,7 +266,7 @@ h2.orn::after,.chapitre h2::after{content:"";flex:1;height:1px;background:linear
 .rune-c.ok b{color:var(--gold2);text-shadow:0 0 18px rgba(217,174,79,.7)}
 .rune-c small{display:block;color:var(--faint);font-size:13px;margin-top:2px}
 .translit{font-size:44px;letter-spacing:6px;color:var(--gold2);min-height:64px;word-break:break-all;font-family:serif;text-shadow:0 0 18px rgba(217,174,79,.5)}
-input[type=text],input[type=search]{font:inherit;font-size:17px;min-height:48px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);width:100%;max-width:460px}
+input[type=text],input[type=search],input[type=password]{font:inherit;font-size:17px;min-height:48px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);width:100%;max-width:460px}
 input:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(217,174,79,.25)}
 label.meta{font-size:14px;color:var(--mute)}
 
@@ -604,3 +604,5 @@ html[data-mytho=nordique] body{background:radial-gradient(1200px 500px at 85% -1
 @media (max-width:480px){.du-main{grid-template-columns:repeat(3,minmax(0,1fr))}.du-case,.du-c{min-height:128px}.du-i{height:46px}}
 @media (prefers-reduced-motion:reduce){.non{animation:none}}
 .carte.xp-node{min-height:0;justify-content:flex-start}
+
+.sy-et{display:grid;gap:14px;padding-left:22px}.sy-l{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.sy-l input{flex:1 1 200px;min-width:0}

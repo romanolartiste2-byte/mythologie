@@ -16,7 +16,8 @@ let S = {};
 try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { S = {}; }
 S.lecons ??= {}; S.histoires ??= {}; S.mondes ??= {}; S.cartes ??= {};
 S.qsj ??= 0; S.revues ??= 0; S.ragnarok ??= 0; S.runesVues ??= [];
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+let GEL = false; // vrai pendant qu'une progression venue d'ailleurs s'installe
+const save = () => { if (GEL) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
 /* ---------- Outils ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -109,7 +110,7 @@ let J = {};
 try { J = JSON.parse(localStorage.getItem(JKEY)) || {}; } catch (e) { J = {}; }
 J.xp ??= 0; J.pts ??= 0; J.stats ??= { val: 10, wis: 10, vit: 10, cun: 10 }; J.streak ??= 0; J.best ??= 0; J.last ??= null;
 J.daily ??= null; J.titres ??= []; J.titre ??= ''; J.gates ??= {}; J.nom ??= ''; J.total ??= { bonnes: 0, boss: 0, quetes: 0 };
-const saveJ = () => { try { localStorage.setItem(JKEY, JSON.stringify(J)); } catch (e) {} };
+const saveJ = () => { if (GEL) return; try { localStorage.setItem(JKEY, JSON.stringify(J)); } catch (e) {} };
 const need = L => 30 + 10 * L + Math.floor(L * L / 10);
 function niveau(xp = J.xp) { let L = 1, x = xp; while (L < 100 && x >= need(L)) { x -= need(L); L++; } return { L, x, n: L < 100 ? need(L) : 0 }; }
 const GRADES = [[100, 'SSS'], [80, 'SS'], [60, 'S'], [40, 'A'], [30, 'B'], [20, 'C'], [10, 'D'], [1, 'E']];
@@ -217,7 +218,7 @@ function vStatut() {
     <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
     <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
-    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSave()}${panneauHorsLigne()}
+    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSync()}${panneauSave()}${panneauHorsLigne()}
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
     <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${S.monnaie} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
     <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
@@ -649,7 +650,7 @@ function route() {
   document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || (h.startsWith('carte-') && a.getAttribute('href') === '#carte') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
   window.scrollTo(0, 0);
   apres?.();
-  const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mimir\'s Well';
+  const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mythbound';
 }
 
 /* Clics globaux : vidéos et mondes */
@@ -682,6 +683,7 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   Object.entries(D.prog.media || {}).forEach(([k, m]) => { D.medias.images[k] = m; D.medias.liens[k] = k; });
   prepCartes();
   D.medias.images ??= {}; D.medias.liens ??= {}; CHAPITRES = D.jeu.chapitres || {};
+  if (await syncDemarrage()) return;
   quetes(); connexion(); majHud(); verifSucces();
   document.querySelector('.logo .rune').textContent = MYTHO === 'grecque' ? 'Ω' : 'ᛗ';
   [['navCarte', 'carteNav'], ['navRunes', 'Recompenses'], ['pied', 'pied']].forEach(([i, k]) => { const el = document.getElementById(i); if (el && T(k)) el.textContent = T(k); });
