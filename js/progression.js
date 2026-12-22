@@ -109,10 +109,34 @@ const panneauLogin = () => `<section class="syswin login"><p class="sys-h">◆ S
 /* ---------- Cartes ---------- */
 const BONUS_GROUPE = { Aesir: 'dmg', Vanir: 'monnaie', Giant: 'temps', Creature: 'crit', Dwarf: 'astuce', Human: 'xp', Norn: 'temps', Other: 'xp', Olympian: 'dmg', God: 'monnaie', Titan: 'temps', Primordial: 'coeur', Monster: 'crit', Hero: 'crit', Mortal: 'xp' };
 let CARTES = [];
+const PERSONNES = new Set(['god', 'people', 'giant', 'creature', 'hero']);
 const CTYPES = { god: 'Gods', people: 'Peoples', giant: 'Giants', creature: 'Creatures', hero: 'Heroes', object: 'Objects', place: 'Places', spell: 'Magic', event: 'Events' };
 const GTYPE = { god: 'God', people: 'People', giant: 'Giant', creature: 'Creature', hero: 'Human', object: 'Object', place: 'Place', spell: 'Spell', event: 'Event' };
 const TYPE_G = { Aesir: 'god', Vanir: 'god', God: 'god', Olympian: 'god', Titan: 'god', Primordial: 'god', Norn: 'god', Giant: 'giant', Creature: 'creature', Monster: 'creature', Dwarf: 'people', Human: 'hero', Hero: 'hero', Mortal: 'hero', Cosmos: 'place' };
+// Images personnelles : gardées dans ce navigateur (IndexedDB), jamais publiées ni synchronisées.
+const PERSO_IMG = {}, cleImg = id => MYTHO + ':' + id;
+const baseImg = () => new Promise((ok, ko) => { const r = indexedDB.open('mythbound-images', 1); r.onupgradeneeded = () => r.result.createObjectStore('img'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); });
+async function ecrireImg(cle, blob) {
+  const db = await baseImg(); await new Promise((ok, ko) => { const t = db.transaction('img', 'readwrite'), o = t.objectStore('img'); blob ? o.put(blob, cle) : o.delete(cle); t.oncomplete = ok; t.onerror = t.onabort = () => ko(t.error); }); db.close();
+  if (PERSO_IMG[cle]) URL.revokeObjectURL(PERSO_IMG[cle]); delete PERSO_IMG[cle]; if (blob) PERSO_IMG[cle] = URL.createObjectURL(blob);
+}
+async function lireImgs() {
+  const db = await baseImg(); await new Promise((ok, ko) => { const c = db.transaction('img').objectStore('img').openCursor(); c.onsuccess = () => { const k = c.result; if (!k) return ok(); PERSO_IMG[k.key] = URL.createObjectURL(k.value); k.continue(); }; c.onerror = () => ko(c.error); }); db.close();
+}
+const imgsPretes = lireImgs().catch(() => {});
+async function choisirImg(id, f) {
+  try {
+    const b = await createImageBitmap(f), k = Math.min(1, 1200 / Math.max(b.width, b.height)), c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(b.width * k)); c.height = Math.max(1, Math.round(b.height * k)); c.getContext('2d').drawImage(b, 0, 0, c.width, c.height); b.close();
+    const bl = await new Promise(r => c.toBlob(r, 'image/jpeg', .88)); if (!bl) throw 0;
+    await ecrireImg(cleImg(id), bl); majImg(id); toast('Picture saved on this device.');
+  } catch (e) { toast('This picture could not be used. Try a JPG or PNG file.'); }
+}
+function majImg(id) { document.querySelectorAll(`[data-carte="${CSS.escape(id)}"] .tcg-img`).forEach(x => { x.innerHTML = artCarte(CARTE(id)); }); if (document.getElementById('carteD')?.open) ficheCarte(id); }
+document.addEventListener('change', e => { const i = e.target.closest?.('[data-img-carte]'); if (i?.files[0]) choisirImg(i.dataset.imgCarte, i.files[0]); });
+document.addEventListener('click', e => { const b = e.target.closest?.('[data-img-retire]'); if (b) ecrireImg(cleImg(b.dataset.imgRetire), null).then(() => { majImg(b.dataset.imgRetire); toast('Original picture restored.'); }).catch(() => toast('The picture could not be removed.')); });
 function artCarte(c) {
+  const moi = PERSO_IMG[cleImg(c.id)]; if (moi) return `<img src="${moi}" alt="" style="object-position:50% 15%">`;
   const m = c.img ? D.medias.images[c.img] : media(c.image);
   if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.pos || m.hauteur > m.largeur * 1.35 ? ` style="object-position:${esc(m.pos || '50% 6%')}"` : ''}>`;
   const b = D.collection?.icones?.[c.icone]; if (!b) return ph(c.n);
@@ -289,8 +313,9 @@ function ficheCarte(id) {
     <p class="meta">In battle: ${bonusTxt(c)}${c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? '' : ' (+20% per star)'}. Duplicates: ${st.n}.</p>
     <div class="suite">${c.perso ? `<a class="btn sec" href="#perso-${esc(c.perso)}">Profile</a>` : ''}<button class="btn" data-equipe="${esc(id)}">${eq ? 'Remove from deck' : 'Add to deck'}</button>
     ${st.star < 5 ? `<button class="btn sec" data-evol="${esc(id)}" ${st.n < 3 ? 'disabled' : ''}>Evolve (3 duplicates)</button>` : ''}
-    ${st.n ? `<button class="btn sec" data-recyc="${esc(id)}">Sell 1 · +${REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}${st.n > 1 ? `<button class="btn sec" data-recyc="${esc(id)}" data-tout="1">Sell all ${st.n} · +${st.n * REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}</div></div></div>`;
-  d.showModal();
+    ${st.n ? `<button class="btn sec" data-recyc="${esc(id)}">Sell 1 · +${REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}${st.n > 1 ? `<button class="btn sec" data-recyc="${esc(id)}" data-tout="1">Sell all ${st.n} · +${st.n * REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}</div>
+    <div class="mon-img"><p class="meta">Picture</p>${J.pop !== false && PERSONNES.has(c.type) ? `<a class="btn sec" href="${esc(lienDesign(c.nom))}" target="_blank" rel="noopener">Find a design ↗</a>` : ''}<label class="btn sec">Use my picture<input type="file" accept="image/*" data-img-carte="${esc(id)}"></label>${PERSO_IMG[cleImg(id)] ? `<button class="btn sec" data-img-retire="${esc(id)}">Restore original</button>` : ''}<p class="meta">Your picture stays on this device.</p></div></div></div>`;
+  if (!d.open) d.showModal();
 }
 
 /* ---------- Reliques (New Game+ uniquement) ---------- */

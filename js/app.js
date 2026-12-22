@@ -60,14 +60,16 @@ function banniere(key, tete) {
 const SVG = d => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICO = { wiki: SVG('<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>'), texte: SVG('<path d="M6 3h11l3 3v15H6z"/><path d="M9 9h8M9 13h8M9 17h5"/>'), musee: SVG('<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-6 10 6z"/>'), article: SVG('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>') };
 function plusLoin(key, titre = 'Further reading') {
-  const ls = D.liens[key] || []; if (!ls.length) return '';
+  const ls = (D.liens[key] || []).filter(l => l.type !== 'wiki'); if (!ls.length) return '';
   return `<div class="liens"><h3>${esc(titre)}</h3><ul>${ls.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${ICO[l.type] || ICO.article} ${esc(l.titre)}</a></li>`).join('')}</ul></div>`;
 }
 const TYPES = { game: 'Game', film: 'Film', series: 'Series', book: 'Book', comic: 'Comic', music: 'Musical' };
+// Pop culture : seulement le look des personnages (aucune histoire, les textes viennent des sources anciennes).
+const lienDesign = (nom, oeuvre) => 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(`${nom} ${oeuvre ? oeuvre.replace(/\s*\(.*?\)/g, '') : MYTHO === 'grecque' ? 'greek mythology' : 'norse mythology'} character design`);
 function fiction(item) {
-  const fs = item?.fiction || []; if (!fs.length || J.pop === false) return '';
-  const img = f => 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(f.work.replace(/\s*\(.*?\)/g, '') + ' ' + (item.nom || item.titre || ''));
-  return `<div class="fiction"><h3>In modern fiction</h3><p class="spoil">May contain spoilers. <button class="lien-btn" data-pop="0">Hide pop culture</button></p><ul>${fs.map(f => `<li><span class="ftype">${esc(TYPES[f.type] || f.type)}</span><strong>${esc(f.work)}</strong><p>${inl(f.note)}</p><a class="meta" href="${esc(img(f))}" target="_blank" rel="noopener">See images ↗</a></li>`).join('')}</ul></div>`;
+  if (!item?.groupe || !item.fiction?.length || J.pop === false) return '';
+  const fs = item.fiction.filter((f, i, t) => t.findIndex(x => x.work === f.work) === i);
+  return `<div class="fiction"><h3>Modern character designs</h3><p class="spoil">Looks only, not sources. <button class="lien-btn" data-pop="0">Hide pop culture</button></p><ul>${fs.map(f => `<li><span class="ftype">${esc(TYPES[f.type] || f.type)}</span><strong>${esc(f.work)}</strong> <a class="meta" href="${esc(lienDesign(item.nom, f.work))}" target="_blank" rel="noopener">See the design ↗</a></li>`).join('')}</ul></div>`;
 }
 const PLAY = '<svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="37" fill="#a3221b"/><path d="M30 23 L56 38 L30 53 Z" fill="#fff"/></svg>';
 function videos(key) {
@@ -239,7 +241,7 @@ function vStatut() {
     <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
     <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
-    <h2>Settings</h2><p>Pop culture references (games, films, series, books, with links to their images): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSync()}${panneauSave()}${panneauHorsLigne()}
+    <h2>Settings</h2><p>Modern character designs (links to how games, films and comics draw the characters): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSync()}${panneauSave()}${panneauHorsLigne()}
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
     <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${S.monnaie} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
     <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
@@ -713,6 +715,7 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   [['navCarte', 'carteNav'], ['navRunes', 'Recompenses'], ['pied', 'pied']].forEach(([i, k]) => { const el = document.getElementById(i); if (el && T(k)) el.textContent = T(k); });
   document.documentElement.dataset.mytho = MYTHO;
   addEventListener('hashchange', () => { if (!lienEntrant()) route(); });
+  await Promise.race([imgsPretes, new Promise(r => setTimeout(r, 800))]);
   lienEntrant(); route();
   S.runesVues = S.runesVues.filter(n => runesEtat().some(r => r.ok && r.nom === n)); save();
 })();

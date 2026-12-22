@@ -641,3 +641,5 @@ button.g{border:0;cursor:pointer}button.g:hover{filter:brightness(1.12)}
 button.tcg.vide{font:inherit;color:inherit;cursor:pointer}
 .p-x-type .pq-visu{background:linear-gradient(160deg,#4b6fae,#101c33);color:#fff}.p-x-epic .pq-visu{background:linear-gradient(160deg,#8a53cf,#1d0f35);color:#fff}.p-x-neuf .pq-visu{background:linear-gradient(160deg,#c77a22,#351a05);color:#fff}
 #xType{width:100%;padding:10px;border-radius:10px;border:1px solid var(--sys);background:var(--bg2);color:inherit;font:inherit}
+.mon-img{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}.mon-img .meta{flex-basis:100%;margin:0}.mon-img .btn{min-height:44px;padding:8px 14px;font-size:14px;margin:0}
+.mon-img label{position:relative;cursor:pointer}.mon-img input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.mon-img label:focus-within{outline:2px solid var(--gold2);outline-offset:2px}
