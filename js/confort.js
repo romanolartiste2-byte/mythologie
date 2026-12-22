@@ -9,6 +9,7 @@
 })();
 
 /* ----- Noms expliqués : on touche un nom souligné, une petite fiche répond ----- */
+const unType = t => ({ hero: 'Hero', spell: 'Magic' })[t] || CTYPES[t]?.replace(/s$/, '') || '';
 const NOMS = new Map(), NOMS_BAS = new Map();
 const NOM_ZONES = '.lecture,.fiche>div:last-child,.fc>div:last-child,.para,.retenir,.accroche,#jlExp>*,.cx-corps,.fiche-c>div:last-child,.gate-in';
 const cleNom = s => s.replace(/’/g, "'").replace(/'s$|'$/, '').toLowerCase();
@@ -44,7 +45,7 @@ function ficheNom(b) {
   const [, t, id] = b.dataset.nom.match(/^(perso|carte|mot)(.+)$/), p = document.getElementById('nomP') || (() => { const x = document.createElement('aside'); x.id = 'nomP'; x.setAttribute('role', 'dialog'); return x; })();
   let img = '', nom, sur, txt, lien = '';
   if (t === 'mot') { const g = D.glossaire[+id]; nom = /^\p{Ll}/u.test(g[0][0]) ? g[0][0][0].toUpperCase() + g[0][0].slice(1) : g[0][0]; sur = g[1]; txt = g[2]; }
-  else { const c = CARTE(id), q = t === 'perso' ? P(id) : null; if (!c && !q) return; if (c) img = `<span class="np-i">${artCarte(c)}</span>`; nom = q?.nom || c.nom; sur = q ? q.groupe : CTYPES[c.type]?.replace(/s$/, '') || ''; txt = q?.role || c.texte; lien = `<a href="${q ? '#perso-' + esc(id) : '#fiche-' + esc(id)}">Read more</a>`; }
+  else { const c = CARTE(id), q = t === 'perso' ? P(id) : null; if (!c && !q) return; if (c) img = `<span class="np-i">${artCarte(c)}</span>`; nom = q?.nom || c.nom; sur = q ? q.groupe : unType(c.type); txt = q?.role || c.texte; lien = `<a href="${q ? '#perso-' + esc(id) : '#fiche-' + esc(id)}">Read more</a>`; }
   p.innerHTML = `<button class="cx-x" data-nom-x aria-label="Close">✕</button>${img}<div><b class="np-n">${esc(nom)}</b><small>${esc(sur)}</small><p>${esc(txt)}</p>${lien}</div>`;
   (b.closest('dialog,.ouverture') || document.body).append(p); p.hidden = false; son('clic');
   const r = b.getBoundingClientRect(), L = Math.min(380, innerWidth - 24), h = p.offsetHeight; p.style.width = L + 'px'; p.style.left = Math.max(12, Math.min(innerWidth - L - 12, r.left + r.width / 2 - L / 2)) + 'px';
@@ -117,3 +118,54 @@ function braises(cv, z) { // étincelles qui montent, à la couleur du monde
   const p = Array.from({ length: Math.min(110, W / 7) }, () => ({ x: W / 2, y: H * .34, a: Math.random() * 6.28, v: 90 + Math.random() * 420, r: 1 + Math.random() * 2.6, c: c[Math.floor(Math.random() * 3)], d: 1.6 + Math.random() * 2.4 })), t0 = performance.now();
   (function pas(t) { if (!z.isConnected) return; const s = (t - t0) / 1000; g.clearRect(0, 0, W, H); let vif = false; for (const q of p) { const k = s / q.d; if (k > 1) continue; vif = true; const e = 1 - Math.exp(-s * 2.2); g.globalAlpha = 1 - k; g.fillStyle = q.c; g.beginPath(); g.arc(q.x + Math.cos(q.a) * q.v * e, q.y + Math.sin(q.a) * q.v * e + 60 * s * s * .5, q.r, 0, 7); g.fill(); } if (vif) requestAnimationFrame(pas); })(t0);
 }
+
+/* ----- Recherche partout : récits, leçons, personnages, lieux, cartes, mots ----- */
+const RQ = { q: (() => { try { return sessionStorage.getItem('rq') || ''; } catch (e) { return ''; } })() }, platS = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ð/g, 'd').replace(/þ/g, 'th').replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/ø/g, 'o');
+const brutS = t => String(t || '').replace(/[*_#]/g, '');
+function indexR() {
+  if (RQ.m === MYTHO && RQ.n === CARTES.length) return RQ.i;
+  const I = [], met = (g, h, nom, sur, txt, k, autres = '') => I.push({ g, h, nom, sur, txt: brutS(txt), k, a: platS(nom), b: platS(autres), c: platS(txt) }), persos = new Set(D.personnages.map(p => p.id));
+  D.personnages.forEach(p => met('Gods and creatures', 'perso-' + p.id, p.nom, p.groupe, p.role.replace(/\.$/, '') + '. ' + (p.resume || ''), 'perso:' + p.id, [].concat(p.autres_noms || []).join(' ')));
+  D.lecons.forEach(l => met('Lessons', 'lecon-' + l.id, l.titre, 'Lesson', l.accroche + ' ' + (l.sections || []).map(s => (s.titre || '') + ' ' + (s.texte || '')).join(' '), 'lecon:' + l.id));
+  D.histoires.forEach(h => met('Stories', 'histoire-' + h.id, h.titre, 'Story', h.accroche + ' ' + h.texte, 'histoire:' + h.id));
+  CARTES.forEach(c => persos.has(c.id) || met('Cards', 'fiche-' + c.id, c.nom, unType(c.type) || 'Card', c.texte, null, c.id.replace(/-/g, ' ')));
+  (D.glossaire || []).forEach((g, i) => met('Words explained', '', g[0][0], g[1], g[2], 'mot' + i, g[0].join(' ')));
+  Object.assign(RQ, { m: MYTHO, n: CARTES.length }); return RQ.i = I;
+}
+function trouveR(q) {
+  const mots = platS(q).split(/[^a-z0-9]+/).filter(Boolean); if (!mots.length) return null;
+  const debut = (s, m) => s.startsWith(m) || s.includes(' ' + m), r = [];
+  for (const x of indexR()) {
+    let n = 0;
+    for (const m of mots) { const p = x.a === m ? 12 : debut(x.a, m) ? 8 : debut(x.b, m) ? 6 : m.length > 2 && x.a.includes(m) ? 3 : m.length > 2 && debut(x.c, m) ? 1 : 0; if (!p) { n = 0; break; } n += p; }
+    if (n) r.push([n, x]);
+  }
+  return r.sort((a, b) => b[0] - a[0] || a[1].nom.length - b[1].nom.length);
+}
+// Nom mal écrit : les noms les plus proches (distance d'édition)
+function prochesR(q) {
+  const m = platS(q).trim(); if (m.length < 3) return [];
+  const dist = (a, b) => { let l = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { let p = l[0]; l[0] = i; for (let j = 1; j <= b.length; j++) { const t = l[j]; l[j] = Math.min(t + 1, l[j - 1] + 1, p + (a[i - 1] !== b[j - 1])); p = t; } } return l[b.length]; };
+  const max = m.length < 5 ? 1 : m.length < 9 ? 2 : 3, v = new Map();
+  indexR().forEach(x => (x.a + ' ' + x.b).split(/[^a-z]+/).concat(x.a).forEach(w => { if (w.length > 2 && Math.abs(w.length - m.length) <= max) { const d = dist(m, w); if (d <= max && !(v.get(w) <= d)) v.set(w, d); } }));
+  return [...v].sort((a, b) => a[1] - b[1]).slice(0, 5).map(x => x[0]);
+}
+const extraitR = (x, q) => { const m = platS(q).split(/[^a-z0-9]+/).find(w => w.length > 2 && x.c.includes(w)), i = m && x.c.length === x.txt.length ? x.c.indexOf(m) : 0, d = i > 70 ? x.txt.indexOf(' ', i - 50) + 1 : 0; return (d ? '…' : '') + x.txt.slice(d, d + 130).replace(/\s\S*$/, '') + '…'; };
+function listeR() {
+  const r = trouveR(RQ.q); if (!r) return `<p class="meta">Try a name, a place, an object or an idea: ${(MYTHO === 'grecque' ? ['Medusa', 'Delphi', 'labyrinth', 'nymph'] : ['Loki', 'Valhalla', 'mead', 'wolf']).map(w => `<button class="chip" data-rq="${w}">${w}</button>`).join(' ')}</p>`;
+  const autre = Object.keys(MYTHOS).find(m => m !== MYTHO), bas = `<p class="meta rq-bas">Only ${esc(MYTHOS[MYTHO])} mythology is searched here. <button class="lien-btn" data-rqautre="${autre}">Search the ${esc(MYTHOS[autre])} side</button></p>`;
+  if (!r.length) return `<p>Nothing found for “${esc(RQ.q)}”. ${(pr => pr.length ? `Did you mean ${pr.map(w => `<button class="chip" data-rq="${esc(w)}">${esc(w[0].toUpperCase() + w.slice(1))}</button>`).join(' ')}` : 'Check the spelling, or try fewer letters.')(prochesR(RQ.q))}</p>${bas}`;
+  const g = new Map(); r.forEach(([n, x]) => g.set(x.g, [...(g.get(x.g) || []), [n, x]]));
+  return `<p class="meta" role="status">${r.length} result${r.length > 1 ? 's' : ''}</p>` + [...g].sort((a, b) => b[1][0][0] - a[1][0][0]).map(([t, l]) => { const tout = RQ.t === t, v = l.slice(0, tout ? 80 : 6);
+    return `<h2 class="orn">${esc(t)}</h2><ul class="rq">${v.map(([, x]) => { const c = x.h.startsWith('fiche-') ? CARTE(x.h.slice(6)) : null, im = c ? `<i class="rq-i">${artCarte(c)}</i>` : x.h ? `<i class="rq-i">${thumb(x.k)}</i>` : '';
+      return `<li>${x.h ? `<a href="#${esc(x.h)}">` : '<div>'}${im}<span><b>${esc(x.nom)}</b> <small>${esc(x.sur)}</small><em>${esc(extraitR(x, RQ.q))}</em></span>${x.h ? '</a>' : '</div>'}</li>`; }).join('')}</ul>${l.length > v.length ? `<button class="btn sec" data-rqplus="${esc(t)}">Show more (${l.length - v.length})</button>` : ''}`; }).join('') + bas;
+}
+VUES_PLUS.recherche = () => `<h1>Search</h1><input type="search" id="rqQ" placeholder="Gods, stories, places, cards…" aria-label="Search everything" autocomplete="off" value="${esc(RQ.q)}"><div id="rqL">${listeR()}</div>`;
+APRES_PLUS.recherche = () => { const i = document.getElementById('rqQ'), z = document.getElementById('rqL'); let t; i.oninput = () => { clearTimeout(t); t = setTimeout(() => { RQ.q = i.value; RQ.t = ''; z.innerHTML = listeR(); }, 120); }; if (!RQ.q || matchMedia('(pointer:fine)').matches) i.focus(); };
+document.addEventListener('click', e => {
+  const m = e.target.closest?.('[data-rq]'), p = e.target.closest?.('[data-rqplus]'), a = e.target.closest?.('[data-rqautre]');
+  if (m) { RQ.q = m.dataset.rq; document.getElementById('rqQ').value = RQ.q; } else if (p) RQ.t = p.dataset.rqplus; else if (a) { try { sessionStorage.setItem('rq', RQ.q); } catch (x) {} return changerMytho(a.dataset.rqautre, true); } else return;
+  document.getElementById('rqL').innerHTML = listeR();
+});
+document.addEventListener('keydown', e => { if (e.key === '/' && !e.target.closest('input,textarea,select,dialog,.arene')) { e.preventDefault(); location.hash = '#recherche'; } });
+{ const a = document.createElement('a'); a.href = '#recherche'; a.className = 'son-b rq-h'; a.setAttribute('aria-label', 'Search'); a.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>'; document.getElementById('son').before(a); }

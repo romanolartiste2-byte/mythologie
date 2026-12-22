@@ -142,7 +142,7 @@ function tourner(v) { const f = document.querySelector('#carteD .flip, .fc .flip
 document.addEventListener('click', e => { if (e.target.closest?.('#flipB') || e.target.closest?.('#carteD .flip, .fc .flip')) tourner(); });
 document.addEventListener('change', e => { const i = e.target.closest?.('[data-img-carte]'); if (i?.files[0]) choisirImg(i.dataset.imgCarte, i.files[0]); });
 document.addEventListener('click', e => { const b = e.target.closest?.('[data-img-retire]'); if (b) ecrireImg(cleImg(b.dataset.imgRetire), null).then(() => { majImg(b.dataset.imgRetire); toast('Picture removed from the back.'); }).catch(() => toast('The picture could not be removed.')); });
-const legendeCarte = c => { const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image); return m ? `<p class="meta">Picture: ${c.lien && !c.exact ? esc(c.lien) + '. ' : ''}${esc(m.titre)}${c.lien && !c.exact ? ' (closest work found, no free picture of the subject itself)' : ''}</p>` : ''; };
+const legendeCarte = c => { const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image); return m ? `<p class="meta">Picture: ${c.lien && (!c.exact || m.ou && !m.titre.includes(c.lien)) ? esc(c.lien) + '. ' : ''}${esc(m.titre)}${c.lien && !c.exact ? ' (closest work found, no free picture of the subject itself)' : ''}</p>` : ''; };
 function artCarte(c) {
   const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image);
   if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.pos || m.hauteur > m.largeur * 1.35 ? ` style="object-position:${esc(m.pos || '50% 6%')}"` : ''}>`;

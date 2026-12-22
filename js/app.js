@@ -53,14 +53,14 @@ function thumb(key) { const m = media(key); return m ? `<img src="${esc(petit(m)
 function figure(key, cls = '') {
   const m = media(key); if (!m) return '';
   return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${teinte(m)}${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
-  <figcaption>${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a></figcaption></figure>`;
+  <figcaption>${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, ${esc(m.ou || 'Wikimedia Commons')}</a></figcaption></figure>`;
 }
 function banniere(key, tete) {
   const m = media(key);
   if (!m) return `<header class="banniere nue"><div class="ban-txt">${tete}</div></header>`;
   return `<header class="banniere"><button class="zoom ban-img" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"${teinte(m)}></button>
   <div class="ban-txt">${tete}</div></header>
-  <p class="credit">${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, Wikimedia Commons</a> · tap the image to enlarge</p>`;
+  <p class="credit">${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, ${esc(m.ou || 'Wikimedia Commons')}</a> · tap the image to enlarge</p>`;
 }
 const SVG = d => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICO = { wiki: SVG('<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>'), texte: SVG('<path d="M6 3h11l3 3v15H6z"/><path d="M9 9h8M9 13h8M9 17h5"/>'), musee: SVG('<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-6 10 6z"/>'), article: SVG('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>') };
@@ -221,7 +221,7 @@ function panneauQuetes() {
 function majHud() {
   const h = document.getElementById('hud'); if (!h || !D.rangs[MYTHO]) return;
   const { L, x, n } = niveau();
-  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv">Lv.${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${S.monnaie}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
+  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv"><i>Lv.</i>${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${S.monnaie < 1e4 ? S.monnaie : (S.monnaie / 1e3).toFixed(S.monnaie < 1e5 ? 1 : 0) + 'k'}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
 }
 
 // Explication des lettres
@@ -655,7 +655,7 @@ function vSources() {
   <table class="stack"><thead><tr><th>Topic</th><th>Version kept</th><th>Version set aside</th></tr></thead><tbody>
   ${D.choix.map(c => `<tr><td>${esc(c.sujet)}</td><td>${esc(c.retenu)}</td><td>${esc(c.ecarte)}</td></tr>`).join('')}</tbody></table>
   <h2>Maps, music and sounds</h2><p>The four maps were drawn for this app. The relief of the two geographic maps uses open elevation data (<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Terrain Tiles by Mapzen</a>: SRTM and GMTED2010 courtesy of the U.S. Geological Survey, ETOPO1 courtesy of NOAA, EU-DEM © European Union, Copernicus Land Monitoring Service). All music, ambience and sound effects were made for this app. One Greek theme quotes the Seikilos epitaph, the oldest complete melody we have, with a free rhythm.</p>
-  <h2>Images</h2><p>All come from Wikimedia Commons, under a free licence or in the public domain.</p>
+  <h2>Images</h2><p>They come from Wikimedia Commons, the open collection of The Metropolitan Museum of Art, and old illustrated books on Project Gutenberg. All are in the public domain or under a free licence.</p>
   <ul class="sources">${imgs.map(m => `<li>${esc(m.titre)} · ${esc(m.auteur)} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}</a></li>`).join('')}</ul>
   <h2>Card emblems</h2><p>Emblems by the artists of <a href="https://game-icons.net" target="_blank" rel="noopener">game-icons.net</a> (Lorc, Delapouite and contributors), under the <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> licence, recoloured for this app.</p>
   <h2>Videos</h2><p>Educational YouTube videos, embedded with the official player. They belong to their creators. The label ${VULG} marks the videos that do not come from a scholar, a museum or a theatre: they are good introductions, but they may simplify.</p>
