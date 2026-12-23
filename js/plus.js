@@ -1,6 +1,6 @@
 /* Outils et jeux ajoutés : sauvegarde, révision, statistiques, survie, chronologie, arbre, glossaire. Duel dans duel.js. */
 J.temps ??= 0; J.jours ??= {}; J.sauv ??= null;
-S.qs ??= {}; S.survie ??= { best: 0, jour: 0, or: 0 }; S.chrono ??= {}; S.chronoJ ??= { jour: 0, n: 0 };
+S.qs ??= {}; S.conf ??= {}; S.ordre ??= {}; S.survie ??= { best: 0, jour: 0, or: 0 }; S.chrono ??= {}; S.chronoJ ??= { jour: 0, n: 0 };
 const PL = () => D.plus || {};
 const part100 = (a, b) => b ? Math.round(a / b * 100) : 0;
 
@@ -21,6 +21,35 @@ function noteId(id, ok) {
 const noteRep = (q, ok) => noteId(qid(q), ok);
 setInterval(() => { if (document.visibilityState === 'visible') { J.temps += 30; saveJ(); } }, 3e4);
 
+/* Personnages confondus : une mauvaise réponse qui désigne un personnage à la place d'un autre, dans n'importe quel jeu.
+   La paire (S.conf) revient en tête de la révision, dans les deux sens, jusqu'à être bien sue. */
+const quiDit = t => { t = t.trim(); return D.personnages.find(p => p.nom === t || p.role === t); };
+document.addEventListener('click', e => {
+  const f = e.target.closest?.('.choix button.faux'), b = f?.parentElement.querySelector('button.bon'); if (!b || f.dataset.vuC) return; f.dataset.vuC = 1;
+  const x = quiDit(f.textContent), y = quiDit(b.textContent); if (!x || !y || x === y || x.role === y.role) return;
+  const k = [x.id, y.id].sort().join('~'); S.conf[k] = (S.conf[k] || 0) + 1;
+  k.split('~').forEach((_, i) => { S.cartes[`x:${k}:${i}`] = { b: 0, due: Date.now() }; }); save();
+});
+const paires = () => Object.keys(S.conf).map(k => ({ k, p: k.split('~').map(P) })).filter(x => x.p.every(Boolean));
+const paireSue = k => [0, 1].every(i => (S.cartes[`x:${k}:${i}`]?.b || 0) >= 3);
+const cartesConf = () => paires().flatMap(({ k, p }) => p.map((x, i) => { const y = p[1 - i]; return { id: `x:${k}:${i}`, q: `Which one is it? “${x.role}”`, choix: [x.nom, y.nom], bonne: 0, expl: `${x.nom}: ${x.role}. ${y.nom}: ${y.role}.`, lien: 'perso-' + x.id }; }));
+const confHTML = () => { const l = paires().filter(x => !paireSue(x.k)); return l.length ? `<h2>Names you mix up</h2><p class="meta">These pairs come back first, until you tell them apart.</p><div class="paires">${l.slice(-6).reverse().map(({ p }) => `<div>${chipP(p[0].id)}<span aria-hidden="true">≠</span>${chipP(p[1].id)}</div>`).join('')}</div>` : ''; };
+
+/* Raconte-moi : remettre les moments d'une histoire dans l'ordre, juste après la lecture */
+const ordreHTML = id => PL().ordre?.[id] ? `<section class="ordre" id="ordreH"><h2>Tell it back</h2><p>${S.ordre[id] ? 'You told this story without a mistake.' : 'Without scrolling up: what happens, and in what order?'}</p><button class="btn${S.ordre[id] ? ' sec' : ''}" data-ordre="${esc(id)}">${S.ordre[id] ? 'Tell it again' : 'Tell the story'}</button></section>` : '';
+function raconte(id) {
+  const el = document.getElementById('ordreH'), et = PL().ordre[id]; let k = 0, err = 0, ord = shuffle(et.map((_, j) => j)); if (ord.every((j, i) => j === i)) ord.reverse();
+  el.innerHTML = `<h2>Tell it back</h2><p>Tap the moments in the order of the story.</p><ol class="ch-ok"></ol><div class="choix">${ord.map(j => `<button data-e="${j}">${esc(et[j])}</button>`).join('')}</div><p class="ordre-f" role="status"></p>`;
+  el.querySelector('.choix').onclick = e => {
+    const b = e.target.closest('[data-e]'); if (!b) return;
+    if (+b.dataset.e !== k) { err++; son('faux'); b.classList.remove('non'); void b.offsetWidth; b.classList.add('non'); el.querySelector('.ordre-f').textContent = 'Not yet. Something happens before that.'; return; }
+    k++; son('hit'); el.querySelector('.ordre-f').textContent = ''; el.querySelector('ol').insertAdjacentHTML('beforeend', `<li>${b.innerHTML}</li>`); b.remove(); if (k < et.length) return;
+    const neuf = !err && !S.ordre[id]; if (neuf) { S.ordre[id] = 1; gainXP(15); } save();
+    el.querySelector('.ordre-f').innerHTML = err ? `Told, with ${err} mistake${err > 1 ? 's' : ''}. <button class="btn sec" data-ordre="${esc(id)}">Try again</button>` : `Told without a mistake.${neuf ? ' +15 XP' : ''}`;
+  };
+}
+app.addEventListener('click', e => { const b = e.target.closest('[data-ordre]'); if (b) raconte(b.dataset.ordre); });
+
 /* Questions disponibles : celles des leçons finies, ou toutes si tu débutes */
 function poolQ() {
   let p = D.lecons.filter(l => S.lecons[l.id]?.fini).flatMap(l => l.quiz || []);
@@ -32,7 +61,7 @@ const choixHTML = (ch, ord) => `<div class="choix">${ord.map(j => `<button data-
 /* ---------- Révision intelligente ---------- */
 function autres(liste, bon, n = 3) { return shuffle([...new Set(liste)].filter(x => x && x !== bon)).slice(0, n); }
 function cartesRev() {
-  const c = [];
+  const c = cartesConf();
   D.lecons.forEach(l => (l.quiz || []).forEach((q, k) => { const id = `q:${l.id}:${k}`; if (S.lecons[l.id]?.fini || S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'lecon-' + l.id }); }));
   D.histoires.forEach(h => (h.quiz || []).forEach((q, k) => { const id = `h:${h.id}:${k}`; if (S.histoires[h.id] || S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'histoire-' + h.id }); }));
   Object.entries(D.longs || {}).forEach(([i, g]) => g.q.forEach((q, k) => { const id = `l:${i}:${k}`; if (S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'histoire-' + i }); })); // questions difficiles déjà vues
@@ -49,7 +78,7 @@ function cartesRev() {
 }
 function fileRev() {
   const now = Date.now(), t = cartesRev(), st = c => S.cartes[c.id];
-  const ratees = shuffle(t.filter(c => st(c) && st(c).b === 0 && st(c).due <= now));
+  const ratees = shuffle(t.filter(c => st(c) && st(c).b === 0 && st(c).due <= now)).sort((a, b) => b.id.startsWith('x:') - a.id.startsWith('x:'));
   const dues = t.filter(c => st(c) && st(c).b > 0 && st(c).due <= now).sort((a, b) => st(a).due - st(b).due);
   const neuves = shuffle(t.filter(c => !st(c)));
   return { ratees, dues, neuves, prochaine: Math.min(...t.filter(c => st(c)?.due > now).map(c => st(c).due)) };
@@ -57,7 +86,7 @@ function fileRev() {
 function vRevision() {
   const f = fileRev();
   return `<a class="retour" href="#jeux">← Games</a><h1>Review</h1><p>Your mistakes come back first. What you know comes back later and later: 1, 3, 7, 16, 35, then 90 days.</p>
-    <p class="chiffres"><span><b>${f.ratees.length}</b> to fix</span><span><b>${f.dues.length}</b> due today</span><span><b>${f.neuves.length}</b> new</span></p><div id="rev"></div>`;
+    <p class="chiffres"><span><b>${f.ratees.length}</b> to fix</span><span><b>${f.dues.length}</b> due today</span><span><b>${f.neuves.length}</b> new</span></p><div id="rev"></div>${confHTML()}`;
 }
 function revTour() {
   const el = document.getElementById('rev'); if (!el) return;

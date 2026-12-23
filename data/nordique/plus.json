@@ -458,5 +458,384 @@
       "sens": "A saga set in the distant past, before Iceland was settled, with dragons, magic and heroes.",
       "lien": "lecon-ragnar-aslaug"
     }
-  ]
+  ],
+  "ordre": {
+    "oeil-odin": [
+      "Odin comes to Mimir's well and asks for one drink.",
+      "The well demands one of Odin's eyes as a pledge.",
+      "Odin leaves his eye as payment for the water.",
+      "Odin drinks the water from Mimir's well.",
+      "Every morning, Mimir drinks mead from Odin's pledge."
+    ],
+    "odin-runes": [
+      "Odin hangs on the windswept tree, wounded by a spear.",
+      "Odin stays nine nights without bread or drink.",
+      "Odin looks down and sees the runes.",
+      "Odin seizes the runes with a scream.",
+      "Odin falls back down from the tree."
+    ],
+    "hydromel-poesie": [
+      "The dwarves Fjalar and Galar kill Kvasir and make mead.",
+      "Suttung takes the mead from the dwarves and hides it.",
+      "Odin works for Baugi under the name Bolverk.",
+      "Odin slips into the mountain as a snake and meets Gunnlod.",
+      "Odin flies to Asgard as an eagle carrying the mead."
+    ],
+    "muraille-asgard": [
+      "A builder offers to raise a wall around Asgard.",
+      "The gods let the builder use his horse Svadilfari.",
+      "The gods threaten Loki as the wall nears completion.",
+      "Loki, as a mare, lures Svadilfari away into the woods.",
+      "Thor shatters the giant builder's skull with Mjolnir."
+    ],
+    "tresors-nains": [
+      "Loki cuts off all of Sif's hair out of mischief.",
+      "Loki bets his head with the dwarf Brokk.",
+      "A fly makes Brokk let go of the bellows briefly.",
+      "Odin, Thor and Freyr judge that the hammer wins.",
+      "Brokk sews Loki's lips shut with a thong."
+    ],
+    "thor-utgarda-loki": [
+      "Thor and his companions sleep inside the giant Skrymir's glove.",
+      "Thor strikes the sleeping Skrymir three times with Mjolnir.",
+      "Thor and his companions lose the contests at Utgarda-Loki's fortress.",
+      "Outside the walls, Utgarda-Loki reveals that he used illusions.",
+      "The king and his fortress vanish as Thor grips his hammer."
+    ],
+    "thor-mariee": [
+      "Thor wakes up and cannot find his hammer Mjolnir.",
+      "Loki learns that Thrym wants Freyja as his bride.",
+      "Freyja angrily refuses to put on the bridal veil.",
+      "Thor goes to the giants disguised as Thrym's bride.",
+      "Thor seizes Mjolnir and kills Thrym and his family."
+    ],
+    "peche-thor": [
+      "Thor, in disguise, asks the giant Hymir for a bed.",
+      "Thor tears off an ox's head to use as bait.",
+      "The serpent Jormungandr swallows the bait, and Thor hauls it up.",
+      "Hymir cuts the line, and the serpent sinks back.",
+      "Thor punches Hymir overboard and wades back to shore."
+    ],
+    "thor-hrungnir": [
+      "Hrungnir chases Odin through the gates of Asgard.",
+      "A drunken Hrungnir boasts that he will destroy Asgard.",
+      "Thor agrees to fight Hrungnir in a duel at the border.",
+      "Thor's hammer crushes Hrungnir's skull, and a shard hits Thor.",
+      "Groa forgets her spells, and the stone stays in Thor's head."
+    ],
+    "chevres-thor": [
+      "Thor kills his two goats and cooks them for supper.",
+      "Thjalfi breaks a thighbone to reach the marrow.",
+      "Thor blesses the hides, and the goats stand up alive.",
+      "The terrified family begs an angry Thor for mercy.",
+      "Thjalfi and Roskva leave with Thor as his servants."
+    ],
+    "fenrir-enchaine": [
+      "The gods raise the wolf Fenrir among them.",
+      "Fenrir breaks two strong chains made by the gods.",
+      "The dwarves make Gleipnir, a fetter as smooth as silk.",
+      "Tyr places his right hand in Fenrir's mouth.",
+      "The gods fasten the bound wolf to a huge rock."
+    ],
+    "pommes-idunn": [
+      "An eagle drags Loki until he promises to deliver Idunn.",
+      "Loki lures Idunn into a wood, where Thjazi snatches her.",
+      "The gods grow old and threaten Loki with death.",
+      "Loki turns Idunn into a nut and flies away.",
+      "The gods set a fire that burns Thjazi's feathers."
+    ],
+    "skadi-pieds": [
+      "Skadi marches on Asgard to avenge her father Thjazi.",
+      "Skadi agrees to choose a husband by looking at feet.",
+      "Skadi picks Njord, believing that she has chosen Baldr.",
+      "Loki's antics with a goat make Skadi burst out laughing.",
+      "Odin throws Thjazi's eyes into the sky as stars."
+    ],
+    "njord-skadi-mariage": [
+      "Skadi marries Njord after seeing only his feet.",
+      "Njord and Skadi agree to share their time between two homes.",
+      "Njord spends nine nights in the mountains and hates them.",
+      "Skadi cannot sleep beside the sea because of the birds.",
+      "Skadi goes back to live alone at Thrymheim."
+    ],
+    "freyr-gerd": [
+      "Freyr climbs onto Odin's seat and sees Gerd.",
+      "Skirnir learns that Freyr loves the giantess Gerd.",
+      "Freyr gives Skirnir his sword and lends him his horse.",
+      "Gerd refuses the golden apples and the ring Draupnir.",
+      "Gerd yields to threats and agrees to meet Freyr."
+    ],
+    "brisingamen": [
+      "Loki steals the Brisingamen, the goddess Freyja's necklace.",
+      "Heimdall finds the thief near the rock Singasteinn.",
+      "Heimdall and Loki fight as seals for the necklace.",
+      "Heimdall wins and recovers the Brisingamen."
+    ],
+    "pari-frigg-odin": [
+      "Geirrod pushes his brother's boat out to sea.",
+      "Frigg and Odin make a bet about King Geirrod.",
+      "Geirrod places the stranger Grimnir between two great fires.",
+      "Young Agnar brings the tortured prisoner a horn to drink.",
+      "Geirrod stumbles and dies on his own sword."
+    ],
+    "larmes-freyja": [
+      "Freyja marries a man named Od.",
+      "Freyja and Od have a daughter named Hnoss.",
+      "Od leaves on long journeys to distant places.",
+      "Freyja, left alone, weeps tears of red gold.",
+      "Freyja sets out to look for Od among unknown peoples."
+    ],
+    "tete-mimir": [
+      "The Aesir and Vanir make peace and exchange hostages.",
+      "The Vanir make Hoenir a chieftain, with Mimir advising him.",
+      "The Vanir realise that Hoenir is only a front.",
+      "The Vanir cut off Mimir's head and send it back.",
+      "Odin's herbs and spells give Mimir's head the power to speak."
+    ],
+    "lokasenna": [
+      "Loki kills Aegir's servant Fimafeng and is chased away.",
+      "Loki returns, and Odin has Vidar make room for him.",
+      "Loki insults the gods and goddesses one after another.",
+      "Thor arrives and threatens Loki with his hammer.",
+      "Loki curses Aegir and flees from the hall."
+    ],
+    "hermod-chez-hel": [
+      "Hermod sets off on Sleipnir to bring Baldr back.",
+      "Sleipnir leaps over the gate of Hel.",
+      "Hel says Baldr may return if everything weeps for him.",
+      "Hermod receives the ring Draupnir from Baldr for Odin.",
+      "The giantess Thokk refuses to weep, so Baldr stays."
+    ],
+    "rig-trois-peuples": [
+      "Rig stays three nights in the hut of Ai and Edda.",
+      "Rig visits the well-kept house of Afi and Amma.",
+      "Rig is served a rich meal by Fadir and Modir.",
+      "Rig teaches Jarl the runes and calls him his son.",
+      "A crow tells Jarl's son Kon to go to war."
+    ],
+    "rancon-otr": [
+      "Loki kills an otter with a stone by a waterfall.",
+      "Hreidmar and his sons seize the three gods.",
+      "Loki takes the dwarf Andvari's gold and his cursed ring.",
+      "Odin gives up the ring to cover the last whisker.",
+      "Fafnir kills his father Hreidmar and carries off the gold."
+    ],
+    "ask-embla": [
+      "Odin, Vili and Ve kill the giant Ymir.",
+      "The three brothers build the world from Ymir's body.",
+      "The brothers find two tree trunks lying on the shore.",
+      "The gods turn the trunks into two living beings.",
+      "The gods clothe Ask and Embla and give them names."
+    ],
+    "geirrod-thor": [
+      "Loki flies to Geirrod's hall as a falcon and is caught.",
+      "Loki promises to bring Thor without his hammer.",
+      "Grid lends Thor her belt, iron gloves and staff.",
+      "Thor crosses the swollen river Vimur to reach Geirrod.",
+      "Thor hurls a red-hot iron lump back through Geirrod."
+    ],
+    "sword-in-barnstokkr": [
+      "King Volsung gives his daughter Signy to King Siggeir.",
+      "A one-eyed stranger drives a sword into the tree Barnstokkr.",
+      "The noblest men try to pull out the sword and fail.",
+      "Sigmund draws the sword easily out of the tree.",
+      "Sigmund refuses to sell the sword to Siggeir."
+    ],
+    "fafnirs-heart": [
+      "Sigurd kills the dragon Fafnir from a pit.",
+      "Regin asks Sigurd to roast the dragon's heart.",
+      "Sigurd tastes the hot juice and understands the birds.",
+      "Sigurd cuts off the head of the treacherous Regin.",
+      "Sigurd loads the gold onto Grani and rides south."
+    ],
+    "ring-of-fire": [
+      "Gunnar tries to ride through the flames, but his horse refuses.",
+      "Gunnar tries Sigurd's horse Grani, which will not move.",
+      "Sigurd and Gunnar exchange shapes through Grimhild's magic.",
+      "Sigurd, looking like Gunnar, rides Grani through the fire.",
+      "Brynhild lies three nights with a sword between them."
+    ],
+    "gudrun-revenge": [
+      "Gudrun sends her brothers a ring tied with wolf's hair.",
+      "Atli's men seize Gunnar and Hogni when they arrive.",
+      "The Huns cut out Hogni's heart as he laughs.",
+      "Atli throws Gunnar into a pit of snakes.",
+      "Gudrun stabs Atli in his bed and burns the hall."
+    ],
+    "volund-escape": [
+      "King Nidud has the smith Volund's hamstrings cut.",
+      "Volund kills the king's two young sons on his island.",
+      "Princess Bodvild brings Volund a broken ring to mend.",
+      "Volund rises into the air and leaves his island.",
+      "Volund tells Nidud what became of his sons."
+    ],
+    "waking-of-angantyr": [
+      "Hervor lands alone on the island of Samsey.",
+      "A frightened herdsman urges Hervor to return to her ship.",
+      "Hervor calls on her dead father to give her his sword.",
+      "Angantyr warns his daughter that the sword is cursed.",
+      "Hervor takes the sword and walks away into the night."
+    ],
+    "why-the-sea-is-salt": [
+      "The sea-king Mysing attacks and kills King Frodi.",
+      "Mysing carries off the mill Grotti with Fenja and Menja.",
+      "Mysing orders the two giant women to grind salt.",
+      "Mysing tells the tired women to keep grinding.",
+      "The loaded ship sinks, and the sea becomes salt."
+    ],
+    "gefjon-ploughs-zealand": [
+      "King Gylfi promises a travelling woman some land.",
+      "Gefjon goes north and turns her four sons into oxen.",
+      "The oxen tear a piece of land out of Sweden.",
+      "Gefjon sets the land in the sea and names it Zealand.",
+      "Gylfi disguises himself and sets out for Asgard."
+    ],
+    "helgis-ride": [
+      "A servant girl sees dead King Helgi riding to his mound.",
+      "The girl tells Sigrun that her husband Helgi has returned.",
+      "Sigrun joins Helgi in the open grave and makes a bed.",
+      "Helgi leaves before the rooster wakes the men of Valhalla.",
+      "Sigrun waits by the mound, but Helgi never returns."
+    ],
+    "judgement-of-starkad": [
+      "The lot chooses King Vikar to be hanged for Odin.",
+      "Grani Horsehair takes Starkad to a clearing in a forest.",
+      "Thor and Odin decide Starkad's fate, gift by gift.",
+      "Odin gives Starkad a spear that looks like a reed.",
+      "Starkad's false sacrifice becomes real, and King Vikar is hanged."
+    ],
+    "hott-and-the-beast": [
+      "Bodvar pulls the boy Hott out of a pile of bones.",
+      "Bodvar throws a huge bone back, killing its thrower.",
+      "Bodvar kills the winged beast outside the hall.",
+      "Bodvar makes Hott taste the beast's blood and heart.",
+      "Hott knocks over the dead beast and is renamed Hjalti."
+    ],
+    "gold-on-fyris-plains": [
+      "King Hrolf rides to Uppsala to claim his payment from Adils.",
+      "Hrolf and his champions leap over the blazing fire.",
+      "Yrsa gives Hrolf a horn of gold and a ring.",
+      "Hrolf scatters gold on the road to stop the Swedes.",
+      "Adils leans from his saddle to catch the ring Sviagris."
+    ],
+    "neither-dressed-nor-undressed": [
+      "Ragnar's cooks burn the bread while admiring a farm girl.",
+      "Ragnar asks Kraka to come neither dressed nor undressed.",
+      "Kraka arrives wrapped in a fishing net, with a dog.",
+      "The dog bites Ragnar's hand, and his men kill it.",
+      "Kraka refuses the gold embroidered dress that Ragnar offers."
+    ],
+    "barrow-of-kar": [
+      "Grettir sees a fire shoot up on the headland.",
+      "Grettir digs into the burial mound of Kar the Old.",
+      "Grettir cuts off Kar's head after a fierce fight.",
+      "Thorfinn sees the treasure taken from his father's grave.",
+      "Grettir saves Thorfinn's farm from a gang of berserkers."
+    ],
+    "kettle-a-mile-deep": [
+      "Aegir asks Thor for a kettle big enough for ale.",
+      "Thor and Tyr travel to the hall of the giant Hymir.",
+      "Thor breaks Hymir's cup against the giant's forehead.",
+      "Thor walks off with the huge kettle on his head.",
+      "Thor kills Hymir and the many-headed giants who pursue him."
+    ],
+    "riddles-in-the-giants-hall": [
+      "Odin tells Frigg that he wishes to visit Vafthrudnir.",
+      "Odin, calling himself Gagnrad, answers the giant's four questions.",
+      "Vafthrudnir invites Odin to sit and wager their heads.",
+      "Odin asks what he whispered in his dead son's ear.",
+      "Vafthrudnir recognises Odin and admits that he has lost."
+    ],
+    "dwarf-who-knew-every-word": [
+      "The dwarf Alviss comes at night to claim Thor's daughter.",
+      "Thor refuses to keep the promise made in his absence.",
+      "Thor offers the bride if Alviss answers all his questions.",
+      "Alviss answers thirteen questions about words used in every world.",
+      "The sun shines into the hall and catches the dwarf."
+    ],
+    "ferryman-who-said-no": [
+      "Thor asks a ferryman to take him across the water.",
+      "The ferryman mocks Thor and calls himself Harbard.",
+      "Thor and Harbard compare their deeds across the water.",
+      "Thor gives up and asks the way round.",
+      "Thor has to walk home by the long way round."
+    ],
+    "nine-charms-one-gate": [
+      "Svipdag calls his dead mother Groa at her grave.",
+      "Groa sings nine protective charms over her son.",
+      "Svipdag questions the giant Fjolsvid under a false name.",
+      "Svipdag reveals his true name and asks to enter.",
+      "Menglod asks Svipdag his name and family and kisses him."
+    ],
+    "giantess-at-sunrise": [
+      "King Helgi kills the giant Hati on a mountain.",
+      "Hati's daughter Hrimgerd comes to the ships at night.",
+      "Hrimgerd and Atli exchange insults across the dark water.",
+      "Hrimgerd demands a night with Helgi, and he refuses.",
+      "The sun rises and turns Hrimgerd into a rock."
+    ],
+    "brother-they-left-behind": [
+      "Jormunrek sends his son Randver to fetch Svanhild.",
+      "The king sends Randver to the gallows after Bikki's accusation.",
+      "Svanhild is condemned to die under the hooves of horses.",
+      "Hamdir and Sorli kill their brother Erp on the road.",
+      "Hamdir and Sorli die under stones in the king's hall."
+    ],
+    "battle-without-end": [
+      "King Hedin carries off Hild, the daughter of King Hogni.",
+      "Hogni pursues Hedin across the sea to the Orkneys.",
+      "Hild offers her father peace, and Hogni answers harshly.",
+      "The two armies fight all day on the island.",
+      "Hild wakes the dead at night, so the battle continues."
+    ],
+    "table-you-must-not-touch": [
+      "King Gorm sails north with the guide Thorkill.",
+      "Hungry sailors load too much meat, and monsters surround them.",
+      "Four Danes accept Gudmund's offer of wives and lose their memory.",
+      "Men die after taking treasures in old Geirrod's hall.",
+      "Thorkill grabs a royal cloak, and the monsters attack."
+    ],
+    "king-who-solved-every-riddle": [
+      "The frightened Gestumblindi makes an offering to Odin for help.",
+      "A stranger takes Gestumblindi's place and goes to King Heidrek.",
+      "Heidrek solves riddle after riddle from his strange guest.",
+      "Odin escapes Heidrek's sword by flying away as a falcon.",
+      "Heidrek's slaves break into his room, and he dies."
+    ],
+    "two-locks-of-hair": [
+      "Gunnar decides to stay in Iceland despite his sentence.",
+      "Gunnar's enemies lure away and kill his hound Sam.",
+      "The attackers pull off the roof and cut Gunnar's bowstring.",
+      "Hallgerda refuses to give Gunnar two locks of her hair.",
+      "Gunnar fights until exhausted, and his enemies kill him."
+    ],
+    "snows-daughter": [
+      "King Vanlandi marries Drifa, daughter of King Snow.",
+      "Vanlandi leaves Drifa and does not return as promised.",
+      "Drifa pays the witch Huld to draw back or kill Vanlandi.",
+      "Vanlandi's friends stop him from going to Finland.",
+      "The mara crushes Vanlandi to death in his bed."
+    ],
+    "what-broke-so-loudly": [
+      "The enemy kings and Earl Eirik watch for the Long Serpent.",
+      "Olaf Tryggvason has his ships tied together for battle.",
+      "Earl Eirik clears the ships until only the Long Serpent remains.",
+      "An enemy arrow breaks Einar's bow in two.",
+      "King Olaf jumps into the sea in his armour."
+    ],
+    "ship-that-understood": [
+      "Frithiof exchanges rings with Ingibiorg in Baldr's Meads.",
+      "The angry kings send Frithiof to Orkney and burn his farm.",
+      "Witches raise a storm, and Frithiof shares out a gold ring.",
+      "The ship Ellidi and Frithiof strike the women on the whale.",
+      "Frithiof carries his weak men onto the beach at Orkney."
+    ],
+    "whale-who-was-a-spy": [
+      "The Danes keep the cargo of a wrecked Icelandic ship.",
+      "The Icelanders make insulting verses about King Harald.",
+      "Harald sends a wizard to Iceland as a whale.",
+      "Land-spirits and giant creatures stop the whale from landing.",
+      "Harald hears the report and sails home to Denmark."
+    ]
+  }
 }

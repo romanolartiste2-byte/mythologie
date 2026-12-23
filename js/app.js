@@ -558,7 +558,7 @@ function vHistoire(id) {
     ${h.le_savais_tu ? `<div class="encadre"><h3>Did you know?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
     ${h.cartes?.length ? `<h2>Cards of this story</h2><div class="tcg-grille">${h.cartes.map(CARTE).filter(Boolean).map(c => carteHTML(c, { nav: true })).join('')}</div>` : ''}${fiction(h)}
-    <div class="quiz" id="quizH"></div>
+    ${ordreHTML(h.id)}<div class="quiz" id="quizH"></div>
     ${surCarte('h', h.id)}${plusLoin('histoire:' + h.id)}
     ${h.source ? `<p class="sources">Source: ${esc(g?.src || h.source)}</p>` : ''}
     <div class="suite">${h.lecon && L(h.lecon) ? `<a class="btn sec" href="#lecon-${esc(h.lecon)}">Lesson: ${esc(L(h.lecon).titre)}</a>` : '<span></span>'}

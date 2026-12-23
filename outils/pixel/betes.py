@@ -18,7 +18,7 @@ def ecume(s,f,r='ecume',y=84,seed=4):
     for a,b in rr(seed).random((34,2)): s.px([a*W],[y-2-b*9*(1+.5*S(f,a*9))],R[r][5 if b<.5 else 6])
 def fenrir_f(f):
     s=ciel('nuit',4.6,1.2,70);etoiles(s,50,50);disque(s,150,24,15,'lin');halo(s,150,24,46,40,(120,150,210),.45);crete(s,70,18,'nuit',2.6,5);crete(s,82,9,'nuit',1.5,6);sol(s,86,'pierre',2.6);return s
-def fenrir(f,h=0):
+def fenrir(f,h=0,lien=True):
     s=Toile(W,H);cx=88;b=1.2*S(f);g=rr(4);r='loup'
     for rg_ in range(4):
         for i in range(19):
@@ -46,7 +46,7 @@ def fenrir(f,h=0):
         for i in range(4): s.meche((cx+sx*(3+4*i),27-abs(i)*.5+b),(cx+sx*(5+5*i),22+b),(cx+sx*(7+6.5*i),17+i+b),4.4,1,r,3.2)
     s.meche((cx,44+b),(cx,30+b),(cx,20+b),6,2,r,3.9,0)
     # Gleipnir : ruban de soie
-    for a in(0,1): 
+    for a in(0,1) if lien else (): 
         P=spl([(20,70+a*14+b),(50,82+a*8+b),(cx,90+a*4+b),(126,82+a*8+b),(158,68+a*14)],150);
         for q in P: 
             for e in(-1,0,1): s.px([q[0]],[q[1]+e],R['violet'][[6,4,3][e+1]] if int(q[0])%9 else R['lin'][6])
