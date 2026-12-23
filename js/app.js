@@ -90,7 +90,7 @@ const tuile = h => { if (h === 'boutique') return `<img class="px" src="${MARCHA
 const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? `<span class="badge">Read${S.hq?.[h.id] ? ` · ${S.hq[h.id]}/3` : ''}${S.hql?.[h.id] ? ` · full ${S.hql[h.id]}/3` : ''}</span>` : `<span class="badge" style="color:var(--mute)">${esc(recitLong(h.id)?.t || h.temps || 2)} min</span>`}</div></a>`;
 
 function toast(html) {
-  toastEl.innerHTML = html; toastEl.classList.add('vu');
+  toastEl.innerHTML = html; toastEl.classList.remove('sys'); toastEl.classList.add('vu');
   clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.classList.remove('vu'), 3800);
 }
 
@@ -144,7 +144,7 @@ const effets = () => { const b = typeof bonus === 'function' ? bonus() : { dmg: 
 function systeme(titre, corps) {
   toastEl.innerHTML = `<span class="sys-h">◆ SYSTEM</span><b>${titre}</b>${corps ? `<span>${corps}</span>` : ''}`;
   toastEl.classList.add('vu', 'sys');
-  clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.classList.remove('vu', 'sys'), 4200);
+  clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.classList.remove('vu'), 4200);
 }
 const fileSys = []; let sysOcc = false;
 function notif(t, c) { fileSys.push([t, c]); if (!sysOcc) defile(); }
@@ -322,6 +322,10 @@ function carteLecon() {
 const TIERS = ['E', 'D', 'C', 'B', 'A', 'S'];
 const B = id => (D.jeu.boss || []).find(b => b.id === id);
 const imgBoss = b => b.image || 'perso:' + b.perso;
+/* Scènes de combat en pixel art : -f image fixe, -h boss touché */
+const SCENES = new Set(['ymir', 'utgarda-loki', 'jormungand', 'fenrir', 'fafnir', 'glam', 'surt', 'nidhogg-reborn', 'kronos', 'python', 'hydra', 'polyphemus', 'sphinx', 'chimera', 'typhon', 'gigantes']);
+const scene = (id, v = '') => SCENES.has(id) ? `<img class="scene-px" src="img/boss/${id}${v || (matchMedia('(prefers-reduced-motion:reduce)').matches ? '-f' : '')}.webp" width="768" height="400" alt="">` : '';
+const cadreBoss = (id, sinon) => SCENES.has(id) ? `<div class="boss-img scene">${scene(id)}${scene(id, '-h')}</div>` : `<div class="boss-img">${sinon}</div>`;
 function bossOuvert(b) {
   if ((J.gates[MYTHO + ':' + b.id] ?? -1) >= 0) return true; // déjà battu : reste ouvert même si un chapitre est ajouté
   if (b.secret) return (J.gates[MYTHO + ':' + FINAL()?.id] ?? -1) >= 4;
@@ -351,15 +355,16 @@ function combat(b, t, modif) {
   const ob = consommer(); e.dmg = Math.round(e.dmg * (1 + ob.dmg));
   const C = { hp: hpMax, coeurs: coeurs + ob.coeur, max: coeurs + ob.coeur, astuces: (modif?.id === 'brut' ? 0 : e.astuces) + ob.astuce, bouclier: (e.bouclier ? 1 : 0) + ob.bouclier, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fautes: 0, coups: 0, fini: false, timer: null, debut: Date.now() };
   const zone = document.getElementById('combat'); document.querySelector('.gate-in').classList.add('masque');
+  const parti = () => { if (document.body.contains(zone)) return false; C.fini = true; clearTimeout(C.timer); return true; }; // page quittée en plein combat
   const tour = () => {
-    if (C.fini) return;
+    if (C.fini || parti()) return;
     if (!C.file.length) C.file = shuffle(pool);
     const q = C.file.pop(), ord = shuffle(q.choix.map((_, j) => j)); C.n++;
     let temps = tBase;
     if (pw?.type === 'rage' && C.hp < hpMax / 2) temps = Math.max(4, temps - 3 * fort);
     if (pw?.type === 'malediction' && C.n % (fort > 1 ? 2 : 4) === 0) temps = Math.max(4, temps / 2);
     zone.innerHTML = `<div class="arene"><div class="boss-hp"><span>${esc(b.nom)} · Rank ${TIERS[t]}${pw ? ' · ⚡' : ''}</span><div class="hp"><i style="width:${Math.max(0, C.hp) / hpMax * 100}%"></i></div><small>${Math.max(0, C.hp)}/${hpMax}</small></div>
-      <div class="boss-img">${thumb(imgBoss(b))}</div>
+      ${cadreBoss(b.id, thumb(imgBoss(b)))}
       <div class="joueur"><span class="coeurs">${'❤'.repeat(Math.max(0, C.coeurs))}<s>${'❤'.repeat(Math.max(0, C.max - C.coeurs))}</s></span>${C.bouclier ? '<span class="combo">🛡</span>' : ''}${C.combo > 1 ? `<span class="combo">Combo ×${C.combo}</span>` : ''}<span class="chrono"><i id="chr"></i></span></div>
       <p class="q">${inl(q.q)}</p><div class="choix">${ord.map(j => `<button data-k="${j}">${esc(q.choix[j])}</button>`).join('')}</div>
       ${C.astuces ? `<button class="btn sec astuce" id="ast">Insight (${C.astuces})</button>` : ''}<div id="cbMsg"></div></div>`;
@@ -372,7 +377,7 @@ function combat(b, t, modif) {
       const bt = ev.target.closest('.choix button'); if (bt && !bt.disabled) repond(+bt.dataset.k, bt);
     };
     function repond(k, bt) {
-      if (zone.dataset.lock === '1') return; zone.dataset.lock = '1'; clearTimeout(C.timer);
+      if (parti() || zone.dataset.lock === '1') return; zone.dataset.lock = '1'; clearTimeout(C.timer);
       zone.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); });
       const msg = document.getElementById('cbMsg'); noteRep(q, k === q.bonne);
       if (k === q.bonne) {
@@ -390,9 +395,9 @@ function combat(b, t, modif) {
         let txt = '';
         if (C.bouclier) { C.bouclier--; txt = '🛡 Shield absorbs the blow.'; } else { C.coeurs--; C.perdu++; txt = '−1 ❤'; }
         if (pw?.type === 'regen' && C.fautes >= 2) { const h = Math.round(hpMax * 0.15 * fort); C.hp = Math.min(hpMax, C.hp + h); C.fautes = 0; txt += ` · ${esc(b.nom)} regrows +${h} HP`; }
-        msg.innerHTML = `<p class="aie">${k === null ? 'Too slow!' : 'Wrong!'} ${txt} · ${inl(q.explication || '')}</p>`; zone.querySelector('.arene').classList.add('secousse');
+        msg.innerHTML = `<p class="aie">${k === null ? 'Too slow!' : 'Wrong!'} ${txt} · ${inl(q.explication || '')}</p>`; zone.querySelector('.arene').classList.add('secousse'); zone.querySelector('.boss-img').classList.add('attaque');
       }
-      setTimeout(() => { zone.dataset.lock = '0'; if (C.hp <= 0) return fin(true); if (C.coeurs <= 0) return fin(false); tour(); }, k === q.bonne ? 900 : 2600);
+      setTimeout(() => { if (parti()) return; zone.dataset.lock = '0'; if (C.hp <= 0) return fin(true); if (C.coeurs <= 0) return fin(false); tour(); }, k === q.bonne ? 900 : 2600);
     }
   };
   const fin = gagne => {
@@ -420,9 +425,9 @@ function combat(b, t, modif) {
       <div class="suite"><button class="btn" id="encoreB">${modif ? 'Fight again' : gagne && t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><a class="btn sec" href="#statut">Status</a></div></div>`;
     const encore = () => combat(b, !modif && gagne && t < 5 ? t + 1 : t, modif);
     zone.querySelector('#encoreB').onclick = encore;
-    if (gagne) triomphe({ nom: b.nom, sous: `Gate cleared · Rank ${TIERS[t]}`, img: thumb(imgBoss(b)), butin: [[gain, 'XP'], [mg, MON().nom || 'coins'], ['×' + C.bestCombo, 'Best combo'], [chrono(duree), 'Time']], extra, boutons: `<button class="btn" data-tri="encore">${modif ? 'Fight again' : t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><button class="btn sec" data-tri="">Continue</button>`, apres: a => { if (a) encore(); } });
+    if (gagne) triomphe({ nom: b.nom, sous: `Gate cleared · Rank ${TIERS[t]}`, img: scene(b.id, '-h') || thumb(imgBoss(b)), butin: [[gain, 'XP'], [mg, MON().nom || 'coins'], ['×' + C.bestCombo, 'Best combo'], [chrono(duree), 'Time']], extra, boutons: `<button class="btn" data-tri="encore">${modif ? 'Fight again' : t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><button class="btn sec" data-tri="">Continue</button>`, apres: a => { if (a) encore(); } });
   };
-  entreeBoss(b.nom, `Gate · Rank ${TIERS[t]}`, thumb(imgBoss(b)), () => { if (document.body.contains(zone) && !C.fini) { C.debut = Date.now(); tour(); } });
+  entreeBoss(b.nom, `Gate · Rank ${TIERS[t]}`, scene(b.id) || thumb(imgBoss(b)), () => { if (document.body.contains(zone) && !C.fini) { C.debut = Date.now(); tour(); } });
 }
 
 /* ---------- Vues ---------- */

@@ -44,7 +44,7 @@ class Toile:
         r=R[r] if isinstance(r,str) else r
         if cont:
             e=nd.binary_dilation(m,structure=np.ones((3,3)) if cont==2 else None)&~m;s.c[e]=r[0] if cont!=3 else r[1];s.a|=e
-        t=np.clip(np.rint(ton),1,6).astype(int);s.c[m]=np.array(r,np.uint8)[t[m]];s.a|=m
+        t=np.broadcast_to(np.clip(np.rint(ton),1,6).astype(int),m.shape);s.c[m]=np.array(r,np.uint8)[t[m]];s.a|=m
     def vol(s,m,ray=6,lum=(-.55,-.7,.55),amb=2.,force=4.2,grain=0,rebond=.8):
         d=nd.distance_transform_edt(np.pad(m,1))[1:-1,1:-1];u=np.clip(d/ray,0,1);h=np.sqrt(np.clip(1-(1-u)**2,0,1))*ray;h=nd.gaussian_filter(np.where(m,h,0),.8)
         gy,gx=np.gradient(h);n=np.dstack([-gx,-gy,np.ones_like(h)*.8]);n/=np.linalg.norm(n,axis=2,keepdims=True);l=np.array(lum)/np.linalg.norm(lum)

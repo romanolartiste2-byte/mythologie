@@ -728,7 +728,7 @@ function combatX() {
   if (r.equipe[r.actif]?.hp <= 0) r.actif = r.equipe.findIndex(f => f.hp > 0);
   zone.innerHTML = `<h1>${NOEUD_X[C.type][0]} ${NOEUD_X[C.type][1]} · step ${r.etape + 1}/${ETAPES}</h1>
     <div class="arene"><div class="boss-hp"><span>${esc(ce.nom)}</span><div class="hp"><i style="width:${Math.max(0, e.hp) / e.max * 100}%"></i></div><small>${Math.max(0, e.hp)}/${e.max} · ATK ${e.atk}</small></div>
-    <div class="boss-img">${artCarte(ce)}</div>${partieX(r)}
+    ${cadreBoss(e.id, artCarte(ce))}${partieX(r)}
     <div class="joueur">${C.combo > 1 ? `<span class="combo">Combo ×${C.combo}</span>` : ''}<span class="chrono"><i id="chr"></i></span></div>
     <p class="q">${inl(q.q)}</p><div class="choix">${ord.map(j => `<button data-k="${j}">${esc(q.choix[j])}</button>`).join('')}</div><div id="cbMsg"></div></div>`;
   const chr = document.getElementById('chr'); chr.style.transition = 'none'; chr.style.width = '100%';
