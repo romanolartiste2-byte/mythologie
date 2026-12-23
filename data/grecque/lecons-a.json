@@ -131,7 +131,7 @@
       },
       {
         "titre": "Up It All Comes",
-        "texte": "The plan succeeded. Deceived by Gaia's advice, Kronos vomited up everything he had swallowed. The stone came first, followed by all five of Zeus's brothers and sisters, now fully grown. According to Apollodorus, the wise Titaness **Metis** gave Kronos a potion that made him vomit.\n\nZeus set the stone down at **Delphi**, below Mount Parnassus, as a marvel for humans to see. Travellers in later centuries were still shown a stone there.\n\nThe six children of Kronos now stood together, and they were angry. A war between the young gods and the old Titans was approaching."
+        "texte": "The plan succeeded. Deceived by Gaia's advice, Kronos vomited up everything he had swallowed. The stone came first, followed by all five of Zeus's brothers and sisters, now fully grown. According to Apollodorus, **Metis**, a daughter of Ocean, gave Kronos a potion that made him vomit.\n\nZeus set the stone down at **Delphi**, below Mount Parnassus, as a marvel for humans to see. Travellers in later centuries were still shown a stone there.\n\nThe six children of Kronos now stood together, and they were angry. A war between the young gods and the old Titans was approaching."
       }
     ],
     "a_retenir": [
@@ -449,7 +449,7 @@
     "id": "zeus-hera",
     "chapitre": 2,
     "titre": "Zeus and Hera",
-    "accroche": "The king and queen of the gods are bound by a marriage full of broken vows, anger and quarrels, which neither of them leaves.",
+    "accroche": "The king and queen of the gods are bound by a marriage full of broken vows, anger and quarrels, which never comes to an end.",
     "duree": 5,
     "sections": [
       {
@@ -458,7 +458,7 @@
       },
       {
         "titre": "Many Wives Before the Last",
-        "texte": "Zeus married several times, and Hesiod lists his wives in order. The first was **Metis**, wisdom itself. The second was **Themis**, divine law, mother of the Seasons and of the Fates. Others followed, among them **Leto**, mother of Apollo and Artemis.\n\nThe last and lasting wife was **Hera**, his own sister, who had been swallowed by Kronos and freed with the others. She became his queen, and together they had three children:\n\n- **Ares**, god of war;\n- Hebe, goddess of youth;\n- Eileithyia, goddess of childbirth.\n\nHera also had a son on her own, without Zeus: **Hephaestus**, the smith god. The family ties on Olympus are far from simple."
+        "texte": "Zeus married several times, and Hesiod lists his wives in order. The first was **Metis**, wisdom itself. The second was **Themis**, divine law, mother of the Seasons and of the Fates. Others followed, among them **Leto**, mother of Apollo and Artemis.\n\nThe last and lasting wife was **Hera**, his own sister, who had been swallowed by Kronos and freed with the others. She became his queen, and together they had three children:\n\n- **Ares**, god of war;\n- Hebe, goddess of youth;\n- Eileithyia, goddess of childbirth.\n\nIn Hesiod, Hera also had a son on her own, without Zeus: **Hephaestus**, the smith god, whom Homer makes the child of both. The family ties on Olympus are far from simple."
       },
       {
         "titre": "The Queen Who Never Forgets",
@@ -466,13 +466,13 @@
       },
       {
         "titre": "A Stormy Partnership",
-        "texte": "Homer shows the couple quarrelling like the members of an ordinary household. In the *Iliad*, Hera borrows the magic girdle, or belt, of Aphrodite, seduces Zeus and puts him to sleep, in order to help the Greeks without his knowledge.\n\nWhen Zeus wakes, he is furious. He reminds her of the day when he hung her from the sky with two anvils tied to her feet. Their quarrels can shake the whole world.\n\nEven so, the marriage holds. Zeus rules, Hera plots, and neither of them ever leaves. They are the first couple of Olympus, for better and much more often for worse."
+        "texte": "Homer shows the couple quarrelling like the members of an ordinary household. In the *Iliad*, Hera borrows the magic girdle, or belt, of Aphrodite, seduces Zeus and puts him to sleep, in order to help the Greeks without his knowledge.\n\nWhen Zeus wakes, he is furious. He reminds her of the day when he hung her from the sky with two anvils tied to her feet. Their quarrels can shake the whole world.\n\nEven so, the marriage holds. Zeus rules, Hera plots, and when she once leaves him in anger, as Pausanias tells, they are reconciled. They are the first couple of Olympus, for better and much more often for worse."
       }
     ],
     "a_retenir": [
       "Zeus, king of gods and men, rules the sky from Mount Olympus with his thunderbolt, eagle and aegis.",
       "Before Hera, Zeus married Metis, then Themis, and had other partners such as Leto.",
-      "Hera, queen of the gods and protector of marriage, is the mother of Ares, Hebe and Eileithyia, and of Hephaestus on her own.",
+      "Hera, queen of the gods and protector of marriage, is the mother of Ares, Hebe and Eileithyia, and, in Hesiod, of Hephaestus on her own.",
       "Hera takes revenge on Zeus's lovers and their children, such as Leto, Semele and Heracles."
     ],
     "personnages": [
@@ -583,7 +583,7 @@
       },
       {
         "titre": "The Contest for Athens",
-        "texte": "Poseidon wanted cities as well as seas. The most famous story tells of his contest with **Athena** for **Athens**, in which each deity had to offer the city a gift.\n\nPoseidon struck the rock of the Acropolis, the citadel of Athens, with his trident, and a spring of salt water gushed out. Athena made an **olive tree** grow beside it. The judges chose the olive, which provides food, oil and light, and the city took Athena's name.\n\nPoseidon accepted this badly and, in his rage, flooded the nearby plain. At another time he had built the walls of **Troy**, and when the king refused to pay him, he never forgave the Trojans."
+        "texte": "Poseidon wanted cities as well as seas. The most famous story tells of his contest with **Athena** for **Athens**, in which each deity had to offer the city a gift.\n\nPoseidon struck the rock of the Acropolis, the citadel of Athens, with his trident, and a spring of salt water gushed out. Athena made an **olive tree** grow beside it. According to Apollodorus, the twelve gods were the judges, and they gave the land to Athena because King Cecrops bore witness that she had been the first to plant the olive. The city took her name.\n\nPoseidon accepted this badly and, in his rage, flooded the nearby plain. At another time he had built the walls of **Troy**, and when the king refused to pay him, he never forgave the Trojans."
       },
       {
         "titre": "The Grudge Against Odysseus",
@@ -697,7 +697,7 @@
       },
       {
         "titre": "A Mother's Fury",
-        "texte": "Demeter searched for her daughter for nine days, holding a burning torch in each hand, without eating or bathing. Then Helios told her the truth: Zeus had given Persephone to Hades.\n\nIn her anger Demeter left Olympus and wandered among humans, disguised as an old woman. At **Eleusis**, a town near Athens, she was taken in as a nurse, and the townspeople built her a temple. There she sat and grieved.\n\nWhile she grieved, nothing grew. For a whole year the seeds stayed in the ground. Humans began to starve, the gods received no more sacrifices, and Zeus was forced to give in."
+        "texte": "Demeter searched for her daughter for nine days, holding a burning torch in each hand, without eating or bathing. Then Helios told her the truth: Zeus had given Persephone to Hades.\n\nIn her anger Demeter left Olympus and wandered among humans, disguised as an old woman. At **Eleusis**, a town near Athens, she was taken in as a nurse, and the townspeople built her a temple. There she sat and grieved.\n\nWhile she grieved, nothing grew. For a whole year the seeds stayed in the ground. Humans began to starve, the gods were about to lose their sacrifices, and Zeus was forced to give in."
       },
       {
         "titre": "The Pomegranate",
@@ -925,7 +925,7 @@
     "sections": [
       {
         "titre": "Nowhere to Give Birth",
-        "texte": "**Leto**, a gentle Titaness, was expecting twins by **Zeus**. **Hera**, jealous as always, made sure that no land would dare to welcome her. Leto wandered from place to place, and every land turned her away out of fear.\n\nOnly one place accepted her: **Delos**, a tiny rocky island, poor and barren. Leto promised the island that her son would build a glorious temple there.\n\nHer labour lasted nine days and nine nights, because Hera kept the goddess of childbirth away. When help finally came, Leto knelt beside a palm tree, and **Apollo** sprang into the light. His twin sister **Artemis** was born as well, and the two would never be far apart."
+        "texte": "**Leto**, a gentle Titaness, was expecting twins by **Zeus**. **Hera**, jealous as always, made sure that no land would dare to welcome her. Leto wandered from place to place, and every land turned her away out of fear.\n\nOnly one place accepted her: **Delos**, a tiny rocky island, poor and barren. Leto promised the island that her son would build a glorious temple there.\n\nHer labour lasted nine days and nine nights, because Hera kept the goddess of childbirth away. When help finally came, Leto knelt beside a palm tree, and **Apollo** sprang into the light. His twin sister is **Artemis**: the Homeric Hymn places her birth in Ortygia, while Apollodorus says that she was born first, on Delos, and helped to deliver him."
       },
       {
         "titre": "The Shining Archer",
@@ -933,7 +933,7 @@
       },
       {
         "titre": "The Serpent of Delphi",
-        "texte": "Apollo went in search of a site for his oracle, a sanctuary where people come to question a god. He chose a slope below Mount Parnassus. A huge she-serpent, the **Python**, lived by the spring there and killed everything that came near.\n\nApollo shot her with his arrows. The monster writhed, hissed and died, and her body rotted in the sun. For this reason, says the Homeric Hymn to Apollo, an ancient poem in his honour, the place was called Pytho, from the Greek word for \"rot\".\n\nThere Apollo founded his oracle, **Delphi**, the most famous in the Greek world. For centuries his priestess, the **Pythia**, delivered his answers to kings, cities and heroes."
+        "texte": "Apollo went in search of a site for his oracle, a sanctuary where people come to question a god. He chose a slope below Mount Parnassus. A huge she-serpent, which later writers call the **Python**, lived by the spring there and killed everything that came near.\n\nApollo shot her with his arrows. The monster writhed, hissed and died, and her body rotted in the sun. For this reason, says the Homeric Hymn to Apollo, an ancient poem in his honour, the place was called Pytho, from the Greek word for \"rot\".\n\nThere Apollo founded his oracle, **Delphi**, the most famous in the Greek world. For centuries his priestess, the **Pythia**, delivered his answers to kings, cities and heroes."
       },
       {
         "titre": "The Lady of Wild Things",
@@ -1046,7 +1046,7 @@
       },
       {
         "titre": "The Fallen Smith",
-        "texte": "**Hephaestus** is the god of **fire** and of the **forge**. He was born lame, and his mother **Hera**, ashamed of him, threw him down from Olympus into the sea. The sea goddess Thetis took him in and raised him in secret.\n\nHe became the greatest craftsman in the universe. He built the palaces of the gods and forged weapons, jewels and marvels, among them golden servant-girls who think and speak, tripods that roll on their own, and the famous shield of **Achilles**.\n\nThis limping god, covered in soot, was given the most beautiful wife of all, Aphrodite. The marriage did not go well."
+        "texte": "**Hephaestus** is the god of **fire** and of the **forge**. He was born lame, and his mother **Hera**, ashamed of him, threw him down from Olympus into the sea. The *Iliad* also tells of a fall in which it is Zeus who hurls him down. The sea goddess Thetis took him in and raised him in secret.\n\nHe became the greatest craftsman in the universe. He built the palaces of the gods and forged weapons, jewels and marvels, among them golden servant-girls who think and speak, tripods that roll on their own, and the famous shield of **Achilles**.\n\nIn the *Odyssey*, this limping god, covered in soot, has the most beautiful wife of all, Aphrodite, although the *Iliad* and Hesiod give him a Grace instead. The marriage did not go well."
       },
       {
         "titre": "Caught in the Net",

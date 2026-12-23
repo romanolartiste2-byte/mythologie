@@ -632,7 +632,7 @@
     ],
     "groupe": "Aesir",
     "role": "The silent god, Odin's avenger",
-    "resume": "**Vidar** is a son of **Odin** and the giantess **Grid**. They call him the silent god, and he is almost as strong as **Thor**. He lives in **Landvidi**, a land of tall grass and brushwood.\n\nHe is saving himself for one fight. At **Ragnarok**, once **Fenrir** has swallowed Odin, Vidar plants one foot in the wolf's lower jaw. On that foot he wears a famously thick shoe, made from all the scraps of leather ever trimmed from shoes. He grabs the upper jaw and tears the wolf's mouth apart. He is one of the gods who survive.",
+    "resume": "**Vidar** is a son of **Odin** and the giantess **Grid**. They call him the silent god, and he is almost as strong as **Thor**. He lives in **Landvidi**, a land of tall grass and brushwood.\n\nHe is saving himself for one fight. At **Ragnarok**, once **Fenrir** has swallowed Odin, Vidar plants one foot in the wolf's lower jaw. On that foot he wears a famously thick shoe, made from all the scraps of leather ever trimmed from shoes. He grabs the upper jaw and tears the wolf's mouth apart, though the Voluspa has him drive a sword into its heart instead. He is one of the gods who survive.",
     "attributs": [
       "A thick shoe made of leather scraps",
       "Landvidi, his home"
@@ -1514,7 +1514,7 @@
     ],
     "groupe": "Giant",
     "role": "Giant who takes the shape of an eagle",
-    "resume": "**Thjazi** is a giant and the father of **Skadi**. In eagle shape, he catches **Loki** and forces him to deliver **Idunn** and her apples. Without them, the gods begin to age.\n\nThe gods make Loki bring Idunn back. Thjazi chases them in eagle form, flies into the fire the gods have lit on the walls of **Asgard**, and is killed. As part of the compensation to Skadi, Odin throws his eyes into the sky, where they become two stars.",
+    "resume": "**Thjazi** is a giant and the father of **Skadi**. In eagle shape, he catches **Loki** and forces him to deliver **Idunn** and her apples. Without them, the gods begin to age.\n\nThe gods make Loki bring Idunn back. Thjazi chases them in eagle form, flies into the fire the gods have lit on the walls of **Asgard**, and is killed. As part of the compensation to Skadi, Odin, according to Snorri, throws his eyes into the sky, where they become two stars.",
     "attributs": [
       "An eagle shape",
       "His eyes, turned into stars"
@@ -1856,7 +1856,7 @@
     "autres_noms": [],
     "groupe": "Other",
     "role": "A being of great wisdom, born from the Aesir-Vanir truce",
-    "resume": "**Kvasir** is born when the Aesir and the Vanir make peace: to seal the truce, both sides spit into a vat, and the gods shape a man from it. He is so wise that no question can stump him.\n\nTwo dwarves, **Fjalar** and **Galar**, murder him and mix his blood with honey. The result is the **mead of poetry**: anyone who drinks it becomes a poet or a scholar. The dwarves tell the gods that Kvasir choked on his own intelligence.",
+    "resume": "**Kvasir** is born when the Aesir and the Vanir make peace: to seal the truce, both sides spit into a vat, and the gods shape a man from it. That is Snorri's Edda; the Ynglinga saga instead makes him one of the Vanir, sent over as a hostage. He is so wise that no question can stump him.\n\nTwo dwarves, **Fjalar** and **Galar**, murder him and mix his blood with honey. The result is the **mead of poetry**: anyone who drinks it becomes a poet or a scholar. The dwarves tell the gods that Kvasir choked on his own intelligence.",
     "attributs": [
       "Blood that became mead"
     ],
@@ -2179,7 +2179,7 @@
     ],
     "groupe": "Human",
     "role": "The first man and the first woman",
-    "resume": "**Ask** and **Embla** are the first humans. The three sons of **Borr** find them on the seashore as two lifeless tree trunks, with no fate of their own.\n\nThe first brother gives them breath and life; the second, mind and movement; the third, a face, speech, hearing and sight. They are given **Midgard** to live in, and every human descends from them.",
+    "resume": "**Ask** and **Embla** are the first humans. In Snorri's telling (the Voluspa names Odin, Hoenir and Lodur), the three sons of **Borr** find them on the seashore as two lifeless tree trunks, with no fate of their own.\n\nThe first brother gives them breath and life; the second, mind and movement; the third, a face, speech, hearing and sight. They are given **Midgard** to live in, and every human descends from them.",
     "attributs": [
       "Two tree trunks found on the shore"
     ],
@@ -2209,7 +2209,7 @@
     "id": "skoll-hati",
     "nom": "Skoll and Hati",
     "autres_noms": [
-      "Skoll and Hati Hrodvitnisson"
+      "Hati Hrodvitnisson"
     ],
     "groupe": "Creature",
     "role": "The two wolves that chase the sun and moon",
@@ -2561,7 +2561,7 @@
     ],
     "groupe": "Human",
     "role": "King of the Gjukings, Brynhild's husband by trickery",
-    "resume": "**Gunnar** is a son of King Gjuki, brother of **Gudrun** and sworn brother of **Sigurd**. He cannot ride through Brynhild's fire, so Sigurd does it in his shape and wins her for him.\n\nBrynhild's fury and his own jealousy lead him to have Sigurd killed. Later **Atli** invites him to a feast, tries to force the gold's hiding place out of him and throws him into a pit of snakes, where Gunnar plays a harp with his toes until a last snake bites him.",
+    "resume": "**Gunnar** is a son of King Gjuki, brother of **Gudrun** and sworn brother of **Sigurd**. He cannot ride through Brynhild's fire, so Sigurd does it in his shape and wins her for him.\n\nBrynhild's fury and his own jealousy lead him to have Sigurd killed. Later **Atli** invites him to a feast, tries to force the gold's hiding place out of him and throws him into a pit of snakes, where Gunnar plays a harp (with his toes, in some versions) until a last snake bites him.",
     "attributs": [
       "A harp, played with his toes",
       "The gold of the Rhine"
@@ -2580,7 +2580,7 @@
     ],
     "lecon": "brynhild",
     "sources": [
-      "Volsunga saga, ch. 25-36",
+      "Volsunga saga, ch. 25-38",
       "Poetic Edda, Atlakvida"
     ],
     "fiction": [
@@ -2682,7 +2682,7 @@
     ],
     "groupe": "Human",
     "role": "Shield-maiden who claimed the cursed sword Tyrfing",
-    "resume": "**Hervor** is the daughter of **Angantyr**, born after he died. She refuses to sew and learns to ride and fight instead. Dressed as a man under the name Hjorvard, she becomes a viking leader.\n\nWhen she learns who her father was, she sails to the haunted island of Samsey, calls up his ghost at sunset and demands his sword **Tyrfing**. He warns her of the curse. She takes it anyway, and later marries and has a son, Heidrek.",
+    "resume": "**Hervor** is the daughter of **Angantyr**, born after he died. She refuses to sew and learns to ride and fight instead. Dressed as a man under the name Hervard, she becomes a viking leader.\n\nWhen she learns who her father was, she sails to the haunted island of Samsey, calls up his ghost at sunset and demands his sword **Tyrfing**. He warns her of the curse. She takes it anyway, and later marries and has a son, Heidrek.",
     "attributs": [
       "The sword Tyrfing",
       "A man's armor and name",

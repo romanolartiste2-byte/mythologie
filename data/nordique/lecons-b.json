@@ -372,7 +372,7 @@
       },
       {
         "titre": "Urd, Verdandi, Skuld",
-        "texte": "The three great Norns are **Urd**, **Verdandi** and **Skuld**. The Voluspa, a poem told by a seeress, shows them as three maidens who come from the water under the tree. They make laws, they choose the lives of human children and they speak their fate.\n\nSome scholars connect their names with three ideas: what was, what is becoming and what will be. This is a modern reading and is not stated in the texts. What is certain is that these women are neither war goddesses nor goddesses of death. They are fate itself, seated at the root of the world tree."
+        "texte": "The three great Norns are **Urd**, **Verdandi** and **Skuld**. The Voluspa, a poem told by a seeress, shows them as three maidens who come from the water under the tree. They make laws, they choose the lives of human children and they speak their fate.\n\nSome scholars connect their names with three ideas: what was, what is becoming and what will be. This is a modern reading and is not stated in the texts. Snorri does say that Skuld, the youngest Norn, rides with the valkyries to take the slain and decide fights, but the three at the well are not warriors. They are fate itself, seated at the root of the world tree."
       },
       {
         "titre": "Gardeners of the World Tree",
@@ -596,11 +596,11 @@
     "sections": [
       {
         "titre": "Aegir's Feast",
-        "texte": "**Aegir**, a giant of the sea, invites the gods to a great feast at which the ale serves itself. The guests praise the servant Fimafeng, and Loki, who is jealous, kills him. The gods throw Loki out, but he comes back.\n\nThis is how the **Lokasenna**, \"Loki's Flyting\", begins. A flyting is a contest of insults, and this poem is one long attack. Loki goes round the hall, reminding each god of their failures, their shames and their weaknesses.\n\nHe mocks Tyr for losing a hand. He reminds Odin that long ago they swore to be blood-brothers, and Odin therefore gives him a seat. The insults nevertheless continue."
+        "texte": "**Aegir**, a giant of the sea, invites the gods to a great feast at which the ale serves itself. The guests praise the servant Fimafeng, and Loki, who is jealous, kills him. The gods throw Loki out, but he comes back.\n\nThis is how the **Lokasenna**, \"Loki's Flyting\", begins. A flyting is a contest of insults, and this poem is one long attack. Loki goes round the hall, reminding each god of their failures, their shames and their weaknesses.\n\nHe reminds Odin that long ago they swore to be blood-brothers, and Odin therefore gives him a seat. The insults then continue, and he mocks Tyr for losing a hand."
       },
       {
         "titre": "Enter Thor",
-        "texte": "One after another, gods and goddesses try to silence him. **Sif** offers him a drinking horn full of mead. **Skadi** tells him that he will soon be bound. Loki answers each of them and gives no ground.\n\nThen **Thor** returns from a journey and threatens Loki with his hammer. Loki makes a few more remarks, then understands that Thor is serious and leaves the hall. As he goes, he utters a curse: may fire soon burn everything that Aegir owns. The gods now know that he will never leave them in peace, and they begin to hunt him."
+        "texte": "One after another, gods and goddesses try to silence him. **Sif** offers him a drinking horn full of mead. **Skadi** tells him that he will soon be bound. Loki answers each of them and gives no ground.\n\nThen **Thor** returns from a journey and threatens Loki with his hammer. Loki makes a few more remarks, then understands that Thor is serious and leaves the hall. As he goes, he utters a curse: may fire soon burn everything that Aegir owns. The prose that closes the poem says that the gods then caught him. Snorri gives another reason for the hunt: their anger at his part in the death of Baldr."
       },
       {
         "titre": "The Salmon in the Waterfall",
@@ -608,7 +608,7 @@
       },
       {
         "titre": "The Bonds and the Serpent",
-        "texte": "The gods take Loki to a cave and set up three large stones. They bring his sons. One of them, Vali, is turned into a wolf and tears his brother Narfi apart. This Vali is the son of Loki, not the son of Odin who has the same name.\n\nWith Narfi's entrails, the gods bind Loki across the stones, and these bonds turn into iron. **Skadi** fastens a poisonous snake above his face, and its venom drips down.\n\nLoki is not alone, however. His wife **Sigyn** stays beside him and holds a bowl to catch the venom. When the bowl is full, she goes to empty it. During that moment the venom falls on Loki's face, and he twists in agony."
+        "texte": "The gods take Loki to a cave and set up three large stones. They bring his sons. One of them, Vali, is turned into a wolf and tears his brother Narfi apart. This Vali is the son of Loki, not the son of Odin who has the same name.\n\nWith Narfi's entrails, the gods bind Loki across the stones, and these bonds turn into iron. This is Snorri's account; the prose closing the Lokasenna swaps the two brothers. **Skadi** fastens a poisonous snake above his face, and its venom drips down.\n\nLoki is not alone, however. His wife **Sigyn** stays beside him and holds a bowl to catch the venom. When the bowl is full, she goes to empty it. During that moment the venom falls on Loki's face, and he twists in agony."
       },
       {
         "titre": "Until Ragnarok",
@@ -720,7 +720,7 @@
       },
       {
         "titre": "The Great Falls",
-        "texte": "Thor kills Jormungandr, walks nine steps and falls dead, poisoned by the serpent's venom. Surtr kills Freyr. Tyr and Garm kill each other.\n\nFenrir swallows Odin. Odin's son **Vidar** then steps forward and places his foot, in its famously thick shoe, on the wolf's lower jaw. He seizes the upper jaw and tears the beast's mouth apart. Fenrir dies, and Odin is avenged. Loki and Heimdall fight, and each kills the other.\n\nFinally, Surtr throws fire over the earth. Everything burns, and the world sinks into the sea."
+        "texte": "Thor kills Jormungandr, walks nine steps and falls dead, poisoned by the serpent's venom. Surtr kills Freyr. Tyr and Garm kill each other.\n\nFenrir swallows Odin. Odin's son **Vidar** then steps forward and places his foot, in its famously thick shoe, on the wolf's lower jaw. He seizes the upper jaw and tears the beast's mouth apart. In the Voluspa, he instead drives his sword into the wolf's heart. Fenrir dies, and Odin is avenged. Loki and Heimdall fight, and each kills the other.\n\nFinally, Surtr throws fire over the earth. Everything burns, and the world sinks into the sea."
       },
       {
         "titre": "An Ending, Not the End",
@@ -848,11 +848,11 @@
       },
       {
         "titre": "A New Sun",
-        "texte": "The wolf Skoll swallowed the sun. Before she was devoured, however, she gave birth to a daughter who is as beautiful as her mother.\n\nThe daughter takes over her mother's path. She drives the chariot across the sky, and light returns. Both the Vafthrudnismal and Snorri say this.\n\nThe Norse world thus renews itself in a very simple way, for life continues through children. Gods have died, but the sky has a new sun, and the light passes to a new generation."
+        "texte": "A wolf swallowed the sun: Snorri calls her pursuer Skoll, but the Vafthrudnismal names Fenrir. Before she was devoured, however, she gave birth to a daughter who is as beautiful as her mother.\n\nThe daughter takes over her mother's path. She drives the chariot across the sky, and light returns. Both the Vafthrudnismal and Snorri say this.\n\nThe Norse world thus renews itself in a very simple way, for life continues through children. Gods have died, but the sky has a new sun, and the light passes to a new generation."
       },
       {
         "titre": "Gimle and Nastrond",
-        "texte": "The texts also give an answer to the question of what happens after death. Snorri describes **Gimle**, a hall more beautiful than the sun and roofed with gold, where good people will live forever.\n\nThe Voluspa also describes **Nastrond**, \"the shore of corpses\". There stands a hall woven from the spines of serpents and dripping with venom. Oath-breakers, murderers and men who seduce other men's wives wade through rivers of poison there. The dragon **Nidhogg** sucks the bodies of the dead.\n\nThese two halls close the story. They show that the new world has a moral order, with a place for the just and none for traitors."
+        "texte": "The texts also give an answer to the question of what happens after death. Snorri describes **Gimle**, a hall more beautiful than the sun and roofed with gold, where good people will live forever.\n\nThe Voluspa also describes **Nastrond**, \"the shore of corpses\". There stands a hall woven from the spines of serpents and dripping with venom. Oath-breakers, murderers and men who seduce other men's wives wade through rivers of poison there. The dragon **Nidhogg** sucks the bodies of the dead.\n\nThese two halls close the story. Snorri places both halls after Ragnarok, but the Voluspa describes Nastrond earlier, before the last battle."
       }
     ],
     "a_retenir": [

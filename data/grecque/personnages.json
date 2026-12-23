@@ -66,7 +66,10 @@
       "themis",
       "mnemosyne",
       "erinyes",
-      "typhon"
+      "typhon",
+      "enceladus",
+      "alcyoneus",
+      "porphyrion"
     ],
     "monde": null,
     "indices": [
@@ -117,7 +120,10 @@
       "themis",
       "mnemosyne",
       "erinyes",
-      "aphrodite"
+      "aphrodite",
+      "enceladus",
+      "alcyoneus",
+      "porphyrion"
     ],
     "monde": null,
     "indices": [
@@ -161,7 +167,8 @@
       "hera",
       "hades",
       "poseidon",
-      "zeus"
+      "zeus",
+      "chiron"
     ],
     "monde": "tartarus",
     "indices": [
@@ -290,7 +297,7 @@
     "autres_noms": [],
     "groupe": "Titan",
     "role": "Titan of divine law and order",
-    "resume": "**Themis** is a Titan, daughter of Gaia and Uranus, and the goddess of what is right: the old laws, customs and proper order of the world. In Homer she calls the gods to assembly and presides over their feasts.\n\nShe becomes **Zeus's** second wife after Metis. Hesiod says she bears him the Seasons and the **Moirai**, the Fates who hand out each person's share of good and bad. The blindfolded lady with scales on courthouses today is her distant descendant.",
+    "resume": "**Themis** is a Titan, daughter of Gaia and Uranus, and the goddess of what is right: the old laws, customs and proper order of the world. In Homer she calls the gods to assembly and presides over their feasts.\n\nShe becomes **Zeus's** second wife after Metis. Hesiod says she bears him the Seasons and the **Moirai**, the Fates who hand out each person's share of good and bad. The blindfolded lady with scales on courthouses today owes something to her, and more to the Roman Justitia.",
     "attributs": [
       "Order and justice",
       "The assembly of the gods"
@@ -490,7 +497,7 @@
     ],
     "groupe": "Titan",
     "role": "Goddess of cunning wisdom, Zeus's first wife",
-    "resume": "**Metis** is an ocean nymph, daughter of **Oceanus**, and her name means cunning intelligence. Apollodorus says she gives **Zeus** the drug that makes Kronos vomit up his children.\n\nShe becomes Zeus's first wife. But Gaia and Uranus warn him that Metis will bear a son strong enough to overthrow him. So Zeus swallows Metis while she is pregnant, keeping her wisdom inside him. The child she carries is **Athena**, who later springs out of Zeus's head, fully armed.",
+    "resume": "**Metis** is an ocean nymph, daughter of **Oceanus**, and her name means cunning intelligence. Apollodorus says she helps **Zeus** by giving Kronos the drug that makes him vomit up his children.\n\nShe becomes Zeus's first wife. But Gaia and Uranus warn him that Metis will bear a son strong enough to overthrow him. So Zeus swallows Metis while she is pregnant, keeping her wisdom inside him. The child she carries is **Athena**, who later springs out of Zeus's head, fully armed.",
     "attributs": [
       "Cunning and good advice",
       "The drug that freed the swallowed gods"
@@ -693,7 +700,7 @@
     "autres_noms": [],
     "groupe": "Olympian",
     "role": "Queen of the gods, goddess of marriage",
-    "resume": "**Hera** is a daughter of **Kronos** and **Rhea**, swallowed at birth and freed by **Zeus**, whom she later marries. She is queen of **Olympus** and the protector of marriage and of wives.\n\nWhich is a problem, because her husband cheats constantly. Hera rarely strikes Zeus himself; she goes after his lovers and their children. She tricks **Semele** into a deadly wish and hounds **Heracles** all his life. She bears Zeus **Ares**, and in Hesiod she has **Hephaestus** on her own, then throws him off Olympus because he is lame.",
+    "resume": "**Hera** is a daughter of **Kronos** and **Rhea**, swallowed at birth and freed by **Zeus**, whom she later marries. She is queen of **Olympus** and the protector of marriage and of wives.\n\nWhich is a problem, because her husband cheats constantly. Hera rarely strikes Zeus himself; she goes after his lovers and their children. She tricks **Semele** into a deadly wish and hounds **Heracles** all his life. She bears Zeus **Ares**, and in Hesiod she has **Hephaestus** on her own, while other poems say she throws him off Olympus because he is lame.",
     "attributs": [
       "The peacock",
       "The diadem",
@@ -909,7 +916,7 @@
     ],
     "groupe": "Olympian",
     "role": "God of prophecy, music, archery and healing",
-    "resume": "**Apollo** is the son of **Zeus** and **Leto**, born on **Delos** with his twin **Artemis**. Still very young, he kills the monstrous serpent **Python** at **Delphi** and founds his oracle there, where his priestess, the Pythia, speaks his prophecies.\n\nHe is the god of the lyre, of archery, of healing and of plague: his arrows can cure or kill. He is dazzling but dangerous: in the Iliad, his plague arrows start the whole quarrel, and in later poets, he guides the arrow of **Paris** that kills **Achilles**.",
+    "resume": "**Apollo** is the son of **Zeus** and **Leto**, born on **Delos** with his twin **Artemis**. Still very young, he kills the monstrous serpent **Python** at **Delphi** and founds his oracle there, where his priestess, the Pythia, speaks his prophecies.\n\nHe is the god of the lyre, of archery, of healing and of plague: his arrows can cure or kill. He is dazzling but dangerous: in the Iliad, his plague arrows start the whole quarrel, and, as the Iliad already foretells, he helps **Paris** to kill **Achilles**.",
     "attributs": [
       "The silver bow",
       "The lyre",
@@ -918,8 +925,13 @@
     ],
     "pere": "zeus",
     "mere": "leto",
-    "conjoints": [],
-    "enfants": [],
+    "conjoints": [
+      "coronis"
+    ],
+    "enfants": [
+      "asclepius",
+      "aristaeus"
+    ],
     "monde": "olympus",
     "indices": [
       "His arrows bring both disease and healing.",
@@ -1013,7 +1025,9 @@
     "conjoints": [
       "aphrodite"
     ],
-    "enfants": [],
+    "enfants": [
+      "harmonia"
+    ],
     "monde": "olympus",
     "indices": [
       "His own father said he hated him.",
@@ -1106,7 +1120,7 @@
     ],
     "groupe": "Olympian",
     "role": "God of fire, the forge and craftsmen",
-    "resume": "**Hephaestus** is the smith of the gods. Hesiod says **Hera** bore him on her own; he is born lame, and Hera, disgusted, throws him from **Olympus** into the sea, where sea goddesses take him in. He grows into a genius craftsman.\n\nHe builds the gods' palaces, golden robot servants and the armour of **Achilles**. On Zeus's orders he shapes **Pandora** out of earth and water. Married to **Aphrodite**, he catches her with **Ares** in an invisible net and calls all the gods to come and look.",
+    "resume": "**Hephaestus** is the smith of the gods. Hesiod says **Hera** bore him on her own; he is born lame, and Hera, disgusted, throws him from **Olympus** into the sea, where sea goddesses take him in. The Iliad also tells of another fall, when **Zeus** hurls him down to Lemnos. He grows into a genius craftsman.\n\nHe builds the gods' palaces, golden robot servants and the armour of **Achilles**. On Zeus's orders he shapes **Pandora** out of earth and water. Married to **Aphrodite**, he catches her with **Ares** in an invisible net and calls all the gods to come and look.",
     "attributs": [
       "Hammer and tongs",
       "The forge",
@@ -1410,7 +1424,9 @@
     ],
     "pere": null,
     "mere": null,
-    "conjoints": [],
+    "conjoints": [
+      "psyche"
+    ],
     "enfants": [],
     "monde": null,
     "indices": [
@@ -1621,7 +1637,8 @@
     "conjoints": [],
     "enfants": [
       "cerberus",
-      "hydra"
+      "hydra",
+      "chimera"
     ],
     "monde": "tartarus",
     "indices": [
@@ -2576,8 +2593,8 @@
     "attributs": [
       "Thunder and fire"
     ],
-    "pere": null,
-    "mere": null,
+    "pere": "cadmus",
+    "mere": "harmonia",
     "conjoints": [
       "zeus"
     ],
@@ -2643,7 +2660,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "Cretan princess who gave Theseus the thread",
-    "resume": "**Ariadne** is the daughter of King **Minos** of **Crete**. When **Theseus** arrives to face the **Minotaur**, her half-brother, she falls in love with him and gives him a ball of thread so he can find his way out of the **Labyrinth**.\n\nShe sails away with him, but on the island of **Naxos**, Theseus abandons her while she sleeps. That is not the end of her story: the god **Dionysus** finds her there and makes her his wife. Hesiod says Zeus made her immortal for him.",
+    "resume": "**Ariadne** is the daughter of King **Minos** of **Crete**. When **Theseus** arrives to face the **Minotaur**, her half-brother, she falls in love with him and gives him a ball of thread so he can find his way out of the **Labyrinth**.\n\nShe sails away with him, but on the island of **Naxos**, Theseus abandons her while she sleeps. Apollodorus says instead that Dionysus carries her off. That is not the end of her story: the god **Dionysus** finds her there and makes her his wife. Hesiod says Zeus made her immortal for him.",
     "attributs": [
       "The ball of thread",
       "Her crown, set among the stars"
@@ -2748,7 +2765,7 @@
     ],
     "lecon": "theseus",
     "sources": [
-      "Ovid, Metamorphoses 8.183-235",
+      "Ovid, Metamorphoses 8.183-259",
       "Apollodorus, Epitome 1.12-13"
     ],
     "fiction": [
@@ -2868,9 +2885,15 @@
       "The answer to the Sphinx's riddle"
     ],
     "pere": null,
-    "mere": null,
-    "conjoints": [],
-    "enfants": [],
+    "mere": "jocasta",
+    "conjoints": [
+      "jocasta"
+    ],
+    "enfants": [
+      "polynices",
+      "eteocles",
+      "antigone"
+    ],
     "monde": null,
     "indices": [
       "He ran away from a prophecy, straight into it.",
@@ -2990,15 +3013,20 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "King of Mycenae, leader of the Greeks at Troy",
-    "resume": "**Agamemnon** is king of Mycenae and brother of Menelaus, Helen's husband. He commands the Greek army against **Troy**. When the winds stop his fleet at Aulis, he sacrifices his own daughter **Iphigenia** to **Artemis**.\n\nIn the Iliad, his arrogance nearly costs the Greeks the war: he takes Achilles' prize and **Achilles** stops fighting. After the victory he comes home to Mycenae, where his wife Clytemnestra, who never forgave him for their daughter, murders him.",
+    "resume": "**Agamemnon** is king of Mycenae and brother of Menelaus, Helen's husband. He commands the Greek army against **Troy**. When the winds stop his fleet at Aulis, he sacrifices his own daughter **Iphigenia** to **Artemis**.\n\nIn the Iliad, his arrogance nearly costs the Greeks the war: he takes Achilles' prize and **Achilles** stops fighting. After the victory he comes home to Mycenae, where he is murdered: in Aeschylus by his wife Clytemnestra, who never forgave him for their daughter, in the Odyssey by her lover Aegisthus with her help.",
     "attributs": [
       "The royal sceptre",
       "Mycenae, rich in gold"
     ],
-    "pere": null,
+    "pere": "atreus",
     "mere": null,
-    "conjoints": [],
-    "enfants": [],
+    "conjoints": [
+      "clytemnestra"
+    ],
+    "enfants": [
+      "orestes",
+      "electra"
+    ],
     "monde": "troy",
     "indices": [
       "He sacrificed his daughter for a wind.",
@@ -3497,7 +3525,7 @@
       "The banquet table"
     ],
     "indices": [
-      "He turned the sun around.",
+      "The sun went backwards to make him king.",
       "He cooked a family dinner nobody forgot.",
       "King of Mycenae and father of Agamemnon."
     ],
@@ -3950,7 +3978,9 @@
     "pere": "apollo",
     "mere": "coronis",
     "conjoints": [],
-    "enfants": [],
+    "enfants": [
+      "hygieia"
+    ],
     "monde": null,
     "fiction": [
       {
@@ -4366,7 +4396,7 @@
     "nom": "Ceyx",
     "groupe": "Mortal",
     "role": "King of Trachis, lost at sea",
-    "resume": "**Ceyx** is the king of Trachis and the son of the Morning Star. In Ovid he sails to consult an oracle, against the wishes of his wife **Alcyone**, and a storm sinks his ship. He dies with her name on his lips.\n\nThe gods change them both into kingfishers. In Apollodorus they are not so innocent: they called each other Zeus and Hera, and they were punished for it.",
+    "resume": "**Ceyx** is the king of Trachis and the son of the Morning Star. In Ovid he sails to consult an oracle, against the wishes of his wife **Alcyone**, and a storm sinks his ship. He dies with her name on his lips.\n\nThe gods change them both into kingfishers. In Apollodorus he becomes a gannet instead, and they are not so innocent: they called each other Zeus and Hera, and they were punished for it.",
     "attributs": [
       "The broken ship"
     ],

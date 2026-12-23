@@ -1,5 +1,5 @@
 /* Exercices : questions des récits, tirage dans les leçons, remise en ordre, « qui a dit ça ? », lieu à montrer sur la carte. */
-S.hq ??= {}; S.exo ??= { jour: 0, n: 0, dit: 0, lieu: 0 };
+S.hq ??= {}; S.hql ??= {}; S.exo ??= { jour: 0, n: 0, dit: 0, lieu: 0 };
 const nQ = l => l.nq ?? (l.quiz || []).length;                    // questions posées par leçon (la réserve est plus grande)
 const toutesQ = () => [...D.lecons, ...D.histoires].flatMap(x => x.quiz || []);
 const PAROLES = () => D.exos?.p || [];
@@ -89,10 +89,10 @@ JEUX_PLUS.splice(3, 0, ...Object.entries(JEU_EXO).map(([h, [, t, d]]) => [h, t, 
 
 /* ---------- Questions à la fin d'un récit ---------- */
 function quizRecit(id) {
-  const h = H(id), el = document.getElementById('quizH'); if (!h?.quiz?.length || !el) return;
-  quiz(el, h.quiz, { titre: 'What do you remember?', seuil: 2, fin: (b, ok) => {
-    const neuf = ok && !(S.hq[id] >= 2); S.hq[id] = Math.max(S.hq[id] || 0, b); J.total.bonnes += b; save(); saveJ(); for (let n = 0; n < b; n++) evt('bonnes');
-    if (neuf) { gainXP(15); gagnerMonnaie(4, true); }
-    el.querySelector('.resultat').insertAdjacentHTML('beforeend', `<p class="meta">${neuf ? 'First success: +15 XP. ' : ''}These questions will come back in your <a href="#revision">review</a>.</p>`);
+  const h = H(id), g = recitLong(id), el = document.getElementById('quizH'), no = g ? S.hql : S.hq, qs = g?.q || h?.quiz; if (!qs?.length || !el) return;
+  quiz(el, qs, { titre: g ? 'Hard questions' : 'What do you remember?', seuil: 2, fin: (b, ok) => {
+    const neuf = ok && !(no[id] >= 2); no[id] = Math.max(no[id] || 0, b); J.total.bonnes += b; save(); saveJ(); for (let n = 0; n < b; n++) evt('bonnes');
+    if (neuf) { gainXP(g ? 30 : 15); gagnerMonnaie(g ? 10 : 4, true); }
+    el.querySelector('.resultat').insertAdjacentHTML('beforeend', `<p class="meta">${neuf ? 'First success: +${g ? 30 : 15} XP. ' : ''}These questions will come back in your <a href="#revision">review</a>.</p>`);
   } });
 }

@@ -6,7 +6,7 @@ const part100 = (a, b) => b ? Math.round(a / b * 100) : 0;
 
 /* ---------- Suivi des réponses (révision et statistiques) ---------- */
 let QIDS = null;
-const qid = q => { if (!QIDS) { QIDS = new Map(); D.lecons.forEach(l => (l.quiz || []).forEach((x, k) => QIDS.set(x.q, `q:${l.id}:${k}`))); D.histoires.forEach(h => (h.quiz || []).forEach((x, k) => QIDS.set(x.q, `h:${h.id}:${k}`))); } return QIDS.get(q?.q); };
+const qid = q => { if (!QIDS) { QIDS = new Map(); D.lecons.forEach(l => (l.quiz || []).forEach((x, k) => QIDS.set(x.q, `q:${l.id}:${k}`))); D.histoires.forEach(h => (h.quiz || []).forEach((x, k) => QIDS.set(x.q, `h:${h.id}:${k}`))); Object.entries(D.longs || {}).forEach(([i, g]) => g.q.forEach((x, k) => QIDS.set(x.q, `l:${i}:${k}`))); } return QIDS.get(q?.q); };
 function noteId(id, ok) {
   const n = jourN(), j = J.jours[n] ??= [0, 0]; j[0]++; if (ok) j[1]++;
   Object.keys(J.jours).forEach(k => { if (k < n - 60) delete J.jours[k]; }); saveJ();
@@ -35,6 +35,7 @@ function cartesRev() {
   const c = [];
   D.lecons.forEach(l => (l.quiz || []).forEach((q, k) => { const id = `q:${l.id}:${k}`; if (S.lecons[l.id]?.fini || S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'lecon-' + l.id }); }));
   D.histoires.forEach(h => (h.quiz || []).forEach((q, k) => { const id = `h:${h.id}:${k}`; if (S.histoires[h.id] || S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'histoire-' + h.id }); }));
+  Object.entries(D.longs || {}).forEach(([i, g]) => g.q.forEach((q, k) => { const id = `l:${i}:${k}`; if (S.qs[id]) c.push({ id, q: q.q, choix: q.choix, bonne: q.bonne, expl: q.explication, lien: 'histoire-' + i }); })); // questions difficiles déjà vues
   PAROLES().forEach(d => { if (S.cartes['d:' + d.id]) c.push({ id: 'd:' + d.id, q: `Who says: “${citeP(d.t)}”`, choix: [d.qui, ...d.a], bonne: 0, expl: d.ctx, lien: d.lien || 'qui-a-dit' }); });
   const vus = new Set(D.lecons.filter(l => S.lecons[l.id]?.fini).flatMap(l => l.personnages || []));
   D.personnages.filter(p => vus.has(p.id) || S.cartes['p:' + p.id]).forEach(p => {

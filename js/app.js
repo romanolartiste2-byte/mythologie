@@ -49,7 +49,7 @@ const TEINTES = {
   aube: 'freyja-cats frey-lovesick2 skirnir-gerd thor-bride2 gudrun-sigurd-bier-gehrts sif-dollman2 frigg-fulla'
 };
 const teinte = m => { if (!m.nb) return ''; m.t ??= Object.keys(TEINTES).find(t => TEINTES[t].split(' ').some(id => D.medias.images[id] === m)) || 'or'; return ` class="nb t-${m.t}"`; };
-function thumb(key) { const m = media(key); return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>` : ph(key); }
+function thumb(key) { if (key === 'boutique') return tuile(key); const m = media(key); return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>` : ph(key); }
 function figure(key, cls = '') {
   const m = media(key); if (!m) return '';
   return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${teinte(m)}${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
@@ -86,8 +86,8 @@ function videos(key) {
     <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a>${CHAINES_PRO.has(v.chaine) ? '' : `<br>${VULG} If it differs from the text here, trust the text.`}</p></div>`).join('');
 }
 const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}${esc(p.nom)}</a>` : ''; };
-const tuile = h => { const m = D.medias.images[D.jeu.tuiles?.[h]]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
-const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? `<span class="badge">Read${S.hq?.[h.id] ? ` · ${S.hq[h.id]}/3` : ''}</span>` : `<span class="badge" style="color:var(--mute)">${esc(h.temps || 2)} min</span>`}</div></a>`;
+const tuile = h => { if (h === 'boutique') return `<img class="px" src="${MARCHAND().img.replace('.webp', '-t.webp')}" alt="" loading="lazy" decoding="async">`; const m = D.medias.images[D.jeu.tuiles?.[h]]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
+const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? `<span class="badge">Read${S.hq?.[h.id] ? ` · ${S.hq[h.id]}/3` : ''}${S.hql?.[h.id] ? ` · full ${S.hql[h.id]}/3` : ''}</span>` : `<span class="badge" style="color:var(--mute)">${esc(recitLong(h.id)?.t || h.temps || 2)} min</span>`}</div></a>`;
 
 function toast(html) {
   toastEl.innerHTML = html; toastEl.classList.add('vu');
@@ -152,7 +152,7 @@ function defile() { const n = fileSys.shift(); if (!n) { sysOcc = false; return;
 
 function gainXP(n, raison) {
   if (!n) return;
-  if (typeof bonus === 'function') { n = Math.round(n * (1 + bonus().xp)); marqueJour(); }
+  if (typeof bonus === 'function') { n = Math.round(n * (1 + bonus().xp + (J.boost > Date.now() ? .5 : 0))); marqueJour(); }
   const avant = niveau().L, rAvant = rang(avant).nom;
   J.xp += n; const apres = niveau().L;
   if (apres > avant) {
@@ -186,7 +186,7 @@ function quetes() {
   // Série : le dernier jour complet était hier = on continue ; avant-hier = quête de pénalité ; plus vieux = série perdue
   const ecart = J.last == null ? null : j - J.last;
   let penalite = false;
-  if (ecart === 2 && J.streak > 0) penalite = true;
+  if (ecart === 2 && J.streak > 0) { if (J.objets?.fil > 0) { J.objets.fil--; J.last = j - 1; setTimeout(() => notif('Thread of Fate', `It held: your ${J.streak}-day streak is safe.`), 1200); } else penalite = true; }
   else if (ecart != null && ecart > 2) J.streak = 0;
   let s = j * 9301 + 49297; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
   const autres = QPOOL.slice(1).map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 3);
@@ -221,7 +221,7 @@ function panneauQuetes() {
 function majHud() {
   const h = document.getElementById('hud'); if (!h || !D.rangs[MYTHO]) return;
   const { L, x, n } = niveau();
-  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv"><i>Lv.</i>${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${S.monnaie < 1e4 ? S.monnaie : (S.monnaie / 1e3).toFixed(S.monnaie < 1e5 ? 1 : 0) + 'k'}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
+  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv"><i>Lv.</i>${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${J.bourse < 1e4 ? J.bourse : (J.bourse / 1e3).toFixed(J.bourse < 1e5 ? 1 : 0) + 'k'}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
 }
 
 // Explication des lettres
@@ -255,7 +255,7 @@ function vStatut() {
     <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
     <h2>Settings</h2><p>Parallels with games, films and books (shown apart from the real story, with links to character designs): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSync()}${panneauSave()}${panneauHorsLigne()}
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
-    <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${S.monnaie} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
+    <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${J.bourse} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
     <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
     <h2>Records</h2><p><a class="btn sec" href="#stats">My statistics</a></p><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
   </section>${panneauQuetes()}
@@ -338,7 +338,7 @@ function vGate(id) {
   ${pw ? `<p class="eveil">⚡ Awakened power: <b>${esc(pw.nom)}</b>. ${esc(pw.desc)}</p>` : ''}
   ${ouvert ? `<p>Pick the gate rank. Higher ranks: more HP, less time, more XP. Clearing a rank opens the next.</p>
   <div class="tiers">${TIERS.map((t, k) => { const rec = S.records[b.id + ':' + k]; return `<button class="tier g-${t}" data-tier="${k}" ${k > max + 1 ? 'disabled' : ''}><b>${t}</b><small>${k <= max ? `Cleared · ${20 * (k + 1)} XP` : k === max + 1 ? `${bossHP(k, b)} HP · ${80 * (k + 1)} XP` : 'Locked'}</small>${rec ? `<small class="rec">⏱ ${chrono(rec)}</small>` : ''}</button>`; }).join('')}</div>
-  <p class="meta">Your power: ${effets().dmg} dmg · ${effets().temps}s · ${effets().coeurs} hearts · ${effets().astuces} Insight. Raise it in the <a href="#statut">Status window</a>, the <a href="#talents">talent tree</a> and your <a href="#cartes">battle deck</a>.</p>` : `<p class="verrou">🔒 Gate sealed. ${cond}</p>`}</section><div id="combat"></div>`;
+  <p class="meta">Your power: ${effets().dmg} dmg · ${effets().temps}s · ${effets().coeurs} hearts · ${effets().astuces} Insight. Raise it in the <a href="#statut">Status window</a>, the <a href="#talents">talent tree</a> and your <a href="#cartes">battle deck</a>.</p>${sacHTML()}` : `<p class="verrou">🔒 Gate sealed. ${cond}</p>`}</section><div id="combat"></div>`;
 }
 const bossHP = (t, b) => Math.round(100 * (1 + 0.7 * t) * (b?.secret ? 1.5 : 1) * (1 + 0.5 * S.prestige));
 function combat(b, t, modif) {
@@ -348,7 +348,8 @@ function combat(b, t, modif) {
   const hpMax = bossHP(t, b) * (modif?.id === 'brut' ? 2 : 1);
   const tBase = Math.max(6, e.temps - t) * (modif?.id === 'temps' ? 0.5 : 1);
   const coeurs = modif?.id === 'coeur1' ? 1 : e.coeurs;
-  const C = { hp: hpMax, coeurs, max: coeurs, astuces: modif?.id === 'brut' ? 0 : e.astuces, bouclier: e.bouclier, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fautes: 0, coups: 0, fini: false, timer: null, debut: Date.now() };
+  const ob = consommer(); e.dmg = Math.round(e.dmg * (1 + ob.dmg));
+  const C = { hp: hpMax, coeurs: coeurs + ob.coeur, max: coeurs + ob.coeur, astuces: (modif?.id === 'brut' ? 0 : e.astuces) + ob.astuce, bouclier: (e.bouclier ? 1 : 0) + ob.bouclier, combo: 0, bestCombo: 0, file: shuffle(pool), n: 0, perdu: 0, fautes: 0, coups: 0, fini: false, timer: null, debut: Date.now() };
   const zone = document.getElementById('combat'); document.querySelector('.gate-in').classList.add('masque');
   const tour = () => {
     if (C.fini) return;
@@ -387,7 +388,7 @@ function combat(b, t, modif) {
       } else {
         if (bt) bt.classList.add('faux'); C.combo = 0; C.fautes++; son('faux');
         let txt = '';
-        if (C.bouclier) { C.bouclier = 0; txt = '🛡 Shield absorbs the blow.'; } else { C.coeurs--; C.perdu++; txt = '−1 ❤'; }
+        if (C.bouclier) { C.bouclier--; txt = '🛡 Shield absorbs the blow.'; } else { C.coeurs--; C.perdu++; txt = '−1 ❤'; }
         if (pw?.type === 'regen' && C.fautes >= 2) { const h = Math.round(hpMax * 0.15 * fort); C.hp = Math.min(hpMax, C.hp + h); C.fautes = 0; txt += ` · ${esc(b.nom)} regrows +${h} HP`; }
         msg.innerHTML = `<p class="aie">${k === null ? 'Too slow!' : 'Wrong!'} ${txt} · ${inl(q.explication || '')}</p>`; zone.querySelector('.arene').classList.add('secousse');
       }
@@ -434,7 +435,7 @@ function vAccueil() {
   const MOD = T('modules') || {};
   const modules = [
     ['parcours', 'The quest map', D.lecons.length + ' lessons played as cards, with a boss at the end of each chapter', MOD.parcours],
-    ['histoires', 'Side stories', D.histoires.length + ' short tales, two minutes each', MOD.histoires],
+    ['histoires', 'Side stories', D.histoires.length + ' tales, short or in full', MOD.histoires],
     ['carte', T('carteModule'), T('carteModuleDesc'), MOD.carte],
     ['personnages', 'Gods and creatures', 'Profiles and family trees', MOD.personnages],
     ['qui-suis-je', 'Who am I?', 'Guess the character with as few clues as possible', MOD.qsj],
@@ -442,7 +443,8 @@ function vAccueil() {
     ['frise', 'The great timeline', 'The whole story, in order', MOD.frise],
     ['galerie', 'Art gallery', 'Every painting, large, with its artist', 'accueil'], ['epopees', 'Sagas', 'Walk beside a hero on the map', D.epopees[0]?.img],
     ['jeux', 'Gates', T('gatesDesc'), MOD.jeux],
-    ['collections', 'Talents and cards', 'Your talent tree, card shop, relics and achievements', MOD.personnages]
+    ['boutique', `${MARCHAND().nom}'s shop`, 'Card packs, help for the gates, and a merchant to talk to', 'boutique'],
+    ['collections', 'Talents and cards', 'Your talent tree, cards, relics and achievements', MOD.personnages]
   ];
   const fond = media('accueil') || media(MOD.parcours);
   return `<section class="une"${fond ? ` style="background-image:image-set(url('${esc(petit(fond))}') 1x, url('${esc(fond.fichier)}') 2x)"` : ''}>
@@ -521,24 +523,39 @@ function quiz(el, questions, { titre = 'Quick quiz', seuil, fin } = {}) {
 }
 
 function vHistoires() {
-  return `<h1>Side stories</h1><p>${esc(T('histoiresIntro'))}</p>
-  <input type="search" id="cherche" placeholder="Search a story or a character" aria-label="Search stories">
-  <div class="grille" id="listeH" style="margin-top:16px">${D.histoires.map(carteH).join('')}</div>`;
+  return `<h1>Side stories</h1><p>${esc(T('histoiresIntro'))}</p>${choixRecit()}
+  <input type="search" id="cherche" placeholder="Search a story or a character" aria-label="Search stories" value="${esc(FH.t)}">
+  <div class="filtres" id="filtreH" style="margin-top:12px"></div><p class="meta" id="nbH" role="status"></p>
+  <div class="grille" id="listeH"></div>`;
 }
+const FH = { t: '', f: '' }; // filtre des récits, gardé quand on revient à la liste
+function listeH() {
+  const t = FH.t.toLowerCase().trim(), nq = h => (h.quiz || []).length, F = [['', 'All', () => true], ['lire', 'To read', h => !S.histoires[h.id]], ['quiz', 'Questions left', h => S.histoires[h.id] && nq(h) && (S.hq?.[h.id] || 0) < nq(h)], ['lu', 'Read', h => S.histoires[h.id]]];
+  const l = D.histoires.filter(F.find(x => x[0] === FH.f)[2]).filter(x => !t || (x.titre + ' ' + x.accroche + ' ' + (x.personnages || []).map(id => P(id)?.nom || '').join(' ')).toLowerCase().includes(t));
+  document.getElementById('filtreH').innerHTML = F.map(([k, n, f]) => `<button class="chip simple ${FH.f === k ? 'on' : ''}" aria-pressed="${FH.f === k}" data-fh="${k}">${n} <small>${D.histoires.filter(f).length}</small></button>`).join('');
+  document.getElementById('nbH').textContent = l.length ? '' : FH.f === 'lire' && !t ? 'You have read every story.' : 'No story here.';
+  document.getElementById('listeH').innerHTML = l.map(carteH).join('');
+}
+/* Deux versions d'un récit : complète (par défaut) ou courte. Le choix est gardé pour tous les récits. */
+J.recit ??= 'long';
+const recitLong = id => J.recit === 'long' ? D.longs?.[id] : null;
+const choixRecit = id => `<div class="recit-v" role="group" aria-label="Length of the stories">${[['court', 'Short', 'the essentials, 2 min'], ['long', 'Full', 'every detail, the versions, harder questions']].map(([k, n, d]) => `<button data-recit="${k}" class="${J.recit === k ? 'on' : ''}" aria-pressed="${J.recit === k}"><b>${n}</b><small>${d}</small></button>`).join('')}</div>${id && J.recit === 'long' && !D.longs?.[id] ? '<p class="meta">The full version of this story is still being written. Here is the short one.</p>' : ''}`;
+app.addEventListener('click', e => { const b = e.target.closest('[data-recit]'); if (!b || b.dataset.recit === J.recit) return; J.recit = b.dataset.recit; saveJ(); const y = scrollY; route(); scrollTo(0, y); });
 function vHistoire(id) {
   const h = H(id); if (!h) return v404();
   const i = D.histoires.indexOf(h), next = D.histoires[(i + 1) % D.histoires.length];
+  const g = recitLong(h.id);
   return `<article class="lecture">${banniere('histoire:' + h.id, `<a class="retour" href="#histoires">← Stories</a>
-    <p class="meta">Story · ${esc(h.temps || 2)} min read</p>
+    <p class="meta">Story · ${esc(g ? g.t : h.temps || 2)} min read</p>
     <h1>${esc(h.titre)}</h1><p class="accroche">${esc(h.accroche)}</p>`)}
-    <div class="recit">${fmt(h.texte)}</div><p class="fin" aria-hidden="true">ᛟ</p>
+    ${choixRecit(h.id)}<div class="recit">${g ? g.s.map(([t, x]) => `<h2>${esc(t)}</h2>${fmt(x)}`).join('') : fmt(h.texte)}</div><p class="fin" aria-hidden="true">ᛟ</p>
     ${videos('histoire:' + h.id)}
     ${h.le_savais_tu ? `<div class="encadre"><h3>Did you know?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
     ${h.cartes?.length ? `<h2>Cards of this story</h2><div class="tcg-grille">${h.cartes.map(CARTE).filter(Boolean).map(c => carteHTML(c, { nav: true })).join('')}</div>` : ''}${fiction(h)}
     <div class="quiz" id="quizH"></div>
     ${surCarte('h', h.id)}${plusLoin('histoire:' + h.id)}
-    ${h.source ? `<p class="sources">Source: ${esc(h.source)}</p>` : ''}
+    ${h.source ? `<p class="sources">Source: ${esc(g?.src || h.source)}</p>` : ''}
     <div class="suite">${h.lecon && L(h.lecon) ? `<a class="btn sec" href="#lecon-${esc(h.lecon)}">Lesson: ${esc(L(h.lecon).titre)}</a>` : '<span></span>'}
     <a class="btn" href="#histoire-${esc(next.id)}" id="lue">Next story →</a></div></article>`;
 }
@@ -685,12 +702,13 @@ function route() {
     html = (vues[h] || v404)();
     apres = { 'qui-suis-je': qsjTour, revision: revTour, echos: echosTour, ...APRES_PLUS, expedition: () => runX()?.combat && combatX(),
       runes: () => { const i = document.getElementById('prenom'), o = document.getElementById('sortie'); i.oninput = () => o.textContent = enRunes(i.value); },
-      histoires: () => { const i = document.getElementById('cherche'), box = document.getElementById('listeH'); i.oninput = () => { const t = i.value.toLowerCase().trim(); box.innerHTML = D.histoires.filter(x => !t || (x.titre + ' ' + x.accroche + ' ' + (x.personnages || []).map(id => P(id)?.nom || '').join(' ')).toLowerCase().includes(t)).map(carteH).join(''); }; }
+      histoires: () => { const i = document.getElementById('cherche'); listeH(); i.oninput = () => { FH.t = i.value; listeH(); }; document.getElementById('filtreH').onclick = e => { const b = e.target.closest('[data-fh]'); if (b) { FH.f = b.dataset.fh; listeH(); document.querySelector(`[data-fh="${FH.f}"]`).focus(); } }; },
+      parcours: () => { if (Object.values(S.lecons).some(x => x.fini)) (app.querySelector('.nd.courant:not(.boss)') || app.querySelector('.nd.courant'))?.scrollIntoView({ block: 'center' }); }
     }[h] || (h.startsWith('fiche-') ? apresAutre : null);
   }
   document.documentElement.dataset.vue = /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : '';
   app.innerHTML = html;
-  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || (h.startsWith('carte-') && a.getAttribute('href') === '#carte') || (/^(fiche-|cartes|albums|toutes$|vitrine$|etude$|boutique$)/.test(h) && a.getAttribute('href') === '#collections') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
+  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || (h.startsWith('carte-') && a.getAttribute('href') === '#carte') || (/^(fiche-|cartes|albums|toutes$|vitrine$|etude$)/.test(h) && a.getAttribute('href') === '#collections') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
   window.scrollTo(0, 0);
   apres?.();
   const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mythbound';
@@ -715,12 +733,12 @@ app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.ta
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
   const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
-  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {}), getJSON('data/glossaire.json', {}), getJSON(b + 'exercices.json', {})]);
+  const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {}), getJSON('data/glossaire.json', {}), getJSON(b + 'exercices.json', {}), getJSON(b + 'longs.json', {})]);
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu, D.rangs] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
     getJSON(b + 'frise.json', []), getJSON(b + 'runes.json', []), getJSON(b + 'choix.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(r + 'videos.json', {}), getJSON(r + 'liens.json', {}), getJSON(b + 'jeu.json', {}), getJSON('data/rangs.json', {})]);
   if (document.readyState === 'loading') await new Promise(r => addEventListener('DOMContentLoaded', r, { once: true }));
-  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection, D.traque, D.noms, D.exos] = await suite;
+  [D.plus, D.prog, D.echos, D.cartes, D.epopees, D.collection, D.traque, D.noms, D.exos, D.longs] = await suite;
   prepExos();
   if (D.collection.sets) (D.prog.sets ||= []).push(...D.collection.sets);
   prepAtlas();
@@ -733,7 +751,11 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   document.querySelector('.logo .rune').textContent = MYTHO === 'grecque' ? 'Ω' : 'ᛗ';
   [['navCarte', 'carteNav'], ['navRunes', 'Recompenses'], ['pied', 'pied']].forEach(([i, k]) => { const el = document.getElementById(i); if (el && T(k)) el.textContent = T(k); });
   document.documentElement.dataset.mytho = MYTHO;
-  addEventListener('hashchange', () => { if (!lienEntrant()) route(); });
+  // Retour en arrière : on retrouve la page là où on l'avait laissée. Un lien normal ouvre en haut, un filtre ne bouge pas.
+  history.scrollRestoration = 'manual'; const POS = {}; let clic = '', yy = 0;
+  addEventListener('click', e => { const a = e.target.closest?.('a[href^="#"]'); clic = !a || a.matches('.retour') ? '' : a.closest('.filtres') ? 'reste' : 'lien'; if (a) { yy = scrollY; setTimeout(() => { clic = ''; }, 400); } }, true);
+  addEventListener('scroll', () => { yy = scrollY; }, { passive: true });
+  addEventListener('hashchange', e => { const y = yy, c = clic; clic = ''; POS[new URL(e.oldURL).hash] = y; if (lienEntrant()) return; route(); const v = c === 'reste' ? y : c ? 0 : POS[location.hash]; if (v) scrollTo(0, v); });
   await Promise.race([imgsPretes, new Promise(r => setTimeout(r, 800))]);
   lienEntrant(); prepNoms(); route(); tutoPage();
   S.runesVues = S.runesVues.filter(n => runesEtat().some(r => r.ok && r.nom === n)); save();
