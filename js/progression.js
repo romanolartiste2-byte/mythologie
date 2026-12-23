@@ -283,7 +283,7 @@ function ouverture(id, n, gratuit) {
   const ov = document.createElement('div'); ov.className = 'ouverture'; document.body.append(ov); if (CALME) son('paquet');
   let i = 0;
   const fin = () => {
-    const nouv = cartes.filter(x => x.nouveau).length;
+    ov.classList.remove('sombre'); const nouv = cartes.filter(x => x.nouveau).length;
     ov.innerHTML = `<div class="ov-bilan"><p class="sys-h">◆ SYSTEM</p><h2>${n} pack${n > 1 ? 's' : ''} · ${cartes.length} cards</h2><p>${nouv} new card${nouv > 1 ? 's' : ''}, ${cartes.length - nouv} duplicate${cartes.length - nouv > 1 ? 's' : ''}.</p>
       <div class="ov-grille">${cartes.map(x => `<div class="ov-mini">${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}</div>`).join('')}</div>
       <div class="suite"><button class="btn" id="ovFin">Done</button><a class="btn sec" href="#cartes" id="ovCol">Collection</a></div></div>`;
@@ -292,7 +292,7 @@ function ouverture(id, n, gratuit) {
   };
   const montre = () => {
     if (i >= cartes.length) return fin();
-    const x = cartes[i], ri = RARETES.indexOf(x.c.rarete), final = i === cartes.length - 1 && ri >= 2 && !CALME; // la dernière, la plus rare : sa couleur reste cachée jusqu'au bout
+    ov.classList.remove('sombre'); const x = cartes[i], ri = RARETES.indexOf(x.c.rarete), final = i === cartes.length - 1 && ri >= 2 && !CALME; // la dernière, la plus rare : sa couleur reste cachée jusqu'au bout
     ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${final ? 'common' : x.c.rarete}" role="button" aria-label="Flip the card" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><img src="img/shop/dos-${MYTHO}.webp" width="400" height="560" alt="Card back"></div></div>
       <p class="ov-aide">${final ? 'The last card is the rarest. Tap it.' : 'Tap the card to flip it'}</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
@@ -303,7 +303,7 @@ function ouverture(id, n, gratuit) {
         monte = true; let k = 0; const pas = () => { if (vu || !el.isConnected) return; if (k > ri) return el.onclick(); el.className = `ov-carte dos monte r-${RARETES[k]}`; el.style.setProperty('--tr', 1 + k * .7 + 'px'); son('carte', Math.max(0, k - 1)); k++; setTimeout(pas, 380 + k * 90); }; return pas();
       }
       el.classList.remove('monte'); if (!vu) el.className = `ov-carte dos r-${x.c.rarete}`;
-      if (!vu) { vu = true; ov.querySelector('.ov-compte').innerHTML = reste(cartes.length - i - 1); el.classList.remove('dos'); el.classList.add('vu'); el.innerHTML = `${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}<p class="ov-r">${RNOM[x.c.rarete]}${x.holo ? ' · HOLO' : ''}</p><p class="ov-t">${esc(x.c.texte || '')}</p>`; son('carte', Math.max(0, ri - 1)); return; }
+      if (!vu) { vu = true; ov.querySelector('.ov-compte').innerHTML = reste(cartes.length - i - 1); el.classList.remove('dos'); el.classList.add('vu'); el.innerHTML = `${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}<p class="ov-r">${RNOM[x.c.rarete]}${x.holo ? ' · HOLO' : ''}</p><p class="ov-t">${esc(x.c.texte || '')}</p>`; son('carte', Math.max(0, ri - 1)); gloire(el, ri); ov.querySelector('.ov-aide').textContent = i < cartes.length - 1 ? 'Tap for the next card' : 'Tap to see the whole pack'; return; }
       i++; montre();
     };
     ov.querySelector('#ovTout').onclick = fin;

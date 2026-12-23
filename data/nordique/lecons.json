@@ -3380,5 +3380,553 @@
         "note": "In this poem the ghost of Grettir speaks to two travellers from a Europe on the edge of war, and tells them to go home and resist. MacNeice remembers the outlaw who would not give in rather than the fight with Glam."
       }
     ]
+  },
+  {
+    "id": "norse-sources",
+    "chapitre": 7,
+    "titre": "How We Know the Myths",
+    "accroche": "No Viking left us a book of myths. What we know comes from stones, poems and pages written later, mostly by Christians.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Words and Pictures on Stone",
+        "texte": "The people of the Viking Age could write. They used **runes**, letters made of straight lines that are easy to cut. A **runestone** is a raised stone with such writing, usually in memory of someone who has died. Most of those that survive date from about 950 to 1100, and most stand in Sweden. Many of them already carry a cross or a Christian prayer.\n\nRunestones rarely tell stories. Pictures sometimes do. On the island of Gotland, in the Baltic Sea, people raised **picture stones** covered with ships and figures. One shows a rider on an eight-legged horse, often read as Odin's Sleipnir. In Sweden, the Altuna stone shows Thor fishing for the Midgard serpent.\n\nThese images come from the time of the old religion, or close to it. But they have no captions. We understand them mostly with the help of texts written later."
+      },
+      {
+        "titre": "The Poets' Memory",
+        "texte": "Kings in the North kept poets called **skalds**. Skaldic verse has strict rules for sound and rhythm, and it is full of **kennings**, riddle-like phrases used in place of simple words. Many kennings only make sense if you know the myth behind them.\n\nMore than 5,500 skaldic verses survive, mostly quoted in later books. The strict form made them harder to change, so they could travel by memory for a long time. Historians still discuss how far each one can be trusted."
+      },
+      {
+        "titre": "Two Books Called Edda",
+        "texte": "The **Codex Regius** is a small Icelandic manuscript, probably written in the 1270s. It holds most of the old poems about gods and heroes that we call the **Poetic Edda**. For many of them it is the only source. A bishop obtained it in 1643, and it later spent about three centuries in Denmark before going back to Iceland in 1971.\n\nAround 1220 the Icelander **Snorri Sturluson** wrote, or at least put together, the **Prose Edda**. It was a handbook for poets. To explain the kennings, Snorri retold the myths in clear prose. It is the fullest account that we have.\n\n**Sagas** are long prose stories, many written in the 1200s and 1300s. Some tell of kings, some of Icelandic farming families, some of legendary heroes."
+      },
+      {
+        "titre": "Written by Christians",
+        "texte": "Iceland became Christian around the year 1000. The Eddas and sagas were written down more than two hundred years later, by people who did not worship Odin or Thor. Snorri was a Christian. In the opening of his Edda, the old gods are really human beings who came from Troy.\n\nThis does not mean that the myths were invented. Old poems and old stones often agree with the later books. But a writer may have tidied a story, filled a gap or borrowed a Christian idea without saying so.\n\nSo historians ask of every detail: who wrote it, when, and how could he know? Where only one late text speaks, it is wise to stay careful."
+      }
+    ],
+    "a_retenir": [
+      "Runestones and picture stones come from the Viking Age, but they say little or have no captions.",
+      "Skaldic verse has a strict form that helped it survive by memory.",
+      "The Codex Regius, from about the 1270s, keeps most of the Poetic Edda.",
+      "Snorri Sturluson's Prose Edda, from around 1220, is a handbook for poets.",
+      "The main books were written by Christians, long after the conversion."
+    ],
+    "personnages": [
+      "odin",
+      "thor"
+    ],
+    "histoires": [
+      "hydromel-poesie"
+    ],
+    "quiz": [
+      {
+        "q": "What is the Codex Regius?",
+        "choix": [
+          "A stone with a long inscription",
+          "A manuscript of old poems",
+          "A law book of Norway",
+          "A diary kept by a Viking"
+        ],
+        "bonne": 1,
+        "explication": "It is the Icelandic manuscript that keeps most of the Poetic Edda."
+      },
+      {
+        "q": "Why did Snorri write the Prose Edda?",
+        "choix": [
+          "As a prayer book for priests",
+          "As a guide for travellers",
+          "As a handbook for poets",
+          "As a record of court cases"
+        ],
+        "bonne": 2,
+        "explication": "Poets needed the myths to understand and make kennings."
+      },
+      {
+        "q": "What is a kenning?",
+        "choix": [
+          "A riddle-like poetic phrase",
+          "A stone raised for the dead",
+          "A feast held in midwinter",
+          "A poet who served a king"
+        ],
+        "bonne": 0,
+        "explication": "Skalds used kennings in place of simple words."
+      },
+      {
+        "q": "On which island are many picture stones found?",
+        "choix": [
+          "Iceland",
+          "Greenland",
+          "Orkney",
+          "Gotland"
+        ],
+        "bonne": 3,
+        "explication": "Gotland, in the Baltic Sea, has the greatest number."
+      },
+      {
+        "q": "Why are historians careful with the Eddas?",
+        "choix": [
+          "They are written only in Latin",
+          "They were written after the conversion",
+          "They were composed a century ago",
+          "They never mention any gods"
+        ],
+        "bonne": 1,
+        "explication": "The writers were Christians working long after the old worship had ended."
+      }
+    ],
+    "sources": [
+      "Poetic Edda (Codex Regius, c. 1270s)",
+      "Snorri Sturluson, Prose Edda (c. 1220), Prologue",
+      "Snorri Sturluson, preface to Heimskringla",
+      "Further reading: Neil Price, Children of Ash and Elm (2020); Margaret Clunies Ross, A History of Old Norse Poetry and Poetics (2005)"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "blot-worship",
+    "chapitre": 7,
+    "titre": "Blot: Sacrifice and Feast",
+    "accroche": "Worship in the North meant giving to the gods and then eating together. A king who refused to join in could be in real trouble.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Blood, Meat and Ale",
+        "texte": "The Norse word for sacrifice is **blot**. Snorri describes one in the **Saga of Hakon the Good**. The farmers came to the temple with everything they needed for the feast, including ale. Cattle and horses were killed.\n\nThe blood was called **hlaut**. It was sprinkled with twigs, like brushes, on the altars, on the walls and on the people. The meat was boiled over fires in the middle of the floor, and everyone shared it. Full cups were passed across the fire and blessed.\n\nPeople drank to **Odin** for victory and power, and to **Njord** and **Freyr** for good harvests and peace. Snorri wrote more than two hundred years after these events, so the details may be partly his reconstruction."
+      },
+      {
+        "titre": "The King Who Made the Sign of the Cross",
+        "texte": "**Hakon the Good** ruled Norway in the 900s. He had been raised as a Christian in England. When he asked the farmers to give up the old gods, they refused at a great assembly and demanded that he sacrifice as his father had done.\n\nAt the autumn feast he made the sign of the cross over his cup. His friend Earl Sigurd quickly explained that it was the sign of **Thor's hammer**. The next day the farmers wanted him to eat horse meat. In the end he only gaped over the greasy handle of the kettle, and nobody was satisfied."
+      },
+      {
+        "titre": "Houses of the Gods",
+        "texte": "A place of worship could be called a **hof**. **Eyrbyggja saga** tells how Thorolf, a settler in Iceland, built a large one with carved wooden pillars from his old home. Stones, groves and hills could also be holy.\n\nSnorri's **Ynglinga saga** names three great sacrifices: towards winter for a good year, at midwinter for good crops, and in summer for victory. **Yule** was the midwinter feast. Snorri says that Hakon moved it to the same date as the Christian feast."
+      },
+      {
+        "titre": "The Temple at Uppsala",
+        "texte": "Around 1070 a German churchman, **Adam of Bremen**, described a great temple at **Uppsala** in Sweden. He says that it was rich with gold and held statues of Thor, Odin and Frey. Every nine years there was a great festival, with sacrifices of animals and also of people.\n\nHistorians use this text with care. Adam was writing a church history, and he saw pagan worship as an enemy. His sources were of very uneven quality, and some details may be borrowed or exaggerated.\n\nMost scholars accept that there was an important cult place at Uppsala. What exactly stood there, and what happened inside, is still debated."
+      }
+    ],
+    "a_retenir": [
+      "Blot means sacrifice, and it went together with a shared feast.",
+      "Snorri describes blood sprinkled, meat boiled and cups blessed for the gods.",
+      "King Hakon the Good, a Christian, was forced to take part.",
+      "Great feasts came towards winter, at midwinter (Yule) and in summer.",
+      "Adam of Bremen's account of Uppsala is valuable but must be read with care."
+    ],
+    "personnages": [
+      "odin",
+      "thor",
+      "freyr",
+      "njord"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "What does the word \"blot\" mean?",
+        "choix": [
+          "A temple",
+          "A law court",
+          "A sacrifice",
+          "A war song"
+        ],
+        "bonne": 2,
+        "explication": "Blot is the Norse word for sacrifice."
+      },
+      {
+        "q": "What happened to the meat at the feast Snorri describes?",
+        "choix": [
+          "It was boiled and shared",
+          "It was thrown in a lake",
+          "It was burned to ashes",
+          "It was given to the king"
+        ],
+        "bonne": 0,
+        "explication": "The people present ate it together."
+      },
+      {
+        "q": "How did Earl Sigurd explain the king's sign of the cross?",
+        "choix": [
+          "As a rune for a good harvest",
+          "As a greeting used in England",
+          "As a way to cool a hot drink",
+          "As the sign of Thor's hammer"
+        ],
+        "bonne": 3,
+        "explication": "He said that the king was blessing the cup in Thor's name."
+      },
+      {
+        "q": "For what was the midwinter sacrifice made, in Ynglinga saga?",
+        "choix": [
+          "Fair winds",
+          "Good crops",
+          "Victory in war",
+          "Long life"
+        ],
+        "bonne": 1,
+        "explication": "The autumn one was for a good year and the summer one for victory."
+      },
+      {
+        "q": "Why are historians careful with Adam of Bremen?",
+        "choix": [
+          "He lived four hundred years after the temple",
+          "His book survives only as a short poem",
+          "His sources are uneven and he opposed paganism",
+          "He worshipped Odin and praised the temple"
+        ],
+        "bonne": 2,
+        "explication": "He was a churchman, and some details may be borrowed or exaggerated."
+      }
+    ],
+    "sources": [
+      "Heimskringla, Saga of Hakon the Good, ch. 14 onwards (ch. 16-19 in Laing's translation)",
+      "Heimskringla, Ynglinga saga ch. 8",
+      "Eyrbyggja saga ch. 4",
+      "Adam of Bremen, Gesta Hammaburgensis ecclesiae pontificum (c. 1070)"
+    ],
+    "fiction": [
+      {
+        "work": "Vikings (2013-2020)",
+        "type": "series",
+        "note": "The first season shows a great sacrificial feast at Uppsala, inspired largely by Adam of Bremen. The scenes are a modern imagining of rites that nobody has described in such detail."
+      }
+    ]
+  },
+  {
+    "id": "seidr-seeress",
+    "chapitre": 7,
+    "titre": "Seidr and the Seeress",
+    "accroche": "Some women travelled from farm to farm with a staff and told people their future. Even Odin wanted to learn what they knew.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Powerful and Doubtful Art",
+        "texte": "**Seidr** is the Norse name for a kind of magic. In **Ynglinga saga**, chapter 7, Snorri says that Odin practised the art with the greatest power. With it he could see the future, and bring death, bad luck or sickness to people.\n\nIt had a price. Snorri says that it was not thought respectable for men, so it was taught to priestesses. In another chapter, **Freyja** is the one who first brings this magic to the Aesir.\n\nA man who practised it could be mocked. In the poem Lokasenna, Loki insults Odin for doing magic like a witch."
+      },
+      {
+        "titre": "The Seeress of the Voluspa",
+        "texte": "A seeress was often called a **volva**, a word connected with the word for staff. The most famous one speaks in the **Voluspa**, the first poem of the Codex Regius.\n\nOdin asks her to speak. She remembers the giants who raised her, the making of the world and the first war. Then she looks ahead to the death of Baldr, to Ragnarok and to a new green earth. Even the chief of the gods must ask her."
+      },
+      {
+        "titre": "Thorbjorg in Greenland",
+        "texte": "**Eirik the Red's saga** gives the fullest scene. In a hungry winter in Greenland, a farmer invited **Thorbjorg**, called the little volva. She wore a blue cloak and a black hood lined with ermine fur, and carried a staff with a knob.\n\nShe was given a cushion of hen feathers and a meal made of animal hearts. The next day she sat on a high platform while women formed a ring. A young Christian woman, Gudrid, sang the old song, a little against her will. Then Thorbjorg said that the hunger would soon end, and she told Gudrid her future.\n\nThe saga was written down long after the events. Some details may be old memory and some may be the author's art. We cannot always separate them."
+      },
+      {
+        "titre": "Staffs in Graves",
+        "texte": "Archaeologists have found women's graves with metal rods that may be **staffs of seeresses**. At Fyrkat in Denmark, a woman was buried in a wagon body with fine clothes, a metal wand and seeds of henbane, a poisonous plant that can cause visions.\n\nAnother grave, at Hagebyhoga in Sweden, held an iron staff and a small silver figure that some scholars read as Freyja.\n\nThese finds are exciting, but a rod does not come with a label. Calling such a woman a seeress is an interpretation, a reasonable one, not a certainty."
+      }
+    ],
+    "a_retenir": [
+      "Seidr is a form of magic linked to Odin and Freyja.",
+      "Snorri says that it was not thought respectable for men.",
+      "A seeress, or volva, speaks the whole poem Voluspa.",
+      "Eirik the Red's saga describes Thorbjorg, her staff and her high seat.",
+      "Rods found in some women's graves may be seeresses' staffs, but this is not certain."
+    ],
+    "personnages": [
+      "odin",
+      "freyja"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "Who first taught seidr to the Aesir, according to Snorri?",
+        "choix": [
+          "Frigg",
+          "Skadi",
+          "Idunn",
+          "Freyja"
+        ],
+        "bonne": 3,
+        "explication": "Ynglinga saga says that Njord's daughter brought the art from the Vanir."
+      },
+      {
+        "q": "What did Snorri say about men and this magic?",
+        "choix": [
+          "It was required of every chief",
+          "It was not thought respectable",
+          "It was taught to all young boys",
+          "It was allowed only in summer"
+        ],
+        "bonne": 1,
+        "explication": "So it was taught to priestesses."
+      },
+      {
+        "q": "Who speaks in the poem Voluspa?",
+        "choix": [
+          "A skald",
+          "A dwarf",
+          "A seeress",
+          "A king"
+        ],
+        "bonne": 2,
+        "explication": "She tells Odin of the past and the future."
+      },
+      {
+        "q": "What did Thorbjorg carry in her hand?",
+        "choix": [
+          "A staff with a knob",
+          "A drum made of skin",
+          "A sword with runes",
+          "A bowl of blood"
+        ],
+        "bonne": 0,
+        "explication": "The knob was decorated with brass and stones."
+      },
+      {
+        "q": "Why must we be careful with the graves that hold metal rods?",
+        "choix": [
+          "They were all dug up in Iceland",
+          "They date from the Stone Age",
+          "Their use has to be interpreted",
+          "They contain no objects at all"
+        ],
+        "bonne": 2,
+        "explication": "A rod does not say what it was for."
+      }
+    ],
+    "sources": [
+      "Heimskringla, Ynglinga saga ch. 4 and 7",
+      "Voluspa; Lokasenna 24 (Poetic Edda)",
+      "Eirik the Red's saga ch. 4 (ch. 3 in Sephton's translation)",
+      "National Museum of Denmark, on the Fyrkat grave; further reading: Neil Price, The Viking Way (2nd ed. 2019)"
+    ],
+    "fiction": [
+      {
+        "work": "The Northman (2022)",
+        "type": "film",
+        "note": "A seeress, played by Bjork, reminds the hero of his duty of revenge. Her costume and ritual are a film maker's vision, not a scene taken from one source."
+      }
+    ]
+  },
+  {
+    "id": "norse-funerals",
+    "chapitre": 7,
+    "titre": "Ship, Mound and Fire",
+    "accroche": "Some of the dead were burned, others buried, and a few went into the earth with a whole ship. Archaeology and texts each tell part of the story.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Burning and Mounds",
+        "texte": "There was no single Norse funeral. Some people were burned on a pyre, a large fire. Others were buried. The rich might receive a **mound**, a hill of earth that everyone could see. Most people had much simpler graves.\n\nSnorri speaks of an **Age of Burning** followed by an age of mounds. In Ynglinga saga he says that Odin ordered the dead to be burned with their goods, so that they would come to Valhalla with those riches. This is a later writer's picture, and the finds show more variety.\n\nThings placed with the dead are called **grave goods**: jewels, tools, weapons, animals."
+      },
+      {
+        "titre": "The Ship at Oseberg",
+        "texte": "In 1904 archaeologists began to open a mound at **Oseberg** in Norway. Inside lay a fine oak ship, more than 21 metres long. It was buried in 834.\n\nTwo women rested in it, one of them about eighty years old. With them were a carved wagon, sledges, beds, kitchen things and fine textiles. Robbers had been there long before, and no precious metal was left.\n\nWho were the two women? A queen has been suggested, but nobody knows."
+      },
+      {
+        "titre": "A Traveller on the Volga",
+        "texte": "In 922 **Ibn Fadlan**, an envoy from Baghdad, saw the funeral of a chief of the **Rus** beside the river Volga. Most scholars think that these Rus were largely of Scandinavian origin.\n\nThe chief lay in a temporary grave for ten days while new clothes were sewn. Then he was placed on a bed in his ship, with food, drink and weapons. Animals were sacrificed, and a slave woman was killed to go with him. The ship was burned, and a mound was raised with a wooden post on top.\n\nThis is a precious eyewitness account. But it describes one funeral, far from Scandinavia, among people who had neighbours of many cultures. Not every custom in it was Norse."
+      },
+      {
+        "titre": "Baldr's Last Voyage",
+        "texte": "Snorri tells of the funeral of **Baldr** in Gylfaginning. The gods carried him to his ship, **Hringhorni**, the largest of all ships. It was so heavy that a giantess, Hyrrokkin, had to push it into the water.\n\nHis wife **Nanna** died of grief and was laid beside him on the fire. **Thor** blessed the pyre with his hammer. **Odin** added his gold ring **Draupnir**, and Baldr's horse went with its master. Gods, valkyries and even giants came to watch.\n\nThe ship, the fire and the gifts are close to what texts and graves show for human beings."
+      }
+    ],
+    "a_retenir": [
+      "The dead could be burned or buried, sometimes under a mound.",
+      "Grave goods show that people gave the dead things of daily life and of rank.",
+      "The Oseberg ship was buried in 834 with two women.",
+      "Ibn Fadlan saw a Rus ship funeral on the Volga in 922.",
+      "In the myth, Baldr is burned on his ship Hringhorni."
+    ],
+    "personnages": [
+      "baldr",
+      "nanna",
+      "thor",
+      "odin"
+    ],
+    "histoires": [
+      "hermod-chez-hel"
+    ],
+    "quiz": [
+      {
+        "q": "Who was buried in the Oseberg ship?",
+        "choix": [
+          "A king and his son",
+          "Two women",
+          "Three warriors",
+          "A single child"
+        ],
+        "bonne": 1,
+        "explication": "One of them was about eighty years old."
+      },
+      {
+        "q": "Where did Ibn Fadlan see a Rus funeral?",
+        "choix": [
+          "On the island of Gotland",
+          "At Uppsala in Sweden",
+          "Near a fjord in Norway",
+          "Beside the river Volga"
+        ],
+        "bonne": 3,
+        "explication": "He was travelling as an envoy from Baghdad."
+      },
+      {
+        "q": "Why can we not treat Ibn Fadlan's account as a model for all Norse funerals?",
+        "choix": [
+          "It describes one funeral, far from Scandinavia",
+          "It was written down three hundred years later",
+          "It is a poem about the gods and not about people",
+          "It speaks only of a farmer's simple grave"
+        ],
+        "bonne": 0,
+        "explication": "The Rus lived among peoples of many cultures."
+      },
+      {
+        "q": "What is the name of Baldr's ship?",
+        "choix": [
+          "Naglfar",
+          "Skidbladnir",
+          "Hringhorni",
+          "Draupnir"
+        ],
+        "bonne": 2,
+        "explication": "It is called the largest of all ships."
+      },
+      {
+        "q": "What did Odin place on Baldr's pyre?",
+        "choix": [
+          "His spear Gungnir",
+          "His gold ring Draupnir",
+          "His horse Sleipnir",
+          "His own blue cloak"
+        ],
+        "bonne": 1,
+        "explication": "Draupnir makes eight new rings every ninth night."
+      }
+    ],
+    "sources": [
+      "Heimskringla, preface and Ynglinga saga ch. 8",
+      "Snorri, Gylfaginning ch. 49 (Baldr's funeral)",
+      "Ahmad ibn Fadlan, account of the Rus (922)",
+      "Museum of the Viking Age, Oslo (the Oseberg ship); further reading: Neil Price, Children of Ash and Elm (2020)"
+    ],
+    "fiction": [
+      {
+        "work": "The 13th Warrior (1999)",
+        "type": "film",
+        "note": "The film starts from Michael Crichton's novel Eaters of the Dead, which borrows Ibn Fadlan's journey and the ship funeral. After the beginning, the story turns into invented adventure."
+      }
+    ]
+  },
+  {
+    "id": "road-to-hel",
+    "chapitre": 7,
+    "titre": "The Road to Hel",
+    "accroche": "Where did the dead go? The Norse sources give several answers, and they do not agree.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Hel and Her Hall",
+        "texte": "**Hel** is both a place and the one who rules it. Snorri says that Odin sent her to Niflheim and gave her charge of those who die of sickness or old age. Her hall is called **Eljudnir**. Her table is called famine and her bed care. Half of her is blue and half has the colour of flesh.\n\nWhen Baldr died, **Hermod** rode nine nights through deep valleys to reach her. At the river Gjoll he crossed a bridge roofed with gold, guarded by the maiden **Modgud**. She said that he did not have the colour of a dead man. The road, she told him, went downward and northward.\n\nYet in Hel, Hermod found Baldr sitting in the place of honour."
+      },
+      {
+        "titre": "Odin Rides Down",
+        "texte": "In the poem **Baldrs draumar**, Baldr has evil dreams, and Odin rides Sleipnir down to find out why. A hound with a bloody chest howls at him. Many readers take it to be **Garm**.\n\nIn Hel's hall the benches are decked and mead has been brewed: they are waiting for Baldr. Odin wakes a dead seeress from her grave to question her.\n\nGarm also appears in Voluspa, howling before the cave **Gnipahellir** as Ragnarok comes. In Snorri's telling, he and **Tyr** kill each other in the last battle."
+      },
+      {
+        "titre": "Halls for the Chosen",
+        "texte": "Those who fall in battle have other homes. Snorri says that they are Odin's chosen sons and live in **Valhalla**. But the poem Grimnismal says that **Freyja** chooses half of the fallen each day for her field, **Folkvang**, and Odin gets the other half.\n\nThe drowned could go to **Ran**, a sea goddess who caught people in her net. Some later sagas speak of her hall under the sea, and one says that it was good to arrive there with gold.\n\n**Eyrbyggja saga** gives a family answer. Thorolf believed that he and his kinsmen would go into the hill **Helgafell** when they died. It was so holy that nobody might look at it without washing first."
+      },
+      {
+        "titre": "Why the Answers Differ",
+        "texte": "The sources do not give one map. Baldr is killed by a weapon, yet he goes to Hel and not to Valhalla. Snorri says in one place that wicked people go to Hel, and in another that Hel receives the sick and the old.\n\nThese ideas may come from different times and places. Snorri, writing as a Christian, may also have made Hel look more like a place of punishment and tried to put everything in order.\n\nIt is better to say that people had several pictures of death: a hall, a warrior's feast, the sea, a hill near home."
+      }
+    ],
+    "a_retenir": [
+      "Hel is both the realm of the dead and its ruler.",
+      "Modgud guards the golden bridge over the river Gjoll.",
+      "Fallen warriors are shared between Odin's Valhalla and Freyja's Folkvang.",
+      "The drowned could go to Ran, and some families to a holy hill.",
+      "The sources disagree: there is no single Norse afterlife."
+    ],
+    "personnages": [
+      "hel",
+      "garm",
+      "hermod",
+      "baldr",
+      "freyja",
+      "ran"
+    ],
+    "histoires": [
+      "hermod-chez-hel"
+    ],
+    "quiz": [
+      {
+        "q": "Who guards the bridge on the road to Hel?",
+        "choix": [
+          "Nanna",
+          "Sigyn",
+          "Modgud",
+          "Gerd"
+        ],
+        "bonne": 2,
+        "explication": "She asks Hermod for his name and family."
+      },
+      {
+        "q": "According to Grimnismal, who receives half of the fallen?",
+        "choix": [
+          "Freyja",
+          "Hel",
+          "Ran",
+          "Frigg"
+        ],
+        "bonne": 0,
+        "explication": "They go to her field, Folkvang."
+      },
+      {
+        "q": "Where did the drowned go, in some traditions?",
+        "choix": [
+          "To a field ruled by Thor",
+          "To Ran's hall under the sea",
+          "To the branches of Yggdrasil",
+          "To the smithy of the dwarfs"
+        ],
+        "bonne": 1,
+        "explication": "Ran catches people in her net."
+      },
+      {
+        "q": "What is Helgafell?",
+        "choix": [
+          "A hall in Asgard roofed with shields",
+          "A river that flows round the land of Hel",
+          "A ship built for the end of the world",
+          "A holy hill where kin went after death"
+        ],
+        "bonne": 3,
+        "explication": "Eyrbyggja saga says that Thorolf expected to go there."
+      },
+      {
+        "q": "What does Baldr's place in Hel show?",
+        "choix": [
+          "Only the old and sick could ever reach Hel",
+          "Gods could never die in any Norse story",
+          "Death by weapon did not always lead to Valhalla",
+          "Valhalla and Hel were one and the same hall"
+        ],
+        "bonne": 2,
+        "explication": "He is killed by a weapon and still goes to Hel."
+      }
+    ],
+    "sources": [
+      "Snorri, Gylfaginning ch. 34 (Hel), ch. 49 (Hermod), ch. 51 (Garm)",
+      "Baldrs draumar, Grimnismal 14, Voluspa 44 (Poetic Edda)",
+      "Eyrbyggja saga ch. 4",
+      "Fridthjofs saga (gold for the hall of Ran); Rudolf Simek, Dictionary of Northern Mythology"
+    ],
+    "fiction": [
+      {
+        "work": "God of War (2018)",
+        "type": "game",
+        "note": "Kratos and his son travel to Helheim, shown as a frozen land of the dead. The name and the bridge come from the myths, but the landscape and the story are the game's own."
+      },
+      {
+        "work": "Hellblade: Senua's Sacrifice (2017)",
+        "type": "game",
+        "note": "A Pict warrior walks into Helheim to win back the soul of her beloved. Garm and Hela appear as part of her painful inner journey, not as in Snorri."
+      }
+    ]
   }
 ]

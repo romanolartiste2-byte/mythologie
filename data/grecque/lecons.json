@@ -3347,5 +3347,546 @@
         "note": "(spoiler) Rachel Smythe gives Eros and Psyche a side plot: Aphrodite hides Psyche among her own servants, disguised as a nymph called Ampelus. The lost trust between the lovers is still the heart of it."
       }
     ]
+  },
+  {
+    "id": "greek-sources",
+    "chapitre": 7,
+    "titre": "How We Know the Myths",
+    "accroche": "No Greek ever opened a holy book to find the true story of Zeus. The myths reach us through poets, painters, scholars and travellers, and they do not always agree.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Singers Before Writers",
+        "texte": "The Greeks told their myths aloud long before anyone wrote them down. Singers performed long poems from memory, with the help of set phrases that fit the rhythm.\n\nThe poems show us such singers at work. In the *Odyssey*, the blind **Demodocus** sings at a king's court, and the listeners weep or cheer. The singer often asks a **Muse**, a goddess of song, to help him.\n\nThe two great poems, the *Iliad* and the *Odyssey*, are linked to the name of **Homer**. Most scholars think they took shape around the late eighth or early seventh century BC. Who Homer was, or whether he was one man, remains uncertain."
+      },
+      {
+        "titre": "Hesiod and the Hymns",
+        "texte": "**Hesiod** was another early poet. His *Theogony*, which means 'the birth of the gods', puts the gods into a great family tree. He says that the Muses taught him to sing while he was looking after his lambs on Mount Helicon.\n\nCenturies later, the historian **Herodotus** wrote that Homer and Hesiod had given the Greeks their picture of the gods: their names, honours, skills and forms.\n\nWe also have the **Homeric Hymns**, poems in praise of gods such as **Demeter** or **Apollo**. They are called Homeric because of their style. Today they are treated as works of unknown poets, mostly from the seventh and sixth centuries BC."
+      },
+      {
+        "titre": "The Stage and the Painted Pot",
+        "texte": "In Athens, **tragedy** brought the myths onto the stage, at festivals of the god **Dionysus**. Writers such as Aeschylus, Sophocles and Euripides took old stories and shaped them in new ways.\n\n**Vase paintings** are another precious source. Painters showed gods and heroes on cups and jars. Some scenes are older than any written version that has survived."
+      },
+      {
+        "titre": "Collectors, Travellers and Romans",
+        "texte": "Much later, a handbook called the *Library* gathered the stories in order. It goes under the name of **Apollodorus** and was probably written in the first or second century AD.\n\nIn the second century AD, **Pausanias** travelled through Greece. He described temples and statues, and noted what local people told him.\n\nThe Roman poet **Ovid** wrote the *Metamorphoses* in Latin, finished around AD 8. It is a brilliant book, but it is a Roman retelling.\n\nThese voices often differ. In Hesiod, **Aphrodite** is born from the sea foam. In the *Iliad*, she is the daughter of Zeus and Dione. Neither is the 'official' answer, because there was no single holy book to decide."
+      }
+    ],
+    "a_retenir": [
+      "Greek myths were sung and told aloud before they were written down.",
+      "Homer and Hesiod are the earliest great poets whose works we still have.",
+      "Tragedy and vase painting also tell the myths, sometimes in different ways.",
+      "Apollodorus and Pausanias wrote many centuries after Homer, and Ovid was a Roman writing in Latin.",
+      "The Greeks had no single holy book, so versions of a myth can disagree."
+    ],
+    "personnages": [
+      "muses",
+      "zeus",
+      "demeter",
+      "apollo",
+      "dionysus",
+      "aphrodite"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "Who performs for a king's court in the Odyssey?",
+        "choix": [
+          "The poet Hesiod",
+          "The singer Demodocus",
+          "The traveller Pausanias",
+          "The historian Herodotus"
+        ],
+        "bonne": 1,
+        "explication": "Demodocus is a blind singer who tells stories from memory."
+      },
+      {
+        "q": "What does Hesiod's Theogony mainly describe?",
+        "choix": [
+          "The journey home of a hero",
+          "The temples seen by a traveller",
+          "The laws of the city of Athens",
+          "The birth and family of the gods"
+        ],
+        "bonne": 3,
+        "explication": "The title means 'the birth of the gods'."
+      },
+      {
+        "q": "Where were Athenian tragedies performed?",
+        "choix": [
+          "At festivals of Dionysus",
+          "At the oracle of Delphi",
+          "At the games of Olympia",
+          "At the rites of Eleusis"
+        ],
+        "bonne": 0,
+        "explication": "Tragedy was part of the god's festivals in Athens."
+      },
+      {
+        "q": "In which language did Ovid write the Metamorphoses?",
+        "choix": [
+          "Greek",
+          "Persian",
+          "Latin",
+          "Egyptian"
+        ],
+        "bonne": 2,
+        "explication": "Ovid was a Roman poet, so his version is a Roman retelling."
+      },
+      {
+        "q": "Why can two versions of the same myth disagree?",
+        "choix": [
+          "Every story was invented by Ovid",
+          "The vases were painted by Romans",
+          "Homer changed them after Pausanias",
+          "No single holy book fixed the stories"
+        ],
+        "bonne": 3,
+        "explication": "Poets, painters and local people each told things their own way."
+      }
+    ],
+    "sources": [
+      "Homer, Odyssey 8 (Demodocus)",
+      "Hesiod, Theogony 1-35 and 188-200",
+      "Homer, Iliad 5.370-417 (Dione)",
+      "Herodotus, Histories 2.53",
+      "Evelyn-White, introduction to the Homeric Hymns (Loeb, 1914; at theoi.com)",
+      "Ovid, Metamorphoses (date and language)"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "sacrifice-festivals",
+    "chapitre": 7,
+    "titre": "Sacrifice and Festivals",
+    "accroche": "A procession, a fire on an altar, the smell of roasting meat. For the Greeks, honouring the gods often ended with a shared meal.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "The Trick at Mecone",
+        "texte": "Why did the Greeks burn bones for the gods and keep the meat? **Hesiod** answers with a story. Gods and humans met at a place called **Mecone** to settle a dispute, and **Prometheus** divided a great ox.\n\nIn one share he hid the good meat under the stomach of the animal. In the other he covered the white bones with shining fat. **Zeus** chose the bones and was angry. Hesiod adds that Zeus was not fooled and saw the trick, which makes the story strange and much discussed.\n\nSince then, says the poet, people burn white bones for the gods on their altars."
+      },
+      {
+        "titre": "At the Altar with Nestor",
+        "texte": "The *Odyssey* lets us watch a sacrifice. Old King **Nestor** of Pylos offers a young cow to **Athena**. A goldsmith covers her horns with gold. His sons bring water for washing hands and a basket of barley.\n\nNestor prays, sprinkles the grain and throws a few hairs from the animal's head into the fire. After the animal is killed, the thigh bones are wrapped in fat and burned, and wine is poured over them.\n\nThen everyone tastes the inner parts, roasts the rest of the meat and feasts. The god receives the smoke, and the people share the food. This is a poet's description, and real customs varied from place to place."
+      },
+      {
+        "titre": "The Panathenaea",
+        "texte": "In Athens, the **Panathenaea** honoured Athena, the city's goddess. It was held every year, with a greater celebration every four years.\n\nA long procession crossed the city up to the **Acropolis**, the high rock with its temples. It carried a new woven robe, the *peplos*, for a statue of the goddess. Many animals were sacrificed, and people ate the meat.\n\nThe great festival also had contests in sport and music. Winners could receive large jars of olive oil."
+      },
+      {
+        "titre": "Olympia",
+        "texte": "At **Olympia**, athletes competed every four years in honour of Zeus. The traditional date of the first games is 776 BC, though archaeology and ancient victor lists leave this uncertain.\n\nA sacred truce protected people travelling to the games. It did not stop every war. A winner received a crown of **wild olive**.\n\nPausanias saw the great altar of Zeus there. It was made from the ashes of the thighs burned in earlier sacrifices, and it had grown about seven metres high. Sport and religion were never far apart."
+      }
+    ],
+    "a_retenir": [
+      "Hesiod explains the sacrifice with Prometheus, who divided an ox at Mecone.",
+      "In a sacrifice the bones and fat were burned for the gods, and people ate the meat.",
+      "The Panathenaea honoured Athena with a procession, a new robe and contests.",
+      "The Olympic games were held every four years in honour of Zeus.",
+      "The great altar at Olympia was built up from the ashes of past sacrifices."
+    ],
+    "personnages": [
+      "prometheus",
+      "zeus",
+      "athena"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "What did Zeus choose at Mecone?",
+        "choix": [
+          "Good meat under a stomach",
+          "A basket of sacred barley",
+          "White bones covered in fat",
+          "A jar of the finest olive oil"
+        ],
+        "bonne": 2,
+        "explication": "The poet uses this to explain why bones are burned for the gods."
+      },
+      {
+        "q": "What happens to most of the meat after Nestor's sacrifice?",
+        "choix": [
+          "The people roast it and feast",
+          "The priests bury it in a field",
+          "The sailors throw it into the sea",
+          "The family burns all of it for Athena"
+        ],
+        "bonne": 0,
+        "explication": "The sacrifice ends in a shared meal."
+      },
+      {
+        "q": "What was carried to Athena at the Panathenaea?",
+        "choix": [
+          "A golden ox horn",
+          "A crown of wild olive",
+          "A box of holy ashes",
+          "A new woven robe"
+        ],
+        "bonne": 3,
+        "explication": "The robe was called the peplos."
+      },
+      {
+        "q": "Which god was honoured by the games at Olympia?",
+        "choix": [
+          "Apollo",
+          "Zeus",
+          "Hermes",
+          "Poseidon"
+        ],
+        "bonne": 1,
+        "explication": "The sanctuary and its great altar belonged to Zeus."
+      },
+      {
+        "q": "What was the great altar at Olympia made from?",
+        "choix": [
+          "Marble from an island quarry",
+          "Bronze from captured weapons",
+          "Ash from earlier sacrifices",
+          "Wood from a sacred olive tree"
+        ],
+        "bonne": 2,
+        "explication": "Pausanias says it was made from the ash of burned thighs."
+      }
+    ],
+    "sources": [
+      "Hesiod, Theogony 535-560",
+      "Homer, Odyssey 3.418-472",
+      "Pausanias, Description of Greece 5.7 and 5.13",
+      "Aristotle, Constitution of the Athenians 60 (procession, robe, contests and prize oil of the Panathenaea)"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "oracle-delphi",
+    "chapitre": 7,
+    "titre": "Delphi and the Oracles",
+    "accroche": "Kings and cities climbed to Delphi with one question. The answer was often clear only when it was too late.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "Apollo's Seat",
+        "texte": "An **oracle** is a place where people ask a god for advice, and also the answer that is given. The most famous one was at **Delphi**, on the slopes of Mount Parnassus.\n\nThe *Homeric Hymn to Apollo* tells how the god searched for a place for his oracle. At Delphi he killed a great she-serpent, built his temple and brought sailors from Crete to serve as his priests.\n\nAeschylus gives a calmer version. There the seat of prophecy passes from **Gaia**, the Earth, to **Themis**, then to Phoebe, who gives it to Apollo as a birthday present."
+      },
+      {
+        "titre": "The Pythia",
+        "texte": "Apollo spoke through a woman, the **Pythia**. Visitors made offerings and performed rites, and then she gave the god's answer.\n\nSome later ancient writers say that a vapour rose from the ground and inspired her. French archaeologists, digging from 1892, found no open crack. More recently, geologists have suggested that gas could still have escaped from the rock.\n\nOther scholars doubt this. The honest answer is that we do not know exactly what happened in the temple."
+      },
+      {
+        "titre": "Croesus and the Great Empire",
+        "texte": "Herodotus tells of **Croesus**, the rich king of Lydia. First he tested the oracles. Delphi alone, he judged, correctly described the strange thing he was doing: cooking a tortoise and a lamb in a bronze pot.\n\nThen he asked about war with Persia. The reply was that if he attacked, he would **destroy a great empire**. He attacked, and the empire that fell was his own.\n\nWhen he complained, Delphi answered that he should have asked which empire was meant."
+      },
+      {
+        "titre": "The Wooden Wall",
+        "texte": "In 480 BC the Persians marched on Greece. The Athenians asked Delphi for help and received a terrible answer. They asked again, and heard that a **wall of wood** would remain standing.\n\nSome thought of an old thorn fence around the Acropolis. **Themistocles** argued that it meant ships. Athens put its hope in its fleet and won at Salamis.\n\nDelphi was not alone. At **Dodona**, in north-western Greece, Zeus gave advice, and the *Odyssey* speaks of hearing his will from a tall oak. Herodotus was told that it was the oldest oracle of the Greeks."
+      }
+    ],
+    "a_retenir": [
+      "Delphi was the most famous oracle of Apollo.",
+      "The Pythia was the woman who gave the god's answers.",
+      "Historians still debate whether a gas or vapour played any part.",
+      "Oracles could be ambiguous, as Croesus learned from the answer about a great empire.",
+      "Zeus had his own old oracle at Dodona, linked to a sacred oak."
+    ],
+    "personnages": [
+      "apollo",
+      "python",
+      "zeus",
+      "gaia",
+      "themis"
+    ],
+    "histoires": [
+      "apollo-python"
+    ],
+    "quiz": [
+      {
+        "q": "Who gave Apollo's answers at Delphi?",
+        "choix": [
+          "The Pythia",
+          "The Sphinx",
+          "A Muse",
+          "The seer Tiresias"
+        ],
+        "bonne": 0,
+        "explication": "She was the priestess who spoke for the god."
+      },
+      {
+        "q": "What did Delphi tell Croesus about attacking Persia?",
+        "choix": [
+          "His army would turn back in winter",
+          "A mule would help him win the war",
+          "A great empire would be destroyed",
+          "The sea would protect his kingdom"
+        ],
+        "bonne": 2,
+        "explication": "The empire that fell was his own."
+      },
+      {
+        "q": "How did Themistocles explain the wooden wall?",
+        "choix": [
+          "It meant the fence on the Acropolis",
+          "It meant the Athenian ships",
+          "It meant a gate built at Delphi",
+          "It meant the oaks of Dodona"
+        ],
+        "bonne": 1,
+        "explication": "He persuaded the Athenians to fight at sea."
+      },
+      {
+        "q": "What did French excavators fail to find at Delphi?",
+        "choix": [
+          "Any trace of Apollo's temple",
+          "The slopes of Mount Parnassus",
+          "A single offering from visitors",
+          "An open crack in the ground"
+        ],
+        "bonne": 3,
+        "explication": "This is why the story of the vapour is debated."
+      },
+      {
+        "q": "Which tree is linked to the oracle of Dodona?",
+        "choix": [
+          "The oak",
+          "The laurel",
+          "The olive",
+          "The cypress"
+        ],
+        "bonne": 0,
+        "explication": "The Odyssey speaks of the tall oak of Zeus."
+      }
+    ],
+    "sources": [
+      "Homeric Hymn to Apollo (Pythian part)",
+      "Aeschylus, Eumenides 1-19",
+      "Herodotus, Histories 1.46-56, 1.91, 2.52 and 7.140-143",
+      "Homer, Odyssey 14 (Dodona)",
+      "Diodorus 16.26 and Plutarch, On the Obsolescence of Oracles (the vapour); J. Z. de Boer, J. R. Hale and J. Chanton in Geology 29 (2001) for the gas theory, D. Lehoux and J. Foster in Clinical Toxicology 45 (2007) against it"
+    ],
+    "fiction": [
+      {
+        "work": "Assassin's Creed Odyssey (2018)",
+        "type": "game",
+        "note": "(spoiler) You can visit Delphi and question the Pythia. In the game a secret cult controls what she says, which is pure invention."
+      }
+    ]
+  },
+  {
+    "id": "eleusis-mysteries",
+    "chapitre": 7,
+    "titre": "The Mysteries of Eleusis",
+    "accroche": "Thousands of people saw something at Eleusis that changed how they thought about death. They kept the secret so well that we still do not know it.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Mother's Search",
+        "texte": "**Eleusis** is a town near Athens. Its rites honoured **Demeter**, goddess of grain, and her daughter **Persephone**. The *Homeric Hymn to Demeter* tells their story.\n\n**Hades** carries Persephone away. Demeter searches for her and, disguised as an old woman, comes to Eleusis. There she looks after a king's baby son. When her identity is revealed, she asks for a temple.\n\nIn her grief she stops the grain from growing, until **Zeus** has to act. Persephone returns, but she has tasted a pomegranate seed. She must spend one third of each year below."
+      },
+      {
+        "titre": "The Rites",
+        "texte": "At the end of the hymn, Demeter teaches her rites to the leaders of Eleusis. No one may break, question or speak of them.\n\nThese were called **Mysteries**. To take part, a person was **initiated**, that is, formally admitted. Herodotus says that any Greek who wished could be initiated. Scholars conclude that women and even slaves could be admitted.\n\nEach year, in late summer or early autumn, a procession walked from Athens to Eleusis, calling the cry 'Iacchos'."
+      },
+      {
+        "titre": "What Stayed Secret",
+        "texte": "We know the outer events fairly well: washing, sacrifices, fasting, the procession and a great hall where initiates gathered. They also drank **kykeon**, a barley drink like the one Demeter takes in the hymn.\n\nWhat was shown and said inside is another matter. Pausanias wanted to describe the sanctuary, but says that a dream forbade it.\n\nA Christian writer of the third century AD claimed that the great secret was an ear of grain, cut in silence. He was not a friendly witness, and we cannot be sure. Modern theories about visions or drugs remain unproven."
+      },
+      {
+        "titre": "What Initiates Hoped For",
+        "texte": "The hymn gives a clear promise. Happy is the person who has seen these rites. The one who has had no part in them will not share the same good things in the darkness after death.\n\nIt also says that those whom the two goddesses love receive wealth in this life.\n\nSo initiates hoped for a **better lot**, both now and among the dead. They did not expect to escape death. In the world of Homer the dead are pale shadows, which shows how precious such a hope could be."
+      }
+    ],
+    "a_retenir": [
+      "The Mysteries of Eleusis honoured Demeter and Persephone.",
+      "The Homeric Hymn to Demeter tells the story behind the rites.",
+      "Initiates were forbidden to reveal what they saw, and the heart of the secret is unknown.",
+      "Initiation was widely open, not reserved to the citizens of one city.",
+      "Initiates hoped for a better fate in life and after death."
+    ],
+    "personnages": [
+      "demeter",
+      "persephone",
+      "hades",
+      "zeus"
+    ],
+    "histoires": [],
+    "quiz": [
+      {
+        "q": "Which two goddesses were honoured at Eleusis?",
+        "choix": [
+          "Hera and Hestia",
+          "Athena and Artemis",
+          "Aphrodite and Hecate",
+          "Demeter and Persephone"
+        ],
+        "bonne": 3,
+        "explication": "The rites were linked to mother and daughter."
+      },
+      {
+        "q": "Why did Demeter stop the grain from growing?",
+        "choix": [
+          "She was refused a temple at Athens",
+          "She grieved for her daughter",
+          "She wanted to punish the initiates",
+          "She had quarrelled with Triptolemus"
+        ],
+        "bonne": 1,
+        "explication": "Her grief forced Zeus to act."
+      },
+      {
+        "q": "What does Pausanias say stopped him describing the sanctuary?",
+        "choix": [
+          "A judge",
+          "An oracle",
+          "A dream",
+          "A storm"
+        ],
+        "bonne": 2,
+        "explication": "He says that a dream forbade it."
+      },
+      {
+        "q": "What did initiates hope for?",
+        "choix": [
+          "A better lot after death",
+          "A way never to die at all",
+          "A seat among the Olympians",
+          "A new life as a young hero"
+        ],
+        "bonne": 0,
+        "explication": "They expected to die, but to fare better."
+      },
+      {
+        "q": "What is true about the central secret of the rites?",
+        "choix": [
+          "Herodotus wrote down every word",
+          "We do not know it for certain",
+          "The hymn describes it in detail",
+          "Archaeologists found its written text"
+        ],
+        "bonne": 1,
+        "explication": "Initiates kept it remarkably well."
+      }
+    ],
+    "sources": [
+      "Homeric Hymn to Demeter (especially lines 470-482)",
+      "Herodotus, Histories 8.65",
+      "Pausanias, Description of Greece 1.38.7",
+      "Hippolytus, Refutation of All Heresies 5.8 (the ear of grain)"
+    ],
+    "fiction": []
+  },
+  {
+    "id": "greek-underworld",
+    "chapitre": 7,
+    "titre": "The House of Hades",
+    "accroche": "Where does a person go after the last breath? The Greeks gave several answers, and they did not all fit together.",
+    "duree": 5,
+    "sections": [
+      {
+        "titre": "A Shadow Called Psyche",
+        "texte": "In **Homer**, when someone dies, the **psyche** leaves the body and goes to the house of **Hades**. It looks like the person, but it has no solid body.\n\nIn the *Odyssey*, book 11, **Odysseus** travels to the edge of the world to question the seer **Tiresias**. He digs a pit, pours offerings and lets the dead drink blood so that they can speak.\n\nHis mother appears. Three times he tries to hold her, and three times she slips away like a shadow or a dream. **Achilles** tells him that he would rather be a poor man's hired worker on earth than rule over all the dead."
+      },
+      {
+        "titre": "Why Burial Matters",
+        "texte": "A body had to receive its funeral. In the *Iliad*, the ghost of **Patroclus** visits **Achilles** in his sleep and begs: bury me quickly, so that I may pass the gates of Hades. The other dead will not let him join them.\n\nThe Greeks cut locks of their hair for him and burn his body on a great fire. His bones go into a golden urn, a mound is raised and games are held in his honour.\n\nIn the *Odyssey*, the companion Elpenor asks for the same thing. To leave the dead unburied was a serious wrong."
+      },
+      {
+        "titre": "The Way Down",
+        "texte": "The *Odyssey* names rivers of the underworld: **Acheron**, Cocytus, Pyriphlegethon and the **Styx**. Later writers often speak of **Charon**, the old ferryman who takes the dead across.\n\nSome families placed a small coin, an **obol**, in the mouth of the dead as his fare. Homer never mentions this, and only a small share of Greek graves contain coins.\n\n**Cerberus**, the hound of Hades, guards the house. Hesiod says that he welcomes those who enter but eats anyone who tries to leave. Hesiod gives him fifty heads; many later writers give him three."
+      },
+      {
+        "titre": "Not One Single Answer",
+        "texte": "Some have a happier fate. In the *Odyssey*, **Menelaus** is promised the **Elysian** plain, with no snow or heavy storms. Hesiod speaks of the **Isles of the Blessed**, where certain heroes live without sorrow.\n\nHomer shows **Minos** giving judgments among the dead. Much later, the philosopher **Plato** describes three judges, Minos, Rhadamanthus and Aeacus, who decide where each soul goes according to its life.\n\nThese pictures come from different times and writers. Some show one grey world for almost everyone, others reward and punishment. We should not force them into one map."
+      }
+    ],
+    "a_retenir": [
+      "In Homer, the psyche of the dead is like a shadow that cannot be held.",
+      "Without burial, a dead person could not properly join the other dead.",
+      "Charon and his coin appear in later sources, not in Homer.",
+      "Cerberus lets the dead come in but does not let them out.",
+      "Elysium, the Isles of the Blessed and the judges show that Greek ideas about death varied."
+    ],
+    "personnages": [
+      "hades",
+      "odysseus",
+      "tiresias",
+      "achilles",
+      "cerberus",
+      "persephone"
+    ],
+    "histoires": [
+      "cerberus",
+      "orpheus-eurydice",
+      "sisyphus"
+    ],
+    "quiz": [
+      {
+        "q": "What happens when Odysseus tries to hold his mother?",
+        "choix": [
+          "She leads him to the judges",
+          "She turns into a river bird",
+          "She slips away like a shadow",
+          "She gives him a golden coin"
+        ],
+        "bonne": 2,
+        "explication": "The dead have no solid body."
+      },
+      {
+        "q": "What does the ghost of Patroclus ask from Achilles?",
+        "choix": [
+          "A coin for Charon",
+          "Revenge on Minos",
+          "A new set of armour",
+          "A quick burial"
+        ],
+        "bonne": 3,
+        "explication": "Without it he cannot pass the gates of Hades."
+      },
+      {
+        "q": "Who was Charon?",
+        "choix": [
+          "The ferryman of the dead",
+          "The hound at the gates",
+          "A judge of the souls",
+          "A seer from Thebes"
+        ],
+        "bonne": 0,
+        "explication": "He carried the dead across the water."
+      },
+      {
+        "q": "What does Cerberus do to those who try to leave?",
+        "choix": [
+          "He sends them to sleep",
+          "He devours them",
+          "He takes their memory",
+          "He lets them pay a fee"
+        ],
+        "bonne": 1,
+        "explication": "Hesiod says that he fawns on those who enter."
+      },
+      {
+        "q": "Who is promised the Elysian plain in the Odyssey?",
+        "choix": [
+          "Elpenor",
+          "Tiresias",
+          "Menelaus",
+          "Agamemnon"
+        ],
+        "bonne": 2,
+        "explication": "He is told that the gods will send him there."
+      }
+    ],
+    "sources": [
+      "Homer, Odyssey 4.561-569, 10.508-515, 11",
+      "Homer, Iliad 23.62-257",
+      "Hesiod, Theogony 310-312 and 767-774; Works and Days 167-173",
+      "Aristophanes, Frogs (Charon and two obols)",
+      "Plato, Gorgias 523-524"
+    ],
+    "fiction": [
+      {
+        "work": "Hades (2020)",
+        "type": "game",
+        "note": "You play Zagreus, a son of Hades, who tries to escape from the underworld, and you meet Charon and Cerberus. The escape story is the game's own invention."
+      }
+    ]
   }
 ]

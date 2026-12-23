@@ -5,7 +5,8 @@
     "3": "The world of the myths",
     "4": "The end of days",
     "5": "Heroes of the North",
-    "6": "Kings, Berserkers and the Restless Dead"
+    "6": "Kings, Berserkers and the Restless Dead",
+    "7": "Living with the Gods"
   },
   "boss": [
     {
@@ -61,6 +62,15 @@
       "perso": "glam",
       "titre": "Grave-Wrestler",
       "cri": "Look into my eyes. You will see them every night from now on."
+    },
+    {
+      "id": "garm",
+      "chapitre": 7,
+      "nom": "Garm",
+      "sous": "The Hound Before Gnipahellir",
+      "perso": "garm",
+      "titre": "Hel-Walker",
+      "cri": "The living do not pass my cave. Show me what you know of the dead."
     },
     {
       "id": "surt",

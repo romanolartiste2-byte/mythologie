@@ -6,7 +6,8 @@
     "3": "The age of heroes",
     "4": "Troy and the way home",
     "5": "Cursed Houses",
-    "6": "Giants, Hunters and Lovers"
+    "6": "Giants, Hunters and Lovers",
+    "7": "Living with the Gods"
   },
   "groupes": [
     "Primordial",
@@ -72,6 +73,15 @@
       "perso": "chimera",
       "titre": "Chimera-Slayer",
       "cri": "Lion, goat and snake. Three heads, one fire. And you came without a flying horse?"
+    },
+    {
+      "id": "cerberus",
+      "chapitre": 7,
+      "nom": "Cerberus",
+      "sous": "Hound of Hades",
+      "perso": "cerberus",
+      "titre": "Hound-Tamer",
+      "cri": "Three heads, and none of them sleeps. Coming in is easy. Answer, if you want to get out."
     },
     {
       "id": "typhon",

@@ -102,9 +102,9 @@ function vRevision() {
   return `<a class="retour" href="#jeux">← Games</a><h1>Review</h1><p>Your mistakes come back first. What you know comes back later and later: 1, 3, 7, 16, 35, then 90 days.</p>
     <p class="chiffres"><span><b>${f.ratees.length}</b> to fix</span><span><b>${f.dues.length}</b> due today</span><span><b>${f.neuves.length}</b> new</span></p><div id="rev"></div>${confHTML()}`;
 }
-function revTour() {
+function revTour(choisies) {
   const el = document.getElementById('rev'); if (!el) return;
-  const f = fileRev(), file = [...f.ratees, ...f.dues, ...f.neuves].slice(0, 15);
+  const f = fileRev(), file = Array.isArray(choisies) ? choisies : [...f.ratees, ...f.dues, ...f.neuves].slice(0, 15);
   if (!file.length) { const h = (f.prochaine - Date.now()) / 36e5; el.innerHTML = `<div class="encadre"><p>${isFinite(h) ? `Nothing to review right now. Next question in about ${h < 24 ? Math.ceil(h) + ' h' : Math.ceil(h / 24) + ' days'}.` : 'Finish your first lesson to start reviewing.'}</p><a class="btn" href="#parcours">Learn something new</a></div>`; return; }
   let i = 0, bons = 0, rejoue = new Set();
   const montre = () => {
@@ -183,7 +183,7 @@ function vStats() {
   const faibles = Object.entries(S.qs).filter(([id, s]) => s[1] && /^[qhpg]:/.test(id)).map(([id, s]) => { const [t, l, k] = id.split(':'); return { q: t === 'q' ? L(l)?.quiz?.[k]?.q : t === 'h' ? H(l)?.quiz?.[k]?.q : t === 'p' ? `Who is ${P(l)?.nom}?` : `What does “${l}” mean?`, s, lien: t === 'q' ? 'lecon-' + l : t === 'h' ? 'histoire-' + l : t === 'p' ? 'perso-' + l : 'glossaire' }; }).filter(x => x.q && x.s[1] >= x.s[0]).sort((a, b) => b.s[1] - a.s[1]).slice(0, 8);
   const n = jourN(), jours = Array.from({ length: 14 }, (_, i) => J.jours[n - 13 + i] || [0, 0]), max = Math.max(1, ...jours.map(j => j[0])), tb = Object.values(S.qs).reduce((a, s) => a + s[0], 0), tf = Object.values(S.qs).reduce((a, s) => a + s[1], 0);
   const m = chap.filter(c => c.b + c.f >= 5).sort((a, b) => part100(a.b, a.b + a.f) - part100(b.b, b.b + b.f));
-  return `<a class="retour" href="#statut">← Status</a><h1>Statistics</h1><p class="chiffres"><span><b>${tb + tf ? part100(tb, tb + tf) + '%' : '–'}</b> right answers</span><span><b>${tb + tf}</b> answers</span><span><b>${duree(J.temps)}</b> played</span><span><b>${J.streak}</b> day streak</span></p>
+  return `<a class="retour" href="#statut">← Status</a><h1>Statistics</h1><p><a href="#semaine">Your week in review →</a></p><p class="chiffres"><span><b>${tb + tf ? part100(tb, tb + tf) + '%' : '–'}</b> right answers</span><span><b>${tb + tf}</b> answers</span><span><b>${duree(J.temps)}</b> played</span><span><b>${J.streak}</b> day streak</span></p>
     ${m.length > 1 ? `<p>Strongest: <b>${esc(m.at(-1).nom)}</b>. To work on: <b>${esc(m[0].nom)}</b>.</p>` : ''}
     <h2>Mastery by chapter</h2><p class="meta">A question is mastered when you got it right on 3 reviews in a row, spread over several days.</p>
     ${chap.map(c => `<div class="st-ch"><span>${esc(c.nom)}</span><b>${c.m}/${c.total}</b><div class="barre sysbar"><i style="width:${part100(c.m, c.total)}%"></i></div><small>${c.b + c.f ? `${part100(c.b, c.b + c.f)}% right over ${c.b + c.f} answer${c.b + c.f > 1 ? 's' : ''}` : 'Not started'}</small></div>`).join('')}
