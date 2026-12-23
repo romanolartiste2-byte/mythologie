@@ -792,3 +792,12 @@ img.px{object-position:50% 50%!important}
 @keyframes touchePx{25%{transform:translateX(9px)}50%{transform:translateX(-6px)}75%{transform:translateX(3px)}}@keyframes flashPx{0%,70%{opacity:1}100%{opacity:0}}
 .boss-img.scene.attaque img:first-child{animation:attaquePx .5s ease-out;transform-origin:50% 60%}@keyframes attaquePx{35%{transform:scale(1.22);filter:brightness(1.25) saturate(1.3)}}
 @media(prefers-reduced-motion:reduce){.boss-img.scene.touche,.boss-img.scene.attaque img:first-child{animation:none!important}}
+.ov-carte.dos .ov-dos{background:none;padding:0;border:0}.ov-dos img{width:100%;height:100%;border-radius:12px;object-fit:fill}
+.ov-paquet{--rc:#aeb8c4;position:relative;width:min(62vw,250px);aspect-ratio:264/384;padding:0;border:0;background:none;cursor:pointer;animation:flotte 2.4s ease-in-out infinite}
+.ov-paquet.r-uncommon{--rc:#5fc47a}.ov-paquet.r-rare{--rc:#4d9be6}.ov-paquet.r-epic{--rc:#a76bf0}.ov-paquet.r-legendary{--rc:#f0b43c}.ov-paquet.r-mythic{--rc:#ff5a4f}
+.ov-paquet span{position:absolute;inset:0;transition:transform .6s cubic-bezier(.3,.1,.6,1),opacity .6s}.ov-paquet span img{display:block;width:100%;height:100%}
+.ov-haut{clip-path:polygon(0 0,100% 0,100% 13%,92% 15%,84% 12.6%,76% 15%,68% 12.6%,60% 15%,52% 12.6%,44% 15%,36% 12.6%,28% 15%,20% 12.6%,10% 15%,0 13%);transform-origin:100% 14%}
+.ov-bas{clip-path:polygon(0 13%,10% 15%,20% 12.6%,28% 15%,36% 12.6%,44% 15%,52% 12.6%,60% 15%,68% 12.6%,76% 15%,84% 12.6%,92% 15%,100% 13%,100% 100%,0 100%)}
+.ov-lum{position:absolute;left:50%;top:14%;width:150%;height:70%;translate:-50% -50%;opacity:0;scale:.2;background:radial-gradient(closest-side,#fff,var(--rc) 35%,transparent);transition:opacity .35s .15s,scale .7s .15s}
+.ov-paquet.ouvre{animation:dechire .3s steps(5)}.ov-paquet.ouvre .ov-haut{transform:translate(38%,-46%) rotate(38deg);opacity:0}.ov-paquet.ouvre .ov-bas{transform:translateY(16%);opacity:0;transition-delay:.35s}.ov-paquet.ouvre .ov-lum{opacity:1;scale:1.25}
+@keyframes dechire{25%{translate:-5px 2px}50%{translate:6px -2px}75%{translate:-4px 1px}}

@@ -280,7 +280,7 @@ function ouverture(id, n, gratuit) {
   const cartes = []; for (let i = 0; i < n; i++) cartes.push(...ouvrirPaquet(pkInfo));
   cartes.sort((a, b) => RARETES.indexOf(a.c.rarete) - RARETES.indexOf(b.c.rarete)); // des plus communes aux plus rares, tous paquets confondus
   const reste = k => `${k ? `<b>${k}</b> card${k > 1 ? 's' : ''} left to flip` : 'Last card flipped'}<i style="--p:${(cartes.length - k) / cartes.length * 100}%"></i>`;
-  const ov = document.createElement('div'); ov.className = 'ouverture'; document.body.append(ov); son('paquet');
+  const ov = document.createElement('div'); ov.className = 'ouverture'; document.body.append(ov); if (CALME) son('paquet');
   let i = 0;
   const fin = () => {
     const nouv = cartes.filter(x => x.nouveau).length;
@@ -293,7 +293,7 @@ function ouverture(id, n, gratuit) {
   const montre = () => {
     if (i >= cartes.length) return fin();
     const x = cartes[i], ri = RARETES.indexOf(x.c.rarete);
-    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><span>${jMon()}</span><b>Mythbound</b></div></div>
+    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><img src="img/shop/dos-${MYTHO}.webp" width="400" height="560" alt="Card back"></div></div>
       <p class="ov-aide">Tap the card to flip it</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
     let vu = false;
@@ -304,7 +304,12 @@ function ouverture(id, n, gratuit) {
     ov.querySelector('#ovTout').onclick = fin;
     ov.querySelector('#ovEpic').onclick = () => { const k = cartes.findIndex((y, j) => j > i && RARETES.indexOf(y.c.rarete) >= 3); if (k < 0) return fin(); i = k; montre(); };
   };
-  montre();
+  if (CALME) return montre();
+  // le paquet se déchire ; la lumière qui s'échappe a la couleur de la meilleure carte
+  const im = visuP(th ? 'std' : pkInfo.id);
+  ov.innerHTML = `<p class="ov-compte">${n > 1 ? `<b>${n}</b> packs` : esc(pkInfo.nom || 'Standard pack')}</p><button class="ov-paquet r-${cartes[cartes.length - 1].c.rarete}" aria-label="Tear the pack open"><i class="ov-lum"></i><span class="ov-bas">${im}</span><span class="ov-haut">${im}</span></button><p class="ov-aide">Tap the pack to tear it open</p>`;
+  const pq = ov.querySelector('.ov-paquet'); pq.focus({ preventScroll: true });
+  pq.onclick = () => { if (pq.classList.contains('ouvre')) return; pq.classList.add('ouvre'); son('paquet'); setTimeout(() => { if (ov.isConnected) montre(); }, 850); };
 }
 
 const COL = { type: '', q: '', max: 60 };
