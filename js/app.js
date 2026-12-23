@@ -301,7 +301,7 @@ const B = id => (D.jeu.boss || []).find(b => b.id === id);
 const imgBoss = b => b.image || 'perso:' + b.perso;
 /* Scènes de combat en pixel art : -f image fixe, -h boss touché */
 const SCENES = new Set(['ymir', 'utgarda-loki', 'jormungand', 'fenrir', 'fafnir', 'glam', 'surt', 'nidhogg-reborn', 'kronos', 'python', 'hydra', 'polyphemus', 'sphinx', 'chimera', 'typhon', 'gigantes', 'skoll-hati', 'hyrrokkin', 'mokkurkalfi', 'hafgufa', 'grafvitnir-snakes', 'thjazi', 'lyngbakr', 'icelands-guardians', 'mara', 'garm', 'thrym', 'thora-serpent', 'lejre-beast', 'ladon', 'tityos', 'erinyes', 'otus-ephialtes', 'medusa', 'hundred-handers', 'thanatos', 'minotaur', 'talos', 'harpies', 'calydonian-boar', 'antaeus', 'trojan-sea-monster', 'laestrygonians', 'cerberus', 'scylla-charybdis', 'nidhogg']);
-const scene = (id, v = '') => SCENES.has(id) ? `<img class="scene-px" src="img/boss/${id === 'nidhogg' ? 'nidhogg-reborn' : id}${v || (matchMedia('(prefers-reduced-motion:reduce)').matches ? '-f' : '')}.webp" width="768" height="400" alt="">` : '';
+const scene = (id, v = '') => { if (!SCENES.has(id)) return ''; const n = id === 'nidhogg' ? 'nidhogg-reborn' : id; return v ? `<img class="scene-px" src="img/boss/${n}${v}.webp" width="768" height="400" alt="">` : vif(`img/anim/${n}.webp`, `img/boss/${n}-f.webp`, 'scene-px', 768, 400); };
 const icoBoss = (b, op) => { const s = scene(b.id, '-f'); return s && `<span class="nd-px ${op ? '' : 'loin'}">${s}</span>${op ? '' : '<em>🔒</em>'}`; };
 const cadreBoss = (id, sinon) => SCENES.has(id) ? `<div class="boss-img scene">${scene(id)}${scene(id, '-h')}</div>` : `<div class="boss-img">${sinon}</div>`;
 function bossOuvert(b) {
@@ -571,7 +571,7 @@ function vPerso(id) {
     ${f.enfants.length ? `<span class="fl">│</span><span class="lab">Children</span><div class="rang">${f.enfants.map(x => node(x)).join('')}</div>` : ''}</div>` : '';
   return `<a class="retour" href="#personnages">← Gods and creatures</a>
   <div class="fiche"><div>${figure('perso:' + p.id) || ph(p.id)}</div><div>
-    <div class="av-tete">${avatar(p.id, 'grand')}<div><p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}</div></div>
+    <div class="av-tete">${avatarVif(p.id, 'grand')}<div><p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}</div></div>
     ${p.autres_noms?.length ? `<p class="meta">Also known as: ${p.autres_noms.map(esc).join(', ')}</p>` : ''}
     <p><strong>${esc(p.role)}</strong></p>${fmt(p.resume)}
     ${p.attributs?.length ? `<h3>Attributes</h3><ul>${p.attributs.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}

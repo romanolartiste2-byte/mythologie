@@ -59,7 +59,7 @@ const resteBoost = () => Math.max(0, Math.ceil((J.boost - Date.now()) / 6e4));
 
 function etalHTML() {
   const m = MARCHAND(), jour = cartesDuJour();
-  return `<section class="echoppe e-${MYTHO}"><button class="ec-scene" data-parle aria-label="Talk to ${esc(m.nom)}"><img src="${matchMedia('(prefers-reduced-motion:reduce)').matches ? m.img.replace('.webp', '-f.webp') : m.img}" width="1280" height="548" alt="${esc(m.nom)} behind the counter of the shop"></button>
+  return `<section class="echoppe e-${MYTHO}"><button class="ec-scene" data-parle aria-label="Talk to ${esc(m.nom)}">${vif(m.img.replace('shop/', 'anim/m-'), m.img.replace('.webp', '-f.webp'), '', 1280, 548).replace('alt=""', `alt="${esc(m.nom)} behind the counter of the shop"`)}</button>
     <p class="ec-dit" aria-live="polite"><b>${esc(m.nom)}</b>${esc(ET.mot || paroles()[ET.dit % paroles().length])}</p>${trM().length ? '<p class="ec-rum"><button class="btn sec" data-rumeur>Ask for a rumour</button></p>' : ''}</section>
   <div class="ec-tete"><div><p class="sur">${esc(m.role)}</p><h1>${esc(m.nom)}’s shop</h1></div>
     <p class="ec-bourse"><b>${jMon()} ${J.bourse}</b> ${MON().nom} <span>·</span> <b>${jEcl()} ${eclats()}</b> ${ECL().nom}</p></div>

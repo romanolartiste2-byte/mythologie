@@ -140,5 +140,5 @@ html[data-mytho=nordique] .cx-tr i{background:#c8f2ff;box-shadow:0 0 0 2px rgba(
 @media (max-width:820px){.cx-outils small{font-size:11px}.cx-tq{flex:1 1 100%;font-size:14px;padding:6px 12px}.tr-im{height:150px}}
 @media (prefers-reduced-motion:reduce){.cx-tr i,.cx-tr.t-q::after{animation:none!important}}
 
-.tr-im .scene-px+.scene-px{position:absolute;inset:0;opacity:0}.tr-duel.coup .scene-px+.scene-px{animation:flashPx .42s steps(1)}.scene-px,.px-ic{image-rendering:pixelated}
+.tr-im .scene-px+.scene-px{position:absolute;inset:0;opacity:0}.tr-duel.coup .scene-px+.scene-px{animation:flashPx .42s ease-out}.scene-px,.px-ic{image-rendering:pixelated}
 @media (min-width:821px){.tr-duel .tr-im:has(.scene-px){height:200px}}

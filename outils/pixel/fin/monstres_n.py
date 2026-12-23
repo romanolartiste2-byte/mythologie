@@ -161,7 +161,7 @@ def tho(f,h=0):
     corps(s,[(176,60),(186,80),(150,92),(96,95),(40,90),(14,74),(30,58),(70,66),(110,72),(150,62),(160,40+b),(140,24+b),(116,28+b)],9.5,8.5,'verre','peste',-1,crete_='mousse',n=300)
     tete(s,112,32+b,1.55,-1,'verre',.05,.2 if h else .75+.25*S(f,1),None,'or','lin','mousse',ferme=h);s.meche((176,60),(172,48),(180,40),8,1.4,'verre',2.8);return s
 def tho_d(s,f):
-    [s.pose(((xx-x)/3.4)**2+((yy-y)/2)**2<1,'or',4+BB*2+(xx<x),1) for x,y in [(18+a*156,95+abs(a-.5)*5+c*5) for a,c in rr(3).random((46,2))]];g=rr(8+f//2).random((4,2));[s.px([18+a*150,17+a*150,19+a*150],[95+c*5]*3,R['or'][6]) for a,c in g]
+    [s.pose(((xx-x)/3.4)**2+((yy-y)/2)**2<1,'or',4+BB*2+(xx<x),1) for x,y in [(18+a*156,95+abs(a-.5)*5+c*5) for a,c in rr(3).random((46,2))]];g=rr(8+int(f)//2).random((4,2));[s.px([18+a*150,17+a*150,19+a*150],[95+c*5]*3,R['or'][6]) for a,c in g]
 def lej_f(f):
     s=ciel('nuit',4,1.1,90);etoiles(s,50,50);disque(s,150,22,14,'lin');halo(s,150,22,50,44,(140,160,220),.5);crete(s,76,8,'nuit',2,63);return s
 def lej(f,h=0):

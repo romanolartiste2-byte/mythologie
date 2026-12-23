@@ -447,7 +447,7 @@ def epx(C,A):
     O[::2,::2]=np.where(ok&(g==h_),g,k);O[::2,1::2]=np.where(ok&(h_==d),d,k);O[1::2,::2]=np.where(ok&(g==b),g,k);O[1::2,1::2]=np.where(ok&(b==d),d,k)
     a=O>0;O=np.maximum(O-1,0);return np.stack([O>>16,(O>>8)&255,O&255],2).astype(np.uint8),a
 def minois(s,cx,cy,k=1,p='chair',iris='or',lev='rouge',so='noir',ferme=0,dur=0,bouche=1,age=0,masc=0,v=None,**kw):
-    v=v or V0;C,A,q=tete_px(p,iris,lev,so,ferme,dur,age,masc,v,v.get('mots',()),**kw);f=k*Z;N=1
+    v=v or V0;ferme=ferme or bb.cligne(bb.CL['n']);bb.CL['n']+=1;C,A,q=tete_px(p,iris,lev,so,ferme,dur,age,masc,v,v.get('mots',()),**kw);f=k*Z;N=1
     while f>1.3*N and N<4: C,A=epx(C,A);N*=2
     f/=N;h,w=A.shape;H_,W_=int(round(h*f)),int(round(w*f))
     jy=np.minimum(((np.arange(H_)+.5)/f).astype(int),h-1);jx=np.minimum(((np.arange(W_)+.5)/f).astype(int),w-1);C=C[jy][:,jx];A=A[jy][:,jx]

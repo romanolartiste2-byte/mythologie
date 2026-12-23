@@ -3,14 +3,14 @@ from decor import *
 import brokk,hermes,njord as nj
 def compo(nom,f):
     """12 images"""
-    t=2*math.pi*f/12;b=1 if 3<=f<9 else 0;cl=f==10
+    t=2*math.pi*f/12;b=1 if 3<=f<9 else 0;cl=int(f)==10
     s={'brokk':nordique,'njord':noatun}.get(nom,grecque)(f%4)
     c=s.c
     if nom=='brokk': c=halo(c,38,96,120,100,(255,120,40),.62+.08*math.sin(t*3));c=ombre(c,(xx>150)&(yy<118),.8)
     if nom=='njord': c=ombre(c,(xx>161)&(yy<118),.88)
     s.c=c
     # ombre portee du personnage
-    p=brokk.brokk(b,cl,.5+.5*math.sin(t)) if nom=='brokk' else nj.njord(b,cl,.5+.5*math.sin(t)) if nom=='njord' else hermes.hermes(b,cl,1+(f//3)%2,max(0,math.sin(t)),f,[0,1,0,-1][(f//3)%4])
+    p=brokk.brokk(b,cl,.5+.5*math.sin(t)) if nom=='brokk' else nj.njord(b,cl,.5+.5*math.sin(t)) if nom=='njord' else hermes.hermes(b,cl,1+(int(f)//3)%2,max(0,math.sin(t)),f,math.sin(t))
     ox=4 if nom=='hermes' else 2
     m=np.zeros((H,W),bool);h=min(H,p.H);m[:h,ox+5:ox+5+p.W]=p.a[:h];s.c=ombre(s.c,m,.55)
     rg=np.random.default_rng(5);av=p.a.copy()

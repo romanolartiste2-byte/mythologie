@@ -9,6 +9,6 @@ def un(f):
     s.forme([(4,41),(44,41),(44,45),(4,45)],'or',2,lisse=False,amb=2.8)
     for x in(13,24,35): s.forme([(x-1.6,48),(x,46.4),(x+1.6,48),(x,49.6)],'rouge',1.5,amb=3.4)
     s.forme([(17,54),(31,54),(33,59),(15,59)],'bronze',3,lisse=False,amb=1.8)
-    a=np.dstack([s.c,s.a.astype(np.uint8)*255]);return Image.fromarray(a,'RGBA').resize((s.PW*2,s.PH*2),0)
-L=[un(f) for f in range(8)];D=sys.argv[1]
-L[0].save(D+'/flamme.webp',save_all=True,append_images=L[1:],duration=120,loop=0,lossless=True,quality=80,method=6);L[1].save(D+'/flamme-f.webp',lossless=True,quality=90,method=6)
+    a=np.dstack([s.c,s.a.astype(np.uint8)*255]);return Image.fromarray(a,'RGBA').resize((s.PW,s.PH),0)
+L=[un(i*8/40) for i in range(40)];D=sys.argv[1]
+L[0].save(D+'/f-flamme.webp',save_all=True,append_images=L[1:],duration=33,loop=0,lossless=True,quality=80,method=4)

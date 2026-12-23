@@ -54,9 +54,9 @@ def hermes(b=0,cl=False,g=0,piece=0.,ro=0,bat=0):
     for k,(x,y) in enumerate(((172,79),(169.5,77.5),(166,77))): s.forme(capsule((166.5-k*2,87+.8*k),(x,y),2.3,1.9),'chair',2.4,amb=2.6)
     s.forme(capsule((155,88),(154,79),2.5,2),'chair',2.6,amb=2.8)
     # drachme qui tourne au-dessus de la paume
-    yc=70-10*piece;w=[5.5,4,1.4,4][ro%4];O=R['or'];yy,xx=np.mgrid[0:s.H,0:s.W]+.5;m=((xx-162)/w)**2+((yy-yc)/5.5)**2<1;s.pose(m,'or',s.vol(m,3,amb=3,force=3.4),1)
+    yc=70-10*piece;w=float(np.interp(ro%4,range(5),[5.5,4,1.4,4,5.5]));O=R['or'];yy,xx=np.mgrid[0:s.H,0:s.W]+.5;m=((xx-162)/w)**2+((yy-yc)/5.5)**2<1;s.pose(m,'or',s.vol(m,3,amb=3,force=3.4),1)
     if w>3: s.texte(int(162-2),int(yc-2),'.kk.\nk..k\nkkkk\nk...\n.kk.',{'k':O[2]})
-    for (x,y) in ((162+int(w)+3,yc-6),(162-int(w)-4,yc+3),(163,yc-10)) if ro%2==0 else ((162+int(w)+2,yc+4),(162-int(w)-3,yc-5)): s.texte(int(x)-1,int(y)-1,'.o.\noho\n.o.',{'o':O[5],'h':O[6]})
+    for (x,y) in ((162+int(w)+3,yc-6),(162-int(w)-4,yc+3),(163,yc-10)) if int(ro)%2==0 else ((162+int(w)+2,yc+4),(162-int(w)-3,yc-5)): s.texte(int(x)-1,int(y)-1,'.o.\noho\n.o.',{'o':O[5],'h':O[6]})
     # ---- caducee
     x=21;aile(s,x+1,17,1,25,'or',5,-34,17,bat,4.6);aile(s,x-1,17,-1,20,'or',5,-34,17,bat,4.6)
     serpents(s,x,27,82,10,g)

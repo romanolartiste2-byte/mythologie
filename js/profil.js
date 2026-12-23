@@ -5,7 +5,7 @@ const pj = (n, m) => `${n} ${m}${n === 1 ? '' : 's'}`;
 
 function vTete() {
   const { L: lv, x, n } = niveau(), r = rang(lv), proch = (D.rangs[MYTHO] || []).find(k => k.niveau > lv), g = grade(lv);
-  return `<header class="pf-tete syswin"><div class="pf-id"><div class="pf-av"><button data-portrait aria-label="Choose your portrait">${J.av ? avatar(J.av) : '<span>+</span>'}</button><button class="g g-${teinteG(g)}" data-grades aria-label="Hunter grade ${g}. What is it?">${g}</button></div>
+  return `<header class="pf-tete syswin"><div class="pf-id"><div class="pf-av"><button data-portrait aria-label="Choose your portrait">${J.av ? avatarVif(J.av) : '<span>+</span>'}</button><button class="g g-${teinteG(g)}" data-grades aria-label="Hunter grade ${g}. What is it?">${g}</button></div>
       <div><p class="st-nom"><input id="nomJ" maxlength="24" value="${esc(J.nom)}" placeholder="Name your hunter" aria-label="Hunter name"></p>${J.titre ? `<p class="st-rang"><em>“${esc(J.titre)}”</em></p>` : ''}
       <p class="pf-r"><b>${esc(r.nom)}</b><span>${esc(r.desc)}</span></p></div></div>
     <div class="pf-xp"><p><span>Level <b>${lv}</b></span><small>${lv < LMAX ? `${x} / ${n} XP` : 'MAX'}</small></p><div class="barre sysbar"><i style="width:${n ? x / n * 100 : 100}%"></i></div>${proch ? `<small>Next rank: <b>${esc(proch.nom)}</b> at level ${proch.niveau}</small>` : ''}</div>
@@ -18,7 +18,7 @@ function vSerie() {
   const date = k => new Date(Date.now() - (j - k) * 864e5), lundi = j - (date(j).getDay() + 6) % 7, plein = k => J.parf?.[k] || (J.last != null && k <= J.last && k > J.last - s);
   const cases = Array.from({ length: 35 }, (_, i) => { const k = lundi - 28 + i, c = k > j ? 'futur' : plein(k) ? 'plein' : J.jours[k]?.[0] ? 'joue' : 'vide', t = { futur: 'to come', plein: 'streak day', joue: 'played, quests not finished', vide: 'no play recorded' }[c]; return `<li class="${c}${k === j ? ' auj' : ''}" title="${date(k).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}: ${t}"><span>${date(k).getDate()}</span></li>`; }).join('');
   const mot = d.penalite && !d.penalite.fait ? 'You missed a day. Clear a gate without losing a heart to save your streak.' : fait ? 'Today is safe. Come back tomorrow to keep the fire alive.' : `${pj(reste, 'daily quest')} left today to ${s ? `reach ${pj(s + 1, 'day')}` : 'light the fire'}.`;
-  return `<section class="syswin pf-serie" aria-labelledby="serT"><p class="sys-h" id="serT">◆ SYSTEM · STREAK</p><div class="pf-feu ${fait ? '' : s ? 'attend' : 'eteint'}"><img src="img/shop/flamme${s && !matchMedia('(prefers-reduced-motion:reduce)').matches ? '' : '-f'}.webp" width="192" height="240" alt=""><div><b>${s}</b><span>day${s === 1 ? '' : 's'} in a row</span><small>Best: ${pj(J.best, 'day')}</small></div></div>
+  return `<section class="syswin pf-serie" aria-labelledby="serT"><p class="sys-h" id="serT">◆ SYSTEM · STREAK</p><div class="pf-feu ${fait ? '' : s ? 'attend' : 'eteint'}">${s ? vif('img/anim/f-flamme.webp', 'img/shop/flamme-f.webp', '', 192, 240) : '<img src="img/shop/flamme-f.webp" width="192" height="240" alt="">'}<div><b>${s}</b><span>day${s === 1 ? '' : 's'} in a row</span><small>Best: ${pj(J.best, 'day')}</small></div></div>
     <p class="pf-mot ${fait ? 'ok' : ''}">${mot}</p>
     ${but ? `<div class="pf-but"><p><span>Next goal: <b>${but} days</b></span><small>${but - s} to go</small></p><div class="barre sysbar"><i style="width:${(s - avant) / (but - avant) * 100}%"></i></div></div>` : ''}
     <ol class="pf-jt" aria-hidden="true">${['M', 'T', 'W', 'T', 'F', 'S', 'S'].map(x => `<li>${x}</li>`).join('')}</ol><ol class="pf-cal">${cases}</ol>
@@ -69,7 +69,7 @@ app.addEventListener('click', e => {
   if (e.target.closest('[data-portrait]')) {
     d.innerHTML = `<button class="cx-x" data-pt-x aria-label="Close">✕</button><h2>Choose your portrait</h2><p class="meta">Characters of ${MYTHOS[MYTHO]} mythology. Switch mythology to see the others.</p><div class="pf-gal">${D.personnages.map(p => `<button data-pt="${esc(p.id)}" class="${J.av === p.id ? 'on' : ''}" aria-pressed="${J.av === p.id}">${avatar(p.id)}<span>${esc(p.nom)}</span></button>`).join('')}</div>`; d.showModal(); return;
   }
-  const p = e.target.closest('[data-pt]'); if (p) { J.av = p.dataset.pt; saveJ(); d.close(); document.querySelector('[data-portrait]').innerHTML = avatar(J.av); return; }
+  const p = e.target.closest('[data-pt]'); if (p) { J.av = p.dataset.pt; saveJ(); d.close(); document.querySelector('[data-portrait]').innerHTML = avatarVif(J.av); return; }
   if (e.target === d || e.target.closest('[data-pt-x]')) d.close();
 });
 app.addEventListener('keydown', e => {

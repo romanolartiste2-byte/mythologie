@@ -4,7 +4,7 @@ S=lambda f,k=0:math.sin(f*math.pi/4+k)
 def jormungand_f(f):
     s=ciel('mer',4.6,1.3,60);crete(s,60,10,'nuit',2,3)
     for k,(x,y,l) in enumerate(((30,14,40),(110,9,50),(168,20,36),(70,24,30))): m=(((xx-x-2*S(f,k))/l)**2+((yy-y)/6)**2<1);s.pose(m,'nuit',2.6+(yy<y)*1.2+BB,0)
-    if f in(2,3): 
+    if 2<=f<4: 
         for d,c in((1,R['givre'][3]),(0,R['givre'][6])): s.ligne([(150+d,0),(143+d,16),(149+d,20),(138+d,40),(144+d,43),(136+d,60)],c)
     s.pose(yy>58,'mer',2.4+.02*(yy-58)+1.5*(np.sin(yy*1.5+np.sin(xx*.17+f*math.pi/4)*2)>.7),0);return s
 def jormungand(f,h=0):
@@ -65,7 +65,7 @@ def fafnir(f,h=0):
     # heaume de terreur : cercle d'or sur le crane
     q=tr(76,38+d,1.9,-1,.1)([(-9,-6.6),(-4,-11),(2,-10.4),(6.6,-6),(3,-7),(-3,-8)]);s.forme(q,'or',3,amb=2.6);s.px([q[1][0],q[2][0]],[q[1][1]+2,q[2][1]+2],R['glace'][5])
     if not h:
-        for i in range(8): u=(i/8+f/8)%1;x=44-40*u;y=52+d+8*u+3*math.sin(i*2+f);m=(xx-x)**2+(yy-y)**2<(2+6*u)**2;s.pose(m&~s.a&(BB>-.25+.5*u),'mousse',4.5-2*u,0)
+        for i in range(8): u=(i/8+f/8)%1;x=44-40*u;y=52+d+8*u+3*math.sin(i*2+f*math.pi/4);m=(xx-x)**2+(yy-y)**2<(2+6*u)**2;s.pose(m&~s.a&(BB>-.25+.5*u),'mousse',4.5-2*u,0)
     return s
 def tresor(s,f):
     g=rr(6);l=84-10*np.exp(-((xx-150)/40)**2)-6*np.exp(-((xx-20)/30)**2);m=yy>l;s.pose(m,'or',2.4,1)
@@ -74,7 +74,7 @@ def tresor(s,f):
         y=l[0,min(l.shape[1]-1,int(x*Z))]+b*(H-l[0,min(l.shape[1]-1,int(x*Z))])+1;q=((xx-x)/3.2)**2+((yy-y)/1.6)**2<1;s.pose(q,'or',3+1.4*(xx<x)+.9*(yy<y),1)
     for x,y,r in((30,82,'rouge'),(140,80,'glace'),(166,84,'verre'),(70,90,'violet')): s.forme([(x-4,y),(x,y-4),(x+4,y),(x,y+5)],r,3,lisse=False,amb=2.6)
     s.forme([(150,70),(164,70),(161,78),(158,80),(162,84),(152,84),(156,80),(153,78)],'or',3,lisse=False,amb=2.6)
-    x,y=[(44,86),(112,92),(176,80),(90,95)][f//2];s.texte(x-2,y-2,'..a..\n..b..\nabcba\n..b..\n..a..',{'a':R['or'][4],'b':R['or'][6],'c':R['lin'][6]})
+    x,y=[(44,86),(112,92),(176,80),(90,95)][int(f)//2];s.texte(x-2,y-2,'..a..\n..b..\nabcba\n..b..\n..a..',{'a':R['or'][4],'b':R['or'][6],'c':R['lin'][6]})
 def nidhogg_f(f):
     s=ciel('verre',4.8,1.2,64);disque(s,40,40,13,'or',5.5);halo(s,40,40,60,50,(230,220,120),.45);crete(s,66,26,'nuit',2.4,12,9);crete(s,80,10,'mousse',2.2,13);sol(s,86,'mousse',3.4);return s
 def nidhogg(f,h=0):
@@ -116,7 +116,8 @@ def marais(s,f):
 def rien(s,f): pass
 BETES={'jormungand':(jormungand_f,jormungand,ecume),'fenrir':(fenrir_f,fenrir,rien),'fafnir':(fafnir_f,fafnir,tresor),'nidhogg-reborn':(nidhogg_f,nidhogg,rien),'python':(python_f,python,rien),'hydra':(hydra_f,hydra,marais)}
 def compose(D,k,f,h=0):
-    F,C,V=D[k];s=F(f);p=C(f,h);m=np.roll(p.a,(int(2*Z),int(4*Z)),(0,1))&~p.a;s.c[m]=(s.c[m]*.55).astype(np.uint8)
+    import bb
+    bb.CL.update(f=f,n=0);F,C,V=D[k];s=F(f);p=C(f,h);m=np.roll(p.a,(int(2*Z),int(4*Z)),(0,1))&~p.a;s.c[m]=(s.c[m]*.55).astype(np.uint8)
     if h: 
         e=p.a;s.c[e]=np.clip(p.c[e]*.55+np.array([255,235,215])*.45,0,255).astype(np.uint8)
     else: s.c[p.a]=p.c[p.a]

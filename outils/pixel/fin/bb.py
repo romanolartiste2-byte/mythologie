@@ -35,7 +35,7 @@ def flammes(s,x0,x1,y,h,f,n=9,seed=1,r='braise'):
     g=rr(seed)
     for c in range(2):
         for k in range(n):
-            x=x0+(x1-x0)*(k+.5)/n;ph=f*math.pi/4+k*2.3+c;hh=h*(.55+.45*g.random())*(1-.4*c)*(1+.16*math.sin(ph));w=(x1-x0)/n*(1.3-.4*c)
+            x=x0+(x1-x0)*(k+.5)/n;ph=f*math.pi/2+k*2.3+c;hh=h*(.55+.45*g.random())*(1-.4*c)*(1+.16*math.sin(ph));w=(x1-x0)/n*(1.3-.4*c)
             s.meche((x,y+2),(x+4*math.sin(ph+1),y-hh*.5),(x+3*math.sin(ph),y-hh),w,1,r,(2.2 if k%2 else 3) if not c else 4.8,0)
 def braises(s,n,f,r='braise',seed=9,ym=96,sens=-1):
     for k,(a,b,c) in enumerate(rr(seed).random((n,3))):
@@ -65,7 +65,10 @@ def corps(s,P,w0,w1,r,ventre=None,cote=1,ecail=True,amb=1.9,crete_=None,n=170,to
     return Q
 def tr(x,y,k,sx,a=0):
     c,q=math.cos(a),math.sin(a);return lambda P:[(x+sx*(px_*c-py*q)*k,y+(px_*q+py*c)*k) for px_,py in P]
+CL={'f':1.,'n':0} # clignement : image en cours, rang du visage
+def cligne(n=0): a=2.4+(n*1.9)%4.2;return a<=CL['f']<a+.55
 def oeil(s,x,y,r,k=1,ferme=False):
+    ferme=ferme or cligne()
     if ferme: s.ligne([(x-2.4*k,y),(x,y+.9*k),(x+2.4*k,y+.3)],R['noir'][0]);return
     dx,dy=(xx-x)/(2.7*k),(yy-y)/(1.9*k);d=dx*dx+dy*dy;s.pose(d<1,r,3.4+1.9*(1-d)+.9*(dy>.2)+.5*np.sin(np.arctan2(dy,dx)*9)*(d>.25),1);s.pose((np.abs(xx-x)<.42*k*(1-dy*dy)+.12)&(d<1),'noir',1.,0);s.pose(d>0,'noir',1.,0) if 0 else None
     s.pose(np.hypot(xx-x+.95*k,yy-y+.75*k)<.42*k,'lin',6.,0);s.pose((d<1.5)&(d>1)&(dy<-.25),'noir',1.,0)
@@ -95,7 +98,7 @@ def tete(s,x,y,k,sx,r,a=0,g=.5,cornes=None,oe='braise',ventre='lin',cr=None,ferm
     q=F([(1.4,-3.4)])[0];oeil(s,q[0],q[1],oe,max(.8,k*.9),ferme);s.ligne(F([(-3,-6.6),(1,-5.6),(5.5,-3.6)]),R[r][0] if isinstance(r,str) else r[0])
 def visage_roc(s,cx,cy,k,r,oe='braise',ferme=False,gueule=.4,ton=0,larg=1.,sourcil=None,dents='lin',cyclope=False,nez=1.,hum=None,cle=''):
     """grande tete de geant de face, k=1 : 34 px de large"""
-    hum=r in('hale','chair','terre','cuir','peau') if hum is None else hum
+    hum=r in('hale','chair','terre','cuir','peau') if hum is None else hum;ferme=ferme or cligne(CL['n']);CL['n']+=1
     from visages import fiche;v=fiche(cle);fw,fp,fm,fc,fl=v['fo_'];nez=nez*v['nw'];ew,eh,nl,bt,es=v['ew'],v['eh'],v['nl'],v['bt'],v['es'];bi=v['bi']
     P=R[r];F=lambda q:[(cx+a*k*larg,cy+b*k) for a,b in q];M=lambda q:[(-a,b) for a,b in q][::-1]
     s.forme(F([(-13*fw,-17),(0,-20),(13*fw,-17),(17*fw,-7),(16*fp,4),(12*fm,14*fl),(6*fc,20*fl),(-6*fc,20*fl),(-12*fm,14*fl),(-16*fp,4),(-17*fw,-7)]),r,13*k,amb=2.1+ton,force=4.3)

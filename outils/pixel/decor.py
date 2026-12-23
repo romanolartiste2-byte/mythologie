@@ -81,12 +81,12 @@ def etal_n(s,rg):
 def grecque(f=0):
     rg=np.random.default_rng(21);s=Toile(W,H);s.a[:]=True;s.pose(yy>0,'nuit',5.6-4.2*(1-yy/100)+B[(yy-.5).astype(int)%4,(xx-.5).astype(int)%4]*.9,0)
     st=rg.random((70,2))
-    for a,b in st: x,y=int(a*W),int(b*70);s.px([x],[y],R['nuit'][6] if (x+f)%5 else R['lin'][5])
+    for a,b in st: x,y=int(a*W),int(b*70);s.px([x],[y],R['nuit'][6] if (x+int(f))%5 else R['lin'][5])
     m=((xx-252)**2+(yy-60)**2)<13**2 if False else ((xx-205)**2+(yy-62)**2)<12**2;s.pose(m,'lin',4.6+np.where((xx-201)**2+(yy-58)**2<60,1.2,0)-np.where(((xx-209)**2+(yy-66)**2)<14,1.2,0)-np.where(((xx-202)**2+(yy-67)**2)<6,1,0),0)
     # montagnes, temple, mer
     for a,b,t,seed in((92,20,2.4,1),(99,13,1.4,2)):
         r2=np.random.default_rng(seed+30);l=a-b*np.abs(np.interp(np.arange(W),np.linspace(0,W,14),r2.random(14)));l=l-3*np.interp(np.arange(W),np.linspace(0,W,60),r2.random(60));m=yy>l[None,:];s.pose(m,'nuit',t+.8*(yy-l[None,:]<1.5),0)
-    m=yy>100;s.pose(m,'mer',2+1.6*(nd.gaussian_filter(rg.random((H,W)),(.4,4))>.53)+2.4*(np.abs(xx-205+2*np.sin(yy*2+f*1.6))<(yy-98)*.55)*((yy.astype(int)+f)%2==0),0)
+    m=yy>100;s.pose(m,'mer',2+1.6*(nd.gaussian_filter(rg.random((H,W)),(.4,4))>.53)+2.4*(np.abs(xx-205+2*np.sin(yy*2+f*1.6))<(yy-98)*.55)*((yy.astype(int)+int(f))%2==0),0)
     for x in(226,): 
         for k in range(5): s.ligne([(x+k*4,84),(x+k*4,91)],R['marbre'][4])
         s.ligne([(x-2,91),(x+18,91)],R['marbre'][4]);s.ligne([(x-2,83),(x+18,83)],R['marbre'][5]);s.ligne([(x-1,82),(x+8,79),(x+17,82)],R['marbre'][4])
@@ -126,7 +126,7 @@ def noatun(f=0):
     A=(xx<150)&(yy>9)&(yy<118)
     s.pose(A,'nuit',np.clip(1.6+(yy/84)*4.6+bb*.9,1,6),0)
     au=A&(yy>58);s.pose(au,'terre',np.clip(1.8+(yy-58)/22*3.2+bb*1.1,1,6),0);tr=A&(yy>50)&(yy<=58+bb*7)&(yy>52+bb*7);s.pose(tr,'nuit',np.full((H,W),5.),0)
-    for a,b in rg.random((26,2)): s.px([int(a*148)],[int(10+b*34)],R['lin'][5] if (int(a*99)+f)%4 else R['nuit'][6])
+    for a,b in rg.random((26,2)): s.px([int(a*148)],[int(10+b*34)],R['lin'][5] if (int(a*99)+int(f))%4 else R['nuit'][6])
     for (cx_,cy,l) in((30,60,20),(118,54,24),(70,66,16),(142,66,12)):
         m=A&((((xx-cx_)/l)**2+((yy-cy)/2.2)**2)<1);s.pose(m,'terre',np.where(yy<cy,3.2,5.4),0)
     # soleil bas et fjord
@@ -134,9 +134,9 @@ def noatun(f=0):
     for a0,b0,t,sd in((82,22,2.2,3),(86,12,1.2,4)):
         r2=np.random.default_rng(sd);X=np.arange(W);pr=np.interp(X,np.linspace(0,150,12),r2.random(12))*(.35+np.abs(X-52)/110);l=a0-b0*pr-3*np.interp(X,np.linspace(0,150,50),r2.random(50));m=A&(yy>l[None,:])&(yy<88);s.pose(m,'nuit',t+1.3*(yy-l[None,:]<1.4),0)
     m=A&(yy>=86);w=np.sin(yy*1.9+f*math.pi/2+np.sin(xx*.21)*1.5);s.pose(m,'mer',1.9+.03*(yy-86)+1.1*(w>.55),0)
-    r=m&(np.abs(xx-47+2*np.sin(yy*1.7+f*1.6))<3+(yy-86)*.28)&((yy.astype(int)+f)%2==0);s.pose(r,'braise',np.where(yy<98,5,4.),0)
+    r=m&(np.abs(xx-47+2*np.sin(yy*1.7+f*1.6))<3+(yy-86)*.28)&((yy.astype(int)+int(f))%2==0);s.pose(r,'braise',np.where(yy<98,5,4.),0)
     # proue sculptee d'un navire a quai
-    oy=[0,0,1,1][f]
+    oy=[0,0,1,1][int(f)]
     s.forme([(128,60+oy),(130,44+oy),(127,33+oy),(131,24+oy),(138,20+oy),(144,24+oy),(141,30+oy),(138,36+oy),(141,48+oy),(143,62+oy)],'brun',5,amb=2.2)
     s.meche((137,17+oy),(143,14+oy),(148,15+oy),4,1,'or',3.4)
     s.forme([(127,27+oy),(133,26+oy),(139,27+oy),(136,32+oy),(128,34+oy),(120,35+oy),(121,32+oy)],'brun',3,amb=1.8)
@@ -157,7 +157,7 @@ def noatun(f=0):
     for x in(174,292): s.forme([(x-2,97),(x+2,97),(x+2,106),(x-2,102)],'fer',2,lisse=False,amb=1.6)
     bouclier(s,184,74,17,False)
     # balance de marchand
-    s.forme([(228,64),(231,64),(231,91),(228,91)],'or',2,lisse=False,amb=2.4);s.forme([(222,89),(237,89),(237,92),(222,92)],'or',2,lisse=False,amb=2.2);b=[0,1,0,-1][f]
+    s.forme([(228,64),(231,64),(231,91),(228,91)],'or',2,lisse=False,amb=2.4);s.forme([(222,89),(237,89),(237,92),(222,92)],'or',2,lisse=False,amb=2.2);b=[0,1,0,-1][int(f)]
     s.ligne([(213,64+b),(229,62),(246,64-b)],R['or'][5]);s.ligne([(213,65+b),(229,63),(246,65-b)],R['or'][2])
     for x,o in((213,b),(246,-b)):
         s.ligne([(x,65+o),(x-6,78+o)],R['or'][3]);s.ligne([(x,65+o),(x+6,78+o)],R['or'][3]);q=(((xx-x)/8)**2+((yy-(78+o))/5)**2<1)&(yy>78+o);s.pose(q,'or',s.vol(q,4,amb=2.2),1)
