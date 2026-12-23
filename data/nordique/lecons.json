@@ -3505,7 +3505,7 @@
       },
       {
         "titre": "The Temple at Uppsala",
-        "texte": "Around 1070 a German churchman, **Adam of Bremen**, described a great temple at **Uppsala** in Sweden. He says that it was rich with gold and held statues of Thor, Odin and Frey. Every nine years there was a great festival, with sacrifices of animals and also of people.\n\nHistorians use this text with care. Adam was writing a church history, and he saw pagan worship as an enemy. His sources were of very uneven quality, and some details may be borrowed or exaggerated.\n\nMost scholars accept that there was an important cult place at Uppsala. What exactly stood there, and what happened inside, is still debated."
+        "texte": "Around 1070 a German churchman, **Adam of Bremen**, described a great temple at **Uppsala** in Sweden. He says that it was rich with gold and held statues of Thor, Odin and Frey. Every nine years there was a great festival, with sacrifices of animals and also of people.\n\nHistorians use this text with care. Adam was writing a church history, and he saw pagan worship as an enemy. He does not say that he went there: for the bodies hanging in the sacred grove, he repeats what a Christian had told him. His sources were of very uneven quality, and some details may be borrowed or exaggerated.\n\nMost scholars accept that there was an important cult place at Uppsala. What exactly stood there, and what happened inside, is still debated."
       }
     ],
     "a_retenir": [
@@ -3583,7 +3583,7 @@
       "Heimskringla, Saga of Hakon the Good, ch. 14 onwards (ch. 16-19 in Laing's translation)",
       "Heimskringla, Ynglinga saga ch. 8",
       "Eyrbyggja saga ch. 4",
-      "Adam of Bremen, Gesta Hammaburgensis ecclesiae pontificum (c. 1070)"
+      "Adam of Bremen, Gesta Hammaburgensis ecclesiae pontificum 4.26-27 (c. 1070)"
     ],
     "fiction": [
       {
@@ -3713,7 +3713,7 @@
       },
       {
         "titre": "The Ship at Oseberg",
-        "texte": "In 1904 archaeologists began to open a mound at **Oseberg** in Norway. Inside lay a fine oak ship, more than 21 metres long. It was buried in 834.\n\nTwo women rested in it, one of them about eighty years old. With them were a carved wagon, sledges, beds, kitchen things and fine textiles. Robbers had been there long before, and no precious metal was left.\n\nWho were the two women? A queen has been suggested, but nobody knows."
+        "texte": "In 1904 archaeologists began to open a mound at **Oseberg** in Norway. Inside lay a fine oak ship, more than 21 metres long. It was buried in 834.\n\nTwo women rested in it, one of them old, between about seventy and eighty. With them were a carved wagon, sledges, beds, kitchen things and fine textiles. Robbers had been there long before, and very little precious metal was left.\n\nWho were the two women? A queen has been suggested, but nobody knows."
       },
       {
         "titre": "A Traveller on the Volga",
@@ -3750,7 +3750,7 @@
           "A single child"
         ],
         "bonne": 1,
-        "explication": "One of them was about eighty years old."
+        "explication": "One of them was old, between about seventy and eighty."
       },
       {
         "q": "Where did Ibn Fadlan see a Rus funeral?",
@@ -3800,7 +3800,7 @@
     "sources": [
       "Heimskringla, preface and Ynglinga saga ch. 8",
       "Snorri, Gylfaginning ch. 49 (Baldr's funeral)",
-      "Ahmad ibn Fadlan, account of the Rus (922)",
+      "Ahmad ibn Fadlan, account of the Rus (922); English translation by James Montgomery, Journal of Arabic and Islamic Studies 3 (2000)",
       "Museum of the Viking Age, Oslo (the Oseberg ship); further reading: Neil Price, Children of Ash and Elm (2020)"
     ],
     "fiction": [
