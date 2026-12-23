@@ -205,7 +205,7 @@ function vGlossaire() {
 }
 function listeGlo(t) {
   const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), g = (PL().glossaire || []).filter(x => plat(x.mot + ' ' + x.original + ' ' + x.sens).includes(plat(t))).sort((a, b) => a.mot.localeCompare(b.mot));
-  return g.length ? `<dl class="glo">${g.map(x => `<div><dt>${esc(x.mot)}${x.original !== x.mot ? ` <span>${esc(x.original)}</span>` : ''} <em>${esc(x.pron)}</em></dt><dd>${esc(x.sens)} <a href="#${esc(x.lien)}">See more</a></dd></div>`).join('')}</dl>` : '<p>No word matches your search.</p>';
+  return g.length ? `<dl class="glo">${g.map(x => `<div><dt>${esc(x.mot)}${x.original !== x.mot ? ` <span>${esc(x.original)}</span>` : ''} <em>${esc(x.pron)}</em>${boutonVoix(x.mot, MYTHO === 'nordique' ? x.original : '')}</dt><dd>${esc(x.sens)} <a href="#${esc(x.lien)}">See more</a></dd></div>`).join('')}</dl>` : '<p>No word matches your search.</p>';
 }
 app.addEventListener('input', e => { if (e.target.id === 'gloQ') document.getElementById('gloL').innerHTML = listeGlo(e.target.value); });
 

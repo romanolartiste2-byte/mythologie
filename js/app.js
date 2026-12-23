@@ -408,7 +408,7 @@ function combat(b, t, modif) {
       const deja = modif ? S.defi?.jour === jourN() : t <= avant; // déjà gagné : un quart de l'XP
       gain = 80 * (t + 1) * (deja ? .25 : 1); if (deja) extra += '<p class="meta">Already cleared: a quarter of the XP.</p>'; mon = 25 * (t + 1); J.total.boss++;
       if (!modif) {
-        if (t > avant) J.gates[cle] = t;
+        if (t > avant) J.gates[cle] = t; (J.dernierBoss ??= {})[MYTHO] = b.id;
         const rk = b.id + ':' + t; if (!S.records[rk] || duree < S.records[rk]) { if (S.records[rk]) extra += `<p>⏱ New record: <b>${chrono(duree)}</b> (was ${chrono(S.records[rk])})</p>`; S.records[rk] = duree; }
       }
       if (!J.titres.includes(b.titre)) { J.titres.push(b.titre); if (!J.titre) J.titre = b.titre; extra += `<p>New title unlocked: <b>“${esc(b.titre)}”</b></p>`; notif('Title acquired', `“${esc(b.titre)}”`); }
@@ -593,7 +593,7 @@ function vPerso(id) {
     ${f.enfants.length ? `<span class="fl">│</span><span class="lab">Children</span><div class="rang">${f.enfants.map(x => node(x)).join('')}</div>` : ''}</div>` : '';
   return `<a class="retour" href="#personnages">← Gods and creatures</a>
   <div class="fiche"><div>${figure('perso:' + p.id) || ph(p.id)}</div><div>
-    <p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>
+    <p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}
     ${p.autres_noms?.length ? `<p class="meta">Also known as: ${p.autres_noms.map(esc).join(', ')}</p>` : ''}
     <p><strong>${esc(p.role)}</strong></p>${fmt(p.resume)}
     ${p.attributs?.length ? `<h3>Attributes</h3><ul>${p.attributs.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
