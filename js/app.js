@@ -221,7 +221,7 @@ function panneauQuetes() {
 function majHud() {
   const h = document.getElementById('hud'); if (!h || !D.rangs[MYTHO]) return;
   const { L, x, n } = niveau();
-  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv"><i>Lv.</i>${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${MON().ico}${J.bourse < 1e4 ? J.bourse : (J.bourse / 1e3).toFixed(J.bourse < 1e5 ? 1 : 0) + 'k'}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
+  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv"><i>Lv.</i>${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${jMon()}${J.bourse < 1e4 ? J.bourse : (J.bourse / 1e3).toFixed(J.bourse < 1e5 ? 1 : 0) + 'k'}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
 }
 
 // Explication des lettres
@@ -256,7 +256,7 @@ function vStatut() {
     <h2>Settings</h2><p>Parallels with games, films and books (shown apart from the real story, with links to character designs): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSync()}${panneauSave()}${panneauHorsLigne()}
     <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
     <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${J.bourse} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
-    <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${MON().ico}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
+    <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${jMon()}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
     <h2>Records</h2><p><a class="btn sec" href="#stats">My statistics</a></p><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
   </section>${panneauQuetes()}
   <h2>The ranks</h2><ol class="rangs">${(D.rangs[MYTHO] || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
@@ -416,7 +416,7 @@ function combat(b, t, modif) {
     }
     saveJ(); gainXP(gain); const mg = gagnerMonnaie(mon, true); verifRunes(); verifSucces();
     zone.innerHTML = `<div class="fin-l ${gagne ? 'gagne' : ''}"><p class="sys-h">◆ SYSTEM</p><h1>${gagne ? 'Gate cleared' : 'You fell'}</h1>
-      <p>${gagne ? `${esc(b.nom)} is defeated at rank ${TIERS[t]} in ${chrono(duree)}.` : `${esc(b.nom)} still stands with ${C.hp} HP.`} Best combo ×${C.bestCombo}. +${gain} XP · +${mg} ${MON().ico}</p>${extra}
+      <p>${gagne ? `${esc(b.nom)} is defeated at rank ${TIERS[t]} in ${chrono(duree)}.` : `${esc(b.nom)} still stands with ${C.hp} HP.`} Best combo ×${C.bestCombo}. +${gain} XP · +${mg} ${jMon()}</p>${extra}
       <div class="suite"><button class="btn" id="encoreB">${modif ? 'Fight again' : gagne && t < 5 ? `Try rank ${TIERS[t + 1]}` : 'Fight again'}</button><a class="btn sec" href="#statut">Status</a></div></div>`;
     const encore = () => combat(b, !modif && gagne && t < 5 ? t + 1 : t, modif);
     zone.querySelector('#encoreB').onclick = encore;

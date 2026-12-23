@@ -786,3 +786,4 @@ img.px{object-position:50% 50%!important}
 .theme{position:relative}.theme>img{position:absolute;right:14px;top:14px;width:44px}.theme h3{padding-right:56px}
 .jeton{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.25em}.sac .chip img{width:40px;height:25px;border-radius:4px;vertical-align:middle;margin-right:8px}
 @media(prefers-reduced-motion:reduce){.paquet:hover .pq-visu{transform:none}}
+@media(min-width:721px){.echoppe.e-nordique .ec-dit{left:51.5%}}

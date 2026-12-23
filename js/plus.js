@@ -171,7 +171,7 @@ function survie() {
     if (S.survie.jour !== jourN()) { S.survie.jour = jourN(); S.survie.or = 0; }
     const or = Math.min(n, 40 - S.survie.or); S.survie.or += or; S.survie.best = Math.max(S.survie.best, n); save();
     if (or) gagnerMonnaie(or, true); if (n) gainXP(n * 2); verifSucces();
-    el.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · RUN OVER</p><p class="score">${n}</p><p>${n > debut ? 'New record!' : `Your record is ${debut}.`} +${or} ${MON().ico}</p><button class="btn" id="survGo">Try again</button></section>`; el.onclick = null;
+    el.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · RUN OVER</p><p class="score">${n}</p><p>${n > debut ? 'New record!' : `Your record is ${debut}.`} +${or} ${jMon()}</p><button class="btn" id="survGo">Try again</button></section>`; el.onclick = null;
   };
   tour();
 }
@@ -194,7 +194,7 @@ function chronoJeu(i) {
     const t = sec(), av = S.chrono[s.titre], rec = !av || t < av; if (rec) S.chrono[s.titre] = t;
     if (S.chronoJ.jour !== jourN()) S.chronoJ = { jour: jourN(), n: 0 }; const paye = S.chronoJ.n++ < 5 && err <= 2; save(); gainXP(err ? 8 : 15); const or = paye ? gagnerMonnaie(err ? 5 : 10, true) : 0; verifSucces();
     el.querySelector('#chT').textContent = t.toFixed(1);
-    el.querySelector('#chF').innerHTML = `<p class="score">${err ? 'Done' : 'Perfect'}: ${t.toFixed(1)} s${rec ? ' · new record' : ''}${or ? ` · +${or} ${MON().ico}` : ''}</p><p class="hl-btns"><button class="btn" data-suite="-1">Another myth</button><a class="btn sec" href="#${esc(s.lien)}">Read this myth</a><button class="btn sec" id="chTous">All myths</button></p>`;
+    el.querySelector('#chF').innerHTML = `<p class="score">${err ? 'Done' : 'Perfect'}: ${t.toFixed(1)} s${rec ? ' · new record' : ''}${or ? ` · +${or} ${jMon()}` : ''}</p><p class="hl-btns"><button class="btn" data-suite="-1">Another myth</button><a class="btn sec" href="#${esc(s.lien)}">Read this myth</a><button class="btn sec" id="chTous">All myths</button></p>`;
   };
 }
 app.addEventListener('click', e => { const s = e.target.closest('[data-suite]'); if (s) chronoJeu(+s.dataset.suite); if (e.target.id === 'chTous') route(); });

@@ -52,7 +52,7 @@ function vDuel() {
   let d = (S.duel.deck || []).filter(id => S.tcg.c[id] && CARTE(id)); if (!S.duel.deck) d = deckAuto(); S.duel.deck = d;
   const cout = d.reduce((a, id) => a + DM.BASE[CARTE(id).rarete][0], 0) / (d.length || 1);
   return `<a class="retour" href="#jeux">← Games</a><h1>Card duel</h1><p>Bring your opponent from 20 health to 0. A card attacks what stands in front of it, or the opponent directly if the lane is empty. At the start of each turn, a right answer gives you +1 energy and an extra card.</p>
-    <section class="syswin"><p class="sys-h">◆ SYSTEM · DUEL</p><p>${S.duel.v} won · ${S.duel.d} lost</p><p class="hl-btns">${NIVD.map(([n, g], i) => `<button class="btn ${i ? 'sec' : ''}" data-duel="${i}" ${d.length < 8 ? 'disabled' : ''}>${n} · ${g} ${MON().ico}</button>`).join('')}</p><p class="meta">Full rewards for 3 wins a day, then 25%.</p></section>
+    <section class="syswin"><p class="sys-h">◆ SYSTEM · DUEL</p><p>${S.duel.v} won · ${S.duel.d} lost</p><p class="hl-btns">${NIVD.map(([n, g], i) => `<button class="btn ${i ? 'sec' : ''}" data-duel="${i}" ${d.length < 8 ? 'disabled' : ''}>${n} · ${g} ${jMon()}</button>`).join('')}</p><p class="meta">Full rewards for 3 wins a day, then 25%.</p></section>
     <h2>Your deck <small class="meta">${d.length}/10 cards · average cost ${cout.toFixed(1)}</small></h2><p class="meta">8 to 10 cards. Strong cards cost more energy: keep some cheap ones to survive the first turns. <button class="lien-btn" id="deckA">Build it for me</button></p>
     <div class="du-main choix-d">${m.sort((a, b) => DM.BASE[a.rarete][0] - DM.BASE[b.rarete][0] || a.nom.localeCompare(b.nom)).map(c => carteD(DM.carte(c, S.tcg.c[c.id].star), `data-dk="${esc(c.id)}" aria-pressed="${d.includes(c.id)}"`, d.includes(c.id) ? 'choisi' : '')).join('')}</div>`;
 }
@@ -80,7 +80,7 @@ function finD(g) {
   const s = S.duel, [nom, or] = NIVD[DU.n]; DU.fini = true; let gain = 0; if (s.jour !== jourN()) { s.jour = jourN(); s.n = 0; }
   if (g) { s.v++; s.bat[DU.n]++; gain = gagnerMonnaie(Math.round(or * (s.n++ < 3 ? 1 : .25)), true); son('victoire'); } else { s.d++; son('defaite'); }
   save(); gainXP(g ? 30 + 15 * DU.n : 10); verifSucces();
-  const el = document.getElementById('du'); if (el) el.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · ${g ? 'VICTORY' : 'DEFEAT'}</p><h1>${g ? `${nom} defeated` : 'You lost this duel'}</h1><p>${g ? `+${gain} ${MON().ico}` : 'Try cheaper cards in your deck, or answer right for extra energy and cards.'}</p><button class="btn" id="duRe">Back to the deck</button></section>`;
+  const el = document.getElementById('du'); if (el) el.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · ${g ? 'VICTORY' : 'DEFEAT'}</p><h1>${g ? `${nom} defeated` : 'You lost this duel'}</h1><p>${g ? `+${gain} ${jMon()}` : 'Try cheaper cards in your deck, or answer right for extra energy and cards.'}</p><button class="btn" id="duRe">Back to the deck</button></section>`;
 }
 async function finTourD() {
   const d = DU, pause = ms => new Promise(r => setTimeout(r, ms)), ok = () => d === DU && !d.fini, nom = c => esc(CARTE(c.id).nom);

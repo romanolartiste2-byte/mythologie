@@ -19,7 +19,7 @@ Object.keys(MYTHOS).forEach(m => {
   try { localStorage.setItem('mytho-' + m + '-v1', JSON.stringify(s)); } catch (e) {} saveJ();
 });
 const MON = () => ({ nordique: { nom: 'Hacksilver', ico: 'ᚠ' }, grecque: { nom: 'Drachmas', ico: '₯' } }[MYTHO]);
-const fmtMon = n => `<span class="mon">${MON().ico} ${n}</span>`;
+const fmtMon = n => `<span class="mon">${jMon()} ${n}</span>`;
 
 /* ---------- Arbres de talents ---------- */
 const NOEUDS = {
@@ -77,7 +77,7 @@ function bonus() {
 function gagnerMonnaie(n, quiet) {
   n = Math.round(n * (1 + bonus().monnaie)); if (n <= 0) return 0;
   J.bourse += n; saveJ(); majHud();
-  if (!quiet) { son('piece'); const f = document.createElement('div'); f.className = 'xpflot mon'; f.textContent = `+${n} ${MON().ico}`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
+  if (!quiet) { son('piece'); const f = document.createElement('div'); f.className = 'xpflot mon'; f.innerHTML = `+${n} ${jMon()}`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
   return n;
 }
 
@@ -96,7 +96,7 @@ function semaine() { if (J.semaine?.n !== semN()) { J.semaine = { n: semN(), c: 
 function evtSem(id, k = 1) {
   const w = semaine(), q = SEMAINE.find(x => x.id === id); if (!q || w.fait.includes(id)) return;
   w.c[id] = (w.c[id] || 0) + k;
-  if (w.c[id] >= q.n) { w.fait.push(id); notif('Weekly mission complete', `${esc(q.txt.replace('{n}', q.n))} · +${q.r} ${MON().ico} · +150 XP`); gagnerMonnaie(q.r, true); gainXP(150); }
+  if (w.c[id] >= q.n) { w.fait.push(id); notif('Weekly mission complete', `${esc(q.txt.replace('{n}', q.n))} · +${q.r} ${jMon()} · +150 XP`); gagnerMonnaie(q.r, true); gainXP(150); }
   saveJ();
 }
 
@@ -111,7 +111,7 @@ function connexion() {
   if (d === 7) { S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1; save(); }
   return true;
 }
-const panneauLogin = () => `<section class="syswin login"><p class="sys-h">◆ SYSTEM · LOGIN CALENDAR</p><ol class="cal">${LOGIN.map((v, i) => `<li class="${i < J.login.n ? 'ok' : ''} ${i === J.login.n - 1 ? 'auj' : ''}"><b>Day ${i + 1}</b><span>${MON().ico} ${v}${i === 6 ? ' + pack' : ''}</span></li>`).join('')}</ol><p class="sys-pied">Come back every day. Miss more than one day and the calendar starts over.</p></section>`;
+const panneauLogin = () => `<section class="syswin login"><p class="sys-h">◆ SYSTEM · LOGIN CALENDAR</p><ol class="cal">${LOGIN.map((v, i) => `<li class="${i < J.login.n ? 'ok' : ''} ${i === J.login.n - 1 ? 'auj' : ''}"><b>Day ${i + 1}</b><span>${jMon()} ${v}${i === 6 ? ' + pack' : ''}</span></li>`).join('')}</ol><p class="sys-pied">Come back every day. Miss more than one day and the calendar starts over.</p></section>`;
 
 /* ---------- Cartes ---------- */
 const BONUS_GROUPE = { Aesir: 'dmg', Vanir: 'monnaie', Giant: 'temps', Creature: 'crit', Dwarf: 'astuce', Human: 'xp', Norn: 'temps', Other: 'xp', Olympian: 'dmg', God: 'monnaie', Titan: 'temps', Primordial: 'coeur', Monster: 'crit', Hero: 'crit', Mortal: 'xp' };
@@ -217,7 +217,7 @@ const REVENTE = { common: 1, uncommon: 2, rare: 5, epic: 20, legendary: 80, myth
 const ECHANGE = { common: 15, uncommon: 30, rare: 75, epic: 250, legendary: 800, mythic: 2500 };
 const COMPTOIR = [{ id: 'x-type', nom: "Chooser's Pack", prix: 60, desc: 'Five cards of the kind you choose.' }, { id: 'x-epic', nom: 'Radiant Pack', prix: 200, desc: 'Five cards from everywhere. The last one is Epic or better.', min: 'epic' }, { id: 'x-neuf', nom: "Seeker's Pack", prix: 250, desc: 'Five cards you do not own yet, as long as some are missing.', neuf: true }];
 const eclats = () => J.eclat;
-function gagnerEclats(n) { if (!n) return; J.eclat += n; save(); saveJ(); son('piece'); const f = document.createElement('div'); f.className = 'xpflot mon'; f.textContent = `+${n} ${ECL().ico}`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
+function gagnerEclats(n) { if (!n) return; J.eclat += n; save(); saveJ(); son('piece'); const f = document.createElement('div'); f.className = 'xpflot mon'; f.innerHTML = `+${n} ${jEcl()}`; document.body.append(f); setTimeout(() => f.remove(), 1300); }
 function enTrop(tout) { return Object.entries(S.tcg.c).reduce((l, [id, st]) => { const c = CARTE(id), k = st.n - (tout || st.star >= 5 ? 0 : 3 * (5 - st.star)); if (c && k > 0) l.push([id, k, k * REVENTE[c.rarete]]); return l; }, []); }
 function vendreLot(tout) { const l = enTrop(tout); l.forEach(([id, k]) => { S.tcg.c[id].n -= k; }); gagnerEclats(l.reduce((a, x) => a + x[2], 0)); }
 function echanger(id) { const c = CARTE(id); if (!c || S.tcg.c[id] || eclats() < ECHANGE[c.rarete]) return; J.eclat -= ECHANGE[c.rarete]; saveJ(); S.tcg.c[id] = { n: 0, star: 1, holo: false }; save(); son('carte', RARETES.indexOf(c.rarete)); notif('Card obtained', `${esc(c.nom)} joins your collection.`); albumsFinis(); verifSucces(); }
@@ -251,17 +251,17 @@ const panneauPaquets = () => `<section class="syswin pq-panneau" id="pqP">${etat
 app.addEventListener('change', e => { const v = e.target.closest?.('[data-vise]'); if (v) { S.tcg.vise = v.value; save(); } });
 setInterval(() => { const p = document.getElementById('pqP'); if (!p || document.hidden) return; const n = p.querySelector('.pq-n')?.textContent, x = document.createElement('div'); x.innerHTML = etatPaquets(); if (x.querySelector('.pq-n').textContent !== n) p.innerHTML = x.innerHTML; else { p.querySelector('.meta').innerHTML = x.querySelector('.meta').innerHTML; p.querySelector('.pq-j').innerHTML = x.querySelector('.pq-j').innerHTML; } }, 1000);
 
-function vendreHTML() { const s = enTrop().reduce((a, x) => a + x[2], 0), t = enTrop(true).reduce((a, x) => a + x[2], 0); return t ? `<div class="suite vend"><button class="btn" data-vendre="trop" ${s ? '' : 'disabled'}>Sell spare duplicates · +${s} ${ECL().ico}</button><button class="btn sec" data-vendre="tout">Sell all duplicates · +${t} ${ECL().ico}</button></div><p class="meta">“Spare” keeps the copies you still need to reach 5 stars. “All” keeps only one of each card.</p>` : '<p class="meta">No duplicates to sell right now.</p>'; }
+function vendreHTML() { const s = enTrop().reduce((a, x) => a + x[2], 0), t = enTrop(true).reduce((a, x) => a + x[2], 0); return t ? `<div class="suite vend"><button class="btn" data-vendre="trop" ${s ? '' : 'disabled'}>Sell spare duplicates · +${s} ${jEcl()}</button><button class="btn sec" data-vendre="tout">Sell all duplicates · +${t} ${jEcl()}</button></div><p class="meta">“Spare” keeps the copies you still need to reach 5 stars. “All” keeps only one of each card.</p>` : '<p class="meta">No duplicates to sell right now.</p>'; }
 function vBoutique() {
   const r = taux(), sp = pitySeuil(), pi = S.tcg.pity;
   const pk = [{ id: 'std', nom: PG().nom_paquet || 'Standard pack', desc: 'Every card of this mythology.', groupes: [], prix: PRIX.std }, ...(PG().paquets || []).map(p => ({ ...p, prix: PRIX.theme }))];
-  return `${etalHTML()}<h2 class="orn" id="packs">Card packs</h2><p>Packs of 5 cards from ${MYTHOS[MYTHO]} mythology. The fifth card is always Rare or better. Duplicates power up your cards, or you can sell them for ${ECL().nom} ${ECL().ico}.</p>
+  return `${etalHTML()}<h2 class="orn" id="packs">Card packs</h2><p>Packs of 5 cards from ${MYTHOS[MYTHO]} mythology. The fifth card is always Rare or better. Duplicates power up your cards, or you can sell them for ${ECL().nom} ${jEcl()}.</p>
   <p><a class="btn sec" href="#cartes">My collection</a></p>
   ${panneauPaquets()}
   <div class="paquets">${pk.map(p => `<article class="paquet p-${esc(p.id)}"><div class="pq-visu">${visuP(p.id)}</div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>
     <div class="pq-btns">${[1, 5, 10].map(n => `<button class="btn ${n > 1 ? 'sec' : ''}" data-ouvrir="${esc(p.id)}" data-n="${n}" ${J.bourse < p.prix * n ? 'disabled' : ''}>Open ×${n} · ${jMon()} ${p.prix * n}</button>`).join('')}</div></div></article>`).join('')}</div>
   ${THEMES().length ? `<h2>Themed packs</h2><p>Five cards from one story or one family of beings. Same odds, but you choose where to look. You can also point your free packs at a theme, above.</p><div class="themes">${THEMES().map(t => `<article class="theme">${visuP('std')}<h3>${esc(t.nom)}</h3><p>${esc(t.desc)}</p><p class="meta">${partTheme(t)} cards owned</p><button class="btn" data-ouvrir="t-${esc(t.id)}" ${J.bourse < PRIX.theme ? 'disabled' : ''}>Open · ${jMon()} ${PRIX.theme}</button></article>`).join('')}</div>` : ''}
-  <h2 id="comptoir">Duplicate counter</h2><p>Sell your duplicates for <b>${ECL().nom}</b> ${ECL().ico}, then spend it here. To get one precise card, tap it in your <a href="#cartes">collection</a>, even when it is still a “?”.</p>
+  <h2 id="comptoir">Duplicate counter</h2><p>Sell your duplicates for <b>${ECL().nom}</b> ${jEcl()}, then spend it here. To get one precise card, tap it in your <a href="#cartes">collection</a>, even when it is still a “?”.</p>
   ${vendreHTML()}
   <div class="paquets">${COMPTOIR.map(p => `<article class="paquet p-${p.id}"><div class="pq-visu">${visuP(p.id)}</div><div class="pq-info"><h3>${esc(p.nom)}</h3><p>${esc(p.desc)}</p>${p.id === 'x-type' ? `<p><select id="xType" aria-label="Kind of card">${Object.entries(CTYPES).map(([k, n]) => `<option value="${k}" ${COL.achat === k ? 'selected' : ''}>${n}</option>`).join('')}</select></p>` : ''}
     <div class="pq-btns"><button class="btn" data-ouvrir="${p.id}" ${eclats() < p.prix ? 'disabled' : ''}>Open · ${jEcl()} ${p.prix}</button></div></div></article>`).join('')}</div>
@@ -293,7 +293,7 @@ function ouverture(id, n, gratuit) {
   const montre = () => {
     if (i >= cartes.length) return fin();
     const x = cartes[i], ri = RARETES.indexOf(x.c.rarete);
-    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><span>${MON().ico}</span><b>Mythbound</b></div></div>
+    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><span>${jMon()}</span><b>Mythbound</b></div></div>
       <p class="ov-aide">Tap the card to flip it</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
     let vu = false;
@@ -314,7 +314,7 @@ function vCollection(filtre = '', onglet = 'cartes') {
   const eq = S.tcg.equipe.map(CARTE).filter(Boolean);
   return `<h1>My collection</h1>
   ${panneauPaquets()}
-  <div class="col-stats"><div><b>${poss}/${CARTES.length}</b><span>cards</span></div><div><b>${CARTES.length ? Math.round(poss / CARTES.length * 100) : 0}%</b><span>complete</span></div><div><b>${doubl}</b><span>duplicates</span></div><div>${fmtMon(J.bourse)}<span>${MON().nom}</span></div><div><b>${eclats()} ${ECL().ico}</b><span>${ECL().nom}</span></div></div>
+  <div class="col-stats"><div><b>${poss}/${CARTES.length}</b><span>cards</span></div><div><b>${CARTES.length ? Math.round(poss / CARTES.length * 100) : 0}%</b><span>complete</span></div><div><b>${doubl}</b><span>duplicates</span></div><div>${fmtMon(J.bourse)}<span>${MON().nom}</span></div><div><b>${eclats()} ${jEcl()}</b><span>${ECL().nom}</span></div></div>
   <section class="syswin"><p class="sys-h">◆ SYSTEM · BATTLE DECK (${eq.length}/3)</p><p>${eq.length ? eq.map(c => `<b>${esc(c.nom)}</b> (${bonusTxt(c)})`).join(' · ') : 'Tap a card, then “Add to deck”. Up to 3 cards give their bonus in every boss fight of this mythology.'}</p></section>
   <div class="onglets"><a class="chip simple ${onglet === 'cartes' ? 'on' : ''}" href="#cartes">Cards</a><a class="chip simple ${onglet === 'albums' ? 'on' : ''}" href="#albums">Albums</a><a class="chip simple" href="#boutique">Shop</a><a class="chip simple" href="#etude">Study</a><a class="chip simple" href="#vitrine">Showcase</a><a class="chip simple" href="#toutes">Both mythologies</a>
   </div>${doubl ? `<details class="vend-d"><summary>Sell duplicates</summary>${vendreHTML()}</details>` : ''}
@@ -332,7 +332,7 @@ const bonusSet = s => s.bonus ? `${BTXT[s.bonus.type]?.(s.bonus.val) || ''} in t
 function ficheManque(id) {
   const c = CARTE(id), d = document.getElementById('carteD'); if (!c || !d) return; const p = ECHANGE[c.rarete], al = (PG().sets || []).filter(s => s.cartes.includes(id));
   d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><p class="sur">${RNOM[c.rarete]} · ${CTYPES[c.type]} · #${c.n} · missing</p><h2>${esc(c.nom)}</h2>${al.length ? `<p class="meta">In the album${al.length > 1 ? 's' : ''}: ${al.map(s => esc(s.nom)).join(', ')}.</p>` : ''}
-    <p>Find it in a pack, or trade for it now. You have <b>${eclats()} ${ECL().ico}</b> ${ECL().nom}.</p><div class="suite"><button class="btn" data-echange="${esc(id)}" ${eclats() < p ? 'disabled' : ''}>Get this card · ${ECL().ico} ${p}</button><a class="btn sec" href="#boutique">Shop</a></div>`;
+    <p>Find it in a pack, or trade for it now. You have <b>${eclats()} ${jEcl()}</b> ${ECL().nom}.</p><div class="suite"><button class="btn" data-echange="${esc(id)}" ${eclats() < p ? 'disabled' : ''}>Get this card · ${jEcl()} ${p}</button><a class="btn sec" href="#boutique">Shop</a></div>`;
   d.showModal();
 }
 function ficheCarte(id, dos = false) {
@@ -342,7 +342,7 @@ function ficheCarte(id, dos = false) {
     <p class="meta">In battle: ${bonusTxt(c)}${c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? '' : ' (+20% per star)'}. Duplicates: ${st.n}.</p>
     <div class="suite"><a class="btn sec" href="#fiche-${esc(id)}">Full page</a><button class="btn" data-equipe="${esc(id)}">${eq ? 'Remove from deck' : 'Add to deck'}</button>
     ${st.star < 5 ? `<button class="btn sec" data-evol="${esc(id)}" ${st.n + (st.s || 0) < 3 ? 'disabled' : ''}>Evolve · ${Math.min(3, st.n + (st.s || 0))}/3</button>` : ''}
-    ${st.n ? `<button class="btn sec" data-recyc="${esc(id)}">Sell 1 · +${REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}${st.n > 1 ? `<button class="btn sec" data-recyc="${esc(id)}" data-tout="1">Sell all ${st.n} · +${st.n * REVENTE[c.rarete]} ${ECL().ico}</button>` : ''}</div>
+    ${st.n ? `<button class="btn sec" data-recyc="${esc(id)}">Sell 1 · +${REVENTE[c.rarete]} ${jEcl()}</button>` : ''}${st.n > 1 ? `<button class="btn sec" data-recyc="${esc(id)}" data-tout="1">Sell all ${st.n} · +${st.n * REVENTE[c.rarete]} ${jEcl()}</button>` : ''}</div>
     ${pansImg(c)}</div></div>`;
   tourner(dos); if (!d.open) d.showModal();
 }
@@ -407,7 +407,7 @@ const SUCCES = [
   ['challenge', 'Daily Challenger', 'Win a daily challenge.', () => !!S.defi?.gagne]
 ];
 function verifSucces() {
-  SUCCES.forEach(([id, nom, , ok]) => { try { if (!J.succes.includes(id) && ok()) { J.succes.push(id); saveJ(); son('succes'); notif('Achievement unlocked', `${esc(nom)} · +50 XP · +50 ${MON().ico}`); gainXP(50); gagnerMonnaie(50, true); } } catch (e) {} });
+  SUCCES.forEach(([id, nom, , ok]) => { try { if (!J.succes.includes(id) && ok()) { J.succes.push(id); saveJ(); son('succes'); notif('Achievement unlocked', `${esc(nom)} · +50 XP · +50 ${jMon()}`); gainXP(50); gagnerMonnaie(50, true); } } catch (e) {} });
 }
 const vSucces = () => `<h1>Achievements</h1><p>${J.succes.length}/${SUCCES.length} unlocked. Each one gives 50 XP and 50 coins of the mythology you are playing.</p>
   <ul class="succes">${SUCCES.map(([id, nom, d]) => `<li class="${J.succes.includes(id) ? 'ok' : ''}"><span class="su-i">${J.succes.includes(id) ? '✦' : '◇'}</span><b>${esc(nom)}</b><small>${esc(d)}</small></li>`).join('')}</ul>`;
@@ -465,7 +465,7 @@ function vDefi() {
   if (!S.prestige) return `<h1>Daily challenge</h1><p class="verrou">🔒 The daily challenge opens in New Game+. Reach the true ending of ${MYTHOS[MYTHO]} mythology first.</p>`;
   const d = defiDuJour(), fait = S.defi?.jour === jourN();
   return `<a class="retour" href="#jeux">← Gates</a><section class="gate-in">${figure(d.b.image || 'perso:' + d.b.perso, 'hero')}<p class="sur">Daily challenge · ${new Date().toLocaleDateString('en-GB')}</p><h1>${esc(d.b.nom)} · rank ${TIERS[d.t]}</h1>
-  <p class="cri">Modifier: <b>${esc(d.m.nom)}</b>. ${esc(d.m.desc)}</p><p>Reward: ${MON().ico} 250, a free card pack and 150 XP. One win per day.</p>
+  <p class="cri">Modifier: <b>${esc(d.m.nom)}</b>. ${esc(d.m.desc)}</p><p>Reward: ${jMon()} 250, a free card pack and 150 XP. One win per day.</p>
   ${fait && S.defi.gagne ? '<p class="meta">✓ Won today. Come back tomorrow.</p>' : `<button class="btn" id="defiGo">Fight</button>`}</section><div id="combat"></div>`;
 }
 
@@ -684,17 +684,17 @@ function vCheminX(r) {
   const ligne = r.carte.map((opts, i) => `<li class="${i < r.etape ? 'passe' : i === r.etape ? 'ici' : ''}">${opts.map(t => `<span class="${r.pris[i] === t ? 'pris' : ''}">${NOEUD_X[t][0]}</span>`).join('')}</li>`).join('');
   return `<h1>Act ${r.acte || 1} · step ${r.etape + 1}/${ETAPES}</h1><ol class="xp-chemin">${ligne}</ol>${partieX(r)}${sacX(r)}
     <h2>Where next?</h2><div class="grille">${r.carte[r.etape].map(t => `<button class="carte xp-node" data-xnode="${t}"><div><h3>${NOEUD_X[t][0]} ${NOEUD_X[t][1]}</h3><p>${{ fight: 'A monster blocks the way. +8 coins.', elite: 'A dangerous foe. +20 coins and an item.', event: 'You never know who you will meet.', rest: 'Heal every card 40% of its HP.', treasure: 'Pick an item.', boss: 'The end of the act. +50 coins and an item.' }[t]}</p></div></button>`).join('')}</div>
-    <p class="meta">Coins so far: ${r.gain} ${MON().ico} · <button class="lien-btn" id="xpStop">Give up (keep half)</button></p>`;
+    <p class="meta">Coins so far: ${r.gain} ${jMon()} · <button class="lien-btn" id="xpStop">Give up (keep half)</button></p>`;
 }
 const partieX = r => `<div class="xp-equipe petit">${r.equipe.map((f, i) => `<button class="xp-f ${f.hp <= 0 ? 'ko' : ''} ${r.actif === i ? 'actif' : ''}" data-xactif="${i}" ${f.hp <= 0 ? 'disabled' : ''}><span class="xp-mini">${artCarte(CARTE(f.id))}</span><b>${esc(CARTE(f.id).nom)}</b><span class="hp"><i style="width:${Math.max(0, f.hp) / f.max * 100}%"></i></span><small>${Math.max(0, f.hp)}/${f.max} · ${CAPA[f.cap][0]}</small></button>`).join('')}</div>`;
 const sacX = r => r.objets?.length ? `<p class="xp-sac">${[...new Set(r.objets)].map(k => `<span title="${esc(OBJETS[MYTHO][k][1])}"><b>${esc(OBJETS[MYTHO][k][0])}${ob(k) > 1 ? ' ×' + ob(k) : ''}</b> ${EFFETS[k]}</span>`).join('')}</p>` : '';
 const tireObjets = () => shuffle(Object.keys(EFFETS)).slice(0, 3);
 function offreX(r) { return `<h1>Choose an item</h1><p>It stays with you until the end of this expedition.</p><div class="grille">${r.offre.map(k => `<button class="carte xp-node" data-xobj="${k}"><div><h3>${esc(OBJETS[MYTHO][k][0])}</h3><p>${esc(OBJETS[MYTHO][k][1])}</p><p><b>${EFFETS[k]}</b></p></div></button>`).join('')}</div>${partieX(r)}${sacX(r)}`; }
-function acteX(r) { const a = r.acte || 1; return `<h1>Act ${a} cleared</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · A CHOICE</p><p>You carry <b>${r.gain}</b> ${MON().ico}. Go home now and keep everything, or go deeper: fallen cards come back with 40% of their HP, the others heal 50%, but the enemies are stronger. If you fall, you lose half.</p><p class="hl-btns"><button class="btn" id="xpPlus">Go to act ${a + 1}</button><button class="btn sec" id="xpHome">Go home</button></p></section>${partieX(r)}${sacX(r)}`; }
+function acteX(r) { const a = r.acte || 1; return `<h1>Act ${a} cleared</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · A CHOICE</p><p>You carry <b>${r.gain}</b> ${jMon()}. Go home now and keep everything, or go deeper: fallen cards come back with 40% of their HP, the others heal 50%, but the enemies are stronger. If you fall, you lose half.</p><p class="hl-btns"><button class="btn" id="xpPlus">Go to act ${a + 1}</button><button class="btn sec" id="xpHome">Go home</button></p></section>${partieX(r)}${sacX(r)}`; }
 function eventX(r) {
   const ev = RENCONTRES[MYTHO][r.event.i], q = r.event.q !== undefined && toutesQ()[r.event.q];
   const bas = r.event.txt ? `<p class="xp-res">${esc(r.event.txt)}</p><button class="btn" id="xpSuite">Continue</button>` : q ? `<p class="q">${inl(q.q)}</p><div class="choix">${r.event.ord.map(j => `<button data-xq="${j}">${esc(q.choix[j])}</button>`).join('')}</div>` : `<div class="choix">${ev.slice(2).map((c, i) => `<button data-xev="${i}" ${/or-(\d+)/.test(c[1]) && r.gain < +c[1].match(/or-(\d+)/)[1] ? 'disabled' : ''}>${esc(c[0])}<small>${descX(c[1])}</small></button>`).join('')}</div>`;
-  return `<h1>${esc(ev[0])}</h1><p class="accroche">${esc(ev[1])}</p>${bas}${partieX(r)}<p class="meta">Coins so far: ${r.gain} ${MON().ico}</p>`;
+  return `<h1>${esc(ev[0])}</h1><p class="accroche">${esc(ev[1])}</p>${bas}${partieX(r)}<p class="meta">Coins so far: ${r.gain} ${jMon()}</p>`;
 }
 const descX = c => c === 'q' ? 'Right: an item. Wrong: −20% HP.' : c.split('|').map(o => o.split(' ').map(x => x === 'objet' ? 'an item' : x === 'xp' ? '+25 XP' : x.startsWith('pv') ? `${x.slice(2)}% HP` : `${x.slice(2)} coins`).join(' and ')).join(', or ') + (c.includes('|') ? ' (even odds)' : '');
 function effetX(r, c) {
@@ -762,7 +762,7 @@ function combatX() {
         const g = { fight: 8, elite: 20, boss: 50 }[C.type]; r.gain += g; r.combat = null; r.etape++; if (C.type !== 'fight') r.offre = tireObjets();
         r.equipe.forEach(x => { if (x.hp > 0) { const st = S.tcg.c[x.id], av = nivC(x.id); if (!st) return; st.xp = (st.xp || 0) + { fight: 1, elite: 3, boss: 8 }[C.type]; if (nivC(x.id) > av) notif('Card level up', `${esc(CARTE(x.id).nom)} reaches level ${nivC(x.id)}: +3% HP and attack in expeditions`); if (ob('soin')) x.hp = Math.min(x.max, x.hp + 3 * ob('soin')); } });
         if (r.equipe.some(x => x.hp > 0 && x.cap === 'xp')) r.equipe.forEach(x => { if (x.hp > 0) x.hp = Math.min(x.max, x.hp + 5); });
-        gainXP(C.type === 'boss' ? 40 : C.type === 'elite' ? 20 : 10, 'Expedition'); toast(`${esc(ce.nom)} is defeated · +${g} ${MON().ico}`); if (C.type === 'boss') triomphe({ nom: ce.nom, sous: 'Expedition · Guardian of the act', img: artCarte(ce), butin: [[40, 'XP'], [g, MON().nom || 'coins']] }); else son('victoire');
+        gainXP(C.type === 'boss' ? 40 : C.type === 'elite' ? 20 : 10, 'Expedition'); toast(`${esc(ce.nom)} is defeated · +${g} ${jMon()}`); if (C.type === 'boss') triomphe({ nom: ce.nom, sous: 'Expedition · Guardian of the act', img: artCarte(ce), butin: [[40, 'XP'], [g, MON().nom || 'coins']] }); else son('victoire');
       } else if (!vivants(r).length) { r.combat = null; finBoss(); son('defaite'); }
       save(); route();
     }, k === q.bonne ? 900 : 1700);
@@ -778,7 +778,7 @@ function finX(r) {
   const reel = g ? gagnerMonnaie(g, true) : 0; verifSucces();
   return `<h1>Expedition ${gagne ? 'complete' : 'over'}</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · ${gagne ? 'VICTORY' : 'DEFEAT'}</p>
     <p>${gagne ? (acte >= ACTES ? 'Your party cleared all three acts.' : `Your party comes home after act ${acte}.`) : `Your party fell in act ${acte}, step ${Math.min(ETAPES, r.etape + 1)}. You keep half of the coins.`}</p>
-    <p class="big">+${reel} ${MON().ico}${pack ? ' · +1 free pack' : ''}</p>${r.plein ? '' : '<p class="meta">Reduced rewards: you already did 2 expeditions today.</p>'}
+    <p class="big">+${reel} ${jMon()}${pack ? ' · +1 free pack' : ''}</p>${r.plein ? '' : '<p class="meta">Reduced rewards: you already did 2 expeditions today.</p>'}
     <p><a class="btn" href="#expedition">Again</a> ${pack ? '<a class="btn sec" href="#boutique">Open the pack</a>' : ''}</p></section>`;
 }
 app.addEventListener('click', e => {

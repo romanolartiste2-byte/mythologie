@@ -77,7 +77,7 @@ function tourExo(h) {
     if (i >= file.length) {
       if (S.exo.jour !== jourN()) Object.assign(S.exo, { jour: jourN(), n: 0 });
       const or = S.exo.n++ < 5 ? gagnerMonnaie(bons, true) : 0; S.exo[k] = Math.max(S.exo[k] || 0, bons); save(); verifSucces();
-      el.innerHTML = `<div class="encadre"><h2>Set finished</h2><p class="score">${bons}/${file.length}</p>${or ? `<p>+${or} ${MON().ico}</p>` : ''}<button class="btn" id="exE">Another set</button></div>`; el.querySelector('#exE').onclick = () => tourExo(h); return;
+      el.innerHTML = `<div class="encadre"><h2>Set finished</h2><p class="score">${bons}/${file.length}</p>${or ? `<p>+${or} ${jMon()}</p>` : ''}<button class="btn" id="exE">Another set</button></div>`; el.querySelector('#exE').onclick = () => tourExo(h); return;
     }
     el.innerHTML = `<p class="meta">${i + 1} of ${file.length}</p><div class="ex-c"></div><div class="ex-r"></div>`;
     EXO[k](el.querySelector('.ex-c'), file[i], (ok, expl) => { if (ok) bons++; gainExo(ok); const z = el.querySelector('.ex-r'); z.innerHTML = `<p class="expl">${ok ? 'Correct. ' : 'Not quite. '}${expl}</p><button class="btn">Continue</button>`; const b = z.querySelector('button'); b.onclick = () => { i++; montre(); }; b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest' }); });

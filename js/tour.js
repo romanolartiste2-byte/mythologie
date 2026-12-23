@@ -19,7 +19,7 @@ function vTour() {
     <p>Each right answer strikes the guardian of the floor. Every 10 floors a boss waits, then a camp where you can start again next time. Your hearts carry over from floor to floor.</p>
     <p class="hl-btns">${r ? `<button class="btn" data-tour="reprendre">Continue at floor ${r.n}</button><button class="btn sec" data-tour="${c}">Start again from floor ${c + 1}</button>` : `<button class="btn" data-tour="${c}">Climb from floor ${c + 1}</button>`}</p>
     ${c >= 10 ? `<p class="meta">Or go back lower, for smaller rewards: ${Array.from({ length: Math.min(6, c / 10) }, (_, i) => c - 10 * (i + 1)).map(x => `<button class="chip simple" data-tour="${x}">Floor ${x + 1}</button>`).join(' ')}</p>` : ''}</section>
-    <h2>The way up</h2><ol class="tour-v">${Array.from({ length: 10 }, (_, i) => haut - i).map(n => `<li class="${n <= m ? 'ok' : n === m + 1 ? 'ici' : ''} ${estChef(n) ? 'chef' : ''}"><b>${n}</b><span>${n <= m + 1 ? esc(ennemiEtage(n).nom) : '???'}</span><small>${MON().ico} ${orEtage(n)}${estChef(n) ? ' · 1 pack' : ''}${n % 50 === 0 ? ' · title' : ''}</small></li>`).join('')}</ol></div>`;
+    <h2>The way up</h2><ol class="tour-v">${Array.from({ length: 10 }, (_, i) => haut - i).map(n => `<li class="${n <= m ? 'ok' : n === m + 1 ? 'ici' : ''} ${estChef(n) ? 'chef' : ''}"><b>${n}</b><span>${n <= m + 1 ? esc(ennemiEtage(n).nom) : '???'}</span><small>${jMon()} ${orEtage(n)}${estChef(n) ? ' · 1 pack' : ''}${n % 50 === 0 ? ' · title' : ''}</small></li>`).join('')}</ol></div>`;
 }
 let TR = null;
 function tourGo(dep) {
@@ -49,9 +49,9 @@ function tourGo(dep) {
     if (neuf && estChef(n)) { S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1; plus = ' · 1 card pack'; }
     if (neuf && n % 50 === 0) { const t = `${TO().nom} · ${n}`; if (!J.titres.includes(t)) J.titres.push(t); plus += ` · title “${esc(t)}”`; }
     if (estChef(n)) TR.vies = Math.min(TR.max, TR.vies + 1); save(); saveJ(); gagnerMonnaie(or, true); gainXP(xp); evtSem('gates', estChef(n) ? 1 : 0); verifSucces(); son(estChef(n) ? 'victoire' : 'piece'); majHud();
-    if (n % 5) { toast(`Floor ${n} cleared · +${or} ${MON().ico}`); return etage(); }
+    if (n % 5) { toast(`Floor ${n} cleared · +${or} ${jMon()}`); return etage(); }
     const l = shuffle(Object.keys(TO().dons)).slice(0, 3);
-    z.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · FLOOR ${n} CLEARED</p><h2>${estChef(n) ? 'Camp reached' : 'A place to rest'}</h2><p>+${or} ${MON().ico} · +${xp} XP${plus}</p><p>${TO().repos}</p><div class="tour-d">${l.map(d => `<button class="carte" data-don="${d}"><div><h3>${TO().dons[d][0]}</h3><p>${TO().dons[d][1]}</p></div></button>`).join('')}</div>${estChef(n) ? '<p><button class="btn sec" data-pause>Stop here and rest</button></p>' : ''}</section>`;
+    z.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · FLOOR ${n} CLEARED</p><h2>${estChef(n) ? 'Camp reached' : 'A place to rest'}</h2><p>+${or} ${jMon()} · +${xp} XP${plus}</p><p>${TO().repos}</p><div class="tour-d">${l.map(d => `<button class="carte" data-don="${d}"><div><h3>${TO().dons[d][0]}</h3><p>${TO().dons[d][1]}</p></div></button>`).join('')}</div>${estChef(n) ? '<p><button class="btn sec" data-pause>Stop here and rest</button></p>' : ''}</section>`;
   };
   const fin = () => { S.tour.run = null; save(); son('defaite'); verifSucces(); z.innerHTML = `<section class="syswin"><p class="sys-h">◆ SYSTEM · YOU FELL</p><p class="score">${TR.n}</p><p>You fell at floor ${TR.n}. Your best is floor <b>${S.tour.max}</b>, and your camp at floor <b>${camp()}</b> still stands.</p><p class="hl-btns"><button class="btn" data-tour="${camp()}">Climb again from floor ${camp() + 1}</button><a class="btn sec" href="#revision">Review my mistakes</a></p></section>`; };
   z.onclick = ev => {
@@ -107,13 +107,13 @@ function gqPrendre(id) {
   let or = 0, xp = 0, pk = 0; const ti = [];
   gqListe().filter(x => !id || x.q[0] === id).forEach(x => { for (let i = x.pris; i < x.faits; i++) { const g = gqGain(i); or += g.or; xp += g.xp; pk += g.pack; x.o[x.q[0]] = i + 1; if (i === x.p.length - 1 && !J.titres.includes(x.q[5])) { J.titres.push(x.q[5]); ti.push(x.q[5]); } } });
   if (!or) return; S.tcg.bonusPack = (S.tcg.bonusPack || 0) + pk; save(); saveJ(); const g = gagnerMonnaie(or, true); son('succes'); gainXP(xp);
-  notif('Rewards claimed', `+${g} ${MON().ico} · +${xp} XP${pk ? ` · ${pk} card pack${pk > 1 ? 's' : ''}` : ''}${ti.length ? ` · title “${esc(ti.join('”, “'))}”` : ''}`); verifSucces(); route();
+  notif('Rewards claimed', `+${g} ${jMon()} · +${xp} XP${pk ? ` · ${pk} card pack${pk > 1 ? 's' : ''}` : ''}${ti.length ? ` · title “${esc(ti.join('”, “'))}”` : ''}`); verifSucces(); route();
 }
 function vQuetesG() {
   const l = gqListe(), pr = gqPrets(), bloc = x => {
     const [id, nom, txt] = x.q, fini = x.pris >= x.p.length, i = Math.min(x.pris, x.p.length - 1), n = x.p[i], pret = x.faits > x.pris, g = gqGain(i);
     return `<li class="${fini ? 'fini' : pret ? 'pret' : ''}"><div class="gq-t"><h3>${nom}</h3><span class="gq-p" aria-label="${x.pris} of ${x.p.length} steps">${x.p.map((_, k) => `<i class="${k < x.pris ? 'ok' : k < x.faits ? 'du' : ''}"></i>`).join('')}</span></div><p>${(n === 1 ? txt.replace(/\{n\} ((?:card |different )?)(\w+)s\b/, '1 $1$2') : txt).replace('{n}', n.toLocaleString('en-GB'))}</p><div class="barre sysbar"><i style="width:${Math.min(100, x.v / n * 100)}%"></i></div>
-      <div class="gq-b"><small>${fini ? 'All steps done' : `${Math.min(x.v, n).toLocaleString('en-GB')} / ${n.toLocaleString('en-GB')} · ${MON().ico} ${g.or} · ${g.xp} XP${g.pack ? ' · 1 pack' : ''}`}</small>${pret ? `<button class="btn" data-gq="${id}">Claim${x.faits - x.pris > 1 ? ` ×${x.faits - x.pris}` : ''}</button>` : ''}</div></li>`; };
+      <div class="gq-b"><small>${fini ? 'All steps done' : `${Math.min(x.v, n).toLocaleString('en-GB')} / ${n.toLocaleString('en-GB')} · ${jMon()} ${g.or} · ${g.xp} XP${g.pack ? ' · 1 pack' : ''}`}</small>${pret ? `<button class="btn" data-gq="${id}">Claim${x.faits - x.pris > 1 ? ` ×${x.faits - x.pris}` : ''}</button>` : ''}</div></li>`; };
   const tri = a => a.sort((x, y) => (y.faits > y.pris) - (x.faits > x.pris) || (x.pris >= x.p.length) - (y.pris >= y.p.length)), tot = l.reduce((a, x) => a + x.p.length, 0), ok = l.reduce((a, x) => a + x.pris, 0);
   return `<h1>Great quests</h1><p>Long goals, step after step. <b>${ok}</b> of <b>${tot}</b> steps done.</p>${pr ? `<p><button class="btn" data-gq="">${pr > 1 ? `Claim all ${pr} rewards` : 'Claim 1 reward'}</button></p>` : ''}
     <h2 class="orn">${MYTHOS[MYTHO]} quests</h2><ul class="gq">${tri(l.filter(x => x.o === S.paliers)).map(bloc).join('')}</ul><h2 class="orn">Hunter quests</h2><p class="meta">Shared by every mythology.</p><ul class="gq">${tri(l.filter(x => x.o === J.paliers)).map(bloc).join('')}</ul>`;

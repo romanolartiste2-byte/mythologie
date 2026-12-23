@@ -4,11 +4,11 @@
 J.objets ??= {}; J.boost ??= 0;
 const MARCHANDS = {
   nordique: {
-    nom: 'Brokk', role: 'Dwarf, partner of a master smith', img: 'img/shop/brokk.webp', perso: 'brokk-eitri',
-    dit: ['Eitri had the hands, I had the bellows. The counter is mine too.', 'Loki once staked his head against me, and lost. So no haggling.', 'A fly bit me three times while I worked the bellows. The hammer came out short in the handle, and the gods still called it the best gift.', 'Loki kept his head because the neck was not part of the wager. I read a contract twice now.', 'I once sewed a customer’s mouth shut. He had talked too much.'],
-    vendu: ['Well chosen. It was made to last.', 'Sold. Mind the edges.', 'Paid in full. That is how I like it.'],
-    vrai: 'In the myths Brokk keeps no shop. He works the bellows while his brother Eitri forges Draupnir, the golden boar and Mjolnir, then brings the gifts to the gods and wins the wager against Loki (Skaldskaparmal 35). The counter is an invention of this app.',
-    credit: 'Pixel art drawn for this app. An original design, with a nod to the dwarf smiths who keep shop in God of War.'
+    nom: 'Njord', role: 'God of the sea, wind and wealth', img: 'img/shop/njord.webp', perso: 'njord',
+    dit: ['Sailors call on me for the wind, fishermen for the catch. You may call on me for the price.', 'Skadi chose me by my feet, hoping they were Baldr’s. Look at the goods properly before you choose.', 'Nine nights in her mountains, with wolves howling. I came back to the swans.', 'The gull on the chest? It woke my wife every morning. It stayed. She did not.', 'I came to the gods as a hostage, to seal a peace. Since then I prefer fair exchanges.'],
+    vendu: ['Fair wind to you.', 'Sold. May it bring you home.', 'A good exchange, for both of us.'],
+    vrai: 'In the myths Njord keeps no shop. He lives at Noatun, by the sea, rules the wind, calms sea and fire, and is so rich that he can give land and goods to those who call on him (Gylfaginning 23). The nine nights, the wolves and the gulls come from the same chapter; Skadi’s choice by the feet is told in Skaldskaparmal. The counter is an invention of this app.',
+    credit: 'Pixel art drawn for this app. An original design: the ship, the steering oar and the gull stand for his home, and the rune on the oar is the one named after water.'
   },
   grecque: {
     nom: 'Hermes', role: 'God of merchants, travellers and thieves', img: 'img/shop/hermes.webp', perso: 'hermes',
@@ -46,7 +46,7 @@ function etalHTML() {
     <p class="ec-dit" aria-live="polite"><b>${esc(m.nom)}</b>${esc(ET.mot || m.dit[ET.dit % m.dit.length])}</p></section>
   <div class="ec-tete"><div><p class="sur">${esc(m.role)}</p><h1>${esc(m.nom)}’s shop</h1></div>
     <p class="ec-bourse"><b>${jMon()} ${J.bourse}</b> ${MON().nom} <span>·</span> <b>${jEcl()} ${eclats()}</b> ${ECL().nom}</p></div>
-  <p class="meta">One purse for both mythologies: ${MYTHO === 'nordique' ? 'Hermes sells the same goods under the name of drachmas' : 'Brokk sells the same goods against hacksilver'}.</p>
+  <p class="meta">One purse for both mythologies: ${MYTHO === 'nordique' ? 'Hermes sells the same goods under the name of drachmas' : 'Njord sells the same goods against hacksilver'}.</p>
   <h2 class="orn">On the counter</h2>${resteBoost() ? `<p class="ec-actif">Cup of the Poets: +50% XP for ${resteBoost()} more min.</p>` : ''}
   <div class="arts">${ARTICLES.map(a => { const n = objet(a.id), plein = n >= a.max; return `<article class="art"><div class="art-img">${imgArt(a.id)}${n ? `<span class="art-n">You have ${n}</span>` : ''}</div><div class="art-t"><h3>${esc(a.nom)}</h3><p class="art-e">${esc(a.effet)}</p><p class="art-r">${esc(a.recit)}</p>
     <div class="pq-btns"><button class="btn" data-achat="${a.id}" ${plein || J.bourse < a.prix ? 'disabled' : ''}>${plein ? 'Bag full' : `Buy · ${jMon()} ${a.prix}`}</button>${a.boire && n ? `<button class="btn sec" data-boire ${resteBoost() ? 'disabled' : ''}>Drink one</button>` : ''}</div></div></article>`; }).join('')}</div>
