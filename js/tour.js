@@ -41,7 +41,7 @@ function tourGo(dep) {
     if (ok) {
       combo++; J.total.bonnes++; evt('bonnes'); evt('combo', combo); const crit = Math.random() < e.crit, d = Math.round(e.dmg * (1 + .2 * (TR.g.force || 0)) * Math.min(2.5, 1 + .25 * (combo - 1)) * (crit ? 2 : 1));
       hp = Math.max(0, hp - d); son(crit ? 'crit' : 'hit'); m.innerHTML = `<p class="coup">${crit ? 'CRITICAL! ' : ''}−${d} HP</p>`; z.querySelector('.boss-img').classList.add('touche'); z.querySelector('.hp i').style.width = hp / hpM * 100 + '%';
-    } else { combo = 0; TR.vies--; b?.classList.add('faux'); son('faux'); m.innerHTML = `<p class="aie">${k === null ? 'Too slow! ' : 'Wrong! '}−1 ❤ · ${inl(q.explication || '')}</p>`; save(); }
+    } else { combo = 0; TR.vies--; if (TR.vies <= 0) S.tour.run = null; b?.classList.add('faux'); son('faux'); m.innerHTML = `<p class="aie">${k === null ? 'Too slow! ' : 'Wrong! '}−1 ❤ · ${inl(q.explication || '')}</p>`; save(); }
     setTimeout(() => { if (!z.isConnected) return; if (TR.vies <= 0) return fin(); hp <= 0 ? gagne() : tour(); }, ok ? 800 : 2500);
   };
   const gagne = () => {

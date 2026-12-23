@@ -108,7 +108,7 @@ function revTour() {
   if (!file.length) { const h = (f.prochaine - Date.now()) / 36e5; el.innerHTML = `<div class="encadre"><p>${isFinite(h) ? `Nothing to review right now. Next question in about ${h < 24 ? Math.ceil(h) + ' h' : Math.ceil(h / 24) + ' days'}.` : 'Finish your first lesson to start reviewing.'}</p><a class="btn" href="#parcours">Learn something new</a></div>`; return; }
   let i = 0, bons = 0, rejoue = new Set();
   const montre = () => {
-    if (i >= file.length) { el.innerHTML = `<div class="encadre"><h2>Set finished</h2><p class="score">${bons}/${file.length}</p><button class="btn" id="encore">Another set</button></div>`; el.querySelector('#encore').onclick = () => route(); return; }
+    if (i >= file.length) { el.innerHTML = `<div class="encadre"><h2>Set finished</h2><p class="score">${bons}/${file.length - rejoue.size}</p><button class="btn" id="encore">Another set</button></div>`; el.querySelector('#encore').onclick = () => route(); return; }
     const c = file[i]; if (c.carte && !c.q) { const q = questionC(c.carte); if (!q) { i++; return montre(); } Object.assign(c, { q: q.q, choix: q.choix, bonne: q.choix.indexOf(q.bon), expl: c.carte.texte }); }
     const ord = shuffle(c.choix.map((_, j) => j)); let fait = false;
     el.innerHTML = `<p class="meta">Question ${i + 1} of ${file.length}${S.cartes[c.id]?.b === 0 ? ' · you missed this one before' : ''}</p><p class="q">${inl(c.q)}</p>${choixHTML(c.choix, ord)}<div id="revX"></div>`;
@@ -149,7 +149,7 @@ function importer(p) {
   if (!confirm(`Replace the progress on this device?\n\nHere: ${resume(ici.d)}\nIn the save (${new Date(Number(p.date) || 0).toLocaleString('en-GB')}): ${resume(p.d)}\n\nThe current progress is kept aside, so you can undo.`)) return false;
   localStorage.setItem('mytho-secours', JSON.stringify(ici)); ecrireSave(p.d); return true;
 }
-function ecrireSave(d) { CLES().forEach(k => { if (d[k] === undefined) localStorage.removeItem(k); else localStorage.setItem(k, typeof d[k] === 'string' ? d[k] : JSON.stringify(d[k])); }); location.hash = '#statut'; location.reload(); }
+function ecrireSave(d) { GEL = true; CLES().forEach(k => { if (d[k] === undefined) localStorage.removeItem(k); else localStorage.setItem(k, typeof d[k] === 'string' ? d[k] : JSON.stringify(d[k])); }); location.hash = '#statut'; location.reload(); }
 function lienEntrant() { if (!location.hash.startsWith('#save=')) return false; const h = location.hash; history.replaceState(null, '', '#statut'); depuisLien(h).then(p => { if (!importer(p)) route(); }).catch(() => toast('This link is damaged or incomplete.')); return true; }
 function panneauSave() {
   const j = J.sauv ? Math.floor((Date.now() - J.sauv) / 864e5) : null, sec = localStorage.getItem('mytho-secours');

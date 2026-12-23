@@ -183,7 +183,7 @@ h2.orn::after,.chapitre h2::after{content:"";flex:1;height:1px;background:linear
 .fiction li{padding:12px 0;border-top:1px solid rgba(79,163,198,.18)}
 .fiction li p{margin:6px 0 0;color:var(--ink)}
 .fiction .ftype{display:inline-block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#0d1117;background:#8fcbe4;border-radius:4px;padding:2px 7px;margin-right:9px;vertical-align:2px}
-.sources{font-size:14px;color:var(--faint)}
+.sources{overflow-wrap:anywhere;font-size:14px;color:var(--faint)}
 .suite{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:36px}
 @media(max-width:520px){.suite .btn{width:100%}}
 

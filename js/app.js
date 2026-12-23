@@ -193,7 +193,7 @@ function quetes() {
   let s = j * 9301 + 49297; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
   const autres = QPOOL.slice(1).map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 3);
   const lv = niveau().L, mult = lv >= 40 ? 2 : lv >= 20 ? 1.5 : 1;
-  J.daily = { jour: j, bonus: false, penalite: penalite ? { fait: false } : null,
+  J.daily = { jour: j, bonus: false, penalite: penalite ? { fait: false, serie: J.streak } : null,
     q: [QPOOL[0], ...autres].map(q => ({ id: q.id, txt: q.txt, n: ['lecon', 'boss', 'histoire', 'deux', 'echos', 'pack'].includes(q.id) ? q.n : Math.round(q.n * mult), p: 0 })) };
   saveJ(); return J.daily;
 }
@@ -203,7 +203,7 @@ function evt(id, k = 1) {
   const fj = faitJour(); fj[id] = (fj[id] || 0) + 1; save();
   const d = quetes(); let chg = false;
   d.q.forEach(q => { if (q.id === id && q.p < q.n) { q.p = id === 'combo' ? Math.max(q.p, k) : Math.min(q.n, q.p + k); chg = true; if (q.p >= q.n) { J.total.quetes++; notif('Quest complete', esc(q.txt.replace('{n}', q.n)) + ' · +40 XP'); gainXP(40); gagnerMonnaie(15, true); } } });
-  if (id === 'sansdegat' && d.penalite && !d.penalite.fait) { d.penalite.fait = true; chg = true; notif('Penalty quest cleared', 'Your streak is saved.'); J.last = jourN() - 1; }
+  if (id === 'sansdegat' && d.penalite && !d.penalite.fait) { d.penalite.fait = true; chg = true; notif('Penalty quest cleared', 'Your streak is saved.'); if (d.bonus) { J.streak += d.penalite.serie || 0; J.best = Math.max(J.best, J.streak); } else J.last = jourN() - 1; }
   if (!d.bonus && d.q.every(q => q.p >= q.n)) {
     d.bonus = true; chg = true;
     if (J.last !== jourN()) { J.streak = (J.last === jourN() - 1 ? J.streak : 0) + 1; J.best = Math.max(J.best, J.streak); J.last = jourN(); }
@@ -735,7 +735,7 @@ app.addEventListener('click', e => {
   const tr = e.target.closest('[data-tier]'); if (tr && !tr.disabled) { const b = B(decodeURIComponent(location.hash.slice(6))); if (b) combat(b, +tr.dataset.tier); return; }
 });
 document.getElementById('loupe')?.addEventListener('click', e => { if (e.target.tagName !== 'BUTTON') e.currentTarget.close(); });
-app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.target.value.trim().slice(0, 24); saveJ(); } });
+app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.target.value.replace(/[<>]/g, '').trim().slice(0, 24); saveJ(); } });
 
 /* ---------- Chargement ---------- */
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }

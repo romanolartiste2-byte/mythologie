@@ -58,7 +58,6 @@ function vDuel() {
 }
 function carteD(k, attr = '', cls = '') { const c = CARTE(k.id); return `<button class="du-c r-${c.rarete} ${cls}" ${attr} title="${esc(c.nom)} · ${DCAP[k.cap]?.join(': ') || ''}"><span class="du-i">${artCarte(c)}</span><span class="du-k">${k.cout}</span><b>${esc(c.nom)}</b><small>${DCAP[k.cap]?.[0] || ''}</small><span class="du-s"><i>⚔ ${k.atk}</i><i>❤ ${k.pv}</i></span></button>`; }
 function duelGo(n) { DU = { e: DM.creer(S.duel.deck.map(id => DM.carte(CARTE(id), S.tcg.c[id].star)), deckIA(n).map(c => DM.carte(c, 1 + n))), n, sel: null, occ: true, log: 'Your opponent is ready.', fini: false }; route(); }
-function duelTour() { if (DU.pause) { dessineD(); return; } DU.pause = true; questionD(); }
 function dessineD(extra = '') {
   const el = document.getElementById('du'); if (!el) return; const { e, sel, occ } = DU, [m, a] = e.j;
   const pv = (j, n) => `<div class="du-pv"><b>${n}</b><span class="hp"><i style="width:${Math.max(0, j.pv) * 5}%"></i></span><b>${Math.max(0, j.pv)}</b></div>`;

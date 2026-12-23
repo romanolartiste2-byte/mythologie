@@ -85,7 +85,7 @@ function poserQ(el, liste, fin) {
   el.innerHTML = `<section class="syswin et"><p class="sys-h">◆ SYSTEM · STUDY ${etJour().n + 1}/${ETMAX}</p><p class="q">${inl(q.q)}</p><div class="choix">${q.choix.map((x, i) => `<button data-i="${i}">${esc(x)}</button>`).join('')}</div><div class="et-r" role="status"></div></section>`;
   el.querySelector('.choix').onclick = e => {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
-    const juste = q.choix[+b.dataset.i] === q.bon, st = S.tcg.c[c.id], j = etJour(), av = rangE(c), pt = st.star < 5; j.n++; if (juste) j.ok++; noteId('c:' + c.id, juste); etudiee(c, juste); evt('etude'); if (juste) { J.total.bonnes++; evt('bonnes'); } const dans = INTERVALLES[memo(c).b]; son(juste ? 'bon' : 'faux');
+    const juste = q.choix[+b.dataset.i] === q.bon, st = S.tcg.c[c.id], j = etJour(), av = rangE(c), pt = st.star < 5; j.n++; if (juste) j.ok++; noteId('c:' + c.id, juste); etudiee(c, juste); evt('etude'); if (juste) { J.total.bonnes++; evt('bonnes'); } const dans = INTERVALLES[memo(c).b]; son(juste ? 'hit' : 'faux');
     el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (q.choix[+x.dataset.i] === q.bon) x.classList.add('bon'); }); if (!juste) b.classList.add('faux');
     if (juste) gainXP(5);
     const pret = st.star < 5 && st.n + (st.s || 0) >= 3;

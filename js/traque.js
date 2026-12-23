@@ -32,7 +32,7 @@ function trOuvre(cle) {
   k === 'm' ? trRencontre(t.o) : tqOuvre(t.o); voler(c, ...t.o.xy, c.k, .6);
 }
 function trRencontre(m) {
-  son('bete'); if (S.traque[m.id]) return panneau(`${trImage(m)}<p class="meta">Hidden monster · found</p><h2>${esc(trNom(m))}</h2><p class="cx-t">${esc(m.f)}</p><p class="meta">Based on: ${esc(m.s)}</p><p><button class="btn sec" data-carte="${esc(m.id)}">See the card</button></p>`);
+  son('bete'); if (S.traque[m.id]) return panneau(`${trImage(m)}<p class="meta">Hidden monster · found</p><h2>${esc(trNom(m))}</h2><p class="cx-t">${esc(m.f)}</p><p class="meta">Based on: ${esc(m.s)}</p><p><a class="btn sec" href="#fiche-${esc(m.id)}">See the card</a></p>`);
   CX.duelT = { m, i: 0, ok: 0 }; ambiance('orage');
   panneau(`${trImage(m)}<p class="meta">Hidden monster · <b class="neuf-l">Found!</b></p><h2>${esc(trNom(m))}</h2><p class="cx-t">${esc(m.t)}</p><p>Three questions. Get two right and it is yours. Otherwise it slips away until you come back to this map.</p><p><button class="btn" data-trx="suite">Face it</button> <button class="btn sec" data-cx="fermer">Step back</button></p>`);
 }
@@ -52,7 +52,7 @@ function trFin({ m, ok }) {
   S.traque[m.id] = 1; const st = S.tcg.c[m.id]; if (st) st.n++; else S.tcg.c[m.id] = { n: 0, star: 1, holo: false };
   const l = trM(c.p), tout = l.every(x => S.traque[x.id]); if (tout) S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1;
   save(); trHabille(t); trBadge(c); gainXP(30, 'Hidden monster'); const g = gagnerMonnaie(15, true);
-  panneau(`${trImage(m)}<p class="meta">${ok}/3 · Hidden monster</p><h2>${esc(trNom(m))}</h2><p class="cx-t">${esc(m.f)}</p><p><b>${st ? 'One more copy of the card' : 'New card'}: ${esc(carte.nom)}</b> · +30 XP · +${g} ${jMon()}</p><p class="meta">Based on: ${esc(m.s)}</p><p><button class="btn" data-carte="${esc(m.id)}">See the card</button> <button class="btn sec" data-cx="traque">Other rumours</button></p>`);
+  panneau(`${trImage(m)}<p class="meta">${ok}/3 · Hidden monster</p><h2>${esc(trNom(m))}</h2><p class="cx-t">${esc(m.f)}</p><p><b>${st ? 'One more copy of the card' : 'New card'}: ${esc(carte.nom)}</b> · +30 XP · +${g} ${jMon()}</p><p class="meta">Based on: ${esc(m.s)}</p><p><a class="btn" href="#fiche-${esc(m.id)}">See the card</a> <button class="btn sec" data-cx="traque">Other rumours</button></p>`);
   triomphe({ nom: trNom(m), sous: `Hidden monster · ${ok}/3`, img: trArt(m, '-h'), butin: [[30, 'XP'], [g, MON().nom || 'coins'], [st ? '×' + (st.n + 1) : 'New', st ? 'Copies of the card' : 'Card won']], carte: carteHTML(carte, { fixe: true }), extra: tout ? '<p>Every monster of this map is found: <b>1 card pack</b> is waiting for you.</p>' : `<p class="meta">${l.filter(x => S.traque[x.id]).length} of ${l.length} hidden monsters found on this map</p>` });
   if (tout) notif('Hunt complete', `${esc(c.p.nom)} · every hidden monster found · 1 card pack`); albumsFinis(); verifSucces();
 }

@@ -101,6 +101,7 @@ function evtSem(id, k = 1) {
 }
 
 /* ---------- Calendrier de connexion (7 jours) ---------- */
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !GEL && J.login.jour != null) connexion(); }); // appli restée ouverte la nuit
 const LOGIN = [30, 40, 50, 60, 80, 100, 200];
 function connexion() {
   const j = jourN(); if (J.login.jour === j) return false;
@@ -293,10 +294,11 @@ function ouverture(id, n, gratuit) {
   const montre = () => {
     if (i >= cartes.length) return fin();
     const x = cartes[i], ri = RARETES.indexOf(x.c.rarete), final = i === cartes.length - 1 && ri >= 2 && !CALME; // la dernière, la plus rare : sa couleur reste cachée jusqu'au bout
-    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${final ? 'common' : x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><img src="img/shop/dos-${MYTHO}.webp" width="400" height="560" alt="Card back"></div></div>
+    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${final ? 'common' : x.c.rarete}" role="button" aria-label="Flip the card" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><img src="img/shop/dos-${MYTHO}.webp" width="400" height="560" alt="Card back"></div></div>
       <p class="ov-aide">${final ? 'The last card is the rarest. Tap it.' : 'Tap the card to flip it'}</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
     let vu = false, monte = false;
+    el.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.onclick(); } };
     el.onclick = () => {
       if (final && !vu && !monte) { // elle tremble et monte de couleur en couleur ; un second appui la retourne tout de suite
         monte = true; let k = 0; const pas = () => { if (vu || !el.isConnected) return; if (k > ri) return el.onclick(); el.className = `ov-carte dos monte r-${RARETES[k]}`; el.style.setProperty('--tr', 1 + k * .7 + 'px'); son('carte', Math.max(0, k - 1)); k++; setTimeout(pas, 380 + k * 90); }; return pas();
@@ -671,6 +673,7 @@ const vivants = r => r.equipe.filter(f => f.hp > 0);
 function vExpedition() {
   const mes = Object.keys(S.tcg.c).filter(id => CARTE(id) && !['place', 'event', 'spell', 'object'].includes(CARTE(id).type)); // seuls les êtres vivants partent en expédition
   const r = runX();
+  if (r?.combat && !vivants(r).length) { r.combat = null; save(); } // appli fermée juste après la chute
   if (r?.combat) return `<div id="xp-zone"></div>`;
   if (r) return vCheminX(r);
   if (mes.length < 3) return `<h1>Expedition</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 3 cards of living beings (gods, heroes, giants, creatures…). Open packs in the <a href="#boutique">card shop</a>.</p></section>`;

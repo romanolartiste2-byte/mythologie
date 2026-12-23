@@ -1,7 +1,7 @@
 /* ---------- Synchronisation entre appareils ----------
    La progression est gardée dans un gist secret du compte GitHub du joueur (gratuit, sans serveur à nous).
    La clé GitHub reste dans cet appareil : elle n'entre jamais dans les sauvegardes, les liens ou le gist. */
-const SY = { cle: 'mytho-sync', api: 'https://api.github.com/gists', fic: 'mythbound-save.json', run: null };
+const SY = { cle: 'mytho-sync', api: 'https://api.github.com/gists', fic: 'mythbound-save.json', run: null, ouvert: false };
 const syLire = () => { try { return JSON.parse(localStorage.getItem(SY.cle)); } catch (e) { return null; } };
 const syEcrire = o => { try { if (o) localStorage.setItem(SY.cle, JSON.stringify(o)); else localStorage.removeItem(SY.cle); } catch (e) {} };
 const SY_CLES = () => ['mytho-joueur-v1', ...Object.keys(MYTHOS).map(m => `mytho-${m}-v1`)];
@@ -73,14 +73,19 @@ const syCalme = () => SY_CALME.test(location.hash.slice(1)) && !document.querySe
 // Rend true si la page va se recharger avec la progression venue d'ailleurs.
 async function syFaire(debut) {
   const c = syLire(); if (!c?.t || !c.g || GEL) return false;
-  const ailleurs = await syOuvre(await syApi('/' + c.g)), b = c.att && c.att.id === ailleurs.id ? c.att.d : c.b, l = syEtat();
+  const brut = await syApi('/' + c.g), ailleurs = await syOuvre(brut), b = c.att && c.att.id === ailleurs.id ? c.att.d : c.b, l = syEtat();
   const neuf = !b || !egal(ailleurs.d, b);
   if (!neuf && egal(l, b)) { syEcrire({ ...c, b, att: null, ok: Date.now(), err: '' }); return false; }
-  if (neuf && !debut && !syCalme()) return false; // jamais au milieu d'une partie : on réessaie à la prochaine page
-  const m = neuf ? syFusion(b, l, ailleurs.d) : l;
+  if (neuf && (!debut || SY.ouvert) && !syCalme()) return false; // jamais au milieu d'une partie : on réessaie à la prochaine page
+  let m = neuf ? syFusion(b, l, ailleurs.d) : l;
   if (!egal(m, ailleurs.d)) {
     const id = crypto.randomUUID(); syEcrire({ ...c, b, att: { id, d: l } }); // si la réponse se perd, on saura que l'envoi est arrivé
-    await syApi('/' + c.g, { method: 'PATCH', body: await syPaquet(m, id) });
+    const g = await syApi('/' + c.g, { method: 'PATCH', body: await syPaquet(m, id) }), v = g?.history?.[1]?.version;
+    if (v && brut.history?.[0] && v !== brut.history[0].version) { // un autre appareil a écrit entre la lecture et l'envoi : on reprend aussi ses gains
+      const o = await syOuvre(await syApi(`/${c.g}/${v}`)), id2 = crypto.randomUUID();
+      m = syFusion(ailleurs.d, m, o.d); syEcrire({ ...c, b, att: { id: id2, d: l } });
+      await syApi('/' + c.g, { method: 'PATCH', body: await syPaquet(m, id2) });
+    }
   }
   if (!syLire()?.t) return false;
   if (egal(m, l)) { syEcrire({ ...c, b: m, att: null, ok: Date.now(), err: '' }); return false; }
@@ -99,8 +104,7 @@ function sync(debut) {
 async function syncDemarrage() {
   if (sessionStorage.getItem('mytho-sync-vu')) { sessionStorage.removeItem('mytho-sync-vu'); setTimeout(() => toast('Progress synced from your other device.'), 900); }
   if (location.hash.startsWith('#save=')) return false;
-  let passe = false; const p = sync(true).then(r => { if (r && passe) return true; return r; });
-  const r = await Promise.race([p, new Promise(f => setTimeout(() => f(false), 2500))]); passe = true; return r;
+  const r = await Promise.race([sync(true), new Promise(f => setTimeout(() => f(false), 2500))]); SY.ouvert = true; return r;
 }
 const syBouge = () => { const c = syLire(); if (!c?.t) return false; const x = syEtat(), sans = d => ({ ...d, 'mytho-joueur-v1': { ...d?.['mytho-joueur-v1'], temps: 0 } }); return !c.b || !egal(sans(x), sans(c.b)); };
 document.addEventListener('visibilitychange', () => { if (document.hidden ? syBouge() : true) sync(); });

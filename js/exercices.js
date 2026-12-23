@@ -93,6 +93,6 @@ function quizRecit(id) {
   quiz(el, qs, { titre: g ? 'Hard questions' : 'What do you remember?', seuil: 2, fin: (b, ok) => {
     const neuf = ok && !(no[id] >= 2); no[id] = Math.max(no[id] || 0, b); J.total.bonnes += b; save(); saveJ(); for (let n = 0; n < b; n++) evt('bonnes');
     if (neuf) { gainXP(g ? 30 : 15); gagnerMonnaie(g ? 10 : 4, true); }
-    el.querySelector('.resultat').insertAdjacentHTML('beforeend', `<p class="meta">${neuf ? 'First success: +${g ? 30 : 15} XP. ' : ''}These questions will come back in your <a href="#revision">review</a>.</p>`);
+    el.querySelector('.resultat').insertAdjacentHTML('beforeend', `<p class="meta">${neuf ? `First success: +${g ? 30 : 15} XP. ` : ''}These questions will come back in your <a href="#revision">review</a>.</p>`);
   } });
 }
