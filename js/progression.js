@@ -572,9 +572,9 @@ const HL = { liste: null, en_cours: false };
 const mo = o => (o / 1e6).toFixed(0) + ' MB';
 async function listeHL() { return HL.liste ||= await (await fetch('data/hors-ligne.json', { cache: 'no-store' })).json(); }
 function panneauHorsLigne() {
-  if (!('caches' in window)) return '<h2>Offline</h2><p class="meta">This browser cannot keep files offline.</p>';
+  if (!('caches' in window)) return '<p class="meta">This browser cannot keep files offline.</p>';
   setTimeout(etatHL, 0);
-  return `<h2>Offline</h2><p class="meta">Lessons, stories, cards and gates already work without internet once the app has been opened once. Download the pictures too:</p>
+  return `<p class="meta">Lessons, stories, cards and gates already work without internet once the app has been opened once. Download the pictures too:</p>
     <p class="hl-btns"><button class="btn sec" data-hl="petites">Light pictures and sounds</button> <button class="btn sec" data-hl="tout">All pictures, full quality</button></p>
     <progress id="hl-barre" max="1" value="0" hidden></progress><p class="meta" id="hl-etat">Checking…</p>
     <p class="meta">Videos always need internet. Tip: “Add to Home screen” in your browser menu installs the app.</p>`;
@@ -588,6 +588,7 @@ async function etatHL() {
     const btn = (t, txt, s) => { const b = document.querySelector(`[data-hl="${t}"]`); if (b) b.textContent = `${txt} · ${mo(s)}`; };
     const reste = t => l[t].filter(([p]) => !deja.has(p)).reduce((a, [, s]) => a + s, 0);
     btn('petites', 'Light pictures and sounds', reste('petites')); btn('tout', 'All pictures, full quality', reste('petites') + reste('grandes'));
+    const cr = document.getElementById('hl-court'); if (cr) cr.textContent = n('petites') >= l.petites.length ? 'Ready' : 'Pictures not saved';
     el.textContent = `Saved on this device: ${n('petites')}/${l.petites.length} light pictures, ${n('grandes')}/${l.grandes.length} full pictures.`;
   } catch (e) { el.textContent = 'Connect to the internet once to prepare offline mode.'; }
 }

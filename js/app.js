@@ -205,7 +205,7 @@ function evt(id, k = 1) {
   d.q.forEach(q => { if (q.id === id && q.p < q.n) { q.p = id === 'combo' ? Math.max(q.p, k) : Math.min(q.n, q.p + k); chg = true; if (q.p >= q.n) { J.total.quetes++; notif('Quest complete', esc(q.txt.replace('{n}', q.n)) + ' · +40 XP'); gainXP(40); gagnerMonnaie(15, true); } } });
   if (id === 'sansdegat' && d.penalite && !d.penalite.fait) { d.penalite.fait = true; chg = true; notif('Penalty quest cleared', 'Your streak is saved.'); if (d.bonus) { J.streak += d.penalite.serie || 0; J.best = Math.max(J.best, J.streak); } else J.last = jourN() - 1; }
   if (!d.bonus && d.q.every(q => q.p >= q.n)) {
-    d.bonus = true; chg = true;
+    d.bonus = true; chg = true; const pf = J.parf ??= {}; pf[jourN()] = 1; Object.keys(pf).forEach(k => { if (k < jourN() - 60) delete pf[k]; });
     if (J.last !== jourN()) { J.streak = (J.last === jourN() - 1 ? J.streak : 0) + 1; J.best = Math.max(J.best, J.streak); J.last = jourN(); }
     J.pts += 1; notif('Daily quests: all clear!', `+100 XP · +1 stat point · Streak: ${J.streak} day${J.streak > 1 ? 's' : ''}`); gainXP(100); gagnerMonnaie(50, true); evtSem('jours');
   }
@@ -238,31 +238,6 @@ document.addEventListener('click', e => {
   if (e.target.closest('[data-grades]')) { d.innerHTML = vGrades(); d.showModal(); d.querySelector('.ici')?.scrollIntoView({ block: 'nearest' }); }
   else if (e.target === d || e.target.closest('[data-grades-x]')) d.close();
 });
-
-/* Fenêtre de statut */
-function vStatut() {
-  const { L, x, n } = niveau(), r = rang(L), e = effets();
-  const proch = (D.rangs[MYTHO] || []).find(k => k.niveau > L);
-  return `<section class="syswin statut"><p class="sys-h">◆ SYSTEM · STATUS</p>
-    <div class="st-tete"><button class="g big g-${teinteG(grade(L))}" data-grades aria-label="Hunter grade ${grade(L)}. What is it?">${grade(L)}</button><div>
-      <p class="st-nom"><input id="nomJ" maxlength="24" value="${esc(J.nom)}" placeholder="Name your hunter" aria-label="Hunter name"></p>
-      ${J.titre ? `<p class="st-rang"><em>“${esc(J.titre)}”</em></p>` : ''}<p class="meta">${esc(r.desc)}</p></div></div>
-    <div class="rangs2">${Object.keys(MYTHOS).map(m => `<div class="rg ${m === MYTHO ? 'on' : ''}"><i aria-hidden="true">${SIGLE[m]}</i><span><small>${MYTHOS[m]} rank</small><b>${esc(rang(L, m).nom)}</b></span></div>`).join('')}</div>
-    <dialog id="gradesD" class="grades" aria-label="Hunter grades"></dialog>
-    <p class="st-lv">Level <b>${L}</b>${L < LMAX ? ` · ${x}/${n} XP to level ${L + 1}` : ' · MAX'}</p><div class="barre sysbar"><i style="width:${n ? x / n * 100 : 100}%"></i></div>
-    ${proch ? `<p class="meta">Next rank: <b>${esc(proch.nom)}</b> at level ${proch.niveau}</p>` : ''}
-    <h2>Stats ${J.pts ? `<span class="pts">${J.pts} point${J.pts > 1 ? 's' : ''} to spend</span>` : ''}</h2>
-    <div class="stats4">${Object.entries(STATS).map(([k, [nom, ab, d]]) => `<div class="stat4"><span class="ab">${ab}</span><b>${J.stats[k]}</b><span>${nom}</span><small>${d}</small>${J.pts ? `<button class="plus" data-stat="${k}" aria-label="Add a point to ${nom}">+</button>` : ''}</div>`).join('')}</div>
-    <p class="meta">In boss fights: ${e.dmg} damage per hit · ${e.temps}s per question · ${e.coeurs} hearts · ${e.astuces} Insight${e.astuces > 1 ? 's' : ''}</p>
-    <h2>Titles</h2>${J.titres.length ? `<div class="chips">${J.titres.map(t => `<button class="chip simple ${J.titre === t ? 'on' : ''}" data-titre="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : '<p class="meta">Defeat a boss to earn your first title.</p>'}
-    <h2>Settings</h2><p>Parallels with games, films and books (shown apart from the real story, with links to character designs): <button class="chip simple ${J.pop === false ? '' : 'on'}" data-pop="${J.pop === false ? 1 : 0}">${J.pop === false ? 'Off · turn on' : 'On · turn off'}</button></p><h3>Sound</h3>${reglagesSon()}${panneauSync()}${panneauSave()}${panneauHorsLigne()}
-    <h2>Mythology</h2>${choixMytho()}<p class="meta">Your hunter, level and stats are shared across every mythology. Ranks, gates and lessons change with it.</p>
-    <h2>Collections</h2><p><a class="btn sec" href="#collections">Talents, cards, relics, achievements</a> ${S.prestige ? `<span class="badge">New Game+ ${S.prestige} ★</span>` : ''}</p><p class="meta">${MON().nom}: ${J.bourse} · Talent points: ${dispo()} · Achievements ${J.succes.length}/${SUCCES.length}</p>${panneauLogin()}
-    <h2>Weekly missions</h2><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${jMon()}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul>
-    <h2>Records</h2><p><a class="btn sec" href="#stats">My statistics</a></p><p class="meta">Total XP ${J.xp} · Correct answers ${J.total.bonnes} · Gates cleared ${J.total.boss} · Quests done ${J.total.quetes} · Best streak ${J.best}</p>
-  </section>${panneauQuetes()}
-  <h2>The ranks</h2><ol class="rangs">${(D.rangs[MYTHO] || []).map(k => `<li class="${L >= k.niveau ? 'ok' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`).join('')}</ol>`;
-}
 
 /* ---------- Leçon en étapes ---------- */
 function etapes(l) {

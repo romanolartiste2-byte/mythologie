@@ -153,9 +153,9 @@ function ecrireSave(d) { GEL = true; CLES().forEach(k => { if (d[k] === undefine
 function lienEntrant() { if (!location.hash.startsWith('#save=')) return false; const h = location.hash; history.replaceState(null, '', '#statut'); depuisLien(h).then(p => { if (!importer(p)) route(); }).catch(() => toast('This link is damaged or incomplete.')); return true; }
 function panneauSave() {
   const j = J.sauv ? Math.floor((Date.now() - J.sauv) / 864e5) : null, sec = localStorage.getItem('mytho-secours');
-  return `<h2 id="sauv">Save and transfer</h2><p class="${j === null || j > 7 ? 'alerte' : 'meta'}">${j === null ? 'You have no backup yet. If the browser data is cleared, your progress is lost.' : j === 0 ? 'Last backup: today.' : `Last backup: ${j} day${j > 1 ? 's' : ''} ago.`}</p>
+  return `<p class="${j === null || j > 7 ? 'alerte' : 'meta'}">${j === null ? 'You have no backup yet. If the browser data is cleared, your progress is lost.' : j === 0 ? 'Last backup: today.' : `Last backup: ${j} day${j > 1 ? 's' : ''} ago.`}</p>
     <p class="hl-btns"><button class="btn" data-sv="lien">Copy to another device by hand</button><button class="btn sec" data-sv="fichier">Download a backup</button><button class="btn sec" data-sv="ouvrir">Restore from a file</button><button class="btn sec" data-sv="coller">Paste a link</button>${sec ? '<button class="btn sec" data-sv="annuler">Undo the last import</button>' : ''}</p>
-    <input type="file" id="svF" accept=".json,application/json" hidden><p class="meta">“Send” makes a private link that contains your whole progress. Open it on the other device and confirm. Nothing goes through a server, but anyone who has the link can see your progress.</p>`;
+    <input type="file" id="svF" accept=".json,application/json" hidden><p class="meta">“Copy to another device” makes a private link that contains your whole progress. Open it on the other device and confirm. Nothing goes through a server, but anyone who has the link can see your progress.</p>`;
 }
 const fait = () => { J.sauv = Date.now(); saveJ(); route(); };
 app.addEventListener('change', async e => { if (e.target.id !== 'svF' || !e.target.files[0]) return; try { importer(JSON.parse(await e.target.files[0].text())); } catch (x) { toast('This file cannot be read.'); } e.target.value = ''; });

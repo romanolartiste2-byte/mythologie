@@ -73,7 +73,7 @@ const TUTOS = [
   [/^duel$/, 'duel', 'The card duel', ['You play with the cards you own. Better and evolved cards are stronger.', 'Answer the question at the start of your turn: a right answer gives you more to play with.']],
   [/^expedition$/, 'expedition', 'The Expedition', ['Choose your road on the map, one step at a time. Each step is a fight, a riddle, a rest or a find.', 'Your hearts are not refilled between fights, so choose your rests well.']],
   [/^tour$/, 'tour', 'The endless tower', ['Each right answer strikes the guardian of the floor. Your hearts carry over from floor to floor.', 'Every ten floors a camp is reached. You can start again from it next time.']],
-  [/^statut$/, 'statut', 'Your hunter', ['Each level gives stat points. Tap the + next to a stat to spend them: they count at the gates.', 'You can change the sound, save your progress and choose what is shown from this page.']],
+  [/^statut$/, 'statut', 'Your hunter', ['Each level gives stat points. Tap the + next to a stat to spend them: they count at the gates.', 'Tap your portrait to choose another one. Sound, sync, backup and offline mode are in the Settings tab.']],
   [/^arbre$/, 'arbre', 'The family tree', ['Move and zoom as on the map. Tap a figure to see parents, partners and children.']]
 ];
 const tutoIci = () => { const h = decodeURIComponent(location.hash.slice(1)) || 'accueil'; return TUTOS.find(([r]) => r.test(h)); };
