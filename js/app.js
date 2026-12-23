@@ -301,7 +301,7 @@ const B = id => (D.jeu.boss || []).find(b => b.id === id);
 const imgBoss = b => b.image || 'perso:' + b.perso;
 /* Scènes de combat en pixel art : -f image fixe, -h boss touché */
 const SCENES = new Set(['ymir', 'utgarda-loki', 'jormungand', 'fenrir', 'fafnir', 'glam', 'surt', 'nidhogg-reborn', 'kronos', 'python', 'hydra', 'polyphemus', 'sphinx', 'chimera', 'typhon', 'gigantes', 'skoll-hati', 'hyrrokkin', 'mokkurkalfi', 'hafgufa', 'grafvitnir-snakes', 'thjazi', 'lyngbakr', 'icelands-guardians', 'mara', 'garm', 'thrym', 'thora-serpent', 'lejre-beast', 'ladon', 'tityos', 'erinyes', 'otus-ephialtes', 'medusa', 'hundred-handers', 'thanatos', 'minotaur', 'talos', 'harpies', 'calydonian-boar', 'antaeus', 'trojan-sea-monster', 'laestrygonians', 'cerberus', 'scylla-charybdis', 'nidhogg']);
-const scene = (id, v = '') => { if (!SCENES.has(id)) return ''; const n = id === 'nidhogg' ? 'nidhogg-reborn' : id; return v ? `<img class="scene-px" src="img/boss/${n}${v}.webp" width="768" height="400" alt="">` : vif(`img/anim/${n}.webp`, `img/boss/${n}-f.webp`, 'scene-px', 768, 400); };
+const scene = (id, v = '') => { if (!SCENES.has(id)) return ''; const n = id === 'nidhogg' ? 'nidhogg-reborn' : id; return v ? `<img class="scene-px" src="img/boss/${n}${v}.webp" width="768" height="400" alt="">` : vif(n, `img/boss/${n}-f.webp`, 'scene-px', 768, 400); };
 const icoBoss = (b, op) => { const s = scene(b.id, '-f'); return s && `<span class="nd-px ${op ? '' : 'loin'}">${s}</span>${op ? '' : '<em>🔒</em>'}`; };
 const cadreBoss = (id, sinon) => SCENES.has(id) ? `<div class="boss-img scene">${scene(id)}${scene(id, '-h')}</div>` : `<div class="boss-img">${sinon}</div>`;
 function bossOuvert(b) {

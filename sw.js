@@ -1,6 +1,6 @@
 // Hors ligne : l'appli et toutes les données sont gardées dès l'installation ;
 // les images sont gardées à la première vue, ou toutes d'un coup avec le bouton « Download for offline ».
-const C = 'mimir-v55';
+const C = 'mimir-v56';
 const IMG = 'mimir-img';   // gardé d'une version à l'autre : les images changent rarement
 const EXT = 'mimir-ext';   // polices Google
 const LISTE = 'data/hors-ligne.json';
@@ -16,6 +16,7 @@ self.addEventListener('install', e => e.waitUntil(installer().then(() => self.sk
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
   .then(ks => Promise.all(ks.filter(k => ![C, IMG, EXT].includes(k)).map(k => caches.delete(k))))
   .then(() => caches.open(IMG)).then(c => Promise.all(['nord-voyage', 'nord-combat', 'grec-voyage', 'grec-combat', 'grec-foyer'].map(n => c.delete(new URL(`son/${n}.mp3`, self.registration.scope).href)))) // anciennes musiques
+  .then(() => caches.open(IMG)).then(async c => { for (const r of await c.keys()) if (r.url.includes('/img/anim/')) await c.delete(r); }) // anciennes animations
   .then(() => self.clients.claim())));
 
 // La miniature et la grande image se remplacent l'une l'autre si une seule est gardée.
