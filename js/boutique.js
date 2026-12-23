@@ -57,20 +57,25 @@ function cartesDuJour() {
 const imgArt = id => `<img src="img/shop/o-${id}-${MYTHO}.webp" width="384" height="240" alt="" loading="lazy" decoding="async">`;
 const resteBoost = () => Math.max(0, Math.ceil((J.boost - Date.now()) / 6e4));
 
+const BQ = { o: 'objets' }; // rayon ouvert, gardé tant que l'appli reste ouverte
+const RAYONS = [['objets', 'Items'], ['paquets', 'Packs'], ['themes', 'Themes'], ['doubles', 'Duplicates']];
 function etalHTML() {
-  const m = MARCHAND(), jour = cartesDuJour();
+  const m = MARCHAND(), dits = paroles();
   return `<section class="echoppe e-${MYTHO}"><button class="ec-scene" data-parle aria-label="Talk to ${esc(m.nom)}">${vif(m.perso, m.img.replace('.webp', '-f.webp'), '', 1280, 548, `${esc(m.nom)} behind the counter of the shop`)}</button>
-    <p class="ec-dit" aria-live="polite"><b>${esc(m.nom)}</b>${esc(ET.mot || paroles()[ET.dit % paroles().length])}</p>${trM().length ? '<p class="ec-rum"><button class="btn sec" data-rumeur>Ask for a rumour</button></p>' : ''}</section>
-  <div class="ec-tete"><div><p class="sur">${esc(m.role)}</p><h1>${esc(m.nom)}’s shop</h1></div>
-    <p class="ec-bourse"><b>${jMon()} ${J.bourse}</b> ${MON().nom} <span>·</span> <b>${jEcl()} ${eclats()}</b> ${ECL().nom}</p></div>
-  <p class="meta">One purse for both mythologies: ${MYTHO === 'nordique' ? 'Hermes sells the same goods under the name of drachmas' : 'Njord sells the same goods against hacksilver'}.</p>
-  <h2 class="orn">On the counter</h2>${resteBoost() ? `<p class="ec-actif">Cup of the Poets: +50% XP for ${resteBoost()} more min.</p>` : ''}
-  <div class="arts">${ARTICLES.map(a => { const n = objet(a.id), plein = n >= a.max; return `<article class="art"><div class="art-img">${imgArt(a.id)}${n ? `<span class="art-n">You have ${n}</span>` : ''}</div><div class="art-t"><h3>${esc(a.nom)}</h3><p class="art-e">${esc(a.effet)}</p><p class="art-r">${esc(a.recit)}</p>
-    <div class="pq-btns"><button class="btn" data-achat="${a.id}" ${plein || J.bourse < a.prix ? 'disabled' : ''}>${plein ? 'Bag full' : `Buy · ${jMon()} ${a.prix}`}</button>${a.boire && n ? `<button class="btn sec" data-boire ${resteBoost() ? 'disabled' : ''}>Drink one</button>` : ''}</div></div></article>`; }).join('')}</div>
-  <h2 class="orn">Cards of the day</h2><p>Three cards you can buy directly. ${esc(m.nom)} changes them every morning.</p>
-  <div class="jour-c">${jour.map(c => { const a = !!S.tcg.c[c.id]; return `<div>${carteHTML(c, { force: true, fixe: true })}<button class="btn" data-carte-jour="${esc(c.id)}" ${a || J.bourse < PRIX_CARTE[c.rarete] ? 'disabled' : ''}>${a ? 'Owned' : `Buy · ${jMon()} ${PRIX_CARTE[c.rarete]}`}</button></div>`; }).join('')}</div>
-  <details class="ec-vrai"><summary>Who is ${esc(m.nom)} in the myths?</summary><p>${esc(m.vrai)} <a href="#perso-${m.perso}">Read the profile</a></p><p class="meta">${esc(m.credit)}</p></details>`;
+    <p class="ec-dit" aria-live="polite"><b>${esc(m.nom)}</b>${esc(ET.mot || dits[ET.dit % dits.length])}</p></section><h1 class="cache-lecteur">${esc(m.nom)}’s shop</h1>
+  <div class="ec-tete">${trM().length ? '<button class="btn sec" data-rumeur>Ask for a rumour</button>' : '<span></span>'}<p class="ec-bourse"><b>${jMon()} ${J.bourse}</b><b>${jEcl()} ${eclats()}</b></p></div>`;
 }
+const rayonsHTML = () => `<div class="pf-ong ec-ong" role="group" aria-label="Shelves">${RAYONS.filter(x => x[0] !== 'themes' || THEMES().length).map(([k, n]) => `<button data-rayon="${k}" class="${BQ.o === k ? 'on' : ''}" aria-pressed="${BQ.o === k}">${n}</button>`).join('')}</div>`;
+function objetsHTML() {
+  const m = MARCHAND(), jour = cartesDuJour();
+  return `${resteBoost() ? `<p class="ec-actif">Cup of the Poets: +50% XP for ${resteBoost()} more min.</p>` : ''}
+  <div class="arts">${ARTICLES.map(a => { const n = objet(a.id), plein = n >= a.max; return `<article class="art"><div class="art-img">${imgArt(a.id)}${n ? `<span class="art-n" aria-label="You have ${n}">×${n}</span>` : ''}</div><div class="art-t"><h3>${esc(a.nom)}</h3><p class="art-e">${esc(a.effet)}</p><details class="art-r"><summary>In the myths</summary>${esc(a.recit)}</details></div>
+    <div class="art-b"><button class="btn" data-achat="${a.id}" aria-label="Buy ${esc(a.nom)}, ${a.prix}" ${plein || J.bourse < a.prix ? 'disabled' : ''}>${plein ? 'Full' : `${jMon()} ${a.prix}`}</button>${a.boire && n ? `<button class="btn sec" data-boire ${resteBoost() ? 'disabled' : ''}>Drink</button>` : ''}</div></article>`; }).join('')}</div>
+  <h2 class="orn">Cards of the day</h2>
+  <div class="jour-c">${jour.map(c => { const a = !!S.tcg.c[c.id]; return `<div>${carteHTML(c, { force: true, fixe: true })}<button class="btn" data-carte-jour="${esc(c.id)}" ${a || J.bourse < PRIX_CARTE[c.rarete] ? 'disabled' : ''}>${a ? 'Owned' : `${jMon()} ${PRIX_CARTE[c.rarete]}`}</button></div>`; }).join('')}</div>
+  <details class="ec-vrai"><summary>Who is ${esc(m.nom)} in the myths?</summary><p>${esc(m.vrai)} <a href="#perso-${m.perso}">Read the profile</a></p><p>${esc(m.role)}. The purse is the same in both mythologies: ${MYTHO === 'nordique' ? 'Hermes sells the same goods under the name of drachmas' : 'Njord sells the same goods against hacksilver'}.</p><p class="meta">${esc(m.credit)}</p></details>`;
+}
+app.addEventListener('click', e => { const b = e.target.closest('[data-rayon]'); if (!b || b.dataset.rayon === BQ.o) return; BQ.o = b.dataset.rayon; son('clic'); document.querySelectorAll('[data-rayon]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); document.getElementById('rayon').innerHTML = rayonHTML(); });
 function vendu(id) { const m = MARCHAND(); ET.mot = m.achat[id] || m.vendu[Math.floor(Math.random() * m.vendu.length)]; save(); saveJ(); majHud(); son('piece'); const y = scrollY; route(); scrollTo(0, y); toast(`“${esc(ET.mot)}”`);
   const s = app.querySelector('.echoppe'); if (s && !CALME) { s.classList.add('vendu'); s.insertAdjacentHTML('beforeend', `<div class="pluie" aria-hidden="true">${Array.from({ length: 9 }, (_, i) => `<i style="--x:${28 + i * 5.5}%;--d:${i * 45}ms;--h:${-60 - (i * 37) % 50}px">${jMon()}</i>`).join('')}</div>`); setTimeout(() => { s.classList.remove('vendu'); s.querySelector('.pluie')?.remove(); }, 1300); } }
 

@@ -143,7 +143,6 @@ function vAujourdhui() {
   <ol class="jourl">${l.map(x => `<li class="${x.ok ? 'ok' : x === suite ? 'suite1' : ''}"><span class="jo" aria-label="${x.ok ? 'Done' : 'To do'}">${x.ok ? '✓' : ''}</span><div><b>${x.t}</b><small>${esc(x.d)}</small></div>${x.ok ? '' : `<a class="btn ${x === suite ? '' : 'sec'}" href="#${esc(x.h)}">${x.b}</a>`}</li>`).join('')}</ol>
   ${panneauQuetes()}<p class="suite"><button class="btn sec" data-vers="${autre}" data-h="aujourdhui">See today in the ${MYTHOS[autre]} world</button></p>`;
 }
-const bandeauJour = () => { const l = etapesJour(), n = l.filter(x => x.ok).length, s = l.find(x => !x.ok); return `<a class="jour-b" href="#aujourdhui"><span class="jour-n"><b>${n}</b>/${l.length}</span><span><b>Today</b><small>${s ? 'Next: ' + esc(s.t.toLowerCase()) + ' · ' + esc(s.d) : 'All done. See you tomorrow!'}</small></span><span aria-hidden="true">→</span></a>`; };
 
 /* ---------- Clics et routes ---------- */
 app.addEventListener('click', e => {

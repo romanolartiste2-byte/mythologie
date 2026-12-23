@@ -124,7 +124,7 @@ let J = {};
 try { J = JSON.parse(localStorage.getItem(JKEY)) || {}; } catch (e) { J = {}; }
 J.xp ??= 0; J.pts ??= 0; J.stats ??= { val: 10, wis: 10, vit: 10, cun: 10 }; J.streak ??= 0; J.best ??= 0; J.last ??= null;
 J.daily ??= null; J.titres ??= []; J.titre ??= ''; J.gates ??= {}; J.nom ??= ''; J.total ??= { bonnes: 0, boss: 0, quetes: 0 };
-const saveJ = () => { if (GEL) return; try { localStorage.setItem(JKEY, JSON.stringify(J)); } catch (e) {} };
+const saveJ = () => { if (GEL) return; try { localStorage.setItem(JKEY, JSON.stringify(J)); } catch (e) {} clearTimeout(saveJ.t); saveJ.t = setTimeout(() => window.majHud?.(), 40); };
 const LMAX = 500;
 const need = L => L > 100 ? 2000 + 2 * (L - 100) : 30 + 10 * L + Math.floor(L * L / 10);
 function niveau(xp = J.xp) { let L = 1, x = xp; while (L < LMAX && x >= need(L)) { x -= need(L); L++; } return { L, x, n: L < LMAX ? need(L) : 0 }; }
@@ -220,12 +220,6 @@ function panneauQuetes() {
 }
 
 /* HUD dans l'en-tête */
-function majHud() {
-  const h = document.getElementById('hud'); if (!h || !D.rangs[MYTHO]) return;
-  const { L, x, n } = niveau();
-  h.innerHTML = `<span class="g g-${teinteG(grade(L))}">${grade(L)}</span><span class="lv"><i>Lv.</i>${L}</span><span class="xpb"><i style="width:${n ? x / n * 100 : 100}%"></i></span>${J.streak ? `<span class="fl">🔥${J.streak}</span>` : ''}${J.pts ? '<span class="pt" title="Stat points to spend">+</span>' : ''}${typeof MON === 'function' ? `<span class="hud-mon">${jMon()}${J.bourse < 1e4 ? J.bourse : (J.bourse / 1e3).toFixed(J.bourse < 1e5 ? 1 : 0) + 'k'}</span>` : ''}${S.prestige ? `<span class="hud-ng">★${S.prestige}</span>` : ''}`;
-}
-
 // Explication des lettres
 function vGrades() {
   const { L } = niveau(), g = grade(L), ord = [...GRADES].reverse(), pr = ord.find(([n]) => n > L);
@@ -409,48 +403,12 @@ function combat(b, t, modif) {
 }
 
 /* ---------- Vues ---------- */
-function vAccueil() {
-  const finies = D.lecons.filter(l => S.lecons[l.id]?.fini).length;
-  const runes = runesEtat().filter(r => r.ok).length;
-  const suivante = D.lecons.find(l => !S.lecons[l.id]?.fini);
-  const jour = Math.floor(Date.now() / 864e5);
-  const hj = D.histoires.length ? D.histoires[jour % D.histoires.length] : null;
-  const MOD = T('modules') || {};
-  const modules = [
-    ['parcours', 'The quest map', D.lecons.length + ' lessons played as cards, with a boss at the end of each chapter', MOD.parcours],
-    ['histoires', 'Side stories', D.histoires.length + ' tales, short or in full', MOD.histoires],
-    ['carte', T('carteModule'), T('carteModuleDesc'), MOD.carte],
-    ['personnages', 'Gods and creatures', 'Profiles and family trees', MOD.personnages],
-    ['qui-suis-je', 'Who am I?', 'Guess the character with as few clues as possible', MOD.qsj],
-    ['revision', 'Review', 'Flashcards that come back at the right time', MOD.revision],
-    ['frise', 'The great timeline', 'The whole story, in order', MOD.frise],
-    ['galerie', 'Art gallery', 'Every painting, large, with its artist', 'accueil'], ['epopees', 'Sagas', 'Walk beside a hero on the map', D.epopees[0]?.img],
-    ['jeux', 'Gates', T('gatesDesc'), MOD.jeux],
-    ['boutique', `${MARCHAND().nom}'s shop`, 'Card packs, help for the gates, and a merchant to talk to', 'boutique'],
-    ['collections', 'Talents and cards', 'Your talent tree, cards, relics and achievements', MOD.personnages]
-  ];
-  const fond = media('accueil') || media(MOD.parcours);
-  return `<section class="une"${fond ? ` style="background-image:image-set(url('${esc(petit(fond))}') 1x, url('${esc(fond.fichier)}') 2x)"` : ''}>
-    <div class="une-txt">${choixMytho()}<p class="sur">${esc(T('sur'))}</p><h1>${esc(T('h1'))}</h1>
-      <p class="lead">${esc(T('lead'))}</p>
-      <div class="stats"><div class="stat"><b>${finies}/${D.lecons.length}</b><span>lessons</span></div><div class="stat"><b>${runes}/${D.runes.length}</b><span>${esc(T('recompenses'))}</span></div><div class="stat"><b>${Object.keys(S.histoires).length}</b><span>stories read</span></div></div>
-      <div class="barre" aria-hidden="true"><i style="width:${D.lecons.length ? finies / D.lecons.length * 100 : 0}%"></i></div>
-      ${suivante ? `<a class="btn" href="#lecon-${esc(suivante.id)}">${finies ? 'Continue' : 'Start'}: ${esc(suivante.titre)}</a>` : (FINAL() ? `<a class="btn" href="#gate-${esc(FINAL().id)}">Face ${esc(FINAL().nom)} at the final gate</a>` : '')}
-    </div>
-    ${fond ? `<p class="credit">${esc(fond.titre)} · <a href="${esc(fond.source)}" target="_blank" rel="noopener">${esc(fond.licence)}</a></p>` : ''}
-  </section>
-  ${bandeauJour()}${panneauQuetes()}<a class="carte-statut" href="#statut"><span class="g g-${teinteG(grade(niveau().L))}">${grade(niveau().L)}</span><span><b>${esc(J.nom || 'Nameless hunter')} · Lv.${niveau().L} ${esc(rang(niveau().L).nom)}</b><small>${J.pts ? J.pts + ' stat points to spend · ' : ''}Open your status window</small></span></a>
-  ${hj ? `<h2 class="orn">Story of the day</h2><div class="vedette">${carteH(hj)}</div>` : ''}
-  <h2 class="orn">Explore</h2>
-  <div class="grille">${modules.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
-}
-
 let CHAPITRES = {};
 function vParcours() {
   const chap = [...new Set(D.lecons.map(l => l.chapitre))];
   let ouvert = true, n = 0;
   const noeud = (cls, href, ico, titre, sous, k) => `<li class="nd ${cls}" style="--x:${Math.round(Math.sin(k * 0.9) * 34)}%"><a ${href ? `href="${href}"` : 'aria-disabled="true"'} class="nd-b">${ico}</a><div class="nd-t"><b>${titre}</b><small>${sous}</small></div></li>`;
-  return `<h1>The quest map</h1><p>Clear each lesson to open the next. At the end of every chapter, a gate opens on a boss.</p>` +
+  return `<h1>The path</h1><p class="intro">Clear each lesson to open the next. A guardian waits at the end of every chapter.</p>` +
     chap.map(c => {
       const ls = D.lecons.filter(l => l.chapitre === c), b = (D.jeu.boss || []).find(x => x.chapitre === c);
       const items = ls.map(l => {
@@ -459,7 +417,8 @@ function vParcours() {
         return noeud(etat, etat === 'ferme' ? '' : '#lecon-' + l.id, etat === 'ferme' ? '🔒' : esc(D.runes[i % (D.runes.length || 1)]?.rune || '•'), esc(l.titre), etat === 'fait' ? `Cleared · ${S.lecons[l.id].score}/${nQ(l)}` : etat === 'courant' ? 'Start here' : 'Locked', n++);
       });
       if (b) { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); items.push(noeud('boss ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + b.id, icoBoss(b, op) || (op ? '☠' : '🔒'), 'Boss: ' + esc(b.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'Gate open' : 'Gate sealed', n++)); }
-      return `<section class="chapitre"><h2 class="orn">${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><ol class="qmap">${items.join('')}</ol></section>`;
+      const nf = ls.filter(l => S.lecons[l.id]?.fini).length, tout = nf === ls.length && (!b || (J.gates[MYTHO + ':' + b.id] ?? -1) >= 0), ici = !tout && items.some(x => x.includes('courant'));
+      return `<details class="chapitre ${tout ? 'fini' : ''}" ${ici ? 'open' : ''}><summary><h2>${esc(CHAPITRES[c] || 'Chapter ' + c)}</h2><small>${tout ? '✓ Cleared' : `${nf}/${ls.length} lessons`}</small></summary><ol class="qmap">${items.join('')}</ol></details>`;
     }).join('') + (() => { const f = FINAL(); if (!f) return ''; const max = J.gates[MYTHO + ':' + f.id] ?? -1, op = bossOuvert(f); return `<section class="chapitre"><h2 class="orn">Final gate</h2><ol class="qmap">${noeud('boss final ' + (max >= 0 ? 'fait' : op ? 'courant' : 'ferme'), '#gate-' + f.id, icoBoss(f, op) || (op ? '🔥' : '🔒'), 'Final gate: ' + esc(f.nom), max >= 0 ? `Cleared up to rank ${TIERS[max]}` : op ? 'The end of the world awaits' : 'Defeat the four bosses first', n)}${(() => { const sb = (D.jeu.boss || []).find(x => x.secret); if (!sb) return ''; const m2 = J.gates[MYTHO + ':' + sb.id] ?? -1, o2 = bossOuvert(sb); return noeud('boss final secret ' + (m2 >= 0 ? 'fait' : o2 ? 'courant' : 'ferme'), o2 || m2 >= 0 ? '#gate-' + sb.id : '', o2 || m2 >= 0 ? icoBoss(sb, true) || '✦' : '?', o2 || m2 >= 0 ? 'Secret gate: ' + esc(sb.nom) : '???', m2 >= 0 ? 'True ending reached' : o2 ? 'Something stirs beyond the end' : 'Clear the final gate at rank A', n + 1); })()}</ol></section>`; })();
 }
 
@@ -509,7 +468,7 @@ function vHistoires() {
   return `<h1>Side stories</h1><p>${esc(T('histoiresIntro'))}</p>${choixRecit()}
   <input type="search" id="cherche" placeholder="Search a story or a character" aria-label="Search stories" value="${esc(FH.t)}">
   <div class="filtres" id="filtreH" style="margin-top:12px"></div><p class="meta" id="nbH" role="status"></p>
-  <div class="grille" id="listeH"></div>`;
+  <div class="recits" id="listeH"></div>`;
 }
 const FH = { t: '', f: '' }; // filtre des récits, gardé quand on revient à la liste
 function listeH() {
@@ -550,8 +509,8 @@ const GROUPES_ = () => D.jeu.groupes || [...new Set(D.personnages.map(p => p.gro
 function vPersonnages(g) {
   const gs = GROUPES_().filter(x => D.personnages.some(p => p.groupe === x));
   const liste = D.personnages.filter(p => !g || p.groupe === g);
-  return `<h1>Gods and creatures</h1><p><a class="btn sec" href="#arbre">Family tree</a></p><div class="chips"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals' }[x] || x + 's')}</a>`).join('')}</div>
-  <div class="grille">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div>${avatar(p.id, 'coin')}<h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Gods and creatures</h1><div class="chips defile"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals' }[x] || x + 's')}</a>`).join('')}</div>
+  <div class="grille dieux">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div>${avatar(p.id, 'coin')}<h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
 }
 function famille(p) {
   const pr = new Set([p.pere, p.mere].filter(Boolean)), en = new Set(p.enfants || []), cj = new Set(p.conjoints || []);
@@ -585,12 +544,8 @@ function vPerso(id) {
 
 /* Jeux */
 function vJeux() {
-  const MOD = T('modules') || {};
-  const j = [['qui-suis-je', 'Who am I?', 'Clues get clearer and clearer: name the character as fast as you can.', MOD.qsj],
-    ['revision', 'Review', 'Flashcards that come back just before you forget them.', MOD.revision],
-    ['frise', 'The great timeline', 'The history of the world in order.', MOD.frise]];
   const gates = (D.jeu.boss || []).filter(b => !b.secret || bossOuvert(b) || (J.gates[MYTHO + ':' + b.id] ?? -1) >= 0).map(b => { const max = J.gates[MYTHO + ':' + b.id] ?? -1, op = bossOuvert(b); return `<a class="carte gate ${op ? '' : 'scelle'}" href="#gate-${esc(b.id)}">${scene(b.id, '-f') || thumb(imgBoss(b))}<div><h3>${op ? '' : '🔒 '}${esc(b.secret && !op && max < 0 ? '???' : b.nom)}</h3><p>${esc(b.sous)}</p><span class="badge">${max >= 0 ? 'Cleared · rank ' + TIERS[max] : op ? 'Gate open' : 'Sealed'}</span></div></a>`; }).join('');
-  return `<h1>Gates and games</h1><p>Each chapter ends with a boss. Beat it, then come back at higher ranks as you level up.</p><h2 class="orn">Gates</h2><div class="grille">${gates}</div><h2 class="orn">Special</h2><div class="grille">${JEUX_PLUS.map(([h, t, d]) => `<a class="carte" href="#${h}">${tuile(h)}<div><h3>${t}</h3><p>${d}</p></div></a>`).join('')}<a class="carte" href="#defi">${tuile('defi')}<div><h3>${S.prestige ? '' : '🔒 '}Daily challenge</h3><p>A boss, a twist, a big reward. Opens in New Game+.</p></div></a><a class="carte" href="#expedition">${tuile('expedition')}<div><h3>Expedition</h3><p>Take 3 of your cards on a journey. Your answers power their attacks.</p></div></a><a class="carte" href="#echos">${tuile('echos')}<div><h3>Echoes</h3><p>Match Norse and Greek figures, and learn what truly differs.</p></div></a><a class="carte" href="#talents">${tuile('talents')}<div><h3>${esc(PG().arbre?.nom || 'Talent tree')}</h3><p>Spend your talent points.</p></div></a></div><h2 class="orn">Training</h2><div class="grille">${j.map(([h, t, d, k]) => `<a class="carte" href="#${h}">${thumb(k)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Gates</h1><p class="intro">Each chapter ends with a guardian. Beat it, then come back at higher ranks.</p><div class="grille portes">${gates}</div><h2 class="orn">Other games</h2><div class="grille">${[['tour', 'Endless tower', 'A boss every 10 floors, and no last floor.', tuile('tour')], ['expedition', 'Expedition', 'Take 3 of your cards on a journey.', tuile('expedition')], ['duel', 'Card duel', 'A turn-based battle with your own cards.', tuile('duel')], ['jeux-plus', 'More games', 'Survival, Who am I?, paintings, quotes…', tuile('survie')]].map(carteJ).join('')}</div>`;
 }
 
 let QSJ = null;
@@ -691,7 +646,7 @@ function route() {
   }
   document.documentElement.dataset.vue = /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : '';
   app.innerHTML = html;
-  document.querySelectorAll('.top nav a').forEach(a => a.classList.toggle('on', '#' + h === a.getAttribute('href') || (h.startsWith('carte-') && a.getAttribute('href') === '#carte') || (/^(fiche-|cartes|albums|toutes$|vitrine$|etude$)/.test(h) && a.getAttribute('href') === '#collections') || !!(type && a.getAttribute('href') === { lecon: '#parcours', article: '#parcours', gate: '#jeux', histoire: '#histoires', perso: '#personnages', groupe: '#personnages' }[type])));
+  navActive(h);
   window.scrollTo(0, 0);
   apres?.();
   const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mythbound';
