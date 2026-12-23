@@ -9,7 +9,7 @@ const estChef = n => n % 10 === 0;
 const pvEtage = n => Math.round((24 + 4 * n + n * n / 30 + n ** 3 / 1500) * (estChef(n) ? 1.8 : 1));
 const tempsEtage = (n, e, g) => Math.max(6, e.temps + 2 - n / 25 + 2 * (g.temps || 0));
 const camp = () => Math.floor(S.tour.max / 10) * 10; // dernier camp atteint
-function ennemiEtage(n) { const bo = (D.jeu.boss || []).filter(b => !b.secret).map(b => b.perso), l = estChef(n) ? bo : ENNEMIS[MYTHO]; return P(l[(estChef(n) ? n / 10 - 1 : n * 7) % l.length]) || P(ENNEMIS[MYTHO][0]); }
+function ennemiEtage(n) { const bo = (D.jeu.boss || []).filter(b => !b.secret).map(b => b.perso), l = estChef(n) ? bo : ENNEMIS[MYTHO]; const id = l[(estChef(n) ? n / 10 - 1 : n * 7) % l.length]; return P(id) || CARTE(id) || P(ENNEMIS[MYTHO][0]); }
 const orEtage = n => estChef(n) ? 30 + Math.round(n / 2) : 2 + Math.floor(n / 10);
 
 function vTour() {
@@ -30,7 +30,7 @@ function tourGo(dep) {
   const tour = () => {
     if (!z.isConnected) return; if (!file.length) file = shuffle(poolQ().concat(TR.n > 30 || S.prestige ? shuffle(questionsMaitre()).slice(0, 30) : []));
     q = file.pop(); const ord = shuffle(q.choix.map((_, j) => j)), en = ennemiEtage(TR.n), t = tempsEtage(TR.n, e, TR.g); clos = false;
-    z.innerHTML = `<div class="arene"><div class="boss-hp"><span>${TO().etage} ${TR.n} · ${esc(en.nom)}</span><div class="hp"><i style="width:${hp / hpM * 100}%"></i></div><small>${hp}/${hpM}</small></div><div class="boss-img ${estChef(TR.n) ? '' : 'petit'}">${thumb('perso:' + en.id)}</div>
+    z.innerHTML = `<div class="arene"><div class="boss-hp"><span>${TO().etage} ${TR.n} · ${esc(en.nom)}</span><div class="hp"><i style="width:${hp / hpM * 100}%"></i></div><small>${hp}/${hpM}</small></div>${cadreBoss(en.id, thumb('perso:' + en.id))}
       <div class="joueur"><span class="coeurs">${'❤'.repeat(TR.vies)}<s>${'❤'.repeat(Math.max(0, TR.max - TR.vies))}</s></span>${combo > 1 ? `<span class="combo">Combo ×${combo}</span>` : ''}<span class="chrono"><i style="animation:vide ${t}s linear forwards"></i></span></div>
       <p class="q">${inl(q.q)}</p>${choixHTML(q.choix, ord)}${TR.ast ? `<button class="btn sec astuce" data-ast>Insight (${TR.ast})</button>` : ''}<div id="toM"></div></div>`;
     clearTimeout(timer); timer = setTimeout(() => rep(null), t * 1000);

@@ -807,3 +807,8 @@ img.px{object-position:50% 50%!important}
 .pluie{position:absolute;inset:0;overflow:hidden;pointer-events:none}.pluie i{position:absolute;left:var(--x);top:58%;font-size:30px;opacity:0;animation:pluie .85s var(--d) cubic-bezier(.3,0,.7,1)}@keyframes pluie{0%{opacity:0;transform:none}15%{opacity:1}50%{transform:translateY(var(--h))}100%{opacity:0;transform:translateY(46px)}}
 .ordre{margin:28px 0;padding:18px 20px;border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);border-radius:14px}.ordre h2{margin-top:0}.ordre-f{min-height:28px;margin:12px 0 0}
 .paires{display:grid;gap:10px}.paires div{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.paires span{font-size:24px;color:var(--gold2)}
+
+/* pixel art des boss hors combat */
+.nd-px{position:absolute;inset:0;border-radius:inherit;overflow:hidden}.nd-px img{width:100%;height:100%;object-fit:cover;display:block;image-rendering:pixelated}.nd-px.loin img{filter:brightness(.22) saturate(.4)}.nd.boss .nd-b{position:relative}.nd.boss .nd-b em{position:relative;font-style:normal;font-size:26px}
+.carte.gate .scene-px{image-rendering:pixelated}.gate-in .boss-img.scene{width:100%;margin:0 0 18px}.gate-art{max-width:640px;margin:24px auto}
+.px-ic{width:1.5em;height:1.5em;vertical-align:-.35em;image-rendering:pixelated}

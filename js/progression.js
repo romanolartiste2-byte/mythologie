@@ -609,11 +609,12 @@ app.addEventListener('click', e => { const b = e.target.closest('[data-hl]'); if
 S.exped ??= { run: null, best: 0, wins: 0, jour: 0, n: 0, packJour: 0 };
 const RSTAT = { common: [22, 4], uncommon: [25, 4], rare: [28, 5], epic: [34, 6], legendary: [42, 8], mythic: [52, 10] };
 const CAPA = { dmg: ['Might', '+30% damage'], crit: ['Fury', '25% chance of a double hit'], temps: ['Endurance', 'takes 30% less damage'], coeur: ['Resilience', 'heals 3 HP on each right answer'], astuce: ['Cunning', 'dodges the first hit of each fight'], monnaie: ['Fortune', '+25% coins from the expedition'], xp: ['Wisdom', 'heals the whole party 5 HP after each victory'] };
-const NOEUD_X = { fight: ['⚔', 'Fight'], elite: ['☠', 'Elite'], rest: ['🔥', 'Rest'], treasure: ['◆', 'Treasure'], boss: ['♛', 'Boss'], event: ['?', 'Encounter'] };
+const icoNoeud = k => `<img class="px-ic" src="img/boss/n-${k}.webp" width="128" height="128" alt="">`;
+const NOEUD_X = { fight: [icoNoeud('fight'), 'Fight'], elite: [icoNoeud('elite'), 'Elite'], rest: [icoNoeud('rest'), 'Rest'], treasure: [icoNoeud('treasure'), 'Treasure'], boss: [icoNoeud('boss'), 'Boss'], event: [icoNoeud('event'), 'Encounter'] };
 // Seuls les vrais adversaires des dieux et des héros servent d'ennemis (pas Pégase, Audhumla ou Ratatosk).
 const ENNEMIS = {
-  nordique: ['ymir', 'fenrir', 'jormungand', 'surt', 'thjazi', 'thrym', 'utgarda-loki', 'nidhogg', 'garm', 'skoll-hati', 'fafnir'],
-  grecque: ['typhon', 'python', 'hydra', 'polyphemus', 'cerberus', 'medusa', 'minotaur', 'scylla-charybdis', 'sphinx']
+  nordique: ['ymir', 'fenrir', 'jormungand', 'surt', 'thjazi', 'thrym', 'utgarda-loki', 'nidhogg', 'garm', 'skoll-hati', 'fafnir', 'glam', 'mokkurkalfi', 'hafgufa', 'lyngbakr', 'mara'],
+  grecque: ['typhon', 'python', 'hydra', 'polyphemus', 'cerberus', 'medusa', 'minotaur', 'scylla-charybdis', 'sphinx', 'chimera', 'talos', 'harpies', 'calydonian-boar', 'antaeus', 'ladon', 'laestrygonians', 'trojan-sea-monster', 'otus-ephialtes']
 };
 const ETAPES = 8, ACTES = 3;
 // Objets trouvés pendant une partie : 8 effets communs, avec un objet propre à chaque mythologie.
@@ -725,7 +726,7 @@ function noeudX(t) {
 }
 function combatX() {
   const r = runX(), C = r.combat, zone = document.getElementById('xp-zone'); if (!zone || !C) return;
-  if (C.type === 'boss' && !C.vu) { C.vu = true; const n = CARTE(C.e.id); return entreeBoss(n.nom, 'Expedition · Guardian of the act', artCarte(n), combatX); }
+  if (C.type === 'boss' && !C.vu) { C.vu = true; const n = CARTE(C.e.id); return entreeBoss(n.nom, 'Expedition · Guardian of the act', scene(n.id) || artCarte(n), combatX); }
   let pool = D.lecons.filter(l => S.lecons?.[l.id]?.fini).flatMap(l => l.quiz || []);
   if (pool.length < 12) pool = D.lecons.flatMap(l => l.quiz || []);
   if (S.prestige > 0) pool = pool.concat(shuffle(questionsMaitre()).slice(0, Math.round(pool.length * .3)));

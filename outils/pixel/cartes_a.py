@@ -1,6 +1,6 @@
 """cartes rares sans tableau connu : scenes 120x120, d'apres le texte source de chaque carte"""
 import bb
-bb.H=120;bb.yy,bb.xx=bb.np.mgrid[0:120,0:192]+.5;bb.BB=bb._B[(bb.yy-.5).astype(int)%4,(bb.xx-.5).astype(int)%4]
+if not getattr(bb,'BAS',0): bb.H=120;bb.yy,bb.xx=bb.np.mgrid[0:120,0:192]+.5;bb.BB=bb._B[(bb.yy-.5).astype(int)%4,(bb.xx-.5).astype(int)%4]
 from bb import *
 from geants import epaules,meches,poing,casque,pics
 C=96
