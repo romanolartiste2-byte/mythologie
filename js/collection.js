@@ -1,19 +1,22 @@
-/* Collection : page de chaque carte, étude (apprendre pour gagner des étoiles), vitrine, et les deux mythologies réunies. */
-const AU = { pret: false, C: [], S: {}, D: {} }; // l'autre mythologie, chargée seulement quand il le faut
-const ctxM = m => m === MYTHO ? { D, C: CARTES, S, sets: PG().sets || [] } : { D: AU.D, C: AU.C, S: AU.S, sets: AU.sets || [] };
+/* Collection : page de chaque carte, étude (apprendre pour gagner des étoiles), vitrine, et toutes les mythologies réunies. */
+const AU = { pret: false, M: {} }; // les autres mythologies, chargées seulement quand il le faut
+const ctxM = m => m === MYTHO ? { D, C: CARTES, S, sets: PG().sets || [] } : AU.M[m] || { D: {}, C: [], S: { tcg: { c: {}, equipe: [] } }, sets: [] };
+const toutesC = () => [...CARTES, ...AUTRES().flatMap(m => ctxM(m).C)];
 const carteDe = cle => { const [m, id] = String(cle).split(':'); return ctxM(m).C.find(c => c.id === id); };
 async function chargerAutre() {
-  if (AU.pret) return; const m = AUTRE(), b = `data/${m}/`, r = m === 'nordique' ? 'data/' : b;
+  if (AU.pret) return; await Promise.all(AUTRES().map(chargerUne)); lireAutre(); AU.pret = AUTRES().every(m => ctxM(m).C.length);
+}
+async function chargerUne(m) {
+  if (ctxM(m).C.length) return; const b = `data/${m}/`, r = REG[m].racine || b;
   const [personnages, histoires, lecons, medias, prog, coll] = await Promise.all([getJSON(b + 'personnages.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'lecons.json', []), getJSON(r + 'medias.json', { images: {}, liens: {} }), getJSON(b + 'progression.json', {}), getJSON(b + 'collection.json', {})]);
   Object.entries(prog.media || {}).forEach(([k, x]) => { medias.images[k] = x; medias.liens[k] = k; });
   Object.entries(TEINTES).forEach(([t, l]) => l.split(' ').forEach(id => { if (medias.images[id]) medias.images[id].t = t; }));
-  AU.D = { personnages, histoires, lecons, medias }; AU.sets = [...(prog.sets || []), ...(coll.sets || [])];
-  AU.C = fabriquerCartes(prog, coll, id => byId(personnages, id), m).map(c => ({ ...c, pic: medias.images[c.img || medias.liens[c.image]] || null, emb: coll.icones?.[c.icone] || '' }));
-  AU.pret = AU.C.length > 0;
+  const X = AU.M[m] = { D: { personnages, histoires, lecons, medias }, S: {}, sets: [...(prog.sets || []), ...(coll.sets || [])] };
+  X.C = fabriquerCartes(prog, coll, id => byId(personnages, id), m).map(c => ({ ...c, pic: medias.images[c.img || medias.liens[c.image]] || null, emb: coll.icones?.[c.icone] || '' }));
 }
-const lireAutre = () => { AU.S = Sde(AUTRE()); AU.S.tcg ??= { c: {}, equipe: [] }; AU.S.tcg.c ??= {}; AU.S.tcg.equipe ??= []; };
-const attente = () => `<p class="meta" id="auAtt">Fetching the other mythology…</p>`;
-const apresAutre = () => { if (AU.pret) return; const h = location.hash; chargerAutre().then(() => { if (location.hash !== h) return; if (AU.pret) route(); else { const e = document.getElementById('auAtt'); if (e) e.textContent = 'The other mythology could not be loaded. Connect to the internet once, then try again.'; } }); };
+const lireAutre = () => Object.entries(AU.M).forEach(([m, x]) => { x.S = Sde(m); x.S.tcg ??= { c: {}, equipe: [] }; x.S.tcg.c ??= {}; x.S.tcg.equipe ??= []; });
+const attente = () => `<p class="meta" id="auAtt">Fetching the other mythologies…</p>`;
+const apresAutre = () => { if (AU.pret) return; const h = location.hash; chargerAutre().then(() => { if (location.hash !== h) return; if (AU.pret) route(); else { const e = document.getElementById('auAtt'); if (e) e.textContent = 'The other mythologies could not be loaded. Connect to the internet once, then try again.'; } }); };
 
 /* ---------- 1. La page d'une carte ---------- */
 const flipHTML = c => `<div class="flip-z"><div class="flip"><div class="recto">${carteHTML(c, { fixe: true })}</div><div class="dosv">${versoCarte(c)}</div></div><button type="button" class="btn sec" id="flipB">⟲ Flip the card</button></div>`;
@@ -25,7 +28,7 @@ function vFicheC(cle) {
   if (!MYTHOS[m]) return v404();
   if (m !== MYTHO) { if (!AU.pret) return `<h1>Card</h1>${attente()}`; lireAutre(); }
   const X = ctxM(m), c = X.C.find(x => x.id === id); if (!c) return v404();
-  const st = X.S.tcg.c[id], ici = m === MYTHO, retour = `<a class="retour" href="#${ici ? 'cartes' : 'toutes'}">← ${ici ? 'My collection' : 'Both mythologies'}</a>`;
+  const st = X.S.tcg.c[id], ici = m === MYTHO, retour = `<a class="retour" href="#${ici ? 'cartes' : 'toutes'}">← ${ici ? 'My collection' : 'Every mythology'}</a>`;
   if (!st) return `${retour}<h1>Card #${c.n}</h1><div class="fc"><div class="flip-z">${carteHTML(c, { fixe: true })}</div><div><p><strong>You do not own this card yet.</strong></p><p>It is ${/^[aeiou]/i.test(RNOM[c.rarete]) ? 'an' : 'a'} ${RNOM[c.rarete]} card of the ${MYTHOS[m]} collection. Open packs to find it${ici ? `, or get it for ${ECHANGE[c.rarete]} ${jEcl()} ${ECL().nom}` : ''}.</p>${ici ? `<button class="btn" data-manque="${esc(id)}">Exchange counter</button><dialog id="carteD"></dialog>` : ''}</div></div>`;
   const p = c.perso && byId(X.D.personnages, c.perso), lien = (h, t) => ici ? `<a class="chip simple" href="#${esc(h)}">${esc(t)}</a>` : `<button class="chip simple" data-vers="${esc(m)}" data-h="${esc(h)}">${esc(t)}</button>`;
   const hs = X.D.histoires.filter(h => (h.cartes || []).includes(id) || (p ? (h.personnages || []).includes(p.id) : cite(h.texte + ' ' + h.titre, c))).slice(0, 8);
@@ -49,13 +52,13 @@ function vFicheC(cle) {
   ${pr.length ? `<h2>Linked cards</h2><div class="tcg-grille">${pr.map(x => carteHTML(x, { nav: true })).join('')}</div>` : ''}`;
 }
 
-/* ---------- 2. La vitrine : 9 cadres, communs aux deux mythologies ---------- */
+/* ---------- 2. La vitrine : 9 cadres, communs à toutes les mythologies ---------- */
 const VIT = () => J.vitrine ??= {};
 const slotVit = cle => Object.keys(VIT()).find(k => VIT()[k] && VIT()[k].replace('*', '') === cle);
 function vVitrine() {
   const v = VIT(), autre = Object.values(v).some(x => x && !x.startsWith(MYTHO + ':')); if (autre && AU.pret) lireAutre();
   const n = Object.values(v).filter(Boolean).length;
-  return `<a class="retour" href="#collections">← Cards and collections</a><h1>My showcase</h1><p>Your nine favourite cards, from both mythologies. Turn each one to show the painting or your modern version.</p>${autre && !AU.pret ? attente() : ''}
+  return `<a class="retour" href="#collections">← Cards and collections</a><h1>My showcase</h1><p>Your nine favourite cards, from every mythology. Turn each one to show the painting or your modern version.</p>${autre && !AU.pret ? attente() : ''}
   <div class="vit">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => { const x = v[i]; if (!x) return `<a class="vit-c vit-v" href="#toutes"><b>+</b><span>Choose a card</span></a>`; const cle = x.replace('*', ''), c = carteDe(cle); if (!c) return `<div class="vit-c vit-v"><span>${esc(cle.split(':')[1])}</span></div>`;
     return `<div class="vit-c"><div class="flip-z"><div class="flip ${x.endsWith('*') ? 'dos' : ''}"><div class="recto" ${x.endsWith('*') ? 'inert' : ''}>${carteHTML(c, { nav: true })}</div><div class="dosv" ${x.endsWith('*') ? '' : 'inert'}>${versoCarte(c)}</div></div></div><div class="vit-b"><button class="btn sec" data-vtour="${i}" aria-label="Turn ${esc(c.nom)}">⟲</button><button class="btn sec" data-vit-x="${i}" aria-label="Remove ${esc(c.nom)}">✕</button></div></div>`; }).join('')}</div><p class="meta">${n}/9 frames used.</p>`;
 }
@@ -104,19 +107,19 @@ function vEtude() {
 }
 const apresEtude = () => { const b = document.getElementById('etGo'); if (b) b.onclick = () => poserQ(document.getElementById('etZ'), filetude(), route); };
 
-/* ---------- 4. Les deux mythologies ensemble ---------- */
+/* ---------- 4. Toutes les mythologies ensemble ---------- */
 const TT = { m: '', type: '', q: '', r: '', tri: 'n', txt: '', max: 120 };
 function listeTT() {
-  const O = { nordique: 0, grecque: 1 }, a = c => !!ctxM(c.m).S.tcg.c[c.id], t = TT.txt.toLowerCase();
-  const l = [...CARTES, ...AU.C].filter(c => (!TT.m || c.m === TT.m) && (!TT.type || c.type === TT.type) && (!TT.r || c.rarete === TT.r) && (!TT.q || (TT.q === 'own') === a(c)) && (!t || (a(c) && c.nom.toLowerCase().includes(t))));
+  const O = Object.fromEntries(Object.keys(MYTHOS).map((m, i) => [m, i])), a = c => !!ctxM(c.m).S.tcg.c[c.id], t = TT.txt.toLowerCase();
+  const l = toutesC().filter(c => (!TT.m || c.m === TT.m) && (!TT.type || c.type === TT.type) && (!TT.r || c.rarete === TT.r) && (!TT.q || (TT.q === 'own') === a(c)) && (!t || (a(c) && c.nom.toLowerCase().includes(t))));
   return l.sort(TT.tri === 'r' ? (x, y) => RARETES.indexOf(y.rarete) - RARETES.indexOf(x.rarete) || x.nom.localeCompare(y.nom) : TT.tri === 'a' ? (x, y) => x.nom.localeCompare(y.nom) : (x, y) => O[x.m] - O[y.m] || x.n - y.n);
 }
 const grilleTT = () => { const l = listeTT(); return `<p class="meta">${l.length} card${l.length === 1 ? '' : 's'}</p><div class="tcg-grille">${l.slice(0, TT.max).map(c => carteHTML(c, { nav: true, marque: true })).join('')}</div>${l.length > TT.max ? `<p class="suite"><button class="btn sec" data-tt="max" data-v="${TT.max + 240}">Show more (${l.length - TT.max} left)</button></p>` : ''}`; };
 function vToutes() {
-  const tete = `<a class="retour" href="#collections">← Cards and collections</a><h1>Both mythologies</h1>`; if (!AU.pret) return tete + attente(); lireAutre();
-  const T2 = [...CARTES, ...AU.C], a = c => !!ctxM(c.m).S.tcg.c[c.id], nb = l => `${l.filter(a).length}/${l.length}`, ch = (k, v, n, cls = '') => `<button class="chip simple ${cls} ${TT[k] === v ? 'on' : ''}" data-tt="${k}" data-v="${v}">${n}</button>`;
-  return `${tete}<div class="tt-t"><table><thead><tr><th></th><th>Norse</th><th>Greek</th><th>Total</th></tr></thead><tbody>${Object.entries(CTYPES).map(([k, n]) => { const l = T2.filter(c => c.type === k); return `<tr><th>${n}</th><td>${nb(l.filter(c => c.m === 'nordique'))}</td><td>${nb(l.filter(c => c.m === 'grecque'))}</td><td><b>${nb(l)}</b></td></tr>`; }).join('')}<tr><th>All cards</th><td>${nb(T2.filter(c => c.m === 'nordique'))}</td><td>${nb(T2.filter(c => c.m === 'grecque'))}</td><td><b>${nb(T2)}</b></td></tr></tbody></table></div>
-  <div class="filtres">${ch('m', '', 'Both')}${ch('m', 'nordique', 'ᛗ Norse')}${ch('m', 'grecque', 'Ω Greek')}</div>
+  const tete = `<a class="retour" href="#collections">← Cards and collections</a><h1>Every mythology</h1>`; if (!AU.pret) return tete + attente(); lireAutre();
+  const T2 = toutesC(), a = c => !!ctxM(c.m).S.tcg.c[c.id], nb = l => `${l.filter(a).length}/${l.length}`, parM = l => Object.keys(MYTHOS).map(m => `<td>${nb(l.filter(c => c.m === m))}</td>`).join(''), ch = (k, v, n, cls = '') => `<button class="chip simple ${cls} ${TT[k] === v ? 'on' : ''}" data-tt="${k}" data-v="${v}">${n}</button>`;
+  return `${tete}<div class="tt-t"><table><thead><tr><th></th>${Object.values(MYTHOS).map(n => `<th>${n}</th>`).join('')}<th>Total</th></tr></thead><tbody>${Object.entries(CTYPES).map(([k, n]) => { const l = T2.filter(c => c.type === k); return `<tr><th>${n}</th>${parM(l)}<td><b>${nb(l)}</b></td></tr>`; }).join('')}<tr><th>All cards</th>${parM(T2)}<td><b>${nb(T2)}</b></td></tr></tbody></table></div>
+  <div class="filtres">${ch('m', '', 'All')}${Object.entries(MYTHOS).map(([m, n]) => ch('m', m, SIGLE[m] + ' ' + n)).join('')}</div>
   <div class="filtres">${ch('type', '', 'Every kind')}${Object.entries(CTYPES).map(([k, n]) => ch('type', k, n)).join('')}</div>
   <div class="filtres">${ch('r', '', 'All')}${RARETES.map(r => ch('r', r, RNOM[r], 'r-' + r)).join('')}</div>
   <div class="filtres">${ch('q', '', 'Owned and missing')}${ch('q', 'own', 'Owned')}${ch('q', 'miss', 'Missing')}<span class="tt-s"></span>${ch('tri', 'n', 'By number')}${ch('tri', 'a', 'A to Z')}${ch('tri', 'r', 'Rarest first')}</div>
@@ -137,11 +140,11 @@ function etapesJour() {
 }
 const nbC = () => Object.keys(S.tcg.c).length;
 function vAujourdhui() {
-  const l = etapesJour(), n = l.filter(x => x.ok).length, suite = l.find(x => !x.ok), q = quetes(), autre = AUTRE();
+  const l = etapesJour(), n = l.filter(x => x.ok).length, suite = l.find(x => !x.ok), q = quetes();
   return `<h1>Today</h1><p>${suite ? `${n} of ${l.length} done in the ${MYTHOS[MYTHO]} world. Next: ${esc(suite.t.toLowerCase())}.` : `All done in the ${MYTHOS[MYTHO]} world. See you tomorrow!`}</p>
   <div class="barre"><i style="width:${n / l.length * 100}%"></i></div>
   <ol class="jourl">${l.map(x => `<li class="${x.ok ? 'ok' : x === suite ? 'suite1' : ''}"><span class="jo" aria-label="${x.ok ? 'Done' : 'To do'}">${x.ok ? '✓' : ''}</span><div><b>${x.t}</b><small>${esc(x.d)}</small></div>${x.ok ? '' : `<a class="btn ${x === suite ? '' : 'sec'}" href="#${esc(x.h)}">${x.b}</a>`}</li>`).join('')}</ol>
-  ${panneauQuetes()}<p class="suite"><button class="btn sec" data-vers="${autre}" data-h="aujourdhui">See today in the ${MYTHOS[autre]} world</button></p>`;
+  ${panneauQuetes()}<p class="suite">${AUTRES().map(m => `<button class="btn sec" data-vers="${m}" data-h="aujourdhui">See today in the ${MYTHOS[m]} world</button>`).join(' ')}</p>`;
 }
 
 /* ---------- Clics et routes ---------- */

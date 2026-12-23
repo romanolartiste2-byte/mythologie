@@ -1,9 +1,6 @@
 /* ---------- Tour infinie et grandes quêtes ---------- */
 S.tour ??= { max: 0, run: null }; J.paliers ??= {}; S.paliers ??= {};
-const TOUR = {
-  nordique: { nom: 'The Endless Ash', sous: 'Climb Yggdrasil, branch after branch. Nobody has ever seen the top.', etage: 'Branch', repos: 'You rest where the four stags graze. Choose a gift.', dons: { force: ['Mead of the hall', '+20% damage'], vie: ['Apple of youth', '+1 heart'], temps: ['Calm of the well', '+2 seconds per question'], ruse: ['Raven’s whisper', '+1 Insight'] } },
-  grecque: { nom: 'The Piled Mountains', sous: 'Two young giants once piled Ossa on Olympus and Pelion on Ossa to reach the sky. Your turn to climb.', etage: 'Height', repos: 'A spring runs between the rocks. Choose a gift.', dons: { force: ['Barley and wine', '+20% damage'], vie: ['Drop of ambrosia', '+1 heart'], temps: ['Cool spring water', '+2 seconds per question'], ruse: ['Owl’s feather', '+1 Insight'] } }
-};
+const TOUR = parMytho('tour');
 const TO = () => TOUR[MYTHO];
 const estChef = n => n % 10 === 0;
 const pvEtage = n => Math.round((24 + 4 * n + n * n / 30 + n ** 3 / 1500) * (estChef(n) ? 1.8 : 1));

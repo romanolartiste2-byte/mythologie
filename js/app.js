@@ -1,11 +1,10 @@
 /* Le Puits de Mímir : moteur de l'appli. Données dans data/<mythologie>/*.json */
-const MYTHOS = { nordique: 'Norse', grecque: 'Greek' };
-const SIGLE = { nordique: 'ᛗ', grecque: 'Ω' };
-let MYTHO = 'nordique';
+let MYTHO = Object.keys(MYTHOS)[0];
+const MOI = () => REG[MYTHO]; // ce qui est propre à la mythologie en cours
 try { const m = localStorage.getItem('mytho-choix'); if (MYTHOS[m]) MYTHO = m; } catch (e) {}
 const T = k => D.jeu.textes?.[k] ?? '';
 const FINAL = () => (D.jeu.boss || []).find(b => !b.chapitre && !b.secret);
-function changerMytho(m, garder) { // garder : on reste sur la même page si elle existe dans les deux mythologies
+function changerMytho(m, garder) { // garder : on reste sur la même page si elle existe dans l'autre mythologie
   if (!MYTHOS[m] || m === MYTHO) return; try { localStorage.setItem('mytho-choix', m); } catch (e) {}
   const h = location.hash.slice(1), g = garder && h.match(/^(lecon|article|histoire|perso|groupe|gate|carte|epopee|fiche|cartes|albums)-/)?.[1];
   if (!garder || g) location.hash = '#' + (g ? { lecon: 'parcours', article: 'parcours', histoire: 'histoires', perso: 'personnages', groupe: 'personnages', gate: 'jeux', carte: 'carte', epopee: 'carte', fiche: 'cartes', cartes: 'cartes', albums: 'albums' }[g] : 'accueil');
@@ -70,7 +69,7 @@ function plusLoin(key, titre = 'Further reading') {
 }
 const TYPES = { game: 'Game', film: 'Film', series: 'Series', book: 'Book', comic: 'Comic', music: 'Musical' };
 // Pop culture : parallèles à part de la vraie histoire, qui ne vient que des sources anciennes.
-const lienDesign = (nom, oeuvre, m = MYTHO) => 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(`${nom} ${oeuvre ? oeuvre.replace(/\s*\(.*?\)/g, '') : m === 'grecque' ? 'greek mythology' : 'norse mythology'} character design`);
+const lienDesign = (nom, oeuvre, m = MYTHO) => 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(`${nom} ${oeuvre ? oeuvre.replace(/\s*\(.*?\)/g, '') : MYTHOS[m].toLowerCase() + ' mythology'} character design`);
 function fiction(item) {
   const fs = item?.fiction || []; if (!fs.length || J.pop === false) return '';
   const vus = new Set(), design = f => item.groupe && !vus.has(f.work) && vus.add(f.work) ? `<a class="meta" href="${esc(lienDesign(item.nom, f.work))}" target="_blank" rel="noopener">See the design ↗</a>` : '';
@@ -178,7 +177,7 @@ const QPOOL = [
   { id: 'boss', n: 1, txt: 'Clear {n} gate (boss fight)' },
   { id: 'qsj', n: 3, txt: 'Unmask {n} characters in Who am I?' },
   { id: 'combo', n: 5, txt: 'Land a {n}-hit combo on a boss' },
-  { id: 'deux', n: 1, txt: 'Train in both mythologies today' },
+  { id: 'deux', n: 1, txt: 'Train in two mythologies today' },
   { id: 'echos', n: 1, txt: 'Play {n} round of Echoes' },
   { id: 'pack', n: 1, txt: 'Open {n} card pack' }
 ];
@@ -509,7 +508,7 @@ const GROUPES_ = () => D.jeu.groupes || [...new Set(D.personnages.map(p => p.gro
 function vPersonnages(g) {
   const gs = GROUPES_().filter(x => D.personnages.some(p => p.groupe === x));
   const liste = D.personnages.filter(p => !g || p.groupe === g);
-  return `<h1>Gods and creatures</h1><div class="chips defile"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals' }[x] || x + 's')}</a>`).join('')}</div>
+  return `<h1>Gods and creatures</h1><div class="chips defile"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals', Ennead: 'The Ennead' }[x] || x + 's')}</a>`).join('')}</div>
   <div class="grille dieux">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div>${avatar(p.id, 'coin')}<h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
 }
 function famille(p) {
@@ -670,7 +669,7 @@ app.addEventListener('change', e => { if (e.target.id === 'nomJ') { J.nom = e.ta
 /* ---------- Chargement ---------- */
 async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 (async () => {
-  const b = 'data/' + MYTHO + '/', r = MYTHO === 'nordique' ? 'data/' : b;
+  const b = 'data/' + MYTHO + '/', r = MOI().racine || b;
   const suite = Promise.all([getJSON(b + 'plus.json', {}), getJSON(b + 'progression.json', {}), getJSON('data/echos.json', []), getJSON(b + 'cartes.json', { planches: [] }), getJSON(b + 'epopees.json', []), getJSON(b + 'collection.json', {}), getJSON(b + 'traque.json', {}), getJSON('data/glossaire.json', {}), getJSON(b + 'exercices.json', {}), getJSON(b + 'longs.json', {})]);
   [D.lecons, D.histoires, D.personnages, D.mondes, D.frise, D.runes, D.choix, D.medias, D.videos, D.liens, D.jeu, D.rangs] = await Promise.all([
     getJSON(b + 'lecons.json', []), getJSON(b + 'histoires.json', []), getJSON(b + 'personnages.json', []), getJSON(b + 'mondes.json', []),
@@ -686,7 +685,7 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   D.medias.images ??= {}; D.medias.liens ??= {}; CHAPITRES = D.jeu.chapitres || {};
   if (await syncDemarrage()) return;
   quetes(); connexion(); majHud(); verifSucces();
-  document.querySelector('.logo .rune').textContent = MYTHO === 'grecque' ? 'Ω' : 'ᛗ';
+  document.querySelector('.logo .rune').textContent = SIGLE[MYTHO];
   [['navCarte', 'carteNav'], ['navRunes', 'Recompenses'], ['pied', 'pied']].forEach(([i, k]) => { const el = document.getElementById(i); if (el && T(k)) el.textContent = T(k); });
   document.documentElement.dataset.mytho = MYTHO;
   // Retour en arrière : on retrouve la page là où on l'avait laissée. Un lien normal ouvre en haut, un filtre ne bouge pas.

@@ -2,28 +2,7 @@
    Une seule boutique, une seule bourse, les mêmes articles : seuls le marchand et le décor changent.
    Articles gardés dans J.objets {id: nombre} ; J.boost = fin du bonus d'XP. */
 J.objets ??= {}; J.boost ??= 0;
-const MARCHANDS = {
-  nordique: {
-    nom: 'Njord', role: 'God of the sea, wind and wealth', img: 'img/shop/njord.webp', perso: 'njord',
-    dit: ['Sailors call on me for the wind, fishermen for the catch. You may call on me for the price.', 'Skadi chose me by my feet, hoping they were Baldr’s. Look at the goods properly before you choose.', 'Nine nights in her mountains, with wolves howling. I came back to the swans.', 'The gull on the chest? It woke my wife every morning. It stayed. She did not.', 'I came to the gods as a hostage, to seal a peace. Since then I prefer fair exchanges.'],
-    vendu: ['Fair wind to you.', 'Sold. May it bring you home.', 'A good exchange, for both of us.'],
-    achat: { pomme: 'When my wife’s father had Idunn and her apples carried off, every one of us turned grey. Eat it while you can.', source: 'Odin left an eye in that well. You are only leaving silver.', bouclier: 'Svalinn stands before the sun and keeps my sea from burning. I am fond of shields.', marteau: 'Thor slept, and a giant stole his hammer. Sleep lightly.', hydromel: 'Brewed from blood and honey, and it all began with the peace that brought me here. Sip it.', fil: 'Nobody argues with the Norns. A little thread in the pocket does no harm.' },
-    boss: { ymir: 'You brought down Ymir? The sea I rule is his blood, so mind how you speak of him here.', 'utgarda-loki': 'Thor once drank from Utgarda-Loki’s horn, and its tip lay in the sea. I noticed the tide that day.', jormungand: 'So you met the serpent. It lies all around the land, in my own waters. A poor neighbour.', fenrir: 'The binding of the wolf cost Tyr his hand. You still have both of yours. A good bargain.', fafnir: 'Fafnir’s gold began as a ransom paid by gods, and it carried a curse. Leave it out of my scales.', glam: 'Glam’s curse left Grettir afraid of the dark. I will keep a lamp lit for you.', surt: 'My son Freyr must face Surtr one day, without his sword. Thank you for the practice.', 'nidhogg-reborn': 'The dragon gnaws at the root of the tree, and it will be back at it tomorrow. So will you, I think.', garm: 'So the hound of Gnipahellir let you by. My own hall is by the sea, and I am glad of it.' },
-    serie: n => `${n} days in a row. Even the tide is not more regular than you.`, riche: 'That purse is heavy. They call me rich too; the trick is to let some of it sail.', pauvre: 'A light purse? Lessons and gates will fill it. The sea is patient, and so am I.',
-    vrai: 'In the myths Njord keeps no shop. He lives at Noatun, by the sea, rules the wind, calms sea and fire, and is so rich that he can give land and goods to those who call on him (Gylfaginning 23). The nine nights, the wolves and the gulls come from the same chapter; Skadi’s choice by the feet is told in Skaldskaparmal. The counter is an invention of this app.',
-    credit: 'Pixel art drawn for this app. An original design: the ship, the steering oar and the gull stand for his home, and the rune on the oar is the one named after water.'
-  },
-  grecque: {
-    nom: 'Hermes', role: 'God of merchants, travellers and thieves', img: 'img/shop/hermes.webp', perso: 'hermes',
-    dit: ['On the day I was born I stole fifty cows. Everything on this counter is paid for, I assure you.', 'Apollo came for his cattle and left with a lyre, delighted. That is what I call a good sale.', 'Messages, travellers, the dead: I take them all where they are going. Parcels as well.', 'Merchants pray to me, and so do thieves. I keep two queues.', 'I gave Odysseus a herb against Circe, free of charge. You are not Odysseus.'],
-    vendu: ['A pleasure. Swift use to you.', 'Sold, and honestly weighed this time.', 'Good choice. I would have stolen the same.'],
-    achat: { pomme: 'Golden apples. Heracles went to the edge of the world for his. You only had to cross the road.', source: 'The dead are told to walk past the first spring and to ask for this one. I know the road well.', bouclier: 'I gave Perseus a sickle, but it was a bronze shield that let him look at Medusa. Wise choice.', marteau: 'From Hephaestus. He limps, but his net was quick enough to catch Ares.', hydromel: 'Pegasus struck a rock with his hoof and this came out. Poets pay me in verses; I prefer drachmas.', fil: 'Do not ask how it left the hands of the Fates. Apollo once got them drunk, you know.' },
-    boss: { kronos: 'My grandfather swallowed his children, and a stone. You were harder to digest.', python: 'Apollo took Delphi by killing the Python, and he has never stopped mentioning it.', hydra: 'Heracles needed his nephew and a torch against the Hydra. You only needed answers.', polyphemus: 'Odysseus shouted his real name to the Cyclops, and Poseidon heard of it. Keep yours quiet.', sphinx: 'Oedipus answered, and the Sphinx threw herself from the rock. Good answers are dangerous goods.', chimera: 'Bellerophon had Pegasus under him when he killed the Chimera. You walked in on foot. Bold.', typhon: 'Typhon cut out the sinews of Zeus and hid them in a cave. I stole them back. Nobody thanks the thief.', gigantes: 'I fought in that war with the cap of Hades on my head. Good to see the work properly finished.', cerberus: 'I lead the dead down there every day, and that dog still sniffs at my sandals. You came back up. Few do.' },
-    serie: n => `${n} days in a row. I know messengers who cannot manage that, and some of them have wings.`, riche: 'I can hear that purse from here. Walk carefully, I am also the god of thieves.', pauvre: 'An empty purse is only a journey that has not started. Lessons and gates pay well.',
-    vrai: 'The Greeks did pray to Hermes as the god of trade and of the marketplace, under the name Agoraios. The cattle of Apollo and the lyre come from the Homeric Hymn to Hermes. The counter is an invention of this app.',
-    credit: 'Pixel art drawn for this app. An original design: the traveller’s hat, the wings and the staff with two snakes come from ancient images of the god.'
-  }
-};
+const MARCHANDS = parMytho('marchand');
 const MARCHAND = () => MARCHANDS[MYTHO];
 const ARTICLES = [
   { id: 'pomme', nom: 'Apple of Youth', prix: 80, max: 9, effet: '+1 heart in your next gate.', porte: { coeur: 1 }, recit: 'Idunn keeps the apples that hold off old age for the Norse gods. In Greece, the Hesperides guard golden ones at the edge of the world.' },
@@ -34,7 +13,7 @@ const ARTICLES = [
   { id: 'fil', nom: 'Thread of Fate', prix: 200, max: 2, effet: 'Saves your streak if you miss one day. Used by itself.', recit: 'The Norns decide the lives of men beside the well of Urd. The Greek Fates spin a thread for each of them at birth.' }
 ];
 /* Les bruits de la route : un indice sur un monstre caché pas encore trouvé, ou un mot sur le dernier trouvé */
-const RUMEUR = { nordique: r => `A sailor told me this for a drink: “${r}”`, grecque: r => `Travellers talk, and I listen: “${r}”` };
+const RUMEUR = parMytho('rumeur');
 function rumeur() {
   const l = trM().filter(m => !S.traque[m.id] && m.r), n = trM().length - l.length; if (!l.length) return { t: `You have found all ${n} of the hidden monsters. I have no rumour left to give you.` };
   ET.rum = ((ET.rum ?? jourN() - 1) + 1) % l.length; const m = l[ET.rum], p = D.cartes?.planches.find(x => x.id === m.p); return { t: RUMEUR[MYTHO](m.r), p };
@@ -50,7 +29,7 @@ function paroles() {
 /* Trois cartes au choix chaque jour, contre la monnaie des leçons */
 const PRIX_CARTE = { common: 60, uncommon: 120, rare: 300, epic: 1000, legendary: 3500, mythic: 11000 };
 function cartesDuJour() {
-  let s = jourN() * 7919 + (MYTHO === 'grecque' ? 104729 : 13); const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  let s = jourN() * 7919 + MOI().graine; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
   const de = l => { const p = CARTES.filter(c => l.includes(c.rarete)); return p[Math.floor(rnd() * p.length)]; };
   return [de(['common', 'uncommon']), de(['rare']), de(['epic', 'epic', 'legendary'])].filter(Boolean);
 }
@@ -69,11 +48,11 @@ const rayonsHTML = () => `<div class="pf-ong ec-ong" role="group" aria-label="Sh
 function objetsHTML() {
   const m = MARCHAND(), jour = cartesDuJour();
   return `${resteBoost() ? `<p class="ec-actif">Cup of the Poets: +50% XP for ${resteBoost()} more min.</p>` : ''}
-  <div class="arts">${ARTICLES.map(a => { const n = objet(a.id), plein = n >= a.max; return `<article class="art"><div class="art-img">${imgArt(a.id)}${n ? `<span class="art-n" aria-label="You have ${n}">×${n}</span>` : ''}</div><div class="art-t"><h3>${esc(a.nom)}</h3><p class="art-e">${esc(a.effet)}</p><details class="art-r"><summary>In the myths</summary>${esc(a.recit)}</details></div>
+  <div class="arts">${ARTICLES.map(a => { const n = objet(a.id), plein = n >= a.max; return `<article class="art"><div class="art-img">${imgArt(a.id)}${n ? `<span class="art-n" aria-label="You have ${n}">×${n}</span>` : ''}</div><div class="art-t"><h3>${esc(a.nom)}</h3><p class="art-e">${esc(a.effet)}</p><details class="art-r"><summary>In the myths</summary>${esc([a.recit, ...Object.values(REG).map(x => x.articles?.[a.id])].filter(Boolean).join(' '))}</details></div>
     <div class="art-b"><button class="btn" data-achat="${a.id}" aria-label="Buy ${esc(a.nom)}, ${a.prix}" ${plein || J.bourse < a.prix ? 'disabled' : ''}>${plein ? 'Full' : `${jMon()} ${a.prix}`}</button>${a.boire && n ? `<button class="btn sec" data-boire ${resteBoost() ? 'disabled' : ''}>Drink</button>` : ''}</div></article>`; }).join('')}</div>
   <h2 class="orn">Cards of the day</h2>
   <div class="jour-c">${jour.map(c => { const a = !!S.tcg.c[c.id]; return `<div>${carteHTML(c, { force: true, fixe: true })}<button class="btn" data-carte-jour="${esc(c.id)}" ${a || J.bourse < PRIX_CARTE[c.rarete] ? 'disabled' : ''}>${a ? 'Owned' : `${jMon()} ${PRIX_CARTE[c.rarete]}`}</button></div>`; }).join('')}</div>
-  <details class="ec-vrai"><summary>Who is ${esc(m.nom)} in the myths?</summary><p>${esc(m.vrai)} <a href="#perso-${m.perso}">Read the profile</a></p><p>${esc(m.role)}. The purse is the same in both mythologies: ${MYTHO === 'nordique' ? 'Hermes sells the same goods under the name of drachmas' : 'Njord sells the same goods against hacksilver'}.</p><p class="meta">${esc(m.credit)}</p></details>`;
+  <details class="ec-vrai"><summary>Who is ${esc(m.nom)} in the myths?</summary><p>${esc(m.vrai)} <a href="#perso-${m.perso}">Read the profile</a></p><p>${esc(m.role)}. The purse is the same in every mythology: ${Object.keys(REG).filter(m => m !== MYTHO).map(m => REG[m].bourse).join(', ')}.</p><p class="meta">${esc(m.credit)}</p></details>`;
 }
 app.addEventListener('click', e => { const b = e.target.closest('[data-rayon]'); if (!b || b.dataset.rayon === BQ.o) return; BQ.o = b.dataset.rayon; son('clic'); document.querySelectorAll('[data-rayon]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); document.getElementById('rayon').innerHTML = rayonHTML(); });
 function vendu(id) { const m = MARCHAND(); ET.mot = m.achat[id] || m.vendu[Math.floor(Math.random() * m.vendu.length)]; save(); saveJ(); majHud(); son('piece'); const y = scrollY; route(); scrollTo(0, y); toast(`“${esc(ET.mot)}”`);

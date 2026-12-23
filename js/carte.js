@@ -27,7 +27,7 @@ function vAtlas(h) {
       <canvas aria-hidden="true"></canvas><div class="cx-marks"></div>
     </div>
     <div class="cx-cadre" aria-hidden="true"></div>
-    ${p.id === 'viking' || p.id === 'egee' ? `<svg class="cx-rose" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="34" fill="none"/><circle r="29" fill="none"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path transform="rotate(${a})" d="M0 ${a % 90 ? -30 : -44}L${a % 90 ? 4 : 7} -7L0 0Z"/><path class="b" transform="rotate(${a})" d="M0 ${a % 90 ? -30 : -44}L${a % 90 ? -4 : -7} -7L0 0Z"/>`).join('')}<text y="-45">N</text></svg>` : ''}
+    ${['viking', 'egee', 'nile'].includes(p.id) ? `<svg class="cx-rose" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="34" fill="none"/><circle r="29" fill="none"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path transform="rotate(${a})" d="M0 ${a % 90 ? -30 : -44}L${a % 90 ? 4 : 7} -7L0 0Z"/><path class="b" transform="rotate(${a})" d="M0 ${a % 90 ? -30 : -44}L${a % 90 ? -4 : -7} -7L0 0Z"/>`).join('')}<text y="-45">N</text></svg>` : ''}
     <div class="cx-haut">${q ? `<a class="btn sec" href="#epopees">← Sagas</a>` : `<div class="cx-tabs" role="group" aria-label="Choose a map">${D.cartes.planches.map(x => `<a href="#carte-${x.id}" class="${x === p ? 'on' : ''}"${x === p ? ' aria-current="page"' : ''}>${esc(x.nom)}<small>${nVus(x)}/${x.lieux.length}</small></a>`).join('')}</div>
       <div class="cx-outils"><button data-cx="traque" aria-label="The Hunt: hidden monsters and quests">◉<span> Hunt</span> <small>${trNb(p)}/${trM(p).length}</small></button><button data-cx="cherche" aria-label="Search a place">⌕<span> Search</span></button><button data-cx="voyages">⚑<span> Journeys</span></button><button data-cx="legende" aria-label="Legend and filters">☰<span> Legend</span></button></div>`}</div>
     <div class="cx-zoom"><button data-cx="plus" aria-label="Zoom in">+</button><button data-cx="moins" aria-label="Zoom out">−</button><button data-cx="tout" aria-label="Show the whole map">⤢</button></div>
@@ -53,7 +53,7 @@ function apresAtlas() {
   let t0 = performance.now(); c.t = 0;
   const boucle = t => { if (!el.isConnected) return; const dt = Math.min(.05, (t - t0) / 1000); t0 = t; c.t += dt; if (!document.hidden) { mouvement(c, dt); dessinFX(c, dt); } requestAnimationFrame(boucle); };
   requestAnimationFrame(boucle);
-  ambiance(p.id === 'viking' || p.id === 'egee' ? 'mer' : p.id === 'cosmos' ? 'vent' : 'foret');
+  ambiance(['viking', 'egee', 'nile'].includes(p.id) ? 'mer' : p.id === 'cosmos' ? 'vent' : 'foret');
   if (c.q) debutQ(c); else if (c.lid && lieuDe(p, c.lid)) setTimeout(() => el.isConnected && ouvrirLieu(c.lid), 250);
   else if (!S.planches[p.id + ':aide']) { S.planches[p.id + ':aide'] = 1; save(); panneau(`<h2>${esc(p.nom)}</h2><p>${esc(p.sous)}.</p><p>Drag to travel, pinch or scroll to zoom. New places appear as you get closer. Each place you discover gives you XP. Zoom in: monsters and quests are hidden on this map.</p><p class="meta">${esc(p.note)}</p><p><button class="btn" data-cx="suivant">Discover a first place</button> <button class="btn sec" data-cx="voyages">Follow a journey</button></p>`); }
 }
@@ -281,7 +281,7 @@ function vEpopees() {
   return `<a class="retour" href="#jeux">← Games</a><h1>Sagas</h1><p>Walk beside a hero, place after place. At each stop, guess what they do. The story never changes, but good guesses win their favour.</p><div class="grille">${D.epopees.map(q => { const s = S.epo[q.id], r = S.epoRun?.id === q.id; return `<a class="carte" href="#epopee-${q.id}">${thumb(q.img)}<div><h3>${esc(q.nom)}</h3><p>${esc(q.sous)}</p><span class="badge">${r ? `In progress · ${S.epoRun.i + 1}/${q.e.length}` : s ? `Best: ${s}/${q.e.length}` : `${q.e.length} steps`}</span></div></a>`; }).join('')}</div>`;
 }
 function debutQ(c) {
-  const q = c.q; c.v = { id: q.id, c: G_() ? '#f0b35a' : '#8fd8c0', e: q.e.map(e => ({ ...e, xy: lieuDe(c.p, e.l).xy })) }; c.pos = 0; tracer(c, c.v); tri(c);
+  const q = c.q; c.v = { id: q.id, c: MOI().trace, e: q.e.map(e => ({ ...e, xy: lieuDe(c.p, e.l).xy })) }; c.pos = 0; tracer(c, c.v); tri(c);
   const r = S.epoRun?.id === q.id ? S.epoRun : null;
   panneau(`${figure(q.img)}<p class="meta">Saga · ${q.e.length} steps</p><h2>${esc(q.nom)}</h2><p>${inl(q.intro)}</p><p class="meta">Based on: ${esc(q.source)}</p><p><button class="btn" data-qx="${r ? 'reprendre' : 'debut'}">${r ? `Continue at step ${r.i + 1}` : 'Set out'}</button>${r ? ' <button class="btn sec" data-qx="debut">Start again</button>' : ''}</p>`);
 }

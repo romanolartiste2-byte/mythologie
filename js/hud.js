@@ -48,6 +48,6 @@ function vAccueil() {
 }
 
 /* Jeux : les portes d'un côté, tout le reste dans « More games » */
-const JEUX_TOUS = () => { const vus = new Set(['glossaire', 'arbre', 'tour', 'duel']); return [...JEUX_PLUS.filter(x => !vus.has(x[0])).map(([h, t, d]) => [h, t, d, tuile(h)]), ['qui-suis-je', 'Who am I?', 'Name the character with as few clues as possible.', thumb(T('modules')?.qsj)], ['echos', 'Echoes', 'Match Norse and Greek figures, and learn what truly differs.', tuile('echos')], ['defi', (S.prestige ? '' : '🔒 ') + 'Daily challenge', 'A boss, a twist, a big reward. Opens in New Game+.', tuile('defi')]]; };
+const JEUX_TOUS = () => { const vus = new Set(['glossaire', 'arbre', 'tour', 'duel']); return [...JEUX_PLUS.filter(x => !vus.has(x[0])).map(([h, t, d]) => [h, t, d, tuile(h)]), ['qui-suis-je', 'Who am I?', 'Name the character with as few clues as possible.', thumb(T('modules')?.qsj)], ['echos', 'Echoes', 'Match figures from two mythologies, and learn what truly differs.', tuile('echos')], ['defi', (S.prestige ? '' : '🔒 ') + 'Daily challenge', 'A boss, a twist, a big reward. Opens in New Game+.', tuile('defi')]]; };
 const carteJ = ([h, t, d, i]) => `<a class="carte" href="#${h}">${i}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`;
 VUES_PLUS['jeux-plus'] = () => `<h1>More games</h1><div class="grille">${JEUX_TOUS().map(carteJ).join('')}</div>`;

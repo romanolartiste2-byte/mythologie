@@ -189,7 +189,7 @@ function vStats() {
     ${chap.map(c => `<div class="st-ch"><span>${esc(c.nom)}</span><b>${c.m}/${c.total}</b><div class="barre sysbar"><i style="width:${part100(c.m, c.total)}%"></i></div><small>${c.b + c.f ? `${part100(c.b, c.b + c.f)}% right over ${c.b + c.f} answer${c.b + c.f > 1 ? 's' : ''}` : 'Not started'}</small></div>`).join('')}
     <h2>Last 14 days</h2><div class="st-j" role="img" aria-label="Answers per day over the last 14 days, busiest day ${max}">${jours.map((j, i) => `<span title="${j[0]} answers, ${j[1]} right"><small>${j[0] || ''}</small><i style="height:${j[0] / max * 80}px"></i><small>${i === 13 ? 'Today' : new Date(Date.now() - (13 - i) * 864e5).getDate()}</small></span>`).join('')}</div>
     <h2>Weak points</h2>${faibles.length ? `<ul class="qlist">${faibles.map(x => `<li><span><a href="#${esc(x.lien)}">${inl(x.q)}</a></span><b>${x.s[1]} missed · ${x.s[0]} right</b></li>`).join('')}</ul><p><a class="btn" href="#revision">Review now</a></p>` : '<p>No weak point yet. Your mistakes will show up here.</p>'}
-    <p class="meta">Counted since this feature was added, for the mythology you are in. Time and days cover both.</p>`;
+    <p class="meta">Counted since this feature was added, for the mythology you are in. Time and days cover every mythology.</p>`;
 }
 
 /* ---------- Mode survie ---------- */
@@ -244,11 +244,11 @@ app.addEventListener('click', e => { const s = e.target.closest('[data-suite]');
 
 /* ---------- Glossaire ---------- */
 function vGlossaire() {
-  return `<a class="retour" href="#jeux">← Games</a><h1>Glossary</h1><p>${MYTHO === 'grecque' ? 'The pronunciations are the usual English ones, not those of ancient Greek.' : 'The pronunciations are close to Old Norse, written the English way. The part in capitals is stressed.'}</p><input type="search" id="gloQ" placeholder="Search a word or a meaning" aria-label="Search the glossary"><div id="gloL">${listeGlo('')}</div>`;
+  return `<a class="retour" href="#jeux">← Games</a><h1>Glossary</h1><p>${MOI().glossaire}</p><input type="search" id="gloQ" placeholder="Search a word or a meaning" aria-label="Search the glossary"><div id="gloL">${listeGlo('')}</div>`;
 }
 function listeGlo(t) {
   const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), g = (PL().glossaire || []).filter(x => plat(x.mot + ' ' + x.original + ' ' + x.sens).includes(plat(t))).sort((a, b) => a.mot.localeCompare(b.mot));
-  return g.length ? `<dl class="glo">${g.map(x => `<div><dt>${esc(x.mot)}${x.original !== x.mot ? ` <span>${esc(x.original)}</span>` : ''} <em>${esc(x.pron)}</em>${boutonVoix(x.mot, MYTHO === 'nordique' ? x.original : '')}</dt><dd>${esc(x.sens)} <a href="#${esc(x.lien)}">See more</a></dd></div>`).join('')}</dl>` : '<p>No word matches your search.</p>';
+  return g.length ? `<dl class="glo">${g.map(x => `<div><dt>${esc(x.mot)}${x.original !== x.mot ? ` <span>${esc(x.original)}</span>` : ''} <em>${esc(x.pron)}</em>${boutonVoix(x.mot, MOI().voixOrig ? x.original : '')}</dt><dd>${esc(x.sens)} <a href="#${esc(x.lien)}">See more</a></dd></div>`).join('')}</dl>` : '<p>No word matches your search.</p>';
 }
 app.addEventListener('input', e => { if (e.target.id === 'gloQ') document.getElementById('gloL').innerHTML = listeGlo(e.target.value); });
 
@@ -293,7 +293,7 @@ function feuillesAr(c, n, R, G) {
   return o;
 }
 function vArbre() {
-  const F = foret(), G = MYTHO === 'grecque'; if (!F.racines.some(r => r.id === AR.racine)) { AR.racine = F.racines[0]?.id; AR.sel = null; }
+  const F = foret(), A = MOI().arbre, G = !!A.olive; if (!F.racines.some(r => r.id === AR.racine)) { AR.racine = F.racines[0]?.id; AR.sel = null; }
   const pos = placeAr(F), ids = Object.keys(pos), lignee = new Set(); for (let x = AR.sel; x; x = F.par[x]) lignee.add(x);
   const nb = {}, compte = i => nb[i] ??= 1 + (F.enf[i] || []).filter(x => pos[x]).reduce((a, x) => a + compte(x), 0); ids.forEach(compte);
   const dmax = Math.max(...ids.map(i => pos[i].d)), sol = 150, marge = 90, xs = ids.map(i => pos[i].x), x0 = Math.min(...xs), util = Math.max(...xs) - x0 + marge * 2, large = Math.max(util, 700), dec = (large - util) / 2 + marge - x0, haut = (dmax + 1) * AR_L + sol + 40;
@@ -304,11 +304,11 @@ function vArbre() {
   [-1, 1, -.55, .6, .1].forEach((k, n) => { const b = brancheAr(xr + k * er * .35, haut - 62, xr + k * (120 + er * 2.2), haut + 6 - n % 2 * 12, er * .75, 3, R0); bois += `<path d="${b.d}"/>`; jour += `<path d="${b.jour}"/>`; });
   // les grosses branches d'abord, pour que les fines passent devant
   ids.filter(i => pos[F.par[i]]).sort((a, b) => nb[b] - nb[a]).forEach(i => { const p = F.par[i], R = hasard(i), b = brancheAr(X(p), Y(p) + 6, X(i), Y(i) + 26, Math.min(ep(p), ep(i) + 5), ep(i), R), n = nb[i] < 2 ? 9 : 6; bois += `<path d="${b.d}"/>`; jour += `<path d="${b.jour}"/>`; feu += feuillesAr(b.c, n, R, G); if (lignee.has(i)) seve += `<path d="${b.axe}"/>`; });
-  const defs = `<defs><pattern id="ar-t" width="256" height="256" patternUnits="userSpaceOnUse"><image href="css/tex/${G ? 'vernis' : 'ecorce'}.jpg" width="256" height="256"/></pattern>${G ? '<path id="ar-f" d="M0 0C6-7 19-7 27 0C19 6 6 6 0 0Z"/>' : ['#5f8a4c', '#86a452', '#b98a3c'].map((c, i) => `<g id="ar-f${i + 1}"><path d="M0 0C5-9 17-10 25-1C17 8 5 8 0 0Z" fill="${c}" stroke="#1d2a18" stroke-width=".8"/><path d="M1 0L22-1" stroke="#1d2a18" stroke-width=".7"/></g>`).join('')}</defs>`;
+  const defs = `<defs><pattern id="ar-t" width="256" height="256" patternUnits="userSpaceOnUse"><image href="css/tex/${A.tex}.jpg" width="256" height="256"/></pattern>${G ? '<path id="ar-f" d="M0 0C6-7 19-7 27 0C19 6 6 6 0 0Z"/>' : ['#5f8a4c', '#86a452', '#b98a3c'].map((c, i) => `<g id="ar-f${i + 1}"><path d="M0 0C5-9 17-10 25-1C17 8 5 8 0 0Z" fill="${c}" stroke="#1d2a18" stroke-width=".8"/><path d="M1 0L22-1" stroke="#1d2a18" stroke-width=".7"/></g>`).join('')}</defs>`;
   const noeuds = ids.map(i => { const p = P(i), n = (F.enf[i] || []).length, f = AR.ferme.has(i); return `<div class="ar-n ${lignee.has(i) ? 'on' : ''} ${AR.sel === i ? 'sel' : ''} ${i === rac ? 'rac' : ''}" style="left:${X(i).toFixed(0)}px;top:${Y(i).toFixed(0)}px"><button data-ar="${esc(i)}"><span class="ar-m"><span>${avatar(i)}</span></span><b>${esc(p.nom)}</b></button>${n ? `<button class="ar-p" data-arp="${esc(i)}" aria-expanded="${!f}" aria-label="${f ? 'Show' : 'Hide'} the children of ${esc(p.nom)}">${f ? '+' + n : '−'}</button>` : ''}</div>`; }).join('');
   return `<a class="retour" href="#personnages">← Gods and creatures</a><h1>Family tree</h1><p>The ancestor stands at the foot of the tree, and the descendants grow in the branches. Tap a portrait to follow its bloodline.</p>
     <div class="chips">${F.racines.map(r => `<button class="chip simple ${r.id === rac ? 'on' : ''}" data-arr="${esc(r.id)}">${esc(P(r.id).nom)} · ${r.n}</button>`).join('')}</div>
-    <div class="ar-cadre ${G ? 'vase' : 'frene'}"><div class="ar-z" id="arZ" tabindex="0" aria-label="Family tree, scroll to explore"><div style="width:${large.toFixed(0)}px;height:${haut}px;zoom:${AR.zoom}">
+    <div class="ar-cadre ${A.cadre}"><div class="ar-z" id="arZ" tabindex="0" aria-label="Family tree, scroll to explore"><div style="width:${large.toFixed(0)}px;height:${haut}px;zoom:${AR.zoom}">
       <svg width="${large.toFixed(0)}" height="${haut}" aria-hidden="true">${defs}<g class="ar-bois">${bois}</g><g class="ar-jour">${jour}</g><g class="ar-seve">${seve}</g><g class="ar-feu">${feu}</g></svg>${noeuds}</div></div>
       <div class="ar-zoom"><button data-arz="1" aria-label="Zoom in">+</button><button data-arz="-1" aria-label="Zoom out">−</button></div>${ficheAr()}</div>
     <p class="meta">Each figure appears once, under the father when the app has him, otherwise under the mother. Ancient sources often disagree: this tree follows the versions used in the lessons.</p>`;

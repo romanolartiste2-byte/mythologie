@@ -2,10 +2,18 @@
 
 /* ----- Passer d'une mythologie à l'autre, en gardant la page quand elle existe des deux côtés ----- */
 (() => {
-  const b = document.createElement('div'); b.className = 'bascule'; b.setAttribute('role', 'group'); b.setAttribute('aria-label', 'Mythology');
-  b.innerHTML = Object.entries(MYTHOS).map(([k, n]) => `<button data-bascule="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}" title="${n} mythology"><i aria-hidden="true">${SIGLE[k]}</i><span>${n}</span></button>`).join('');
+  // Un seul bouton, qui ouvre la liste : elle peut grandir sans prendre de place dans l'en-tête.
+  const b = document.createElement('div'); b.className = 'bascule';
+  b.innerHTML = `<button class="on" data-mondes aria-haspopup="true" aria-expanded="false" aria-label="Mythology: ${MYTHOS[MYTHO]}. Change"><i aria-hidden="true">${SIGLE[MYTHO]}</i><span>${MYTHOS[MYTHO]}</span><em aria-hidden="true">▾</em></button><div class="mondes-l" role="group" aria-label="Mythology" hidden></div>`;
   document.querySelector('.top .logo').after(b);
-  b.onclick = e => { const m = e.target.closest('[data-bascule]')?.dataset.bascule; if (m && m !== MYTHO) changerMytho(m, true); };
+  const t = b.firstElementChild, l = b.lastElementChild, ouvre = o => { l.hidden = !o; t.setAttribute('aria-expanded', o); };
+  b.onclick = e => {
+    const m = e.target.closest('[data-bascule]')?.dataset.bascule; if (m) return m === MYTHO ? ouvre(false) : changerMytho(m, true);
+    if (!e.target.closest('[data-mondes]')) return;
+    l.innerHTML = Object.keys(MYTHOS).map(k => { const n = nbLecons(k); return `<button data-bascule="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}"><i aria-hidden="true">${SIGLE[k]}</i><span>${MYTHOS[k]}</span><small>${n ? `${n} lesson${n > 1 ? 's' : ''} done` : 'New'}</small></button>`; }).join('');
+    ouvre(l.hidden);
+  };
+  document.addEventListener('click', e => { if (!b.contains(e.target)) ouvre(false); }); addEventListener('keydown', e => { if (e.key === 'Escape' && !l.hidden) { ouvre(false); t.focus(); } });
 })();
 
 /* ----- Noms expliqués : on touche un nom souligné, une petite fiche répond ----- */
@@ -60,16 +68,16 @@ new MutationObserver(l => { if (l.some(m => m.addedNodes.length)) { document.que
 /* ----- Tutoriels : montrés une fois par endroit, puis derrière un bouton « ? » ----- */
 J.tutos ??= {};
 const TUTOS = [
-  [/^accueil$/, 'accueil', 'Welcome to Mythbound', ['Follow the Path to learn a mythology lesson by lesson. Side stories, the map and the games add to it.', 'Five tabs: Home, Learn, World, Play and Cards. The row under the header shows the pages of the tab you are in.', 'The two signs at the top, ᛗ and Ω, switch between Norse and Greek at any time. Your level is shared, your cards are not.', 'A name with a dotted line under it can be tapped: a small note tells you who or what it is.']],
+  [/^accueil$/, 'accueil', 'Welcome to Mythbound', ['Follow the Path to learn a mythology lesson by lesson. Side stories, the map and the games add to it.', 'Five tabs: Home, Learn, World, Play and Cards. The row under the header shows the pages of the tab you are in.', 'The sign at the top opens the list of mythologies. Change world at any time: your level is shared, your cards are not.', 'A name with a dotted line under it can be tapped: a small note tells you who or what it is.']],
   [/^aujourdhui$/, 'jour', 'Your day in one place', ['This page gathers what is useful today: packs, a lesson, ten questions, your quests.', 'Do them in any order. A step is ticked as soon as it is done.']],
   [/^parcours$/, 'parcours', 'The Path', ['Each point is a short lesson followed by a few questions. Three right answers out of four clear it.', 'When every lesson of a chapter is cleared, the gate of its guardian opens.', 'Everything comes from the ancient texts. The source is given at the end.']],
   [/^carte($|-)/, 'carte', 'Travel on the map', ['Drag to move, pinch or use the wheel to zoom. Tap a place to learn what happened there.', 'Zoom in close: a pair of eyes in the dark is a hidden monster. Beat it to win its card.', 'A small light marks a hidden quest, a trail of riddles across the map.']],
   [/^gate-|^ragnarok$/, 'gate', 'How a gate works', ['Every right answer strikes the guardian. Several in a row build a combo and hit harder.', 'A wrong answer, or no answer in time, costs one heart. With no heart left, you fall.', 'Clearing a rank opens the next rank.']],
   [/^(cartes|albums)($|-)/, 'cartes', 'Your collection', ['A free pack is ready every hour, and up to ten wait for you.', 'Tap a card to see it closely. Duplicates make it stronger, or can be sold.', 'Put three cards in your battle deck: they help you at the gates. Finishing an album gives a title and a reward.']],
-  [/^boutique$/, 'boutique', 'The shop', ['The shelves are under the merchant: items, packs, themes and duplicates.', 'One shop, one purse: the same goods and the same money in both mythologies. Only the merchant changes.', 'What helps at the gates is chosen on the page of the gate, just before the fight.', 'Packs cost the currency you win by learning. The fifth card is always Rare or better.', 'A themed pack only holds cards from one story or one family.', 'Face-down cards glow with the colour of their rarity: grey, green, blue, violet, gold, then red for Mythic.']],
+  [/^boutique$/, 'boutique', 'The shop', ['The shelves are under the merchant: items, packs, themes and duplicates.', 'One shop, one purse: the same goods and the same money in every mythology. Only the merchant changes.', 'What helps at the gates is chosen on the page of the gate, just before the fight.', 'Packs cost the currency you win by learning. The fifth card is always Rare or better.', 'A themed pack only holds cards from one story or one family.', 'Face-down cards glow with the colour of their rarity: grey, green, blue, violet, gold, then red for Mythic.']],
   [/^etude$/, 'etude', 'Study your cards', ['The app asks about cards you own. A card you miss comes back sooner, a card you know comes back later.']],
   [/^revision$/, 'revision', 'Review', ['Questions you missed come back here at growing intervals, so that you remember them for good. A few minutes a day are enough.']],
-  [/^talents$/, 'talents', 'The talent tree', ['Lessons, gates and stories give points. Spend them from top to bottom: each talent needs the one above it.', 'The middle talents, between the two trees, need work in both mythologies.']],
+  [/^talents$/, 'talents', 'The talent tree', ['Lessons, gates and stories give points. Spend them from top to bottom: each talent needs the one above it.', 'The middle talents, between the two trees, need work in two mythologies.']],
   [/^duel$/, 'duel', 'The card duel', ['You play with the cards you own. Better and evolved cards are stronger.', 'Answer the question at the start of your turn: a right answer gives you more to play with.']],
   [/^expedition$/, 'expedition', 'The Expedition', ['Choose your road on the map, one step at a time. Each step is a fight, a riddle, a rest or a find.', 'Your hearts are not refilled between fights, so choose your rests well.']],
   [/^tour$/, 'tour', 'The endless tower', ['Each right answer strikes the guardian of the floor. Your hearts carry over from floor to floor.', 'Every ten floors a camp is reached. You can start again from it next time.']],
@@ -93,7 +101,7 @@ addEventListener('hashchange', () => setTimeout(tutoPage, 80));
 
 /* ----- Entrée en scène d'un combat ----- */
 function entreeBoss(nom, sous, img, apres) {
-  SO.boss = true; ambiance(); son('gong'); charger(`fx-${G_() ? 'g' : 'n'}-triomphe`);
+  SO.boss = true; ambiance(); son('gong'); charger(`fx-${SM().fx}-triomphe`);
   const z = document.createElement('div'); z.className = 'entree'; z.innerHTML = `<div class="en-i">${img}</div><p>${esc(sous)}</p><h2>${esc(nom)}</h2>`; document.body.append(z);
   let f = false; const fin = () => { if (f) return; f = true; z.classList.add('part'); setTimeout(() => z.remove(), 350); apres(); }; z.onclick = fin; setTimeout(fin, CALME ? 700 : 2100);
 }
@@ -114,7 +122,7 @@ function triomphe({ nom, sous, img, butin, extra = '', carte, boutons = '<button
 }
 addEventListener('hashchange', () => { document.querySelector('.triomphe')?.remove(); document.documentElement.classList.remove('fige'); });
 function braises(cv, z) { // étincelles qui montent, à la couleur du monde
-  const g = cv.getContext('2d'), W = cv.width = innerWidth, H = cv.height = innerHeight, c = G_() ? ['#ffd98a', '#e08a4a', '#fff3cf'] : ['#8ff0cf', '#ffd98a', '#d8fff2'];
+  const g = cv.getContext('2d'), W = cv.width = innerWidth, H = cv.height = innerHeight, c = MOI().eclats;
   const p = Array.from({ length: Math.min(110, W / 7) }, () => ({ x: W / 2, y: H * .34, a: Math.random() * 6.28, v: 90 + Math.random() * 420, r: 1 + Math.random() * 2.6, c: c[Math.floor(Math.random() * 3)], d: 1.6 + Math.random() * 2.4 })), t0 = performance.now();
   (function pas(t) { if (!z.isConnected) return; const s = (t - t0) / 1000; g.clearRect(0, 0, W, H); let vif = false; for (const q of p) { const k = s / q.d; if (k > 1) continue; vif = true; const e = 1 - Math.exp(-s * 2.2); g.globalAlpha = 1 - k; g.fillStyle = q.c; g.beginPath(); g.arc(q.x + Math.cos(q.a) * q.v * e, q.y + Math.sin(q.a) * q.v * e + 60 * s * s * .5, q.r, 0, 7); g.fill(); } if (vif) requestAnimationFrame(pas); })(t0);
 }
@@ -152,8 +160,8 @@ function prochesR(q) {
 }
 const extraitR = (x, q) => { const m = platS(q).split(/[^a-z0-9]+/).find(w => w.length > 2 && x.c.includes(w)), i = m && x.c.length === x.txt.length ? x.c.indexOf(m) : 0, d = i > 70 ? x.txt.indexOf(' ', i - 50) + 1 : 0; return (d ? '…' : '') + x.txt.slice(d, d + 130).replace(/\s\S*$/, '') + '…'; };
 function listeR() {
-  const r = trouveR(RQ.q); if (!r) return `<p class="meta">Try a name, a place, an object or an idea: ${(MYTHO === 'grecque' ? ['Medusa', 'Delphi', 'labyrinth', 'nymph'] : ['Loki', 'Valhalla', 'mead', 'wolf']).map(w => `<button class="chip" data-rq="${w}">${w}</button>`).join(' ')}</p>`;
-  const autre = Object.keys(MYTHOS).find(m => m !== MYTHO), bas = `<p class="meta rq-bas">Only ${esc(MYTHOS[MYTHO])} mythology is searched here. <button class="lien-btn" data-rqautre="${autre}">Search the ${esc(MYTHOS[autre])} side</button></p>`;
+  const r = trouveR(RQ.q); if (!r) return `<p class="meta">Try a name, a place, an object or an idea: ${MOI().recherche.map(w => `<button class="chip" data-rq="${w}">${w}</button>`).join(' ')}</p>`;
+  const bas = `<p class="meta rq-bas">Only ${esc(MYTHOS[MYTHO])} mythology is searched here. ${AUTRES().map(m => `<button class="lien-btn" data-rqautre="${m}">Search the ${esc(MYTHOS[m])} side</button>`).join(' · ')}</p>`;
   if (!r.length) return `<p>Nothing found for “${esc(RQ.q)}”. ${(pr => pr.length ? `Did you mean ${pr.map(w => `<button class="chip" data-rq="${esc(w)}">${esc(w[0].toUpperCase() + w.slice(1))}</button>`).join(' ')}` : 'Check the spelling, or try fewer letters.')(prochesR(RQ.q))}</p>${bas}`;
   const g = new Map(); r.forEach(([n, x]) => g.set(x.g, [...(g.get(x.g) || []), [n, x]]));
   return `<p class="meta" role="status">${r.length} result${r.length > 1 ? 's' : ''}</p>` + [...g].sort((a, b) => b[1][0][0] - a[1][0][0]).map(([t, l]) => { const tout = RQ.t === t, v = l.slice(0, tout ? 80 : 6);

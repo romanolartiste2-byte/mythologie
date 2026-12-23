@@ -8,17 +8,18 @@ S.talents ??= []; S.talPool ??= 0; S.prestige ??= 0; S.reliques ??= []; S.fin ??
 S.records ??= {}; S.tcg ??= { c: {}, pity: { e: 0, l: 0, m: 0 }, ouverts: 0, gratuit: null, equipe: [] }; S.defi ??= null;
 J.ponts ??= []; J.pontsPaye ??= {}; J.pontsPool ??= 0; J.succes ??= []; J.login ??= { jour: null, n: 0 }; J.double ??= null;
 J.son ??= true; J.fins ??= {}; J.semaine ??= null; J.stat2 ??= { flawless: 0, packs: 0, echosParfait: 0, holo: 0 };
-const AUTRE = () => Object.keys(MYTHOS).find(m => m !== MYTHO);
+const AUTRES = () => Object.keys(MYTHOS).filter(m => m !== MYTHO);
+const auMoins2 = f => Object.keys(MYTHOS).filter(f).length >= 2;
 const Sde = m => { if (m === MYTHO) return S; try { return JSON.parse(localStorage.getItem('mytho-' + m + '-v1')) || {}; } catch (e) { return {}; } };
 const PG = () => D.prog || {};
-// Une seule bourse pour les deux mythologies (J.bourse, J.eclat) : ce qui restait dans les anciennes bourses y est versé.
+// Une seule bourse pour toutes les mythologies (J.bourse, J.eclat) : ce qui restait dans les anciennes bourses y est versé.
 J.bourse ??= 0; J.eclat ??= 0;
 Object.keys(MYTHOS).forEach(m => {
   const s = Sde(m), a = s.monnaie || 0, b = s.tcg?.eclat || 0; if (!a && !b) return;
   J.bourse += a; J.eclat += b; s.monnaie = 0; if (s.tcg) s.tcg.eclat = 0;
   try { localStorage.setItem('mytho-' + m + '-v1', JSON.stringify(s)); } catch (e) {} saveJ();
 });
-const MON = () => ({ nordique: { nom: 'Hacksilver', ico: 'ᚠ' }, grecque: { nom: 'Drachmas', ico: '₯' } }[MYTHO]);
+const MON = () => MOI().monnaie;
 const fmtMon = n => `<span class="mon">${jMon()} ${n}</span>`;
 
 /* ---------- Arbres de talents ---------- */
@@ -31,9 +32,9 @@ const NOEUDS = {
   cap: { e: { dmg: .15, xp: .05 }, c: 8, req: ['r5a', 'r5b', 'r5c'], un: true, col: 1, row: 5 }
 };
 const PONTS = {
-  p1: { nom: 'Two Pantheons', desc: '+10% XP in both mythologies.', e: { xp: .10 }, c: 3, seuil: 10 },
-  p2: { nom: 'Comparative Scholar', desc: 'Echoes rewards doubled, +5% currency in both mythologies.', e: { monnaie: .05, echos: 1 }, c: 4, seuil: 20 },
-  p3: { nom: 'Wanderer Between Worlds', desc: 'Two-worlds daily bonus doubled, +1 heart in both mythologies.', e: { coeur: 1, double: 1 }, c: 5, seuil: 30 }
+  p1: { nom: 'Two Pantheons', desc: '+10% XP in every mythology.', e: { xp: .10 }, c: 3, seuil: 10 },
+  p2: { nom: 'Comparative Scholar', desc: 'Echoes rewards doubled, +5% currency in every mythology.', e: { monnaie: .05, echos: 1 }, c: 4, seuil: 20 },
+  p3: { nom: 'Wanderer Between Worlds', desc: 'Two-worlds daily bonus doubled, +1 heart in every mythology.', e: { coeur: 1, double: 1 }, c: 5, seuil: 30 }
 };
 const coutArbre = t => (t || []).reduce((a, id) => a + (NOEUDS[id]?.c || 0), 0);
 function gagnes(m) { // points gagnés dans une mythologie
@@ -54,7 +55,7 @@ function acheterNoeud(id) {
 }
 function acheterPont(id) {
   const n = PONTS[id]; if (!n || J.ponts.includes(id)) return;
-  if (Object.keys(MYTHOS).some(m => coutArbre(Sde(m).talents) < n.seuil)) return;
+  if (!auMoins2(m => coutArbre(Sde(m).talents) >= n.seuil)) return;
   const p = payer(n.c); if (!p) return;
   J.ponts.push(id); J.pontsPaye[MYTHO] = (J.pontsPaye[MYTHO] || 0) + p[0]; J.pontsPool += p[1]; saveJ(); son('niveau'); notif('Crossroads talent learned', esc(n.nom)); verifSucces(); route();
 }
@@ -85,9 +86,9 @@ function gagnerMonnaie(n, quiet) {
 function marqueJour() {
   const j = jourN(); if (J.double?.jour !== j) J.double = { jour: j, m: {}, paye: false };
   if (J.double.m[MYTHO]) return; J.double.m[MYTHO] = true; saveJ();
-  if (!J.double.paye && Object.keys(MYTHOS).every(m => J.double.m[m])) {
+  if (!J.double.paye && auMoins2(m => J.double.m[m])) {
     J.double.paye = true; const k = 1 + bonus().double; saveJ();
-    notif('Two worlds in one day', `You trained in both mythologies today · +${60 * k} XP`); gainXP(60 * k); gagnerMonnaie(40 * k, true); evt('deux');
+    notif('Two worlds in one day', `You trained in two mythologies today · +${60 * k} XP`); gainXP(60 * k); gagnerMonnaie(40 * k, true); evt('deux');
   }
 }
 const semN = () => Math.floor((jourN() + 3) / 7);
@@ -172,7 +173,7 @@ function fabriquerCartes(prog, K, P, m) {
 const prepCartes = () => { CARTES = fabriquerCartes(PG(), D.collection || {}, P, MYTHO); };
 const CARTE = id => CARTES.find(c => c.id === id);
 const setFini = s => J.titres.includes(s.titre) || s.cartes.every(id => S.tcg.c[id]); // un album fini le reste, même si on lui ajoute des cartes
-const jeton = (f, n) => `<img class="jeton" src="img/shop/j-${f}.webp" width="20" height="20" alt="${n}">`, jMon = () => jeton(MYTHO === 'nordique' ? 'argent' : 'drachme', MON().nom), jEcl = () => jeton(MYTHO === 'nordique' ? 'ambre' : 'obole', ECL().nom);
+const jeton = (f, n) => `<img class="jeton" src="img/shop/j-${f}.webp" width="20" height="20" alt="${n}">`, jMon = () => jeton(MON().jeton, MON().nom), jEcl = () => jeton(ECL().jeton, ECL().nom);
 const visuP = id => `<img src="img/shop/p-${id.startsWith('x-') ? '' : MYTHO + '-'}${id}.webp" width="264" height="384" alt="" decoding="async">`;
 const PRIX = { std: 120, theme: 180 };
 function taux() {
@@ -213,7 +214,7 @@ function ouvrirPaquet(pk) {
 }
 function albumsFinis() { (PG().sets || []).forEach(s => { if (setFini(s) && !J.titres.includes(s.titre)) { J.titres.push(s.titre); saveJ(); if (!s.bonus) { S.tcg.bonusPack = (S.tcg.bonusPack || 0) + 1; save(); } notif('Album complete', `${esc(s.nom)} · title “${esc(s.titre)}”${s.bonus ? '' : ' · 1 free pack'}`); } }); }
 // Monnaie des doubles : J.eclat. REVENTE = ce que rapporte un double, ECHANGE = prix d'une carte précise.
-const ECL = () => ({ nordique: { nom: 'Amber', ico: '◈' }, grecque: { nom: 'Obols', ico: '◈' } }[MYTHO]);
+const ECL = () => MOI().eclat;
 const REVENTE = { common: 1, uncommon: 2, rare: 5, epic: 20, legendary: 80, mythic: 300 };
 const ECHANGE = { common: 15, uncommon: 30, rare: 75, epic: 250, legendary: 800, mythic: 2500 };
 const COMPTOIR = [{ id: 'x-type', nom: "Chooser's Pack", prix: 60, desc: 'Five cards of the kind you choose.' }, { id: 'x-epic', nom: 'Radiant Pack', prix: 200, desc: 'Five cards from everywhere. The last one is Epic or better.', min: 'epic' }, { id: 'x-neuf', nom: "Seeker's Pack", prix: 250, desc: 'Five cards you do not own yet, as long as some are missing.', neuf: true }];
@@ -331,7 +332,7 @@ function vCollection(filtre = '', onglet = 'cartes') {
     : `<div class="filtres defile">${['', ...RARETES].map(r => `<a class="chip simple ${filtre === r ? 'on' : ''} ${r ? 'r-' + r : ''}" href="#cartes${r ? '-' + r : ''}">${r ? RNOM[r] : 'All'}</a>`).join('')}</div>
     <div class="filtres defile">${[['', 'Every kind'], ...Object.entries(CTYPES)].map(([k, n]) => { const t = CARTES.filter(c => !k || c.type === k); return t.length ? `<button class="chip simple ${COL.type === k ? 'on' : ''}" data-col="type" data-v="${k}">${n} <small>${t.filter(c => a(c.id)).length}/${t.length}</small></button>` : ''; }).join('')}</div>
     <div class="filtres defile">${[['', 'Owned and missing'], ['own', 'Owned'], ['miss', 'Missing']].map(([k, n]) => `<button class="chip simple ${COL.q === k ? 'on' : ''}" data-col="q" data-v="${k}">${n}</button>`).join('')}</div>
-    <p class="meta">${liste.length} cards · <a href="#toutes">See both mythologies</a></p><div class="tcg-grille">${liste.slice(0, COL.max).map(c => carteHTML(c)).join('')}</div>${liste.length > COL.max ? `<p class="plus-c"><button class="btn sec" data-col="max" data-v="${COL.max + 120}">Show more cards <small>${liste.length - COL.max} left</small></button></p>` : ''}`}
+    <p class="meta">${liste.length} cards · <a href="#toutes">See every mythology</a></p><div class="tcg-grille">${liste.slice(0, COL.max).map(c => carteHTML(c)).join('')}</div>${liste.length > COL.max ? `<p class="plus-c"><button class="btn sec" data-col="max" data-v="${COL.max + 120}">Show more cards <small>${liste.length - COL.max} left</small></button></p>` : ''}`}
   <dialog id="carteD"></dialog>`;
 }
 const pct = v => Math.round(v * 100) + '%';
@@ -382,17 +383,16 @@ const SUCCES = [
   ['explorer5', 'Wayfarer', 'Win 5 Expeditions.', () => S.exped?.wins >= 5],
   ['first-steps', 'First Steps', 'Clear your first lesson.', () => Object.keys(MYTHOS).some(m => nbLecons(m) > 0)],
   ['scholar', 'Scholar', 'Clear 10 lessons in total.', () => Object.keys(MYTHOS).reduce((a, m) => a + nbLecons(m), 0) >= 10],
-  ['all-north', 'Keeper of the Eddas', 'Clear every Norse lesson.', () => nbLecons('nordique') >= 24],
-  ['all-greek', 'Pupil of the Muses', 'Clear every Greek lesson.', () => nbLecons('grecque') >= 24],
+  ...Object.entries(REG).map(([m, x]) => [x.succes[0], x.succes[1], `Clear 24 ${x.nom} lessons.`, () => nbLecons(m) >= 24]),
   ['storyteller', 'Storyteller', 'Read 20 stories in total.', () => Object.keys(MYTHOS).reduce((a, m) => a + Object.keys(Sde(m).histoires || {}).length, 0) >= 20],
   ['gate-1', 'Gate Breaker', 'Clear your first gate.', () => J.total.boss >= 1],
   ['gate-25', 'Veteran', 'Clear 25 gates.', () => J.total.boss >= 25],
   ['rank-s', 'S-Rank', 'Clear any gate at rank S.', () => Object.values(J.gates).some(v => v >= 5)],
   ['flawless', 'Untouched', 'Clear a gate without losing a heart.', () => J.stat2.flawless >= 1],
   ['flawless-10', 'Untouchable', 'Clear 10 gates without losing a heart.', () => J.stat2.flawless >= 10],
-  ['finals', 'Both Ends of the World', 'Defeat the final boss of both mythologies.', () => Object.keys(MYTHOS).every(m => Object.keys(J.gates).some(k => k.startsWith(m + ':') && ['surt', 'typhon'].includes(k.split(':')[1])))],
+  ['finals', 'Both Ends of the World', 'Defeat the final boss of two mythologies.', () => auMoins2(m => J.gates[m + ':' + REG[m].finale] !== undefined)],
   ['true-end', 'Beyond the Ending', 'Reach a true ending.', () => Object.values(J.fins).some(Boolean)],
-  ['true-both', 'Two Fates Fulfilled', 'Reach the true ending of both mythologies.', () => Object.keys(MYTHOS).every(m => J.fins[m])],
+  ['true-both', 'Two Fates Fulfilled', 'Reach the true ending of two mythologies.', () => auMoins2(m => J.fins[m])],
   ['ng', 'Once More', 'Start a New Game+.', () => Object.keys(MYTHOS).some(m => (Sde(m).prestige || 0) > 0)],
   ['relic', 'Relic Hunter', 'Find your first relic.', () => Object.keys(MYTHOS).some(m => (Sde(m).reliques || []).length)],
   ['streak-7', 'Seven Days', 'Reach a 7-day streak.', () => J.best >= 7],
@@ -433,8 +433,8 @@ function vTalents() {
   <p class="meta">Earn ${MYTHOS[MYTHO]} points: 1 per lesson cleared, 1 per new gate rank cleared, 1 per 3 stories read. Earn free points: 1 every 5 levels. Spent here: ${dep[MYTHO]} / ${Object.values(NOEUDS).reduce((a, n) => a + n.c, 0)}.</p></section>
   <div class="arbre-t"><svg class="tal-liens" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${lignes}</svg>
   ${Object.entries(NOEUDS).map(([id, n]) => { const [x, y] = pos(n), e = etat(id), t = A.noeuds?.[id] || { nom: id, desc: '' }; return `<button class="talent t-${e} ${id === 'cap' ? 'cap' : ''}" style="left:${x}%;top:${y}%" data-talent="${id}" ${e === 'dispo' ? '' : 'aria-disabled="true"'}><b>${esc(t.nom)}</b><small>${esc(t.desc)}</small><span class="cout">${e === 'pris' ? '✓' : n.c + ' pt' + (n.c > 1 ? 's' : '')}</span></button>`; }).join('')}</div>
-  <h2 class="orn">The Crossroads</h2><p>Talents shared by both worlds. They need points spent in <b>both</b> trees, and work in both mythologies. (Norse tree: ${dep.nordique} spent · Greek tree: ${dep.grecque} spent.)</p>
-  <div class="ponts">${Object.entries(PONTS).map(([id, n]) => { const pris = J.ponts.includes(id), ouvert = Object.values(dep).every(v => v >= n.seuil); return `<button class="pont ${pris ? 'pris' : ouvert && dispo() >= n.c ? 'dispo' : 'ferme'}" data-pont="${id}"><b>${esc(n.nom)}</b><small>${esc(n.desc)}</small><span class="cout">${pris ? '✓ Learned' : ouvert ? n.c + ' pts' : `Needs ${n.seuil} points spent in each tree`}</span></button>`; }).join('')}</div>`;
+  <h2 class="orn">The Crossroads</h2><p>Talents shared by every world. They need points spent in <b>two</b> trees, and work in every mythology. (${Object.entries(dep).map(([m, n]) => `${MYTHOS[m]} tree: ${n} spent`).join(' · ')}.)</p>
+  <div class="ponts">${Object.entries(PONTS).map(([id, n]) => { const pris = J.ponts.includes(id), ouvert = auMoins2(m => dep[m] >= n.seuil); return `<button class="pont ${pris ? 'pris' : ouvert && dispo() >= n.c ? 'dispo' : 'ferme'}" data-pont="${id}"><b>${esc(n.nom)}</b><small>${esc(n.desc)}</small><span class="cout">${pris ? '✓ Learned' : ouvert ? n.c + ' pts' : `Needs ${n.seuil} points spent in two trees`}</span></button>`; }).join('')}</div>`;
 }
 
 /* ---------- Fin cachée, Prestige ---------- */
@@ -480,16 +480,16 @@ function vDefi() {
 
 /* ---------- Échos ---------- */
 let EC = null;
-function vEchos() { return `<a class="retour" href="#jeux">← Gates</a><h1>Echoes</h1><p>Two mythologies, told by different peoples, sometimes rhyme. Match each Norse figure to its Greek echo, then read what really differs.</p><div id="echos"></div>`; }
+function vEchos() { return `<a class="retour" href="#jeux">← Gates</a><h1>Echoes</h1><p>Two mythologies, told by different peoples, sometimes rhyme. Match each figure to its echo on the other side, then read what really differs.</p><div id="echos"></div>`; }
 function echosTour() {
   const el = document.getElementById('echos'); if (!el) return;
   if (!D.echos?.length) { el.innerHTML = '<p class="meta">No echoes loaded.</p>'; return; }
-  const set = shuffle(D.echos).slice(0, 4); EC = { set, g: shuffle(set.map(x => x.id)), sel: null, ok: [], err: 0 };
+  const duo = x => x.p.map(y => y.m).join(), ici = D.echos.filter(x => x.p.some(y => y.m === MYTHO) && x.p.every(y => MYTHOS[y.m])), tires = shuffle([...new Set(ici.map(duo))])[0], set = shuffle(ici.filter(x => duo(x) === tires)).slice(0, 4), [ma, mb] = tires.split(','); EC = { set, g: shuffle(set.map(x => x.id)), sel: null, ok: [], err: 0 };
   const dessine = () => {
-    el.innerHTML = `<div class="echos"><div class="ec-col ec-n"><p class="sur">Norse</p>${EC.set.map(x => `<button data-en="${esc(x.id)}" class="${EC.ok.includes(x.id) ? 'ok' : ''} ${EC.sel === x.id ? 'sel' : ''}" ${EC.ok.includes(x.id) ? 'disabled' : ''}>${esc(x.n.nom)}</button>`).join('')}</div>
-      <div class="ec-col ec-g"><p class="sur">Greek</p>${EC.g.map(id => { const x = EC.set.find(y => y.id === id); return `<button data-eg="${esc(id)}" class="${EC.ok.includes(id) ? 'ok' : ''}" ${EC.ok.includes(id) ? 'disabled' : ''}>${esc(x.g.nom)}</button>`; }).join('')}</div></div>
-      <div class="ec-reveles">${EC.ok.map(id => { const x = EC.set.find(y => y.id === id); return `<article class="ec-carte"><h3>${esc(x.n.nom)} <span>⟷</span> ${esc(x.g.nom)}</h3><p><b>Shared:</b> ${esc(x.lien)}</p><p><b>Different:</b> ${esc(x.diff)}</p><p class="meta">${esc(x.source || '')}</p></article>`; }).join('')}</div>
-      ${EC.ok.length === 4 ? `<div class="suite"><button class="btn" id="ecEncore">New round</button></div>` : '<p class="meta">Tap a Norse name, then its Greek echo.</p>'}`;
+    el.innerHTML = `<div class="echos"><div class="ec-col ec-n"><p class="sur">${MYTHOS[ma]}</p>${EC.set.map(x => `<button data-en="${esc(x.id)}" class="${EC.ok.includes(x.id) ? 'ok' : ''} ${EC.sel === x.id ? 'sel' : ''}" ${EC.ok.includes(x.id) ? 'disabled' : ''}>${esc(x.p[0].nom)}</button>`).join('')}</div>
+      <div class="ec-col ec-g"><p class="sur">${MYTHOS[mb]}</p>${EC.g.map(id => { const x = EC.set.find(y => y.id === id); return `<button data-eg="${esc(id)}" class="${EC.ok.includes(id) ? 'ok' : ''}" ${EC.ok.includes(id) ? 'disabled' : ''}>${esc(x.p[1].nom)}</button>`; }).join('')}</div></div>
+      <div class="ec-reveles">${EC.ok.map(id => { const x = EC.set.find(y => y.id === id); return `<article class="ec-carte"><h3>${esc(x.p[0].nom)} <span>⟷</span> ${esc(x.p[1].nom)}</h3><p><b>Shared:</b> ${esc(x.lien)}</p><p><b>Different:</b> ${esc(x.diff)}</p><p class="meta">${esc(x.source || '')}</p></article>`; }).join('')}</div>
+      ${EC.ok.length === 4 ? `<div class="suite"><button class="btn" id="ecEncore">New round</button></div>` : '<p class="meta">Tap a name on the left, then its echo on the right.</p>'}`;
   };
   dessine();
   el.onclick = e => {
@@ -510,7 +510,7 @@ function sonSynth(type, r = 0) { // secours quand un fichier son manque
   if (!J.son) return;
   try {
     AC ??= new (window.AudioContext || window.webkitAudioContext)();
-    const g = MYTHO === 'grecque', t0 = AC.currentTime;
+    const g = MOI().son.fx !== 'n', t0 = AC.currentTime;
     const note = (f, d, at = 0, vol = .12, w) => {
       const o = AC.createOscillator(), v = AC.createGain(), fl = AC.createBiquadFilter();
       o.type = w || (g ? 'triangle' : 'sawtooth'); o.frequency.value = f; fl.type = 'lowpass'; fl.frequency.value = g ? 3200 : 900;
@@ -533,7 +533,7 @@ function sonSynth(type, r = 0) { // secours quand un fichier son manque
 
 /* ---------- Montée de niveau animée ---------- */
 function animNiveau(L) {
-  const glyphes = MYTHO === 'grecque' ? 'ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ' : 'ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ';
+  const glyphes = MOI().glyphes;
   document.querySelectorAll('.lvup').forEach(x => x.remove());
   const d = document.createElement('div'); d.className = 'lvup'; d.setAttribute('role', 'status');
   d.innerHTML = `<div class="lv-anneau">${[...glyphes].map((c, i, a) => `<span style="--a:${i / a.length * 360}deg">${c}</span>`).join('')}</div><div class="lv-txt"><p class="sys-h">◆ SYSTEM</p><b>LEVEL UP</b><span>${L}</span><small>${esc(rang(L).nom)}</small></div>`;
@@ -542,7 +542,7 @@ function animNiveau(L) {
 
 /* ---------- Pages liées : rendu ---------- */
 function vCentre() { // hub des collections
-  return `<h1>Cards and collections</h1>${panneauPaquets()}<div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'The shop', 'Card packs, help for the gates, and a merchant to talk to.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['etude', 'Study', 'Answer questions to give your cards stars.'], ['vitrine', 'My showcase', 'Your nine favourite cards on display.'], ['toutes', 'Both mythologies', 'Norse and Greek cards side by side.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match Norse and Greek figures.'], ['expedition', 'Expedition', 'Take 3 cards on a quiz-powered journey.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}">${tuile(h)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
+  return `<h1>Cards and collections</h1>${panneauPaquets()}<div class="grille">${[['talents', PG().arbre?.nom || 'Talent tree', 'Spend talent points to grow stronger in this mythology.'], ['boutique', 'The shop', 'Card packs, help for the gates, and a merchant to talk to.'], ['cartes', 'My collection', 'Cards, albums and your battle deck.'], ['etude', 'Study', 'Answer questions to give your cards stars.'], ['vitrine', 'My showcase', 'Your nine favourite cards on display.'], ['toutes', 'Every mythology', 'All your cards side by side.'], ['reliques', 'Relic vault', 'Treasures that drop in New Game+.'], ['succes', 'Achievements', `${J.succes.length}/${SUCCES.length} unlocked.`], ['runes', T('Recompenses') || 'Runes', 'Earned by clearing lessons.'], ['echos', 'Echoes', 'Match figures from two mythologies.'], ['expedition', 'Expedition', 'Take 3 cards on a quiz-powered journey.'], ['fin', 'True ending', S.fin || J.fins[MYTHO] ? 'Read it again, and start New Game+.' : 'Hidden.']].map(([h, t, d]) => `<a class="carte" href="#${h}">${tuile(h)}<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></a>`).join('')}</div>`;
 }
 
 /* Clics propres à la progression */
@@ -617,34 +617,13 @@ const CAPA = { dmg: ['Might', '+30% damage'], crit: ['Fury', '25% chance of a do
 const icoNoeud = k => `<img class="px-ic" src="img/boss/n-${k}.webp" width="128" height="128" alt="">`;
 const NOEUD_X = { fight: [icoNoeud('fight'), 'Fight'], elite: [icoNoeud('elite'), 'Elite'], rest: [icoNoeud('rest'), 'Rest'], treasure: [icoNoeud('treasure'), 'Treasure'], boss: [icoNoeud('boss'), 'Boss'], event: [icoNoeud('event'), 'Encounter'] };
 // Seuls les vrais adversaires des dieux et des héros servent d'ennemis (pas Pégase, Audhumla ou Ratatosk).
-const ENNEMIS = {
-  nordique: ['ymir', 'fenrir', 'jormungand', 'surt', 'thjazi', 'thrym', 'utgarda-loki', 'nidhogg', 'garm', 'skoll-hati', 'fafnir', 'glam', 'mokkurkalfi', 'hafgufa', 'lyngbakr', 'mara'],
-  grecque: ['typhon', 'python', 'hydra', 'polyphemus', 'cerberus', 'medusa', 'minotaur', 'scylla-charybdis', 'sphinx', 'chimera', 'talos', 'harpies', 'calydonian-boar', 'antaeus', 'ladon', 'laestrygonians', 'trojan-sea-monster', 'otus-ephialtes']
-};
+const ENNEMIS = parMytho('ennemis');
 const ETAPES = 8, ACTES = 3;
 // Objets trouvés pendant une partie : 8 effets communs, avec un objet propre à chaque mythologie.
 const EFFETS = { atk: '+15% damage', garde: 'enemies hit 15% less hard', temps: '+5 seconds per question', or: '+20% coins', soin: 'heals the party 3 HP after each victory', vie: 'brings one fallen card back, once', combo: 'your combo starts at 2', crit: '+10% chance of a double hit' };
-const OBJETS = {
-  nordique: { atk: ['Megingjord', 'Thor’s belt, which doubles his strength'], garde: ['Ribbon of Gleipnir', 'the ribbon that holds Fenrir'], temps: ['Draught of Mimir', 'a sip from the well of wisdom'], or: ['Draupnir', 'the ring that drips eight new rings'], soin: ['Bones of Thor’s goats', 'eaten at night, alive again in the morning'], vie: ['Apple of Idunn', 'the fruit that keeps the gods young'], combo: ['Gjallarhorn', 'the horn heard in every world'], crit: ['Rune of Gungnir', 'a rune from the spear of Odin'] },
-  grecque: { atk: ['Club of Heracles', 'the weapon of the twelve labours'], garde: ['Hide of the Nemean lion', 'no blade can cut it'], temps: ['Sandals of Hermes', 'the winged sandals of the messenger'], or: ['Golden Fleece', 'the prize of the Argonauts'], soin: ['Ambrosia', 'the food of the gods'], vie: ['Remedy of Asclepius', 'the healer who could raise the dead'], combo: ['Lyre of Orpheus', 'even the rocks listen'], crit: ['Arrow of Apollo', 'the god who strikes from afar'] }
-};
+const OBJETS = parMytho('objets');
 // Rencontres : [titre, texte, [choix, effets, suite], …]. Effets : pv±%, or±, objet, xp, q (question), a|b (une chance sur deux).
-const RENCONTRES = {
-  nordique: [
-    ['The hall of Vafthrudnir', 'The wisest of the giants looks down at you. “Nobody leaves my hall alive, unless they know more than I do.”', ['Answer his question', 'q'], ['Leave quietly', 'pv-5', 'You run through the snow, and lose some strength.']],
-    ['The dwarves’ forge', 'Sparks fly inside the rock. A dwarf looks up: “Good work has a price.”', ['Pay 15 coins', 'or-15 objet', 'The dwarf hands you his work.'], ['Work the bellows all night', 'pv-15 objet', 'Your arms burn, but the dwarf keeps his word.']],
-    ['The ferryman Harbard', 'Across the water, a ferryman refuses to take you and starts to mock you.', ['Trade insults with him', 'or+20|pv-15', ['He laughs and throws you a purse.', 'He wins, and you wade across the cold water.']], ['Walk around the fjord', 'pv-5 or+8', 'A long road, but you find a few coins on it.']],
-    ['The one-eyed traveller', 'An old man in a wide hat is warming his hands at your fire.', ['Share your meal', 'pv+30', 'He tells stories until dawn. Everyone feels better.'], ['Ask him for a gift', 'objet|pv-15', ['He smiles and leaves something behind.', 'His single eye goes cold. You sleep badly.']]],
-    ['Ratatosk', 'The squirrel of Yggdrasil has an insult to deliver, and too much to carry.', ['Listen to his gossip', 'xp', 'He never stops talking. You learn a lot.'], ['Carry part of the load', 'or+15', 'He pays you, and rushes up the trunk.']]
-  ],
-  grecque: [
-    ['The cave of Chiron', 'The wise centaur has taught Achilles and Jason. He looks at you closely. “Show me what you know.”', ['Answer his question', 'q'], ['Rest in his cave', 'pv+20', 'His herbs close your wounds.']],
-    ['The beggar at the door', 'A tired stranger asks for food. Strangers are under the protection of Zeus.', ['Share everything you have', 'pv-10 objet', 'The beggar was a god in disguise, and thanks you.'], ['Keep your food', 'pv+10', 'You eat well, but the stranger’s look stays with you.']],
-    ['The Lotus-eaters', 'Gentle people offer you a sweet fruit. Your companions already want to stay.', ['Eat the lotus', 'pv+40 or-20', 'You feel wonderful, and forget your purse.'], ['Drag everyone back to the ship', 'or+12', 'They weep, but you leave with everything you own.']],
-    ['The crossroads of Hecate', 'Three roads meet in the dark. Dogs bark far away.', ['Follow the torches', 'objet|pv-20', ['At the end of the path, an offering waits for you.', 'The torches go out, and something bites.']], ['Wait for daylight', 'pv+10', 'You sleep a little.']],
-    ['The oracle of Delphi', 'The priestess breathes in the vapours. “Ask.”', ['Offer 15 coins', 'or-15 objet', 'Her answer leads you to a hidden treasure.'], ['Listen to the others’ questions', 'xp', 'You leave wiser than you came.']]
-  ]
-};
+const RENCONTRES = parMytho('rencontres');
 const ob = k => (runX()?.objets || []).filter(x => x === k).length;
 const nivC = id => Math.min(10, Math.floor(Math.sqrt((S.tcg.c[id]?.xp || 0) / 5)));
 const forceX = r => r.etape + 1 + 5 * ((r.acte || 1) - 1);

@@ -1,7 +1,7 @@
 /* ---------- Musiques, ambiances et effets (fichiers de son/, créés pour cette appli) ---------- */
 J.vol ??= { mus: .55, amb: .5, fx: .8 };
 const SO = { b: new Map(), piste: {}, durees: null, geste: false, lieu: null };
-const G_ = () => MYTHO === 'grecque';
+const SM = () => MOI().son;
 function ctxAudio() {
   if (AC && SO.bus) return AC;
   AC ??= new (window.AudioContext || window.webkitAudioContext)();
@@ -17,7 +17,7 @@ function charger(n) {
 const FX = { hit: 1, crit: 1, faux: 1, clic: 1, victoire: 1, niveau: 1, succes: 1, defaite: 1, decouvre: 1, gong: 1, bete: 1, triomphe: 1 };
 async function son(type, r = 0) {
   if (!J.son) return;
-  const n = FX[type] ? `fx-${G_() ? 'g' : 'n'}-${type}` : type === 'carte' ? (r >= 3 ? 'fx-paquet' : 'fx-carte') : 'fx-' + type;
+  const n = FX[type] ? `fx-${SM().fx}-${type}` : type === 'carte' ? (r >= 3 ? 'fx-paquet' : 'fx-carte') : 'fx-' + type;
   try {
     const t = performance.now(), c = ctxAudio(), b = await charger(n);
     if (!b) return sonSynth(type, r);
@@ -56,14 +56,14 @@ function ambiance(lieu) {
   if (lieu !== undefined) SO.lieu = lieu;
   if (!SO.geste) return;
   if (!J.son) { piste('mus', null); piste('amb', null); return volumes(); }
-  const h = decodeURIComponent(location.hash.slice(1)) || 'accueil', g = G_() ? 1 : 0;
-  const m = SO.boss ? 'boss' : MUS_VUE.find(([r]) => r.test(h))?.[1] || (g ? 'foyer-doux' : 'foyer'), a = SO.boss ? 'orage' : SO.lieu || AMB_VUE.find(([r]) => r.test(h))?.[1][g];
-  piste('mus', J.vol.mus > 0 ? (g ? 'grec-' : 'nord-') + (m === 'fond' ? (g ? 'enfers' : 'racines') : m) : null);
+  const h = decodeURIComponent(location.hash.slice(1)) || 'accueil', g = SM().lieu;
+  const m = SO.boss ? 'boss' : MUS_VUE.find(([r]) => r.test(h))?.[1] || SM().foyer, a = SO.boss ? 'orage' : SO.lieu || AMB_VUE.find(([r]) => r.test(h))?.[1][g];
+  piste('mus', J.vol.mus > 0 ? SM().mus + (m === 'fond' ? SM().fond : m) : null);
   piste('amb', J.vol.amb > 0 && a ? 'amb-' + a : null);
   volumes();
 }
 // Les navigateurs interdisent le son avant un premier geste.
-['pointerup', 'keydown'].forEach(t => addEventListener(t, () => { if (AC?.state === 'suspended' && !document.hidden) AC.resume(); if (SO.geste) return; SO.geste = true; if (J.son) { ctxAudio().resume(); ['hit', 'faux', 'clic'].forEach(x => charger(`fx-${G_() ? 'g' : 'n'}-${x}`)); charger('fx-carte'); charger('fx-page'); } ambiance(); }, { capture: true }));
+['pointerup', 'keydown'].forEach(t => addEventListener(t, () => { if (AC?.state === 'suspended' && !document.hidden) AC.resume(); if (SO.geste) return; SO.geste = true; if (J.son) { ctxAudio().resume(); ['hit', 'faux', 'clic'].forEach(x => charger(`fx-${SM().fx}-${x}`)); charger('fx-carte'); charger('fx-page'); } ambiance(); }, { capture: true }));
 document.addEventListener('visibilitychange', () => { if (AC) document.hidden ? AC.suspend() : AC.resume(); });
 addEventListener('hashchange', () => setTimeout(() => ambiance(), 60));
 new MutationObserver(() => volumes()).observe(app, { childList: true, subtree: true });
