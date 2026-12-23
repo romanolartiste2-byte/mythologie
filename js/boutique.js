@@ -33,6 +33,12 @@ const ARTICLES = [
   { id: 'hydromel', nom: 'Cup of the Poets', prix: 150, max: 5, effet: '+50% XP for 30 minutes, everywhere.', boire: true, recit: 'Whoever drinks Odin’s mead becomes a poet or a scholar. Greek poets drank at Hippocrene, the spring that Pegasus opened with his hoof.' },
   { id: 'fil', nom: 'Thread of Fate', prix: 200, max: 2, effet: 'Saves your streak if you miss one day. Used by itself.', recit: 'The Norns decide the lives of men beside the well of Urd. The Greek Fates spin a thread for each of them at birth.' }
 ];
+/* Les bruits de la route : un indice sur un monstre caché pas encore trouvé, ou un mot sur le dernier trouvé */
+const RUMEUR = { nordique: r => `A sailor told me this for a drink: “${r}”`, grecque: r => `Travellers talk, and I listen: “${r}”` };
+function rumeur() {
+  const l = trM().filter(m => !S.traque[m.id] && m.r), n = trM().length - l.length; if (!l.length) return { t: `You have found all ${n} of the hidden monsters. I have no rumour left to give you.` };
+  ET.rum = ((ET.rum ?? jourN() - 1) + 1) % l.length; const m = l[ET.rum], p = D.cartes?.planches.find(x => x.id === m.p); return { t: RUMEUR[MYTHO](m.r), p };
+}
 const objet = id => J.objets[id] || 0;
 const ET = { dit: 0, mot: '', sac: new Set() };
 /* Ce qu'il dit suit la partie : dernier boss vaincu, série, bourse, puis ses histoires et les autres boss */
@@ -54,7 +60,7 @@ const resteBoost = () => Math.max(0, Math.ceil((J.boost - Date.now()) / 6e4));
 function etalHTML() {
   const m = MARCHAND(), jour = cartesDuJour();
   return `<section class="echoppe e-${MYTHO}"><button class="ec-scene" data-parle aria-label="Talk to ${esc(m.nom)}"><img src="${matchMedia('(prefers-reduced-motion:reduce)').matches ? m.img.replace('.webp', '-f.webp') : m.img}" width="1280" height="548" alt="${esc(m.nom)} behind the counter of the shop"></button>
-    <p class="ec-dit" aria-live="polite"><b>${esc(m.nom)}</b>${esc(ET.mot || paroles()[ET.dit % paroles().length])}</p></section>
+    <p class="ec-dit" aria-live="polite"><b>${esc(m.nom)}</b>${esc(ET.mot || paroles()[ET.dit % paroles().length])}</p>${trM().length ? '<p class="ec-rum"><button class="btn sec" data-rumeur>Ask for a rumour</button></p>' : ''}</section>
   <div class="ec-tete"><div><p class="sur">${esc(m.role)}</p><h1>${esc(m.nom)}’s shop</h1></div>
     <p class="ec-bourse"><b>${jMon()} ${J.bourse}</b> ${MON().nom} <span>·</span> <b>${jEcl()} ${eclats()}</b> ${ECL().nom}</p></div>
   <p class="meta">One purse for both mythologies: ${MYTHO === 'nordique' ? 'Hermes sells the same goods under the name of drachmas' : 'Njord sells the same goods against hacksilver'}.</p>
@@ -78,6 +84,7 @@ function consommer() {
 }
 app.addEventListener('click', e => {
   const p = e.target.closest('[data-parle]'); if (p) { ET.mot = ''; ET.dit++; const m = MARCHAND(), l = paroles(), d = app.querySelector('.ec-dit'); d.innerHTML = `<b>${esc(m.nom)}</b>${esc(l[ET.dit % l.length])}`; d.classList.remove('neuve'); void d.offsetWidth; d.classList.add('neuve'); return; }
+  if (e.target.closest('[data-rumeur]')) { const r = rumeur(), d = app.querySelector('.ec-dit'); d.innerHTML = `<b>${esc(MARCHAND().nom)}</b>${esc(r.t)}${r.p ? ` <a href="#carte-${esc(r.p.id)}">Look on the map: ${esc(r.p.nom)}</a>` : ''}`; d.classList.remove('neuve'); void d.offsetWidth; d.classList.add('neuve'); return; }
   const a = e.target.closest('[data-achat]'); if (a && !a.disabled) { const x = ARTICLES.find(y => y.id === a.dataset.achat); if (J.bourse < x.prix || objet(x.id) >= x.max) return; J.bourse -= x.prix; J.objets[x.id] = objet(x.id) + 1; return vendu(x.id); }
   if (e.target.closest('[data-boire]')) { if (!objet('hydromel') || resteBoost()) return; J.objets.hydromel--; J.boost = Date.now() + 18e5; saveJ(); notif('Cup of the Poets', '+50% XP for the next 30 minutes.'); const y = scrollY; route(); return scrollTo(0, y); }
   const c = e.target.closest('[data-carte-jour]'); if (c && !c.disabled) { const k = CARTE(c.dataset.carteJour), prix = PRIX_CARTE[k.rarete]; if (S.tcg.c[k.id] || J.bourse < prix) return; J.bourse -= prix; S.tcg.c[k.id] = { n: 0, star: 1, holo: false }; vendu(); verifSucces(); return; }

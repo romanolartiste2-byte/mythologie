@@ -292,12 +292,16 @@ function ouverture(id, n, gratuit) {
   };
   const montre = () => {
     if (i >= cartes.length) return fin();
-    const x = cartes[i], ri = RARETES.indexOf(x.c.rarete);
-    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><img src="img/shop/dos-${MYTHO}.webp" width="400" height="560" alt="Card back"></div></div>
-      <p class="ov-aide">Tap the card to flip it</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
+    const x = cartes[i], ri = RARETES.indexOf(x.c.rarete), final = i === cartes.length - 1 && ri >= 2 && !CALME; // la dernière, la plus rare : sa couleur reste cachée jusqu'au bout
+    ov.innerHTML = `<p class="ov-compte" role="status">${reste(cartes.length - i)}</p><div class="ov-carte dos r-${final ? 'common' : x.c.rarete}" tabindex="0"><i class="onde"></i><i class="onde"></i><i class="onde"></i><div class="ov-dos"><img src="img/shop/dos-${MYTHO}.webp" width="400" height="560" alt="Card back"></div></div>
+      <p class="ov-aide">${final ? 'The last card is the rarest. Tap it.' : 'Tap the card to flip it'}</p><div class="suite"><button class="btn sec" id="ovEpic">Skip to next Epic+</button><button class="btn sec" id="ovTout">Reveal all</button></div>`;
     const el = ov.querySelector('.ov-carte');
-    let vu = false;
+    let vu = false, monte = false;
     el.onclick = () => {
+      if (final && !vu && !monte) { // elle tremble et monte de couleur en couleur ; un second appui la retourne tout de suite
+        monte = true; let k = 0; const pas = () => { if (vu || !el.isConnected) return; if (k > ri) return el.onclick(); el.className = `ov-carte dos monte r-${RARETES[k]}`; el.style.setProperty('--tr', 1 + k * .7 + 'px'); son('carte', Math.max(0, k - 1)); k++; setTimeout(pas, 380 + k * 90); }; return pas();
+      }
+      el.classList.remove('monte'); if (!vu) el.className = `ov-carte dos r-${x.c.rarete}`;
       if (!vu) { vu = true; ov.querySelector('.ov-compte').innerHTML = reste(cartes.length - i - 1); el.classList.remove('dos'); el.classList.add('vu'); el.innerHTML = `${x.nouveau ? '<span class="neuf">New</span>' : ''}${carteHTML(x.c, { force: true, holo: x.holo })}<p class="ov-r">${RNOM[x.c.rarete]}${x.holo ? ' · HOLO' : ''}</p><p class="ov-t">${esc(x.c.texte || '')}</p>`; son('carte', Math.max(0, ri - 1)); return; }
       i++; montre();
     };
@@ -343,7 +347,7 @@ function ficheManque(id) {
 function ficheCarte(id, dos = false) {
   const c = CARTE(id), st = S.tcg.c[id], d = document.getElementById('carteD'); if (!c || !st || !d) return;
   const eq = S.tcg.equipe.includes(id);
-  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c"><div class="flip-z"><div class="flip"><div class="recto">${carteHTML(c)}</div><div class="dosv">${versoCarte(c)}</div></div><button type="button" class="btn sec" id="flipB"></button></div><div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2><p>${esc(c.texte || '')}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}${legendeCarte(c)}
+  d.innerHTML = `<form method="dialog"><button class="fermer" aria-label="Close">✕</button></form><div class="fiche-c"><div class="flip-z"><div class="flip"><div class="recto">${carteHTML(c)}</div><div class="dosv">${versoCarte(c)}</div></div><button type="button" class="btn sec" id="flipB"></button></div><div><p class="sur">${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${st.holo ? ' · Holo' : ''}</p><h2>${esc(c.nom)}</h2>${P(c.id) ? pronHTML(P(c.id)) : ''}<p>${esc(c.texte || '')}</p>${c.source ? `<p class="meta">Source: ${esc(c.source)}</p>` : ''}${legendeCarte(c)}
     <p class="meta">In battle: ${bonusTxt(c)}${c.bonus === 'temps' || c.bonus === 'coeur' || c.bonus === 'astuce' ? '' : ' (+20% per star)'}. Duplicates: ${st.n}.</p>
     <div class="suite"><a class="btn sec" href="#fiche-${esc(id)}">Full page</a><button class="btn" data-equipe="${esc(id)}">${eq ? 'Remove from deck' : 'Add to deck'}</button>
     ${st.star < 5 ? `<button class="btn sec" data-evol="${esc(id)}" ${st.n + (st.s || 0) < 3 ? 'disabled' : ''}>Evolve · ${Math.min(3, st.n + (st.s || 0))}/3</button>` : ''}
@@ -469,7 +473,7 @@ function defiDuJour() {
 function vDefi() {
   if (!S.prestige) return `<h1>Daily challenge</h1><p class="verrou">🔒 The daily challenge opens in New Game+. Reach the true ending of ${MYTHOS[MYTHO]} mythology first.</p>`;
   const d = defiDuJour(), fait = S.defi?.jour === jourN();
-  return `<a class="retour" href="#jeux">← Gates</a><section class="gate-in">${figure(d.b.image || 'perso:' + d.b.perso, 'hero')}<p class="sur">Daily challenge · ${new Date().toLocaleDateString('en-GB')}</p><h1>${esc(d.b.nom)} · rank ${TIERS[d.t]}</h1>
+  return `<a class="retour" href="#jeux">← Gates</a><section class="gate-in">${figure(d.b.image || 'perso:' + d.b.perso, 'hero')}<p class="sur">Daily challenge · ${new Date().toLocaleDateString('en-GB')}</p><h1>${esc(d.b.nom)} · rank ${TIERS[d.t]}</h1>${P(d.b.perso) ? pronHTML(P(d.b.perso)) : ''}
   <p class="cri">Modifier: <b>${esc(d.m.nom)}</b>. ${esc(d.m.desc)}</p><p>Reward: ${jMon()} 250, a free card pack and 150 XP. One win per day.</p>
   ${fait && S.defi.gagne ? '<p class="meta">✓ Won today. Come back tomorrow.</p>' : `<button class="btn" id="defiGo">Fight</button>`}</section><div id="combat"></div>`;
 }

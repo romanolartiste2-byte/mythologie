@@ -85,7 +85,9 @@ function videos(key) {
     <button class="play" data-yt="${esc(v.id)}" aria-label="Play video: ${esc(v.titre)}">${PLAY}<span>${esc(v.titre)}</span></button>
     <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a>${CHAINES_PRO.has(v.chaine) ? '' : `<br>${VULG} If it differs from the text here, trust the text.`}</p></div>`).join('');
 }
-const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}${esc(p.nom)}</a>` : ''; };
+// Petit portrait en pixel art : un par personnage (img/avatars). Les tableaux restent sur les cartes et les profils.
+const avatar = (id, c = '') => `<img class="av-px ${c}" src="img/avatars/${esc(id)}.webp" width="168" height="168" alt="" loading="lazy" decoding="async">`;
+const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${avatar(p.id)}${esc(p.nom)}</a>` : ''; };
 const tuile = h => { if (h === 'boutique') return `<img class="px" src="${MARCHAND().img.replace('.webp', '-t.webp')}" alt="" loading="lazy" decoding="async">`; const m = D.medias.images[D.jeu.tuiles?.[h]]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
 const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? `<span class="badge">Read${S.hq?.[h.id] ? ` · ${S.hq[h.id]}/3` : ''}${S.hql?.[h.id] ? ` · full ${S.hql[h.id]}/3` : ''}</span>` : `<span class="badge" style="color:var(--mute)">${esc(recitLong(h.id)?.t || h.temps || 2)} min</span>`}</div></a>`;
 
@@ -574,7 +576,7 @@ function vPersonnages(g) {
   const gs = GROUPES_().filter(x => D.personnages.some(p => p.groupe === x));
   const liste = D.personnages.filter(p => !g || p.groupe === g);
   return `<h1>Gods and creatures</h1><p><a class="btn sec" href="#arbre">Family tree</a></p><div class="chips"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals' }[x] || x + 's')}</a>`).join('')}</div>
-  <div class="grille">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div><h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
+  <div class="grille">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div>${avatar(p.id, 'coin')}<h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
 }
 function famille(p) {
   const pr = new Set([p.pere, p.mere].filter(Boolean)), en = new Set(p.enfants || []), cj = new Set(p.conjoints || []);
@@ -582,7 +584,7 @@ function famille(p) {
   const f = s => [...s].map(P).filter(Boolean);
   return { parents: f(pr), conjoints: f(cj), enfants: f(en) };
 }
-const node = (x, moi) => `<a class="node ${moi ? 'moi' : ''}" href="#perso-${esc(x.id)}">${thumb('perso:' + x.id)}<b>${esc(x.nom)}</b><small>${esc(x.groupe)}</small></a>`;
+const node = (x, moi) => `<a class="node ${moi ? 'moi' : ''}" href="#perso-${esc(x.id)}">${avatar(x.id)}<b>${esc(x.nom)}</b><small>${esc(x.groupe)}</small></a>`;
 function vPerso(id) {
   const p = P(id); if (!p) return v404();
   const f = famille(p);
@@ -594,7 +596,7 @@ function vPerso(id) {
     ${f.enfants.length ? `<span class="fl">│</span><span class="lab">Children</span><div class="rang">${f.enfants.map(x => node(x)).join('')}</div>` : ''}</div>` : '';
   return `<a class="retour" href="#personnages">← Gods and creatures</a>
   <div class="fiche"><div>${figure('perso:' + p.id) || ph(p.id)}</div><div>
-    <p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}
+    <div class="av-tete">${avatar(p.id, 'grand')}<div><p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}</div></div>
     ${p.autres_noms?.length ? `<p class="meta">Also known as: ${p.autres_noms.map(esc).join(', ')}</p>` : ''}
     <p><strong>${esc(p.role)}</strong></p>${fmt(p.resume)}
     ${p.attributs?.length ? `<h3>Attributes</h3><ul>${p.attributs.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}

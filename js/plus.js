@@ -33,10 +33,12 @@ document.addEventListener('click', e => {
 const paires = () => Object.keys(S.conf).map(k => ({ k, p: k.split('~').map(P) })).filter(x => x.p.every(Boolean));
 const paireSue = k => [0, 1].every(i => (S.cartes[`x:${k}:${i}`]?.b || 0) >= 3);
 const cartesConf = () => paires().flatMap(({ k, p }) => p.map((x, i) => { const y = p[1 - i]; return { id: `x:${k}:${i}`, q: `Which one is it? “${x.role}”`, choix: [x.nom, y.nom], bonne: 0, expl: `${x.nom}: ${x.role}. ${y.nom}: ${y.role}.`, lien: 'perso-' + x.id }; }));
-const confHTML = () => { const l = paires().filter(x => !paireSue(x.k)); return l.length ? `<h2>Names you mix up</h2><p class="meta">These pairs come back first, until you tell them apart.</p><div class="paires">${l.slice(-6).reverse().map(({ p }) => `<div>${chipP(p[0].id)}<span aria-hidden="true">≠</span>${chipP(p[1].id)}</div>`).join('')}</div>` : ''; };
+// Côte à côte : les deux portraits et seulement ce qui les sépare
+const coteHTML = p => { const l = [['Group', x => esc(x.groupe)], ['Role', x => esc(x.role)], ['Parents', x => famille(x).parents.map(y => esc(y.nom)).join(', ') || 'none named'], ['Signs', x => (x.attributs || []).slice(0, 3).map(esc).join('<br>') || '–']].filter(([, f]) => f(p[0]) !== f(p[1])); return `<table><tr><td></td>${p.map(x => `<th scope="col">${avatar(x.id, 'moyen')}${esc(x.nom)}${pronHTML(x)}</th>`).join('')}</tr>${l.map(([n, f]) => `<tr><th scope="row">${n}</th>${p.map(x => `<td>${f(x)}</td>`).join('')}</tr>`).join('')}</table>`; };
+const confHTML = () => { const l = paires().filter(x => !paireSue(x.k)); return l.length ? `<h2>Names you mix up</h2><p class="meta">These pairs come back first, until you tell them apart.</p><div class="paires">${l.slice(-6).reverse().map(({ p }) => `<div>${chipP(p[0].id)}<span aria-hidden="true">≠</span>${chipP(p[1].id)}<details class="cote"><summary>Side by side</summary>${coteHTML(p)}</details></div>`).join('')}</div>` : ''; };
 
 /* Raconte-moi : remettre les moments d'une histoire dans l'ordre, juste après la lecture */
-const ordreHTML = id => PL().ordre?.[id] ? `<section class="ordre" id="ordreH"><h2>Tell it back</h2><p>${S.ordre[id] ? 'You told this story without a mistake.' : 'Without scrolling up: what happens, and in what order?'}</p><button class="btn${S.ordre[id] ? ' sec' : ''}" data-ordre="${esc(id)}">${S.ordre[id] ? 'Tell it again' : 'Tell the story'}</button></section>` : '';
+const ordreHTML = id => PL().ordre?.[id] ? `<section class="ordre" id="ordreH"><h2>Tell it back</h2><p>${S.ordre[id] > 1 ? 'You told this story without a mistake and caught the intruder.' : S.ordre[id] ? 'You told this story without a mistake. Now find the moment that does not belong.' : 'Without scrolling up: what happens, and in what order?'}</p><button class="btn${S.ordre[id] ? ' sec' : ''}" data-ordre="${esc(id)}">${S.ordre[id] ? 'Tell it again' : 'Tell the story'}</button>${S.ordre[id] ? ` <button class="btn${S.ordre[id] > 1 ? ' sec' : ''}" data-intrus="${esc(id)}">Find the intruder</button>` : ''}</section>` : '';
 function raconte(id) {
   const el = document.getElementById('ordreH'), et = PL().ordre[id]; let k = 0, err = 0, ord = shuffle(et.map((_, j) => j)); if (ord.every((j, i) => j === i)) ord.reverse();
   el.innerHTML = `<h2>Tell it back</h2><p>Tap the moments in the order of the story.</p><ol class="ch-ok"></ol><div class="choix">${ord.map(j => `<button data-e="${j}">${esc(et[j])}</button>`).join('')}</div><p class="ordre-f" role="status"></p>`;
@@ -45,10 +47,22 @@ function raconte(id) {
     if (+b.dataset.e !== k) { err++; son('faux'); b.classList.remove('non'); void b.offsetWidth; b.classList.add('non'); el.querySelector('.ordre-f').textContent = 'Not yet. Something happens before that.'; return; }
     k++; son('hit'); el.querySelector('.ordre-f').textContent = ''; el.querySelector('ol').insertAdjacentHTML('beforeend', `<li>${b.innerHTML}</li>`); b.remove(); if (k < et.length) return;
     const neuf = !err && !S.ordre[id]; if (neuf) { S.ordre[id] = 1; gainXP(15); } save();
-    el.querySelector('.ordre-f').innerHTML = err ? `Told, with ${err} mistake${err > 1 ? 's' : ''}. <button class="btn sec" data-ordre="${esc(id)}">Try again</button>` : `Told without a mistake.${neuf ? ' +15 XP' : ''}`;
+    el.querySelector('.ordre-f').innerHTML = err ? `Told, with ${err} mistake${err > 1 ? 's' : ''}. <button class="btn sec" data-ordre="${esc(id)}">Try again</button>` : `Told without a mistake.${neuf ? ' +15 XP' : ''} <button class="btn" data-intrus="${esc(id)}">Find the intruder</button>`;
   };
 }
-app.addEventListener('click', e => { const b = e.target.closest('[data-ordre]'); if (b) raconte(b.dataset.ordre); });
+// Deuxième niveau : un moment vient d'une autre histoire, sans personnage commun. Un seul essai par tirage.
+function intrus(id) {
+  const el = document.getElementById('ordreH'), ici = new Set(D.histoires.find(h => h.id === id)?.personnages || []), et = PL().ordre[id], noms = [...ici].map(P).filter(Boolean).map(p => p.nom);
+  const etapes = shuffle(Object.keys(PL().ordre).filter(k => k !== id && D.histoires.some(x => x.id === k)).flatMap(k => { const h = D.histoires.find(x => x.id === k), n = (h.personnages || []).filter(x => ici.has(x)).length; return PL().ordre[k].filter(t => !noms.some(m => t.includes(m))).map(t => ({ h, n, t })); }));
+  const choisi = etapes.find(e => !e.n) || etapes.sort((x, y) => x.n - y.n)[0], h2 = choisi?.h, dehors = choisi?.t; if (!dehors) return raconte(id);
+  el.innerHTML = `<h2>Find the intruder</h2><p>One of these moments belongs to another story. Which one?</p><div class="choix">${shuffle([...et.slice(0, 5), dehors]).map(t => `<button ${t === dehors ? 'data-x' : ''}>${esc(t)}</button>`).join('')}</div><p class="ordre-f" role="status"></p>`;
+  el.querySelector('.choix').onclick = e => {
+    const b = e.target.closest('button'); if (!b || b.disabled) return; const ok = 'x' in b.dataset; el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if ('x' in x.dataset) x.classList.add('bon'); }); if (!ok) b.classList.add('faux'); son(ok ? 'crit' : 'faux');
+    const neuf = ok && !(S.ordre[id] > 1); if (neuf) { S.ordre[id] = 2; gainXP(10); save(); }
+    el.querySelector('.ordre-f').innerHTML = `${ok ? 'Caught.' : 'That one does happen here.'}${neuf ? ' +10 XP' : ''} The intruder comes from <a href="#histoire-${esc(h2.id)}">${esc(h2.titre)}</a>. <button class="btn sec" data-intrus="${esc(id)}">Another intruder</button>`;
+  };
+}
+app.addEventListener('click', e => { const b = e.target.closest('[data-ordre]'), i = e.target.closest('[data-intrus]'); if (b) raconte(b.dataset.ordre); if (i) intrus(i.dataset.intrus); });
 
 /* Questions disponibles : celles des leçons finies, ou toutes si tu débutes */
 function poolQ() {
@@ -291,7 +305,7 @@ function vArbre() {
   // les grosses branches d'abord, pour que les fines passent devant
   ids.filter(i => pos[F.par[i]]).sort((a, b) => nb[b] - nb[a]).forEach(i => { const p = F.par[i], R = hasard(i), b = brancheAr(X(p), Y(p) + 6, X(i), Y(i) + 26, Math.min(ep(p), ep(i) + 5), ep(i), R), n = nb[i] < 2 ? 9 : 6; bois += `<path d="${b.d}"/>`; jour += `<path d="${b.jour}"/>`; feu += feuillesAr(b.c, n, R, G); if (lignee.has(i)) seve += `<path d="${b.axe}"/>`; });
   const defs = `<defs><pattern id="ar-t" width="256" height="256" patternUnits="userSpaceOnUse"><image href="css/tex/${G ? 'vernis' : 'ecorce'}.jpg" width="256" height="256"/></pattern>${G ? '<path id="ar-f" d="M0 0C6-7 19-7 27 0C19 6 6 6 0 0Z"/>' : ['#5f8a4c', '#86a452', '#b98a3c'].map((c, i) => `<g id="ar-f${i + 1}"><path d="M0 0C5-9 17-10 25-1C17 8 5 8 0 0Z" fill="${c}" stroke="#1d2a18" stroke-width=".8"/><path d="M1 0L22-1" stroke="#1d2a18" stroke-width=".7"/></g>`).join('')}</defs>`;
-  const noeuds = ids.map(i => { const p = P(i), n = (F.enf[i] || []).length, f = AR.ferme.has(i); return `<div class="ar-n ${lignee.has(i) ? 'on' : ''} ${AR.sel === i ? 'sel' : ''} ${i === rac ? 'rac' : ''}" style="left:${X(i).toFixed(0)}px;top:${Y(i).toFixed(0)}px"><button data-ar="${esc(i)}"><span class="ar-m"><span>${thumb('perso:' + i)}</span></span><b>${esc(p.nom)}</b></button>${n ? `<button class="ar-p" data-arp="${esc(i)}" aria-expanded="${!f}" aria-label="${f ? 'Show' : 'Hide'} the children of ${esc(p.nom)}">${f ? '+' + n : '−'}</button>` : ''}</div>`; }).join('');
+  const noeuds = ids.map(i => { const p = P(i), n = (F.enf[i] || []).length, f = AR.ferme.has(i); return `<div class="ar-n ${lignee.has(i) ? 'on' : ''} ${AR.sel === i ? 'sel' : ''} ${i === rac ? 'rac' : ''}" style="left:${X(i).toFixed(0)}px;top:${Y(i).toFixed(0)}px"><button data-ar="${esc(i)}"><span class="ar-m"><span>${avatar(i)}</span></span><b>${esc(p.nom)}</b></button>${n ? `<button class="ar-p" data-arp="${esc(i)}" aria-expanded="${!f}" aria-label="${f ? 'Show' : 'Hide'} the children of ${esc(p.nom)}">${f ? '+' + n : '−'}</button>` : ''}</div>`; }).join('');
   return `<a class="retour" href="#personnages">← Gods and creatures</a><h1>Family tree</h1><p>The ancestor stands at the foot of the tree, and the descendants grow in the branches. Tap a portrait to follow its bloodline.</p>
     <div class="chips">${F.racines.map(r => `<button class="chip simple ${r.id === rac ? 'on' : ''}" data-arr="${esc(r.id)}">${esc(P(r.id).nom)} · ${r.n}</button>`).join('')}</div>
     <div class="ar-cadre ${G ? 'vase' : 'frene'}"><div class="ar-z" id="arZ" tabindex="0" aria-label="Family tree, scroll to explore"><div style="width:${large.toFixed(0)}px;height:${haut}px;zoom:${AR.zoom}">
