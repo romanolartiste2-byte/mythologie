@@ -233,8 +233,18 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- Leçon en étapes ---------- */
+/* Qui est qui : les personnages d'une leçon, rangés par famille */
+const NOMS_GR = { Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals', Ennead: 'The Ennead', Aesir: 'Aesir', Vanir: 'Vanir', Dwarf: 'Dwarves' };
+const nomGr = x => NOMS_GR[x] || x + 's';
+function quiEstQui(l) {
+  const gr = new Map();
+  (l.personnages || []).map(P).filter(Boolean).slice(0, 9).forEach(p => gr.set(p.groupe, [...(gr.get(p.groupe) || []), p]));
+  return [...gr].map(([g, ps]) => `<section class="qui"><h3>${esc(nomGr(g))}</h3>${D.jeu.familles?.[g] ? `<p class="fam">${esc(D.jeu.familles[g])}</p>` : ''}<ul>${ps.map(p => `<li>${avatar(p.id)}<span><b>${esc(p.nom)}</b><small>${esc(p.role)}</small></span></li>`).join('')}</ul></section>`).join('');
+}
 function etapes(l) {
   const cartes = [{ t: 'intro' }];
+  if (l.avant) cartes.push({ t: 'avant' });
+  if (l.personnages?.length > 1) cartes.push({ t: 'qui' });
   const paras = [];
   (l.sections || []).forEach((s, k) => String(s.texte || '').split(/\n\s*\n/).filter(p => p.trim()).forEach((p, i) => paras.push({ t: 'texte', h: i === 0 ? s.titre : '', p, video: k === 0 && i === 0 })));
   const qs = tirage(l), pas = Math.max(2, Math.floor(paras.length / Math.max(1, qs.length)));
@@ -260,6 +270,8 @@ function carteLecon() {
   const suite = (txt = 'Continue') => `<button class="btn suiv" id="jlSuiv">${txt}</button>`;
   let h = '';
   if (k.t === 'intro') h = `${figure('lecon:' + l.id, 'hero')}<p class="meta">${esc(D.jeu.chapitres?.[l.chapitre] || '')} · Lesson ${D.lecons.indexOf(l) + 1}</p><h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p><p class="meta">${c.length - 2} cards · ${LE.total} questions · up to ${60 + LE.total * 5} XP</p>${suite('Start')}<p><a class="meta" href="#article-${esc(l.id)}">Prefer to read it as an article?</a></p>`;
+  else if (k.t === 'avant') h = `<p class="sur">Before you start</p><div class="para">${fmt(l.avant)}</div>${suite()}`;
+  else if (k.t === 'qui') h = `<p class="sur">Who is who</p>${quiEstQui(l)}${suite()}`;
   else if (k.t === 'texte') h = `${k.h ? `<p class="sur">${esc(k.h)}</p>` : ''}<div class="para">${fmt(k.p)}</div>${k.video ? videos('lecon:' + l.id) : ''}${suite()}`;
   else if (k.t === 'q') { LE.ord = shuffle(k.q.choix.map((_, j) => j)); h = `<p class="sur">Question</p><p class="q">${inl(k.q.q)}</p><div class="choix">${LE.ord.map(j => `<button data-k="${j}">${esc(k.q.choix[j])}</button>`).join('')}</div><div id="jlExp"></div>`; }
   else if (k.t === 'retenir') h = `<p class="sur">Key points</p><ul class="retenir">${l.a_retenir.map(x => `<li>${inl(x)}</li>`).join('')}</ul>${suite()}`;
@@ -429,6 +441,7 @@ function vLecon(id) {
     ${banniere('lecon:' + l.id, `<a class="retour" href="#lecon-${esc(l.id)}">← Back to the cards</a>
     <p class="meta">${esc(CHAPITRES[l.chapitre] || '')} · lesson ${i + 1} of ${D.lecons.length} · ${esc(l.duree || 5)} min</p>
     <h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p>`)}
+    ${l.avant ? `<div class="encadre"><h3>Before you start</h3>${fmt(l.avant)}</div>` : ''}${l.personnages?.length > 1 ? `<details class="encadre"><summary><b>Who is who</b></summary>${quiEstQui(l)}</details>` : ''}
     ${secs.map((s, k) => `<section><h2>${esc(s.titre)}</h2>${fmt(s.texte)}</section>${k === 0 ? videos('lecon:' + l.id) : ''}`).join('')}
     ${l.a_retenir?.length ? `<div class="encadre"><h3>Key points</h3><ul>${l.a_retenir.map(x => `<li>${inl(x)}</li>`).join('')}</ul></div>` : ''}
     ${l.personnages?.length ? `<h3>Characters</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
@@ -508,7 +521,7 @@ const GROUPES_ = () => D.jeu.groupes || [...new Set(D.personnages.map(p => p.gro
 function vPersonnages(g) {
   const gs = GROUPES_().filter(x => D.personnages.some(p => p.groupe === x));
   const liste = D.personnages.filter(p => !g || p.groupe === g);
-  return `<h1>Gods and creatures</h1><div class="chips defile"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc({ Aesir: 'Aesir', Vanir: 'Vanir', Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals', Ennead: 'The Ennead' }[x] || x + 's')}</a>`).join('')}</div>
+  return `<h1>Gods and creatures</h1><div class="chips defile"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc(nomGr(x))}</a>`).join('')}</div>${D.jeu.familles?.[g] ? `<p class="accroche">${esc(D.jeu.familles[g])}</p>` : ''}
   <div class="grille dieux">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div>${avatar(p.id, 'coin')}<h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
 }
 function famille(p) {

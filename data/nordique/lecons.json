@@ -5,6 +5,7 @@
     "titre": "In the Beginning: Ymir and the Ginnungagap",
     "accroche": "Before the gods there was only a chasm, between fire and ice. This is how Norse myth explains the birth of the world.",
     "duree": 5,
+    "avant": "You are at the very beginning. No god has been born yet, and none of the famous names, Odin, Thor or Loki, exists.\n\nThree kinds of beings will appear in this lesson:\n\n- the **giants**, called jotnar, the oldest family of all;\n- the first **gods**, who come after them and are partly their descendants;\n- the first **humans**, who come last.\n\nOne idea explains a great deal in Norse myth: the world is not made from nothing. It is made from a body, and the gods begin their history by killing a relative.",
     "sections": [
       {
         "titre": "The Great Void",
@@ -121,6 +122,7 @@
     "titre": "Yggdrasil, the Tree That Holds the Worlds",
     "accroche": "A giant ash stands at the centre of all the worlds, with three wells at its roots and creatures that gnaw at it.",
     "duree": 5,
+    "avant": "The Norse did not imagine one world but several, usually counted as nine. The old texts never give one complete list, but these names come back often:\n\n- **Asgard**, the home of the gods;\n- **Midgard**, the home of humans, in the middle;\n- **Jotunheim**, the land of the giants;\n- **Niflheim**, cold and mist, near the realm of the dead;\n- **Muspelheim**, the land of fire.\n\nSomething has to hold all this together. That is the work of the tree in this lesson.",
     "sections": [
       {
         "titre": "An Immense Ash",
@@ -236,11 +238,20 @@
     "chapitre": 1,
     "titre": "The War Between the Aesir and the Vanir",
     "accroche": "Two families of gods go to war, then make peace by exchanging hostages.",
-    "duree": 5,
+    "duree": 7,
+    "avant": "Most mythologies have one family of gods. The North has two, and this lesson explains who belongs to each of them:\n\n- the **Aesir**, the family of Odin and Thor;\n- the **Vanir**, the family of Njord, Freyr and Freyja.\n\nTogether they are \"the gods\". Later stories often mix them without a word of explanation, because by then they live side by side. This is the story of how that happened.\n\nTwo texts tell it: the **Voluspa**, a poem in which a seeress speaks, and the **Ynglinga saga**, by the Icelandic writer Snorri Sturluson.",
     "sections": [
       {
-        "titre": "Two Families of Gods",
-        "texte": "There are two great families of gods. The **Aesir** live in Asgard, and Odin, Frigg, Thor and Tyr belong to them. The **Vanir** live in Vanaheim, and Njord, Freyr and Freyja are among them.\n\nNjord rules the wind and the sea. Freyr brings rain, sunshine and good harvests. The Vanir are known as gods of wealth and magic.\n\nThe two families did not always live in peace. The texts remember a war that brought the Aesir close to disaster."
+        "titre": "The Aesir, Gods of Asgard",
+        "texte": "The **Aesir** are the ruling family. They live in **Asgard**, a stronghold protected by a wall. **Odin** is their chief, and most of the others are his relatives:\n\n- **Frigg**, his wife;\n- **Thor**, his son, who fights the giants;\n- **Baldr**, his son with Frigg, loved by everyone;\n- **Tyr**, god of war and courage;\n- **Heimdall**, the watchman.\n\nTheir stories speak above all of power, battle, law and wisdom."
+      },
+      {
+        "titre": "The Vanir, Gods of Plenty",
+        "texte": "The **Vanir** come from another world, **Vanaheim**. The texts name only a few of them:\n\n- **Njord**, who rules the wind and the sea and makes people rich;\n- **Freyr**, his son, who gives rain, sunshine and good harvests;\n- **Freyja**, his daughter, goddess of love, who knows the magic called **seidr**.\n\nPeople turned to the Vanir for wealth, peace and fertile land."
+      },
+      {
+        "titre": "Two Ways of Living",
+        "texte": "The two families did not have the same customs. The Ynglinga saga says that the Vanir allowed marriage between brother and sister, and that Njord had been married to his own sister. The Aesir forbade it. The same text says that Freyja was the first to teach seidr to the Aesir.\n\nWhy two families? Some scholars have seen here the memory of two peoples, or of two religions, that became one. Others think that the story explains how a society needs both rulers and farmers. Nobody can prove either idea.\n\nWhat the texts do say is that the two families did not always live in peace."
       },
       {
         "titre": "Gullveig and the First War",
@@ -256,15 +267,20 @@
       }
     ],
     "a_retenir": [
-      "The Aesir live in Asgard, the Vanir in Vanaheim.",
+      "The Aesir (Odin, Frigg, Thor, Tyr) live in Asgard; the Vanir (Njord, Freyr, Freyja) come from Vanaheim.",
+      "The Aesir are linked above all to power and war, the Vanir to wealth, fertility and the magic called seidr.",
       "The war breaks out after Gullveig is burned three times.",
       "Peace is sealed with an exchange of hostages: Njord and Freyr go to the Aesir, Hoenir and Mimir to the Vanir.",
       "The Vanir cut off Mimir's head; Odin preserves it with herbs and consults it."
     ],
     "personnages": [
       "odin",
+      "frigg",
+      "thor",
+      "tyr",
       "njord",
       "freyr",
+      "freyja",
       "mimir",
       "kvasir"
     ],
@@ -352,6 +368,7 @@
     "titre": "Odin, the All-Father",
     "accroche": "The chief of the gods gave an eye for wisdom and hung nine nights on a tree to win the runes.",
     "duree": 6,
+    "avant": "Odin leads the **Aesir**, the main family of Norse gods, who live in **Asgard**. They are not all-powerful: they grow old without magic apples, they can be killed, and they know that a last battle, **Ragnarok**, is coming.\n\nThis explains Odin's character. He is a king who knows how the story ends, and he looks for knowledge everywhere to prepare for it.\n\nA useful word here is **rune**. Runes are the letters of the old North. In the myths they are also signs of power, and someone who truly knows them can work magic.",
     "sections": [
       {
         "titre": "Chief of the Gods",
@@ -471,6 +488,7 @@
     "titre": "Frigg, Queen of the Aesir",
     "accroche": "Odin's wife and Baldr's mother knows every fate and never reveals it.",
     "duree": 5,
+    "avant": "The gods of Asgard are a family, and Frigg stands at its centre. Her husband is **Odin**, the king. Her son is **Baldr**, the best loved of the gods. **Thor** is Odin's son too, but his mother is Jord, the Earth.\n\nThe goddesses have a name of their own, the **asynjur**. Snorri lists more than a dozen of them, and several serve Frigg.\n\nDo not confuse her with **Freyja**, the goddess of love, who comes from another family, the Vanir. The two names look alike, and scholars still discuss whether they were once the same goddess.",
     "sections": [
       {
         "titre": "First Among Goddesses",
@@ -585,6 +603,7 @@
     "titre": "Thor, the God with the Hammer",
     "accroche": "Thor is the strongest of the gods, and his hammer Mjolnir makes the giants tremble.",
     "duree": 6,
+    "avant": "Thor belongs to the **Aesir**, the gods of Asgard. His father is Odin and his mother is **Jord**, whose name means \"earth\".\n\nHis enemies are the **giants**. The word can mislead: many are no bigger than the gods, and some are beautiful or wise. They stand for the wild world outside, cold, storm, rock and sea, which always threatens the ordered world of gods and humans.\n\nOdin was the god of kings and poets. Thor was closer to ordinary farmers, who counted on him for safety and good weather. Many people wore a small hammer around the neck.",
     "sections": [
       {
         "titre": "Strongest of the Gods",
@@ -715,6 +734,7 @@
     "titre": "Loki, the Shape-Shifting Trickster",
     "accroche": "Loki, handsome, cunning and changeable, rescues the gods from trouble and also leads them into it.",
     "duree": 6,
+    "avant": "Loki is hard to place, and that is the point. By his father he belongs to the **giants**, the old rivals of the gods. By his oath with Odin he lives among the **Aesir**, in Asgard.\n\nHe is not the god of fire, and no clear trace of a cult of Loki has been found. He is above all a character in stories: he causes a problem, then he is forced to repair it.\n\nAs the stories advance, the jokes become darker. Keep that movement in mind: the companion of the gods at the beginning is their enemy at the end.",
     "sections": [
       {
         "titre": "A Giant Among the Gods",
@@ -847,6 +867,7 @@
     "titre": "Freyja, the Lady of Golden Tears",
     "accroche": "A Vanir goddess rides in a chariot drawn by cats and weeps tears of red gold for her husband.",
     "duree": 6,
+    "avant": "The Norse gods come in two families. The **Aesir**, with Odin and Thor, are above all gods of rule and war. The **Vanir**, with Njord and his two children, are linked to wealth, fertility, love and magic.\n\nAfter a war between the two families, Njord, **Freyr** and **Freyja** came to live with the Aesir. Freyja therefore lives among the gods of Asgard, but she brings something of her own: **seidr**, a magic that shows and changes the future.\n\nHer name is really a title. It means \"lady\", just as her brother's name, Freyr, means \"lord\".",
     "sections": [
       {
         "titre": "A Vanir Goddess",
@@ -970,6 +991,7 @@
     "titre": "Freyr and Njord, Gods of the Sea and the Harvest",
     "accroche": "Njord, who loves the sea, and his son Freyr, who loves a giantess, are two Vanir gods living among the Aesir.",
     "duree": 6,
+    "avant": "This lesson is about the **Vanir**, the second family of Norse gods. The better known **Aesir** are the family of Odin and Thor. The Vanir are linked to what makes life possible: the sea, the rain, the harvest, wealth and love.\n\n- **Njord** is the father.\n- **Freyr** is his son, whose name means \"lord\".\n- **Freyja** is his daughter, whose name means \"lady\".\n\nThe two families once fought a war, and it ended with an exchange of hostages. That is why Njord and Freyr live with their former enemies. Both of them will marry giantesses, with very different results.",
     "sections": [
       {
         "titre": "Njord, God of the Sea",
@@ -1086,6 +1108,7 @@
     "titre": "Tyr, the God Who Gave His Hand",
     "accroche": "The bravest of the gods placed his hand in the jaws of a giant wolf, knowing that he would lose it.",
     "duree": 5,
+    "avant": "Tyr is one of the **Aesir**, the gods of Asgard. He has few stories today, but his name is very old. It comes from the same root as the name of Zeus, and it survives in the English word **Tuesday**, Tyr's day.\n\nHe was linked to war, but also to oaths and assemblies. In the old North, a promise made before witnesses held society together, and to break it was one of the worst things a man could do.\n\nThis lesson is about such a promise. The other character is **Fenrir**, a wolf, one of the three children of Loki and a giantess.",
     "sections": [
       {
         "titre": "The Bravest",
@@ -1190,6 +1213,7 @@
     "titre": "Heimdall, Guardian of the Bifrost",
     "accroche": "The watchman of the gods hears the grass grow, sees a hundred leagues away and will sound the last alarm.",
     "duree": 6,
+    "avant": "Asgard, the home of the gods, is not a safe place. The **giants** want to enter it, and one day they will. Between Asgard and the other worlds runs **Bifrost**, the bridge that we see as a rainbow.\n\nA bridge needs a guard. Heimdall is one of the Aesir, but he lives apart from the others, at the edge.\n\nRemember two things for the end of the lesson. He owns a horn, **Gjallarhorn**, which he must blow only once, and he has an old enemy among the gods: Loki.",
     "sections": [
       {
         "titre": "The Watchman",
@@ -1313,6 +1337,7 @@
     "titre": "Giants, Dwarves and Elves: The Gods' Neighbours",
     "accroche": "Giants, dwarves and elves live around the gods: they serve them, trick them, marry them and, at the end, fight them.",
     "duree": 5,
+    "avant": "The gods are not alone. Around the two divine families, the **Aesir** and the **Vanir**, live other peoples:\n\n- the **giants**, or jotnar, older than the gods, their rivals and also their relatives;\n- the **dwarves**, smiths who live in stone and make almost all the treasures of the gods;\n- the **elves**, close to the gods and seldom described; Snorri speaks of light elves and dark elves.\n\nNone of these peoples is simply good or evil. A giant can be a wise host, a dwarf can be cheated by a god, and most of the great stories begin when one group wants something that another one has.",
     "sections": [
       {
         "titre": "Giants: The Oldest Neighbours",
@@ -1431,6 +1456,7 @@
     "titre": "Loki's Children: A Wolf, a Serpent and a Queen of the Dead",
     "accroche": "Loki has three fearsome children and also gives birth to an eight-legged horse. The gods must deal with each of them.",
     "duree": 5,
+    "avant": "**Loki** lives with the gods, but he was born among the giants. In the myths, his children frighten Asgard more than he does.\n\nHere are the ones you will meet:\n\n- **Fenrir**, a wolf;\n- **Jormungandr**, a serpent, also called the Midgard serpent;\n- **Hel**, who will rule many of the dead;\n- **Sleipnir**, a horse with eight legs.\n\nThe gods act because of a **prophecy**. In Norse myth nobody escapes a prophecy, and the things people do to avoid it often help it to come true. Watch how that works with the wolf.",
     "sections": [
       {
         "titre": "Three Worrying Children",
@@ -1558,6 +1584,7 @@
     "titre": "Valkyries and Valhalla: The Dead Odin Is Waiting For",
     "accroche": "The valkyries choose who dies in battle, and the chosen warriors prepare in Valhalla for the last fight.",
     "duree": 5,
+    "avant": "What happened to a warrior after death? The Norse had several answers, and Valhalla is only the most famous one. It was not for everybody: most of the dead went to **Hel**, a grey realm below, which was not a place of punishment.\n\n**Odin** collects the best fighters for a reason. He knows that a final battle, **Ragnarok**, will come, and he needs an army. These chosen dead are called the **einherjar**.\n\nThe valkyries make the choice for him. The name of Valhalla means \"hall of the slain\".",
     "sections": [
       {
         "titre": "Choosers of the Slain",
@@ -1673,6 +1700,7 @@
     "titre": "The Norns and Fate: Even the Gods Must Obey",
     "accroche": "At the foot of Yggdrasil, three women decide the course of lives, and even the gods cannot escape it.",
     "duree": 5,
+    "avant": "In many religions the gods decide what will happen. In the North they do not. Above gods, giants and humans there is **fate**, and nobody can change it.\n\nThe Norns are the women who give fate its shape. They are not goddesses whom people try to please with gifts, because what they decide cannot be bought.\n\nThis idea explains the courage of the heroes. If the day of your death is already fixed, being afraid is useless. All that you can choose is how you behave until then.",
     "sections": [
       {
         "titre": "At the Foot of the Tree",
@@ -1783,6 +1811,7 @@
     "titre": "The Death of Baldr: The Gods' Greatest Disaster",
     "accroche": "Everything in the world swears not to harm Baldr, except one small plant, and Loki learns which one.",
     "duree": 6,
+    "avant": "This is the story that turns Norse myth towards its end. Until now the gods have won, sometimes with difficulty. This time they lose, and they lose the best of them.\n\nThe characters belong to one family:\n\n- **Odin** and **Frigg**, the king and queen of the gods;\n- **Baldr**, their son, loved by everyone;\n- **Hod**, his brother, who is blind;\n- **Hermod**, who will ride to the land of the dead;\n- **Loki**, who lives among them.\n\nIn the old North a family had to avenge its dead. Here the victim and the killer belong to the same family, so any revenge can only make the loss greater.",
     "sections": [
       {
         "titre": "Ominous Dreams",
@@ -1901,6 +1930,7 @@
     "titre": "The Punishment of Loki: Bound Until the End of the World",
     "accroche": "After Aegir's feast and the death of Baldr, the gods capture Loki and bind him until Ragnarok.",
     "duree": 5,
+    "avant": "**Baldr**, the best loved of the gods, is dead. He was killed by a branch of mistletoe thrown by his blind brother Hod, but **Loki** had put it in his hand. In Snorri's story, a giantess then refuses to weep for Baldr, so he has to stay among the dead. People believed that this giantess was Loki himself.\n\nUntil now the gods had always forgiven Loki, because he was useful and because he was Odin's **blood-brother**. This time he has gone too far.\n\nThe lesson joins two texts: a poem, the Lokasenna, and the prose of Snorri's Edda. They do not place the capture of Loki at exactly the same moment.",
     "sections": [
       {
         "titre": "Aegir's Feast",
@@ -2013,6 +2043,7 @@
     "titre": "Ragnarok: The Battle at the End of Time",
     "accroche": "After three winters without summer, the giants march and the gods fight the last battle that fate foretold.",
     "duree": 6,
+    "avant": "**Ragnarok** means \"the fate of the gods\". Everyone has known about it since the beginning, and many earlier stories prepared it. The two sides are now ready.\n\nWith the gods stand the **Aesir**, the Vanir who live with them, and the **einherjar**, the dead warriors of Valhalla.\n\nAgainst them come:\n\n- **Loki**, who has broken free;\n- his children, the wolf **Fenrir** and the serpent **Jormungandr**;\n- **Surtr**, the giant of fire, and the frost giants.\n\nAlmost every fight in this lesson is a meeting of two old enemies.",
     "sections": [
       {
         "titre": "The Signs",
@@ -2141,6 +2172,7 @@
     "titre": "The World After: Green Earth and Survivors",
     "accroche": "After the fire and the flood, the earth returns, and a few gods and two humans begin again.",
     "duree": 5,
+    "avant": "Ragnarok is over. **Odin**, **Thor**, **Freyr**, **Tyr**, **Heimdall** and **Loki** are dead, the sun has been swallowed and the earth has burned and sunk into the sea.\n\nMost stories about the end of the world stop there. The Norse poem goes on. The world is not replaced by a heaven somewhere else: the same earth comes back.\n\nWho is left? Mostly sons. The next generation inherits what the parents could not save. Two humans also survive, and a daughter takes the place of the sun.",
     "sections": [
       {
         "titre": "The Earth Rises from the Sea",
@@ -2261,6 +2293,7 @@
     "titre": "The Volsungs: A Family Marked by Odin",
     "accroche": "A sword in a tree, a wedding that ends in a trap and a sister's revenge open the great heroic saga of the North.",
     "duree": 5,
+    "avant": "We leave the gods and enter **heroic legend**. The heroes here are humans, kings and warriors, though a god stands at the beginning of the family.\n\nA **saga** is a long story in prose, written in Iceland, mostly in the thirteenth century. This one follows a family, the Volsungs, over several generations. Its laws are simple and hard: honour, hospitality and revenge.\n\nRemember three names. **Volsung** is the king who gives the family its name. **Sigmund** and **Signy** are his twin children. Odin appears among them as an old man with one eye, and his visits are never free.",
     "sections": [
       {
         "titre": "Odin's Bloodline",
@@ -2364,6 +2397,7 @@
     "titre": "Sigurd and the Dragon",
     "accroche": "Young Sigurd kills the dragon Fafnir, who guards a cursed treasure, in the most famous dragon fight of the North.",
     "duree": 5,
+    "avant": "Sigurd belongs to the **Volsungs**, a family descended from Odin. His father was King **Sigmund**, who owned a sword given by the god. In his last battle Odin himself broke that sword, and Sigmund died. His wife Hjordis kept the pieces for their unborn son.\n\nThat son is the hero of this lesson. He is brought up far from his own people, by a man who has a secret plan for him.\n\nThe treasure in this story carries a **curse**. The dwarf Andvari, robbed of all he had, promised that his gold would bring death to everyone who owned it.",
     "sections": [
       {
         "titre": "A Boy and a Scheming Smith",
@@ -2480,6 +2514,7 @@
     "titre": "Brynhild and Gudrun",
     "accroche": "A forgotten promise binds two women to one hero and leads to Sigurd's death.",
     "duree": 5,
+    "avant": "**Sigurd** has killed the dragon Fafnir and taken his gold. With the treasure comes a ring, and with the ring a curse: it will destroy its owners.\n\nHe now meets two families:\n\n- **Brynhild**, a valkyrie, that is, one of the women who chose the dead for Odin;\n- the **Gjukungs**, a royal family on the Rhine: King Gjuki, his wife Grimhild, their daughter **Gudrun** and their sons, among them **Gunnar**.\n\nThis is a tragedy without a true villain. Each person keeps a promise or defends their honour, and together they cause a disaster.",
     "sections": [
       {
         "titre": "The Sleeper on the Mountain",
@@ -2593,6 +2628,7 @@
     "titre": "Volund the Smith",
     "accroche": "A greedy king cripples and imprisons the greatest smith of the North, who then takes a terrible revenge.",
     "duree": 5,
+    "avant": "Volund is not a god. He is a **smith**, and in the old North a great smith was almost a magician: he turned stone into swords and gold into rings, and people respected and feared him. The English knew him as **Wayland**.\n\nThe other characters are:\n\n- King **Nidud**, who wants the smith and his gold for himself;\n- the queen, who sees the danger;\n- their two sons and their daughter **Bodvild**.\n\nThis is one of the darkest poems of the North. It contains murder and rape, and it does not present the revenge as justice.",
     "sections": [
       {
         "titre": "Swan-Maidens and a Smith",
@@ -2695,6 +2731,7 @@
     "titre": "Hervor and the Cursed Sword",
     "accroche": "A warrior woman goes alone to a haunted island to claim a cursed sword from her dead father.",
     "duree": 5,
+    "avant": "This is a story about a sword and the family that inherits it. In Norse legend a famous weapon has a name, a history and often a curse, and it passes from parents to children like a debt.\n\nYou will meet:\n\n- **Angantyr**, a berserk, one of twelve warrior brothers;\n- **Hervor**, his daughter, born after his death;\n- **Tyrfing**, the sword.\n\nA **berserk** was a warrior who fought in a wild rage. The dead were buried in **mounds**, hills of earth, and in the stories they can still wake up inside and speak.",
     "sections": [
       {
         "titre": "A Sword Forged Under Threat",
@@ -2802,6 +2839,7 @@
     "titre": "King Frodi and the Magic Mill",
     "accroche": "King Frodi forces two giant women to turn a magic mill without rest, and it brings about his ruin.",
     "duree": 5,
+    "avant": "We are now among the legendary kings of **Denmark**. Their family is called the **Skjoldungs**, the descendants of Skjold, a son of Odin. The old English poem Beowulf knows them too, as the Scyldings.\n\nThe story turns on two things. The first is a **hand mill**, two heavy round stones that grind grain. Turning it all day was hard work, often given to slaves. The second is greed.\n\nThe two women who turn this mill are **Fenja** and **Menja**. The king has bought them without asking who their family is. They are giants.",
     "sections": [
       {
         "titre": "A Ring on the Road",
@@ -2911,6 +2949,7 @@
     "titre": "Helgi and Sigrun",
     "accroche": "The love of the hero Helgi and the valkyrie Sigrun is so strong that even death does not quite end it.",
     "duree": 5,
+    "avant": "Helgi is a son of **Sigmund**, the king of the Volsung family, and so a half-brother of Sigurd the dragon-slayer. His story is told in poems of the Poetic Edda.\n\n**Sigrun** is a human princess and also a **valkyrie**, one of the women who ride over battlefields and choose who will win. Her father, King Hogni, has promised her to another man.\n\nMarriage in these stories is an agreement between families. A woman who chooses for herself can start a war, and the victory may cost her the people she loves.",
     "sections": [
       {
         "titre": "Born Under a Loud Sky",
@@ -3029,6 +3068,7 @@
     "titre": "Hrolf Kraki and the Bear Warrior",
     "accroche": "A very generous king of Denmark gathers twelve champions, and the greatest of them can fight in the shape of a bear.",
     "duree": 5,
+    "avant": "Hrolf is the most famous king of the **Skjoldungs**, the legendary royal family of Denmark. His hall stood at **Lejre**, where archaeologists have found the remains of several great halls.\n\nA king like Hrolf is judged by two things: his generosity and his **champions**, the warriors who live in his hall and die with him if they must. The greatest of them here is **Bodvar Bjarki**, whose name is linked to the bear.\n\nTwo people threaten this happy court: **Adils**, the greedy king of Sweden, and **Skuld**, Hrolf's own half-sister, who knows magic.",
     "sections": [
       {
         "titre": "A King Named After a Pole",
@@ -3150,6 +3190,7 @@
     "titre": "Ragnar Lodbrok and Aslaug",
     "accroche": "Ragnar, a dragon-killer and king, marries a farm girl who is in secret the daughter of Sigurd and Brynhild.",
     "duree": 5,
+    "avant": "Ragnar is a legendary **Viking** king. Some of his sons may be based on real leaders who attacked England in the ninth century, but the Ragnar of this story belongs to legend.\n\nThe saga ties him to the oldest heroic family. His second wife, **Aslaug**, is said to be the daughter of **Sigurd** the dragon-slayer and the valkyrie **Brynhild**. When they died, she was a small child and had to be hidden.\n\nYou will also meet **Thora**, his first wife, his ambitious sons and King **Ella** of Northumbria, in the north of England.",
     "sections": [
       {
         "titre": "The Snake on the Gold",
@@ -3276,6 +3317,7 @@
     "titre": "Grettir and the Dead Shepherd",
     "accroche": "Grettir, the strongest man in Iceland, defeats a walking dead man, and the victory ruins his life.",
     "duree": 5,
+    "avant": "There are no gods or kings in this lesson. We are in **Iceland**, around the year 1000, among farmers. The country has just become Christian, and the old beliefs are still very close.\n\nThe monster is a **draugr**, a dead person who leaves the grave with a heavy, solid body. He is not a transparent ghost. He breaks doors, kills animals and rides on the roofs of houses.\n\n**Grettir** is a real type of saga hero: very strong, proud and unlucky. He ends as an outlaw, a man whom anyone may kill and nobody may help.",
     "sections": [
       {
         "titre": "The Shepherd Who Would Not Fast",
@@ -3387,6 +3429,7 @@
     "titre": "How We Know the Myths",
     "accroche": "No Viking left us a book of myths. What we know comes from stones, poems and pages written later, mostly by Christians.",
     "duree": 5,
+    "avant": "The people who believed in Odin and Thor left almost no texts about them. This lesson explains how we can know anything at all.\n\nSome dates help:\n\n- the **Viking Age** runs from about 800 to about 1050;\n- Iceland became Christian around the year **1000**;\n- the main books were written after **1200**.\n\nSo more than two centuries separate the living religion from the books. One name matters more than any other: **Snorri Sturluson**, an Icelandic chief, poet and historian, who was killed in 1241.",
     "sections": [
       {
         "titre": "Words and Pictures on Stone",
@@ -3490,6 +3533,7 @@
     "titre": "Blot: Sacrifice and Feast",
     "accroche": "Worship in the North meant giving to the gods and then eating together. A king who refused to join in could be in real trouble.",
     "duree": 5,
+    "avant": "The other lessons tell stories about the gods. This one asks what people really did for them.\n\nThe old religion of the North had no holy book, no single church and no fixed set of beliefs. What counted was what you did: giving, eating and drinking together, and keeping your word. Customs changed from one valley to the next.\n\nPeople expected something in return: a good harvest, peace, victory. The chief or the king often led the rites, so religion and power went together. That is why the arrival of **Christianity** was also a political crisis.",
     "sections": [
       {
         "titre": "Blood, Meat and Ale",
@@ -3599,6 +3643,7 @@
     "titre": "Seidr and the Seeress",
     "accroche": "Some women travelled from farm to farm with a staff and told people their future. Even Odin wanted to learn what they knew.",
     "duree": 5,
+    "avant": "Two kinds of words appear in this lesson:\n\n- **seidr**, a form of magic that shows the future or changes it;\n- **volva**, a seeress, a woman who practises it. The word is linked to the staff that she carries.\n\nThe gods know this magic as well. **Freyja**, of the Vanir family, taught it to the Aesir, and **Odin** practised it, although it was thought shameful for a man.\n\nWe depend on texts written by Christians long after the events. Archaeology helps a little, because some women were buried with unusual staffs.",
     "sections": [
       {
         "titre": "A Powerful and Doubtful Art",
@@ -3706,6 +3751,7 @@
     "titre": "Ship, Mound and Fire",
     "accroche": "Some of the dead were burned, others buried, and a few went into the earth with a whole ship. Archaeology and texts each tell part of the story.",
     "duree": 5,
+    "avant": "What people put in a grave tells us what they hoped for, or at least what they thought was right for the dead.\n\nThis lesson uses three kinds of evidence:\n\n- **graves** found by archaeologists, such as the great ship of Oseberg in Norway;\n- the report of **Ibn Fadlan**, an Arab traveller who saw a funeral on the Volga in 922;\n- **myths**, such as the funeral of the god Baldr.\n\nThey do not agree on everything. That is normal: the Norse world was large, and customs differed from place to place and from one century to another.",
     "sections": [
       {
         "titre": "Burning and Mounds",
@@ -3817,6 +3863,7 @@
     "titre": "The Road to Hel",
     "accroche": "Where did the dead go? The Norse sources give several answers, and they do not agree.",
     "duree": 5,
+    "avant": "Be careful with the word **Hel**. It resembles the English word \"hell\", and the two are related, but the Norse Hel is not a place where the wicked burn. It is simply where many of the dead go. It is also the name of the woman who rules there, a daughter of **Loki**.\n\nOther dead go elsewhere: to **Valhalla** with Odin, to **Folkvang** with Freyja, or to the sea goddess **Ran** if they drown.\n\nThe gods themselves travel this road. Two journeys are told here: Odin looking for an answer, and **Hermod** trying to bring Baldr back.",
     "sections": [
       {
         "titre": "Hel and Her Hall",

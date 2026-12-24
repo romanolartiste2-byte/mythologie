@@ -194,5 +194,13 @@
   "etude": "q-si-osire-writing",
   "vitrine": "nefertari-wall",
   "toutes": "i-sons-of-horus-osiris"
+ },
+ "familles": {
+  "Primordial": "The powers of the beginning, before or during creation.",
+  "Ennead": "The great family of Heliopolis, descended from the creator.",
+  "God": "Other gods, each with a city, a role or a power of their own.",
+  "Guardian": "Protectors of homes, births, kings and the dead.",
+  "Monster": "Dangerous beings, most of them met in the world of the dead.",
+  "Mortal": "Kings, scribes, magicians and people of the tales."
  }
 }

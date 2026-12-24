@@ -5,6 +5,7 @@
   "titre": "The First Mound",
   "accroche": "Before the sun, the sky and the gods, there is only dark water. Then a small hill breaks the surface.",
   "duree": 5,
+  "avant": "Egypt is a long strip of green land along one river, the **Nile**, with desert on both sides. Every summer the river covered the fields, and when the water went down, small hills of wet earth appeared first. The Egyptians imagined the beginning of the world in the same way.\n\nYou will not find one official story. Each great city had its own version and its own creator:\n\n- **Atum** at Heliopolis;\n- **Ptah** at Memphis;\n- the eight gods of **Hermopolis**.\n\nThe Egyptians did not see a contradiction. Each version showed one side of the truth.",
   "sections": [
    {
     "titre": "The Dark Waters",
@@ -112,6 +113,7 @@
   "titre": "Shu and Tefnut, the First Pair",
   "accroche": "One god becomes three. Then the two children vanish in the dark, and their father weeps when they come back.",
   "duree": 5,
+  "avant": "This lesson and the next one present the most famous family of Egyptian gods, the **Ennead**, \"the group of nine\", honoured at **Heliopolis**, near modern Cairo:\n\n- **Atum**, the creator;\n- **Shu** and **Tefnut**, his children;\n- **Geb** and **Nut**, his grandchildren, the earth and the sky;\n- **Osiris**, **Isis**, **Set** and **Nephthys**, their children.\n\nEach generation makes the world more complete. We begin with one god, alone in dark water. With Shu and Tefnut there is, for the first time, more than one.",
   "sections": [
    {
     "titre": "Alone in the Water",
@@ -226,6 +228,7 @@
   "titre": "Nut and Geb, Sky and Earth",
   "accroche": "The sky is a woman covered in stars. The earth is the man who lies below her. Between them stands their father.",
   "duree": 5,
+  "avant": "The family of the gods continues. **Atum** made **Shu**, linked to air and light, and **Tefnut**, often linked to moisture. They had two children, **Geb** and **Nut**.\n\nIn this lesson the world gets its shape. For an Egyptian, the world was a space of air and light between the earth below and the sky above, with dark water all around.\n\nGeb and Nut are also parents. Their children, **Osiris**, **Isis**, **Set** and **Nephthys**, are the characters of the most famous Egyptian story, which begins with a problem about their birth.",
   "sections": [
    {
     "titre": "A Sky That Is a Goddess",
@@ -343,6 +346,7 @@
   "titre": "Ra and the Boat of Millions of Years",
   "accroche": "The sun is a god in a boat. Every day he crosses the sky, and every day something waits to stop him.",
   "duree": 5,
+  "avant": "**Ra** is the sun, and the most important god in Egypt for most of its history. Other gods were joined to him to share his power: that is why you will read names such as **Ra-Atum** or **Amun-Ra**. Joining two gods did not make either of them disappear.\n\nWhy a boat? Because in Egypt everything important travelled on the Nile. It was natural that the sun crossed the sky in the same way.\n\nHis journey has two halves: twelve hours of day, and twelve hours of night through the **Duat**, the hidden world where the dead live.",
   "sections": [
    {
     "titre": "One Sun, Three Ages",
@@ -465,6 +469,7 @@
   "titre": "The Raging Eye",
   "accroche": "Ra sends his own Eye to punish the humans. She enjoys it far too much, and only red beer can stop her.",
   "duree": 5,
+  "avant": "The **Eye of Ra** is a difficult idea. It is the eye of the sun god, but it can leave him and act alone. It is his power and his anger, and it is a goddess, his **daughter**.\n\nSeveral goddesses can play this part:\n\n- **Hathor**, goddess of love and joy;\n- **Sekhmet**, a lioness, \"the powerful one\";\n- **Tefnut** and **Bastet** in other stories.\n\nDo not confuse it with the **Eye of Horus**, the healed eye that people wore as an amulet. In this story, gods and humans still live together on earth, under one king: Ra.",
   "sections": [
    {
     "titre": "A God Grows Old",
@@ -579,6 +584,7 @@
   "titre": "The Murder of Osiris",
   "accroche": "A good king, a jealous brother and a beautiful chest. The most famous crime in Egypt happens at a party.",
   "duree": 5,
+  "avant": "Four children were born to **Geb**, the earth, and **Nut**, the sky:\n\n- **Osiris**, the eldest, king of Egypt;\n- **Isis**, his sister and wife;\n- **Set**, their brother, strong and violent;\n- **Nephthys**, their sister, wife of Set.\n\nMarriages between brother and sister existed among the gods, and sometimes in the royal family.\n\nThe Egyptians seldom described this murder openly, because writing something could make it real. The full story comes from **Plutarch**, a Greek author who wrote around AD 100, more than two thousand years after the first Egyptian allusions.",
   "sections": [
    {
     "titre": "The Good King",
@@ -696,6 +702,7 @@
   "titre": "Isis, Great of Magic",
   "accroche": "She has no army and no crown of her own. She has words, and in Egypt words can bring back the dead.",
   "duree": 5,
+  "avant": "**Osiris**, the good king, has been murdered by his brother **Set**. His wife **Isis** will not accept it.\n\nTo follow this lesson you need one idea. The Egyptians believed in **heka**, which we translate as \"magic\". It is the power that makes words come true. Knowing the real name of something gave power over it, and a person who knew the right words could heal, protect or even command.\n\nIsis is the greatest master of this power. In a world of warriors and kings, she wins with knowledge, patience and tricks.",
   "sections": [
    {
     "titre": "The Throne on Her Head",
@@ -809,6 +816,7 @@
   "titre": "The Child in the Marshes",
   "accroche": "A mother hides her baby among the reeds. Snakes, scorpions and a furious uncle are all looking for him.",
   "duree": 5,
+  "avant": "Here is the situation. **Set** has killed his brother **Osiris** and taken the throne. **Isis**, the widow, used her magic to conceive a son with her dead husband. That son is **Horus**.\n\nHe is the rightful heir, and he is only a baby. If Set finds him, the story ends.\n\nThe hiding place is the **Delta**, where the Nile divides into many branches before it reaches the sea. It was a land of water, reeds and dangerous animals.\n\nFor Egyptian mothers, Horus was every sick child, and Isis was every mother who refuses to give up.",
   "sections": [
    {
     "titre": "Hidden in the Reeds",
@@ -924,6 +932,7 @@
   "titre": "The Trial for the Throne",
   "accroche": "Who should be king, the young son or the strong brother? The gods argue about it for eighty years.",
   "duree": 5,
+  "avant": "Two gods want the same throne:\n\n- **Horus**, the son of Osiris and Isis. He says that a son inherits from his father.\n- **Set**, the brother of Osiris. He says that the strongest should rule.\n\nThe judges are the gods themselves, led by the sun god. **Isis** defends her son, and **Thoth**, the scribe, keeps the record.\n\nThis was not only a story. Every king of Egypt was called Horus, so the question was the right of every king. Set is not a devil either: he also defends the boat of the sun, and that is why the judges hesitate.",
   "sections": [
    {
     "titre": "Eighty Years in Court",
@@ -1045,6 +1054,7 @@
   "titre": "Osiris, King of the Dead",
   "accroche": "He never sits on the throne of the living again. His new kingdom is much larger.",
   "duree": 5,
+  "avant": "**Osiris** was king of Egypt. His brother **Set** killed him, his wife **Isis** found his body and gave him back enough life to conceive a son, **Horus**. That son has won the throne.\n\nOsiris did not return among the living. He became the first of the dead to live again, and the king of the world below.\n\nThis changed something for every Egyptian. At first only the king could hope to become \"an Osiris\" after death. Over the centuries, nobles and then many others hoped for it too, and his name was written in front of theirs.",
   "sections": [
    {
     "titre": "A King With Green Skin",
@@ -1159,6 +1169,7 @@
   "titre": "Ptah of Memphis",
   "accroche": "Other gods create with their bodies. Ptah thinks of a thing, says its name, and there it is.",
   "duree": 5,
+  "avant": "We leave the family of Heliopolis for another great city, **Memphis**, and another explanation of the world.\n\nEgyptian towns often grouped their gods in **triads**, families of three: a father, a mother and a child. In Memphis they are **Ptah**, his wife **Sekhmet** and **Nefertem**, linked to the lotus flower.\n\nMemphis was the great royal city of the north. The kings of the pyramids lived nearby, and thousands of craftsmen worked for them. It is no surprise that its creator is a god who makes things.",
   "sections": [
    {
     "titre": "The Craftsman God",
@@ -1270,6 +1281,7 @@
   "titre": "Amun, the Hidden God of Thebes",
   "accroche": "He starts as a local god whom no one can see. He ends as king of the gods, with a temple like a city.",
   "duree": 5,
+  "avant": "Egypt had several capitals during its history, and the fortunes of a god followed those of his city. When a family from **Thebes**, in the south, became kings of all Egypt, their local god rose with them.\n\nThe gods of Thebes form a **triad**, a family of three:\n\n- **Amun**, the father;\n- **Mut**, the mother;\n- **Khonsu**, their son, a moon god.\n\nAmun was then joined with the sun and became **Amun-Ra**. During the **New Kingdom**, from about 1550 to 1070 BC, he was the most powerful god in the country, and his priests were very rich.",
   "sections": [
    {
     "titre": "The Hidden One",
@@ -1389,6 +1401,7 @@
   "titre": "Khnum, the Potter of the Nile",
   "accroche": "In the far south, a ram-headed god sits at his wheel. He is making you, and the river waits for his permission.",
   "duree": 5,
+  "avant": "We are at the southern end of Egypt, at the **First Cataract**, where rocks break the flow of the Nile. Beyond lies Nubia.\n\nFor the Egyptians, everything depended on the **flood**, the yearly rise of the river. Too little water meant hunger, and too much destroyed the villages. The god who watched over the place where the flood was thought to begin was therefore very important.\n\nHe forms a group of three with two goddesses, **Satet** and **Anuket**. He is also one of several Egyptian creators. Each of them has his own method, and his is a potter's wheel.",
   "sections": [
    {
     "titre": "The Island in the South",
@@ -1503,6 +1516,7 @@
   "titre": "Neith, the Archer of Sais",
   "accroche": "She is a warrior, a weaver, and the mother of the sun. When the gods cannot agree, they write to her.",
   "duree": 5,
+  "avant": "Most goddesses in these lessons are someone's wife or daughter. **Neith** is different. She is very old, she often stands alone, and in some texts she creates the world without a husband.\n\nHer city, **Sais**, lay in the **Delta**, the wide green land of the north. Egypt was thought of as two lands joined together: **Upper Egypt**, the south, with a white crown, and **Lower Egypt**, the north, with a red one. Neith wears the red crown.\n\nSais became the capital late, in the seventh and sixth centuries BC. That is when her fame was at its height.",
   "sections": [
    {
     "titre": "One of the Oldest",
@@ -1620,6 +1634,7 @@
   "titre": "Thoth of Hermopolis",
   "accroche": "A god with the head of an ibis writes everything down. His city remembers eight gods older than the sun.",
   "duree": 5,
+  "avant": "**Thoth** is the god of writing, knowledge, the moon and the counting of time. You have met him as the scribe at the trial of Horus and Set, and you will meet him again beside the scales of the dead.\n\nIn Egypt very few people could read and write. A **scribe** therefore had a respected job, and writing itself seemed close to magic. The signs that we call hieroglyphs were \"the words of the god\".\n\nHis city, **Hermopolis**, has its own story of creation. It starts with eight gods, in four couples, before the first sunrise.",
   "sections": [
    {
     "titre": "The Town of the Eight",
@@ -1734,6 +1749,7 @@
   "titre": "Maat, the Feather and the Order of the World",
   "accroche": "She is a goddess with one feather on her head. She is also the reason the sun rises, the flood comes and a judge must listen to a poor man.",
   "duree": 5,
+  "avant": "This lesson is about an idea more than a story, and it explains almost all the others.\n\nFor the Egyptians the world was not safe for ever. Order had been created once, in the middle of chaos, and it had to be protected every day. That order is **maat**. Its opposite is **isfet**: lies, violence, injustice, disorder.\n\nEveryone had a part to play:\n\n- the **gods**, who keep the sun moving;\n- the **king**, who offers maat to the gods and must judge fairly;\n- **ordinary people**, who should speak the truth and help the weak.",
   "sections": [
    {
     "titre": "A Goddess and an Idea",
@@ -1846,6 +1862,7 @@
   "titre": "Hathor and Bastet: Joy with Claws",
   "accroche": "Music, dance, wine and love belong to Hathor. Cats belong to Bastet. Both goddesses can also show their teeth.",
   "duree": 5,
+  "avant": "Egyptian goddesses often have two faces. One is gentle and gives life. The other is dangerous and protects by attacking. They are not two separate persons but two moods of the same power.\n\n- **Hathor**, with her cow horns, is joy, love, music and motherhood.\n- **Bastet**, with the head of a cat, protects homes and births.\n- **Sekhmet**, the lioness, is the dangerous side of both.\n\nAll of them can be called the **Eye of Ra**, the daughter whom the sun god sends out against his enemies. This explains why their festivals tried to calm them with music, dance and beer.",
   "sections": [
    {
     "titre": "The Lady with the Horns",
@@ -1959,6 +1976,7 @@
   "titre": "The Nile: Hapi's Gift, Sobek's Teeth",
   "accroche": "Once a year the river climbed over its banks and made the desert edge green. The same water was full of crocodiles. The Egyptians thanked one god and calmed the other.",
   "duree": 5,
+  "avant": "It almost never rains in Egypt. Without the **Nile** there would be only desert. The Egyptians called the dark, fertile land beside the river **Kemet**, \"the black land\", and the desert **Deshret**, \"the red land\".\n\nTwo gods show the two sides of the river:\n\n- **Hapi** is the flood, generous and round;\n- **Sobek** is the crocodile, strong and feared.\n\nPeople did not worship crocodiles because they liked them. They tried to have a dangerous power on their side. Since the Aswan High Dam was built in the 1960s, the yearly flood no longer reaches the fields.",
   "sections": [
    {
     "titre": "Hapi Arrives",
@@ -2071,6 +2089,7 @@
   "titre": "Bes and Taweret, Guardians of the House",
   "accroche": "One is a bearded dwarf sticking out his tongue. The other is a pregnant hippopotamus with lion's paws. They were among the best loved protectors in Egypt.",
   "duree": 5,
+  "avant": "The great gods had temples, priests and gold. Bes and Taweret had almost no temples of their own, and yet they were in almost every house.\n\nThe reason is simple: birth was dangerous. Many mothers and many small children died, and there was little that doctors could do. People turned to protectors who could frighten away the evil.\n\nThat is why both of them look strange. In Egypt a guardian should be alarming, because the monster on the door is on your side. An **amulet** is a small object that carries this protection on the body.",
   "sections": [
    {
     "titre": "Gods without a Throne",
@@ -2179,6 +2198,7 @@
   "titre": "Heka, the Power Called Magic",
   "accroche": "In Egypt, magic was not a trick and not a sin. It was a force older than people, and gods, doctors and priests all used it.",
   "duree": 5,
+  "avant": "Forget the magician on a stage. In Egypt, magic, religion and medicine were not separate things. A doctor gave a remedy and spoke a spell over it, and the two worked together.\n\nThree words will help:\n\n- **heka**, the power itself, and also a god;\n- **spell**, a text that must be said or written correctly;\n- **amulet**, an object that carries the power.\n\nMagic could be used badly, and we know of a trial about it. But the force itself was neither good nor bad. The creator gave it to people as a weapon to defend themselves.",
   "sections": [
    {
     "titre": "A Force and a God",
@@ -2295,6 +2315,7 @@
   "titre": "Anubis and the Making of a Mummy",
   "accroche": "To live for ever, an Egyptian needed a body. Keeping it took skill, salt, linen and a god with the head of a jackal.",
   "duree": 5,
+  "avant": "Why did the Egyptians keep the bodies of the dead? Because a person was made of several parts, and they needed the body to stay together:\n\n- the **ka**, the life force, which needs food and drink;\n- the **ba**, drawn as a bird with a human head, which can leave the tomb and return;\n- the **akh**, the shining spirit that the dead person hopes to become.\n\nIf the body disappears, the ba has nowhere to return.\n\n**Anubis** watches over this work. In the myth he prepared the first mummy of all, that of **Osiris**.",
   "sections": [
    {
     "titre": "The Black Jackal",
@@ -2409,6 +2430,7 @@
   "titre": "The Weighing of the Heart",
   "accroche": "On one side of the scales lies a human heart. On the other lies a feather. A monster waits to see which way the balance tips.",
   "duree": 5,
+  "avant": "After the funeral, the dead person faces the most important moment of all: a **trial**. The question is not who was rich or powerful, but who lived according to **maat**, truth and justice.\n\nThe members of the court:\n\n- **Osiris**, the judge, king of the dead;\n- **Anubis**, who checks the scales;\n- **Thoth**, who writes down the result;\n- **forty-two** other judges;\n- **Ammit**, who waits.\n\nFor the Egyptians, thought, memory and feelings lived in the **heart**, not in the brain. The heart therefore knows everything that its owner has done.",
   "sections": [
    {
     "titre": "The Hall of Two Truths",
@@ -2523,6 +2545,7 @@
   "titre": "The Twelve Hours of the Night",
   "accroche": "Every evening the sun goes down in the west. What happens before it rises again? The kings of Egypt had the answer painted on the walls of their tombs.",
   "duree": 5,
+  "avant": "Every evening the sun disappears. For the Egyptians it was not simply hidden: **Ra**, the sun god, had grown old and was entering the **Duat**, the world of the dead under the earth.\n\nThere he has to do three things before the morning:\n\n- bring light to the dead;\n- defeat **Apophis**, the giant serpent;\n- become young again by joining with **Osiris**.\n\nThis journey was painted in the tombs of kings in the **Valley of the Kings**, near Thebes, as a kind of map. The dead king hoped to make the same journey and be reborn too.",
   "sections": [
    {
     "titre": "A Map of the Dark",
@@ -2637,6 +2660,7 @@
   "titre": "Life in the Field of Reeds",
   "accroche": "What comes after the judgement? Not clouds, but fields: blue water, tall barley, and work to do. So the Egyptians packed servants for the trip.",
   "duree": 5,
+  "avant": "The dead person has passed the judgement. The heart was as light as the feather, and he or she is now declared **\"true of voice\"**. What next?\n\nThe Egyptians loved their life by the river, and the best they could imagine was more of it: the same fields, but richer, with no hunger, no illness and no tax collector.\n\nThere was only one difficulty. Someone still had to do the work. Rich people did not intend to do it themselves, even after death, and they found a very practical answer, which you can see today in almost every museum.",
   "sections": [
    {
     "titre": "Fields Like Home, Only Better",
@@ -2747,6 +2771,7 @@
   "titre": "Apophis, the Enemy of the Sun",
   "accroche": "He has no temple, no priests who love him and no kind side. Every night he tries to stop the sun, and every night he loses.",
   "duree": 5,
+  "avant": "Most Egyptian gods have two sides. Even **Set**, who killed his brother, is useful, because he defends the sun. **Apophis** is the exception. Nobody prays to him, and nothing good can come from him.\n\nHe stands for **isfet**, the disorder that surrounded the world before creation and that still wants to swallow it.\n\nHe cannot be killed for ever, either. Each night he is defeated, and each night he returns. The Egyptians did not believe in one final battle. For them the world had to be saved again every day.",
   "sections": [
    {
     "titre": "The Serpent in the Dark",
@@ -2859,6 +2884,7 @@
   "titre": "The Pharaoh, a God on Duty",
   "accroche": "He was called Horus, son of Ra and perfect god. He also fell ill, grew old and could be murdered. How did the Egyptians hold both ideas together?",
   "duree": 5,
+  "avant": "Egypt was ruled by kings for about three thousand years. This lesson explains what a king was for.\n\nHe stood between two worlds. For the people, he represented the gods. For the gods, he represented the people. Without him there would be no offerings, and without offerings no order, no **maat**.\n\nThe myth of Osiris gave him his place. The living king is **Horus**, the son who inherits. When he dies, he becomes **Osiris**, and his successor is the new Horus. The person changes, but the role goes on.",
   "sections": [
    {
     "titre": "Horus on the Throne",
@@ -2979,6 +3005,7 @@
   "titre": "The Magicians of the Westcar Papyrus",
   "accroche": "King Khufu, builder of the Great Pyramid, wants to hear a good story. His sons know several, and one of them knows a real magician.",
   "duree": 5,
+  "avant": "Not every Egyptian text is a prayer. The Egyptians also loved good stories, with magic, jokes and surprises, and this is one of the oldest collections that we have.\n\nIt takes place at the court of King **Khufu**, whom the Greeks called Cheops. He ruled around 2600 BC, in the **Fourth Dynasty**, and built the Great Pyramid of Giza. A **dynasty** is a line of kings, often from one family.\n\nA **lector priest** was the priest who read the sacred texts aloud. Since he knew the powerful words, stories made him a magician.",
   "sections": [
    {
     "titre": "A Papyrus without a Beginning",
@@ -3090,6 +3117,7 @@
   "titre": "Setna and the Book of Thoth",
   "accroche": "A prince who loves old writings breaks into a tomb to take a book written by a god. The dead owner is still there, and he likes to play board games.",
   "duree": 5,
+  "avant": "This is a ghost story from the last centuries of ancient Egypt, when Greek kings ruled the country. The hero is a prince of a much earlier time.\n\nThe characters:\n\n- **Setna**, a learned prince who wants a forbidden book;\n- **Naneferkaptah**, a prince of the past, dead in his tomb with the book beside him;\n- **Ahwere**, his wife, and **Merib**, their little boy;\n- **Tabubu**, a beautiful and dangerous woman.\n\nThe book was written by **Thoth**, the god of knowledge. To take it means to steal from a god, and Thoth does not forgive.",
   "sections": [
    {
     "titre": "The Prince Who Read Old Walls",
@@ -3207,6 +3235,7 @@
   "titre": "Imhotep, the Man Who Became a God",
   "accroche": "He served a king and is linked to the first pyramid. More than two thousand years later, sick people came to sleep in his temple and dream of him.",
   "duree": 5,
+  "avant": "Almost all the names in these lessons belong to gods or kings. **Imhotep** was neither. He was a high official, a real person, and much later he was worshipped as a god. In Egypt this was very rare.\n\nHe served King **Djoser**, whose tomb at **Saqqara**, near Memphis, is the first pyramid: six huge steps of stone, built around 2650 BC. Before it, royal tombs were made mostly of mud brick.\n\nThe films have made him a wicked mummy. The Egyptians remembered him as a wise man, a writer and a healer.",
   "sections": [
    {
     "titre": "Beside the King's Name",
@@ -3315,6 +3344,7 @@
   "titre": "How Do We Know Egyptian Myths?",
   "accroche": "No Egyptian ever wrote 'the big book of our myths'. We have to put the stories together from tomb walls, coffins, spells and the notes of Greek visitors.",
   "duree": 5,
+  "avant": "Ancient Egypt lasted so long that Cleopatra lived closer in time to us than to the builders of the Great Pyramid. The myths changed a great deal during that time.\n\nHistorians divide it into large periods:\n\n- the **Old Kingdom**, the age of the pyramids, about 2700 to 2200 BC;\n- the **Middle Kingdom**, about 2050 to 1700 BC;\n- the **New Kingdom**, the age of Ramesses, about 1550 to 1070 BC;\n- the **Late Period**, then the **Greek and Roman** rule.\n\nEach of them left different kinds of texts, on walls, on coffins or on papyrus.",
   "sections": [
    {
     "titre": "Words for the Dead",
@@ -3425,6 +3455,7 @@
   "titre": "Temples and Priests: Serving the God at Home",
   "accroche": "An Egyptian temple was not a place where crowds came to pray together. It was the house of a god, who had to be woken, washed, dressed and fed.",
   "duree": 5,
+  "avant": "The word \"temple\" may make you think of a church or a mosque, a building where believers meet. An Egyptian temple worked in another way.\n\nThe god really lived there, in his **statue**, and needed what a great lord needs: clothes, food, perfume and quiet. In return he kept the world in order. The priests were his servants, and that is what their title meant.\n\nThey did not preach, and most of them had no duty to guide people's lives. What was asked of them was to be **pure** and exact. Officially, every rite was performed in the name of the king.",
   "sections": [
    {
     "titre": "The House of the God",
@@ -3538,6 +3569,7 @@
   "titre": "Festivals: When the Gods Came Out",
   "accroche": "Most days, the gods stayed hidden in the dark. On feast days they travelled in golden boats, and the whole town came to watch, drink and sing.",
   "duree": 5,
+  "avant": "Temples were closed to most people. How could ordinary Egyptians meet their gods, then? At home, with small altars and amulets, and above all during **festivals**.\n\nA festival renewed something: the power of the king, the bond with the dead, the good mood of a dangerous goddess. It was also a holiday, with extra bread, meat and beer.\n\nMany of the feasts in this lesson took place at **Thebes**, the city of the god **Amun**, his wife **Mut** and their son **Khonsu**. Two great temples stand there, **Karnak** and **Luxor**.",
   "sections": [
    {
     "titre": "The God Leaves Home",
@@ -3651,6 +3683,7 @@
   "titre": "Akhenaten and the One Sun",
   "accroche": "A king decides that only one god deserves worship: the disk of the sun. Within a few years of his death, Egypt begins to erase him.",
   "duree": 5,
+  "avant": "For more than a thousand years the Egyptians had honoured hundreds of gods. Around 1350 BC, one king tried to change that.\n\nEgypt was then very rich. The most powerful god was **Amun** of Thebes, and his temple owned land, gold and thousands of workers. Historians still discuss the king's reasons: sincere faith, a wish to weaken those priests, or both.\n\nThe people around him:\n\n- **Nefertiti**, his queen;\n- **Amenhotep III**, his father;\n- **Tutankhamun**, probably his son, who came after him.",
   "sections": [
    {
     "titre": "The Dazzling Disk",
@@ -3765,6 +3798,7 @@
   "titre": "Sacred Animals: Bulls, Cats and Ibises",
   "accroche": "Greek visitors laughed: these people worship cats! The truth is stranger and more interesting, and it left millions of mummies in the sand.",
   "duree": 5,
+  "avant": "Why do so many Egyptian gods have animal heads? The Egyptians did not think that Anubis really looked like a man with a jackal's head. The picture is a kind of writing: it tells you what the god is like.\n\nThere were two kinds of sacred animals:\n\n- the **chosen one**, a single living animal recognised by special marks, such as the bull **Apis**. It lived in a temple and was mourned when it died;\n- the **many**, thousands of ibises, cats or falcons that were raised, mummified and offered to a god as a gift.",
   "sections": [
    {
     "titre": "A God in an Animal",

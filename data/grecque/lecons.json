@@ -5,6 +5,7 @@
     "titre": "From Chaos to the Titans",
     "accroche": "Greek myth opens with an empty gap, then an Earth and a Sky who become parents. Their quarrel ends with a sickle.",
     "duree": 5,
+    "avant": "The Greek gods were not always there. They were born, like people, and they form one huge family with several generations. This lesson tells the first two:\n\n- the **first powers**: Chaos, Gaia (the Earth), Uranus (the Sky). They are parts of the world and persons at the same time;\n- the **Titans**, the twelve children of Gaia and Uranus, among them **Kronos** and **Rhea**.\n\nZeus and the gods of Olympus are not born yet. They will be the third generation. One pattern will return: a father fears his children, and a son takes his place.",
     "sections": [
       {
         "titre": "First There Was Chaos",
@@ -116,6 +117,7 @@
     "titre": "Kronos and the Birth of Zeus",
     "accroche": "A king swallows his own children for fear of losing his throne, until their mother hides the youngest and gives him a stone instead.",
     "duree": 5,
+    "avant": "Here is the family so far. **Gaia**, the Earth, and **Uranus**, the Sky, had twelve children, the **Titans**. Uranus hated some of his other children and kept them inside the Earth. The youngest Titan, **Kronos**, wounded his father with a sickle and took power.\n\nKronos and his sister **Rhea** now have children of their own. These children are the first **Olympians**, the gods who will later live on Mount Olympus.\n\nMarriages between brother and sister are common among the first gods. There was simply nobody else, and the Greeks did not take them as a model for humans.",
     "sections": [
       {
         "titre": "A Prophecy at the Table",
@@ -229,6 +231,7 @@
     "titre": "The War of the Titans",
     "accroche": "For ten years two generations of gods fought for the universe, until three monsters with a hundred hands entered the battle.",
     "duree": 5,
+    "avant": "Two families of gods are about to fight. They are in fact parents and children.\n\n- The **Titans** are the older generation, children of Earth and Sky. Their leader is **Kronos**, and most of them take his side.\n- The **Olympians** are the younger generation: **Zeus**, his brothers **Poseidon** and **Hades**, and his sisters **Hera**, **Demeter** and **Hestia**.\n\nKronos had swallowed his children, except Zeus, who was hidden and later freed the others. The war decides which generation will rule. Each side has its mountain: Othrys for the Titans, Olympus for the gods.",
     "sections": [
       {
         "titre": "Ten Years of Stalemate",
@@ -335,6 +338,7 @@
     "titre": "Prometheus and Pandora",
     "accroche": "A Titan deceives Zeus twice for the sake of humans. Zeus answers with chains, an eagle and the most dangerous of gifts.",
     "duree": 5,
+    "avant": "The Olympians have won the war against the Titans, and **Zeus** is king. Now another question arises: what is the place of humans?\n\n**Prometheus** belongs to the family of the Titans. His father was Iapetus, a Titan, and his brothers are **Atlas**, who holds up the sky, and **Epimetheus**. Their names say who they are: Prometheus thinks before, Epimetheus thinks afterwards.\n\nFor the Greeks this story explained several facts of life: why people sacrifice animals in a certain way, why they have fire, and why life is hard.",
     "sections": [
       {
         "titre": "The Trick at Mecone",
@@ -451,6 +455,7 @@
     "titre": "Zeus and Hera",
     "accroche": "The king and queen of the gods are bound by a marriage full of broken vows, anger and quarrels, which never comes to an end.",
     "duree": 5,
+    "avant": "The gods in this lesson are the **Olympians**, named after Mount Olympus, the highest mountain in Greece. The usual number is twelve, but the list varies a little.\n\nThey are immortal, very powerful and very human in their feelings. They love, lie, quarrel and hold grudges. The Greeks did not expect them to be good examples. They expected them to be strong, and to be honoured.\n\n**Zeus** and **Hera** are the king and queen. They are also brother and sister, both children of Kronos and Rhea.",
     "sections": [
       {
         "titre": "The King of the Sky",
@@ -572,6 +577,7 @@
     "titre": "Poseidon",
     "accroche": "The god who rules the sea and shakes the earth does not forget an insult, and sailors who anger him may never reach home.",
     "duree": 5,
+    "avant": "After the war against the Titans, three brothers shared the world by drawing lots:\n\n- **Zeus** received the sky;\n- **Poseidon** received the sea;\n- **Hades** received the world of the dead.\n\nThe earth and Mount Olympus belonged to all of them. Poseidon is therefore almost the equal of Zeus, and he remembers it.\n\nGreece is a land of coasts, islands and earthquakes. Almost everyone depended on the sea, and nobody could control it. A god as moody as this one made sense.",
     "sections": [
       {
         "titre": "Lord of the Sea",
@@ -686,6 +692,7 @@
     "titre": "Hades and Persephone",
     "accroche": "The ruler of the dead carries off a young goddess, and her mother's grief leaves the earth barren. The Greeks told this story to explain winter.",
     "duree": 5,
+    "avant": "Three gods matter here:\n\n- **Hades**, king of the dead, brother of Zeus;\n- **Demeter**, goddess of grain and harvest, their sister;\n- **Persephone**, daughter of Demeter and Zeus, often called **Kore**, \"the girl\".\n\nThe family tie makes the story harder: Hades is the uncle of the young woman whom he takes, and Zeus, her father, has agreed to it without telling her mother.\n\nFor the Greeks, this was a story about seasons, but also about marriage. A young girl left home for a husband chosen by her father, and her mother lost her.",
     "sections": [
       {
         "titre": "The Unseen One",
@@ -807,6 +814,7 @@
     "titre": "Athena",
     "accroche": "The goddess of wisdom and strategy was born fully armed from the head of Zeus, and she became the great protector of heroes.",
     "duree": 5,
+    "avant": "Athena is one of the twelve **Olympians** and a daughter of **Zeus**. She is one of three goddesses who never marry, with Artemis and Hestia.\n\nShe shares war with her half-brother **Ares**, but they are very different. Ares is fury and blood. Athena is strategy, the war of someone who thinks and who fights to protect a city.\n\nOne city above all: **Athens**. The Parthenon, the great temple on its hill, was hers. Her name and the city's name go together, although nobody knows for certain which came first.",
     "sections": [
       {
         "titre": "A Swallowed Mother",
@@ -922,6 +930,7 @@
     "titre": "Apollo and Artemis",
     "accroche": "Twins born on a tiny island, both armed with deadly bows. Apollo brings music and prophecy, and Artemis rules over the wild.",
     "duree": 5,
+    "avant": "We are now with the second generation of Olympians, the children of **Zeus**. Their mother is not Hera, his wife, but **Leto**, the daughter of two Titans. This is a constant source of trouble: **Hera** cannot punish Zeus, so she pursues the women and their children.\n\nThe twins share the bow, and both can send sudden death from far away. Otherwise they are opposites. **Apollo** belongs to the city, with music, medicine and oracles. **Artemis** belongs to the forest, with animals, hunting and young girls before marriage.",
     "sections": [
       {
         "titre": "Nowhere to Give Birth",
@@ -1035,6 +1044,7 @@
     "titre": "Aphrodite, Ares and Hephaestus",
     "accroche": "The goddess of love is married to the lame smith and loves the god of war, until her husband sets a trap with a golden net.",
     "duree": 5,
+    "avant": "Three Olympians form the best known love triangle of Greek myth:\n\n- **Aphrodite**, goddess of love and desire;\n- **Hephaestus**, her husband, god of fire and metalwork, who walks with a limp;\n- **Ares**, her lover, god of war, a son of Zeus and Hera.\n\nThe Greeks loved to laugh at these stories, but they took the powers behind them seriously. Desire, war and fire are three forces that people need and cannot really control.\n\nThe Romans called them **Venus**, **Vulcan** and **Mars**.",
     "sections": [
       {
         "titre": "Born from the Foam",
@@ -1151,6 +1161,7 @@
     "titre": "Hermes and Dionysus",
     "accroche": "One god steals fifty cows on the day of his birth, and the other is born twice. Both are sons of Zeus.",
     "duree": 5,
+    "avant": "These two are the last to join the **Olympians**, and both are sons of **Zeus** by mothers who are not Hera.\n\n- **Hermes** is the son of Maia, a nymph. A **nymph** is a minor goddess of nature, who lives in a spring, a tree or a mountain.\n- **Dionysus** is the son of **Semele**, a mortal princess of Thebes. He is the only one of the great Olympians with a human mother.\n\nBoth cross borders. Hermes moves between gods, humans and the dead. Dionysus makes people step out of themselves, with wine, theatre and ecstasy.",
     "sections": [
       {
         "titre": "The Busiest First Day Ever",
@@ -1270,6 +1281,7 @@
     "titre": "Perseus",
     "accroche": "A child set adrift in a chest, a rash promise made at a feast, and a head that turns people to stone: the story of the first great monster-slayer of Greek myth.",
     "duree": 5,
+    "avant": "We leave the gods for the **heroes**. In Greek, a hero is not simply a brave person. He is a human being of an earlier age, often the child of a god and a mortal, who does what nobody else can do. Unlike the gods, he dies.\n\nPerseus is one of the oldest. His father is **Zeus**, his mother **Danae** is a princess of **Argos**, a city in southern Greece.\n\nHis enemy is **Medusa**, one of three sisters called the **Gorgons**. She is the only one of the three who can die.",
     "sections": [
       {
         "titre": "A Prophecy and a Shower of Gold",
@@ -1386,6 +1398,7 @@
     "titre": "Heracles and the Twelve Labours",
     "accroche": "The strongest of men was pursued by a goddess from the cradle. Twelve labours that seemed impossible led him to a place among the gods.",
     "duree": 5,
+    "avant": "Heracles is the most famous Greek **hero**. He is also a great-grandson of Perseus, so both his mother's family and his father, **Zeus**, connect him to the gods.\n\nHis name means \"glory of Hera\", which sounds strange, because **Hera** hates him. He is living proof that her husband was unfaithful. Yet her persecution forces him to become what he is.\n\nA **labour** here is a task done for someone else. His master is his cousin **Eurystheus**, a weak and frightened king, and Heracles serves him to be cleansed of a crime.",
     "sections": [
       {
         "titre": "Born Under Hera's Glare",
@@ -1503,6 +1516,7 @@
     "titre": "Theseus and the Minotaur",
     "accroche": "A sword hidden under a rock, a road held by murderous bandits and a labyrinth with a monster at its centre: these are the trials of Theseus, hero of Athens.",
     "duree": 5,
+    "avant": "Theseus is the great hero of **Athens**. The Athenians saw him as their national king, who had joined the small towns of their region into one city.\n\nAt the start of the story, Athens is not free. It must obey **Minos**, king of **Crete**, a rich island in the south with a powerful fleet.\n\nIn the palace of Minos lives the **Minotaur**, half man and half bull. The queen, Pasiphae, gave birth to him after the god Poseidon punished her husband. **Daedalus**, a brilliant craftsman, built the labyrinth to hide him.",
     "sections": [
       {
         "titre": "The Sword Under the Rock",
@@ -1619,6 +1633,7 @@
     "titre": "Jason and the Argonauts",
     "accroche": "A man with one sandal, a ship with a speaking beam and a crew of famous heroes set out to win the Golden Fleece. Their adventure ends in tragedy.",
     "duree": 5,
+    "avant": "This is one of the oldest Greek adventure stories. Homer already mentions the ship, the **Argo**, as famous. The crew are called the **Argonauts**, \"the sailors of the Argo\".\n\nThe story takes place one generation before the Trojan War, and many of the sailors are heroes with stories of their own, or fathers of the heroes of Troy.\n\nThey sail to **Colchis**, at the far end of the Black Sea, in modern Georgia. For the Greeks this was the edge of the world. There lives **Medea**, a princess, granddaughter of the Sun, who knows magic.",
     "sections": [
       {
         "titre": "The Man with One Sandal",
@@ -1734,6 +1749,7 @@
     "titre": "The Road to Troy",
     "accroche": "A wedding, a golden apple and three goddesses who all claim it: this is how the Greeks explained the origin of their most famous war.",
     "duree": 5,
+    "avant": "**Troy** was a rich city on the coast of modern Turkey, near the strait that leads towards the Black Sea. Its king is **Priam**, and his sons include **Hector** and **Paris**.\n\nOn the other side stand the Greeks, whom Homer calls **Achaeans**. They are not one country but many small kingdoms:\n\n- **Agamemnon**, king of Mycenae, commands them;\n- **Menelaus**, his brother, is king of Sparta;\n- **Achilles** is the best fighter and **Odysseus** the cleverest.\n\nThe gods also take sides, for reasons that you will soon understand.",
     "sections": [
       {
         "titre": "An Apple at the Wedding",
@@ -1849,6 +1865,7 @@
     "titre": "The Wrath of Achilles",
     "accroche": "In the tenth year of the siege, the best warrior of the Greeks stops fighting because of a quarrel, and thousands die as a result. This is the episode Homer chose to tell.",
     "duree": 5,
+    "avant": "The war at **Troy** has already lasted nine years. The Greeks live in a camp beside their ships, and the city still stands.\n\nThe two sides:\n\n- the **Greeks**: Agamemnon, their commander; Achilles, the best warrior, with his close friend **Patroclus**; Odysseus and Ajax;\n- the **Trojans**: King **Priam**, his son **Hector**, their defender, and Hector's wife **Andromache**.\n\nFor these warriors, honour can be seen. It is measured in gifts and prizes given in front of everyone. To take a man's prize is to say in public that he is worth nothing.",
     "sections": [
       {
         "titre": "The Quarrel",
@@ -1965,6 +1982,7 @@
     "titre": "The Fall of Troy",
     "accroche": "After ten years of war the walls of Troy still stand, until the Greeks leave a gift in front of them.",
     "duree": 5,
+    "avant": "The *Iliad* ends with the funeral of **Hector**, the best of the Trojans. Achilles, who killed him, knows that he himself will die soon. The war is not over.\n\nThe rest of the story does not come from Homer's *Iliad*. Other poems told it, but most of them are lost, and we know them through summaries and through later authors, above all the Roman poet **Virgil**, who wrote in the first century BC.\n\nStrength has failed for ten years. From now on, cunning takes over, and the man of cunning is **Odysseus**.",
     "sections": [
       {
         "titre": "The Death of Achilles",
@@ -2082,6 +2100,7 @@
     "titre": "The Long Way Home",
     "accroche": "After the fall of Troy, Odysseus sets sail for home. The journey takes him ten years, costs him all his ships and demands all his cunning.",
     "duree": 5,
+    "avant": "**Odysseus** is the king of **Ithaca**, a small island in the west of Greece. He invented the wooden horse that ended the Trojan War. Now he only wants to go home.\n\nThree people are waiting for him: his wife **Penelope**, his son **Telemachus**, who was a baby when he left, and his old father **Laertes**.\n\nAmong the gods, **Athena** protects him, and **Poseidon** pursues him. In this world a stranger is protected by Zeus: a host must feed a guest before asking his name. Most of the monsters in this story are, first of all, terrible hosts.",
     "sections": [
       {
         "titre": "A Kingdom Under Siege",
@@ -2202,6 +2221,7 @@
     "titre": "Cadmus and the Founding of Thebes",
     "accroche": "A prince sent to find his lost sister ends by founding a city, where armed men grow from the teeth of a dragon. The history of Thebes begins in blood.",
     "duree": 5,
+    "avant": "**Thebes** was one of the great cities of Greece, in a region called **Boeotia**, north of Athens. The Athenians put many Theban stories on stage, perhaps because terrible things are easier to watch when they happen to the neighbours.\n\nThis lesson begins a family history that continues in the next two. The line runs from **Cadmus**, the founder, to **Oedipus** and his children.\n\nCadmus himself is not Greek. He comes from **Phoenicia**, in modern Lebanon. The Greeks said that he brought them the alphabet, and it is true that their letters come from the Phoenicians.",
     "sections": [
       {
         "titre": "Follow the Cow",
@@ -2307,6 +2327,7 @@
     "titre": "The Fate of Oedipus",
     "accroche": "Oedipus did everything he could to escape the fate announced to him, and each of his steps brought him closer to it.",
     "duree": 5,
+    "avant": "Oedipus belongs to the royal family of **Thebes**. He is a descendant of **Cadmus**, who founded the city after killing a dragon sacred to Ares, and misfortune has followed the family ever since.\n\nIn Greek stories an **oracle** is the answer of a god, usually **Apollo** at Delphi. It is always true. The people who receive it are free to act, but whatever they do leads to the same place.\n\nThe Greeks who watched this play already knew the ending. The tension comes from something else: we know what Oedipus does not know.",
     "sections": [
       {
         "titre": "The Prophecy",
@@ -2412,6 +2433,7 @@
     "titre": "The Seven against Thebes",
     "accroche": "Two brothers claim one throne under their father's curse. Seven champions march against a city with seven gates, and almost none of them returns.",
     "duree": 5,
+    "avant": "**Oedipus**, king of Thebes, killed his father and married his mother without knowing it. When he learned the truth, he blinded himself. Before leaving, he cursed his sons.\n\nHe has four children:\n\n- **Eteocles** and **Polynices**, the two sons;\n- **Antigone** and **Ismene**, the two daughters.\n\nTheir uncle **Creon**, the brother of Oedipus's wife, is always close to power. The wall of Thebes has seven gates, which explains the seven champions of the title. Watch Antigone: the last part of the story belongs to her.",
     "sections": [
       {
         "titre": "A Throne Split in Two",
@@ -2515,6 +2537,7 @@
     "titre": "The House of Atreus",
     "accroche": "A family marked by a curse, in which a throne is won by trickery, a father is served the flesh of his sons and a king returning from war is killed in his bath.",
     "duree": 5,
+    "avant": "This is the royal family of **Mycenae**, a powerful city in southern Greece. You already know two of its members: **Agamemnon**, the leader of the Greeks at Troy, and his brother **Menelaus**, the husband of Helen.\n\nThe family line is short but full of crimes:\n\n- **Tantalus**, the ancestor;\n- **Pelops**, his son, who gave his name to the Peloponnese;\n- **Atreus** and **Thyestes**, the sons of Pelops, two brothers who hate each other;\n- **Agamemnon**, the son of Atreus, and **Aegisthus**, the son of Thyestes.\n\nIn this family every crime answers an earlier one.",
     "sections": [
       {
         "titre": "Tantalus and the Winged Horses",
@@ -2616,6 +2639,7 @@
     "titre": "Orestes and the Furies",
     "accroche": "A god orders a son to kill his own mother. If he obeys, the Furies will pursue him; if he refuses, the god will punish him. The way out is a trial.",
     "duree": 5,
+    "avant": "**Agamemnon** came home from Troy and was killed by his wife **Clytemnestra** and her lover **Aegisthus**. She had a reason: before the war he had sacrificed their daughter **Iphigenia** to get a good wind.\n\nTheir other children, **Orestes** and **Electra**, are now caught between two duties. A son must avenge his father. A son must not kill his mother.\n\nThe **Furies**, or Erinyes, are very old goddesses who punish people who shed the blood of their own family. They are older than Zeus, and they do not accept excuses.",
     "sections": [
       {
         "titre": "The Son Who Came Home",
@@ -2728,6 +2752,7 @@
     "titre": "The War with the Giants",
     "accroche": "The gods have won their earlier wars. An oracle now warns them that they cannot win the next one unless a mortal fights at their side.",
     "duree": 5,
+    "avant": "Do not confuse the three great wars of the gods:\n\n- the war against the **Titans**, the older generation of gods, won by Zeus;\n- the war against the **Giants**, in this lesson;\n- the fight against **Typhon**, a single enormous monster.\n\nThe Giants are children of **Gaia**, the Earth, and that makes them relatives of the gods. Gaia had helped Zeus against Kronos. Now she is angry with him.\n\nIn the oldest pictures they look like armed warriors. Later artists gave them snakes instead of legs.",
     "sections": [
       {
         "titre": "Sons of the Earth",
@@ -2850,6 +2875,7 @@
     "titre": "Atalanta and the Boar of Calydon",
     "accroche": "A king forgets one goddess in his harvest offering. She sends a monstrous boar, and among the hunters who answer the call, a woman is the first to wound it.",
     "duree": 5,
+    "avant": "This story takes place one generation before the Trojan War. A great hunt brings together heroes from all over Greece, and many of them also sailed with Jason.\n\nIt happens in **Calydon**, a city in western Greece. The royal family:\n\n- King **Oeneus** and Queen **Althaea**;\n- their son **Meleager**;\n- the brothers of Althaea, proud men who do not accept a woman among the hunters.\n\n**Artemis**, goddess of wild animals, sends the monster. In Greek myth a forgotten offering is a serious insult, even when it was only a mistake.",
     "sections": [
       {
         "titre": "Raised by a Bear",
@@ -2981,6 +3007,7 @@
     "titre": "Bellerophon, Pegasus and the Chimera",
     "accroche": "The winged horse and the monster are famous. The rest of the story includes a dream in a temple, a letter carrying a death order and a hero who ends up hated by the gods.",
     "duree": 5,
+    "avant": "Bellerophon is a hero of the older generation, before the Trojan War. Homer tells his story in the *Iliad* through his grandson **Glaucus**, who fights on the Trojan side.\n\nTwo animals make him famous:\n\n- **Pegasus**, the winged horse, born from the neck of Medusa when Perseus cut off her head;\n- the **Chimera**, a mix of lion, goat and snake that breathes fire, a child of the monsters Typhon and Echidna.\n\nThe Greek word for the danger that waits for him is **hubris**: going beyond the limits set for a human being.",
     "sections": [
       {
         "titre": "A Stranger with a Past",
@@ -3107,6 +3134,7 @@
     "titre": "Asclepius, the Healer Who Went Too Far",
     "accroche": "His skill in medicine was so great that the dead began to return to life. Hades complained, and Zeus reached for his thunderbolt.",
     "duree": 5,
+    "avant": "Asclepius is the son of **Apollo**, who is himself a god of healing and of sudden disease. His mother **Coronis** is mortal, so at first he is a hero, not a god.\n\nIn the Greek world the line between gods and humans is death. Gods never die, and humans always do. A doctor who can bring back the dead removes that line, and two gods have reasons to object: **Hades**, who loses his subjects, and **Zeus**, who guards the order of the world.\n\nHis sign is a staff with one snake around it. Many medical organisations still use it.",
     "sections": [
       {
         "titre": "Born from the Fire",
@@ -3236,6 +3264,7 @@
     "titre": "Eros and Psyche",
     "accroche": "A young woman may live with her husband in a palace on one condition, that she never see him. One night she lights a lamp.",
     "duree": 5,
+    "avant": "The three main characters:\n\n- **Psyche**, a mortal princess, the youngest of three sisters;\n- **Eros**, the god of desire, whom the Romans call Cupid;\n- **Aphrodite**, his mother, the Roman Venus, who is jealous of a girl praised for her beauty.\n\nThe story looks like a fairy tale, with a mysterious husband, jealous sisters and impossible tasks. Tales such as Beauty and the Beast are often compared with it.\n\nIt comes late in ancient literature and was written in Latin. The names of the gods change, but the family remains the same.",
     "sections": [
       {
         "titre": "A Late and Latin Tale",
@@ -3354,6 +3383,7 @@
     "titre": "How We Know the Myths",
     "accroche": "No Greek ever opened a holy book to find the true story of Zeus. The myths reach us through poets, painters, scholars and travellers, and they do not always agree.",
     "duree": 5,
+    "avant": "The Greeks had no Bible. No priest could say that one version of a myth was right and all the others wrong. A poet was free to change a story, as long as people recognised it.\n\nSome dates help:\n\n- **Homer** and **Hesiod**: about 700 BC;\n- the great **tragedies** in Athens: the fifth century BC;\n- the handbook of **Apollodorus**: probably the first or second century AD;\n- **Ovid**, a Roman: about the time of the emperor Augustus.\n\nAbout eight centuries separate the first from the last. When the versions differ, both can be ancient.",
     "sections": [
       {
         "titre": "Singers Before Writers",
@@ -3461,6 +3491,7 @@
     "titre": "Sacrifice and Festivals",
     "accroche": "A procession, a fire on an altar, the smell of roasting meat. For the Greeks, honouring the gods often ended with a shared meal.",
     "duree": 5,
+    "avant": "The other lessons tell what the Greeks said about the gods. This one shows what they did for them.\n\nGreek religion was not mainly about belief. It was about **acts**: prayers, gifts, processions and above all **sacrifice**, the offering of an animal. It took place outside, at an **altar** in front of the temple. The temple itself was the house of the statue.\n\nReligion and city life were one thing. A festival was a holy day, a public meal, a contest and a holiday at the same time. For many people it was also one of the few occasions to eat meat.",
     "sections": [
       {
         "titre": "The Trick at Mecone",
@@ -3563,6 +3594,7 @@
     "titre": "Delphi and the Oracles",
     "accroche": "Kings and cities climbed to Delphi with one question. The answer was often clear only when it was too late.",
     "duree": 5,
+    "avant": "**Delphi** stands on a mountainside in central Greece. The Greeks called it the navel of the world, because two eagles sent by Zeus from the two ends of the earth had met there.\n\nThe god of the place is **Apollo**, who knows the will of his father Zeus. He does not speak directly. He speaks through a woman, the **Pythia**.\n\nPeople did not only ask about the future. Cities asked whether to found a colony, change a law or go to war. The answer had authority, and it was often open to more than one reading.",
     "sections": [
       {
         "titre": "Apollo's Seat",
@@ -3676,6 +3708,7 @@
     "titre": "The Mysteries of Eleusis",
     "accroche": "Thousands of people saw something at Eleusis that changed how they thought about death. They kept the secret so well that we still do not know it.",
     "duree": 5,
+    "avant": "In Greek, a **mystery** is not a puzzle. It is a secret rite, open only to those who have been prepared for it, the **initiates**.\n\nMost Greek religion was public and concerned this life. The Mysteries were different: people chose to take part, as individuals, and they hoped for something after death.\n\nThey rest on the story of two goddesses. **Demeter** makes the grain grow. Her daughter **Persephone** was carried off to the land of the dead and comes back every year. Women, slaves and foreigners who spoke Greek could take part too.",
     "sections": [
       {
         "titre": "A Mother's Search",
@@ -3779,6 +3812,7 @@
     "titre": "The House of Hades",
     "accroche": "Where does a person go after the last breath? The Greeks gave several answers, and they did not all fit together.",
     "duree": 5,
+    "avant": "**Hades** is the name of a god and also the name of his kingdom, the land of the dead. It is not hell. Most of the dead are neither punished nor rewarded: they are shadows, with no strength and little joy.\n\nSome names will help:\n\n- **Styx** and **Acheron**, rivers of the underworld;\n- **Charon**, the ferryman;\n- **Cerberus**, the dog at the gate;\n- **Tartarus**, the deepest pit, for a few great criminals;\n- the **Elysian Fields**, for a few chosen heroes.\n\nIdeas changed over time, so ancient authors do not all draw the same map.",
     "sections": [
       {
         "titre": "A Shadow Called Psyche",

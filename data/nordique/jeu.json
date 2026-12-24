@@ -189,5 +189,15 @@
     "etude": "mimir-brindley",
     "vitrine": "c-valkyrie-and-raven-b69a",
     "toutes": "ases-frolich"
+  },
+  "familles": {
+    "Aesir": "The main family of gods, who live in Asgard with Odin.",
+    "Vanir": "The second family of gods, linked to wealth, fertility and magic.",
+    "Giant": "The jotnar, older than the gods: their rivals, and often their relatives.",
+    "Dwarf": "Smiths who live in stone and make the treasures of the gods.",
+    "Norn": "The women who decide fate, for gods and humans alike.",
+    "Human": "Mortal men and women, kings, heroes and outlaws.",
+    "Creature": "Animals, monsters and the restless dead.",
+    "Other": "Beings who do not fit into one of the great families."
   }
 }

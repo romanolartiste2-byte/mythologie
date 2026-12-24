@@ -192,5 +192,15 @@
     "etude": "mnemosyne-rossetti",
     "vitrine": "medusa-caravaggio",
     "toutes": "titans-cornelis"
+  },
+  "familles": {
+    "Primordial": "The first powers: parts of the world and persons at the same time.",
+    "Titan": "The generation before Zeus, children of Earth and Sky, and their own children.",
+    "Olympian": "The great gods of Mount Olympus, the family of Zeus.",
+    "God": "Other gods, who are honoured but do not usually sit among the twelve.",
+    "Hero": "Humans of an earlier age, often with a god among their ancestors.",
+    "Mortal": "Men and women caught in the stories of gods and heroes.",
+    "Monster": "Dangerous beings, many of them born of older monsters or of the Earth.",
+    "Other": "Nymphs, a centaur and a witch: neither great gods nor ordinary mortals."
   }
 }

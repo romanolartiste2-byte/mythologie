@@ -366,6 +366,12 @@ img.nb{filter:url(#t-or)}img.t-feu{filter:url(#t-feu)}img.t-glace{filter:url(#t-
 .carte-in .q{font-size:1.25rem;font-weight:700}
 .btn.suiv{width:100%;margin-top:22px;font-size:1.1rem}
 .retenir li{margin-bottom:10px;font-size:1.1rem}
+.carte-in .para li{font-size:1.12rem;line-height:1.6;margin-bottom:6px}
+.qui{margin:18px 0 0}.qui h3{margin:0 0 2px}.qui .fam{margin:0 0 10px;font-size:1rem;color:var(--mute)}
+.qui ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.qui li{display:flex;align-items:center;gap:12px;margin:0;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--bg2)}
+.qui .av-px{width:56px;height:56px;flex:none;border-radius:8px}
+.qui b,.qui small{display:block}.qui small{color:var(--mute);line-height:1.35}
 .fin-l{text-align:center;padding:26px 18px;border-radius:12px;border:1px solid var(--line);background:var(--bg2)}
 .fin-l.gagne{border-color:var(--sys);box-shadow:0 0 30px rgba(var(--sysrgb),.2)}
 .fin-l .score{font:700 48px var(--serif);color:var(--gold2);margin:6px 0}
