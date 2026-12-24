@@ -135,7 +135,7 @@
    "nom": "Apshait",
    "rarete": "common",
    "type": "creature",
-   "texte": "\"Away from me, you with parted lips!\" cries the dead man to this gnawing pest, claiming to be Khnum. Late copies draw it as a beetle.",
+   "texte": "\"Away from me, you with parted lips!\" cries the dead man to this gnawing pest, claiming to be Khnum. Some copies draw it as a beetle.",
    "source": "Book of the Dead, chapter 36",
    "icone": "ant",
    "bonus": "dmg"
@@ -145,7 +145,7 @@
    "nom": "The Eater of the Ass",
    "rarete": "rare",
    "type": "creature",
-   "texte": "This serpent bites into the back of a donkey, an animal that here stands for the sun god; the dead man arrives to drive it off with a spear.",
+   "texte": "This serpent bites into the back of a donkey, an animal that may here stand for the sun god; the dead man arrives to drive it off with a spear.",
    "source": "Book of the Dead, chapter 40",
    "icone": "donkey",
    "bonus": "dmg"
@@ -1845,7 +1845,7 @@
    "nom": "Horus of Behdet",
    "rarete": "epic",
    "type": "god",
-   "texte": "He became a winged sun disc and drove the enemies of Ra down the river. Thoth then ordered that disc carved over every temple door.",
+   "texte": "He became a winged sun disc and drove the enemies of Ra down the river. Ra then ordered that disc carved over every temple door.",
    "source": "Legend of the Winged Disc, temple of Edfu",
    "icone": "winged-emblem",
    "bonus": "dmg"
@@ -2005,7 +2005,7 @@
    "nom": "He Who Is on His Mountain",
    "rarete": "uncommon",
    "type": "god",
-   "texte": "From the cliffs above the cemeteries Anubis watches as a black canine. His title is stamped on tomb seals beside nine bound captives.",
+   "texte": "From the cliffs above the cemeteries Anubis watches as a black canine. His image is stamped on tomb seals above nine bound captives.",
    "source": "Seals of the Valley of the Kings; offering formulas",
    "icone": "sitting-dog",
    "bonus": "crit"
@@ -3045,7 +3045,7 @@
    "nom": "King Menkaure",
    "rarete": "common",
    "type": "hero",
-   "texte": "Statues from his pyramid temple show him walking beside Hathor and goddesses of the provinces, all of them carved with the same calm face.",
+   "texte": "Statues from his pyramid temple show him walking beside Hathor and figures of the provinces, all of them carved with the same calm face.",
    "source": "Triads of Menkaure, valley temple at Giza",
    "icone": "two-shadows",
    "bonus": "coeur"
@@ -4105,7 +4105,7 @@
    "nom": "Little Merib",
    "rarete": "common",
    "type": "hero",
-   "texte": "The boy leaned over the side of the royal boat and fell into the Nile. It was the first punishment for the stolen book.",
+   "texte": "The boy stepped out from under the awning of the royal boat and fell into the Nile. It was the first punishment for the stolen book.",
    "source": "Setna I, Papyrus Cairo 30646",
    "icone": "drowning",
    "bonus": "coeur"
@@ -4235,7 +4235,7 @@
    "nom": "The Prince's Puppy",
    "rarete": "uncommon",
    "type": "creature",
-   "texte": "A crocodile, a snake or a dog would kill him, said the fates. The boy still asked for a puppy, and the king gave in.",
+   "texte": "A crocodile, a snake or a dog would kill him, said the fates. Later the boy asked for a puppy, and the king gave in.",
    "source": "Tale of the Doomed Prince, Papyrus Harris 500",
    "icone": "sitting-dog",
    "bonus": "coeur"
@@ -4905,7 +4905,7 @@
    "nom": "Crocodilopolis",
    "rarete": "uncommon",
    "type": "place",
-   "texte": "Strabo watched a tame crocodile being fed with cake, meat and a honey drink. It then swam off across the lake, where the next visitor was waiting.",
+   "texte": "Strabo watched a tame crocodile being fed with cake, meat and a honey drink. It then swam across the lake, and when another visitor came, the priests ran round to feed it again.",
    "source": "Strabo 17.1.38",
    "icone": "croc-jaws",
    "bonus": "astuce"
@@ -4925,7 +4925,7 @@
    "nom": "The Temple of Seven Chapels",
    "rarete": "rare",
    "type": "place",
-   "texte": "At Abydos, Seti I gave seven gods a room each, side by side, and took the seventh chapel for himself.",
+   "texte": "At Abydos, Seti I gave six gods a room each, side by side, and took the seventh chapel for himself.",
    "source": "Temple of Seti I, Abydos",
    "icone": "temple-gate",
    "bonus": "xp"
@@ -5515,7 +5515,7 @@
    "nom": "The Golden Throne",
    "rarete": "rare",
    "type": "object",
-   "texte": "On its back the queen rubs perfume on the king's arm. Above them shines the Aten, although this king brought back the old gods.",
+   "texte": "On its back the queen rubs perfume on the king's shoulder. Above them shines the Aten, although this king brought back the old gods.",
    "source": "Tomb KV62; Carter no. 91",
    "icone": "stone-throne",
    "bonus": "coeur"
@@ -5895,7 +5895,7 @@
    "nom": "Athanasius Kircher",
    "rarete": "uncommon",
    "type": "hero",
-   "texte": "He turned a royal name on an obelisk into a long secret prophecy. Yet he was right that Coptic comes from the language of the pharaohs.",
+   "texte": "He turned a royal title on an obelisk into a long mystical message. Yet he was right that Coptic comes from the language of the pharaohs.",
    "source": "Kircher, Oedipus Aegyptiacus (1652-1654)",
    "icone": "maze",
    "bonus": "astuce"
@@ -8031,1105 +8031,2589 @@
   }
  ],
  "vues": {
-  "great-cat-of-heliopolis": [
-   "p-reharakhty-stela",
-   "Ra, named on this card",
+  "ushabti-spell": [
+   "i-hekaemsaf-shabti",
+   "A shabti, the helper figure that answers for its owner",
    "e"
   ],
-  "eternal-devourer": [
-   "p-reharakhty-stela",
-   "Ra, named on this card",
-   "e"
+  "mouth-of-the-dead": [
+   "v3-mouth-set-peseshkaf",
+   "Tool set for the Opening of the Mouth ritual"
+  ],
+  "spell-of-remembering-the-name": [
+   "q-khufu-cartouche",
+   "A carved royal name: a name kept its owner alive"
+  ],
+  "palette-of-thoth": [
+   "i-scribe-and-thoth-baboon",
+   "A scribe with the baboon of Thoth, patron of writing"
+  ],
+  "ka-appeased": [
+   "v3-ka-arms-dish",
+   "Libation dish shaped like the raised arms of the ka sign"
+  ],
+  "all-chapters-in-one": [
+   "h-bennu-papyrus",
+   "A Book of the Dead papyrus (it shows chapter 100, not 64)"
   ],
   "crown-of-justification": [
    "p-atum-stela",
-   "Atum, named on this card",
+   "A stela honouring Atum, who places the wreath"
+  ],
+  "no-love-there": [
+   "v3-osiris-green",
+   "Osiris, who makes this complaint"
+  ],
+  "no-limb-without-a-god": [
+   "v5-chantress-coffin",
+   "A coffin covered in gods around the body"
+  ],
+  "head-not-cut-off": [
+   "v3-atef-osiris",
+   "The head of Osiris, wearing his crown"
+  ],
+  "soul-returns-to-body": [
+   "i-ptolemaic-ba-bird",
+   "A ba-bird, the soul as a human-headed bird",
+   "e"
+  ],
+  "body-that-never-rots": [
+   "l-anubis-bier",
+   "Anubis preserving a mummy on its bier"
+  ],
+  "spell-against-second-death": [
+   "i-mummies-at-tomb-door",
+   "Rites at the tomb meant to let the dead live again"
+  ],
+  "awakening-headrest": [
+   "v3-headrest",
+   "A headrest amulet, the object this chapter is for",
+   "e"
+  ],
+  "not-walking-upside-down": [
+   "v3-model-butchers",
+   "Proper food being prepared, so the dead need not eat filth"
+  ],
+  "not-boiled-in-water": [
+   "v3-acacia-relief",
+   "Water jars cooling in the shade of a tree"
+  ],
+  "hall-of-two-truths": [
+   "q-ammit-judgment",
+   "The judgment hall in a Book of the Dead",
+   "e"
+  ],
+  "scales-of-judgment": [
+   "l-nauny-weighing",
+   "Anubis at the scales in Nauny's Book of the Dead",
+   "e"
+  ],
+  "feather-of-maat": [
+   "p-thoth-ibis-maat",
+   "The feather of Maat, set before the ibis of Thoth",
+   "e"
+  ],
+  "heart-not-to-testify": [
+   "i-weighing-nakhtamun",
+   "A heart being weighed before the gods",
+   "e"
+  ],
+  "heart-scarab": [
+   "v1-heart-scarab",
+   "A real heart scarab, laid on the chest of the dead",
+   "e"
+  ],
+  "ib-heart": [
+   "v5-red-heart",
+   "A heart amulet in red jasper",
    "e"
   ],
   "heron-heart-of-carnelian": [
-   "p-reharakhty-stela",
-   "Ra, named on this card",
+   "p-bennu-heron",
+   "The benu heron, soul of Ra, from Nefertari's tomb"
+  ],
+  "far-strider": [
+   "i-nauny-forty-two-judges",
+   "Rows of the judges, of whom Far-Strider is first"
+  ],
+  "bone-breaker": [
+   "i-nauny-forty-two-judges",
+   "Rows of the forty-two judges"
+  ],
+  "blood-eater-of-the-block": [
+   "l-judgment-papyrus",
+   "Judges seated in rows before Osiris"
+  ],
+  "swallower-of-shades": [
+   "l-judgment-papyrus",
+   "The judges who hear the dead deny each wrong"
+  ],
+  "door-that-quizzes-the-dead": [
+   "l-perneb-tomb",
+   "A real carved tomb doorway, not the door of this hall"
+  ],
+  "maat-fed-to-the-gods": [
+   "l-ramesses-offering-maat",
+   "A king holding out the small figure of Maat",
+   "e"
+  ],
+  "falcon-of-gold": [
+   "v3-falcon-wings",
+   "A falcon with spread wings"
+  ],
+  "form-of-a-lotus": [
+   "h-nefertem-amulet",
+   "Nefertem, the god of the lotus"
+  ],
+  "form-of-a-swallow": [
+   "v1-gold-swallow",
+   "A gold swallow amulet, the bird of this spell"
+  ],
+  "sata-serpent": [
+   "q-undying-serpent-amulet",
+   "An amulet of a rearing serpent"
+  ],
+  "soul-not-imprisoned": [
+   "i-ptolemaic-ba-bird",
+   "A ba-bird, the soul that could come and go"
+  ],
+  "egg-of-the-great-cackler": [
+   "q-djedi-geese",
+   "Painted geese, kin of the Great Cackler"
+  ],
+  "king-as-grasshopper": [
+   "p-horus-nectanebo",
+   "A king with the falcon, another of his forms to rise"
+  ],
+  "eternal-devourer": [
+   "q-ammit-judgment",
+   "Ammit, another devourer in the judgment hall"
+  ],
+  "crocodile-that-steals-spells": [
+   "q-maga-crocodiles",
+   "A spell driving back crocodiles, Book of the Dead",
    "e"
   ],
   "crocodile-of-the-west": [
-   "p-osiris-statuette",
-   "Osiris, named on this card",
+   "q-maga-crocodiles",
+   "Crocodiles driven back with a spear",
    "e"
   ],
   "rerek-serpent": [
-   "p-reharakhty-stela",
-   "Ra, named on this card",
-   "e"
+   "h-seth-serpent",
+   "A dangerous serpent being speared by Seth"
   ],
   "apshait": [
-   "khnum-wheel",
-   "Khnum, named on this card",
-   "e"
+   "p-winged-scarab",
+   "A beetle, the shape late copies give this pest"
   ],
-  "head-not-cut-off": [
-   "p-osiris-statuette",
-   "Osiris, named on this card",
-   "e"
+  "eater-of-the-ass": [
+   "v5-donkeys",
+   "Model donkeys, the animal the serpent attacks"
   ],
-  "sycamore-of-nut": [
-   "p-nut-panel",
-   "Nut, named on this card",
-   "e"
+  "spirits-with-long-thighs": [
+   "v2-mummiform-forms",
+   "Strange beings drawn on a funerary papyrus"
   ],
-  "form-of-a-lotus": [
-   "p-reharakhty-stela",
-   "Ra, named on this card",
-   "e"
+  "winged-serpent-on-legs": [
+   "v2-snake-headed",
+   "A snake-headed god walking on human legs"
   ],
-  "form-of-a-swallow": [
-   "p-reharakhty-stela",
-   "Ra, named on this card",
-   "e"
+  "seven-gates-of-osiris": [
+   "l-khnumnakht-coffin",
+   "Painted doorways on a coffin"
   ],
-  "palette-of-thoth": [
-   "p-thoth-ibis-maat",
-   "Thoth, named on this card",
-   "e"
+  "pylon-of-countless-serpents": [
+   "v2-cobra-inlaid",
+   "A cobra from a frieze of serpents"
+  ],
+  "pylon-with-red-hair": [
+   "v3-hathor-column",
+   "A column with a woman's face, a living gateway"
+  ],
+  "fourteen-mounds": [
+   "p-earth-map",
+   "An Egyptian map of the world's regions"
+  ],
+  "demons-with-knives": [
+   "l-magic-wand",
+   "A wand lined with protective creatures"
+  ],
+  "net-between-earth-and-sky": [
+   "v2-netting-birds",
+   "A great net at work, here catching birds"
   ],
   "ferryboat-that-asks-names": [
-   "q-apis-mummy-carrier",
-   "Apis, named on this card",
+   "v3-travelling-boat",
+   "A model boat with its parts and crew"
+  ],
+  "stairs-of-osiris": [
+   "i-sons-of-horus-osiris",
+   "Osiris enthroned as judge"
+  ],
+  "field-of-reeds": [
+   "l-sennedjem-fields",
+   "Sennedjem and his wife in the Fields of Reeds",
+   "e"
+  ],
+  "field-of-offerings": [
+   "l-sennedjem-fields",
+   "The fields of paradise, edged by water",
+   "e"
+  ],
+  "giants-of-the-reeds": [
+   "i-menna-harvest",
+   "Reapers at work in tall grain"
+  ],
+  "seven-celestial-cows": [
+   "q-seven-hathors-cow",
+   "A divine cow, one of the Hathors"
+  ],
+  "sycamore-of-nut": [
+   "v3-nut-tree-situla",
+   "Nut as a tree goddess, on a ritual bucket",
+   "e"
+  ],
+  "wernes": [
+   "i-menna-harvest",
+   "A grain harvest, like that of fertile Wernes"
+  ],
+  "measurers-of-fields": [
+   "v3-level-square",
+   "A surveyor's level, a tool of those who measure"
+  ],
+  "grain-from-osiris": [
+   "v1-osiris-brick",
+   "A mould where grain sprouted in the shape of Osiris",
    "e"
   ],
   "mountain-of-bakhu": [
-   "p-seth-scarab",
-   "Set, named on this card",
-   "e"
+   "q-seven-hathors-cow",
+   "A sacred mountain at the edge of the world of the dead"
   ],
   "turquoise-sycamores": [
-   "p-reharakhty-stela",
-   "Ra, named on this card",
+   "v5-garden-pool",
+   "Trees around a pool in a painted tomb garden"
+  ],
+  "aker": [
+   "q-medjed-spell17",
+   "Two lions with the horizon sun between them, top left",
    "e"
   ],
-  "seven-gates-of-osiris": [
-   "p-osiris-statuette",
-   "Osiris, named on this card",
+  "ruty": [
+   "menat-shu-tefnut",
+   "Shu and Tefnut, the pair Ruty was taken for"
+  ],
+  "winding-waterway": [
+   "i-meketre-sailboat",
+   "A model sailing boat, as used to cross water"
+  ],
+  "lake-of-rushes": [
+   "l-menna-marshes",
+   "Water thick with marsh plants"
+  ],
+  "imperishable-stars": [
+   "l-senenmut-sky",
+   "Northern stars on Senenmut's painted ceiling",
    "e"
   ],
-  "pylon-of-countless-serpents": [
-   "p-osiris-statuette",
-   "Osiris, named on this card",
+  "great-cat-of-heliopolis": [
+   "h-cat-serpent",
+   "The cat of Ra cutting the serpent by the tree",
    "e"
+  ],
+  "yesterday-and-tomorrow": [
+   "q-medjed-spell17",
+   "Scenes of chapter 17, where these words are written",
+   "e"
+  ],
+  "two-souls-at-djedu": [
+   "h-djed-amulet",
+   "The djed pillar of Osiris, lord of Djedu"
+  ],
+  "zep-tepi": [
+   "sunrise-creation",
+   "The first sunrise over the mound of creation",
+   "e"
+  ],
+  "end-of-the-world": [
+   "nun-barque",
+   "Nun, the flood to which all would return"
+  ],
+  "tortoise-is-dead": [
+   "v2-sun-boat-stela",
+   "Ra in his boat, the god this cry defends"
+  ],
+  "khepri-ra-atum": [
+   "h-shu-tefnut-boat",
+   "Khepri, the morning sun, riding the sun boat"
+  ],
+  "wedjat-eye": [
+   "h-gold-wedjat",
+   "A gold wedjat, the healed eye of Horus",
+   "e"
+  ],
+  "eye-in-fractions": [
+   "h-gold-wedjat",
+   "The eye of Horus made whole again"
+  ],
+  "black-pig-of-set": [
+   "v2-sow-amulet",
+   "An amulet of a pig, a sow with her piglets"
+  ],
+  "net-of-the-lost-hands": [
+   "v3-ipuy-fishing",
+   "Fishing in a painted tomb scene"
   ],
   "eye-that-raged": [
-   "p-thoth-ibis-maat",
-   "Thoth, named on this card",
-   "e"
+   "h-thoth-baboon",
+   "Thoth as a baboon, who calms the raging goddess"
+  ],
+  "eye-that-came-back": [
+   "v3-sekhmet-granite",
+   "Sakhmet, a lioness form of the furious Eye"
+  ],
+  "flame-that-rises-in-the-east": [
+   "i-mummies-at-tomb-door",
+   "Funeral rites at the tomb (no torches shown)"
+  ],
+  "first-hour-baboons": [
+   "v2-baboon-worship",
+   "A baboon raising its hands to greet the sun"
+  ],
+  "twelve-light-serpents": [
+   "l-henettawy-amduat",
+   "An Amduat papyrus, the guide to the night hours"
+  ],
+  "boats-of-the-second-hour": [
+   "i-amduat-night-boat",
+   "Boats of the night in an Amduat papyrus"
   ],
   "waters-of-osiris": [
-   "p-osiris-statuette",
-   "Osiris, named on this card",
+   "l-henettawy-amduat",
+   "An Amduat papyrus, the book that maps these waters"
+  ],
+  "night-boat": [
+   "l-mehen-night-barque",
+   "The night boat of Ra, guarded by a serpent",
    "e"
   ],
-  "boat-turned-serpent": [
-   "p-sokar-barque",
-   "Sokar, named on this card",
-   "e"
-  ],
-  "cavern-of-sokar": [
-   "p-sokar-barque",
-   "Sokar, named on this card",
-   "e"
-  ],
-  "eater-of-spirits": [
-   "p-horus-nectanebo",
-   "Horus, named on this card",
-   "e"
-  ],
-  "sandbank-of-apophis": [
-   "q-apophis-cat",
-   "Apophis, named on this card",
-   "e"
-  ],
-  "four-rams-of-tatenen": [
-   "p-tatenen-tile",
-   "Tatenen, named on this card",
-   "e"
-  ],
-  "fire-spitting-uraei": [
-   "p-osiris-statuette",
-   "Osiris, named on this card",
-   "e"
-  ],
-  "drowned-of-the-tenth-hour": [
-   "p-horus-nectanebo",
-   "Horus, named on this card",
-   "e"
-  ],
-  "winged-atum-serpent": [
-   "p-atum-stela",
-   "Atum, named on this card",
-   "e"
+  "boat-of-the-earth": [
+   "v2-sun-boat-stela",
+   "The sun god's boat"
   ],
   "sia-in-the-boat": [
-   "p-magic-stela",
-   "Heka, named on this card",
-   "e"
+   "l-mehen-night-barque",
+   "Gods aboard the night boat of the sun"
   ],
-  "stairs-of-osiris": [
-   "p-osiris-statuette",
-   "Osiris, named on this card",
-   "e"
+  "sand-road-of-rosetau": [
+   "l-amduat-hours",
+   "An Amduat papyrus (later hours than the fourth)"
   ],
-  "stakes-of-geb": [
-   "p-earth-map",
-   "Geb, named on this card",
-   "e"
+  "boat-turned-serpent": [
+   "i-amduat-night-boat",
+   "The sun's boat towed through the night"
   ],
-  "swimmers-of-nun": [
-   "nun-barque",
-   "Nun, named on this card",
-   "e"
+  "cavern-of-sokar": [
+   "v2-corn-mummy",
+   "A falcon-shaped case, the form of Sokar"
   ],
-  "kheti-serpent": [
-   "p-horus-nectanebo",
-   "Horus, named on this card",
-   "e"
-  ],
-  "net-wielders": [
-   "q-apophis-cat",
-   "Apophis, named on this card",
-   "e"
-  ],
-  "book-of-nut": [
-   "p-nut-panel",
-   "Nut, named on this card",
-   "e"
-  ],
-  "ta-bitjet": [
-   "p-horus-nectanebo",
-   "Horus, named on this card",
-   "e"
-  ],
-  "iusaaset": [
-   "p-atum-stela",
-   "Atum, named on this card",
-   "e"
-  ],
-  "kebechet": [
-   "p-anubis-king",
-   "Anubis, named on this card",
-   "e"
-  ],
-  "ash-of-the-oases": [
-   "p-seth-scarab",
-   "Set, named on this card",
-   "e"
-  ],
-  "hesat": [
-   "p-anubis-king",
-   "Anubis, named on this card",
-   "e"
-  ],
-  "tjenenyet": [
-   "p-montu-statuette",
-   "Montu, named on this card",
-   "e"
-  ],
-  "hedjedjet": [
-   "isis-seti",
-   "Isis, named on this card",
-   "e"
-  ],
-  "sebegu": [
-   "p-seth-scarab",
-   "Set, named on this card",
-   "e"
-  ],
-  "iunmutef": [
-   "p-horus-nectanebo",
-   "Horus, named on this card",
-   "e"
-  ],
-  "messengers-of-sekhmet": [
-   "sekhmet-turin",
-   "Sekhmet, named on this card",
-   "e"
-  ],
-  "sekhat-hor": [
-   "p-horus-nectanebo",
-   "Horus, named on this card",
-   "e"
-  ],
-  "baalat-of-byblos": [
-   "p-hathor-ramesses",
-   "Hathor, named on this card",
-   "e"
-  ],
-  "beset": [
-   "q-bes-colossal-head",
-   "Bes, named on this card",
-   "e"
-  ],
-  "amun-who-hears": [
-   "p-amun-gold",
-   "Amun, named on this card",
-   "e"
-  ],
-  "khonsu-the-child": [
-   "p-khonsu-statuette",
-   "Khonsu, named on this card",
-   "e"
-  ],
-  "khonsu-eater-of-hearts": [
-   "p-khonsu-statuette",
-   "Khonsu, named on this card",
-   "e"
-  ],
-  "harpocrates": [
-   "p-horus-nectanebo",
-   "Horus, named on this card",
-   "e"
-  ],
-  "isis-of-the-sea": [
-   "isis-seti",
-   "Isis, named on this card",
-   "e"
-  ],
-  "set-and-the-foreign-gods": [
-   "p-seth-scarab",
-   "Set, named on this card",
-   "e"
-  ],
-  "thoth-reckoner-of-years": [
-   "p-thoth-ibis-maat",
-   "Thoth, named on this card",
-   "e"
-  ],
-  "anubis-mask": [
-   "p-anubis-king",
-   "Anubis, named on this card",
-   "e"
-  ],
-  "hathor-lady-of-turquoise": [
-   "p-hathor-ramesses",
-   "Hathor, named on this card",
-   "e"
-  ],
-  "hathor-the-gold": [
-   "p-hathor-ramesses",
-   "Hathor, named on this card",
-   "e"
-  ],
-  "sekhmet-of-the-doctors": [
-   "sekhmet-turin",
-   "Sekhmet, named on this card",
-   "e"
-  ],
-  "bastet-lioness-to-cat": [
-   "p-bastet-statuette",
-   "Bastet, named on this card",
-   "e"
-  ],
-  "mut-with-three-heads": [
-   "p-mut-statuette",
-   "Mut, named on this card",
-   "e"
-  ],
-  "nut-on-the-coffin": [
-   "p-nut-panel",
-   "Nut, named on this card",
-   "e"
-  ],
-  "geb-the-heir": [
-   "p-earth-map",
-   "Geb, named on this card",
-   "e"
-  ],
-  "ptah-tongue-and-heart": [
-   "ptah-met",
-   "Ptah, named on this card",
-   "e"
-  ],
-  "maat-fed-to-the-gods": [
-   "p-maat-figure",
-   "Maat, named on this card",
-   "e"
-  ],
-  "birth-brick-of-abydos": [
-   "p-hathor-ramesses",
-   "Hathor, named on this card",
-   "e"
-  ],
-  "tyet-knot": [
-   "isis-seti",
-   "Isis, named on this card",
-   "e"
-  ],
-  "menat-necklace": [
-   "p-hathor-ramesses",
-   "Hathor, named on this card",
-   "e"
-  ],
-  "two-fingers": [
-   "p-anubis-king",
-   "Anubis, named on this card",
-   "e"
-  ],
-  "gold-vulture-collar": [
-   "isis-seti",
-   "Isis, named on this card",
-   "e"
-  ],
-  "winged-scarab": [
-   "p-winged-scarab",
-   "Close to this subject",
-   "e"
-  ],
-  "adze-of-wepwawet": [
-   "p-seth-scarab",
-   "Set, named on this card",
-   "e"
-  ],
-  "hemhem-crown": [
-   "q-akhenaten-offering",
-   "Akhenaten, named on this card",
-   "e"
-  ],
-  "tall-plumes-of-amun": [
-   "p-amun-gold",
-   "Amun, named on this card",
-   "e"
-  ],
-  "uraeus": [
-   "p-atum-stela",
-   "Atum, named on this card",
-   "e"
-  ],
-  "two-ladies": [
-   "q-wadjet-two-ladies",
-   "Close to this subject",
-   "e"
-  ],
-  "winged-sun": [
-   "p-winged-scarab",
-   "Close to this subject",
+  "lake-of-fire": [
+   "v1-nauny-fire-lake",
+   "The lake with its four baboons on a papyrus",
    "e"
   ],
   "henu-boat": [
    "p-sokar-barque",
-   "Sokar, named on this card",
-   "e"
-  ],
-  "scales-of-judgment": [
-   "p-anubis-king",
-   "Anubis, named on this card",
-   "e"
-  ],
-  "five-extra-days": [
-   "p-nut-panel",
-   "Nut, named on this card",
-   "e"
-  ],
-  "eye-that-came-back": [
-   "p-atum-stela",
-   "Atum, named on this card",
-   "e"
-  ],
-  "overthrowing-of-apophis": [
-   "q-apophis-cat",
-   "Apophis, named on this card",
-   "e"
-  ],
-  "seven-scorpions-of-isis": [
-   "isis-seti",
-   "Isis, named on this card",
-   "e"
-  ],
-  "chemmis": [
-   "isis-seti",
-   "Isis, named on this card",
-   "e"
-  ],
-  "set-animal": [
-   "p-seth-scarab",
-   "Set, named on this card",
-   "e"
-  ],
-  "abtu-and-anet": [
-   "q-apophis-cat",
-   "Apophis, named on this card",
-   "e"
-  ],
-  "buchis": [
-   "p-montu-statuette",
-   "Montu, named on this card",
-   "e"
-  ],
-  "djoser": [
-   "h-imhotep-seated",
-   "Close to this subject",
-   "e"
-  ],
-  "sneferu": [
-   "q-khufu-cartouche",
-   "Khufu, named on this card",
-   "e"
-  ],
-  "menkaure": [
-   "p-hathor-ramesses",
-   "Hathor, named on this card",
-   "e"
-  ],
-  "unas": [
-   "i-unas-palm-column",
-   "Close to this subject",
-   "e"
-  ],
-  "hetepheres": [
-   "q-khufu-cartouche",
-   "Khufu, named on this card",
-   "e"
-  ],
-  "sobekneferu": [
-   "p-sobek-ostracon",
-   "Sobek, named on this card",
-   "e"
-  ],
-  "mutemwiya": [
-   "p-amun-gold",
-   "Amun, named on this card",
-   "e"
-  ],
-  "poetical-stela": [
-   "p-amun-gold",
-   "Amun, named on this card",
-   "e"
-  ],
-  "merneptah": [
-   "ptah-met",
-   "Ptah, named on this card",
-   "e"
-  ],
-  "kadesh-treaty": [
-   "q-ramesses-standard",
-   "Ramesses II, named on this card",
-   "e"
-  ],
-  "amenhotep-iii": [
-   "sekhmet-turin",
-   "Sekhmet, named on this card",
-   "e"
-  ],
-  "senenmut-ceiling": [
-   "l-senenmut-sky",
-   "Close to this subject",
-   "e"
-  ],
-  "meritaten": [
-   "p-aten-rays",
-   "Aten, named on this card",
-   "e"
-  ],
-  "hymn-to-the-aten": [
-   "p-aten-rays",
-   "Aten, named on this card",
-   "e"
-  ],
-  "piye": [
-   "p-amun-gold",
-   "Amun, named on this card",
-   "e"
-  ],
-  "shabaka": [
-   "ptah-met",
-   "Ptah, named on this card",
-   "e"
-  ],
-  "darius": [
-   "p-amun-gold",
-   "Amun, named on this card",
-   "e"
-  ],
-  "cleopatra": [
-   "isis-seti",
-   "Isis, named on this card",
-   "e"
-  ],
-  "karomama": [
-   "p-amun-gold",
-   "Amun, named on this card",
-   "e"
-  ],
-  "immortal-writers": [
-   "q-imhotep-quartzite",
-   "Imhotep, named on this card",
-   "e"
-  ],
-  "amenemope-teaching": [
-   "p-thoth-ibis-maat",
-   "Thoth, named on this card",
-   "e"
-  ],
-  "red-ink": [
-   "q-apophis-cat",
-   "Apophis, named on this card",
-   "e"
-  ],
-  "imhotep-libation": [
-   "q-imhotep-quartzite",
-   "Imhotep, named on this card",
-   "e"
-  ],
-  "khaemwaset": [
-   "q-setna-priest-head",
-   "Setna, named on this card",
-   "e"
-  ],
-  "westcar-papyrus": [
-   "q-khufu-cartouche",
-   "Khufu, named on this card",
-   "e"
-  ],
-  "djedis-goose": [
-   "q-djedi-geese",
-   "Djedi, named on this card",
-   "e"
-  ],
-  "ruddedets-maid": [
-   "q-ruddedet-nursing",
-   "Ruddedet, named on this card",
-   "e"
-  ],
-  "ihweret": [
-   "q-setna-priest-head",
-   "Setna, named on this card",
-   "e"
-  ],
-  "nested-boxes": [
-   "p-thoth-ibis-maat",
-   "Thoth, named on this card",
-   "e"
-  ],
-  "drinking-the-book": [
-   "q-nanefer-coptos-decree",
-   "Naneferkaptah, named on this card",
-   "e"
-  ],
-  "ghosts-board-game": [
-   "q-setna-priest-head",
-   "Setna, named on this card",
-   "e"
-  ],
-  "warning-cow": [
-   "q-bata-herding",
-   "Bata, named on this card",
-   "e"
-  ],
-  "heart-in-the-tree": [
-   "q-bata-herding",
-   "Bata, named on this card",
-   "e"
-  ],
-  "foaming-beer": [
-   "q-bata-herding",
-   "Bata, named on this card",
-   "e"
-  ],
-  "swallowed-splinter": [
-   "q-bata-herding",
-   "Bata, named on this card",
-   "e"
-  ],
-  "amunenshi": [
-   "q-sinuhe-aamu",
-   "Sinuhe, named on this card",
-   "e"
-  ],
-  "retenu-champion": [
-   "q-sinuhe-aamu",
-   "Sinuhe, named on this card",
-   "e"
-  ],
-  "sinuhes-bath": [
-   "q-sinuhe-aamu",
-   "Sinuhe, named on this card",
-   "e"
-  ],
-  "sehetepibre-night": [
-   "q-sinuhe-aamu",
-   "Sinuhe, named on this card",
-   "e"
-  ],
-  "tjekerbaal": [
-   "q-wenamun-viceroy-boat",
-   "Wenamun, named on this card",
-   "e"
-  ],
-  "tentnut": [
-   "q-wenamun-viceroy-boat",
-   "Wenamun, named on this card",
-   "e"
-  ],
-  "hatshepsut-obelisk": [
-   "q-hatshepsut-granite",
-   "Hatshepsut, named on this card",
-   "e"
-  ],
-  "esna-temple": [
-   "khnum-wheel",
-   "Khnum, named on this card",
-   "e"
-  ],
-  "abu-simbel": [
-   "ptah-met",
-   "Ptah, named on this card",
-   "e"
-  ],
-  "bubastis": [
-   "p-bastet-statuette",
-   "Bastet, named on this card",
-   "e"
-  ],
-  "mendes": [
-   "p-ram-amulet",
-   "Close to this subject",
-   "e"
-  ],
-  "amarna": [
-   "q-akhenaten-offering",
-   "Akhenaten, named on this card",
-   "e"
-  ],
-  "hermopolis-baboons": [
-   "p-thoth-ibis-maat",
-   "Thoth, named on this card",
-   "e"
-  ],
-  "great-sphinx": [
-   "l-hatshepsut-sphinx",
-   "Close to this subject",
-   "e"
-  ],
-  "khufu-ship": [
-   "q-khufu-cartouche",
-   "Khufu, named on this card",
-   "e"
-  ],
-  "pyramid-builders-village": [
-   "l-khufu-relief",
-   "Close to this subject",
-   "e"
-  ],
-  "serapeum": [
-   "q-apis-mummy-carrier",
-   "Apis, named on this card",
-   "e"
-  ],
-  "petosiris-tomb": [
-   "p-thoth-ibis-maat",
-   "Thoth, named on this card",
-   "e"
-  ],
-  "new-year-rite": [
-   "p-hathor-ramesses",
-   "Hathor, named on this card",
-   "e"
-  ],
-  "onions-of-sokar": [
-   "p-sokar-barque",
-   "Sokar, named on this card",
-   "e"
-  ],
-  "foundation-deposit": [
-   "p-foundation-deposit",
-   "Close to this subject",
-   "e"
-  ],
-  "golden-throne": [
-   "p-aten-rays",
-   "Aten, named on this card",
-   "e"
-  ],
-  "penitent-stela": [
-   "ptah-met",
-   "Ptah, named on this card",
-   "e"
-  ],
-  "coffin-texts": [
-   "l-khnumnakht-coffin",
-   "Close to this subject",
-   "e"
-  ],
-  "greenfield-papyrus": [
-   "q-medjed-spell17",
-   "Medjed, named on this card",
-   "e"
-  ],
-  "belzoni": [
-   "q-ramesses-standard",
-   "Ramesses II, named on this card",
-   "e"
-  ],
-  "mariette": [
-   "q-apis-mummy-carrier",
-   "Apis, named on this card",
-   "e"
-  ],
-  "mouth-of-the-dead": [
-   "ptah-met",
-   "Ptah, named on this card",
-   "e"
-  ],
-  "end-of-the-world": [
-   "p-atum-stela",
-   "Atum, named on this card",
-   "e"
-  ],
-  "no-love-there": [
-   "p-atum-stela",
-   "Atum, named on this card",
-   "e"
-  ],
-  "isis-at-the-prow": [
-   "q-apophis-cat",
-   "Apophis, named on this card",
-   "e"
-  ],
-  "binders-of-apophis": [
-   "q-serqet-amulet",
-   "Serqet, named on this card",
-   "e"
-  ],
-  "four-races-of-humankind": [
-   "i-aamu-travellers",
-   "Close to this subject",
-   "e"
-  ],
-  "arms-of-nun": [
-   "nun-barque",
-   "Nun, named on this card",
-   "e"
-  ],
-  "tesert-baiu-gate": [
-   "p-nephthys-mourning",
-   "Nephthys, named on this card",
-   "e"
-  ],
-  "raet-tawy": [
-   "p-montu-statuette",
-   "Montu, named on this card",
-   "e"
-  ],
-  "menhit": [
-   "p-magic-stela",
-   "Heka, named on this card",
-   "e"
-  ],
-  "ruty": [
-   "p-shu-amulet",
-   "Shu, named on this card",
-   "e"
-  ],
-  "panebtawy": [
-   "p-horus-letopolis",
-   "Horus the Elder, named on this card",
-   "e"
-  ],
-  "serapis": [
-   "q-apis-mummy-carrier",
-   "Apis, named on this card",
-   "e"
-  ],
-  "kamutef": [
-   "p-min-amulet",
-   "Min, named on this card",
-   "e"
-  ],
-  "sobek-ra": [
-   "p-sobek-ostracon",
-   "Sobek, named on this card",
-   "e"
-  ],
-  "set-of-ombos": [
-   "p-seth-scarab",
-   "Set, named on this card",
-   "e"
-  ],
-  "hathor-of-the-west": [
-   "q-seven-hathors-cow",
-   "Close to this subject",
-   "e"
-  ],
-  "hathor-with-cow-ears": [
-   "q-bat-emblem",
-   "Close to this subject",
-   "e"
-  ],
-  "nut-the-sow": [
-   "p-nut-panel",
-   "Nut, named on this card",
-   "e"
-  ],
-  "neith-the-creator": [
-   "neith-nefertari",
-   "Neith, named on this card",
-   "e"
-  ],
-  "djed-pillar": [
-   "h-djed-amulet",
-   "Close to this subject",
-   "e"
-  ],
-  "imiut": [
-   "p-anubis-king",
-   "Anubis, named on this card",
-   "e"
-  ],
-  "feather-of-maat": [
-   "p-maat-figure",
-   "Maat, named on this card",
-   "e"
-  ],
-  "ished-tree": [
-   "p-foundation-deposit",
-   "Seshat, named on this card",
-   "e"
-  ],
-  "sky-raised-on-a-cow": [
-   "p-nut-panel",
-   "Nut, named on this card",
-   "e"
-  ],
-  "djedefre": [
-   "q-khufu-cartouche",
-   "Khufu, named on this card",
-   "e"
-  ],
-  "userkaf": [
-   "i-head-of-userkaf",
-   "Close to this subject",
-   "e"
-  ],
-  "nefertiti": [
-   "l-nefertiti-aten",
-   "Close to this subject",
-   "e"
-  ],
-  "ramesses-iii": [
-   "horus-set-crowning",
-   "Close to this subject",
-   "e"
-  ],
-  "senenmut": [
-   "l-senenmut-sky",
-   "Close to this subject",
-   "e"
-  ],
-  "punt-expedition": [
-   "q-hatshepsut-granite",
-   "Hatshepsut, named on this card",
-   "e"
-  ],
-  "tutankhamun": [
-   "p-aten-rays",
-   "Aten, named on this card",
-   "e"
-  ],
-  "boundary-stelae": [
-   "q-akhenaten-offering",
-   "Akhenaten, named on this card",
-   "e"
-  ],
-  "baboon-and-scribe": [
-   "i-scribe-and-thoth-baboon",
-   "Close to this subject",
-   "e"
-  ],
-  "spared-prisoner": [
-   "q-djedi-geese",
-   "Djedi, named on this card",
-   "e"
-  ],
-  "two-funerals": [
-   "q-setna-priest-head",
-   "Setna, named on this card",
-   "e"
-  ],
-  "river-of-crocodiles": [
-   "q-bata-herding",
-   "Bata, named on this card",
-   "e"
-  ],
-  "letter-to-sinuhe": [
-   "i-heqanakht-letter-two",
-   "Close to this subject",
-   "e"
-  ],
-  "amun-of-the-road": [
-   "q-wenamun-viceroy-boat",
-   "Wenamun, named on this card",
-   "e"
-  ],
-  "herihor": [
-   "q-wenamun-viceroy-boat",
-   "Wenamun, named on this card",
-   "e"
-  ],
-  "dendera-temple": [
-   "khnum-wheel",
-   "Close to this subject",
-   "e"
-  ],
-  "coptos": [
-   "q-nanefer-coptos-decree",
-   "Close to this subject",
-   "e"
-  ],
-  "elephantine": [
-   "p-satet-elephantine",
-   "Close to this subject",
-   "e"
-  ],
-  "abydos-king-list": [
-   "q-hatshepsut-granite",
-   "Hatshepsut, named on this card",
-   "e"
-  ],
-  "great-pyramid": [
-   "l-khufu-relief",
-   "Close to this subject",
-   "e"
-  ],
-  "head-from-the-lotus": [
-   "p-nefertem-statuette",
-   "Close to this subject",
-   "e"
-  ],
-  "senet": [
-   "l-senet-box",
-   "Close to this subject",
-   "e"
-  ],
-  "net-of-the-lost-hands": [
-   "p-sobek-ostracon",
-   "Sobek, named on this card",
-   "e"
-  ],
-  "chained-apophis": [
-   "p-earth-map",
-   "Geb, named on this card",
-   "e"
-  ],
-  "nephthys-at-the-head": [
-   "h-isis-nephthys-panel",
-   "Close to this subject",
-   "e"
-  ],
-  "wedjat-eye": [
-   "h-gold-wedjat",
-   "Close to this subject",
-   "e"
-  ],
-  "thutmose-iii": [
-   "i-thutmose-iii-relief",
-   "Close to this subject",
-   "e"
-  ],
-  "chambers-of-thoth": [
-   "q-djedi-geese",
-   "Djedi, named on this card",
-   "e"
-  ],
-  "batas-wife": [
-   "khnum-wheel",
-   "Khnum, named on this card",
-   "e"
-  ],
-  "kom-ombo": [
-   "p-horus-letopolis",
-   "Horus the Elder, named on this card",
-   "e"
-  ],
-  "sennedjem-tomb": [
-   "l-sennedjem-shabtis",
-   "Close to this subject",
-   "e"
-  ],
-  "sistrum": [
-   "l-hathor-bastet-sistrum",
-   "Close to this subject",
-   "e"
-  ],
-  "sacred-barque": [
-   "l-imiseba-barque",
-   "Close to this subject",
-   "e"
-  ],
-  "metternich-stela": [
-   "h-metternich-stela",
-   "Close to this subject",
-   "e"
-  ],
-  "no-limb-without-a-god": [
-   "q-serqet-amulet",
-   "Serqet, named on this card",
-   "e"
-  ],
-  "crocodile-on-the-tomb": [
-   "q-maga-crocodiles",
-   "Close to this subject",
-   "e"
-  ],
-  "horus-set-one-body": [
-   "menat-shu-tefnut",
-   "Close to this subject",
-   "e"
-  ],
-  "khepri-ra-atum": [
-   "p-winged-scarab",
-   "Khepri, named on this card",
+   "An amulet of the Henu boat of Sokar",
    "e"
   ],
   "ptah-sokar-osiris": [
    "i-ptah-sokar-osiris",
-   "Close to this subject",
+   "A wooden figure of Ptah-Sokar-Osiris",
    "e"
   ],
-  "shrine-of-goddesses": [
-   "p-nephthys-mourning",
-   "Nephthys, named on this card",
+  "midnight-union": [
+   "l-amduat-hours",
+   "An Amduat papyrus, the sun's passage to rebirth"
+  ],
+  "many-faced-serpent": [
+   "v2-amduat-tiye",
+   "A queen's Amduat papyrus, the book of this serpent"
+  ],
+  "eater-of-spirits": [
+   "q-sons-of-horus-detail",
+   "The four sons of Horus, whose heads it carries"
+  ],
+  "kings-in-the-night": [
+   "v3-double-crown",
+   "A king wearing the crown of both lands"
+  ],
+  "caves-that-answer": [
+   "v2-mummiform-forms",
+   "Divine beings on a funerary papyrus"
+  ],
+  "cavern-of-bees": [
+   "v2-amduat-tiye",
+   "An Amduat papyrus, the book that tells of this hum"
+  ],
+  "clothing-of-the-dead": [
+   "q-tayt-weavers",
+   "Weavers making linen"
+  ],
+  "four-rams-of-tatenen": [
+   "v2-ram-gods-lapis",
+   "A god shown with four ram heads (Banebdjedet)"
+  ],
+  "sandbank-of-apophis": [
+   "l-mehen-night-barque",
+   "The night boat of Ra, guarded against foes like Apophis"
+  ],
+  "isis-at-the-prow": [
+   "h-shu-tefnut-boat",
+   "Isis and other gods aboard the sun boat"
+  ],
+  "binders-of-apophis": [
+   "h-cat-serpent",
+   "A great serpent overcome with a knife"
+  ],
+  "chained-apophis": [
+   "q-apophis-cat",
+   "The serpent Apophis being defeated"
+  ],
+  "net-wielders": [
+   "v2-netting-birds",
+   "Men hauling a great net, though to catch birds"
+  ],
+  "overthrowing-of-apophis": [
+   "q-apophis-cat",
+   "Apophis cut to pieces, as the ritual intends"
+  ],
+  "set-at-the-prow": [
+   "h-seth-serpent",
+   "Seth spearing the serpent enemy of the sun"
+  ],
+  "drowned-of-the-tenth-hour": [
+   "l-henettawy-amduat",
+   "An Amduat papyrus, the book of the night hours"
+  ],
+  "twelve-rowers": [
+   "v2-rowed-boat",
+   "A model boat with its crew of rowers"
+  ],
+  "swimmers-of-nun": [
+   "v2-swimmer-spoon",
+   "An Egyptian swimmer, on a cosmetic spoon"
+  ],
+  "fire-spitting-uraei": [
+   "v2-cobra-inlaid",
+   "A rearing cobra from a frieze of cobras"
+  ],
+  "crocodile-on-the-tomb": [
+   "v2-crocodile-plaque",
+   "A crocodile stretched out, seen from above"
+  ],
+  "lake-of-jackals": [
+   "v3-jackal-reclining",
+   "A jackal lying on guard"
+  ],
+  "sleepers-on-nehep": [
+   "v2-votive-bed",
+   "A model of an Egyptian bed"
+  ],
+  "pits-of-fire": [
+   "i-amduat-night-boat",
+   "Amduat: goddesses with knives guard the fiery pits",
    "e"
   ],
-  "deir-el-bahari": [
-   "q-nekhbet-vulture",
-   "Close to this subject",
+  "upside-down-pit": [
+   "l-amduat-hours",
+   "An Amduat papyrus that includes the eleventh hour"
+  ],
+  "kheti-serpent": [
+   "v2-lion-cobra",
+   "A rearing lion-headed cobra"
+  ],
+  "stakes-of-geb": [
+   "v2-jackal-head",
+   "A jackal head, like those topping the stakes"
+  ],
+  "gate-serpent-flame-face": [
+   "v2-cobra-disk",
+   "A rearing cobra, guardian from a shrine"
+  ],
+  "star-goddess-riding-snake": [
+   "v2-amduat-tiye",
+   "Winged and serpent beings on an Amduat papyrus"
+  ],
+  "crowns-on-cobras": [
+   "v2-cobra-white-crown",
+   "A cobra wearing the White Crown"
+  ],
+  "pig-chased-by-an-ape": [
+   "v2-baboon-worship",
+   "A baboon, here raising its hands in praise"
+  ],
+  "serpent-of-rebirth": [
+   "l-amduat-hours",
+   "Amduat: the long serpent of the twelfth hour",
    "e"
   ],
-  "nefertari-tomb": [
+  "cast-off-mummy": [
+   "i-amduat-night-boat",
+   "Amduat: the old body left lying as dawn comes",
+   "e"
+  ],
+  "winged-atum-serpent": [
+   "v2-amduat-tiye",
+   "A winged serpent with legs on an Amduat papyrus"
+  ],
+  "arms-of-nun": [
+   "nun-barque",
+   "Nun raises the sun's boat out of the water",
+   "e"
+  ],
+  "tesert-baiu-gate": [
+   "h-isis-nephthys-panel",
+   "Isis and Nephthys, who watch over this gate"
+  ],
+  "horus-set-one-body": [
+   "horus-set-crowning",
+   "Horus and Set side by side as allies"
+  ],
+  "day-boat": [
+   "v2-sun-boat-stela",
+   "The sun god travelling in his boat"
+  ],
+  "twelve-hour-goddesses": [
+   "l-henettawy-amduat",
+   "An Amduat papyrus, the guide to the night hours"
+  ],
+  "hereret-serpent": [
+   "v2-snake-headed",
+   "A snake-headed deity"
+  ],
+  "serpent-of-lifetimes": [
+   "q-undying-serpent-amulet",
+   "A serpent amulet"
+  ],
+  "decans": [
+   "v2-senenmut-ceiling",
+   "Senenmut's star ceiling, which lists the decans",
+   "e"
+  ],
+  "renpet": [
+   "v2-palm-rib-goddess",
+   "A goddess holding the notched palm rib of years"
+  ],
+  "heh": [
+   "v2-heh-sign",
+   "Heh, kneeling, the sign for millions of years",
+   "e"
+  ],
+  "five-extra-days": [
+   "l-senet-box",
+   "A board game like the one that won the five days"
+  ],
+  "thoth-reckoner-of-years": [
+   "v2-thoth-baboon-faience",
+   "Thoth as a seated baboon"
+  ],
+  "useramun-amduat": [
+   "v2-mummiform-forms",
+   "A royal-style underworld papyrus owned privately"
+  ],
+  "oval-tomb-of-the-amduat": [
+   "v3-sphinx-thutmose",
+   "Thutmose III, who was buried in this oval chamber"
+  ],
+  "litany-of-ra": [
+   "v2-mummiform-forms",
+   "Named mummy-shaped forms, as in the Litany"
+  ],
+  "book-of-caverns": [
+   "v2-sarcophagus-haremhab",
+   "A royal sarcophagus from the age of these books"
+  ],
+  "book-of-the-earth": [
+   "p-earth-map",
+   "A sarcophagus lid mapping the earth and sky"
+  ],
+  "book-of-nut": [
+   "p-nut-panel",
+   "The sky goddess Nut arched in a painted panel"
+  ],
+  "book-of-two-ways": [
+   "v2-khety-coffin",
+   "Painted coffin boards of the same period"
+  ],
+  "four-races-of-humankind": [
+   "v2-four-rulers",
+   "Men of four different peoples walking together"
+  ],
+  "sopdet": [
+   "v2-senenmut-ceiling",
+   "Senenmut's star ceiling, which includes Sirius"
+  ],
+  "sah": [
+   "l-senenmut-sky",
+   "An ancient star ceiling that shows Orion",
+   "e"
+  ],
+  "netjer-duai": [
    "p-bennu-heron",
-   "Close to this subject",
+   "The heron, a bird linked with the planet Venus"
+  ],
+  "sebegu": [
+   "v3-seth-lion-scarab",
+   "Set, the god this planet was linked with"
+  ],
+  "thoth-of-the-moon": [
+   "v2-baboon-moon",
+   "Thoth's baboon wearing the moon disk"
+  ],
+  "nut-the-sow": [
+   "v2-sow-amulet",
+   "A sow with her piglets, an amulet linked to Nut"
+  ],
+  "khonsu-the-child": [
+   "p-khonsu-statuette",
+   "Khonsu, wrapped, with the moon disk",
+   "e"
+  ],
+  "shed": [
+   "v2-shed-stela",
+   "A healing stela showing the god Shed",
+   "e"
+  ],
+  "sepa": [
+   "v2-mini-cippus",
+   "A small healing stela against bites and stings"
+  ],
+  "ta-bitjet": [
+   "q-serqet-amulet",
+   "Serqet, another scorpion goddess who cured stings"
+  ],
+  "hedjedjet": [
+   "v2-isis-nursing",
+   "A goddess nursing a child, as on these amulets"
+  ],
+  "cippus-of-horus": [
+   "v2-cippus",
+   "Horus on crocodiles, on a healing stela",
+   "e"
+  ],
+  "seven-scorpions-of-isis": [
+   "v2-scorpion-amulet",
+   "A small amulet, perhaps a scorpion"
+  ],
+  "sun-stopped-for-horus": [
+   "h-horus-child-stela",
+   "Child Horus on the stela that tells this story"
+  ],
+  "sekhmet-of-the-doctors": [
+   "v2-sekhmet-seated",
+   "The lioness goddess Sekhmet herself",
+   "e"
+  ],
+  "tutu-of-kellis": [
+   "v2-tutu",
+   "The sphinx god Tutu",
+   "e"
+  ],
+  "messengers-of-sekhmet": [
+   "v2-sakhmet-aegis",
+   "A Sekhmet collar, a protection worn at the neck"
+  ],
+  "sahekek": [
+   "p-nephthys-mourning",
+   "A hand raised to the head, on another figure"
+  ],
+  "magic-knife-of-ivory": [
+   "l-magic-wand",
+   "An ivory wand with protective creatures",
+   "e"
+  ],
+  "beset": [
+   "v2-female-bes",
+   "A female Bes figure",
+   "e"
+  ],
+  "hedgehog-amulet": [
+   "v2-hedgehog",
+   "A faience hedgehog curled into a ball",
+   "e"
+  ],
+  "shrew": [
+   "v2-shrew",
+   "A shrew on the box made for its mummy",
+   "e"
+  ],
+  "mandulis": [
+   "v2-dendur-gods",
+   "A Nubian temple relief of Roman times"
+  ],
+  "apedemak": [
+   "v2-lion-headed-bronze",
+   "A lion-headed deity, as Apedemak is"
+  ],
+  "arensnuphis": [
+   "v2-dendur-door",
+   "Carved doorway of a temple in Egyptian Nubia"
+  ],
+  "dedun": [
+   "q-queen-aso-nubians",
+   "Nubians bringing precious goods to Egypt"
+  ],
+  "menhit": [
+   "v2-lion-scarab",
+   "A winged lion-headed goddess on a scarab"
+  ],
+  "mehit": [
+   "v2-lioness-seated",
+   "A small seated lioness goddess"
+  ],
+  "anhur": [
+   "v2-onuris",
+   "Onuris, the Greek name of Anhur",
+   "e"
+  ],
+  "ha-of-the-west": [
+   "v2-gazelle",
+   "A gazelle of the desert, the land Ha ruled"
+  ],
+  "ash-of-the-oases": [
+   "v4-peribsen-sealing",
+   "A jar sealing, the kind of object that names Ash"
+  ],
+  "hauron": [
+   "l-hatshepsut-sphinx",
+   "A royal sphinx, like the Giza statue named Hauron"
+  ],
+  "set-and-the-foreign-gods": [
+   "v3-seth-lion-scarab",
+   "Set and Baal merged, standing on a lion",
+   "e"
+  ],
+  "baalat-of-byblos": [
+   "v2-byblos-seal",
+   "A seal that joins Egypt and the city of Byblos"
+  ],
+  "wosret": [
+   "v3-nemes-sphinx",
+   "Senwosret III, a king named man of Wosret"
+  ],
+  "hathor-lady-of-turquoise": [
+   "v2-sinai-stela",
+   "A stela from the road to Hathor's Sinai temple"
+  ],
+  "neper": [
+   "v2-nakht-harvest",
+   "Grain being grown and winnowed"
+  ],
+  "hesat": [
+   "v2-cow-head",
+   "A sacred cow's head"
+  ],
+  "iat": [
+   "q-ruddedet-nursing",
+   "A woman nursing a child"
+  ],
+  "sekhat-hor": [
+   "v2-papyrus-marsh",
+   "The papyrus marshes where the cow hid Horus"
+  ],
+  "wadj-wer": [
+   "v2-fecundity-relief",
+   "A full-bellied god of plenty, a kindred figure"
+  ],
+  "henet": [
+   "v2-bird-nest",
+   "A mother bird at her nest"
+  ],
+  "qebui-north-wind": [
+   "v2-four-ram-god",
+   "A god with four ram heads, like the north wind"
+  ],
+  "shehbui-south-wind": [
+   "v2-south-wind-lioness",
+   "A lion-headed deity, as the south wind is"
+  ],
+  "corn-mummy": [
+   "v2-corn-mummy",
+   "A real corn mummy in its falcon coffin",
+   "e"
+  ],
+  "hemsut": [
+   "neith-nefertari",
+   "Neith, whose emblem is also shield and arrows"
+  ],
+  "tjenenyet": [
+   "p-montu-statuette",
+   "Montu, husband of Tjenenyet"
+  ],
+  "birth-brick-of-abydos": [
+   "v2-taweret-small",
+   "A hippo goddess, guardian of childbirth"
+  ],
+  "frog-amulet": [
+   "v2-frog-green",
+   "A small frog amulet",
+   "e"
+  ],
+  "kebechet": [
+   "v2-anubis-amulet",
+   "Anubis, father of Kebechet"
+  ],
+  "iusaaset": [
+   "p-atum-stela",
+   "Atum, the partner of Iusaaset"
+  ],
+  "harpocrates": [
+   "v2-child-finger",
+   "A child god with his finger at his lips",
+   "e"
+  ],
+  "horus-son-of-isis": [
+   "v2-isis-horus-bronze",
+   "Isis with her son Horus",
+   "e"
+  ],
+  "harsomtus": [
+   "v2-turquoise-child-god",
+   "A child god, the form Harsomtus took"
+  ],
+  "panebtawy": [
+   "v2-lapis-child-god",
+   "A child god in lapis lazuli"
+  ],
+  "iunmutef": [
+   "v3-priest-leopard",
+   "A priest in the leopard skin that Iunmutef wears"
+  ],
+  "chemmis": [
+   "l-isis-chemmis",
+   "Isis nursing Horus hidden in the marshes",
+   "e"
+  ],
+  "cannibal-hymn": [
+   "v3-model-butchers",
+   "Butchers at work, as in the hymn's cooking scene"
+  ],
+  "khonsu-eater-of-hearts": [
+   "h-khonsu-statuette",
+   "The god Khonsu, here in his calmer later form",
+   "e"
+  ],
+  "lassoer-of-the-willows": [
+   "q-bata-herding",
+   "Roping a bull, the helper's task with the lasso"
+  ],
+  "kherty": [
+   "v3-ram-god-amulet",
+   "A ram-headed god, the shape Kherty takes"
+  ],
+  "weneg": [
+   "l-shu-amulet",
+   "Shu, another god who holds up the sky"
+  ],
+  "andjety": [
+   "p-osiris-statuette",
+   "Osiris with the crook and flail that Andjety held"
+  ],
+  "unut": [
+   "v3-hare-amulet",
+   "A hare, the animal that became Unut's sign"
+  ],
+  "petbe": [
+   "v3-nemesis-griffin",
+   "Nemesis, another god of payback from late Egypt"
+  ],
+  "ra-horakhty": [
+   "p-reharakhty-stela",
+   "The falcon-headed Re-Harakhty with his sun disk",
    "e"
   ],
   "amun-ra": [
-   "p-amun-gold",
-   "Amun",
+   "amun-walters",
+   "An amulet of Amun-Re",
+   "e"
+  ],
+  "sobek-ra": [
+   "v3-falcon-crocodile",
+   "Crocodile with a falcon head, a sun form of Sobek",
+   "e"
+  ],
+  "horus-behdety": [
+   "v3-stela-saiah",
+   "The winged sun disk at the top of this painted stela"
+  ],
+  "horemakhet": [
+   "v3-sphinx-thutmose",
+   "A royal sphinx, the shape of the Great Sphinx"
+  ],
+  "raet-tawy": [
+   "p-montu-statuette",
+   "Montu, the war god who was Raet-Tawy's husband"
+  ],
+  "buchis": [
+   "i-apis-bull-cleveland",
+   "Another sacred living bull, the Apis"
+  ],
+  "amun-who-hears": [
+   "v3-stone-ear",
+   "A stone ear offered so that a god would listen"
+  ],
+  "kamutef": [
+   "v3-amun-min-head",
+   "A head possibly of Amun-Min, the god called Kamutef"
+  ],
+  "tall-plumes-of-amun": [
+   "v3-amun-plumes",
+   "The double feather crown of Amun",
+   "e"
+  ],
+  "mut-with-three-heads": [
+   "p-mut-statuette",
+   "The goddess Mut, in her usual one-headed form"
+  ],
+  "serapis": [
+   "v3-serapis-ring",
+   "A gold ring with the bearded head of Serapis",
+   "e"
+  ],
+  "hypocephalus": [
+   "v3-headrest",
+   "A headrest amulet, another guard for the head"
+  ],
+  "wennefer": [
+   "h-osiris-statuette",
+   "Osiris, the god who was called Wennefer",
+   "e"
+  ],
+  "osiris-lord-of-silence": [
+   "v3-osiris-green",
+   "Osiris, the lord of silence",
+   "e"
+  ],
+  "osiris-tree-tomb": [
+   "v3-nut-tree-situla",
+   "A ritual vessel with Osiris and a tree goddess"
+  ],
+  "isis-the-kite": [
+   "l-mourning-isis",
+   "Isis mourning Osiris"
+  ],
+  "nephthys-at-the-head": [
+   "p-nephthys-mourning",
+   "Nephthys in mourning, as at the coffin"
+  ],
+  "neshmet-boat": [
+   "v3-userhat-abydos",
+   "A pilgrimage by boat to Abydos, where the Neshmet sailed"
+  ],
+  "imiut": [
+   "v3-imiut",
+   "A real imiut, the skin on a pole of Anubis",
+   "e"
+  ],
+  "tyet-knot": [
+   "v3-tyet-jasper",
+   "A red jasper knot of Isis",
+   "e"
+  ],
+  "isis-great-of-magic": [
+   "v3-isis-horus-bronze",
+   "Isis with her son Horus"
+  ],
+  "isis-of-the-sea": [
+   "v3-isis-tyche-bracelet",
+   "Isis-Tyche, a form of Isis from the Roman world"
+  ],
+  "hathor-of-the-west": [
+   "q-seven-hathors-cow",
+   "Hathor as a cow coming out of the western mountain",
+   "e"
+  ],
+  "hathor-the-gold": [
+   "v3-hathor-head",
+   "The face of Hathor, called the Golden One"
+  ],
+  "hathor-with-cow-ears": [
+   "v3-hathor-column",
+   "Hathor's face with cow ears on a column",
+   "e"
+  ],
+  "menat-necklace": [
+   "v3-menat-necklace",
+   "A real menat with its beads and counterweight",
+   "e"
+  ],
+  "bastet-lioness-to-cat": [
+   "q-maahes-mother-amulet",
+   "Bastet with the head of a lioness",
+   "e"
+  ],
+  "meret": [
+   "l-banquet-musicians",
+   "Women making music and clapping the rhythm"
+  ],
+  "set-of-ombos": [
+   "horus-set-crowning",
+   "Set and Horus together beside the king"
+  ],
+  "set-the-thunder-voice": [
+   "v3-seth-lion-scarab",
+   "Seth-Baal, the storm side of the god"
+  ],
+  "set-animal": [
+   "v3-seth-scarab-winged",
+   "A scarab showing the god Seth-Baal with wings"
+  ],
+  "hippo-duel": [
+   "h-hippo-marsh",
+   "A hippopotamus in the marsh, the duel's animal"
+  ],
+  "stone-boat-race": [
+   "v3-travelling-boat",
+   "A model wooden boat with its crew"
+  ],
+  "insult-of-baba": [
+   "q-babi-baboon",
+   "A sacred baboon, the animal form of Baba",
+   "e"
+  ],
+  "long-necked-beasts": [
+   "l-magic-wand",
+   "A wand engraved with strange protective creatures"
+  ],
+  "sag-of-beni-hasan": [
+   "v3-magic-wand-beasts",
+   "Another procession of magical animals"
+  ],
+  "anubis-on-his-mountain": [
+   "v3-jackal-reclining",
+   "A watchful black canine, the shape of Anubis"
+  ],
+  "anubis-mask": [
+   "v3-canid-head",
+   "A jackal-like head in plaster"
+  ],
+  "two-fingers": [
+   "v3-two-fingers",
+   "A real two-finger amulet",
+   "e"
+  ],
+  "peseshkaf": [
+   "v3-mouth-set-peseshkaf",
+   "A ritual set with the forked knife in the middle",
+   "e"
+  ],
+  "adze-of-wepwawet": [
+   "v3-adze-tool",
+   "A ritual tool for opening the mouth",
+   "e"
+  ],
+  "nut-on-the-coffin": [
+   "p-nut-panel",
+   "The sky goddess arched over the owner of a panel"
+  ],
+  "magic-bricks": [
+   "v3-jackal-reclining",
+   "A jackal, one of the four objects of the bricks"
+  ],
+  "winged-scarab": [
+   "p-winged-scarab",
+   "A winged scarab amulet",
+   "e"
+  ],
+  "benben": [
+   "v3-pyramidion-iufaa",
+   "A pyramid tip, which echoes the benben stone"
+  ],
+  "gengen-wer": [
+   "v3-goose-relief",
+   "A goose, the shape of the Great Honker"
+  ],
+  "ptah-tongue-and-heart": [
+   "v3-ptah-lapis",
+   "Ptah, the god who created by thought and word"
+  ],
+  "neith-the-creator": [
+   "h-neith-adviser",
+   "The goddess Neith"
+  ],
+  "tears-of-ra": [
+   "h-gold-wedjat",
+   "An eye amulet, for the eye that wept"
+  ],
+  "sky-raised-on-a-cow": [
+   "v3-cow-plaque",
+   "A cow, the shape Nut took to lift Ra"
+  ],
+  "red-beer-flood": [
+   "v3-sekhmet-granite",
+   "Sakhmet, the lioness goddess of destruction"
+  ],
+  "geb-the-heir": [
+   "p-earth-map",
+   "A map of the earth under the arched sky"
+  ],
+  "ankh-amulet": [
+   "v3-horus-ankh-lintel",
+   "Horus holding out the ankh",
+   "e"
+  ],
+  "djed-pillar": [
+   "h-djed-amulet",
+   "A djed pillar amulet",
+   "e"
+  ],
+  "papyrus-column-amulet": [
+   "v3-papyrus-column",
+   "A papyrus column amulet",
+   "e"
+  ],
+  "serpent-head-amulet": [
+   "v3-snake-head",
+   "A snake-head amulet in red carnelian",
+   "e"
+  ],
+  "gold-vulture-collar": [
+   "v3-vulture-gold",
+   "A gold vulture collar piece",
+   "e"
+  ],
+  "headrest-amulet": [
+   "v3-headrest",
+   "A tiny haematite headrest",
+   "e"
+  ],
+  "plummet-and-square": [
+   "v3-level-square",
+   "A level amulet, one of the builder's charms",
+   "e"
+  ],
+  "staircase-amulet": [
+   "l-judgment-papyrus",
+   "Osiris enthroned at the judgment"
+  ],
+  "gold-fly": [
+   "v3-gold-flies",
+   "Gold fly amulets"
+  ],
+  "white-crown": [
+   "v3-white-crown",
+   "A king wearing the White Crown",
+   "e"
+  ],
+  "red-crown": [
+   "v3-red-crown",
+   "A king wearing the Red Crown",
+   "e"
+  ],
+  "double-crown": [
+   "v3-double-crown",
+   "A king wearing the Double Crown",
+   "e"
+  ],
+  "atef-crown": [
+   "v3-atef-osiris",
+   "Osiris wearing the Atef Crown",
+   "e"
+  ],
+  "blue-crown": [
+   "v3-blue-crown",
+   "A king wearing the Blue Crown",
+   "e"
+  ],
+  "hemhem-crown": [
+   "v3-hemhem-child",
+   "A child god wearing the hemhem crown",
+   "e"
+  ],
+  "nemes": [
+   "v3-nemes-sphinx",
+   "A sphinx wearing the striped nemes cloth",
+   "e"
+  ],
+  "uraeus": [
+   "v5-gold-uraeus",
+   "A gold uraeus cobra",
+   "e"
+  ],
+  "two-ladies": [
+   "q-wadjet-two-ladies",
+   "The cobra and the vulture, the Two Ladies",
+   "e"
+  ],
+  "crook-and-flail": [
+   "v3-flail",
+   "A real flail with its bead strings",
+   "e"
+  ],
+  "was-sceptre": [
+   "v3-was-sceptre",
+   "A wooden was sceptre",
+   "e"
+  ],
+  "winged-sun": [
+   "v3-stela-saiah",
+   "A winged sun disk tops this painted stela",
+   "e"
+  ],
+  "shen-ring": [
+   "v3-shen-amulet",
+   "A shen ring amulet",
+   "e"
+  ],
+  "werethekau": [
+   "h-thutmose-chair-panel",
+   "A royal chair panel that shows Weret-Hekau"
+  ],
+  "ished-tree": [
+   "v3-acacia-relief",
+   "A carved tree, an acacia rather than the ished"
+  ],
+  "heavenly-ladder": [
+   "q-sons-of-horus-detail",
+   "The Four Sons of Horus, who tie the ladder"
+  ],
+  "look-behind": [
+   "q-nemty-ring",
+   "A gold ring, the kind of bribe a ferryman takes"
+  ],
+  "reed-floats": [
+   "v3-ipuy-fishing",
+   "A reed boat on the water"
+  ],
+  "boat-of-millions": [
+   "h-bennu-papyrus",
+   "A Book of the Dead with chapter 100 and a sun boat",
+   "e"
+  ],
+  "abtu-and-anet": [
+   "v3-fish-facsimile",
+   "A painted fish from an Egyptian tomb"
+  ],
+  "sacred-lotus-scent": [
+   "v3-fish-lotus-tile",
+   "Lotus flowers floating in a canal with a fish",
+   "e"
+  ],
+  "ba-soul": [
+   "i-ptolemaic-ba-bird",
+   "The ba as a bird with a human head",
+   "e"
+  ],
+  "ka-soul": [
+   "v3-ka-arms-dish",
+   "The two raised arms of the ka",
+   "e"
+  ],
+  "akh-spirit": [
+   "i-excellent-spirit-stela",
+   "A stela for an excellent spirit, an akh",
+   "e"
+  ],
+  "ren-name": [
+   "v3-kiya-cartouches",
+   "Royal names carved in their oval rings"
+  ],
+  "shuyet-shadow": [
+   "i-mummies-at-tomb-door",
+   "Rites at the door of the tomb, where the shadow goes out"
+  ],
+  "djoser": [
+   "v3-djoser-tiles",
+   "Tiles from Djoser's own Step Pyramid"
+  ],
+  "sneferu": [
+   "v3-sneferu-jubilee",
+   "A jubilee relief, probably of King Sneferu"
+  ],
+  "djedefre": [
+   "v3-radjedef-statue",
+   "A statue made in Djedefre's reign or later"
+  ],
+  "khafre": [
+   "v4-khafre-head",
+   "A king's head, probably Khafre, in the White Crown"
+  ],
+  "menkaure": [
+   "v4-menkaure-seated",
+   "King Menkaure himself, seated",
+   "e"
+  ],
+  "userkaf": [
+   "i-head-of-userkaf",
+   "Head of King Userkaf",
+   "e"
+  ],
+  "unas": [
+   "i-unas-palm-column",
+   "A palm column from the time of King Unas"
+  ],
+  "pepi-ii": [
+   "v4-pepi-decree",
+   "Another written order of King Pepi II"
+  ],
+  "narmer": [
+   "v4-narmer-palette",
+   "A palette from Hierakonpolis, before him"
+  ],
+  "king-scorpion": [
+   "v4-disc-macehead",
+   "A macehead older than the first kings"
+  ],
+  "djer": [
+   "v4-djer-bangle",
+   "A bracelet fragment found in Djer's own tomb"
+  ],
+  "merneith": [
+   "v4-den-tag-two",
+   "A tag from the tomb of Den, Merneith's son"
+  ],
+  "den": [
+   "v4-den-tag",
+   "An ivory tag fragment from King Den's tomb"
+  ],
+  "hotepsekhemwy": [
+   "q-menes-raneb-stela",
+   "Stela of Raneb, another early 2nd Dynasty king"
+  ],
+  "peribsen": [
+   "v4-peribsen-sealing",
+   "A jar sealing from Peribsen's reign"
+  ],
+  "khasekhemwy": [
+   "v4-khasekhemwy-sealing",
+   "Seal impression with Khasekhemwy's name",
+   "e"
+  ],
+  "hetepheres": [
+   "q-khufu-cartouche",
+   "The name of Khufu, Hetepheres' son"
+  ],
+  "sobekneferu": [
+   "p-sobek-ostracon",
+   "Sobek, the god in this queen's name"
+  ],
+  "ahhotep": [
+   "v4-fly-necklace",
+   "Fly amulets, a shape also given for bravery"
+  ],
+  "ahmose-nefertari": [
+   "v5-qen-stela",
+   "A sculptor worships Ahmose-Nefertari",
+   "e"
+  ],
+  "mutemwiya": [
+   "v4-mutemwiya-kiosk",
+   "Mutemwiya sits behind her son the king",
+   "e"
+  ],
+  "tiye": [
+   "v4-tiye-kiosk",
+   "Queen Tiye enthroned with Amenhotep III",
+   "e"
+  ],
+  "nefertiti": [
+   "v4-nefertiti-karnak",
+   "Nefertiti on a carved block from Thebes",
    "e"
   ],
   "nefertari": [
    "nefertari-wall",
-   "Close to this subject",
+   "Queen Nefertari, painted in her tomb",
    "e"
   ],
+  "nitocris": [
+   "q-tabubu-banquet",
+   "A banquet, like the one in the story"
+  ],
+  "mentuhotep-ii": [
+   "v4-mentuhotep-statue",
+   "Statue of King Mentuhotep II",
+   "e"
+  ],
+  "seqenenre": [
+   "v5-battle-axe",
+   "An axe, a weapon that could cause such wounds"
+  ],
+  "kamose": [
+   "i-aamu-travellers",
+   "Asiatic people, one side of his complaint"
+  ],
+  "ahmose-i": [
+   "v4-ahmose-head",
+   "Head of King Ahmose I",
+   "e"
+  ],
+  "thutmose-iii": [
+   "i-thutmose-iii-relief",
+   "King Thutmose III",
+   "e"
+  ],
+  "poetical-stela": [
+   "v3-sphinx-thutmose",
+   "Thutmose III, the king Amun speaks to"
+  ],
+  "seti-i": [
+   "v5-seti-statue",
+   "Statue of King Seti I",
+   "e"
+  ],
+  "merneptah": [
+   "v4-merneptah-shabti",
+   "A funerary figure of King Merneptah",
+   "e"
+  ],
+  "ramesses-iii": [
+   "p-hathor-ramesses",
+   "Ramesses III before Hathor",
+   "e"
+  ],
+  "kadesh-treaty": [
+   "q-ramesses-standard",
+   "Ramesses II, who swore the peace"
+  ],
+  "amenemhat-i": [
+   "v5-amenemhat-lintel",
+   "King Amenemhat I among the gods",
+   "e"
+  ],
+  "senusret-i": [
+   "v4-senusret-one",
+   "Seated statue of Senusret I",
+   "e"
+  ],
+  "senusret-iii": [
+   "v3-nemes-sphinx",
+   "Senusret III as a sphinx, lined face",
+   "e"
+  ],
+  "amenemhat-iii": [
+   "v4-amenemhat-head",
+   "Head of King Amenemhat III",
+   "e"
+  ],
+  "amenhotep-iii": [
+   "v4-sekhmet-statue",
+   "One of the Sekhmet statues of his reign",
+   "e"
+  ],
+  "senenmut": [
+   "v4-senenmut-sistrum",
+   "Statue of Senenmut himself",
+   "e"
+  ],
+  "senenmut-ceiling": [
+   "l-senenmut-sky",
+   "Senenmut's painted sky, in a copy",
+   "e"
+  ],
+  "punt-expedition": [
+   "v4-punt-men",
+   "People of Punt with gifts, a later tomb"
+  ],
+  "tutankhamun": [
+   "v4-tut-head",
+   "Head of Tutankhamun",
+   "e"
+  ],
+  "ankhesenamun": [
+   "v4-ankhesenamun-sealing",
+   "A sealing that bears her name",
+   "e"
+  ],
+  "restoration-stela": [
+   "v4-amun-head-tut",
+   "Amun, restored in Tutankhamun's day"
+  ],
+  "ay": [
+   "v3-adze-tool",
+   "A tool for opening the mouth, Ay's rite"
+  ],
+  "horemheb": [
+   "v4-haremhab-horus",
+   "Horemheb with Horus, from his tomb",
+   "e"
+  ],
+  "meritaten": [
+   "v4-two-princesses",
+   "Two daughters of Nefertiti"
+  ],
+  "hymn-to-the-aten": [
+   "v5-green-room",
+   "Birds and marsh life painted at Amarna"
+  ],
+  "boundary-stelae": [
+   "v4-boundary-offering",
+   "A stela fragment from the Aten's city"
+  ],
+  "piye": [
+   "v5-syrians-horses",
+   "Horses, the animals Piye grieved for"
+  ],
+  "shabaka": [
+   "v4-kushite-king",
+   "A Kushite king of Shabaka's era"
+  ],
+  "taharqa": [
+   "v4-taharqa-shabti",
+   "A funerary figure of King Taharqa",
+   "e"
+  ],
+  "psamtik-i": [
+   "v4-psamtik-relief",
+   "A tomb relief carved in his reign"
+  ],
+  "amasis": [
+   "v4-amasis-kneeling",
+   "King Amasis kneeling with offerings",
+   "e"
+  ],
+  "nectanebo-ii": [
+   "p-horus-nectanebo",
+   "Nectanebo II between the falcon's feet",
+   "e"
+  ],
+  "darius": [
+   "v4-darius-amun",
+   "Darius offers to Amun at Hibis",
+   "e"
+  ],
+  "cleopatra": [
+   "v4-cleopatra-queen",
+   "A Ptolemaic queen, perhaps Cleopatra VII"
+  ],
+  "berenice-lock": [
+   "v4-berenice-head",
+   "A queen's head, possibly Berenice II"
+  ],
+  "gods-wife-title": [
+   "v4-henettawy-shabti",
+   "Henettawy, a Divine Adoratrice of Amun"
+  ],
+  "shepenupet-i": [
+   "v4-akhamenru",
+   "An official tied to a later Shepenupet"
+  ],
+  "amenirdis-i": [
+   "v4-amenirdis-scarab",
+   "A scarab with the name of Amenirdis",
+   "e"
+  ],
+  "nitocris-adoption": [
+   "v4-pabasa-offering",
+   "Offering table of Pabasa, her steward"
+  ],
+  "ankhnesneferibre": [
+   "v4-harkhebit-sarcophagus",
+   "A stone sarcophagus of her age, not hers"
+  ],
+  "gods-wife-ritual": [
+   "v4-captive-figure",
+   "A bound enemy, the target of such rites"
+  ],
+  "karomama": [
+   "v4-menat-gold",
+   "Gold inlaid in dark metal, as on hers"
+  ],
+  "ptahhotep": [
+   "v4-old-man-trial",
+   "An old man, the age his book opens with"
+  ],
+  "hardjedef": [
+   "l-perneb-tomb",
+   "A tomb chapel, the house made for death"
+  ],
+  "kagemni": [
+   "v4-lotus-cup",
+   "A drinking cup, for thirst"
+  ],
+  "neferti": [
+   "v3-sneferu-jubilee",
+   "A king's jubilee, probably Sneferu's"
+  ],
+  "ipuwer": [
+   "khnum-wheel",
+   "A potter's wheel, like the spinning land"
+  ],
+  "khakheperreseneb": [
+   "v4-writing-board",
+   "A writing board, like the one with his words"
+  ],
+  "immortal-writers": [
+   "v4-imhotep-donated",
+   "Imhotep, the writer this text asks about"
+  ],
+  "amenhotep-hapu": [
+   "v5-block-statue",
+   "A scribe's statue from Amun's temple"
+  ],
+  "amenemope-teaching": [
+   "l-nauny-weighing",
+   "The balance, with Thoth's baboon on top"
+  ],
+  "any-teaching": [
+   "v4-isis-nursing-horus",
+   "A mother nursing: Isis with her son"
+  ],
+  "any-son": [
+   "v4-father-son-naos",
+   "A son and his father side by side"
+  ],
+  "merikare-teaching": [
+   "v4-nebamun-estate",
+   "People and cattle on an estate"
+  ],
+  "satire-of-trades": [
+   "q-si-osire-writing",
+   "The writing board of a pupil scribe"
+  ],
+  "loyalist-teaching": [
+   "h-ra-harakhty-stela",
+   "Ra, to whom the king is compared"
+  ],
+  "ankhsheshonq": [
+   "v4-wine-jar-label",
+   "Writing on a piece of a jar"
+  ],
+  "insinger": [
+   "v6-demotic-contract",
+   "Demotic script, as used for late books"
+  ],
+  "man-and-ba-poem": [
+   "i-ptolemaic-ba-bird",
+   "The ba, the soul the man argues with"
+  ],
+  "scribe-palette": [
+   "v4-scribe-palette",
+   "A scribe's palette with pens and ink",
+   "e"
+  ],
+  "red-ink": [
+   "v4-ink-palette",
+   "A palette with two wells for ink"
+  ],
+  "imhotep-libation": [
+   "h-imhotep-seated",
+   "Imhotep, who received the drops"
+  ],
+  "baboon-and-scribe": [
+   "i-scribe-and-thoth-baboon",
+   "A scribe with the baboon of Thoth"
+  ],
+  "seated-scribe": [
+   "v4-nikare-scribe",
+   "Another scribe sitting cross-legged"
+  ],
+  "papyrus-reed": [
+   "v4-papyrus-splitting",
+   "Men splitting papyrus to make things"
+  ],
+  "ostraca": [
+   "v4-bull-ostracon",
+   "Fighting bulls drawn on a stone flake",
+   "e"
+  ],
+  "kemyt": [
+   "v4-hieratic-ostracon",
+   "Writing on a flake, as pupils practised"
+  ],
+  "kenhirkhopeshef": [
+   "v4-headrest",
+   "An Egyptian headrest, not his own"
+  ],
+  "ramesseum-box": [
+   "l-magic-wand",
+   "An ivory wand like those in the box"
+  ],
+  "execration-texts": [
+   "v4-captive-figure",
+   "A small magic figure of a bound captive",
+   "e"
+  ],
+  "harem-magic": [
+   "p-hathor-ramesses",
+   "Ramesses III, the target of the plot"
+  ],
+  "khaemwaset": [
+   "q-setna-priest-head",
+   "A high priest or prince, his kind of post"
+  ],
+  "djedhor": [
+   "h-metternich-stela",
+   "A healing stela covered in spells"
+  ],
+  "hor-of-sebennytos": [
+   "v6-thoth-ibis-devotee",
+   "A worshipper before the sacred ibis"
+  ],
+  "harnouphis": [
+   "v4-magician-head",
+   "Head from a statue with magic texts"
+  ],
+  "lector-magician": [
+   "v5-singer-stela",
+   "Stela of Siamun, a lector priest of Amun",
+   "e"
+  ],
+  "westcar-papyrus": [
+   "v4-hieratic-letter",
+   "Handwriting on papyrus, as scribes used"
+  ],
+  "ubaoner": [
+   "v4-crocodile-statue",
+   "A crocodile, the shape of his wax figure"
+  ],
+  "djadjaemankh": [
+   "i-turquoise-fish-pendant",
+   "A turquoise fish pendant, as in the tale"
+  ],
+  "djedis-goose": [
+   "q-djedi-geese",
+   "Geese painted in the age of Khufu, like Djedi's goose"
+  ],
+  "spared-prisoner": [
+   "v5-captive",
+   "A bound prisoner, like the one offered to Djedi"
+  ],
+  "chambers-of-thoth": [
+   "i-scribe-and-thoth-baboon",
+   "A scribe before Thoth, whose secret chambers Khufu sought"
+  ],
+  "music-in-the-grain": [
+   "v5-granary",
+   "A granary model with sacks of grain, like the one that sang"
+  ],
+  "ruddedets-maid": [
+   "v5-maid",
+   "A servant at work, like Ruddedet's maid"
+  ],
+  "ihweret": [
+   "v5-woman-statuette",
+   "An Egyptian woman, figure chosen to stand for Ihweret"
+  ],
+  "merib": [
+   "i-meketre-sailboat",
+   "A boat on the Nile, like the one Merib fell from"
+  ],
+  "nested-boxes": [
+   "v5-jewel-chest",
+   "A precious chest of ebony, ivory and gold"
+  ],
+  "drinking-the-book": [
+   "h-metternich-stela",
+   "Water poured over spells like these was drunk"
+  ],
+  "ghosts-board-game": [
+   "v5-game-taia",
+   "A senet box, the kind of game Setna played"
+  ],
+  "two-funerals": [
+   "v5-funeral-pairy",
+   "A rich Egyptian funeral procession"
+  ],
+  "warning-cow": [
+   "v5-cattle-stable",
+   "A model cattle stable, like the one Bata entered"
+  ],
+  "river-of-crocodiles": [
+   "q-maga-crocodiles",
+   "A man facing crocodiles, the waters between the brothers"
+  ],
+  "heart-in-the-tree": [
+   "v5-red-heart",
+   "A heart amulet, the heart that Bata set apart"
+  ],
+  "foaming-beer": [
+   "v5-brewery",
+   "A model brewery, where beer like Bata's sign was made"
+  ],
+  "batas-wife": [
+   "khnum-wheel",
+   "Khnum shaping a child on his wheel, as he made the wife"
+  ],
+  "scented-lock": [
+   "v5-hair-braids",
+   "Real braided hair from ancient Egypt"
+  ],
+  "persea-trees": [
+   "v5-persea-tile",
+   "Persea fruit and leaves, the tree of the tale"
+  ],
+  "swallowed-splinter": [
+   "v5-carpenter",
+   "A carpenter at work, where wood chips fly"
+  ],
+  "princes-puppy": [
+   "v5-dogs-relief",
+   "Young dogs, like the prince's puppy"
+  ],
+  "princess-of-naharin": [
+   "v5-window-grill",
+   "A palace window from ancient Egypt"
+  ],
+  "snake-and-the-beer": [
+   "v3-acacia-relief",
+   "Jars and drinking cups, like the bowls set for the snake"
+  ],
+  "unfinished-fate": [
+   "v5-papyrus-fragments",
+   "Broken papyrus, like the page where the tale stops"
+  ],
+  "serpent-of-the-ka": [
+   "v5-gold-uraeus",
+   "A golden serpent, the royal cobra"
+  ],
+  "fallen-star": [
+   "l-senenmut-sky",
+   "A painted Egyptian sky with its stars"
+  ],
+  "vanishing-island": [
+   "v5-garden-pool",
+   "A lush garden with water, like the island of plenty"
+  ],
+  "amunenshi": [
+   "v5-foreigners",
+   "Leaders from Syria and nearby lands, like Amunenshi"
+  ],
+  "retenu-champion": [
+   "v5-battle-axe",
+   "A battle axe, the weapon that ended the champion"
+  ],
+  "letter-to-sinuhe": [
+   "v5-letter",
+   "A letter on papyrus from Sinuhe's age"
+  ],
+  "sinuhes-bath": [
+   "v5-toilet-set",
+   "Razor and mirror, for a shave like Sinuhe's"
+  ],
+  "falcon-flew": [
+   "p-horus-nectanebo",
+   "A king with the falcon, the bird that flew to heaven"
+  ],
+  "sehetepibre-night": [
+   "v5-amenemhat-lintel",
+   "King Amenemhat I, whose death Sinuhe overheard"
+  ],
+  "amun-of-the-road": [
+   "p-amun-gold",
+   "A small figure of Amun, like Wenamun's travelling god"
+  ],
+  "stolen-silver": [
+   "v5-syrians-ingot",
+   "Trade goods and metal carried by men of Syria"
+  ],
+  "tjekerbaal": [
+   "v5-syrians-elephant",
+   "Men of Syria, the region of the ruler of Byblos"
+  ],
+  "seized-page": [
+   "q-sinuhe-aamu",
+   "People of the Levant, like those at the court of Byblos"
+  ],
+  "cedar-of-lebanon": [
+   "i-barque-of-amun",
+   "The sacred boat of Amun, built of cedar"
+  ],
+  "tentnut": [
+   "v5-chantress-coffin",
+   "An Egyptian woman singer, like Tentnut"
+  ],
+  "herihor": [
+   "v5-painedjem-shabti",
+   "Painedjem I, a later high priest of Amun turned king"
+  ],
+  "nemtynakht": [
+   "v5-donkeys",
+   "Loaded donkeys, what Nemtynakht seized"
+  ],
+  "rensi": [
+   "v5-steward-statue",
+   "A high steward, holding the same office as Rensi"
+  ],
+  "nine-speeches": [
+   "v5-scribe",
+   "A scribe, like the one who wrote down the speeches"
+  ],
+  "blinded-truth": [
+   "p-maat-figure",
+   "Maat, the goddess of truth"
+  ],
+  "nebusemekh": [
+   "i-excellent-spirit-stela",
+   "A stela for a spirit of the dead"
+  ],
+  "djehuty-general": [
+   "i-thutmose-iii-relief",
+   "Thutmose III, the king General Djehuty served"
+  ],
+  "teti-son-of-henet": [
+   "v5-pepi-vessel",
+   "A vessel of Pepi II, the King Neferkare of the tale"
+  ],
+  "noisy-hippos": [
+   "v5-blue-hippo",
+   "A hippopotamus, the noisy animal of the quarrel"
+  ],
+  "karnak": [
+   "v5-harbes",
+   "A statue set up in the temple of Amun at Thebes"
+  ],
+  "hypostyle-hall": [
+   "v5-papyrus-capital",
+   "A papyrus column top, like those of the great hall"
+  ],
+  "white-chapel": [
+   "v5-senusret-block",
+   "A carved block naming Senusret I, the chapel's builder"
+  ],
+  "botanical-garden": [
+   "i-thutmose-iii-relief",
+   "Thutmose III, who had the stone garden carved"
+  ],
+  "hatshepsut-obelisk": [
+   "q-hatshepsut-granite",
+   "Hatshepsut, the queen who raised the obelisk"
+  ],
+  "karnak-cachette": [
+   "v5-block-statue",
+   "A temple statue of Amun, the kind buried in the pit"
+  ],
+  "luxor-temple": [
+   "v5-luxor-colossus",
+   "A royal colossus that stood in Luxor Temple"
+  ],
+  "sphinx-avenue": [
+   "v3-sphinx-thutmose",
+   "A royal sphinx, like those lining the avenue"
+  ],
+  "edfu-temple": [
+   "h-winged-disk-stela",
+   "The winged sun disk, the form of Horus of Edfu"
+  ],
+  "dendera-temple": [
+   "khnum-wheel",
+   "A relief from the temple of Dendera"
+  ],
+  "dendera-zodiac": [
+   "l-senenmut-sky",
+   "An older Egyptian star ceiling"
+  ],
+  "kom-ombo": [
+   "v3-falcon-crocodile",
+   "A falcon-headed crocodile, both gods of Kom Ombo"
+  ],
+  "esna-temple": [
+   "v5-khnum-amulet",
+   "Khnum, the ram god of Esna"
+  ],
+  "abu-simbel": [
+   "v5-ramesses-jubilee",
+   "A relief of Ramesses II, builder of Abu Simbel"
+  ],
+  "moving-abu-simbel": [
+   "l-temple-of-dendur",
+   "Dendur, a temple also moved to escape the dam lake"
+  ],
+  "philae": [
+   "v5-philae-block",
+   "A temple relief from near Philae"
+  ],
+  "colossi-of-memnon": [
+   "v5-colossus",
+   "A colossus of Amenhotep III, the king of the giants"
+  ],
+  "deir-el-bahari": [
+   "v5-hatshepsut-osiride",
+   "Hatshepsut's face from a statue at her temple"
+  ],
+  "ramesseum": [
+   "q-ramesses-standard",
+   "A broken granite statue of Ramesses II"
+  ],
+  "medinet-habu": [
+   "v5-window-grill",
+   "A window from the palace of Ramesses III there"
+  ],
+  "valley-of-the-kings": [
+   "v5-ramesses-iv-sketch",
+   "A sketch of Ramesses IV found in his tomb there"
+  ],
+  "valley-of-the-queens": [
+   "v5-nefertari-isis",
+   "Queen Nefertari, from her tomb in the valley"
+  ],
+  "deir-el-medina": [
+   "v5-qen-stela",
+   "The stela of a sculptor who lived in the village"
+  ],
+  "turin-strike": [
+   "v5-workmen-ostracon",
+   "A written note from the world of the tomb workmen"
+  ],
+  "heliopolis-obelisk-city": [
+   "l-osorkon-heliopolis-stela",
+   "A royal stela from Heliopolis"
+  ],
+  "bubastis": [
+   "v5-cats-box",
+   "Cats, the sacred animals of Bastet's city"
+  ],
+  "sais": [
+   "v5-governor-sais",
+   "A governor of Sais"
+  ],
+  "veil-of-sais": [
+   "v5-neith-bronze",
+   "Neith, the goddess of Sais"
+  ],
+  "buto": [
+   "q-wadjet-two-ladies",
+   "Wadjet, the cobra goddess of Buto"
+  ],
+  "tanis": [
+   "v5-psusennes-shabti",
+   "A figure from the royal tomb of Psusennes I at Tanis"
+  ],
   "pi-ramesses": [
-   "p-herakleopolis-relief-b",
-   "Close to this subject",
+   "v5-prince-tile",
+   "A palace tile of Ramesses II from his capital"
+  ],
+  "mendes": [
+   "p-ram-amulet",
+   "The ram of the god of Mendes"
+  ],
+  "canopus-city": [
+   "v5-canopus-pendant",
+   "Osiris and Isis of Canopus on a pendant"
+  ],
+  "amarna": [
+   "v5-green-room",
+   "A marsh painting from a palace at Amarna"
+  ],
+  "hermopolis-baboons": [
+   "v5-baboon",
+   "A seated baboon of Thoth, in miniature"
+  ],
+  "asyut": [
+   "v5-model-shield",
+   "A model shield, like those of the marching soldiers"
+  ],
+  "coptos": [
+   "v4-pepi-decree",
+   "A royal decree from the temple of Coptos"
+  ],
+  "hierakonpolis": [
+   "v5-elephant",
+   "An elephant figure from the age of the early chiefs"
+  ],
+  "elephantine": [
+   "v5-senbebu",
+   "A family statue from the far south of Egypt"
+  ],
+  "crocodilopolis": [
+   "v5-crocodile-shrine",
+   "A sacred crocodile on its shrine"
+  ],
+  "faiyum-labyrinth": [
+   "v5-amenemhat-iii",
+   "Amenemhat III, builder of the temple at Hawara"
+  ],
+  "seti-temple-abydos": [
+   "v5-abydos-chapel",
+   "A chapel Seti I built at Abydos for his father"
+  ],
+  "osireion": [
+   "v5-seti-statue",
+   "Seti I, behind whose temple the Osireion lies"
+  ],
+  "abydos-king-list": [
+   "v5-seti-relief",
+   "Seti I making offerings at Abydos"
+  ],
+  "umm-el-qaab": [
+   "v5-umm-jar",
+   "A jar found at Umm el-Qaab itself"
+  ],
+  "osiris-bed": [
+   "l-anubis-bier",
+   "A mummy on its bier, like Osiris on his bed"
+  ],
+  "abydos-boats": [
+   "v3-travelling-boat",
+   "A model wooden boat for a king or noble's afterlife"
+  ],
+  "osiris-stairway": [
+   "v5-ta-wer",
+   "The emblem of Abydos, land of the Great God"
+  ],
+  "ikhernofret": [
+   "v5-mentuwoser",
+   "A Middle Kingdom official's stela, like Ikhernofret's"
+  ],
+  "great-pyramid": [
+   "l-khufu-relief",
+   "A relief from the reign of Khufu, the pyramid's owner"
+  ],
+  "great-sphinx": [
+   "v5-khafre-face",
+   "King Khafre, whose face the Sphinx is thought to bear"
+  ],
+  "khufu-ship": [
+   "v5-ship-relief",
+   "An Old Kingdom ship carved in stone"
+  ],
+  "diary-of-merer": [
+   "q-khufu-cartouche",
+   "Khufu's name, the king Merer's team worked for"
+  ],
+  "pyramid-builders-village": [
+   "v5-brewery",
+   "Bakers and brewers, who fed builders like these"
+  ],
+  "bent-pyramid": [
+   "v3-sneferu-jubilee",
+   "Relief from a pyramid complex, probably Sneferu's"
+  ],
+  "step-pyramid-wall": [
+   "v3-djoser-tiles",
+   "Wall tiles from inside Djoser's step pyramid complex"
+  ],
+  "serapeum": [
+   "v6-apis-bronze",
+   "The Apis bull, buried in the Serapeum"
+  ],
+  "tutankhamun-tomb": [
+   "v6-cache-bottle",
+   "A bottle from Tutankhamun's embalming cache"
+  ],
+  "seti-tomb": [
+   "v6-seti-shabti",
+   "A helper figure of Seti I found in this tomb",
+   "e"
+  ],
+  "nefertari-tomb": [
+   "v5-nefertari-isis",
+   "Isis leads Nefertari, painted in her tomb",
+   "e"
+  ],
+  "kv5": [
+   "v6-ramesses-plaque",
+   "Ramesses II, whose sons this tomb was made for"
+  ],
+  "royal-cache": [
+   "v5-painedjem-shabti",
+   "A shabti of Painedjem I, one of those hidden there"
+  ],
+  "sennedjem-tomb": [
+   "l-sennedjem-fields",
+   "Sennedjem and his wife harvest, painted in his tomb",
+   "e"
+  ],
+  "nebamun-garden": [
+   "v6-ipuy-garden",
+   "A garden with a pool, from another Theban tomb"
+  ],
+  "rekhmire-tomb": [
+   "v6-brickmakers",
+   "Brickmakers on the walls of Rekhmire's tomb",
+   "e"
+  ],
+  "petosiris-tomb": [
+   "v6-thoth-ibis-devotee",
+   "A worshipper before Thoth, whom Petosiris served"
+  ],
+  "opet-festival": [
+   "v6-festival-scene",
+   "A temple festival with boats and statues"
+  ],
+  "valley-festival": [
+   "i-barque-of-amun",
+   "Amun's sacred boat crossing to the west bank"
+  ],
+  "sed-festival": [
+   "v5-ramesses-jubilee",
+   "A jubilee relief of Ramesses II",
+   "e"
+  ],
+  "festival-of-drunkenness": [
+   "v6-banquet-women",
+   "Women being served drink at a banquet"
+  ],
+  "new-year-rite": [
+   "v6-new-year-bottle",
+   "A flask given as a New Year's gift"
+  ],
+  "onions-of-sokar": [
+   "p-sokar-barque",
+   "The boat of Sokar, pulled at his feast"
+  ],
+  "feast-of-lamps": [
+   "v6-stone-lamp",
+   "An Egyptian lamp"
+  ],
+  "papremis-fight": [
+   "v6-wooden-club",
+   "A wooden club, the weapon Herodotus describes"
+  ],
+  "daily-ritual": [
+   "v5-seti-relief",
+   "Seti I makes offerings, carved in his Abydos chapel"
+  ],
+  "wab-priest": [
+   "v6-priest-ankhpakhered",
+   "A priest of Amun with a shaven head"
+  ],
+  "sem-priest": [
+   "v3-priest-leopard",
+   "A priest wearing the leopard skin",
+   "e"
+  ],
+  "hour-priest": [
+   "v6-water-clock",
+   "A water clock, another way to tell the night hours"
+  ],
+  "part-time-priest": [
+   "v5-singer-stela",
+   "A lector priest of Amun on a family stela"
+  ],
+  "temple-chantress": [
+   "v5-chantress-coffin",
+   "The coffin of a Chantress of Amun",
+   "e"
+  ],
+  "divine-leftovers": [
+   "v6-nebamun-offerings",
+   "A painted heap of food offerings"
+  ],
+  "sacred-lake": [
+   "v5-garden-pool",
+   "A sacred pool in a painted funeral scene"
+  ],
+  "sistrum": [
+   "v6-hathor-sistrum",
+   "A sistrum with the face of Hathor",
+   "e"
+  ],
+  "festival-calendar": [
+   "l-senenmut-sky",
+   "A painted ceiling marking the months and their feasts"
+  ],
+  "sacred-barque": [
+   "l-imiseba-barque",
+   "The barque of Amun carried by priests",
+   "e"
+  ],
+  "pylon": [
+   "v6-festival-scene",
+   "Temple pylons in a painted festival scene",
+   "e"
+  ],
+  "nilometer": [
+   "p-nile-figure",
+   "A Nile god of the flood that was measured"
+  ],
+  "foundation-deposit": [
+   "v6-adze",
+   "A tool from a foundation deposit of Hatshepsut",
+   "e"
+  ],
+  "incense": [
+   "v6-censer",
+   "An incense burner",
+   "e"
+  ],
+  "rishi-coffin": [
+   "v6-rishi-coffin",
+   "A feathered coffin",
+   "e"
+  ],
+  "coffin-eyes": [
+   "v6-coffin-eyes",
+   "Painted eyes on the side of a coffin",
+   "e"
+  ],
+  "false-door": [
+   "v6-metjetji-door",
+   "The false door of Metjetji",
+   "e"
+  ],
+  "offering-formula": [
+   "v5-mentuwoser",
+   "A stela with an offering prayer and a laden table",
+   "e"
+  ],
+  "serdab": [
+   "v6-nykara-statue",
+   "A seated tomb statue of the Old Kingdom"
+  ],
+  "natron": [
+   "v6-natron-bag",
+   "A bag of natron from Tutankhamun's embalming cache",
+   "e"
+  ],
+  "cartonnage": [
+   "v6-cartonnage",
+   "A painted cartonnage",
+   "e"
+  ],
+  "fayum-portraits": [
+   "v6-fayum-woman",
+   "A Roman-period painted mummy portrait",
+   "e"
+  ],
+  "tutankhamun-mask": [
+   "v4-tut-head",
+   "A head of Tutankhamun, not the gold mask"
+  ],
+  "iron-dagger": [
+   "v6-dagger-handle",
+   "A dagger handle, older than the iron blade"
+  ],
+  "tutankhamun-trumpets": [
+   "v6-military-musicians",
+   "Egyptian soldiers marching with trumpets"
+  ],
+  "golden-throne": [
+   "p-aten-rays",
+   "The Aten's rays reaching the queen"
+  ],
+  "anubis-shrine": [
+   "v6-anubis-recumbent",
+   "Anubis lying as a watchful jackal"
+  ],
+  "shrine-of-goddesses": [
+   "v6-canopic-khonsu",
+   "Goddesses guarding another canopic chest"
+  ],
+  "head-from-the-lotus": [
+   "v4-tut-head",
+   "Another head of the boy king Tutankhamun"
+  ],
+  "mourning-flowers": [
+   "v6-floral-collar",
+   "A flower collar from his embalming cache"
+  ],
+  "ancestor-busts": [
+   "v6-ancestor-bust",
+   "A household ancestor bust",
+   "e"
+  ],
+  "ear-stelae": [
+   "v3-stone-ear",
+   "A stone ear offered so a god would listen"
+  ],
+  "dream-book": [
+   "v6-headrest-harmose",
+   "A headrest, where Egyptians laid their heads to dream"
+  ],
+  "lucky-days": [
+   "v6-salary-papyrus",
+   "A papyrus ruled in columns, not the calendar itself"
+  ],
+  "oracle-questions": [
+   "v6-hieratic-ostracon",
+   "A written stone flake like those laid before the god"
+  ],
+  "barley-test": [
+   "v6-ripe-barley",
+   "Ears of barley, the grain used in the test"
+  ],
+  "penitent-stela": [
+   "v6-userhat-stela",
+   "A man kneels in prayer on a votive stela"
+  ],
+  "senet": [
+   "l-senet-box",
+   "A senet game box with its pieces",
+   "e"
+  ],
+  "mehen-game": [
+   "v6-mehen-turtle",
+   "A Mehen game board shaped as a turtle",
+   "e"
+  ],
+  "hounds-and-jackals": [
+   "v6-hounds-jackals",
+   "The game of Hounds and Jackals",
+   "e"
+  ],
+  "kohl": [
+   "v6-kohl-jar",
+   "A kohl jar and its stick",
+   "e"
+  ],
+  "perfume-cone": [
+   "v6-banquet-cones",
+   "Guests wearing cones at a banquet",
    "e"
   ],
   "faience": [
-   "q-taweret-statuette",
-   "Close to this subject",
+   "v6-marsh-bowl",
+   "A blue faience bowl",
    "e"
   ],
-  "boat-of-the-earth": [
-   "l-mehen-night-barque",
-   "Close to this subject",
+  "herodotus": [
+   "v6-royal-barge",
+   "A boat on the Nile, the river he wrote about"
+  ],
+  "manetho": [
+   "v6-ptolemy-head",
+   "A Ptolemy, the dynasty under which Manetho wrote"
+  ],
+  "diodorus": [
+   "v6-cat-bronze",
+   "The sacred cat of his story"
+  ],
+  "plutarch": [
+   "v6-osiris-statuette",
+   "Osiris, whose story Plutarch told"
+  ],
+  "strabo": [
+   "v5-colossus",
+   "Amenhotep III, whose colossus Strabo heard"
+  ],
+  "apuleius": [
+   "v6-isis-roman",
+   "Isis as Romans pictured her"
+  ],
+  "clement": [
+   "v6-croc-mask",
+   "A crocodile mask, one of the animals he mocked"
+  ],
+  "horapollo": [
+   "v3-vulture-gold",
+   "A vulture, the sign for mother"
+  ],
+  "winged-snakes": [
+   "v6-winged-serpent",
+   "An Egyptian winged serpent"
+  ],
+  "pyramid-texts": [
+   "v6-hieroglyph-block",
+   "Hieroglyphs from the pyramid temple of Senwosret I"
+  ],
+  "coffin-texts": [
+   "l-khnumnakht-coffin",
+   "A coffin covered inside and out with texts",
    "e"
+  ],
+  "book-of-the-dead": [
+   "v6-book-dead-fragments",
+   "Pieces of the scribe Roy's Book of the Dead",
+   "e"
+  ],
+  "papyrus-of-ani": [
+   "l-nauny-weighing",
+   "The weighing of the heart from a similar roll"
+  ],
+  "greenfield-papyrus": [
+   "q-medjed-spell17",
+   "The spell that names Medjed, on another roll"
+  ],
+  "palermo-stone": [
+   "v4-den-tag",
+   "A year label of King Den, an early annal"
+  ],
+  "turin-king-list": [
+   "v6-salary-papyrus",
+   "An account papyrus, the kind reused for the list"
+  ],
+  "metternich-stela": [
+   "h-metternich-stela",
+   "The Metternich Stela itself",
+   "e"
+  ],
+  "rosetta-stone": [
+   "q-nanefer-coptos-decree",
+   "A royal decree on stone, not the Rosetta Stone"
+  ],
+  "champollion": [
+   "i-thutmose-iii-relief",
+   "Thutmose, a royal name Champollion read"
+  ],
+  "thomas-young": [
+   "v6-ptolemy-menat",
+   "The name Ptolemy, which Young picked out"
+  ],
+  "akerblad": [
+   "v6-demotic-contract",
+   "Demotic, the middle script of the Rosetta Stone"
+  ],
+  "kircher": [
+   "v6-obelisk-scarab",
+   "Obelisks, which Kircher tried to read"
+  ],
+  "philae-obelisk": [
+   "v6-sandstone-obelisk",
+   "Another obelisk, not the one from Philae"
+  ],
+  "canopus-decree": [
+   "v6-ptolemy-head",
+   "Perhaps Ptolemy III, who ruled at the decree"
+  ],
+  "last-hieroglyphs": [
+   "v5-philae-block",
+   "A carved block from the Philae region"
+  ],
+  "coptic-language": [
+   "v6-coptic-inscription",
+   "Coptic writing carved on the Temple of Dendur",
+   "e"
+  ],
+  "belzoni": [
+   "q-ramesses-standard",
+   "Ramesses II, whose great bust Belzoni moved"
+  ],
+  "mariette": [
+   "v6-sphinx-head",
+   "A sphinx head, like the clue Mariette followed"
+  ],
+  "petrie": [
+   "v6-boat-jar",
+   "A painted pot of the kind Petrie used for dating"
+  ],
+  "ahmed-kamal": [
+   "v6-haremhab-scribe",
+   "A scribe at work, keeper of ancient writing"
+  ],
+  "hussein-abdel-rassoul": [
+   "v6-cache-bottle",
+   "A water bottle from Tutankhamun's embalming cache"
+  ],
+  "description-egypte": [
+   "v6-temple-capital",
+   "A temple capital, the kind of detail the scholars drew"
+  ],
+  "hu-and-sia": [
+   "l-mehen-night-barque",
+   "The boat of the sun, where Hu and Sia stand among the crew"
+  ],
+  "shai": [
+   "l-nauny-weighing",
+   "The weighing of the heart, where Shai can stand by the scales"
+  ],
+  "mafdet": [
+   "q-apophis-cat",
+   "The cat of Ra; Mafdet too was a fierce enemy of snakes"
+  ],
+  "anat": [
+   "q-reshef-statue",
+   "Reshef, another Near Eastern god welcomed in Egypt"
+  ],
+  "qetesh": [
+   "p-min-amulet",
+   "Min, who stands beside Qetesh on several stelae"
+  ],
+  "neha-her": [
+   "v2-amduat-tiye",
+   "A papyrus of the Amduat, the book where Neha-her appears"
   ]
  }
 }

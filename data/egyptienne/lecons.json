@@ -1570,6 +1570,13 @@
    "The Contendings of Horus and Set, Papyrus Chester Beatty I",
    "Herodotus, Histories 2.62",
    "Plutarch, On Isis and Osiris 9"
+  ],
+  "fiction": [
+   {
+    "work": "An Egyptian Princess by Georg Ebers (1864)",
+    "type": "book",
+    "note": "This historical novel shows Sais, the temple of Neith and a powerful high priest who serves her. Ebers was an Egyptologist, but the priest and his intrigues belong to the novel, set late in Egyptian history when Sais was a royal city."
+   }
   ]
  },
  {
@@ -1890,7 +1897,13 @@
    "Tale of the Herdsman, P. Berlin 3024",
    "Herodotus, Histories 2.59-60 and 2.137-138"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "The Throne of Fire by Rick Riordan (2011)",
+    "type": "book",
+    "note": "In this novel Bast, goddess of cats, once lived as a family's pet cat in order to protect a girl. The Egyptians did see Bastet as a protector, but the story of a secret house cat in our own time is Riordan's."
+   }
+  ]
  },
  {
   "id": "nile-hapi-sobek",
@@ -2098,7 +2111,13 @@
    "P. Westcar (Meskhenet and Heket at a birth)",
    "Houses and amulets of Deir el-Medina"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "The Throne of Fire by Rick Riordan (2011)",
+    "type": "book",
+    "note": "The dwarf god Bes rescues the young heroine from attackers and becomes her guide on the quest. The ancient Bes was also a fighter against harm, mostly at home, around mothers, children and sleepers."
+   }
+  ]
  },
  {
   "id": "heka-magic",
@@ -2208,7 +2227,13 @@
    "The Tale of the Shipwrecked Sailor",
    "The Tale of the Doomed Prince, P. Harris 500"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "Morning Star by H. Rider Haggard (1910)",
+    "type": "book",
+    "note": "(spoiler) A court magician makes a wax figure of Pharaoh to harm him with spells. Haggard points to a real case: the trial papers of the plot against Ramesses III mention wax figures used as magic."
+   }
+  ]
  },
  {
   "id": "anubis-mummies",
@@ -2316,7 +2341,13 @@
    "The Opening of the Mouth ritual (tomb of Rekhmire)",
    "Book of the Dead, Spell 23"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "The Romance of a Mummy by Théophile Gautier (1858)",
+    "type": "book",
+    "note": "A modern party opens an untouched tomb and unwraps the body of a woman, whose story is then told from a papyrus found with her. Egyptian mummies were prepared with natron and linen to last for ever, and were never meant to be unwrapped."
+   }
+  ]
  },
  {
   "id": "weighing-of-the-heart",
@@ -2538,7 +2569,13 @@
    "The Amduat (tomb of Thutmose III, KV34)",
    "The Book of Gates"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "The Throne of Fire by Rick Riordan (2011)",
+    "type": "book",
+    "note": "(spoiler) Two children board the boat of Ra and follow its night journey through the Duat to wake the old sun god. In the Amduat and the Book of Gates the sun is carried through the hours by gods, and no modern children are needed."
+   }
+  ]
  },
  {
   "id": "field-of-reeds-life",
@@ -2868,7 +2905,13 @@
    "The Tale of Sinuhe",
    "The Judicial Papyrus of Turin"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "Morning Star by H. Rider Haggard (1910)",
+    "type": "book",
+    "note": "(spoiler) The heroine queen is the daughter of the god Amun, who gives her a double strong enough to act in her place. Birth reliefs such as those of Hatshepsut do call the ruler a child of Amun, but the double that takes over the throne is Haggard's idea."
+   }
+  ]
  },
  {
   "id": "westcar-magicians",
@@ -3404,7 +3447,18 @@
    "Herodotus, Histories 2.37",
    "The Report of Wenamun, P. Moscow 120"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "Uarda by Georg Ebers (1877)",
+    "type": "book",
+    "note": "Much of the story turns around the House of Seti, a great temple on the west bank of Thebes with its priests, school and doctors. The temple of Seti I existed, but the people and quarrels inside it are largely Ebers's own."
+   },
+   {
+    "work": "The Pharaoh and the Priest by Bolesław Prus (English edition 1902)",
+    "type": "book",
+    "note": "This Polish novel follows a struggle for power between a young ruler and the priests who run the temples. Temples were indeed rich and powerful, but the struggle as told is the novelist's, and daily temple work was above all the care of the god's statue."
+   }
+  ]
  },
  {
   "id": "egyptian-festivals",
@@ -3511,7 +3565,13 @@
    "The Lamentations of Isis and Nephthys",
    "Herodotus, Histories 2.59-62"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "Uarda by Georg Ebers (1877)",
+    "type": "book",
+    "note": "The Feast of the Valley at Thebes is one of the settings of this novel, a cheerful day when families visit their dead with food and drink. That festival is real and well attested; the events Ebers stages around it are fiction."
+   }
+  ]
  },
  {
   "id": "akhenaten-and-aten",
@@ -3732,6 +3792,12 @@
    "Diodorus Siculus, Library of History 1.83",
    "Apis burial inscriptions of the Serapeum (524 BC)"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "The Cat of Bubastes by G. A. Henty (1889)",
+    "type": "book",
+    "note": "(spoiler) A boy's stray arrow kills the cat chosen to be the sacred cat of Bubastes, and the accident puts his whole family in danger. Diodorus tells of a crowd killing a Roman who had killed a cat by accident, while the characters and their adventure are invented."
+   }
+  ]
  }
 ]

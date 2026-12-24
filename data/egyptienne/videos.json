@@ -1,1 +1,676 @@
-{}
+{
+ "lecon:first-mound": [
+  {
+   "id": "kBUxK8vHfVs",
+   "titre": "Infinite Waters (The Ancient Egyptian Creation Myths)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  },
+  {
+   "id": "lPeHkpN6ksE",
+   "titre": "Atum's Creation Myths of Ancient Egypt",
+   "chaine": "Study of Antiquity and the Middle Ages",
+   "langue": "en"
+  }
+ ],
+ "lecon:shu-and-tefnut": [
+  {
+   "id": "lPeHkpN6ksE",
+   "titre": "Atum's Creation Myths of Ancient Egypt",
+   "chaine": "Study of Antiquity and the Middle Ages",
+   "langue": "en"
+  },
+  {
+   "id": "kBUxK8vHfVs",
+   "titre": "Infinite Waters (The Ancient Egyptian Creation Myths)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "lecon:nut-and-geb": [
+  {
+   "id": "-zgX-2ULT68",
+   "titre": "Miscellaneous Myths: Thoth Gambles With The Moon",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  }
+ ],
+ "lecon:ra-solar-boat": [
+  {
+   "id": "8Chrp-H-Jk4",
+   "titre": "Miscellaneous Myths: The Journey Of Ra",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  },
+  {
+   "id": "z3VKIy00mhc",
+   "titre": "Ra and the Sun Boat  (God of Sun) Egyptian Mythology - See U in History",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:eye-of-ra": [
+  {
+   "id": "5JdDjWjQulQ",
+   "titre": "201: When Hathor Destroyed the World (The Book of the Sky Cow)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  },
+  {
+   "id": "yygW6psCIM4",
+   "titre": "Miscellaneous Myths: Sekhmet/The Eye of Ra",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  }
+ ],
+ "lecon:murder-of-osiris": [
+  {
+   "id": "O5dXz1Tq_Yg",
+   "titre": "The Egyptian myth of the death of Osiris - Alex Gendler",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  },
+  {
+   "id": "o2XvrhprPwk",
+   "titre": "Osiris and Seth - Egyptian Mythology #02 See U in History",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:isis-the-magician": [
+  {
+   "id": "jwZ3M6nO0YU",
+   "titre": "The Egyptian Goddess that Rome Adopted",
+   "chaine": "ReligionForBreakfast",
+   "langue": "en"
+  },
+  {
+   "id": "5Pin0U316Dg",
+   "titre": "Miscellaneous Myths: Ra's Secret Name",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  }
+ ],
+ "lecon:isis-and-horus": [
+  {
+   "id": "JycXLG6GeYk",
+   "titre": "The Egyptian myth of Isis and the seven scorpions - Alex Gendler",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  },
+  {
+   "id": "jVYp63PtgQE",
+   "titre": "Metternich Stela in Depth Translation - Word for Word - Aset and the Horus Child - Part 9 of 18",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "lecon:horus-and-set": [
+  {
+   "id": "l2hvND367s8",
+   "titre": "03: Horus vs Seth",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  },
+  {
+   "id": "3EOnSZX5FlM",
+   "titre": "Who is Horus?",
+   "chaine": "ReligionForBreakfast",
+   "langue": "en"
+  }
+ ],
+ "lecon:osiris-king-of-the-dead": [
+  {
+   "id": "af89mkckiPE",
+   "titre": "Osiris: Two Deaths of a God - Ancient Egypt -  Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  },
+  {
+   "id": "O5dXz1Tq_Yg",
+   "titre": "The Egyptian myth of the death of Osiris - Alex Gendler",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  }
+ ],
+ "lecon:ptah-memphis": [
+  {
+   "id": "FZCANtv1h9c",
+   "titre": "Ptah Creating the World with Words - Shabaka Stone",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "lecon:amun-thebes": [
+  {
+   "id": "E4U2CWjTe-c",
+   "titre": "95: Amunhotep III, Hundred-Gated Thebes",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  },
+  {
+   "id": "pWGyVqwmkv0",
+   "titre": "This Was the Most Important God in Ancient Egyptian Lore",
+   "chaine": "Smithsonian Channel",
+   "langue": "en"
+  }
+ ],
+ "lecon:thoth-hermopolis": [
+  {
+   "id": "CIWq_k2tiYg",
+   "titre": "Who is Thoth?  The Egyptian God of Writing, Magic, the Moon and Fate who Became Hermes Trismegistus",
+   "chaine": "ESOTERICA",
+   "langue": "en"
+  },
+  {
+   "id": "pKjjRrijLes",
+   "titre": "Thoth, the Ancient Egyptian God of Writing and Wisdom",
+   "chaine": "World History Encyclopedia",
+   "langue": "en"
+  }
+ ],
+ "lecon:maat-order": [
+  {
+   "id": "b6DkF6ANZXU",
+   "titre": "Ma'at - The purpose of humanity and Cosmic Order in Ancient Egypt",
+   "chaine": "Pyramids & Hieroglyphs",
+   "langue": "en"
+  },
+  {
+   "id": "JcfANbvUugY",
+   "titre": "The Teachings of Ptahhotep - Ma’at, the ideal state of the universe",
+   "chaine": "Pyramids & Hieroglyphs",
+   "langue": "en"
+  }
+ ],
+ "lecon:hathor-and-bastet": [
+  {
+   "id": "j4VclXeDtpo",
+   "titre": "The goddess Hathor in ancient Egypt: ‘How much does the ‘liminal’ have to do with the ‘other’?",
+   "chaine": "DSAAM - Università Ca' Foscari Venezia",
+   "langue": "en"
+  },
+  {
+   "id": "G7H32ycNHno",
+   "titre": "Bastet the Ancient Egyptian Goddess of Cats",
+   "chaine": "World History Encyclopedia",
+   "langue": "en"
+  }
+ ],
+ "lecon:nile-hapi-sobek": [
+  {
+   "id": "-Ort9st-CaI",
+   "titre": "Sobek: The Egyptian Crocodile God Explained",
+   "chaine": "ReligionForBreakfast",
+   "langue": "en"
+  },
+  {
+   "id": "zV8Ru8lxVS0",
+   "titre": "Hapi - The God of the Nile River - Egyptian Mythology",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:bes-and-taweret": [
+  {
+   "id": "RiZhw6tJq7Y",
+   "titre": "Bes, the Egyptian 'god of boozing' | A Thirst For Art",
+   "chaine": "Telegraph Life",
+   "langue": "en"
+  }
+ ],
+ "lecon:heka-magic": [
+  {
+   "id": "NU_fEv0hRvs",
+   "titre": "We used Ancient Egyptian Magic to heal our colleagues | Curators' Corner S10 EP 9",
+   "chaine": "The British Museum",
+   "langue": "en"
+  },
+  {
+   "id": "s7jmCfiJCIo",
+   "titre": "Magic and Demonology in Ancient Egypt",
+   "chaine": "Harvard Museum of the Ancient Near East",
+   "langue": "en"
+  }
+ ],
+ "lecon:anubis-mummies": [
+  {
+   "id": "4aEMptLKwoc",
+   "titre": "Anubis: The Egyptian Jackal-Headed God of Mummification and the Afterlife",
+   "chaine": "World History Encyclopedia",
+   "langue": "en"
+  },
+  {
+   "id": "5pVHSwSlfuI",
+   "titre": "The Ancient Egyptian Practice and Process of Mummification",
+   "chaine": "World History Encyclopedia",
+   "langue": "en"
+  }
+ ],
+ "lecon:weighing-of-the-heart": [
+  {
+   "id": "lctCe_YUUiA",
+   "titre": "John Taylor of The British Museum on the Judgment of the Dead on Ancient Egyptian Coffins",
+   "chaine": "Carlos Museum",
+   "langue": "en"
+  },
+  {
+   "id": "WceVwMdN0eE",
+   "titre": "Last Judgement of Hunefer, from his tomb",
+   "chaine": "Smarthistory",
+   "langue": "en"
+  }
+ ],
+ "lecon:twelve-hours-duat": [
+  {
+   "id": "DQA7LvrCAbE",
+   "titre": "82: The Amduat (Underworld of the Pharaohs)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  },
+  {
+   "id": "6pHWC2fOnRk",
+   "titre": "The Ancient Egyptian Book of Gates | A Journey Through the Underworld",
+   "chaine": "Dominic Perry - Egyptologist",
+   "langue": "en"
+  }
+ ],
+ "lecon:field-of-reeds-life": [
+  {
+   "id": "3Jbyt7KOW5U",
+   "titre": "Everyday Magic: The Spellbinding Life of the Book of the Dead",
+   "chaine": "Getty Museum",
+   "langue": "en"
+  },
+  {
+   "id": "1yv_MXNYbAo",
+   "titre": "The Egyptian Book of the Dead: A guidebook for the underworld - Tejal Gala",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  }
+ ],
+ "lecon:apophis-the-enemy": [
+  {
+   "id": "uCTz2zGNAhw",
+   "titre": "Apophis/Apep: The Malignat Serpent of Chaos - Egyptian Mythology - See U in History",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:divine-pharaoh": [
+  {
+   "id": "03HNnUp4tC0",
+   "titre": "The Good Kings: Absolute Power in Ancient Egypt and the Modern World",
+   "chaine": "Kara Cooney - Egyptologist",
+   "langue": "en"
+  }
+ ],
+ "lecon:setna-and-the-book": [
+  {
+   "id": "ATTqu8CKrpA",
+   "titre": "230: Khaemwaset & the Book of Thoth",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "lecon:imhotep-the-wise": [
+  {
+   "id": "2cW2t1NOnlI",
+   "titre": "Great Myths and Legends: Imhotep: From Architect to Deity to Villain",
+   "chaine": "Penn Museum",
+   "langue": "en"
+  }
+ ],
+ "lecon:egyptian-sources": [
+  {
+   "id": "4njhZa6E5OY",
+   "titre": "Ancient Egyptian Pyramid Texts - The Keys to Eternity Before The Book of the Dead",
+   "chaine": "ESOTERICA",
+   "langue": "en"
+  },
+  {
+   "id": "klJBwnBHET8",
+   "titre": "The Rosetta Stone and what it actually says with Ilona Regulski | Curator's Corner S7 Ep7",
+   "chaine": "The British Museum",
+   "langue": "en"
+  }
+ ],
+ "lecon:temples-and-priests": [
+  {
+   "id": "gb5XLanQocM",
+   "titre": "A day in the life of an ancient Egyptian priest",
+   "chaine": "NationalMuseumsScotland",
+   "langue": "en"
+  },
+  {
+   "id": "QvZxqD4e4iU",
+   "titre": "Ancient Egyptian Religion: How were the Ancient Egyptian Gods and Goddesses Worshipped?",
+   "chaine": "World History Encyclopedia",
+   "langue": "en"
+  }
+ ],
+ "lecon:egyptian-festivals": [
+  {
+   "id": "AabffBdO1R4",
+   "titre": "Celebrating the Divine: Festivals in Ancient Egypt",
+   "chaine": "The Met",
+   "langue": "en"
+  },
+  {
+   "id": "1v-ATMJ_lXI",
+   "titre": "146: Tutankhamun and the Opet Festival of Amun",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "lecon:akhenaten-and-aten": [
+  {
+   "id": "eEfGI-8QRgc",
+   "titre": "Akhenaten: The First Monotheist? | Atenism",
+   "chaine": "ReligionForBreakfast",
+   "langue": "en"
+  },
+  {
+   "id": "wKSqgLQNIeQ",
+   "titre": "Akhenaten - A Pharaoh Obsessed - Extra History",
+   "chaine": "Extra History",
+   "langue": "en"
+  }
+ ],
+ "lecon:sacred-animals": [
+  {
+   "id": "N-Hup5S6K0I",
+   "titre": "We CT scanned ancient Egyptian animal mummies - here's what we found inside",
+   "chaine": "The British Museum",
+   "langue": "en"
+  },
+  {
+   "id": "eKI3Q1jDgGA",
+   "titre": "Divine Creatures: Animal Mummies in Ancient Egypt",
+   "chaine": "Harvard Museum of the Ancient Near East",
+   "langue": "en"
+  }
+ ],
+ "histoire:ra-secret-name": [
+  {
+   "id": "5Pin0U316Dg",
+   "titre": "Miscellaneous Myths: Ra's Secret Name",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  }
+ ],
+ "histoire:nut-five-days": [
+  {
+   "id": "-zgX-2ULT68",
+   "titre": "Miscellaneous Myths: Thoth Gambles With The Moon",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  }
+ ],
+ "histoire:bennu-first-cry": [
+  {
+   "id": "ZUSeu9XUBFs",
+   "titre": "Benu Bird - Book of the Dead Translation",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:set-against-apophis": [
+  {
+   "id": "4io43JYVpZ0",
+   "titre": "Who is Set - The Egyptian God of the Desert, Violence & Foreigners",
+   "chaine": "ESOTERICA",
+   "langue": "en"
+  }
+ ],
+ "histoire:pillar-of-byblos": [
+  {
+   "id": "ogcmeRhHevM",
+   "titre": "Plutarch on Isis and Osiris",
+   "chaine": "M. David Litwa",
+   "langue": "en"
+  }
+ ],
+ "histoire:seven-scorpions": [
+  {
+   "id": "JycXLG6GeYk",
+   "titre": "The Egyptian myth of Isis and the seven scorpions - Alex Gendler",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  }
+ ],
+ "histoire:horus-in-the-marshes": [
+  {
+   "id": "YdewgIGFlvU",
+   "titre": "The Divine Child in Ancient Egypt",
+   "chaine": "Chris Naunton",
+   "langue": "en"
+  }
+ ],
+ "histoire:sting-of-horus": [
+  {
+   "id": "jVYp63PtgQE",
+   "titre": "Metternich Stela in Depth Translation - Word for Word - Aset and the Horus Child - Part 9 of 18",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:stone-boats": [
+  {
+   "id": "l2hvND367s8",
+   "titre": "03: Horus vs Seth",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:hippopotamus-contest": [
+  {
+   "id": "l2hvND367s8",
+   "titre": "03: Horus vs Seth",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:divine-birth-hatshepsut": [
+  {
+   "id": "ml2VsdwUA20",
+   "titre": "62b: The Divine Birth of Hatshepsut",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:princess-of-bakhtan": [
+  {
+   "id": "8LbR1jAgnbE",
+   "titre": "Khonsu and the Princess of Bekhten [Audiobook]",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:amun-at-kadesh": [
+  {
+   "id": "ulPzxCZuwP0",
+   "titre": "216:The Kadesh Poem",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:dream-of-the-sphinx": [
+  {
+   "id": "dKBymQHBGiE",
+   "titre": "85: The Dream Stela of Thutmose IV",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  },
+  {
+   "id": "1hCQa0r7NQw",
+   "titre": "The Significance of the Dream Stela",
+   "chaine": "Harvard Museum of the Ancient Near East",
+   "langue": "en"
+  }
+ ],
+ "histoire:theuth-and-thamus": [
+  {
+   "id": "hSVN7w-8dHg",
+   "titre": "Plato and the Technology of Writing - Major Themes in Plato's Phaedrus - The Myth of Theuth",
+   "chaine": "Dr. Dan Lawrence | Varia Videographica ",
+   "langue": "en"
+  }
+ ],
+ "histoire:shipwrecked-sailor": [
+  {
+   "id": "b487kNICTWw",
+   "titre": "44: The Tale of the Shipwrecked Sailor",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:opening-of-the-mouth": [
+  {
+   "id": "j6Y2MlLTNdY",
+   "titre": "The Opening of the Mouth Prayer - Hieroglyphs - Ancient Egypt",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:sons-of-horus-jars": [
+  {
+   "id": "O0nv7qJxSF4",
+   "titre": "Ancient Egyptian Canopic Jars",
+   "chaine": "Putnam Museum",
+   "langue": "en"
+  }
+ ],
+ "histoire:forty-two-judges": [
+  {
+   "id": "lctCe_YUUiA",
+   "titre": "John Taylor of The British Museum on the Judgment of the Dead on Ancient Egyptian Coffins",
+   "chaine": "Carlos Museum",
+   "langue": "en"
+  }
+ ],
+ "histoire:ushabti-answer": [
+  {
+   "id": "Ef2K3BRwU0M",
+   "titre": "Shabti Dolls of Ancient Egypt - Helpers in the Afterlife",
+   "chaine": "World History Encyclopedia",
+   "langue": "en"
+  }
+ ],
+ "histoire:cave-of-sokar": [
+  {
+   "id": "DQA7LvrCAbE",
+   "titre": "82: The Amduat (Underworld of the Pharaohs)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:midnight-union": [
+  {
+   "id": "DQA7LvrCAbE",
+   "titre": "82: The Amduat (Underworld of the Pharaohs)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:king-who-ate-the-gods": [
+  {
+   "id": "i0SQrv1lLAU",
+   "titre": "16: A Cannibal Hymn (The Pyramid Texts of Unas, Short Version)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:setna-book-of-thoth": [
+  {
+   "id": "ATTqu8CKrpA",
+   "titre": "230: Khaemwaset & the Book of Thoth",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:two-brothers": [
+  {
+   "id": "HpnZStaaO48",
+   "titre": "The Tale of Two Brothers (An Ancient Egyptian Fairytale)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:doomed-prince": [
+  {
+   "id": "r-xlyCL44tY",
+   "titre": "The Doomed Prince (An Ancient Egyptian Fairytale)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:truth-and-falsehood": [
+  {
+   "id": "vmIMcZkrG3E",
+   "titre": "Egyptian Tales - Truth and Falsehood",
+   "chaine": "The Egypt Centre",
+   "langue": "en"
+  }
+ ],
+ "histoire:eloquent-peasant": [
+  {
+   "id": "GEdt-RmChSI",
+   "titre": "51: Dynasty 13 and the Tale of the Eloquent Peasant",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:sinuhe": [
+  {
+   "id": "SpxVxa0ex-Y",
+   "titre": "Ancient Egyptian poetry: The Tale of Sinuhe",
+   "chaine": "The British Museum",
+   "langue": "en"
+  },
+  {
+   "id": "XaAWGgu7rm0",
+   "titre": "34: The Assassination of Amenemhat I and the Tale of Sinuhe",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:ghost-of-khonsuemheb": [
+  {
+   "id": "SjBYy4DfIeM",
+   "titre": "An Egyptian Ghost Story - Text Reading and Analysis of the Akh (ꜣḫ), the Magically Activated Soul",
+   "chaine": "ESOTERICA",
+   "langue": "en"
+  },
+  {
+   "id": "_vzBZ757ePE",
+   "titre": "Khonsuemheb and the Ghost! (Ancient Egyptian Ghost Story) - Halloween 2021",
+   "chaine": "Archaeosoup",
+   "langue": "en"
+  }
+ ],
+ "histoire:taking-of-joppa": [
+  {
+   "id": "k8deB9UCxis",
+   "titre": "The Capture of Joppa (Ancient Egypt's Trojan Horse)",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:wenamun": [
+  {
+   "id": "NU-JgakCfbE",
+   "titre": "Ep. 021.5 - The Report of Wenamun",
+   "chaine": "The Maritime History Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:letter-to-the-dead": [
+  {
+   "id": "ujzWUqmXOKA",
+   "titre": "AntiquiTEA: Letter to the Dead",
+   "chaine": "Carlos Museum",
+   "langue": "en"
+  }
+ ]
+}

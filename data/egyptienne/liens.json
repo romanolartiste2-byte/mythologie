@@ -496,5 +496,1686 @@
    "url": "https://en.wikipedia.org/wiki/Bastet",
    "type": "wiki"
   }
+ ],
+ "histoire:ra-secret-name": [
+  {
+   "titre": "The text: The Legend of Ra and Isis (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00243",
+   "type": "texte"
+  }
+ ],
+ "histoire:nut-five-days": [
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "histoire:distant-goddess": [
+  {
+   "titre": "Wikipedia: Eye of Ra",
+   "url": "https://en.wikipedia.org/wiki/Eye_of_Ra",
+   "type": "wiki"
+  }
+ ],
+ "histoire:bennu-first-cry": [
+  {
+   "titre": "Wikipedia: Bennu",
+   "url": "https://en.wikipedia.org/wiki/Bennu",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 83, the Bennu bird (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch083",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Herodotus, Book II, the phoenix (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:lotus-of-nefertem": [
+  {
+   "titre": "Wikipedia: Nefertem",
+   "url": "https://en.wikipedia.org/wiki/Nefertem",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 81, the lotus (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch081",
+   "type": "texte"
+  }
+ ],
+ "histoire:tears-of-ra": [
+  {
+   "titre": "The text: The History of Creation (Bremner-Rhind papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00198",
+   "type": "texte"
+  }
+ ],
+ "histoire:set-against-apophis": [
+  {
+   "titre": "Wikipedia: Apophis",
+   "url": "https://en.wikipedia.org/wiki/Apophis",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 108 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch108",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 39 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch039",
+   "type": "texte"
+  }
+ ],
+ "histoire:cat-of-heliopolis": [
+  {
+   "titre": "The text: Book of the Dead, chapter 17, the great Cat (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch017",
+   "type": "texte"
+  }
+ ],
+ "histoire:pillar-of-byblos": [
+  {
+   "titre": "Wikipedia: Osiris myth",
+   "url": "https://en.wikipedia.org/wiki/Osiris_myth",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "histoire:weeping-sisters": [
+  {
+   "titre": "The text: Lamentations of Isis and Nephthys (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_V",
+   "type": "texte"
+  }
+ ],
+ "histoire:seven-scorpions": [
+  {
+   "titre": "Wikipedia: Metternich Stela",
+   "url": "https://en.wikipedia.org/wiki/Metternich_Stela",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Narrative of Isis (Metternich Stele) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00488",
+   "type": "texte"
+  }
+ ],
+ "histoire:horus-in-the-marshes": [
+  {
+   "titre": "Wikipedia: Osiris myth",
+   "url": "https://en.wikipedia.org/wiki/Osiris_myth",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Hymn to Osiris and the origin of Horus (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00337",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:sting-of-horus": [
+  {
+   "titre": "Wikipedia: Metternich Stela",
+   "url": "https://en.wikipedia.org/wiki/Metternich_Stela",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The death of Horus by the sting of a scorpion (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00468",
+   "type": "texte"
+  }
+ ],
+ "histoire:nemty-ferryman": [
+  {
+   "titre": "Wikipedia: The Contendings of Horus and Seth",
+   "url": "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth",
+   "type": "wiki"
+  }
+ ],
+ "histoire:stone-boats": [
+  {
+   "titre": "Wikipedia: The Contendings of Horus and Seth",
+   "url": "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth",
+   "type": "wiki"
+  }
+ ],
+ "histoire:hippopotamus-contest": [
+  {
+   "titre": "Wikipedia: The Contendings of Horus and Seth",
+   "url": "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth",
+   "type": "wiki"
+  }
+ ],
+ "histoire:healing-of-the-eye": [
+  {
+   "titre": "Wikipedia: Eye of Horus",
+   "url": "https://en.wikipedia.org/wiki/Eye_of_Horus",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: The Contendings of Horus and Seth",
+   "url": "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 112 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch112",
+   "type": "texte"
+  }
+ ],
+ "histoire:letter-of-osiris": [
+  {
+   "titre": "Wikipedia: The Contendings of Horus and Seth",
+   "url": "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth",
+   "type": "wiki"
+  }
+ ],
+ "histoire:anat-and-astarte": [
+  {
+   "titre": "Wikipedia: The Contendings of Horus and Seth",
+   "url": "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth",
+   "type": "wiki"
+  }
+ ],
+ "histoire:winged-disk-of-edfu": [
+  {
+   "titre": "Wikipedia: Winged sun",
+   "url": "https://en.wikipedia.org/wiki/Winged_sun",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Legend of Horus of Behutet and the Winged Disk (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00254",
+   "type": "texte"
+  }
+ ],
+ "histoire:khnum-potters-wheel": [
+  {
+   "titre": "Wikipedia: Khnum",
+   "url": "https://en.wikipedia.org/wiki/Khnum",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Temple of Esna",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Esna",
+   "type": "wiki"
+  }
+ ],
+ "histoire:famine-stela": [
+  {
+   "titre": "Wikipedia: Famine Stela",
+   "url": "https://en.wikipedia.org/wiki/Famine_Stela",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Khnemu and the Seven Years' Famine (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00411",
+   "type": "texte"
+  }
+ ],
+ "histoire:neith-seven-words": [
+  {
+   "titre": "Wikipedia: Neith",
+   "url": "https://en.wikipedia.org/wiki/Neith",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Temple of Esna",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Esna",
+   "type": "wiki"
+  }
+ ],
+ "histoire:divine-birth-hatshepsut": [
+  {
+   "titre": "Wikipedia: Mortuary temple of Hatshepsut",
+   "url": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+   "type": "wiki"
+  }
+ ],
+ "histoire:princess-of-bakhtan": [
+  {
+   "titre": "Wikipedia: Bentresh stela",
+   "url": "https://en.wikipedia.org/wiki/Bentresh_stela",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Princess of Bekhten (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00378",
+   "type": "texte"
+  }
+ ],
+ "histoire:amun-at-kadesh": [
+  {
+   "titre": "Wikipedia: Kadesh inscriptions",
+   "url": "https://en.wikipedia.org/wiki/Kadesh_inscriptions",
+   "type": "wiki"
+  }
+ ],
+ "histoire:alexander-at-siwa": [
+  {
+   "titre": "Wikipedia: Siwa Oasis",
+   "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Arrian, Anabasis, Alexander at the temple of Ammon (Chinnock translation)",
+   "url": "https://www.gutenberg.org/cache/epub/46976/pg46976-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:dream-of-the-sphinx": [
+  {
+   "titre": "Wikipedia: Dream Stele",
+   "url": "https://en.wikipedia.org/wiki/Dream_Stele",
+   "type": "wiki"
+  }
+ ],
+ "histoire:menes-crocodile": [
+  {
+   "titre": "Wikipedia: Menes",
+   "url": "https://en.wikipedia.org/wiki/Menes",
+   "type": "wiki"
+  }
+ ],
+ "histoire:feast-of-bubastis": [
+  {
+   "titre": "Wikipedia: Bubastis",
+   "url": "https://en.wikipedia.org/wiki/Bubastis",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:theuth-and-thamus": [
+  {
+   "titre": "Wikipedia: Phaedrus (dialogue)",
+   "url": "https://en.wikipedia.org/wiki/Phaedrus_(dialogue)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plato, Phaedrus, the tale of Theuth (Jowett translation)",
+   "url": "https://www.gutenberg.org/cache/epub/1636/pg1636-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:shipwrecked-sailor": [
+  {
+   "titre": "Wikipedia: Tale of the Shipwrecked Sailor",
+   "url": "https://en.wikipedia.org/wiki/Tale_of_the_Shipwrecked_Sailor",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Shipwrecked Sailor (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:opening-of-the-mouth": [
+  {
+   "titre": "Wikipedia: Opening of the mouth ceremony",
+   "url": "https://en.wikipedia.org/wiki/Opening_of_the_mouth_ceremony",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 23, opening the mouth (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch023",
+   "type": "texte"
+  }
+ ],
+ "histoire:ferryman-of-the-dead": [
+  {
+   "titre": "The text: Book of the Dead, chapter 99, the boat (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch099",
+   "type": "texte"
+  }
+ ],
+ "histoire:sons-of-horus-jars": [
+  {
+   "titre": "Wikipedia: Four sons of Horus",
+   "url": "https://en.wikipedia.org/wiki/Four_sons_of_Horus",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 112, the sons of Horus (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch112",
+   "type": "texte"
+  }
+ ],
+ "histoire:forty-two-judges": [
+  {
+   "titre": "Wikipedia: Assessors of Maat",
+   "url": "https://en.wikipedia.org/wiki/Assessors_of_Maat",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 125, the denials (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch125.2",
+   "type": "texte"
+  }
+ ],
+ "histoire:ushabti-answer": [
+  {
+   "titre": "Wikipedia: Ushabti",
+   "url": "https://en.wikipedia.org/wiki/Ushabti",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 6 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch006",
+   "type": "texte"
+  }
+ ],
+ "histoire:cave-of-sokar": [
+  {
+   "titre": "Wikipedia: Amduat",
+   "url": "https://en.wikipedia.org/wiki/Amduat",
+   "type": "wiki"
+  }
+ ],
+ "histoire:midnight-union": [
+  {
+   "titre": "Wikipedia: Amduat",
+   "url": "https://en.wikipedia.org/wiki/Amduat",
+   "type": "wiki"
+  }
+ ],
+ "histoire:weary-man-and-his-ba": [
+  {
+   "titre": "Wikipedia: Dispute Between a Man and His Ba",
+   "url": "https://en.wikipedia.org/wiki/Dispute_Between_a_Man_and_His_Ba",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The man who was tired of life (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_XIII",
+   "type": "texte"
+  }
+ ],
+ "histoire:king-who-ate-the-gods": [
+  {
+   "titre": "Wikipedia: Pyramid Texts",
+   "url": "https://en.wikipedia.org/wiki/Pyramid_Texts#Cannibal_Hymn",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Pyramid Texts, with the king who devours the gods (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_II",
+   "type": "texte"
+  }
+ ],
+ "histoire:wax-crocodile": [
+  {
+   "titre": "Wikipedia: Westcar Papyrus",
+   "url": "https://en.wikipedia.org/wiki/Westcar_Papyrus",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Stories of Magicians (Westcar papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_III",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Tales of the Magicians (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:boating-party-jewel": [
+  {
+   "titre": "Wikipedia: Westcar Papyrus",
+   "url": "https://en.wikipedia.org/wiki/Westcar_Papyrus",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Stories of Magicians (Westcar papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_III",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Tales of the Magicians (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:djedi-magician": [
+  {
+   "titre": "Wikipedia: Westcar Papyrus",
+   "url": "https://en.wikipedia.org/wiki/Westcar_Papyrus",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Stories of Magicians (Westcar papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_III",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Tales of the Magicians (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:birth-of-three-kings": [
+  {
+   "titre": "Wikipedia: Westcar Papyrus",
+   "url": "https://en.wikipedia.org/wiki/Westcar_Papyrus",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Tales of the Magicians (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:setna-book-of-thoth": [
+  {
+   "titre": "Wikipedia: Khaemweset",
+   "url": "https://en.wikipedia.org/wiki/Khaemweset",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Setna and the Magic Book (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:si-osire-descent": [
+  {
+   "titre": "Wikipedia: Khaemweset",
+   "url": "https://en.wikipedia.org/wiki/Khaemweset",
+   "type": "wiki"
+  }
+ ],
+ "histoire:sealed-letter": [
+  {
+   "titre": "Wikipedia: Khaemweset",
+   "url": "https://en.wikipedia.org/wiki/Khaemweset",
+   "type": "wiki"
+  }
+ ],
+ "histoire:two-brothers": [
+  {
+   "titre": "Wikipedia: Tale of Two Brothers",
+   "url": "https://en.wikipedia.org/wiki/Tale_of_Two_Brothers",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Anpu and Bata (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Tale of the Two Brothers (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_XI",
+   "type": "texte"
+  }
+ ],
+ "histoire:doomed-prince": [
+  {
+   "titre": "Wikipedia: Tale of the Doomed Prince",
+   "url": "https://en.wikipedia.org/wiki/Tale_of_the_Doomed_Prince",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Doomed Prince (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:truth-and-falsehood": [
+  {
+   "titre": "Wikipedia: The Blinding of Truth by Falsehood",
+   "url": "https://en.wikipedia.org/wiki/The_Blinding_of_Truth_by_Falsehood",
+   "type": "wiki"
+  }
+ ],
+ "histoire:eloquent-peasant": [
+  {
+   "titre": "Wikipedia: The Eloquent Peasant",
+   "url": "https://en.wikipedia.org/wiki/The_Eloquent_Peasant",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Educated Peasant Khuenanpu (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Peasant and the Workman (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:sinuhe": [
+  {
+   "titre": "Wikipedia: Story of Sinuhe",
+   "url": "https://en.wikipedia.org/wiki/Story_of_Sinuhe",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Story of Sanehat (Sinuhe) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Adventures of Sanehat (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:ghost-of-khonsuemheb": [
+  {
+   "titre": "Wikipedia: Khonsuemheb and the Ghost",
+   "url": "https://en.wikipedia.org/wiki/Khonsuemheb_and_the_Ghost",
+   "type": "wiki"
+  }
+ ],
+ "histoire:taking-of-joppa": [
+  {
+   "titre": "Wikipedia: The Taking of Joppa",
+   "url": "https://en.wikipedia.org/wiki/The_Taking_of_Joppa",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Taking of Joppa (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "histoire:wenamun": [
+  {
+   "titre": "Wikipedia: Story of Wenamun",
+   "url": "https://en.wikipedia.org/wiki/Story_of_Wenamun",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Journey of Unu-Amen (Wenamun) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  }
+ ],
+ "histoire:letter-to-the-dead": [
+  {
+   "titre": "Wikipedia: Letters to the dead",
+   "url": "https://en.wikipedia.org/wiki/Letters_to_the_dead",
+   "type": "wiki"
+  }
+ ],
+ "histoire:apis-and-cambyses": [
+  {
+   "titre": "Wikipedia: Apis (deity)",
+   "url": "https://en.wikipedia.org/wiki/Apis_(deity)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book III, Cambyses and Apis (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2707/pg2707-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:nun": [
+  {
+   "titre": "Wikipedia: Nun (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Nun_(mythology)",
+   "type": "wiki"
+  }
+ ],
+ "perso:atum": [
+  {
+   "titre": "Wikipedia: Atum",
+   "url": "https://en.wikipedia.org/wiki/Atum",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 17 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch017",
+   "type": "texte"
+  }
+ ],
+ "perso:ogdoad": [
+  {
+   "titre": "Wikipedia: Ogdoad (Egyptian)",
+   "url": "https://en.wikipedia.org/wiki/Ogdoad_(Egyptian)",
+   "type": "wiki"
+  }
+ ],
+ "perso:bennu": [
+  {
+   "titre": "Wikipedia: Bennu",
+   "url": "https://en.wikipedia.org/wiki/Bennu",
+   "type": "wiki"
+  }
+ ],
+ "perso:tatenen": [
+  {
+   "titre": "Wikipedia: Tatenen",
+   "url": "https://en.wikipedia.org/wiki/Tatenen",
+   "type": "wiki"
+  }
+ ],
+ "perso:mehet-weret": [
+  {
+   "titre": "Wikipedia: Mehet-Weret",
+   "url": "https://en.wikipedia.org/wiki/Mehet-Weret",
+   "type": "wiki"
+  }
+ ],
+ "perso:ra": [
+  {
+   "titre": "Wikipedia: Ra",
+   "url": "https://en.wikipedia.org/wiki/Ra",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Legend of Ra and Isis (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00243",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Destruction of Mankind (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00214",
+   "type": "texte"
+  }
+ ],
+ "perso:shu": [
+  {
+   "titre": "Wikipedia: Shu (god)",
+   "url": "https://en.wikipedia.org/wiki/Shu_(god)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The History of Creation (Bremner-Rhind papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00198",
+   "type": "texte"
+  }
+ ],
+ "perso:tefnut": [
+  {
+   "titre": "Wikipedia: Tefnut",
+   "url": "https://en.wikipedia.org/wiki/Tefnut",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The History of Creation (Bremner-Rhind papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00198",
+   "type": "texte"
+  }
+ ],
+ "perso:geb": [
+  {
+   "titre": "Wikipedia: Geb",
+   "url": "https://en.wikipedia.org/wiki/Geb",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:nut": [
+  {
+   "titre": "Wikipedia: Nut (goddess)",
+   "url": "https://en.wikipedia.org/wiki/Nut_(goddess)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:osiris": [
+  {
+   "titre": "Wikipedia: Osiris",
+   "url": "https://en.wikipedia.org/wiki/Osiris",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Hymn to Osiris and the origin of Horus (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00337",
+   "type": "texte"
+  }
+ ],
+ "perso:isis": [
+  {
+   "titre": "Wikipedia: Isis",
+   "url": "https://en.wikipedia.org/wiki/Isis",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Legend of Ra and Isis (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00243",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:set": [
+  {
+   "titre": "Wikipedia: Set (deity)",
+   "url": "https://en.wikipedia.org/wiki/Set_(deity)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:nephthys": [
+  {
+   "titre": "Wikipedia: Nephthys",
+   "url": "https://en.wikipedia.org/wiki/Nephthys",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:horus": [
+  {
+   "titre": "Wikipedia: Horus",
+   "url": "https://en.wikipedia.org/wiki/Horus",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Legend of Horus of Behutet and the Winged Disk (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00254",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Hymn to Osiris and the origin of Horus (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00337",
+   "type": "texte"
+  }
+ ],
+ "perso:haroeris": [
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:anubis": [
+  {
+   "titre": "Wikipedia: Anubis",
+   "url": "https://en.wikipedia.org/wiki/Anubis",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:thoth": [
+  {
+   "titre": "Wikipedia: Thoth",
+   "url": "https://en.wikipedia.org/wiki/Thoth",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plato, Phaedrus, the tale of Theuth (Jowett translation)",
+   "url": "https://www.gutenberg.org/cache/epub/1636/pg1636-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:maat": [
+  {
+   "titre": "Wikipedia: Maat",
+   "url": "https://en.wikipedia.org/wiki/Maat",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 125, the hall of Maat (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch125.1",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Instruction of Ptah-hotep (Gunn translation)",
+   "url": "https://www.gutenberg.org/cache/epub/30508/pg30508-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:hathor": [
+  {
+   "titre": "Wikipedia: Hathor",
+   "url": "https://en.wikipedia.org/wiki/Hathor",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Destruction of Mankind (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00214",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 186, adoration of Hathor (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch186",
+   "type": "texte"
+  }
+ ],
+ "perso:sekhmet": [
+  {
+   "titre": "Wikipedia: Sekhmet",
+   "url": "https://en.wikipedia.org/wiki/Sekhmet",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Destruction of Mankind (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00214",
+   "type": "texte"
+  }
+ ],
+ "perso:bastet": [
+  {
+   "titre": "Wikipedia: Bastet",
+   "url": "https://en.wikipedia.org/wiki/Bastet",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:ptah": [
+  {
+   "titre": "Wikipedia: Ptah",
+   "url": "https://en.wikipedia.org/wiki/Ptah",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:khnum": [
+  {
+   "titre": "Wikipedia: Khnum",
+   "url": "https://en.wikipedia.org/wiki/Khnum",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Khnemu and the Seven Years' Famine (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00411",
+   "type": "texte"
+  }
+ ],
+ "perso:neith": [
+  {
+   "titre": "Wikipedia: Neith",
+   "url": "https://en.wikipedia.org/wiki/Neith",
+   "type": "wiki"
+  }
+ ],
+ "perso:sobek": [
+  {
+   "titre": "Wikipedia: Sobek",
+   "url": "https://en.wikipedia.org/wiki/Sobek",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:amun": [
+  {
+   "titre": "Wikipedia: Amun",
+   "url": "https://en.wikipedia.org/wiki/Amun",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Hymn to Amen-Ra (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_XII",
+   "type": "texte"
+  }
+ ],
+ "perso:mut": [
+  {
+   "titre": "Wikipedia: Mut",
+   "url": "https://en.wikipedia.org/wiki/Mut",
+   "type": "wiki"
+  }
+ ],
+ "perso:khonsu": [
+  {
+   "titre": "Wikipedia: Khonsu",
+   "url": "https://en.wikipedia.org/wiki/Khonsu",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Princess of Bekhten (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00378",
+   "type": "texte"
+  }
+ ],
+ "perso:khepri": [
+  {
+   "titre": "Wikipedia: Khepri",
+   "url": "https://en.wikipedia.org/wiki/Khepri",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Legend of Ra and Isis (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00243",
+   "type": "texte"
+  }
+ ],
+ "perso:hapi": [
+  {
+   "titre": "Wikipedia: Hapi (Nile god)",
+   "url": "https://en.wikipedia.org/wiki/Hapi_(Nile_god)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Hymn to the Nile (1907 translation)",
+   "url": "https://en.wikisource.org/wiki/Hymn_to_the_Nile",
+   "type": "texte"
+  }
+ ],
+ "perso:seshat": [
+  {
+   "titre": "Wikipedia: Seshat",
+   "url": "https://en.wikipedia.org/wiki/Seshat",
+   "type": "wiki"
+  }
+ ],
+ "perso:heka": [
+  {
+   "titre": "Wikipedia: Heka (god)",
+   "url": "https://en.wikipedia.org/wiki/Heka_(god)",
+   "type": "wiki"
+  }
+ ],
+ "perso:hu-and-sia": [
+  {
+   "titre": "Wikipedia: Hu (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Hu_(mythology)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 17 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch017",
+   "type": "texte"
+  }
+ ],
+ "perso:min": [
+  {
+   "titre": "Wikipedia: Min (god)",
+   "url": "https://en.wikipedia.org/wiki/Min_(god)",
+   "type": "wiki"
+  }
+ ],
+ "perso:montu": [
+  {
+   "titre": "Wikipedia: Montu",
+   "url": "https://en.wikipedia.org/wiki/Montu",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Story of Sanehat, with a prayer to Montu (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  }
+ ],
+ "perso:aten": [
+  {
+   "titre": "Wikipedia: Aten",
+   "url": "https://en.wikipedia.org/wiki/Aten",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Great Hymn to the Aten (Budge translation)",
+   "url": "https://en.wikisource.org/wiki/Great_Hymn_to_Aten",
+   "type": "texte"
+  }
+ ],
+ "perso:nefertem": [
+  {
+   "titre": "Wikipedia: Nefertem",
+   "url": "https://en.wikipedia.org/wiki/Nefertem",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 174 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch174",
+   "type": "texte"
+  }
+ ],
+ "perso:sokar": [
+  {
+   "titre": "Wikipedia: Sokar",
+   "url": "https://en.wikipedia.org/wiki/Sokar",
+   "type": "wiki"
+  }
+ ],
+ "perso:wepwawet": [
+  {
+   "titre": "Wikipedia: Wepwawet",
+   "url": "https://en.wikipedia.org/wiki/Wepwawet",
+   "type": "wiki"
+  }
+ ],
+ "perso:khentiamentiu": [
+  {
+   "titre": "Wikipedia: Khenti-Amentiu",
+   "url": "https://en.wikipedia.org/wiki/Khenti-Amentiu",
+   "type": "wiki"
+  }
+ ],
+ "perso:onuris": [
+  {
+   "titre": "Wikipedia: Onuris",
+   "url": "https://en.wikipedia.org/wiki/Onuris",
+   "type": "wiki"
+  }
+ ],
+ "perso:satet": [
+  {
+   "titre": "Wikipedia: Satis (goddess)",
+   "url": "https://en.wikipedia.org/wiki/Satis_(goddess)",
+   "type": "wiki"
+  }
+ ],
+ "perso:anuket": [
+  {
+   "titre": "Wikipedia: Anuket",
+   "url": "https://en.wikipedia.org/wiki/Anuket",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Khnemu and the Seven Years' Famine (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00411",
+   "type": "texte"
+  }
+ ],
+ "perso:heket": [
+  {
+   "titre": "Wikipedia: Heqet",
+   "url": "https://en.wikipedia.org/wiki/Heqet",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Stories of Magicians (Westcar papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_III",
+   "type": "texte"
+  }
+ ],
+ "perso:meskhenet": [
+  {
+   "titre": "Wikipedia: Meskhenet",
+   "url": "https://en.wikipedia.org/wiki/Meskhenet",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Stories of Magicians (Westcar papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_III",
+   "type": "texte"
+  }
+ ],
+ "perso:shai": [
+  {
+   "titre": "Wikipedia: Shai",
+   "url": "https://en.wikipedia.org/wiki/Shai",
+   "type": "wiki"
+  }
+ ],
+ "perso:renenutet": [
+  {
+   "titre": "Wikipedia: Renenutet",
+   "url": "https://en.wikipedia.org/wiki/Renenutet",
+   "type": "wiki"
+  }
+ ],
+ "perso:meretseger": [
+  {
+   "titre": "Wikipedia: Meretseger",
+   "url": "https://en.wikipedia.org/wiki/Meretseger",
+   "type": "wiki"
+  }
+ ],
+ "perso:ihy": [
+  {
+   "titre": "Wikipedia: Ihy",
+   "url": "https://en.wikipedia.org/wiki/Ihy",
+   "type": "wiki"
+  }
+ ],
+ "perso:heryshaf": [
+  {
+   "titre": "Wikipedia: Heryshaf",
+   "url": "https://en.wikipedia.org/wiki/Heryshaf",
+   "type": "wiki"
+  }
+ ],
+ "perso:banebdjedet": [
+  {
+   "titre": "Wikipedia: Banebdjedet",
+   "url": "https://en.wikipedia.org/wiki/Banebdjedet",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:hatmehit": [
+  {
+   "titre": "Wikipedia: Hatmehit",
+   "url": "https://en.wikipedia.org/wiki/Hatmehit",
+   "type": "wiki"
+  }
+ ],
+ "perso:pakhet": [
+  {
+   "titre": "Wikipedia: Pakhet",
+   "url": "https://en.wikipedia.org/wiki/Pakhet",
+   "type": "wiki"
+  }
+ ],
+ "perso:mafdet": [
+  {
+   "titre": "Wikipedia: Mafdet",
+   "url": "https://en.wikipedia.org/wiki/Mafdet",
+   "type": "wiki"
+  }
+ ],
+ "perso:maahes": [
+  {
+   "titre": "Wikipedia: Maahes",
+   "url": "https://en.wikipedia.org/wiki/Maahes",
+   "type": "wiki"
+  }
+ ],
+ "perso:bat": [
+  {
+   "titre": "Wikipedia: Bat (goddess)",
+   "url": "https://en.wikipedia.org/wiki/Bat_(goddess)",
+   "type": "wiki"
+  }
+ ],
+ "perso:tayt": [
+  {
+   "titre": "Wikipedia: Tayt",
+   "url": "https://en.wikipedia.org/wiki/Tayt",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Story of Sanehat (Sinuhe) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  }
+ ],
+ "perso:anat": [
+  {
+   "titre": "Wikipedia: Anat",
+   "url": "https://en.wikipedia.org/wiki/Anat",
+   "type": "wiki"
+  }
+ ],
+ "perso:astarte": [
+  {
+   "titre": "Wikipedia: Astarte",
+   "url": "https://en.wikipedia.org/wiki/Astarte",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:qetesh": [
+  {
+   "titre": "Wikipedia: Qetesh",
+   "url": "https://en.wikipedia.org/wiki/Qetesh",
+   "type": "wiki"
+  }
+ ],
+ "perso:reshef": [
+  {
+   "titre": "Wikipedia: Resheph",
+   "url": "https://en.wikipedia.org/wiki/Resheph",
+   "type": "wiki"
+  }
+ ],
+ "perso:bes": [
+  {
+   "titre": "Wikipedia: Bes",
+   "url": "https://en.wikipedia.org/wiki/Bes",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Ammianus Marcellinus 19.12, the oracle of Bes at Abydos (Yonge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/28587/pg28587-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:taweret": [
+  {
+   "titre": "Wikipedia: Taweret",
+   "url": "https://en.wikipedia.org/wiki/Taweret",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:serqet": [
+  {
+   "titre": "Wikipedia: Serket",
+   "url": "https://en.wikipedia.org/wiki/Serket",
+   "type": "wiki"
+  }
+ ],
+ "perso:wadjet": [
+  {
+   "titre": "Wikipedia: Wadjet",
+   "url": "https://en.wikipedia.org/wiki/Wadjet",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:nekhbet": [
+  {
+   "titre": "Wikipedia: Nekhbet",
+   "url": "https://en.wikipedia.org/wiki/Nekhbet",
+   "type": "wiki"
+  }
+ ],
+ "perso:sons-of-horus": [
+  {
+   "titre": "Wikipedia: Four sons of Horus",
+   "url": "https://en.wikipedia.org/wiki/Four_sons_of_Horus",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 112, the sons of Horus (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch112",
+   "type": "texte"
+  }
+ ],
+ "perso:seven-hathors": [
+  {
+   "titre": "The text: The Doomed Prince (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:mehen": [
+  {
+   "titre": "Wikipedia: Mehen",
+   "url": "https://en.wikipedia.org/wiki/Mehen",
+   "type": "wiki"
+  }
+ ],
+ "perso:nemty": [
+  {
+   "titre": "Wikipedia: Nemty",
+   "url": "https://en.wikipedia.org/wiki/Nemty",
+   "type": "wiki"
+  }
+ ],
+ "perso:medjed": [
+  {
+   "titre": "Wikipedia: Medjed",
+   "url": "https://en.wikipedia.org/wiki/Medjed",
+   "type": "wiki"
+  }
+ ],
+ "perso:apis": [
+  {
+   "titre": "Wikipedia: Apis (deity)",
+   "url": "https://en.wikipedia.org/wiki/Apis_(deity)",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book III, Cambyses and Apis (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2707/pg2707-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:mnevis": [
+  {
+   "titre": "Wikipedia: Mnevis",
+   "url": "https://en.wikipedia.org/wiki/Mnevis",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
+ ],
+ "perso:apophis": [
+  {
+   "titre": "Wikipedia: Apophis",
+   "url": "https://en.wikipedia.org/wiki/Apophis",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Book of Overthrowing Apep (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00210",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Book of the Dead, chapter 39 (Renouf and Naville translation)",
+   "url": "https://www.gutenberg.org/cache/epub/69566/pg69566-images.html#ch039",
+   "type": "texte"
+  }
+ ],
+ "perso:ammit": [
+  {
+   "titre": "Wikipedia: Ammit",
+   "url": "https://en.wikipedia.org/wiki/Ammit",
+   "type": "wiki"
+  }
+ ],
+ "perso:babi": [
+  {
+   "titre": "Wikipedia: Babi (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Babi_(mythology)",
+   "type": "wiki"
+  }
+ ],
+ "perso:nehebkau": [
+  {
+   "titre": "Wikipedia: Nehebkau",
+   "url": "https://en.wikipedia.org/wiki/Nehebkau",
+   "type": "wiki"
+  }
+ ],
+ "perso:shezmu": [
+  {
+   "titre": "Wikipedia: Shezmu",
+   "url": "https://en.wikipedia.org/wiki/Shezmu",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Pyramid Texts, with Shesmu in the meal of Unas (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_II",
+   "type": "texte"
+  }
+ ],
+ "perso:undying-serpent": [
+  {
+   "titre": "The text: Setna and the Magic Book (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:menes": [
+  {
+   "titre": "Wikipedia: Menes",
+   "url": "https://en.wikipedia.org/wiki/Menes",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:khufu": [
+  {
+   "titre": "Wikipedia: Khufu",
+   "url": "https://en.wikipedia.org/wiki/Khufu",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Tales of the Magicians (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Herodotus, Book II (Macaulay translation)",
+   "url": "https://www.gutenberg.org/cache/epub/2131/pg2131-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:djedi": [
+  {
+   "titre": "Wikipedia: Djedi",
+   "url": "https://en.wikipedia.org/wiki/Djedi",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Stories of Magicians (Westcar papyrus) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_III",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: Tales of the Magicians (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:ruddedet": [
+  {
+   "titre": "Wikipedia: Rededjet",
+   "url": "https://en.wikipedia.org/wiki/Rededjet",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Tales of the Magicians (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:imhotep": [
+  {
+   "titre": "Wikipedia: Imhotep",
+   "url": "https://en.wikipedia.org/wiki/Imhotep",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Khnemu and the Seven Years' Famine (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00411",
+   "type": "texte"
+  }
+ ],
+ "perso:hatshepsut": [
+  {
+   "titre": "Wikipedia: Hatshepsut",
+   "url": "https://en.wikipedia.org/wiki/Hatshepsut",
+   "type": "wiki"
+  }
+ ],
+ "perso:akhenaten": [
+  {
+   "titre": "Wikipedia: Akhenaten",
+   "url": "https://en.wikipedia.org/wiki/Akhenaten",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Great Hymn to the Aten (Budge translation)",
+   "url": "https://en.wikisource.org/wiki/Great_Hymn_to_Aten",
+   "type": "texte"
+  }
+ ],
+ "perso:ramesses": [
+  {
+   "titre": "Wikipedia: Ramesses II",
+   "url": "https://en.wikipedia.org/wiki/Ramesses_II",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Princess of Bekhten (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00378",
+   "type": "texte"
+  }
+ ],
+ "perso:setna": [
+  {
+   "titre": "Wikipedia: Khaemweset",
+   "url": "https://en.wikipedia.org/wiki/Khaemweset",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Setna and the Magic Book (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:naneferkaptah": [
+  {
+   "titre": "Wikipedia: Khaemweset",
+   "url": "https://en.wikipedia.org/wiki/Khaemweset",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Setna and the Magic Book (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:tabubu": [
+  {
+   "titre": "The text: Setna and the Magic Book (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:si-osire": [
+  {
+   "titre": "Wikipedia: Khaemweset",
+   "url": "https://en.wikipedia.org/wiki/Khaemweset",
+   "type": "wiki"
+  }
+ ],
+ "perso:anpu": [
+  {
+   "titre": "Wikipedia: Tale of Two Brothers",
+   "url": "https://en.wikipedia.org/wiki/Tale_of_Two_Brothers",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Anpu and Bata (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Tale of the Two Brothers (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_XI",
+   "type": "texte"
+  }
+ ],
+ "perso:bata": [
+  {
+   "titre": "Wikipedia: Tale of Two Brothers",
+   "url": "https://en.wikipedia.org/wiki/Tale_of_Two_Brothers",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: Anpu and Bata (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Tale of the Two Brothers (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_XI",
+   "type": "texte"
+  }
+ ],
+ "perso:doomed-prince": [
+  {
+   "titre": "Wikipedia: Tale of the Doomed Prince",
+   "url": "https://en.wikipedia.org/wiki/Tale_of_the_Doomed_Prince",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Doomed Prince (Petrie, Egyptian Tales, second series)",
+   "url": "https://www.gutenberg.org/cache/epub/7413/pg7413-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:sinuhe": [
+  {
+   "titre": "Wikipedia: Story of Sinuhe",
+   "url": "https://en.wikipedia.org/wiki/Story_of_Sinuhe",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Story of Sanehat (Sinuhe) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Adventures of Sanehat (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:khunanup": [
+  {
+   "titre": "Wikipedia: The Eloquent Peasant",
+   "url": "https://en.wikipedia.org/wiki/The_Eloquent_Peasant",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Educated Peasant Khuenanpu (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  },
+  {
+   "titre": "The text: The Peasant and the Workman (Petrie, Egyptian Tales, first series)",
+   "url": "https://www.gutenberg.org/cache/epub/7386/pg7386-images.html",
+   "type": "texte"
+  }
+ ],
+ "perso:wenamun": [
+  {
+   "titre": "Wikipedia: Story of Wenamun",
+   "url": "https://en.wikipedia.org/wiki/Story_of_Wenamun",
+   "type": "wiki"
+  },
+  {
+   "titre": "The text: The Journey of Unu-Amen (Wenamun) (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/15932/pg15932-images.html#CHAPTER_X",
+   "type": "texte"
+  }
+ ],
+ "perso:queen-aso": [
+  {
+   "titre": "The text: Plutarch, On Isis and Osiris (Budge translation)",
+   "url": "https://www.gutenberg.org/cache/epub/9411/pg9411-images.html#id00585",
+   "type": "texte"
+  }
  ]
 }
