@@ -1165,7 +1165,7 @@
    "nom": "The Book of the Earth",
    "rarete": "uncommon",
    "type": "object",
-   "texte": "Known mainly from the tomb of Ramesses VI, this book shows the sun travelling through the body of the earth, passed along by giant arms.",
+   "texte": "Known mainly from the tomb of Ramesses VI, this book shows the sun travelling through the body of the earth, passed along by pairs of arms.",
    "source": "Book of the Earth; tomb of Ramesses VI (KV9)",
    "icone": "open-palm",
    "bonus": "xp"
@@ -1285,7 +1285,7 @@
    "nom": "Mandulis",
    "rarete": "rare",
    "type": "god",
-   "texte": "Are you truly the sun? In Roman times a visitor put this question to the Nubian god Mandulis, then wrote on the temple wall that he had recognised him as the Sun.",
+   "texte": "Is this god truly the sun? In Roman times a visitor wanted to know about the Nubian god Mandulis, then wrote on the temple wall that he had recognised him as the Sun.",
    "source": "Greek inscription in the temple of Kalabsha",
    "icone": "sun-priest",
    "bonus": "xp"
@@ -1445,7 +1445,7 @@
    "nom": "Ha, Lord of the West",
    "rarete": "common",
    "type": "god",
-   "texte": "The Western Desert was a god. Ha carries three hills on his head and keeps invaders and evil out with a knife.",
+   "texte": "The Western Desert was a god. Ha carries three hills on his head and keeps invaders out.",
    "source": "Pyramid Texts; tomb and temple reliefs",
    "icone": "desert",
    "bonus": "dmg"
@@ -1505,8 +1505,8 @@
    "nom": "Hedjedjet",
    "rarete": "common",
    "type": "god",
-   "texte": "With a scorpion perched on her head, this gentle goddess sits nursing a child on small protective amulets. Late temples counted her as a form of Isis.",
-   "source": "Goddess-and-child amulets; Book of the Dead; temple of Edfu",
+   "texte": "A goddess of the scorpion, this gentle figure sits nursing a child on small protective amulets. In later times she was merged into Isis.",
+   "source": "Goddess-and-child amulets",
    "icone": "scorpion",
    "bonus": "dmg"
   },
@@ -1665,7 +1665,7 @@
    "nom": "Demons With Knives",
    "rarete": "common",
    "type": "creature",
-   "texte": "Guardians of the Duat hold knives, lizards or snakes in their fists. They are not evil: they stop only those who do not know their names.",
+   "texte": "Guardians of the Duat often hold knives in their fists. They are not evil: they stop only those who do not know their names.",
    "source": "Coffins and tomb paintings of the New Kingdom",
    "icone": "daggers",
    "bonus": "dmg"
@@ -1695,7 +1695,7 @@
    "nom": "Sekhat-Hor",
    "rarete": "common",
    "type": "god",
-   "texte": "This divine cow kept the infant Horus fed and safe in the marshes. Herdsmen prayed to her for the health of their cattle.",
+   "texte": "This divine cow was nurse to the infant Horus, keeping him fed. She was also honoured as a goddess of the cattle herds.",
    "source": "Pyramid Texts; Ptolemaic temple texts",
    "icone": "cow",
    "bonus": "monnaie"
@@ -2375,7 +2375,7 @@
    "nom": "The Hippo-Tusk Wand",
    "rarete": "rare",
    "type": "object",
-   "texte": "A curved wand of hippopotamus ivory, crowded with knife-waving monsters, was drawn around a bed to protect a mother and her baby.",
+   "texte": "A curved wand of hippopotamus ivory, crowded with knife-waving monsters, was perhaps drawn around a bed to protect a mother and her baby.",
    "source": "Middle Kingdom birth tusks",
    "icone": "curly-wing",
    "bonus": "dmg"
@@ -2655,7 +2655,7 @@
    "nom": "The Heart That Thinks",
    "rarete": "uncommon",
    "type": "object",
-   "texte": "Embalmers threw the brain away and left the heart inside. For Egyptians it was the heart that thought, remembered and chose.",
+   "texte": "Embalmers threw the brain away and usually meant to leave the heart inside. For Egyptians it was the heart that thought, remembered and chose.",
    "source": "Herodotus 2.86; New Kingdom mummies",
    "icone": "heart-organ",
    "bonus": "astuce"
@@ -3845,7 +3845,7 @@
    "nom": "The Scribe's Palette",
    "rarete": "uncommon",
    "type": "object",
-   "texte": "A thin wooden case held reed pens and two cakes of ink, black and red. Drawn with a water pot, it was the sign for writing.",
+   "texte": "A thin wooden case held reed pens and two cakes of ink, black and red. Drawn with an ink bag and reed case, it was the sign for writing.",
    "source": "Scribal palettes, New Kingdom; hieroglyph Y3",
    "icone": "quill-ink",
    "bonus": "xp"
@@ -4505,7 +4505,7 @@
    "nom": "The Noisy Hippos",
    "rarete": "rare",
    "type": "event",
-   "texte": "The king in Avaris complains that hippos at Thebes keep him awake. They are some eight hundred kilometres away, and he wants a quarrel.",
+   "texte": "The king in Avaris complains that hippos at Thebes keep him awake. They are hundreds of kilometres away, and he wants a quarrel.",
    "source": "Quarrel of Apophis and Seqenenre, Papyrus Sallier I",
    "icone": "sound-waves",
    "bonus": "astuce"
@@ -4545,7 +4545,7 @@
    "nom": "The Stone Garden",
    "rarete": "common",
    "type": "place",
-   "texte": "Thutmose III had the plants and birds of his foreign campaigns carved at Karnak. Not every one of them can be recognised today.",
+   "texte": "Thutmose III had the plants and birds of his foreign campaigns carved at Karnak.",
    "source": "Botanical Garden, Festival Hall of Thutmose III, Karnak",
    "icone": "seedling",
    "bonus": "xp"
@@ -4675,7 +4675,7 @@
    "nom": "The Colossi of Memnon",
    "rarete": "epic",
    "type": "place",
-   "texte": "One of these giant kings used to sing at dawn. Greek and Roman tourists carved poems on its legs, and after a repair it fell silent.",
+   "texte": "One of these giant kings used to sing at dawn. Greek and Roman tourists carved poems on its legs, and it is said that a repair later silenced it.",
    "source": "Strabo 17.1.46; Pausanias 1.42.3",
    "icone": "stone-throne",
    "bonus": "temps"
@@ -4755,7 +4755,7 @@
    "nom": "The Lost Temple of Heliopolis",
    "rarete": "rare",
    "type": "place",
-   "texte": "One of Egypt's greatest temples lies under the streets of Cairo. Its stones were carried off, and its obelisks now stand in other lands.",
+   "texte": "One of Egypt's greatest temples lies under the streets of Cairo. Its stones were carried off, and most of its obelisks now stand in other lands.",
    "source": "Excavations at Matariya, Cairo",
    "icone": "sun-radiations",
    "bonus": "temps"
@@ -4795,7 +4795,7 @@
    "nom": "Buto",
    "rarete": "common",
    "type": "place",
-   "texte": "It grew from two towns, Pe and Dep. The \"Souls of Pe\", men with falcon heads, raise their arms in reliefs to cheer the king and the sun.",
+   "texte": "It grew from two towns, Pe and Dep. The \"Souls of Pe\", men with falcon heads, raise their arms in reliefs to cheer the king.",
    "source": "Pyramid Texts; temple reliefs of the Souls of Pe",
    "icone": "cobra",
    "bonus": "crit"
@@ -4855,7 +4855,7 @@
    "nom": "The Baboons of Hermopolis",
    "rarete": "common",
    "type": "object",
-   "texte": "Two quartzite baboons, over four metres tall, still sit where Thoth's temple stood. Amenhotep III had them carved for the god.",
+   "texte": "Huge quartzite baboons still sit where Thoth's temple stood. Amenhotep III had them carved for the god.",
    "source": "Baboon statues, el-Ashmunein",
    "icone": "monkey",
    "bonus": "xp"
@@ -5045,7 +5045,7 @@
    "nom": "The Pyramid Builders' Town",
    "rarete": "common",
    "type": "place",
-   "texte": "South of the Sphinx stood bakeries, breweries and dormitories. The builders ate plenty of beef, and some had tombs near the king.",
+   "texte": "South of the Sphinx stood bakeries, breweries and dormitories. The builders ate plenty of meat, and some had tombs near the king.",
    "source": "Heit el-Ghurab and workers' cemetery, Giza",
    "icone": "bread",
    "bonus": "coeur"
@@ -5055,17 +5055,17 @@
    "nom": "The Bent Pyramid",
    "rarete": "uncommon",
    "type": "place",
-   "texte": "Halfway up, Sneferu's builders changed the slope. They probably feared that the great weight would crack the rooms inside.",
+   "texte": "Halfway up, Sneferu's builders changed the slope. They may have feared that the great weight would crack the rooms inside.",
    "source": "Bent Pyramid, Dahshur",
    "icone": "summits",
    "bonus": "astuce"
   },
   {
    "id": "step-pyramid-wall",
-   "nom": "The Fourteen False Doors",
+   "nom": "The Wall of False Doors",
    "rarete": "common",
    "type": "place",
-   "texte": "The wall around Djoser's pyramid has fifteen gates, but only one opens. The other fourteen are doors of solid stone.",
+   "texte": "The wall around Djoser's pyramid seems to have many gates, but only one opens. The others are false doors of solid stone.",
    "source": "Enclosure wall of Djoser, Saqqara",
    "icone": "closed-doors",
    "bonus": "astuce"
@@ -5095,7 +5095,7 @@
    "nom": "The Tomb of Seti I",
    "rarete": "epic",
    "type": "place",
-   "texte": "The longest painted tomb in the Valley of the Kings goes more than 130 metres into the rock, beneath a ceiling of stars.",
+   "texte": "One of the longest painted tombs in the Valley of the Kings goes more than 130 metres into the rock, beneath a ceiling of stars.",
    "source": "Tomb KV17, Valley of the Kings",
    "icone": "night-sky",
    "bonus": "crit"
@@ -5135,7 +5135,7 @@
    "nom": "The Tomb of Sennedjem",
    "rarete": "common",
    "type": "place",
-   "texte": "A craftsman of royal tombs painted his own small burial room. He and his wife harvest tall wheat there, in their best white clothes.",
+   "texte": "A craftsman of royal tombs painted his own small burial room. He and his wife harvest wheat there, in the fields of the next world.",
    "source": "Tomb TT1, Deir el-Medina",
    "icone": "sickle",
    "bonus": "coeur"
@@ -5145,7 +5145,7 @@
    "nom": "Nebamun's Garden",
    "rarete": "common",
    "type": "object",
-   "texte": "A wall painting shows a pool with fish, ducks and lotus, and a tree goddess offering figs. The rest of the tomb is lost.",
+   "texte": "A wall painting shows a pool with fish, ducks and lotus, and a tree goddess offering figs. The tomb itself has not been found again.",
    "source": "Tomb of Nebamun, paintings in the British Museum",
    "icone": "fruit-tree",
    "bonus": "coeur"
@@ -5165,7 +5165,7 @@
    "nom": "The Tomb of Petosiris",
    "rarete": "common",
    "type": "place",
-   "texte": "A high priest of Thoth built a tomb shaped like a temple, where farmers in Greek dress pick grapes on an Egyptian wall.",
+   "texte": "A high priest of Thoth built a tomb shaped like a temple, where farm workers in Greek dress appear on an Egyptian wall.",
    "source": "Tomb of Petosiris, Tuna el-Gebel (about 300 BC)",
    "icone": "grapes",
    "bonus": "xp"
@@ -5185,7 +5185,7 @@
    "nom": "The Beautiful Festival of the Valley",
    "rarete": "rare",
    "type": "event",
-   "texte": "Amun crossed the Nile to visit the west bank. Families followed with flowers and torches, and feasted beside the tombs of their dead.",
+   "texte": "Amun crossed the Nile to visit the west bank. Families followed with flowers, and feasted beside the tombs of their dead.",
    "source": "Theban tomb scenes, New Kingdom",
    "icone": "flowers",
    "bonus": "coeur"
@@ -5285,7 +5285,7 @@
    "nom": "The Watcher of the Hours",
    "rarete": "common",
    "type": "people",
-   "texte": "From the roof, these priests followed the stars to tell the hours of the night. They knew when each rite had to begin.",
+   "texte": "At night these priests followed the stars to tell the hours of the night. They knew when each rite had to begin.",
    "source": "Astronomical instrument of Hor, Berlin 14084-14085",
    "icone": "star-formation",
    "bonus": "temps"
@@ -5395,7 +5395,7 @@
    "nom": "Incense",
    "rarete": "common",
    "type": "object",
-   "texte": "Its Egyptian name, senetjer, sounds like a word for \"making divine\". Its smoke told the faithful that a god was near.",
+   "texte": "Its Egyptian name, senetjer, seems to contain the word for \"god\". Its smoke told the faithful that a god was near.",
    "source": "Temple ritual scenes; Egyptian word senetjer",
    "icone": "burning-embers",
    "bonus": "coeur"
@@ -5435,7 +5435,7 @@
    "nom": "A Thousand of Bread",
    "rarete": "uncommon",
    "type": "spell",
-   "texte": "Tomb texts ask visitors to say a prayer aloud: a thousand of bread, a thousand of beer. Words cost nothing, and they fed the dead.",
+   "texte": "Tomb texts ask visitors to say a prayer aloud: a thousand of bread, a thousand of beer. The spoken words were meant to feed the dead.",
    "source": "Offering formula and \"Appeal to the Living\"",
    "icone": "bread",
    "bonus": "monnaie"
@@ -5465,7 +5465,7 @@
    "nom": "Cartonnage",
    "rarete": "common",
    "type": "object",
-   "texte": "Mummy masks were built from layers of linen or old papyrus with plaster. Lost Greek and Egyptian texts have been found inside them.",
+   "texte": "Mummy masks were built from layers of linen or old papyrus with plaster. Old writings, some of them lost Greek works, have been found inside them.",
    "source": "Cartonnage masks, Ptolemaic Period",
    "icone": "cracked-mask",
    "bonus": "monnaie"
@@ -5565,7 +5565,7 @@
    "nom": "Ancestor Busts",
    "rarete": "common",
    "type": "object",
-   "texte": "Small busts without arms were kept in houses at Deir el-Medina. They probably stood for dead relatives, who could still help the family.",
+   "texte": "Small busts were kept in houses at Deir el-Medina. They probably stood for dead relatives, who could still help the family.",
    "source": "Household busts, Deir el-Medina",
    "icone": "stone-bust",
    "bonus": "coeur"
@@ -5815,7 +5815,7 @@
    "nom": "The Greenfield Papyrus",
    "rarete": "rare",
    "type": "object",
-   "texte": "The priestess Nestanebisheru owned this roll of thirty-seven metres. One drawing shows Medjed, a cloth-covered figure with two eyes and feet.",
+   "texte": "The priestess Nestanebisheru owned this roll of thirty-seven metres. One drawing shows Medjed, a dome-shaped figure with two eyes and feet.",
    "source": "Greenfield Papyrus, British Museum EA 10554",
    "icone": "ghost",
    "bonus": "xp"
@@ -5845,7 +5845,7 @@
    "nom": "The Metternich Stela",
    "rarete": "common",
    "type": "object",
-   "texte": "A priest found old healing spells at the tombs of the Mnevis bulls and had them carved on this stone. A pasha later gave it to Prince Metternich.",
+   "texte": "A priest found old healing spells at a shrine of the Mnevis bulls and had them carved on this stone. A pasha later gave it to Prince Metternich.",
    "source": "Metternich Stela, Metropolitan Museum (reign of Nectanebo II)",
    "icone": "snake-bite",
    "bonus": "coeur"
