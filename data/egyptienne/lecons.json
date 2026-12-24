@@ -211,6 +211,13 @@
    "Pyramid Texts, Utterances 527 and 600",
    "Coffin Texts, spells 75-80",
    "Bremner-Rhind Papyrus, Book of Knowing the Evolutions of Ra"
+  ],
+  "fiction": [
+   {
+    "work": "The Red Pyramid by Rick Riordan (2010)",
+    "type": "book",
+    "note": "Shu, the wind god, appears as the stern father who keeps Nut and Geb apart. The Egyptian Shu does separate them, but his gesture holds up the sky and makes room for life and light."
+   }
   ]
  },
  {
@@ -321,6 +328,13 @@
    "Book of Nut (cenotaph of Seti I at Abydos, Carlsberg Papyrus I)",
    "Book of the Heavenly Cow",
    "Plutarch, On Isis and Osiris 12"
+  ],
+  "fiction": [
+   {
+    "work": "The Red Pyramid by Rick Riordan (2010)",
+    "type": "book",
+    "note": "Nut asks the young heroine to carry a letter to Geb, whom she may no longer see. The separation of sky and earth is Egyptian; the letter and the lonely couple are Riordan's way of telling it."
+   }
   ]
  },
  {
@@ -780,6 +794,13 @@
    "Great Hymn to Osiris (stela of Amenmose, Louvre C 286)",
    "Turin papyrus of Ra and Isis (the secret name)",
    "Pyramid Texts, Utterance 532 (the two sisters find Osiris)"
+  ],
+  "fiction": [
+   {
+    "work": "The Mummy (1932)",
+    "type": "film",
+    "note": "(spoiler) In danger of death, the heroine prays to Isis, and the statue of the goddess raises its arm and destroys the mummy. Egyptians did call on Isis as a powerful magician, mostly for healing and protection."
+   }
   ]
  },
  {
@@ -1234,6 +1255,13 @@
   "sources": [
    "Shabaka Stone (British Museum EA 498)",
    "Herodotus, Histories 2.141 (the mice) and 3.28 (the Apis)"
+  ],
+  "fiction": [
+   {
+    "work": "The Throne of Fire by Rick Riordan (2011)",
+    "type": "book",
+    "note": "(spoiler) Ptah is presented as a god of openings, who sends rats against mummies and opens a magic door. In Memphis he was above all the god of craftsmen, who made the world with his heart and his tongue."
+   }
   ]
  },
  {
@@ -1460,6 +1488,13 @@
    "Great Hymn to Khnum, temple of Esna",
    "Coffin Texts, spell 214",
    "Herodotus, Histories 2.28 (the springs near Elephantine)"
+  ],
+  "fiction": [
+   {
+    "work": "The Throne of Fire by Rick Riordan (2011)",
+    "type": "book",
+    "note": "(spoiler) The heroes must bring together three forms of the sun god, and Khnum is the one of the night. The night sun does have a ram's head in Egyptian tombs, but at Elephantine Khnum was a god in his own right."
+   }
   ]
  },
  {
@@ -1684,6 +1719,13 @@
    "Book of the Dead, spells 17 and 125",
    "Plutarch, On Isis and Osiris 12",
    "Plato, Phaedrus 274c-275b"
+  ],
+  "fiction": [
+   {
+    "work": "American Gods by Neil Gaiman (2001)",
+    "type": "book",
+    "note": "Thoth lives in an American town as Mr. Ibis, an undertaker who writes down how the gods came to the country. The bird and the love of writing are Egyptian; the funeral parlour belongs to the novel."
+   }
   ]
  },
  {
@@ -1790,7 +1832,13 @@
    "The Instruction of Ptahhotep",
    "Book of the Dead, Spell 125"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "American Gods by Neil Gaiman (2001)",
+    "type": "book",
+    "note": "(spoiler) The heart of the hero is weighed against a feather in a dreamlike judgment. The feather is the one of Maat, though for the Egyptians she also meant justice and order in the whole of life, long before the tomb."
+   }
+  ]
  },
  {
   "id": "hathor-and-bastet",
@@ -2009,7 +2057,13 @@
    "Herodotus, Histories 2.69",
    "Diodorus Siculus, Library of History 1.89"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins (2017)",
+    "type": "game",
+    "note": "The player visits the Faiyum and the great temple of Sobek at Krokodilopolis, with its priests. The city and its crocodile cult are historical; the enemy called the Crocodile and the plot of the game are invented."
+   }
+  ]
  },
  {
   "id": "bes-and-taweret",
@@ -2679,7 +2733,13 @@
    "The Dispute between a Man and His Ba, P. Berlin 3024",
    "The Harper's Song from the Tomb of King Intef"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "(spoiler) The Field of Reeds is a calm field bathed in golden light, reached by a boat once the scales balance. The Egyptian field was a busier place, with canals, ploughing and tall grain to harvest."
+   }
+  ]
  },
  {
   "id": "apophis-the-enemy",
@@ -3133,7 +3193,13 @@
    "Setna I (P. Cairo 30646)",
    "Setna II (P. British Museum 604)"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "The Serpent's Shadow by Rick Riordan (2012)",
+    "type": "book",
+    "note": "(spoiler) Setne comes back as a dangerous ghost and a cunning magician, and the Book of Thoth is part of the plot. In the Egyptian tale Setna is a living prince who takes the book from a tomb and has to give it back."
+   }
+  ]
  },
  {
   "id": "imhotep-the-wise",
@@ -3345,7 +3411,13 @@
    "Plutarch, On Isis and Osiris",
    "Rosetta Stone (196 BC)"
   ],
-  "fiction": []
+  "fiction": [
+   {
+    "work": "Stargate (1994)",
+    "type": "film",
+    "note": "A language expert corrects an old translation of a carved stone, and everything follows from it. Scholars do revise old translations, but slowly and together, by comparing many texts."
+   }
+  ]
  },
  {
   "id": "temples-and-priests",
