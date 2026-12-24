@@ -672,5 +672,129 @@
    "chaine": "Carlos Museum",
    "langue": "en"
   }
+ ],
+ "lecon:khnum-elephantine": [
+  {
+   "id": "-38xbjUHoWY",
+   "titre": "Uncovering Stars in an Egyptian Temple: The New Sky over Esna",
+   "chaine": "Harvard Museum of the Ancient Near East",
+   "langue": "en"
+  }
+ ],
+ "lecon:westcar-magicians": [
+  {
+   "id": "w5uBmmEuZD4",
+   "titre": "Egyptian Tales, translated from the Papyri, Series One by William Matthew Flinders PETRIE",
+   "chaine": "LibriVox Audiobooks",
+   "langue": "en"
+  },
+  {
+   "id": "OPHkz5t3TLM",
+   "titre": "\"The Wax Crocodile\", from \"Egyptian Tales\" (1899)",
+   "chaine": "Frank Blissett",
+   "langue": "en"
+  }
+ ],
+ "histoire:nemty-ferryman": [
+  {
+   "id": "Kf1_DJ5RkgM",
+   "titre": "The Contendings of Horus and Seth - Audiobook",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:letter-of-osiris": [
+  {
+   "id": "Kf1_DJ5RkgM",
+   "titre": "The Contendings of Horus and Seth - Audiobook",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:healing-of-the-eye": [
+  {
+   "id": "Kf1_DJ5RkgM",
+   "titre": "The Contendings of Horus and Seth - Audiobook",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:anat-and-astarte": [
+  {
+   "id": "Kf1_DJ5RkgM",
+   "titre": "The Contendings of Horus and Seth - Audiobook",
+   "chaine": "EgyptologyLessons",
+   "langue": "en"
+  }
+ ],
+ "histoire:weeping-sisters": [
+  {
+   "id": "BmV0eKSbRTM",
+   "titre": "The Burden of Isis, Being the Laments of Isis and Nephthys (1910) Audiobook by James T. Dennis",
+   "chaine": "New Library of Alexandria",
+   "langue": "en"
+  }
+ ],
+ "histoire:alexander-at-siwa": [
+  {
+   "id": "wqVo8mOB5Hw",
+   "titre": "Alexander & The Oracle At Siwa | Alexander The Great Pharaoh (Documentary Clip)",
+   "chaine": "Curtis Ryan Woodside",
+   "langue": "en"
+  }
+ ],
+ "histoire:apis-and-cambyses": [
+  {
+   "id": "Nq1H4KHCySE",
+   "titre": "Cambyses II and the Persian Conquest of Egypt (Achaemenid Persian Empire)",
+   "chaine": "History with Cy",
+   "langue": "en"
+  },
+  {
+   "id": "yRVjZHWomPo",
+   "titre": "229: The First Egyptologist? Khaemwaset & the Apis Bulls",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:feast-of-bubastis": [
+  {
+   "id": "fIkCmQvjgZ0",
+   "titre": "Bubastis: Ancient Egypt's City of Cats | ATG Highlights",
+   "chaine": "World of Antiquity",
+   "langue": "en"
+  }
+ ],
+ "histoire:wax-crocodile": [
+  {
+   "id": "OPHkz5t3TLM",
+   "titre": "\"The Wax Crocodile\", from \"Egyptian Tales\" (1899)",
+   "chaine": "Frank Blissett",
+   "langue": "en"
+  }
+ ],
+ "histoire:boating-party-jewel": [
+  {
+   "id": "dLC-K-1Lm2E",
+   "titre": "\"The Green Jewel\", from \"Egyptian Tales\" (1899)",
+   "chaine": "Frank Blissett",
+   "langue": "en"
+  }
+ ],
+ "histoire:djedi-magician": [
+  {
+   "id": "w5uBmmEuZD4",
+   "titre": "Egyptian Tales, translated from the Papyri, Series One by William Matthew Flinders PETRIE",
+   "chaine": "LibriVox Audiobooks",
+   "langue": "en"
+  }
+ ],
+ "histoire:birth-of-three-kings": [
+  {
+   "id": "w5uBmmEuZD4",
+   "titre": "Egyptian Tales, translated from the Papyri, Series One by William Matthew Flinders PETRIE",
+   "chaine": "LibriVox Audiobooks",
+   "langue": "en"
+  }
  ]
 }
