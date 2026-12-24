@@ -26,7 +26,7 @@ const save = () => { if (GEL) return; try { localStorage.setItem(KEY, JSON.strin
 
 /* ---------- Outils ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*([^*\s](?:[^*\n]*[^*\s])?)\*/g, '<em>$1</em>');
 const fmt = t => String(t ?? '').split(/\n\s*\n/).filter(p => p.trim()).map(p => p.split(/\n(?=- )|(?<=\n- .*)\n(?!- )/).reduce((h, l) => /^- /.test(l) ? h.replace(/<\/ul>$/, '') + (h.endsWith('</ul>') ? '' : '<ul>') + '<li>' + inl(l.slice(2)) + '</li></ul>' : h + '<p>' + inl(l).replace(/\n/g, '<br>') + '</p>', '')).join('');
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const byId = (list, id) => list.find(x => x.id === id);

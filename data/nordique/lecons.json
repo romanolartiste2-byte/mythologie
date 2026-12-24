@@ -126,7 +126,7 @@
     "sections": [
       {
         "titre": "An Immense Ash",
-        "texte": "At the centre of everything stands **Yggdrasil**, a gigantic ash tree. Snorri's Edda, a book written in Iceland around 1220, calls it the biggest and best of all trees. Its branches spread over the whole world and reach higher than the sky.\n\nThree roots hold it up. One reaches towards the gods, the second towards the giants, and the third stretches over Niflheim, the world of ice and mist.\n\nEvery day the gods ride across the Bifrost bridge to hold their court at the foot of the tree. Only Thor goes there on foot, wading through rivers, because the Bifrost bridge is ablaze with fire."
+        "texte": "At the centre of everything stands **Yggdrasil**, a gigantic ash tree. Snorri's Edda, a book written in Iceland around 1220, calls it the biggest and best of all trees. Its branches spread over the whole world and reach higher than the sky.\n\nThree roots hold it up. One reaches towards the gods, the second towards the giants, and the third stretches over Niflheim, the world of ice and mist.\n\nEvery day the gods ride across the Bifrost bridge to hold their court at the foot of the tree. Only Thor goes there on foot, wading through rivers, because the Bifrost bridge is ablaze with fire.\n\nThe name probably means \"Ygg's horse\". Ygg, \"the terrible one\", is a name of Odin, and poets could call a gallows a horse that hanged men ride. The name would then recall the nights when Odin hung on the windy tree."
       },
       {
         "titre": "The Norns and the Well of Urd",
@@ -138,7 +138,7 @@
       },
       {
         "titre": "The Creatures That Gnaw the Tree",
-        "texte": "Yggdrasil suffers constant damage. Four stags nibble its young shoots. Below, the dragon **Nidhogg** gnaws at the roots, together with many other serpents. An eagle sits at the very top.\n\nThe squirrel **Ratatoskr** runs up and down the trunk between them. He carries the eagle's insults down to the dragon and the dragon's insults back up to the eagle, and so keeps their quarrel alive.\n\nSnorri says that the ash suffers more than people know. Yet thanks to the care of the Norns, it stays green."
+        "texte": "Yggdrasil suffers constant damage. Four stags nibble its young shoots. Below, the dragon **Nidhogg** gnaws at the roots, together with many other serpents. An eagle sits at the very top.\n\nThe squirrel **Ratatoskr** runs up and down the trunk between them. He carries the eagle's insults down to the dragon and the dragon's insults back up to the eagle, and so keeps their quarrel alive.\n\nSnorri says that the ash suffers more than people know. Yet thanks to the care of the Norns, it stays green.\n\nWhen Ragnarok comes, the old tree groans and trembles, but no text says that it falls. Two humans, Lif and Lifthrasir, survive the great winter hidden in a place called Hoddmimir's wood, with the morning dew as their food. Many scholars think that this wood is the tree itself."
       }
     ],
     "a_retenir": [
@@ -492,7 +492,7 @@
     "sections": [
       {
         "titre": "First Among Goddesses",
-        "texte": "**Frigg** is Odin's wife and the highest of the Aesir goddesses. She lives in **Fensalir**, a hall that Snorri, an Icelandic writer of about 1220, describes as very splendid. She is the mother of Baldr, the most beloved of the gods.\n\nShe knows the fate of every being, but she never tells it. In the Lokasenna, a poem in which Loki insults the gods, the goddess Freyja reminds him of this: Frigg knows all fates, even if she keeps them to herself.\n\nFor Frigg, knowing something is not the same as saying it. This restraint makes her a wise and rather mysterious queen."
+        "texte": "**Frigg** is Odin's wife and the highest of the Aesir goddesses. She lives in **Fensalir**, a hall that Snorri, an Icelandic writer of about 1220, describes as very splendid. She is the mother of Baldr, the most beloved of the gods.\n\nShe knows the fate of every being, but she never tells it. In the Lokasenna, a poem in which Loki insults the gods, the goddess Freyja reminds him of this: Frigg knows all fates, even if she keeps them to herself.\n\nFor Frigg, knowing something is not the same as saying it. This restraint makes her a wise and rather mysterious queen.\n\nIn English she has a day of her own: Friday, \"Frigg's day\". The Romans had named that day after Venus, their goddess of love, and the Germanic peoples put their own goddess in her place."
       },
       {
         "titre": "Fulla, Hlin and Gna",
@@ -500,7 +500,7 @@
       },
       {
         "titre": "Odin and Frigg's Wager",
-        "texte": "One day Odin and Frigg are sitting on Hlidskjalf, his high seat. Each of them once brought up a foster son: Agnar was hers, and Geirrod was his. Now Agnar lives in a cave with a giantess, while Geirrod has become a king, and Odin boasts of it. Frigg replies that this king is so mean that he tortures his guests.\n\nThey make a wager. Frigg sends Fulla to warn Geirrod that a sorcerer is coming, and that he will recognise him because no dog will attack him.\n\nOdin arrives disguised as Grimnir and is placed between two fires for eight nights. Only the king's young son, who is also named Agnar, brings him a drink. In the end Geirrod falls on his own sword."
+        "texte": "One day Odin and Frigg are sitting on Hlidskjalf, his high seat. Each of them once brought up a foster son: Agnar was hers, and Geirrod was his. Now Agnar lives in a cave with a giantess, while Geirrod has become a king, and Odin boasts of it. Frigg replies that this king is so mean that he tortures his guests.\n\nThey make a wager. Frigg sends Fulla to warn Geirrod that a sorcerer is coming, and that he will recognise him because no dog will attack him.\n\nOdin arrives disguised as Grimnir and is placed between two fires for eight nights. Only the king's young son, who is also named Agnar, brings him a drink. In the end Geirrod falls on his own sword.\n\nA legend of the Lombards, written down in Italy, shows the same clever wife. Odin, called Godan there, promised victory to the army he would see first at sunrise. Frigg, called Frea, told the women of her favourite people to tie their long hair in front of their faces like beards. Then she turned his bed towards them. \"Who are these long-beards?\" he asked, and so they had their name and their victory."
       },
       {
         "titre": "Tears for Baldr",
@@ -572,7 +572,8 @@
       "Snorri's Edda, Gylfaginning, ch. 35 and 49",
       "Poetic Edda, Grimnismal, prose introduction",
       "Poetic Edda, Lokasenna (Freyja's reply to Loki)",
-      "Poetic Edda, Voluspa (stanza on Frigg weeping in Fensalir)"
+      "Poetic Edda, Voluspa (stanza on Frigg weeping in Fensalir)",
+      "Origo gentis Langobardorum; Paul the Deacon, History of the Lombards 1.8"
     ],
     "fiction": [
       {
@@ -746,11 +747,11 @@
       },
       {
         "titre": "Treasures, Apples and Trouble",
-        "texte": "In Loki's stories, mistakes and rescues follow one another. He cuts off Sif's hair, then has the dwarves make the finest treasures of the gods. With Odin and Hoenir he kills the otter Otr, and the gods have to pay a ransom in gold.\n\nHe delivers Idunn, who keeps the apples of youth, to the giant Thjazi, and later brings her back after taking the shape of a falcon. He steals Freyja's necklace, makes Skadi laugh with the help of a goat and goes with Thor to the hall of the giant Thrym.\n\nIn most of these cases, he creates the problem and then finds the solution. For this reason the gods keep him close but never fully trust him."
+        "texte": "In Loki's stories, mistakes and rescues follow one another. He cuts off Sif's hair, then has the dwarves make the finest treasures of the gods. With Odin and Hoenir he kills the otter Otr, and the gods have to pay a ransom in gold.\n\nHe delivers Idunn, who keeps the apples of youth, to the giant Thjazi, and later brings her back after taking the shape of a falcon. He steals Freyja's necklace, makes Skadi laugh with the help of a goat and goes with Thor to the hall of the giant Thrym.\n\nIn most of these cases, he creates the problem and then finds the solution. For this reason the gods keep him close but never fully trust him.\n\nA stone found at Snaptun in Denmark, carved around the year 1000, may show his face. It has a curled moustache and a line of scars across the lips. In Snorri's story, a dwarf sews Loki's mouth shut after a wager. The stone once stood in front of a forge, to protect the bellows from the fire."
       },
       {
         "titre": "Master of Transformations",
-        "texte": "Loki changes shape with ease. He becomes a mare, a fly, a falcon, a salmon and even a seal. He can also take the form of a woman.\n\nHe uses this gift to deceive a giant, steal an object or escape. In the end, however, his tricks turn against him.\n\nOne day he will do something that the gods can never forgive. This belongs to the stories of Baldr's death and Loki's punishment."
+        "texte": "Loki changes shape with ease. He becomes a mare, a fly, a falcon, a salmon and even a seal. He can also take the form of a woman.\n\nHe uses this gift to deceive a giant, steal an object or escape. In the end, however, his tricks turn against him.\n\nOne day he will do something that the gods can never forgive. This belongs to the stories of Baldr's death and Loki's punishment.\n\nSometimes he meets someone stronger. In the hall of Utgarda-Loki he boasts that nobody eats faster than he does. His opponent, Logi, eats the meat, the bones and even the dish. Logi was fire itself. The two names look alike, and this is one reason why some modern books call Loki a god of fire. The old texts do not."
       }
     ],
     "a_retenir": [
@@ -836,7 +837,9 @@
     "sources": [
       "Snorri's Edda, Gylfaginning, ch. 33, 34 and 42",
       "Poetic Edda, Lokasenna, st. 9",
-      "Snorri's Edda, Skaldskaparmal, the stories of Idunn and Thjazi, the treasures of the gods and Otr"
+      "Snorri's Edda, Skaldskaparmal, the stories of Idunn and Thjazi, the treasures of the gods and Otr",
+      "The Snaptun stone (Moesgaard Museum, Denmark)",
+      "Snorri, Gylfaginning ch. 46 (Loki and Logi)"
     ],
     "fiction": [
       {
@@ -875,7 +878,7 @@
       },
       {
         "titre": "Tears of Red Gold",
-        "texte": "Od, Freyja's husband, once left for distant lands. Freyja stayed behind and wept, and her tears turned into red gold.\n\nShe then set out to look for him, travelling among unknown peoples under many different names. Snorri, an Icelandic writer of about 1220, notes that gold is still called \"Freyja's tears\".\n\nShe had a daughter, Hnoss, who was so beautiful that everything lovely and precious is named after her. The texts never say whether Od came back. They preserve only Freyja's grief and her golden tears."
+        "texte": "Od, Freyja's husband, once left for distant lands. Freyja stayed behind and wept, and her tears turned into red gold.\n\nShe then set out to look for him, travelling among unknown peoples under many different names. Snorri, an Icelandic writer of about 1220, notes that gold is still called \"Freyja's tears\".\n\nShe had a daughter, Hnoss, who was so beautiful that everything lovely and precious is named after her. The texts never say whether Od came back. They preserve only Freyja's grief and her golden tears.\n\nSnorri explains her many names by this journey. Among the peoples she visited she was called Mardoll, Horn, Gefn and Syr, which means \"sow\". He also says that noble women are called *fru*, \"lady\", after her."
       },
       {
         "titre": "A Necklace, a Cloak and Magic",
@@ -883,7 +886,7 @@
       },
       {
         "titre": "Freyja Refuses to Be Married Off",
-        "texte": "Giants repeatedly want Freyja as a bride. A builder who offered to raise Asgard's wall demanded Freyja, the sun and the moon as payment. The gods agreed, but on conditions that were almost impossible to meet, and the bargain failed.\n\nLater the giant Thrym stole Mjolnir and demanded Freyja in exchange. When the gods presented the offer to her, she became so angry that the halls of the Aesir shook and her necklace Brisingamen broke apart.\n\nShe refused absolutely. Thor went in her place, dressed as a bride. Freyja remains beyond the reach of the giants."
+        "texte": "Giants repeatedly want Freyja as a bride. A builder who offered to raise Asgard's wall demanded Freyja, the sun and the moon as payment. The gods agreed, but on conditions that were almost impossible to meet, and the bargain failed.\n\nLater the giant Thrym stole Mjolnir and demanded Freyja in exchange. When the gods presented the offer to her, she became so angry that the halls of the Aesir shook and her necklace Brisingamen broke apart.\n\nShe refused absolutely. Thor went in her place, dressed as a bride. Freyja remains beyond the reach of the giants.\n\nShe also protects those who trust her. In the poem Hyndluljod, she rides to a cave on a boar with golden bristles. The boar is really Ottar, a man who has honoured her with sacrifices. She makes the giantess Hyndla list all his ancestors, so that he can win his inheritance."
       }
     ],
     "a_retenir": [
@@ -960,7 +963,8 @@
       "Poetic Edda, Grimnismal, st. 14",
       "Poetic Edda, Thrymskvida (the loan of the feather cloak; st. 13 for Freyja's rage)",
       "Snorri's Edda, Skaldskaparmal, the Brisingamen episode (after the Husdrapa)",
-      "Snorri Sturluson, Ynglinga saga, ch. 4"
+      "Snorri Sturluson, Ynglinga saga, ch. 4",
+      "Hyndluljod (Codex Flateyjarbok)"
     ],
     "fiction": [
       {
@@ -995,7 +999,7 @@
     "sections": [
       {
         "titre": "Njord, God of the Sea",
-        "texte": "**Njord** is one of the Vanir. He grew up in Vanaheim and was given to the Aesir as a hostage at the end of the war between the two families of gods. According to Snorri, an Icelandic writer of about 1220, he rules the wind and calms the sea and fire. Sailors and fishermen pray to him.\n\nHe is very rich and can give wealth to anyone who calls on him. He lives in **Noatun**, beside the sea. His children are Freyr and Freyja.\n\nNjord loves the sound of the waves and the song of the swans. Yet he ends up married to a goddess who loves only the mountains."
+        "texte": "**Njord** is one of the Vanir. He grew up in Vanaheim and was given to the Aesir as a hostage at the end of the war between the two families of gods. According to Snorri, an Icelandic writer of about 1220, he rules the wind and calms the sea and fire. Sailors and fishermen pray to him.\n\nHe is very rich and can give wealth to anyone who calls on him. He lives in **Noatun**, beside the sea. His children are Freyr and Freyja.\n\nNjord loves the sound of the waves and the song of the swans. Yet he ends up married to a goddess who loves only the mountains.\n\nHis name may go back a thousand years before Snorri. Around AD 98 the Roman Tacitus described a goddess named Nerthus, honoured by peoples near the Baltic Sea. She travelled in a covered wagon drawn by cows, and all weapons were locked away until she went home. Nerthus is the older form of the name Njord. How a goddess became a god, nobody knows."
       },
       {
         "titre": "Njord and Skadi",
@@ -1003,7 +1007,7 @@
       },
       {
         "titre": "Freyr, God of Rain and Harvest",
-        "texte": "**Freyr**, the son of Njord, is one of the greatest gods. Snorri says that he rules the rain, the sunshine and the produce of the earth. People pray to him for peace and plenty.\n\nThe gods gave him **Alfheim** as a present when he cut his first tooth. He owns the ship Skidbladnir, which can be folded like a cloth, and the boar Gullinbursti with its golden bristles. Dwarves made both treasures.\n\nFreyr is a gentle god who loves peace. His love for a giantess, however, will put him to the test."
+        "texte": "**Freyr**, the son of Njord, is one of the greatest gods. Snorri says that he rules the rain, the sunshine and the produce of the earth. People pray to him for peace and plenty.\n\nThe gods gave him **Alfheim** as a present when he cut his first tooth. He owns the ship Skidbladnir, which can be folded like a cloth, and the boar Gullinbursti with its golden bristles. Dwarves made both treasures.\n\nFreyr is a gentle god who loves peace. His love for a giantess, however, will put him to the test.\n\nIn Ynglinga saga, Snorri turns Freyr into an early king of the Swedes. In his days there was peace and the harvests were good. When he died, his men hid it. They laid him in a great mound and for three years poured the taxes in through its openings: gold, silver and copper. The good years went on."
       },
       {
         "titre": "Freyr and Gerd",
@@ -1082,7 +1086,9 @@
       "Snorri's Edda, Gylfaginning, ch. 23, 24, 37 and 51",
       "Poetic Edda, Skirnismal",
       "Poetic Edda, Grimnismal, st. 5",
-      "Poetic Edda, Vafthrudnismal, st. 39"
+      "Poetic Edda, Vafthrudnismal, st. 39",
+      "Tacitus, Germania 40",
+      "Ynglinga saga ch. 10 (Heimskringla)"
     ],
     "fiction": [
       {
@@ -1112,7 +1118,7 @@
     "sections": [
       {
         "titre": "The Bravest",
-        "texte": "**Tyr** is Odin's son according to Snorri, although the poem Hymiskvida makes the giant Hymir his father. Snorri, an Icelandic writer of about 1220, calls him the boldest and bravest of the gods. Victory in battle depends on him, so warriors call on him. A truly fearless man is said to be \"Tyr-valiant\".\n\nSnorri also adds that nobody calls Tyr a peacemaker. He is the god of war and courage. He is also a god with only one hand, and the story of the wolf explains why."
+        "texte": "**Tyr** is Odin's son according to Snorri, although the poem Hymiskvida makes the giant Hymir his father. Snorri, an Icelandic writer of about 1220, calls him the boldest and bravest of the gods. Victory in battle depends on him, so warriors call on him. A truly fearless man is said to be \"Tyr-valiant\".\n\nSnorri also adds that nobody calls Tyr a peacemaker. He is the god of war and courage. He is also a god with only one hand, and the story of the wolf explains why.\n\nWarriors carried his sign with them. The rune that has the shape of an arrow pointing up bears his name. In the poem Sigrdrifumal, a valkyrie tells a hero to cut victory runes on his sword and to name Tyr twice."
       },
       {
         "titre": "The Wolf Grows",
@@ -1124,7 +1130,7 @@
       },
       {
         "titre": "The Lost Hand",
-        "texte": "Tyr placed his right hand in the wolf's jaws, and the gods bound Fenrir with Gleipnir. The harder the wolf pulled, the tighter the fetter became.\n\nAll the gods laughed except Tyr, for he lost his hand when the wolf bit it off. Since that day Tyr has had only one hand.\n\nAt Ragnarok, the final battle, he will fight the hound Garm, and they will kill each other. Tyr paid for the safety of the gods with his own hand, and for this he is counted the bravest of them all."
+        "texte": "Tyr placed his right hand in the wolf's jaws, and the gods bound Fenrir with Gleipnir. The harder the wolf pulled, the tighter the fetter became.\n\nAll the gods laughed except Tyr, for he lost his hand when the wolf bit it off. Since that day Tyr has had only one hand.\n\nAt Ragnarok, the final battle, he will fight the hound Garm, and they will kill each other. Tyr paid for the safety of the gods with his own hand, and for this he is counted the bravest of them all.\n\nThe Romans saw their own war god, Mars, in him. On Hadrian's Wall, in the north of England, Germanic soldiers set up an altar to \"Mars Thincsus\". Many scholars understand this as \"Mars of the assembly\", the *thing*, where people met and settled their quarrels. If this Mars is Tyr, a god who gives his hand for an oath was already watching over promises there."
       }
     ],
     "a_retenir": [
@@ -1192,7 +1198,9 @@
     ],
     "sources": [
       "Snorri's Edda, Gylfaginning, ch. 25, 34 and 51",
-      "Snorri's Edda, Skaldskaparmal, the section on Tyr's names"
+      "Snorri's Edda, Skaldskaparmal, the section on Tyr's names",
+      "Sigrdrifumal 6 (Poetic Edda)",
+      "Altar to Mars Thincsus (Housesteads, Hadrian's Wall)"
     ],
     "fiction": [
       {
@@ -1588,7 +1596,7 @@
     "sections": [
       {
         "titre": "Choosers of the Slain",
-        "texte": "The valkyries are Odin's servants. Their name means \"choosers of the slain\", that is, of those killed in battle. They ride out with helmet, shield and spear.\n\nAccording to Snorri's Edda, a book written in Iceland around 1220, Odin sends them to every battle with two tasks: to choose who will die and to decide who will win. The poems name several of them: Hrist, Mist, Skogul, Hild, Gondul and Reginleif.\n\nFor a Norse warrior, being chosen was not a curse but an honour. The man marked by a valkyrie will be welcomed by a god, in a hall greater than anything on earth."
+        "texte": "The valkyries are Odin's servants. Their name means \"choosers of the slain\", that is, of those killed in battle. They ride out with helmet, shield and spear.\n\nAccording to Snorri's Edda, a book written in Iceland around 1220, Odin sends them to every battle with two tasks: to choose who will die and to decide who will win. The poems name several of them: Hrist, Mist, Skogul, Hild, Gondul and Reginleif.\n\nFor a Norse warrior, being chosen was not a curse but an honour. The man marked by a valkyrie will be welcomed by a god, in a hall greater than anything on earth.\n\nNot every picture of them is noble. In Njal's saga, a man looks into a hut before the battle of Clontarf in 1014 and sees twelve women at a loom. The threads are human entrails, the weights are men's heads, and a sword beats the cloth. As they weave, they sing of who will live and who will die."
       },
       {
         "titre": "Valhalla: Odin's Hall",
@@ -1596,7 +1604,7 @@
       },
       {
         "titre": "Fight by Day, Feast by Night",
-        "texte": "Every morning the einherjar take up their weapons, march into the yard and cut one another to pieces. Then they are healed, as if by magic, and ride back to the hall to eat and drink.\n\nThe meal is always ready. The boar **Saehrimnir** is cooked every day and is whole again every evening. To drink, there is mead, a honey drink, which flows from the udders of the goat **Heidrun**. She grazes on the leaves of a tree above the hall. The valkyries carry the drinking horns.\n\nOdin himself eats nothing. He gives his meat to his two wolves, Geri and Freki, for wine is all that he needs."
+        "texte": "Every morning the einherjar take up their weapons, march into the yard and cut one another to pieces. Then they are healed, as if by magic, and ride back to the hall to eat and drink.\n\nThe meal is always ready. The boar **Saehrimnir** is cooked every day and is whole again every evening. To drink, there is mead, a honey drink, which flows from the udders of the goat **Heidrun**. She grazes on the leaves of a tree above the hall. The valkyries carry the drinking horns.\n\nOdin himself eats nothing. He gives his meat to his two wolves, Geri and Freki, for wine is all that he needs.\n\nPicture stones on the Swedish island of Gotland seem to show such an arrival. A rider comes on a horse, sometimes with eight legs, and a woman with long hair holds out a drinking horn to him. Many scholars see a dead man being welcomed in Valhalla. The stones carry no text to confirm it."
       },
       {
         "titre": "The Other Half Goes to Freyja",
@@ -1669,7 +1677,9 @@
     "sources": [
       "Snorri's Edda, Gylfaginning, ch. 36 and 38-41",
       "Poetic Edda, Grimnismal, st. 8-10, 14, 18-19, 23, 25 and 36",
-      "Poetic Edda, Voluspa, st. 30"
+      "Poetic Edda, Voluspa, st. 30",
+      "Njal's saga ch. 157 (the song of the spear)",
+      "Picture stones of Gotland (eighth to ninth century)"
     ],
     "fiction": [
       {
@@ -3647,11 +3657,11 @@
     "sections": [
       {
         "titre": "A Powerful and Doubtful Art",
-        "texte": "**Seidr** is the Norse name for a kind of magic. In **Ynglinga saga**, chapter 7, Snorri says that Odin practised the art with the greatest power. With it he could see the future, and bring death, bad luck or sickness to people.\n\nIt had a price. Snorri says that it was not thought respectable for men, so it was taught to priestesses. In another chapter, **Freyja** is the one who first brings this magic to the Aesir.\n\nA man who practised it could be mocked. In the poem Lokasenna, Loki insults Odin for doing magic like a witch."
+        "texte": "**Seidr** is the Norse name for a kind of magic. In **Ynglinga saga**, chapter 7, Snorri says that Odin practised the art with the greatest power. With it he could see the future, and bring death, bad luck or sickness to people.\n\nIt had a price. Snorri says that it was not thought respectable for men, so it was taught to priestesses. In another chapter, **Freyja** is the one who first brings this magic to the Aesir.\n\nA man who practised it could be mocked. In the poem Lokasenna, Loki insults Odin for doing magic like a witch.\n\nThe same chapter tells of another art. Odin could change his shape. His body lay as if asleep or dead, while he travelled as a bird, a wild animal, a fish or a serpent, and in a moment he was in distant lands on his own business or that of others."
       },
       {
         "titre": "The Seeress of the Voluspa",
-        "texte": "A seeress was often called a **volva**, a word connected with the word for staff. The most famous one speaks in the **Voluspa**, the first poem of the Codex Regius.\n\nOdin asks her to speak. She remembers the giants who raised her, the making of the world and the first war. Then she looks ahead to the death of Baldr, to Ragnarok and to a new green earth. Even the chief of the gods must ask her."
+        "texte": "A seeress was often called a **volva**, a word connected with the word for staff. The most famous one speaks in the **Voluspa**, the first poem of the Codex Regius.\n\nOdin asks her to speak. She remembers the giants who raised her, the making of the world and the first war. Then she looks ahead to the death of Baldr, to Ragnarok and to a new green earth. Even the chief of the gods must ask her.\n\nSuch women were respected long before the Vikings. The Roman historian Tacitus tells of Veleda, who lived in a tall tower among the Bructeri, a people of Germany, in the first century AD. She had foretold a victory over the Romans. Nobody was allowed to see her, and a relative carried the questions up and the answers down."
       },
       {
         "titre": "Thorbjorg in Greenland",
@@ -3735,7 +3745,8 @@
       "Heimskringla, Ynglinga saga ch. 4 and 7",
       "Voluspa; Lokasenna 24 (Poetic Edda)",
       "Eirik the Red's saga ch. 4 (ch. 3 in Sephton's translation)",
-      "National Museum of Denmark, on the Fyrkat grave; further reading: Neil Price, The Viking Way (2nd ed. 2019)"
+      "National Museum of Denmark, on the Fyrkat grave; further reading: Neil Price, The Viking Way (2nd ed. 2019)",
+      "Tacitus, Histories 4.61 and 4.65"
     ],
     "fiction": [
       {
@@ -3755,7 +3766,7 @@
     "sections": [
       {
         "titre": "Burning and Mounds",
-        "texte": "There was no single Norse funeral. Some people were burned on a pyre, a large fire. Others were buried. The rich might receive a **mound**, a hill of earth that everyone could see. Most people had much simpler graves.\n\nSnorri speaks of an **Age of Burning** followed by an age of mounds. In Ynglinga saga he says that Odin ordered the dead to be burned with their goods, so that they would come to Valhalla with those riches. This is a later writer's picture, and the finds show more variety.\n\nThings placed with the dead are called **grave goods**: jewels, tools, weapons, animals."
+        "texte": "There was no single Norse funeral. Some people were burned on a pyre, a large fire. Others were buried. The rich might receive a **mound**, a hill of earth that everyone could see. Most people had much simpler graves.\n\nSnorri speaks of an **Age of Burning** followed by an age of mounds. In Ynglinga saga he says that Odin ordered the dead to be burned with their goods, so that they would come to Valhalla with those riches. This is a later writer's picture, and the finds show more variety.\n\nThings placed with the dead are called **grave goods**: jewels, tools, weapons, animals.\n\nAt Lindholm Hoje in Denmark, nearly seven hundred graves lie on one hill. Most of the dead had been burned. Many graves are surrounded by standing stones set in the outline of a ship. Even a family without a real ship to give could send its dead away in one made of stones."
       },
       {
         "titre": "The Ship at Oseberg",
@@ -3763,7 +3774,7 @@
       },
       {
         "titre": "A Traveller on the Volga",
-        "texte": "In 922 **Ibn Fadlan**, an envoy from Baghdad, saw the funeral of a chief of the **Rus** beside the river Volga. Most scholars think that these Rus were largely of Scandinavian origin.\n\nThe chief lay in a temporary grave for ten days while new clothes were sewn. Then he was placed on a bed in his ship, with food, drink and weapons. Animals were sacrificed, and a slave woman was killed to go with him. The ship was burned, and a mound was raised with a wooden post on top.\n\nThis is a precious eyewitness account. But it describes one funeral, far from Scandinavia, among people who had neighbours of many cultures. Not every custom in it was Norse."
+        "texte": "In 922 **Ibn Fadlan**, an envoy from Baghdad, saw the funeral of a chief of the **Rus** beside the river Volga. Most scholars think that these Rus were largely of Scandinavian origin.\n\nThe chief lay in a temporary grave for ten days while new clothes were sewn. Then he was placed on a bed in his ship, with food, drink and weapons. Animals were sacrificed, and a slave woman was killed to go with him. The ship was burned, and a mound was raised with a wooden post on top.\n\nThis is a precious eyewitness account. But it describes one funeral, far from Scandinavia, among people who had neighbours of many cultures. Not every custom in it was Norse.\n\nPeople could also fear the dead. In Egil's saga, old Skallagrim dies sitting up. His son Egil does not walk in front of him before his eyes are closed. He has a hole broken in the wall and carries the body out that way, not through the door. The saga does not say why, but many readers think that the dead man was not meant to find his way back."
       },
       {
         "titre": "Baldr's Last Voyage",
@@ -3847,7 +3858,9 @@
       "Heimskringla, preface and Ynglinga saga ch. 8",
       "Snorri, Gylfaginning ch. 49 (Baldr's funeral)",
       "Ahmad ibn Fadlan, account of the Rus (922); English translation by James Montgomery, Journal of Arabic and Islamic Studies 3 (2000)",
-      "Museum of the Viking Age, Oslo (the Oseberg ship); further reading: Neil Price, Children of Ash and Elm (2020)"
+      "Museum of the Viking Age, Oslo (the Oseberg ship); further reading: Neil Price, Children of Ash and Elm (2020)",
+      "The cemetery of Lindholm Hoje (Denmark)",
+      "Egil's saga ch. 58 (the burial of Skallagrim)"
     ],
     "fiction": [
       {
@@ -3875,11 +3888,11 @@
       },
       {
         "titre": "Halls for the Chosen",
-        "texte": "Those who fall in battle have other homes. Snorri says that they are Odin's chosen sons and live in **Valhalla**. But the poem Grimnismal says that **Freyja** chooses half of the fallen each day for her field, **Folkvang**, and Odin gets the other half.\n\nThe drowned could go to **Ran**, a sea goddess who caught people in her net. Some later sagas speak of her hall under the sea, and one says that it was good to arrive there with gold.\n\n**Eyrbyggja saga** gives a family answer. Thorolf believed that he and his kinsmen would go into the hill **Helgafell** when they died. It was so holy that nobody might look at it without washing first."
+        "texte": "Those who fall in battle have other homes. Snorri says that they are Odin's chosen sons and live in **Valhalla**. But the poem Grimnismal says that **Freyja** chooses half of the fallen each day for her field, **Folkvang**, and Odin gets the other half.\n\nThe drowned could go to **Ran**, a sea goddess who caught people in her net. Some later sagas speak of her hall under the sea, and one says that it was good to arrive there with gold.\n\n**Eyrbyggja saga** gives a family answer. Thorolf believed that he and his kinsmen would go into the hill **Helgafell** when they died. It was so holy that nobody might look at it without washing first.\n\nPeople also gave the dead something for the road. In Gisla saga, a man ties shoes on the feet of a murdered friend before the mound is closed. He calls them hel-shoes and says that it is the custom to tie them on those who are to walk to Valhalla. Even here, the two destinations are mixed."
       },
       {
         "titre": "Why the Answers Differ",
-        "texte": "The sources do not give one map. Baldr is killed by a weapon, yet he goes to Hel and not to Valhalla. Snorri says in one place that wicked people go to Hel, and in another that Hel receives the sick and the old.\n\nThese ideas may come from different times and places. Snorri, writing as a Christian, may also have made Hel look more like a place of punishment and tried to put everything in order.\n\nIt is better to say that people had several pictures of death: a hall, a warrior's feast, the sea, a hill near home."
+        "texte": "The sources do not give one map. Baldr is killed by a weapon, yet he goes to Hel and not to Valhalla. Snorri says in one place that wicked people go to Hel, and in another that Hel receives the sick and the old.\n\nThese ideas may come from different times and places. Snorri, writing as a Christian, may also have made Hel look more like a place of punishment and tried to put everything in order.\n\nIt is better to say that people had several pictures of death: a hall, a warrior's feast, the sea, a hill near home.\n\nThe word itself goes back to a root that means \"to cover\" or \"to hide\". When the English became Christian, they kept their form of this old word and gave it a new and much hotter meaning. The Hel of the poems is cold, damp and far away, not a place of fire."
       }
     ],
     "a_retenir": [
@@ -3961,7 +3974,8 @@
       "Snorri, Gylfaginning ch. 34 (Hel), ch. 49 (Hermod), ch. 51 (Garm)",
       "Baldrs draumar, Grimnismal 14, Voluspa 44 (Poetic Edda)",
       "Eyrbyggja saga ch. 4",
-      "Fridthjofs saga (gold for the hall of Ran); Rudolf Simek, Dictionary of Northern Mythology"
+      "Fridthjofs saga (gold for the hall of Ran); Rudolf Simek, Dictionary of Northern Mythology",
+      "Gisla saga ch. 14 (the hel-shoes)"
     ],
     "fiction": [
       {

@@ -39,7 +39,7 @@ function relierNoms(z) {
   const vus = new Set(), h1 = cleNom(app.querySelector('h1')?.textContent || ''), w = document.createTreeWalker(z, NodeFilter.SHOW_TEXT), l = []; while (w.nextNode()) l.push(w.currentNode);
   for (const n of l) {
     if (n.parentElement.closest('a,button,summary,h1,h2,h3,select,figure,figcaption,.chips,.tcg,.arbre,.quiz,.options,ul.sources,.meta,.sur,.cx-ch')) continue;
-    const t = n.data, re = /\p{Lu}[\p{L}'’-]*(?: (?:of |the |and )?\p{Lu}[\p{L}'’-]*)*|\p{Ll}{4,}/gu, f = document.createDocumentFragment(); let m, d = 0;
+    const t = n.data, re = /\p{Lu}[\p{L}'’-]*(?: (?:of |the |and )?(?:el-)?\p{Lu}[\p{L}'’-]*)*|\p{Ll}{4,}/gu, f = document.createDocumentFragment(); let m, d = 0;
     while (m = re.exec(t)) {
       let mots = m[0].split(' '), pris = null;
       if (mots.length === 1) { const c = NOMS.get(cleNom(m[0])); const v = /^\p{Lu}/u.test(m[0]) ? c : NOMS_BAS.get(m[0]); if (v) pris = [m.index, m[0], v]; }
@@ -57,7 +57,7 @@ function ficheNom(b) {
   let img = '', nom, sur, txt, lien = '';
   if (t === 'mot') { const g = D.glossaire[+id]; nom = /^\p{Ll}/u.test(g[0][0]) ? g[0][0][0].toUpperCase() + g[0][0].slice(1) : g[0][0]; sur = g[1]; txt = g[2]; }
   else { const c = CARTE(id), q = t === 'perso' ? P(id) : null; if (!c && !q) return; if (c) img = `<span class="np-i">${artCarte(c)}</span>`; nom = q?.nom || c.nom; sur = q ? q.groupe : unType(c.type); txt = q?.role || c.texte; lien = `<a href="${q ? '#perso-' + esc(id) : '#fiche-' + esc(id)}">Read more</a>`; }
-  p.innerHTML = `<button class="cx-x" data-nom-x aria-label="Close">✕</button>${img}<div><b class="np-n">${esc(nom)}</b><small>${esc(sur)}</small><p>${esc(txt)}</p>${lien}</div>`;
+  p.innerHTML = `<button class="cx-x" data-nom-x aria-label="Close">✕</button>${img}<div><b class="np-n">${esc(nom)}</b><small>${esc(sur)}</small><p>${inl(txt)}</p>${lien}</div>`;
   (b.closest('dialog,.ouverture') || document.body).append(p); p.hidden = false; son('clic');
   const r = b.getBoundingClientRect(), L = Math.min(380, innerWidth - 24), h = p.offsetHeight; p.style.width = L + 'px'; p.style.left = Math.max(12, Math.min(innerWidth - L - 12, r.left + r.width / 2 - L / 2)) + 'px';
   const y = r.bottom + 8 + p.offsetHeight < innerHeight - 70 ? r.bottom + 8 : Math.max(8, r.top - p.offsetHeight - 8); p.style.top = y + 'px';
