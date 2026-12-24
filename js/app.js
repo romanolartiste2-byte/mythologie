@@ -502,7 +502,7 @@ function vHistoire(id) {
   return `<article class="lecture">${banniere('histoire:' + h.id, `<a class="retour" href="#histoires">← Stories</a>
     <p class="meta">Story · ${esc(g ? g.t : h.temps || 2)} min read</p>
     <h1>${esc(h.titre)}</h1><p class="accroche">${esc(h.accroche)}</p>`)}
-    ${choixRecit(h.id)}<div class="recit">${g ? g.s.map(([t, x]) => `<h2>${esc(t)}</h2>${fmt(x)}`).join('') : fmt(h.texte)}</div><p class="fin" aria-hidden="true">ᛟ</p>
+    ${choixRecit(h.id)}${h.personnages?.length ? `<details class="encadre qq"><summary><b>Who is who</b> <small>${h.personnages.map(P).filter(Boolean).slice(0, 9).map(p => esc(p.nom)).join(', ')}</small></summary>${quiEstQui(h)}</details>` : ''}<div class="recit">${g ? g.s.map(([t, x]) => `<h2>${esc(t)}</h2>${fmt(x)}`).join('') : fmt(h.texte)}</div><p class="fin" aria-hidden="true">ᛟ</p>
     ${videos('histoire:' + h.id)}
     ${h.le_savais_tu ? `<div class="encadre"><h3>Did you know?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
@@ -694,7 +694,7 @@ async function getJSON(u, def) { try { const r = await fetch(u); if (!r.ok) thro
   prepAtlas();
   if (D.prog.boss_secret) (D.jeu.boss ||= []).push({ ...D.prog.boss_secret, secret: true });
   Object.entries(D.prog.media || {}).forEach(([k, m]) => { D.medias.images[k] = m; D.medias.liens[k] = k; });
-  prepCartes(); D.glossaire = D.noms.mots; D.communs = D.noms.communs;
+  prepCartes(); D.glossaire = D.noms.mots.filter(x => !x[3] || x[3] === MYTHO); D.communs = D.noms.communs;
   D.medias.images ??= {}; D.medias.liens ??= {}; CHAPITRES = D.jeu.chapitres || {};
   if (await syncDemarrage()) return;
   quetes(); connexion(); majHud(); verifSucces();

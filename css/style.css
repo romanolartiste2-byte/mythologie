@@ -984,3 +984,7 @@ html[data-mytho=egyptienne] :is(.ph,.rune-c b,.logo .rune,.lv-anneau,.nd,.nd-b,.
 .papyrus .ar-fiche{background:linear-gradient(rgba(9,16,46,.8),rgba(9,16,46,.88)),url(tex/faience.jpg);border-color:#e3b04b}
 @media (max-width:600px){.papyrus .ar-z{height:64vh}}
 @media (max-width:520px){.tt-t th,.tt-t td{padding:7px 7px}}
+/* leçon : « Continue » toujours sous le pouce ; récit : qui est qui replié */
+@media(max-width:760px){.carte-in>.btn.suiv{position:sticky;bottom:calc(var(--nav-h) + 10px + env(safe-area-inset-bottom));z-index:3;box-shadow:0 0 0 6px color-mix(in srgb,var(--bg) 75%,transparent),0 8px 24px rgba(0,0,0,.5)}}
+@media(max-width:760px){body:has(.jeu-l .btn.suiv) #toast{bottom:calc(94px + var(--nav-h))}}
+.qq{margin:0 0 18px;padding-block:12px}.qq summary{cursor:pointer}.qq summary small{color:var(--mute);margin-left:6px}

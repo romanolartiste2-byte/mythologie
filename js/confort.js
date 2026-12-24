@@ -24,7 +24,10 @@ const cleNom = s => s.replace(/’/g, "'").replace(/'s$|'$/, '').toLowerCase();
 function prepNoms() {
   NOMS.clear(); NOMS_BAS.clear();
   const pose = (n, v) => { const k = cleNom(n); if (k.length > 2 && !NOMS.has(k)) NOMS.set(k, v); }, communs = new Set(D.communs || []);
-  D.personnages.forEach(p => { const v = { t: 'perso', id: p.id }; pose(p.nom, v); });
+  D.personnages.forEach(p => pose(p.nom, { t: 'perso', id: p.id }));
+  // Autres noms (Bacchus, Balder, Ragnar…), sauf ceux qui sont aussi des mots courants ou le nom d'un autre
+  const AMBIGUS = /^(Memory|Nobody|Love|Forethought|Afterthought|Alexander|Anti|Menu|Buto|Hapy|Hike|Anubis|Medium|Urania|Clio)$/;
+  D.personnages.forEach(p => [...(p.autres_noms || []), ...(p.nom.match(/^(Helgi|Ragnar|Grettir|Ramesses|Scylla|Charybdis)\b/) || []).slice(0, 1)].forEach(a => { if (/^\p{Lu}[\p{L}-]{3,}$/u.test(a) && !AMBIGUS.test(a) && !communs.has(a.toLowerCase())) pose(a, { t: 'perso', id: p.id }); }));
   CARTES.forEach(c => {
     const n = c.nom.replace(/^(The|A|An) /, ''), v = { t: 'carte', id: c.id };
     [n, ...(/ and /.test(n) ? n.split(/ and |, /) : [])].map(x => x.replace(/^the /, '')).forEach(x => { if (/^\p{Lu}/u.test(x) && (/ /.test(x) || !communs.has(x.toLowerCase()))) pose(x, v); });
@@ -35,7 +38,7 @@ function relierNoms(z) {
   if (z.dataset.noms || !NOMS.size || z.parentElement.closest('[data-noms]')) return; z.dataset.noms = 1;
   const vus = new Set(), h1 = cleNom(app.querySelector('h1')?.textContent || ''), w = document.createTreeWalker(z, NodeFilter.SHOW_TEXT), l = []; while (w.nextNode()) l.push(w.currentNode);
   for (const n of l) {
-    if (n.parentElement.closest('a,button,h1,h2,h3,select,figure,figcaption,.chips,.tcg,.arbre,.quiz,.options,ul.sources,.meta,.sur,.cx-ch')) continue;
+    if (n.parentElement.closest('a,button,summary,h1,h2,h3,select,figure,figcaption,.chips,.tcg,.arbre,.quiz,.options,ul.sources,.meta,.sur,.cx-ch')) continue;
     const t = n.data, re = /\p{Lu}[\p{L}'’-]*(?: (?:of |the |and )?\p{Lu}[\p{L}'’-]*)*|\p{Ll}{4,}/gu, f = document.createDocumentFragment(); let m, d = 0;
     while (m = re.exec(t)) {
       let mots = m[0].split(' '), pris = null;
