@@ -1,0 +1,1840 @@
+{
+ "planches": [
+  {
+   "id": "nile",
+   "nom": "The Black Land",
+   "sous": "The Nile, from Nubia to the sea",
+   "f": "img/cartes/nile.jpg",
+   "W": 3200,
+   "H": 4078,
+   "lieux": [
+    {
+     "id": "heliopolis",
+     "nom": "Heliopolis",
+     "xy": [
+      798,
+      1728
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The city of the sun. Here priests told how Atum rose from the dark water onto the first mound. One obelisk of its great temple still stands in Cairo.",
+     "m": "heliopolis",
+     "l": [
+      "first-mound",
+      "shu-and-tefnut",
+      "ra-solar-boat"
+     ],
+     "h": [
+      "bennu-first-cry",
+      "cat-of-heliopolis"
+     ],
+     "p": [
+      "atum",
+      "ra",
+      "bennu",
+      "mnevis"
+     ]
+    },
+    {
+     "id": "memphis",
+     "nom": "Memphis",
+     "xy": [
+      676,
+      2426
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The old capital, called the White Walls. Ptah, god of craftsmen, was its lord. The living Apis bull was kept beside his temple.",
+     "m": "memphis",
+     "l": [
+      "ptah-memphis",
+      "sacred-animals"
+     ],
+     "h": [
+      "apis-and-cambyses",
+      "astarte-and-the-sea"
+     ],
+     "p": [
+      "ptah",
+      "apis",
+      "menes"
+     ]
+    },
+    {
+     "id": "giza",
+     "nom": "Giza",
+     "xy": [
+      429,
+      2097
+     ],
+     "k": "tombe",
+     "n": 1,
+     "t": "The Great Pyramid of Khufu and the Sphinx. A thousand years later a sleeping prince heard the Sphinx promise him the throne.",
+     "l": [
+      "divine-pharaoh",
+      "westcar-magicians"
+     ],
+     "h": [
+      "dream-of-the-sphinx",
+      "djedi-magician"
+     ],
+     "p": [
+      "khufu",
+      "djedi"
+     ]
+    },
+    {
+     "id": "saqqara",
+     "nom": "Saqqara",
+     "xy": [
+      604,
+      2362
+     ],
+     "k": "tombe",
+     "n": 2,
+     "t": "The Step Pyramid, linked to the name of Imhotep. The oldest long religious texts we know are carved in pyramids here.",
+     "l": [
+      "imhotep-the-wise",
+      "egyptian-sources"
+     ],
+     "h": [
+      "king-who-ate-the-gods"
+     ],
+     "p": [
+      "imhotep",
+      "sokar"
+     ]
+    },
+    {
+     "id": "fayum",
+     "nom": "The Fayum",
+     "xy": [
+      1328,
+      1394
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "A green basin around a great lake. Its people worshipped Sobek. Herodotus says they put gold rings and bracelets on a tame crocodile.",
+     "l": [
+      "nile-hapi-sobek"
+     ],
+     "h": [
+      "menes-crocodile"
+     ],
+     "p": [
+      "sobek"
+     ]
+    },
+    {
+     "id": "buto",
+     "nom": "Buto",
+     "xy": [
+      1309,
+      957
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "The city of Wadjet, the cobra who protects Lower Egypt and rears up on the king's forehead.",
+     "l": [
+      "isis-and-horus"
+     ],
+     "p": [
+      "wadjet"
+     ]
+    },
+    {
+     "id": "chemmis",
+     "nom": "Chemmis",
+     "xy": [
+      1370,
+      926
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The hidden papyrus marsh where Isis raised Horus. Herodotus was shown an island said to float near Buto, and saw it stay perfectly still. Its true place is unknown.",
+     "m": "chemmis",
+     "l": [
+      "isis-and-horus"
+     ],
+     "h": [
+      "horus-in-the-marshes",
+      "seven-scorpions",
+      "sting-of-horus"
+     ],
+     "p": [
+      "isis",
+      "horus",
+      "serqet"
+     ]
+    },
+    {
+     "id": "sais",
+     "nom": "Sais",
+     "xy": [
+      1314,
+      1011
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The city of Neith, goddess of the bow and of weaving. Plato says Solon the Athenian came here to listen to her priests.",
+     "l": [
+      "neith-sais"
+     ],
+     "p": [
+      "neith"
+     ]
+    },
+    {
+     "id": "avaris",
+     "nom": "Avaris",
+     "xy": [
+      1524,
+      1053
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "A busy river port of the eastern Delta. Set was worshipped here, and the foreign Hyksos kings made it their capital.",
+     "l": [
+      "horus-and-set"
+     ],
+     "p": [
+      "set",
+      "anat"
+     ]
+    },
+    {
+     "id": "bubastis",
+     "nom": "Bubastis",
+     "xy": [
+      1462,
+      1103
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The city of Bastet. Herodotus says crowds came by boat with music, clapping and more wine than in all the rest of the year.",
+     "l": [
+      "hathor-and-bastet",
+      "egyptian-festivals"
+     ],
+     "h": [
+      "feast-of-bubastis"
+     ],
+     "p": [
+      "bastet"
+     ]
+    },
+    {
+     "id": "byblos",
+     "nom": "Byblos",
+     "xy": [
+      2290,
+      263
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "A port in Lebanon that sold cedar wood to Egypt. Plutarch says the chest of Osiris came ashore here. Wenamun came for timber, and waited a very long time.",
+     "l": [
+      "murder-of-osiris",
+      "temples-and-priests"
+     ],
+     "h": [
+      "pillar-of-byblos",
+      "wenamun"
+     ],
+     "p": [
+      "wenamun"
+     ]
+    },
+    {
+     "id": "kadesh",
+     "nom": "Kadesh",
+     "xy": [
+      2464,
+      157
+     ],
+     "k": "bataille",
+     "n": 2,
+     "t": "Ramesses II fought the Hittites here and was almost caught. On his temple walls he calls to Amun, and the god answers.",
+     "l": [
+      "amun-thebes"
+     ],
+     "h": [
+      "amun-at-kadesh"
+     ],
+     "p": [
+      "ramesses"
+     ]
+    },
+    {
+     "id": "joppa",
+     "nom": "Joppa",
+     "xy": [
+      2110,
+      756
+     ],
+     "k": "bataille",
+     "n": 3,
+     "t": "In an Egyptian tale, a general takes this town with soldiers hidden in baskets.",
+     "h": [
+      "taking-of-joppa"
+     ]
+    },
+    {
+     "id": "serabit",
+     "nom": "Serabit el-Khadim",
+     "xy": [
+      1852,
+      1457
+     ],
+     "k": "temple",
+     "n": 3,
+     "t": "Miners came to this Sinai plateau for turquoise. They built a temple there for Hathor, the Mistress of Turquoise.",
+     "l": [
+      "hathor-and-bastet"
+     ],
+     "p": [
+      "hathor"
+     ]
+    },
+    {
+     "id": "siwa",
+     "nom": "Siwa",
+     "xy": [
+      269,
+      1418
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "An oasis far out in the desert, with a famous oracle of Amun. Alexander the Great crossed the sand to question it.",
+     "l": [
+      "amun-thebes"
+     ],
+     "h": [
+      "alexander-at-siwa"
+     ],
+     "p": [
+      "amun"
+     ]
+    },
+    {
+     "id": "hermopolis",
+     "nom": "Hermopolis",
+     "xy": [
+      1321,
+      1742
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The city of Thoth. Its old name, Khemenu, means the Eight, for the eight gods of the dark water. Baboons were sacred here.",
+     "l": [
+      "thoth-hermopolis"
+     ],
+     "h": [
+      "theuth-and-thamus"
+     ],
+     "p": [
+      "thoth",
+      "ogdoad"
+     ]
+    },
+    {
+     "id": "amarna",
+     "nom": "Amarna",
+     "xy": [
+      1341,
+      1773
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Akhenaten built this new capital for one god, the sun disk Aten. It was abandoned soon after his death.",
+     "l": [
+      "akhenaten-and-aten"
+     ],
+     "p": [
+      "akhenaten",
+      "aten"
+     ]
+    },
+    {
+     "id": "abydos",
+     "nom": "Abydos",
+     "xy": [
+      1544,
+      2100
+     ],
+     "k": "tombe",
+     "n": 1,
+     "t": "The great cemetery of Osiris. Pilgrims came for his yearly festival and hoped to rest near him forever.",
+     "m": "abydos",
+     "l": [
+      "osiris-king-of-the-dead",
+      "egyptian-festivals"
+     ],
+     "p": [
+      "osiris",
+      "khentiamentiu",
+      "wepwawet"
+     ]
+    },
+    {
+     "id": "dendera",
+     "nom": "Dendera",
+     "xy": [
+      1694,
+      2110
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The temple of Hathor. Its columns carry her face, with the ears of a cow. Nut is painted across the ceilings.",
+     "l": [
+      "hathor-and-bastet"
+     ],
+     "h": [
+      "distant-goddess"
+     ],
+     "p": [
+      "hathor",
+      "ihy"
+     ]
+    },
+    {
+     "id": "coptos",
+     "nom": "Coptos",
+     "xy": [
+      1723,
+      2142
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "The town of Min, and the start of the desert road to the Red Sea. Plutarch says Isis cut her hair in mourning here.",
+     "l": [
+      "murder-of-osiris"
+     ],
+     "h": [
+      "setna-book-of-thoth"
+     ],
+     "p": [
+      "min",
+      "naneferkaptah"
+     ]
+    },
+    {
+     "id": "thebes",
+     "nom": "Thebes",
+     "xy": [
+      2959,
+      1514
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The home of Amun. At Karnak each king added a gate, a hall or an obelisk to one of the largest temples ever built.",
+     "m": "thebes",
+     "l": [
+      "amun-thebes",
+      "temples-and-priests"
+     ],
+     "h": [
+      "princess-of-bakhtan",
+      "ghost-of-khonsuemheb"
+     ],
+     "p": [
+      "amun",
+      "mut",
+      "khonsu",
+      "montu"
+     ]
+    },
+    {
+     "id": "valley-of-kings",
+     "nom": "Valley of the Kings",
+     "xy": [
+      2485,
+      1313
+     ],
+     "k": "tombe",
+     "n": 2,
+     "t": "Kings of the New Kingdom were buried in this dry valley. The hours of the night are painted on their walls. The peak above belonged to the cobra Meretseger.",
+     "l": [
+      "twelve-hours-duat",
+      "anubis-mummies"
+     ],
+     "p": [
+      "meretseger"
+     ]
+    },
+    {
+     "id": "deir-el-bahri",
+     "nom": "Temple of Hatshepsut",
+     "xy": [
+      2529,
+      1333
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "Terraces at the foot of a cliff. Reliefs show Amun as the father of Hatshepsut, and her ships returning from Punt.",
+     "l": [
+      "divine-pharaoh"
+     ],
+     "h": [
+      "divine-birth-hatshepsut"
+     ],
+     "p": [
+      "hatshepsut"
+     ]
+    },
+    {
+     "id": "esna",
+     "nom": "Esna",
+     "xy": [
+      1671,
+      2298
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "The walls of this temple tell how Khnum shaped people on his wheel, and how Neith made the world with seven words.",
+     "l": [
+      "khnum-elephantine",
+      "neith-sais"
+     ],
+     "h": [
+      "khnum-potters-wheel",
+      "neith-seven-words"
+     ],
+     "p": [
+      "khnum",
+      "neith"
+     ]
+    },
+    {
+     "id": "edfu",
+     "nom": "Edfu",
+     "xy": [
+      1735,
+      2368
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The great temple of the falcon Horus. Its walls show him as a winged disk, hunting the hippopotamus of Set.",
+     "l": [
+      "horus-and-set"
+     ],
+     "h": [
+      "winged-disk-of-edfu",
+      "hippopotamus-contest"
+     ],
+     "p": [
+      "horus"
+     ]
+    },
+    {
+     "id": "elephantine",
+     "nom": "Elephantine",
+     "xy": [
+      1737,
+      2564
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "The island of Khnum at the first cataract. Egyptians said the flood rose from caves near here.",
+     "l": [
+      "khnum-elephantine",
+      "nile-hapi-sobek"
+     ],
+     "h": [
+      "famine-stela"
+     ],
+     "p": [
+      "khnum",
+      "satet",
+      "anuket",
+      "hapi"
+     ]
+    },
+    {
+     "id": "nubia",
+     "nom": "Nubia",
+     "xy": [
+      1526,
+      3756
+     ],
+     "k": "pierre",
+     "n": 1,
+     "t": "Jebel Barkal, the Pure Mountain. A pillar of rock beside it looks like a rearing cobra. Egyptians believed Amun lived inside. The angry Eye of Ra also fled south to Nubia.",
+     "l": [
+      "eye-of-ra",
+      "amun-thebes"
+     ],
+     "h": [
+      "distant-goddess"
+     ],
+     "p": [
+      "tefnut",
+      "onuris"
+     ]
+    },
+    {
+     "id": "punt",
+     "nom": "Punt",
+     "xy": [
+      2880,
+      3890
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "The land of incense, called the God's Land. Egyptian ships brought back myrrh trees and baboons. Scholars still debate where it was.",
+     "l": [
+      "heka-magic"
+     ],
+     "h": [
+      "shipwrecked-sailor"
+     ],
+     "p": [
+      "hatshepsut",
+      "min"
+     ]
+    }
+   ],
+   "voyages": [
+    {
+     "id": "isis-search",
+     "nom": "Isis looks for Osiris",
+     "c": "#e9bd55",
+     "note": "From Plutarch, a Greek author, with the Egyptian tradition of the marshes. Plutarch does not give her exact road.",
+     "e": [
+      {
+       "l": "coptos",
+       "xy": [
+        1723,
+        2142
+       ],
+       "t": "Isis hears that Set has shut Osiris in a chest. She cuts her hair and puts on mourning clothes."
+      },
+      {
+       "l": "avaris",
+       "xy": [
+        1524,
+        1053
+       ],
+       "t": "She follows the river down to the Delta. Children tell her which branch carried the chest to the sea.",
+       "via": [
+        [
+         1694,
+         2110
+        ],
+        [
+         1600,
+         2125
+        ],
+        [
+         1544,
+         2090
+        ],
+        [
+         1341,
+         1790
+        ],
+        [
+         1325,
+         1500
+        ],
+        [
+         1410,
+         1271
+        ],
+        [
+         1440,
+         1150
+        ]
+       ]
+      },
+      {
+       "l": "byblos",
+       "xy": [
+        2290,
+        263
+       ],
+       "t": "The chest is inside a pillar of the king's palace. She becomes a nurse there, then asks for the pillar.",
+       "via": [
+        [
+         1640,
+         985
+        ],
+        [
+         1900,
+         900
+        ],
+        [
+         2150,
+         600
+        ]
+       ]
+      },
+      {
+       "l": "chemmis",
+       "xy": [
+        1370,
+        926
+       ],
+       "t": "Back in Egypt, she hides in the papyrus marsh and raises Horus in secret.",
+       "via": [
+        [
+         2130,
+         620
+        ],
+        [
+         1850,
+         850
+        ],
+        [
+         1560,
+         860
+        ]
+       ]
+      },
+      {
+       "l": "abydos",
+       "xy": [
+        1544,
+        2100
+       ],
+       "t": "Set finds the body and tears it apart. Many towns claimed a piece. Abydos was said to hold the head.",
+       "via": [
+        [
+         1425,
+         1130
+        ],
+        [
+         1410,
+         1271
+        ],
+        [
+         1325,
+         1500
+        ],
+        [
+         1321,
+         1742
+        ],
+        [
+         1440,
+         1960
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alexander",
+     "nom": "Alexander asks the oracle",
+     "c": "#8fc7d8",
+     "note": "331 BCE. From Greek and Roman historians. The road is drawn in a simple way.",
+     "e": [
+      {
+       "xy": [
+        1410,
+        1271
+       ],
+       "t": "Alexander enters Memphis. Unlike Cambyses in the Greek stories, he honours the Apis bull."
+      },
+      {
+       "xy": [
+        1190,
+        985
+       ],
+       "t": "He sails down to the coast, and chooses the place for a new city, Alexandria.",
+       "via": [
+        [
+         1395,
+         1180
+        ],
+        [
+         1320,
+         1080
+        ],
+        [
+         1300,
+         985
+        ]
+       ]
+      },
+      {
+       "xy": [
+        620,
+        930
+       ],
+       "t": "He marches west along the sea, then turns south into the desert.",
+       "via": [
+        [
+         960,
+         1000
+        ]
+       ]
+      },
+      {
+       "l": "siwa",
+       "xy": [
+        269,
+        1418
+       ],
+       "t": "Rain falls when water runs out, and birds show the way. The priest greets him as a son of the god.",
+       "via": [
+        [
+         480,
+         1150
+        ]
+       ]
+      },
+      {
+       "xy": [
+        1410,
+        1271
+       ],
+       "t": "He returns to Memphis. He never told in public what he had asked.",
+       "via": [
+        [
+         700,
+         1370
+        ],
+        [
+         1100,
+         1330
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "punt-voyage",
+     "nom": "The ships of Hatshepsut",
+     "c": "#e08a5a",
+     "note": "From the reliefs of her temple at Deir el-Bahri. The place of Punt and the port used are debated.",
+     "e": [
+      {
+       "xy": [
+        1691,
+        2204
+       ],
+       "t": "The oracle of Amun commands the queen to open the road to the incense land."
+      },
+      {
+       "l": "coptos",
+       "xy": [
+        1723,
+        2142
+       ],
+       "t": "Caravans leave the Nile here and cross the desert to the Red Sea.",
+       "via": [
+        [
+         1690,
+         2170
+        ]
+       ]
+      },
+      {
+       "xy": [
+        2010,
+        2000
+       ],
+       "t": "Ships are ready on the shore. The sailors head south.",
+       "via": [
+        [
+         1870,
+         2090
+        ]
+       ]
+      },
+      {
+       "l": "punt",
+       "xy": [
+        2880,
+        3890
+       ],
+       "t": "In Punt people live in round houses on stilts. The Egyptians trade for myrrh, gold and living trees.",
+       "via": [
+        [
+         2200,
+         2220
+        ],
+        [
+         2470,
+         2720
+        ],
+        [
+         2700,
+         3200
+        ],
+        [
+         2860,
+         3700
+        ]
+       ]
+      },
+      {
+       "xy": [
+        1691,
+        2204
+       ],
+       "t": "The ships come home. The incense trees are planted for Amun.",
+       "via": [
+        [
+         2700,
+         3200
+        ],
+        [
+         2470,
+         2720
+        ],
+        [
+         2200,
+         2220
+        ],
+        [
+         2010,
+         2000
+        ],
+        [
+         1723,
+         2142
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "Real relief and real positions. Heights are exaggerated. Two golden frames enlarge the land around Memphis and around Thebes. The old branches of the Delta are approximate; the exact places of Punt and Chemmis are unknown."
+  },
+  {
+   "id": "duat",
+   "nom": "The Sky and the Duat",
+   "sous": "The body of Nut, the earth, and the twelve hours of the night",
+   "f": "img/cartes/duat.jpg",
+   "W": 3000,
+   "H": 4800,
+   "lieux": [
+    {
+     "id": "sky-of-nut",
+     "nom": "The sky of Nut",
+     "xy": [
+      1950,
+      265
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Nut is the sky. She arches over the world on her hands and feet, and the stars cover her body.",
+     "m": "sky-of-nut",
+     "l": [
+      "nut-and-geb"
+     ],
+     "h": [
+      "nut-five-days"
+     ],
+     "p": [
+      "nut"
+     ]
+    },
+    {
+     "id": "mouth-of-nut",
+     "nom": "The mouth of Nut",
+     "xy": [
+      520,
+      560
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "Each evening Nut swallows the sun. All night it travels unseen, and in the morning she gives birth to it again.",
+     "l": [
+      "nut-and-geb"
+     ],
+     "p": [
+      "nut",
+      "atum"
+     ]
+    },
+    {
+     "id": "day-boat",
+     "nom": "The boat of the day",
+     "xy": [
+      2165,
+      770
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Ra crosses the sky in a boat, with Maat close to him. Gods sail with him and keep watch for Apophis.",
+     "l": [
+      "ra-solar-boat",
+      "eye-of-ra",
+      "maat-order"
+     ],
+     "h": [
+      "ra-secret-name"
+     ],
+     "p": [
+      "ra",
+      "maat",
+      "hu-and-sia"
+     ]
+    },
+    {
+     "id": "arms-of-shu",
+     "nom": "The arms of Shu",
+     "xy": [
+      1485,
+      760
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Shu is the air. He lifted Nut away from Geb and still holds her up. Between them there is room to live.",
+     "l": [
+      "shu-and-tefnut",
+      "nut-and-geb"
+     ],
+     "p": [
+      "shu"
+     ]
+    },
+    {
+     "id": "body-of-geb",
+     "nom": "The body of Geb",
+     "xy": [
+      1300,
+      1370
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Geb is the earth, lying on his side. Plants grow from his back, and everything that lives stands on him.",
+     "l": [
+      "nut-and-geb"
+     ],
+     "p": [
+      "geb"
+     ]
+    },
+    {
+     "id": "western-horizon",
+     "nom": "The western horizon",
+     "xy": [
+      345,
+      1450
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "The sun goes down between two hills. It is the first hour of the night, and the dead greet the boat as it enters.",
+     "m": "duat",
+     "l": [
+      "twelve-hours-duat",
+      "ra-solar-boat"
+     ],
+     "p": [
+      "atum",
+      "ra"
+     ]
+    },
+    {
+     "id": "hall-of-baboons",
+     "nom": "The first gate",
+     "xy": [
+      300,
+      1800
+     ],
+     "k": "bete",
+     "n": 3,
+     "t": "Baboons sing for the sun god as he comes in. Egyptians had seen real baboons grow noisy at sunrise.",
+     "l": [
+      "twelve-hours-duat"
+     ]
+    },
+    {
+     "id": "wernes",
+     "nom": "Wernes",
+     "xy": [
+      880,
+      2215
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "Second hour. A wide, fertile country of water and grain. Gods of the fields walk along its banks.",
+     "l": [
+      "twelve-hours-duat",
+      "field-of-reeds-life"
+     ]
+    },
+    {
+     "id": "osiris-waters",
+     "nom": "The waters of Osiris",
+     "xy": [
+      440,
+      2630
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "Third hour. The river now belongs to Osiris. Ra speaks to the dead, and gives them land and food.",
+     "l": [
+      "twelve-hours-duat",
+      "osiris-king-of-the-dead"
+     ],
+     "p": [
+      "osiris"
+     ]
+    },
+    {
+     "id": "rosetau",
+     "nom": "Rosetau",
+     "xy": [
+      790,
+      3010
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "Fourth hour. The water is gone. A sandy path runs in zigzags, blocked by doors and fire. The boat turns into a serpent and is pulled over the sand.",
+     "l": [
+      "twelve-hours-duat",
+      "anubis-mummies"
+     ],
+     "p": [
+      "sokar"
+     ]
+    },
+    {
+     "id": "cave-of-sokar",
+     "nom": "The cavern of Sokar",
+     "xy": [
+      450,
+      3405
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Fifth hour. The falcon Sokar waits in an oval of sand, in total darkness. A lake of fire lies around his cave.",
+     "l": [
+      "twelve-hours-duat"
+     ],
+     "h": [
+      "cave-of-sokar"
+     ],
+     "p": [
+      "sokar"
+     ]
+    },
+    {
+     "id": "royal-tombs",
+     "nom": "The kings of long ago",
+     "xy": [
+      1160,
+      4225
+     ],
+     "k": "tombe",
+     "n": 3,
+     "t": "Sixth hour. The dead kings of Upper and Lower Egypt are here, and hear the sun god's voice.",
+     "l": [
+      "twelve-hours-duat",
+      "divine-pharaoh"
+     ]
+    },
+    {
+     "id": "midnight-cave",
+     "nom": "The cave of midnight",
+     "xy": [
+      1500,
+      4260
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Sixth hour, the deepest point. Ra meets his own body, which is also Osiris. The two become one, and the light begins again.",
+     "l": [
+      "twelve-hours-duat",
+      "osiris-king-of-the-dead"
+     ],
+     "h": [
+      "midnight-union"
+     ],
+     "p": [
+      "khepri",
+      "ra",
+      "mehen"
+     ]
+    },
+    {
+     "id": "apophis-sandbank",
+     "nom": "The sandbank of Apophis",
+     "xy": [
+      2460,
+      4205
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "Seventh hour. Apophis has swallowed the river to strand the boat. Isis moves it with her magic, while the serpent is tied and cut with knives.",
+     "l": [
+      "apophis-the-enemy",
+      "twelve-hours-duat"
+     ],
+     "h": [
+      "set-against-apophis"
+     ],
+     "p": [
+      "apophis",
+      "isis",
+      "serqet"
+     ]
+    },
+    {
+     "id": "five-doors",
+     "nom": "The caverns of cloth",
+     "xy": [
+      2580,
+      3725
+     ],
+     "k": "portail",
+     "n": 2,
+     "t": "Eighth hour. Ra calls, and the doors open. The gods inside sit on fresh cloth and answer in strange voices, like bees, cats and bulls.",
+     "l": [
+      "twelve-hours-duat"
+     ]
+    },
+    {
+     "id": "twelve-rowers",
+     "nom": "The twelve rowers",
+     "xy": [
+      2230,
+      3385
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Ninth hour. Twelve oarsmen bring the boat closer to morning. Bread and beer are given to the dead.",
+     "l": [
+      "twelve-hours-duat"
+     ]
+    },
+    {
+     "id": "pool-of-the-drowned",
+     "nom": "The pool of the drowned",
+     "xy": [
+      2590,
+      3050
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Tenth hour. People who drowned in the Nile had no tomb. Horus calls them to the shore and gives them a place among the blessed.",
+     "l": [
+      "twelve-hours-duat"
+     ],
+     "p": [
+      "horus"
+     ]
+    },
+    {
+     "id": "pits-of-fire",
+     "nom": "The pits of fire",
+     "xy": [
+      2190,
+      2690
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "Eleventh hour. The enemies of the sun and of Osiris burn in pits, guarded by goddesses with knives.",
+     "l": [
+      "twelve-hours-duat",
+      "apophis-the-enemy"
+     ]
+    },
+    {
+     "id": "world-encircler",
+     "nom": "The serpent of rebirth",
+     "xy": [
+      2560,
+      2340
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "Twelfth hour. The boat is pulled through a giant serpent, from its tail to its mouth. All enter old and come out young.",
+     "l": [
+      "twelve-hours-duat",
+      "ra-solar-boat"
+     ],
+     "p": [
+      "khepri"
+     ]
+    },
+    {
+     "id": "eastern-horizon",
+     "nom": "The eastern horizon",
+     "xy": [
+      2700,
+      1310
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "Morning. The sun comes back as Khepri, the scarab, and the day begins like the first day of all.",
+     "l": [
+      "ra-solar-boat",
+      "first-mound"
+     ],
+     "h": [
+      "lotus-of-nefertem"
+     ],
+     "p": [
+      "khepri",
+      "nefertem"
+     ]
+    },
+    {
+     "id": "seven-gates",
+     "nom": "The seven gates",
+     "xy": [
+      1500,
+      1975
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "Seven gates block the road of the dead. Each has a doorkeeper, a guardian and a messenger. You must know all their names.",
+     "l": [
+      "field-of-reeds-life",
+      "heka-magic"
+     ],
+     "h": [
+      "si-osire-descent"
+     ],
+     "p": [
+      "wepwawet"
+     ]
+    },
+    {
+     "id": "throne-of-osiris",
+     "nom": "The throne of Osiris",
+     "xy": [
+      1500,
+      2385
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Osiris sits with green skin, the colour of new plants. Isis and Nephthys stand behind him. He never leaves this kingdom.",
+     "l": [
+      "osiris-king-of-the-dead"
+     ],
+     "h": [
+      "letter-of-osiris"
+     ],
+     "p": [
+      "osiris",
+      "nephthys",
+      "isis"
+     ]
+    },
+    {
+     "id": "hall-of-two-truths",
+     "nom": "The Hall of Two Truths",
+     "xy": [
+      1500,
+      2590
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "Your heart lies on one side of the scale, the feather of Maat on the other. Anubis checks the balance and Thoth writes down the result.",
+     "m": "hall-of-two-truths",
+     "l": [
+      "weighing-of-the-heart",
+      "maat-order"
+     ],
+     "h": [
+      "forty-two-judges"
+     ],
+     "p": [
+      "anubis",
+      "thoth",
+      "maat"
+     ]
+    },
+    {
+     "id": "ammit",
+     "nom": "Ammit waits",
+     "xy": [
+      1650,
+      2650
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "Part crocodile, part lion, part hippopotamus. If a heart is too heavy, she eats it, and that person is gone forever.",
+     "l": [
+      "weighing-of-the-heart"
+     ],
+     "p": [
+      "ammit"
+     ]
+    },
+    {
+     "id": "lake-of-fire",
+     "nom": "The lake of fire",
+     "xy": [
+      1500,
+      3030
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "Four baboons sit at its corners. The Book of the Dead asks them to burn away what is wrong, and to let the good pass.",
+     "l": [
+      "weighing-of-the-heart",
+      "twelve-hours-duat"
+     ],
+     "p": [
+      "babi"
+     ]
+    },
+    {
+     "id": "field-of-reeds",
+     "nom": "The Field of Reeds",
+     "xy": [
+      1500,
+      3560
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "A better Egypt, where the grain grows taller than a man. The blessed dead plough, harvest, sail and rest here.",
+     "m": "field-of-reeds",
+     "l": [
+      "field-of-reeds-life"
+     ],
+     "h": [
+      "ushabti-answer",
+      "ferryman-of-the-dead"
+     ],
+     "p": [
+      "osiris",
+      "hapi"
+     ]
+    },
+    {
+     "id": "waters-of-nun",
+     "nom": "The waters of Nun",
+     "xy": [
+      1500,
+      4715
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Dark water without shore, from before the world. Everything rose from it. One text says that everything will return there.",
+     "l": [
+      "first-mound"
+     ],
+     "p": [
+      "nun",
+      "atum",
+      "mehet-weret"
+     ]
+    }
+   ],
+   "voyages": [
+    {
+     "id": "night-of-ra",
+     "nom": "The twelve hours of Ra",
+     "c": "#ffc85a",
+     "note": "From the Amduat, the book painted in royal tombs of the New Kingdom.",
+     "e": [
+      {
+       "l": "western-horizon",
+       "xy": [
+        345,
+        1450
+       ],
+       "t": "First hour. The old sun enters the earth. He now has the head of a ram."
+      },
+      {
+       "l": "wernes",
+       "xy": [
+        880,
+        2215
+       ],
+       "t": "Second hour. A green country with rich fields.",
+       "via": [
+        [
+         360,
+         1760
+        ],
+        [
+         500,
+         1915
+        ],
+        [
+         860,
+         1990
+        ],
+        [
+         1010,
+         2130
+        ]
+       ]
+      },
+      {
+       "l": "osiris-waters",
+       "xy": [
+        440,
+        2630
+       ],
+       "t": "Third hour. The waters of Osiris. The dead wake up when the light passes.",
+       "via": [
+        [
+         790,
+         2290
+        ],
+        [
+         420,
+         2360
+        ],
+        [
+         290,
+         2510
+        ]
+       ]
+      },
+      {
+       "l": "rosetau",
+       "xy": [
+        790,
+        3010
+       ],
+       "t": "Fourth hour. Only sand. The boat becomes a serpent.",
+       "via": [
+        [
+         860,
+         2730
+        ],
+        [
+         1000,
+         2890
+        ]
+       ]
+      },
+      {
+       "l": "cave-of-sokar",
+       "xy": [
+        450,
+        3405
+       ],
+       "t": "Fifth hour. The boat is pulled over the secret cavern of Sokar.",
+       "via": [
+        [
+         430,
+         3130
+        ],
+        [
+         260,
+         3290
+        ]
+       ]
+      },
+      {
+       "l": "midnight-cave",
+       "xy": [
+        1500,
+        4260
+       ],
+       "t": "Sixth hour. Ra finds his body, and the light returns.",
+       "via": [
+        [
+         520,
+         3640
+        ],
+        [
+         560,
+         3850
+        ],
+        [
+         760,
+         4060
+        ],
+        [
+         1080,
+         4280
+        ]
+       ]
+      },
+      {
+       "l": "apophis-sandbank",
+       "xy": [
+        2460,
+        4205
+       ],
+       "t": "Seventh hour. Apophis has drunk the river. Magic carries the boat on.",
+       "via": [
+        [
+         1950,
+         4390
+        ],
+        [
+         2200,
+         4330
+        ]
+       ]
+      },
+      {
+       "l": "five-doors",
+       "xy": [
+        2580,
+        3725
+       ],
+       "t": "Eighth hour. Doors open one after another at the sound of his voice.",
+       "via": [
+        [
+         2720,
+         4190
+        ],
+        [
+         2760,
+         4000
+        ],
+        [
+         2640,
+         3850
+        ]
+       ]
+      },
+      {
+       "l": "twelve-rowers",
+       "xy": [
+        2230,
+        3385
+       ],
+       "t": "Ninth hour. Twelve rowers take the oars.",
+       "via": [
+        [
+         2200,
+         3700
+        ],
+        [
+         2050,
+         3560
+        ]
+       ]
+      },
+      {
+       "l": "pool-of-the-drowned",
+       "xy": [
+        2590,
+        3050
+       ],
+       "t": "Tenth hour. Horus calls the drowned to the shore.",
+       "via": [
+        [
+         2600,
+         3340
+        ],
+        [
+         2770,
+         3200
+        ]
+       ]
+      },
+      {
+       "l": "pits-of-fire",
+       "xy": [
+        2190,
+        2690
+       ],
+       "t": "Eleventh hour. Fire consumes the enemies of the light.",
+       "via": [
+        [
+         2200,
+         3000
+        ],
+        [
+         2050,
+         2850
+        ]
+       ]
+      },
+      {
+       "l": "world-encircler",
+       "xy": [
+        2560,
+        2340
+       ],
+       "t": "Twelfth hour. Through the serpent, from the tail to the mouth.",
+       "via": [
+        [
+         2560,
+         2620
+        ],
+        [
+         2770,
+         2470
+        ]
+       ]
+      },
+      {
+       "l": "eastern-horizon",
+       "xy": [
+        2700,
+        1310
+       ],
+       "t": "The sun rises as Khepri, young again.",
+       "via": [
+        [
+         2280,
+         2240
+        ],
+        [
+         2310,
+         2080
+        ],
+        [
+         2560,
+         1950
+        ],
+        [
+         2660,
+         1800
+        ],
+        [
+         2690,
+         1600
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "road-of-the-dead",
+     "nom": "The road of the dead",
+     "c": "#8fe0c8",
+     "note": "From several spells of the Book of the Dead. No single text gives them in this order.",
+     "e": [
+      {
+       "l": "western-horizon",
+       "xy": [
+        345,
+        1450
+       ],
+       "t": "The burial is over. You leave the living and go west."
+      },
+      {
+       "l": "seven-gates",
+       "xy": [
+        1500,
+        1975
+       ],
+       "t": "Seven gates. Say the name of each keeper and you may pass.",
+       "via": [
+        [
+         360,
+         1760
+        ],
+        [
+         700,
+         1930
+        ],
+        [
+         1000,
+         1940
+        ],
+        [
+         1250,
+         1880
+        ]
+       ]
+      },
+      {
+       "l": "hall-of-two-truths",
+       "xy": [
+        1500,
+        2590
+       ],
+       "t": "You swear before forty-two judges that you did no wrong. Then your heart is weighed.",
+       "via": [
+        [
+         1500,
+         2280
+        ]
+       ]
+      },
+      {
+       "l": "lake-of-fire",
+       "xy": [
+        1500,
+        3030
+       ],
+       "t": "You ask the four baboons to take away your last faults.",
+       "via": [
+        [
+         1500,
+         2800
+        ]
+       ]
+      },
+      {
+       "l": "field-of-reeds",
+       "xy": [
+        1500,
+        3560
+       ],
+       "t": "You reach the fields. Your ushabti will do the hard work for you.",
+       "via": [
+        [
+         1500,
+         3300
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "day-of-the-sun",
+     "nom": "One day of the sun",
+     "c": "#ff9a5a",
+     "note": "From hymns and royal texts. Khepri, Ra and Atum are treated here as one sun at three hours.",
+     "e": [
+      {
+       "l": "eastern-horizon",
+       "xy": [
+        2700,
+        1310
+       ],
+       "t": "Morning. The scarab Khepri pushes the new sun into the sky."
+      },
+      {
+       "l": "day-boat",
+       "xy": [
+        2165,
+        770
+       ],
+       "t": "Noon comes near. Ra sails under the body of Nut in the boat of the day."
+      },
+      {
+       "l": "arms-of-shu",
+       "xy": [
+        1485,
+        760
+       ],
+       "t": "The boat passes above Shu, who holds the sky and the earth apart."
+      },
+      {
+       "l": "mouth-of-nut",
+       "xy": [
+        520,
+        560
+       ],
+       "t": "Evening. The sun is Atum now, old and tired. Nut swallows him.",
+       "via": [
+        [
+         1100,
+         560
+        ]
+       ]
+      },
+      {
+       "l": "western-horizon",
+       "xy": [
+        345,
+        1450
+       ],
+       "t": "Below, in the west, his night journey begins.",
+       "via": [
+        [
+         380,
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "The Egyptians drew many maps of the other world, and they do not agree. This one follows the hours of the Amduat, with places from the Book of the Dead in the middle. The layout is an artist's choice."
+  }
+ ]
+}

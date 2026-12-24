@@ -1,0 +1,3737 @@
+[
+ {
+  "id": "first-mound",
+  "chapitre": 1,
+  "titre": "The First Mound",
+  "accroche": "Before the sun, the sky and the gods, there is only dark water. Then a small hill breaks the surface.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Dark Waters",
+    "texte": "The Egyptians did not begin the world with nothing. They began it with water. This water was called **Nun**. It was dark, still and without edges, and it had no sky above it and no ground below.\n\nNothing was alive in it yet, but everything was possible. Nun was both a place and a god, and later texts call him the father of the gods.\n\nWhen the world was made, Nun did not disappear. The Egyptians believed that he still surrounded the ordered world on every side. The sun passed near him each night, and well water and floods were thought to rise from him."
+   },
+   {
+    "titre": "Atum Stands Up",
+    "texte": "Inside the water floated a god who had made himself: **Atum**. His name is linked to a word that means both \"complete\" and \"not to be\". He held everything that would ever exist.\n\nIn one late papyrus, the creator explains his first problem. He found no place where he could stand.\n\nSo a mound rose out of the water, the first dry land. Egyptian farmers knew this picture well. Each year the Nile flood covered the fields, and each year the first muddy hills came back into the light, ready for new plants."
+   },
+   {
+    "titre": "The Stone of Heliopolis",
+    "texte": "The city of **Heliopolis**, near modern Cairo, claimed to stand on that very spot. A sacred stone was kept in its temple, the **benben**, which recalled the first mound.\n\nThe Pyramid Texts, carved inside royal tombs more than 4,300 years ago, speak to Atum directly. They say that he rose up as the benben in the House of the **Bennu**.\n\nThe Bennu was a sacred bird, usually drawn as a heron. The pointed tops of pyramids and obelisks took their name from the benben. They caught the first rays of the sun, just as the mound had done."
+   },
+   {
+    "titre": "More Than One Beginning",
+    "texte": "Heliopolis had the most famous version, but not the only one. At Memphis, the mound itself was a god named **Tatenen**, \"the risen land\". At Hermopolis, eight gods lived in the water before the sun was born.\n\nAnother image shows a **lotus** opening on the dark water, with the young sun inside it. The god **Nefertem** was that lotus, held at the nose of Ra.\n\nThese versions did not cancel each other. Temples placed them side by side, as different ways to describe one event. The Egyptians called it the \"First Time\"."
+   }
+  ],
+  "a_retenir": [
+   "Before creation there is only Nun, a dark and endless water.",
+   "Atum, who made himself, rises on the first mound of dry land.",
+   "The benben stone of Heliopolis recalls that first mound and gives its name to the tips of pyramids.",
+   "Memphis, Hermopolis and other cities told the beginning in their own way."
+  ],
+  "personnages": [
+   "nun",
+   "atum",
+   "bennu",
+   "tatenen",
+   "nefertem",
+   "ogdoad",
+   "ra"
+  ],
+  "histoires": [
+   "bennu-first-cry",
+   "lotus-of-nefertem"
+  ],
+  "quiz": [
+   {
+    "q": "What exists before creation in Egyptian myth?",
+    "choix": [
+     "Geb, a bare and silent earth",
+     "Nun, a dark and endless water",
+     "Apophis, a coiled serpent",
+     "Shu, a cold and empty wind"
+    ],
+    "bonne": 1,
+    "explication": "The world begins inside Nun, the still water that has no edges."
+   },
+   {
+    "q": "What problem does the creator describe in a late papyrus?",
+    "choix": [
+     "He had forgotten his own name",
+     "He could not see in bright light",
+     "He found no place to stand",
+     "He had no weapon to fight with"
+    ],
+    "bonne": 2,
+    "explication": "He is alone in the water, so solid ground is the first thing he needs."
+   },
+   {
+    "q": "What does the benben of Heliopolis recall?",
+    "choix": [
+     "The first mound of dry land",
+     "The crown of the first king",
+     "The egg of a giant goose",
+     "The gate of the underworld"
+    ],
+    "bonne": 0,
+    "explication": "The sacred stone stood for the hill that rose from the waters of Nun."
+   },
+   {
+    "q": "Which yearly sight looked like the first mound?",
+    "choix": [
+     "Dunes moved by the desert wind",
+     "Smoke rising from temple altars",
+     "Boats leaving for the open sea",
+     "Muddy hills coming out of the flood"
+    ],
+    "bonne": 3,
+    "explication": "When the Nile flood went down, high ground appeared first."
+   },
+   {
+    "q": "Who is Tatenen?",
+    "choix": [
+     "The scribe of the gods at Sais",
+     "The enemy of the sun at night",
+     "The risen land, a god at Memphis",
+     "The first king buried in a pyramid"
+    ],
+    "bonne": 2,
+    "explication": "At Memphis the mound was itself a god, and his name means the risen land."
+   }
+  ],
+  "sources": [
+   "Pyramid Texts, Utterances 587 and 600 (Atum as the benben)",
+   "Pyramid Texts, Utterance 249 (Nefertem, the lotus at the nose of Ra)",
+   "Bremner-Rhind Papyrus, Book of Knowing the Evolutions of Ra",
+   "Book of the Dead, spell 17"
+  ]
+ },
+ {
+  "id": "shu-and-tefnut",
+  "chapitre": 1,
+  "titre": "Shu and Tefnut, the First Pair",
+  "accroche": "One god becomes three. Then the two children vanish in the dark, and their father weeps when they come back.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Alone in the Water",
+    "texte": "**Atum** was alone. The late Bremner-Rhind Papyrus lets the creator speak: \"I was one by myself.\" No other being was there to work with him, so he made the first gods from his own body. No mother is named.\n\nThe texts tell this in two ways. In one, he uses his hand and his own seed. In the other, he spits and sneezes.\n\nThe second version is also a play on words. In Egyptian, the names **Shu** and **Tefnut** sound like the words for spitting out and coughing up. For the Egyptians, words that sounded alike were truly connected."
+   },
+   {
+    "titre": "Air and Its Partner",
+    "texte": "**Shu** is the dry air and the light that fills empty space. He often wears a tall feather, the sign used to write his name. Later he will have a heavy task: to hold up the sky.\n\n**Tefnut** is harder to define. Modern books often call her moisture, but no ancient text states this clearly, and scholars still debate it. She is also shown with the head of a lioness.\n\nIn the Coffin Texts, Shu is called Life and Tefnut is called **Maat**, which means order and truth. So the first things to enter the world are life and order."
+   },
+   {
+    "titre": "The Eye Goes Searching",
+    "texte": "The young pair drifted far away in the dark waters of **Nun**. Their father could not see them.\n\nSo he sent out his **Eye**, a power that could leave his face and act alone. The Eye crossed the darkness, found the children, and brought them back.\n\nBut the creator had placed another eye on his face while the first was away. When the searching Eye returned and saw this, it was furious. To calm it, he set it on his forehead, where it became a burning cobra."
+   },
+   {
+    "titre": "Tears of Joy",
+    "texte": "When his children returned, the creator gathered them close and wept. From his tears, human beings came into the world.\n\nHere again there is a play on words. The Egyptian word for \"people\" sounds very much like the word for \"tears\". This says something about how the Egyptians saw themselves. Humans are not the centre of this story. They appear almost by accident, in a moment of deep feeling.\n\nCreation could now go on. Shu and Tefnut became the parents of **Geb**, the earth, and **Nut**, the sky. One god had become three, and soon there would be nine."
+   }
+  ],
+  "a_retenir": [
+   "Atum makes Shu and Tefnut alone, from his own body.",
+   "Shu is air and light; the exact role of Tefnut is still debated.",
+   "The Eye of the creator finds the two children lost in the waters of Nun.",
+   "Humans are born from the creator's tears, a play on two Egyptian words.",
+   "Shu and Tefnut are the parents of Geb and Nut."
+  ],
+  "personnages": [
+   "atum",
+   "shu",
+   "tefnut",
+   "nun",
+   "maat",
+   "geb",
+   "nut",
+   "ra"
+  ],
+  "histoires": [
+   "tears-of-ra"
+  ],
+  "quiz": [
+   {
+    "q": "Why do some texts say that Atum spat out Shu?",
+    "choix": [
+     "Shu tasted of bitter salt from the water",
+     "Atum was punishing a bad son",
+     "A serpent had put poison in his mouth",
+     "The name sounds like a word for spitting"
+    ],
+    "bonne": 3,
+    "explication": "Egyptian writers saw a real link between words that sounded alike."
+   },
+   {
+    "q": "What is Shu?",
+    "choix": [
+     "The dry air and light",
+     "The deep river mud",
+     "The heat of the desert",
+     "The silence of the tomb"
+    ],
+    "bonne": 0,
+    "explication": "Shu fills the empty space and wears a tall feather."
+   },
+   {
+    "q": "Who finds the lost children?",
+    "choix": [
+     "The boat of the dead",
+     "The Bennu bird",
+     "The Eye of the creator",
+     "The scribe Thoth"
+    ],
+    "bonne": 2,
+    "explication": "The Eye can leave the god's face and act on its own."
+   },
+   {
+    "q": "Where do humans come from in this story?",
+    "choix": [
+     "The feather of Shu",
+     "The creator's tears",
+     "The scales of a fish",
+     "The shadow of the Eye"
+    ],
+    "bonne": 1,
+    "explication": "The Egyptian words for people and tears sound very much alike."
+   },
+   {
+    "q": "Why is the Eye angry when it returns?",
+    "choix": [
+     "Another eye has taken its place",
+     "The children refuse to thank it",
+     "The water has put out its fire",
+     "Atum has fallen asleep"
+    ],
+    "bonne": 0,
+    "explication": "The creator calms it by placing it on his forehead as a cobra."
+   }
+  ],
+  "sources": [
+   "Pyramid Texts, Utterances 527 and 600",
+   "Coffin Texts, spells 75-80",
+   "Bremner-Rhind Papyrus, Book of Knowing the Evolutions of Ra"
+  ]
+ },
+ {
+  "id": "nut-and-geb",
+  "chapitre": 1,
+  "titre": "Nut and Geb, Sky and Earth",
+  "accroche": "The sky is a woman covered in stars. The earth is the man who lies below her. Between them stands their father.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A Sky That Is a Goddess",
+    "texte": "In many mythologies the sky is a father and the earth is a mother. In Egypt it is the other way round.\n\n**Nut** is the sky. Artists show her as a woman whose long body bends over the world. Her fingers touch one horizon and her toes touch the other. Her skin is covered with stars.\n\n**Geb** is the earth. He lies on his side under her, with one knee raised like a hill. Plants grow from his body, and artists sometimes painted green reeds on his skin. Sometimes a goose, the sign used to write his name, sits on his head."
+   },
+   {
+    "titre": "Shu in the Middle",
+    "texte": "Nut and Geb were lovers, and they held each other so tightly that nothing could exist between them. Their father **Shu**, the air, pushed them apart. He raised Nut high on his two hands.\n\nMany coffins and papyri show this scene. It explains the shape of the world: the ground, then the air, then the sky.\n\nThe Book of the Heavenly Cow tells it differently. There Nut becomes a huge cow and carries the tired **Ra** on her back. She trembles because she is so high, so Shu stands below and holds her up."
+   },
+   {
+    "titre": "The Mother Who Eats the Sun",
+    "texte": "Each evening Nut swallowed the sun. It travelled through her body all night, and each morning she gave birth to it again in the east.\n\nShe did the same with the stars. A text called the Book of Nut says that Geb quarrelled with her because she was eating their children. It compares her to a sow that eats her piglets. But the stars always came back.\n\nThis gave hope to the dead. Nut was painted inside coffin lids, stretched above the body, so that a dead person could be reborn from her like the sun."
+   },
+   {
+    "titre": "Five Extra Days",
+    "texte": "The children of Nut and Geb are the most famous gods of Egypt: **Osiris**, **Isis**, **Set** and **Nephthys**.\n\nThe Greek writer **Plutarch** tells how hard their birth was. The sun put a curse on Nut, so that she could not give birth in any month or any year. The god **Thoth** then played a game against the moon. He won enough light to make five new days.\n\nThe old calendar had 360 days. The five extra days belonged to no month, so Nut was free to have her children. Plutarch adds a fifth child, Horus the Elder."
+   }
+  ],
+  "a_retenir": [
+   "In Egypt the sky, Nut, is a goddess, and the earth, Geb, is a god.",
+   "Their father Shu, the air, pushes them apart and holds up the sky.",
+   "Nut swallows the sun each evening and gives birth to it each morning.",
+   "Nut and Geb are the parents of Osiris, Isis, Set and Nephthys.",
+   "In Plutarch, Thoth wins five extra days so that Nut can give birth."
+  ],
+  "personnages": [
+   "nut",
+   "geb",
+   "shu",
+   "ra",
+   "thoth",
+   "osiris",
+   "haroeris",
+   "set",
+   "isis",
+   "nephthys"
+  ],
+  "histoires": [
+   "nut-five-days"
+  ],
+  "quiz": [
+   {
+    "q": "What is unusual about the Egyptian sky?",
+    "choix": [
+     "It is made of iron nets",
+     "It is a goddess",
+     "It has no stars at first",
+     "It hides a giant scarab's nest"
+    ],
+    "bonne": 1,
+    "explication": "In many other mythologies the sky is a father and the earth is a mother."
+   },
+   {
+    "q": "Who separates Nut and Geb?",
+    "choix": [
+     "Their son Osiris",
+     "The moon god",
+     "Their father Shu",
+     "The serpent Apophis"
+    ],
+    "bonne": 2,
+    "explication": "Shu is the air, so he stands between the ground and the sky."
+   },
+   {
+    "q": "What does Nut do each evening?",
+    "choix": [
+     "She swallows the sun",
+     "She closes the gates of the Nile",
+     "She weighs the stars on scales",
+     "She sings the dead to sleep"
+    ],
+    "bonne": 0,
+    "explication": "The sun passes through her body at night and is born again in the morning."
+   },
+   {
+    "q": "Why was Nut painted inside coffin lids?",
+    "choix": [
+     "So thieves would fear her stars",
+     "So the body would stay cold",
+     "So Geb could recognise his children",
+     "So the dead could be reborn like the sun"
+    ],
+    "bonne": 3,
+    "explication": "She stretched above the body like a mother ready to give new birth."
+   },
+   {
+    "q": "How does Thoth help Nut in Plutarch?",
+    "choix": [
+     "He steals the crown of the sun",
+     "He hides her in the marshes",
+     "He wins five new days from the moon",
+     "He writes a letter to Geb"
+    ],
+    "bonne": 2,
+    "explication": "The new days belonged to no month, so the curse did not cover them."
+   }
+  ],
+  "sources": [
+   "Pyramid Texts (Nut as mother of the dead king)",
+   "Book of Nut (cenotaph of Seti I at Abydos, Carlsberg Papyrus I)",
+   "Book of the Heavenly Cow",
+   "Plutarch, On Isis and Osiris 12"
+  ]
+ },
+ {
+  "id": "ra-solar-boat",
+  "chapitre": 1,
+  "titre": "Ra and the Boat of Millions of Years",
+  "accroche": "The sun is a god in a boat. Every day he crosses the sky, and every day something waits to stop him.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "One Sun, Three Ages",
+    "texte": "The Egyptians did not see a simple disk in the sky. They saw a god who lived a whole life in one day.\n\nIn the morning he was **Khepri**, the scarab beetle. The real beetle rolls a ball of dung, and Khepri rolled the sun over the horizon. At noon he was **Ra**, strong and high, often shown with a falcon's head and a red disk. In the evening he was **Atum**, an old man going down in the west.\n\nA papyrus kept in Turin lets the god say it himself: Khepri in the morning, Ra at noon, Atum in the evening."
+   },
+   {
+    "titre": "Two Boats",
+    "texte": "Egypt was a country of river travel, so the sun had to travel by boat as well. He had two.\n\nThe day boat was called **Mandjet**. It carried him from east to west along the sky. The night boat was called **Mesektet**. It took him through the **Duat**, the hidden world of the dead, back to the east.\n\nPeople also spoke of the \"Boat of Millions of Years\". The name was a wish. The sun must make this journey not once, but for ever. If it ever failed, the world would fall back into darkness."
+   },
+   {
+    "titre": "The Crew",
+    "texte": "Ra did not sail alone. **Maat**, the order of the world, stood with him, and so did **Thoth**, the scribe. **Sia** was understanding, **Hu** was the word that commands, and **Heka** was magic. The crew was a list of what the world needs to keep working.\n\nThe strongest fighter on board may surprise you. **Set**, who killed Osiris, stood at the front with a spear. Only he could resist the stare of the serpent **Apophis**, the enemy of the sun. In Egypt, a violent god could still be useful, if his strength was pointed at the right enemy."
+   },
+   {
+    "titre": "A Fight for Every Dawn",
+    "texte": "Apophis wanted to stop the boat and return the world to darkness. He could never be killed for good, so the fight started again each day.\n\nThe Book of the Dead shows another defender: a great **cat** of Heliopolis that cuts the serpent with a knife. The text explains that this cat is Ra himself.\n\nPriests helped from below. They read spells aloud and destroyed wax figures of the serpent, so that its power would break. A sunrise was therefore not automatic. It was a victory, won by gods and humans together."
+   }
+  ],
+  "a_retenir": [
+   "The sun is Khepri in the morning, Ra at noon and Atum in the evening.",
+   "Ra has a day boat, Mandjet, and a night boat, Mesektet.",
+   "His crew includes Maat, Thoth, Sia, Hu and Heka.",
+   "Set defends the boat against the serpent Apophis.",
+   "Each sunrise is a victory over chaos, helped by the rituals of priests."
+  ],
+  "personnages": [
+   "ra",
+   "khepri",
+   "atum",
+   "maat",
+   "thoth",
+   "hu-and-sia",
+   "heka",
+   "set",
+   "apophis"
+  ],
+  "histoires": [
+   "set-against-apophis",
+   "cat-of-heliopolis"
+  ],
+  "quiz": [
+   {
+    "q": "Which form does the sun take in the morning?",
+    "choix": [
+     "Atum, the old man",
+     "Sokar, the hidden one",
+     "Thoth, the ibis",
+     "Khepri, the scarab"
+    ],
+    "bonne": 3,
+    "explication": "The scarab rolls its ball as Khepri rolls the sun over the horizon."
+   },
+   {
+    "q": "What is the Mesektet?",
+    "choix": [
+     "The night boat of the sun",
+     "The crown of the noon sun",
+     "The gate of the western sky",
+     "The knife of the great cat"
+    ],
+    "bonne": 0,
+    "explication": "It carries the god through the Duat, back to the east."
+   },
+   {
+    "q": "Who defends the boat with a spear?",
+    "choix": [
+     "Geb",
+     "Hu",
+     "Set",
+     "Osiris"
+    ],
+    "bonne": 2,
+    "explication": "Only Set can resist the stare of the serpent Apophis."
+   },
+   {
+    "q": "What does Hu represent on the boat?",
+    "choix": [
+     "The wind that fills the sails",
+     "The word that commands",
+     "The hunger of the dead",
+     "The weight of the stars"
+    ],
+    "bonne": 1,
+    "explication": "His partner Sia represents understanding."
+   },
+   {
+    "q": "Why does the fight against Apophis never end?",
+    "choix": [
+     "He can never be killed for good",
+     "Ra has promised to spare him",
+     "The crew forgets him each day",
+     "He is a brother of the moon"
+    ],
+    "bonne": 0,
+    "explication": "The battle begins again on every journey."
+   }
+  ],
+  "sources": [
+   "Turin papyrus of Ra and Isis (the three forms of the sun)",
+   "Book of the Dead, spell 17 (the cat) and spell 108 (Set and the serpent)",
+   "Bremner-Rhind Papyrus, Book of Overthrowing Apophis",
+   "Book of Gates (Sia and Heka in the boat)"
+  ],
+  "fiction": [
+   {
+    "work": "Gods of Egypt (2016)",
+    "type": "film",
+    "note": "Ra pulls the sun behind a great ship and fights a giant serpent, Apophis, again and again. The film changes many things, but this idea of an endless fight is truly Egyptian."
+   },
+   {
+    "work": "Stargate (1994)",
+    "type": "film",
+    "note": "Ra is an alien ruler who travels in a flying pyramid. The film borrows the name and the sun symbol of the god, but not his myth: the real Ra protects the order of the world."
+   }
+  ]
+ },
+ {
+  "id": "eye-of-ra",
+  "chapitre": 1,
+  "titre": "The Raging Eye",
+  "accroche": "Ra sends his own Eye to punish the humans. She enjoys it far too much, and only red beer can stop her.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A God Grows Old",
+    "texte": "Long ago, Ra lived on earth and ruled over gods and humans together. But he grew old. The Book of the Heavenly Cow says that his bones were silver, his flesh was gold and his hair was true lapis lazuli.\n\nThe humans saw how weak he looked, and some of them began to plot against him. Ra heard their words.\n\nHe called the oldest gods in secret, among them **Nun**, **Shu** and **Tefnut**, and asked for advice. They answered at once: send your **Eye**. No one can resist it."
+   },
+   {
+    "titre": "Hathor and Sekhmet",
+    "texte": "The Eye of Ra was the burning power of the sun, and it acted as a goddess. Here she was **Hathor**. She went out to the desert, where the rebels had fled, and killed them.\n\nShe came back happy. The killing, she said, was sweet to her heart. The story links this moment with the name **Sekhmet**, \"the powerful one\", the lioness who walks in blood.\n\nSo one goddess had two faces. Hathor was joy, music and love. Sekhmet was heat, war and disease, and her priests were also healers who knew how to calm her."
+   },
+   {
+    "titre": "Seven Thousand Jars",
+    "texte": "Now Ra changed his mind. He did not want all humans to die.\n\nHe sent fast messengers to **Elephantine**, in the far south, to bring a red mineral. Servants brewed beer, and the red colour was mixed in until it looked like blood. They filled seven thousand jars.\n\nBefore dawn, the beer was poured over the fields where the goddess planned to kill again. In the morning she saw her own face in the red flood. She drank, she liked it, and she became too drunk to recognise the humans. They were saved."
+   },
+   {
+    "titre": "The Eye That Walks Away",
+    "texte": "Festivals of Hathor remembered this night. People drank beer to honour the goddess and to keep her calm.\n\nRa, however, was tired of ruling over people who had wished him harm. He left the earth and went up into the sky on the back of **Nut**, who had become a cow.\n\nOther texts tell how the Eye quarrelled with Ra and left for distant **Nubia**, as a wild cat or lioness. Shu or **Thoth** had to bring her home with gentle words. The lesson is the same in both stories. The power of the sun protects Egypt, but it must be calmed, not only feared."
+   }
+  ],
+  "a_retenir": [
+   "Ra rules on earth, grows old, and learns that humans are plotting against him.",
+   "He sends his Eye, the goddess Hathor, who becomes the raging Sekhmet.",
+   "Beer coloured red to look like blood makes her drunk and saves the humans.",
+   "Ra then leaves the earth and lives in the sky, on the back of Nut.",
+   "In other stories the Eye runs away to Nubia and must be brought back gently."
+  ],
+  "personnages": [
+   "ra",
+   "sekhmet",
+   "hathor",
+   "nun",
+   "shu",
+   "tefnut",
+   "nut",
+   "thoth"
+  ],
+  "histoires": [
+   "distant-goddess"
+  ],
+  "quiz": [
+   {
+    "q": "Why does Ra decide to punish the humans?",
+    "choix": [
+     "They stop building boats",
+     "They plot against him",
+     "They steal the lapis lazuli",
+     "They worship the moon"
+    ],
+    "bonne": 1,
+    "explication": "They see that he has grown old and speak against him."
+   },
+   {
+    "q": "Which goddess does Ra send as his Eye?",
+    "choix": [
+     "Isis",
+     "Neith",
+     "Hathor",
+     "Nephthys"
+    ],
+    "bonne": 2,
+    "explication": "In her rage she is linked with Sekhmet, the lioness."
+   },
+   {
+    "q": "What stops the killing?",
+    "choix": [
+     "Red beer that looks like blood",
+     "A net thrown from the sky",
+     "A spell sung by the humans",
+     "A wall of fire in the desert"
+    ],
+    "bonne": 0,
+    "explication": "The goddess drinks it and becomes too drunk to recognise the humans."
+   },
+   {
+    "q": "Who tells Ra to send his Eye?",
+    "choix": [
+     "The human rebels",
+     "The messengers from the south",
+     "The servants who brew beer",
+     "The oldest gods"
+    ],
+    "bonne": 3,
+    "explication": "Ra calls them in secret and asks for their advice."
+   },
+   {
+    "q": "What does Ra do after the humans are saved?",
+    "choix": [
+     "He gives his crown to Sekhmet",
+     "He sleeps for a thousand years",
+     "He leaves the earth for the sky",
+     "He moves his palace to Nubia"
+    ],
+    "bonne": 2,
+    "explication": "He is tired of ruling and rises on the back of Nut."
+   }
+  ],
+  "sources": [
+   "Book of the Heavenly Cow (royal tombs of the New Kingdom)",
+   "Bremner-Rhind Papyrus (the angry Eye)",
+   "Papyrus Leiden I 384 (the Eye in Nubia)"
+  ],
+  "fiction": [
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "Ra is a playable god who fights with sunlight. The game keeps his falcon head and sun disk, and leaves out the old king of the myth."
+   }
+  ]
+ },
+ {
+  "id": "murder-of-osiris",
+  "chapitre": 2,
+  "titre": "The Murder of Osiris",
+  "accroche": "A good king, a jealous brother and a beautiful chest. The most famous crime in Egypt happens at a party.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Good King",
+    "texte": "**Osiris** was the first child of **Nut** and **Geb**, and he became king of Egypt. **Isis**, his sister, was his wife and queen.\n\nThe Greek writer **Plutarch** describes his reign. Osiris taught people to grow crops, gave them laws and showed them how to honour the gods. Then he travelled, and he won people over with words and songs, not with weapons.\n\nWhile he was away, Isis watched over the kingdom. Their brother **Set** wanted the throne, but she was careful and he could do nothing. So he waited."
+   },
+   {
+    "titre": "The Chest",
+    "texte": "The rest of this scene comes from Plutarch, who wrote around AD 100. Set found seventy-two helpers and a queen from the south named **Aso**. He secretly measured the body of Osiris and ordered a chest of exactly that size.\n\nAt a feast, Set promised the chest to anyone who fitted inside. It was beautiful, and everyone wanted it. The guests tried, one after another. Osiris lay down last, and it fitted him perfectly.\n\nThe plotters ran up and closed the lid. They fixed it with nails, sealed it with melted lead, and threw it into the Nile."
+   },
+   {
+    "titre": "The Search of Isis",
+    "texte": "The river carried the chest to the sea, and the sea carried it to **Byblos**, in modern Lebanon. A tree grew around it. The local king cut the tree down and used it as a pillar in his palace.\n\nIsis followed the trail. She sat by a well, was taken in as a nurse for the queen's child, and at last asked for the pillar. She cut it open and sailed home with the chest.\n\nBut Set, hunting by moonlight, found the body. He tore it into fourteen pieces and scattered them across Egypt. Isis searched for them in a papyrus boat."
+   },
+   {
+    "titre": "What the Egyptians Wrote",
+    "texte": "Egyptian texts are much shorter and more careful. They believed that writing had power, so they did not like to describe the death of a god.\n\nThe Pyramid Texts say only that Set threw Osiris down on his side at a place called **Nedyt**. The Shabaka Stone says that he drowned. One spell suggests a motive: Osiris had once kicked Set.\n\nNo surviving Egyptian text tells the story of the chest. It may preserve an older tale, but we know it only through a Greek author. A good historian keeps both voices, and says which is which."
+   }
+  ],
+  "a_retenir": [
+   "Osiris is a good king who teaches farming and law, and Isis is his queen.",
+   "In Plutarch, Set tricks Osiris into a chest made to his size and throws it into the Nile.",
+   "Isis finds the chest at Byblos, but Set tears the body into fourteen pieces.",
+   "Egyptian texts only hint at the murder, because writing about it was dangerous.",
+   "The chest and Byblos are known only from a Greek author."
+  ],
+  "personnages": [
+   "osiris",
+   "set",
+   "isis",
+   "nut",
+   "geb",
+   "queen-aso"
+  ],
+  "histoires": [
+   "pillar-of-byblos"
+  ],
+  "quiz": [
+   {
+    "q": "How does Osiris win people over in Plutarch?",
+    "choix": [
+     "With a great army",
+     "With gifts of gold",
+     "With threats of flood",
+     "With words and songs"
+    ],
+    "bonne": 3,
+    "explication": "He travels to teach, and he does not need weapons."
+   },
+   {
+    "q": "How does Set trap Osiris?",
+    "choix": [
+     "With a chest made to his size",
+     "With a net hidden in the reeds",
+     "With a cup of poisoned wine",
+     "With a false letter from Isis"
+    ],
+    "bonne": 0,
+    "explication": "Set has secretly measured the body of his brother."
+   },
+   {
+    "q": "Where does the chest arrive?",
+    "choix": [
+     "Siwa",
+     "Sais",
+     "Byblos",
+     "Thebes"
+    ],
+    "bonne": 2,
+    "explication": "The sea carries it to the coast of modern Lebanon, where a tree grows around it."
+   },
+   {
+    "q": "What does Set do when he finds the body?",
+    "choix": [
+     "He burns it on a desert altar",
+     "He tears it into fourteen pieces",
+     "He hides it inside a pyramid",
+     "He sends it back to Nut"
+    ],
+    "bonne": 1,
+    "explication": "He scatters the pieces, and Isis must search for them."
+   },
+   {
+    "q": "Why are Egyptian texts so careful about this death?",
+    "choix": [
+     "They believed that writing had power",
+     "They had forgotten who the killer was",
+     "They wanted to protect queen Aso",
+     "They did not worship Osiris yet"
+    ],
+    "bonne": 0,
+    "explication": "To describe a terrible event in writing could make it real again."
+   }
+  ],
+  "sources": [
+   "Plutarch, On Isis and Osiris 12-18",
+   "Pyramid Texts, Utterances 477 and 532 (Nedyt)",
+   "Shabaka Stone (Osiris in the water)"
+  ],
+  "fiction": [
+   {
+    "work": "Gods of Egypt (2016)",
+    "type": "film",
+    "note": "Set kills Osiris in front of a crowd and takes the throne. The film keeps the jealous brother but drops the chest and the long search of Isis."
+   },
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Part of the story campaign is a race to gather the scattered pieces of Osiris. It takes the fourteen pieces from Plutarch and turns the search into missions."
+   }
+  ]
+ },
+ {
+  "id": "isis-the-magician",
+  "chapitre": 2,
+  "titre": "Isis, Great of Magic",
+  "accroche": "She has no army and no crown of her own. She has words, and in Egypt words can bring back the dead.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Throne on Her Head",
+    "texte": "The name of **Isis** is written with the sign of a throne, and she wears that throne on her head. The king of Egypt sat on the throne like a child on his mother's lap.\n\nHer sister is **Nephthys**, the wife of **Set**. In the search for **Osiris**, she stood with Isis, not with her husband.\n\nThe Egyptians called Isis \"great of magic\". A hymn praises her clever tongue: she never makes a mistake when she speaks a spell. Magic was not evil in Egypt. It was a force that the creator himself had used."
+   },
+   {
+    "titre": "Wings Over the Dead",
+    "texte": "The two sisters searched in the shape of **kites**, birds of prey whose sharp cry sounds like weeping.\n\nWhen the body was found, the gods worked together. In later scenes **Anubis** prepares it with linen bands, and Osiris becomes the first mummy, the model for all others.\n\nThe Great Hymn to Osiris, carved on a stone now in Paris, tells what Isis did next. She made shade with her feathers and wind with her wings. She raised the tired body of Osiris and received his seed. The child she carried was **Horus**."
+   },
+   {
+    "titre": "The Secret Name",
+    "texte": "A papyrus in Turin tells another story. **Ra** had many names, but the true one was hidden inside him. Isis wanted that name.\n\nRa was old, and his spit fell on the ground. Isis mixed it with earth, shaped a serpent and left it on his path. It bit him, and he burned and shivered at the same time. No god could heal the pain, because Ra had not created this creature.\n\nIsis offered help in exchange for the name. He gave her many titles, but she refused them. At last the secret passed from his body to hers, and she drove out the poison."
+   },
+   {
+    "titre": "A Goddess for Everyone",
+    "texte": "This story was not just a tale. It was a spell. It was recited to cure people who had been bitten or poisoned, and the patient took the place of Ra.\n\nThat is why ordinary people loved Isis. She had lost a husband, hidden a child and fought sickness. She understood their troubles.\n\nLater her worship crossed the sea to Greece and Rome. People asked her for health, safe journeys and a life after death. In Egypt, her temple on the island of **Philae** was one of the last to close, in the sixth century AD."
+   }
+  ],
+  "a_retenir": [
+   "The name of Isis is written with a throne, and she is the mother of the king.",
+   "As kites, Isis and Nephthys search for Osiris and mourn him.",
+   "Isis revives Osiris long enough to conceive Horus.",
+   "With a serpent made of earth and spit, she forces Ra to give her his secret name.",
+   "Her worship spread to Greece and Rome, and her temple at Philae was among the last to close."
+  ],
+  "personnages": [
+   "isis",
+   "nephthys",
+   "osiris",
+   "anubis",
+   "horus",
+   "ra",
+   "set"
+  ],
+  "histoires": [
+   "ra-secret-name"
+  ],
+  "quiz": [
+   {
+    "q": "What sign does Isis wear on her head?",
+    "choix": [
+     "A feather",
+     "A throne",
+     "A scorpion",
+     "A lotus"
+    ],
+    "bonne": 1,
+    "explication": "The same sign is used to write her name."
+   },
+   {
+    "q": "What shape do Isis and Nephthys take in their search?",
+    "choix": [
+     "Gazelles, swift runners",
+     "Fish of the river",
+     "Kites, birds of prey",
+     "Cows with white horns"
+    ],
+    "bonne": 2,
+    "explication": "The cry of the kite sounds like weeping."
+   },
+   {
+    "q": "What does Isis want from Ra?",
+    "choix": [
+     "His secret name",
+     "His golden boat",
+     "His falcon head",
+     "His place at noon"
+    ],
+    "bonne": 0,
+    "explication": "His true name is hidden inside him and holds his power."
+   },
+   {
+    "q": "What does Isis use to make the serpent?",
+    "choix": [
+     "Wax and the hair of Set",
+     "Linen and the blood of Osiris",
+     "Gold and the tears of Nut",
+     "Earth and the spit of Ra"
+    ],
+    "bonne": 3,
+    "explication": "Ra is old, and his spit falls on the ground where he walks."
+   },
+   {
+    "q": "How was the story of the secret name used?",
+    "choix": [
+     "As a law for royal weddings",
+     "As a song for sailors",
+     "As a spell against poison",
+     "As a test for young scribes"
+    ],
+    "bonne": 2,
+    "explication": "The patient took the place of Ra and was healed like him."
+   }
+  ],
+  "sources": [
+   "Great Hymn to Osiris (stela of Amenmose, Louvre C 286)",
+   "Turin papyrus of Ra and Isis (the secret name)",
+   "Pyramid Texts, Utterance 532 (the two sisters find Osiris)"
+  ]
+ },
+ {
+  "id": "isis-and-horus",
+  "chapitre": 2,
+  "titre": "The Child in the Marshes",
+  "accroche": "A mother hides her baby among the reeds. Snakes, scorpions and a furious uncle are all looking for him.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Hidden in the Reeds",
+    "texte": "**Horus** was born after the death of his father, **Osiris**. He was the true heir, so his uncle **Set** had every reason to kill him.\n\nThe Metternich Stela, a carved stone from the fourth century BC, lets **Isis** tell the story. Set had shut her away in a house. **Thoth** warned her: take the child and hide, and one day he will sit on his father's throne.\n\nShe gave birth in a nest of papyrus at **Chemmis**, in the marshes of the Delta. There the green reeds closed behind her."
+   },
+   {
+    "titre": "Seven Scorpions",
+    "texte": "Isis did not travel alone. Seven scorpions walked in front of her, beside her and behind her.\n\nOne evening she came to a rich woman's house. The woman saw the scorpions and shut the door. A poor woman of the marsh let Isis in.\n\nThe scorpions were insulted. They put all their poison into the sting of one of them, **Tefen**. He slipped under the rich woman's door and stung her small son.\n\nIsis heard the mother crying. The child had done nothing wrong, and Isis knew what it was to fear for a son. So she laid her hands on him, called the poison out and saved him."
+   },
+   {
+    "titre": "The Boat of Ra Stops",
+    "texte": "Another day, Isis went to look for food. When she returned, Horus lay without moving. He had been stung.\n\nShe cried out, and the marsh people came, but none of them knew how to heal him. **Nephthys** came too, with the scorpion goddess **Serqet**, who told Isis to call to the sky.\n\nIsis screamed so loudly that the sun boat stopped. There would be no light until the child was well. Thoth came down with his powerful words and drove out the poison. Horus lived, and the sun moved on."
+   },
+   {
+    "titre": "Water That Heals",
+    "texte": "Every Egyptian family feared snakes and scorpions, so this story was practical.\n\nStones like the Metternich Stela show the young Horus standing on crocodiles and holding dangerous animals in his hands. The spells are carved all around him. People poured water over the stone, collected it, and drank it as medicine.\n\nThe idea was simple. The gods had saved Horus, so they would save this child too. Statues of Isis with Horus on her lap were loved for the same reason. They show a queen, but above all a mother with her child."
+   }
+  ],
+  "a_retenir": [
+   "Isis hides the baby Horus from Set in the marshes of Chemmis.",
+   "Seven scorpions guard her, and she heals a child whom they have stung.",
+   "When Horus is stung, her cry stops the boat of Ra until Thoth heals him.",
+   "The Metternich Stela preserves these stories together with healing spells.",
+   "People drank water poured over such stones as medicine."
+  ],
+  "personnages": [
+   "isis",
+   "horus",
+   "set",
+   "thoth",
+   "serqet",
+   "nephthys",
+   "ra",
+   "osiris"
+  ],
+  "histoires": [
+   "seven-scorpions",
+   "horus-in-the-marshes",
+   "sting-of-horus"
+  ],
+  "quiz": [
+   {
+    "q": "Why does Set want to find the child?",
+    "choix": [
+     "Horus has stolen his spear",
+     "Horus can give orders to scorpions",
+     "Horus was born in his own palace",
+     "Horus is the true heir to the throne"
+    ],
+    "bonne": 3,
+    "explication": "A living son of Osiris is a danger to the uncle who killed him."
+   },
+   {
+    "q": "Where does Isis hide Horus?",
+    "choix": [
+     "In the marshes of Chemmis",
+     "In a cave near Thebes",
+     "In the temple of Memphis",
+     "On an island in the sea"
+    ],
+    "bonne": 0,
+    "explication": "She gives birth in a nest of papyrus in the Delta."
+   },
+   {
+    "q": "Why do the scorpions sting the rich woman's son?",
+    "choix": [
+     "She killed one of them",
+     "She sent a message to Set",
+     "She shut her door on Isis",
+     "She stole the food of Horus"
+    ],
+    "bonne": 2,
+    "explication": "They feel insulted and put all their poison into one sting."
+   },
+   {
+    "q": "What happens when Isis cries to the sky?",
+    "choix": [
+     "The marsh catches fire",
+     "The sun boat stops",
+     "The Nile runs backwards",
+     "The stars fall into the reeds"
+    ],
+    "bonne": 1,
+    "explication": "There will be no light until Horus is healed."
+   },
+   {
+    "q": "How did people use stones like the Metternich Stela?",
+    "choix": [
+     "They drank water poured over them",
+     "They buried them under fields",
+     "They swore royal oaths on them",
+     "They measured the flood with them"
+    ],
+    "bonne": 0,
+    "explication": "The water was believed to take in the power of the spells."
+   }
+  ],
+  "sources": [
+   "Metternich Stela (magical spells and the narrative of Isis)",
+   "Great Hymn to Osiris (the hidden child)"
+  ],
+  "fiction": [
+   {
+    "work": "The Red Pyramid by Rick Riordan (2010)",
+    "type": "book",
+    "note": "Two modern children share their bodies with Isis and Horus and must face Set. The novel uses the family feud freely, in our own time, but the roles of mother, heir and uncle come from the myth."
+   }
+  ]
+ },
+ {
+  "id": "horus-and-set",
+  "chapitre": 2,
+  "titre": "The Trial for the Throne",
+  "accroche": "Who should be king, the young son or the strong brother? The gods argue about it for eighty years.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Eighty Years in Court",
+    "texte": "When **Horus** grew up, he went before the great court of the gods and asked for the crown of his father, Osiris. A papyrus of the twelfth century BC tells the story, often with humour.\n\n**Shu** and **Thoth** said that right was on his side. But the sun god preferred **Set**, who was strong and defended his boat. The case had already lasted eighty years.\n\nThe gods wrote to the goddess **Neith**. Her answer was clear: give Horus the throne, give Set rich gifts, or I will make the sky fall."
+   },
+   {
+    "titre": "Isis Sets a Trap",
+    "texte": "The court moved to an island, and the ferryman **Nemty** was told not to carry **Isis**. She came as an old woman and paid him with a gold ring.\n\nThen she became a beautiful young widow. She told Set that a stranger was stealing her son's cattle. Set was angry for her: how could a stranger take what belongs to a son?\n\nIsis flew up into a tree as a kite and called down that his own mouth had judged him. The gods agreed that he had spoken against his own cause, but he demanded a contest."
+   },
+   {
+    "titre": "Hippos and Stone Boats",
+    "texte": "First, both became **hippopotamuses** and dived for three months. Isis threw a harpoon but could not bear to kill her brother. Horus was so furious that he cut off her head. Set found Horus lying under a tree and tore out his eyes, and **Hathor** healed them with gazelle milk. In other texts it is Thoth who restores the wounded **Eye of Horus**.\n\nLater they raced in boats of stone. Horus covered a wooden boat with plaster to look like stone. Set cut the top off a mountain, and his boat sank at once, in front of all the gods."
+   },
+   {
+    "titre": "The Verdict",
+    "texte": "In the end Thoth wrote to **Osiris**, who ruled the dead. Osiris answered with a threat. His land was full of messengers who feared no god, and even the stars and gods would come to him one day.\n\nThe court decided quickly. Set himself, brought in as a prisoner, said that Horus should be king, and Horus received the crown.\n\nSet was not destroyed. Ra took him into the sky to live beside him like a son, and there he became the thunder. In Egypt, every living king was a Horus. Every dead king became an Osiris, and the story began again with each new reign."
+   }
+  ],
+  "a_retenir": [
+   "Horus and Set argue before the gods for eighty years over the throne of Osiris.",
+   "Disguised as a widow, Isis makes Set condemn himself with his own words.",
+   "Set wounds the eyes of Horus, and a god heals them: the Eye of Horus is a sign of healing.",
+   "Osiris threatens the court, and Horus finally becomes king.",
+   "Set is not destroyed: he becomes the thunder at the side of Ra."
+  ],
+  "personnages": [
+   "horus",
+   "set",
+   "isis",
+   "thoth",
+   "neith",
+   "nemty",
+   "hathor",
+   "osiris",
+   "shu",
+   "ra"
+  ],
+  "histoires": [
+   "nemty-ferryman",
+   "stone-boats",
+   "hippopotamus-contest",
+   "healing-of-the-eye",
+   "anat-and-astarte",
+   "winged-disk-of-edfu"
+  ],
+  "quiz": [
+   {
+    "q": "Why does the sun god prefer Set at first?",
+    "choix": [
+     "He is the eldest son of Osiris",
+     "He is strong and defends the sun boat",
+     "He has paid all the judges in gold",
+     "He has promised to leave Egypt soon"
+    ],
+    "bonne": 1,
+    "explication": "Horus is young, while Set has proved his strength."
+   },
+   {
+    "q": "What does Neith threaten to do?",
+    "choix": [
+     "Dry up the Nile",
+     "Marry Horus herself",
+     "Make the sky fall",
+     "Burn the ferry boats"
+    ],
+    "bonne": 2,
+    "explication": "She wants the throne for Horus and rich gifts for Set."
+   },
+   {
+    "q": "How does Set judge himself?",
+    "choix": [
+     "He says a stranger must not rob a son",
+     "He signs a letter without reading it",
+     "He falls asleep in front of the court",
+     "He puts the crown on the wrong head"
+    ],
+    "bonne": 0,
+    "explication": "Isis has told him a story that is really about Horus."
+   },
+   {
+    "q": "What is the trick of Horus in the boat race?",
+    "choix": [
+     "He ties his boat to a crocodile",
+     "He makes a hole in Set's boat",
+     "He starts before the signal",
+     "He plasters a wooden boat like stone"
+    ],
+    "bonne": 3,
+    "explication": "Set uses the real top of a mountain, and it sinks at once."
+   },
+   {
+    "q": "What happens to Set at the end?",
+    "choix": [
+     "He is locked under a pyramid",
+     "He becomes king of Byblos",
+     "He lives beside Ra as the thunder",
+     "He is turned into a scorpion"
+    ],
+    "bonne": 2,
+    "explication": "He loses the throne but keeps a useful place in the world."
+   }
+  ],
+  "sources": [
+   "The Contendings of Horus and Set, Papyrus Chester Beatty I",
+   "Book of the Dead, spell 17 (Thoth restores the Eye)",
+   "Plutarch, On Isis and Osiris 19"
+  ],
+  "fiction": [
+   {
+    "work": "Gods of Egypt (2016)",
+    "type": "film",
+    "note": "Set takes the eyes of Horus and wears the crown himself. The stolen eyes come from the myth, but the thief who helps Horus and the metal armour of the gods do not."
+   }
+  ]
+ },
+ {
+  "id": "osiris-king-of-the-dead",
+  "chapitre": 2,
+  "titre": "Osiris, King of the Dead",
+  "accroche": "He never sits on the throne of the living again. His new kingdom is much larger.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A King With Green Skin",
+    "texte": "**Osiris** came back, but not to his old life. His son **Horus** ruled the living, and he ruled those who had died.\n\nArtists show him wrapped like a mummy, with only his hands free. He holds the **crook** of a shepherd and the **flail**, signs of a king. He wears the tall white crown with a feather on each side.\n\nHis skin is often green or black. These are not colours of evil. Green is the colour of new plants, and black is the colour of the rich mud left by the Nile."
+   },
+   {
+    "titre": "The Tears of Two Sisters",
+    "texte": "**Isis** and **Nephthys** wept for him, and their songs were written down. In temple rites, two women took their parts and called to him: come back to your house.\n\nTheir cries were not only sad. They were meant to wake him, as one wakes a sleeper.\n\nAt real funerals, two women could play the same roles beside the coffin. The dead person was treated as Osiris, and even received his name: \"the Osiris\", followed by their own. In the Old Kingdom, the Pyramid Texts gave this hope to kings. Later, coffins and papyrus rolls opened it to many more people."
+   },
+   {
+    "titre": "Abydos",
+    "texte": "His holiest city was **Abydos**. An older god of the dead lived there, **Khentiamentiu**, \"Foremost of the Westerners\". The west, where the sun goes down, was the land of the dead. Osiris slowly took over his title.\n\nThe Egyptians came to believe that a very old royal tomb there was the grave of Osiris himself.\n\nEach year a procession left the temple for that tomb. An official named Ikhernofret describes how he led it and beat back the enemies of the god. Families set up small stones along the road, to share in the festival for ever."
+   },
+   {
+    "titre": "Grain and Judgement",
+    "texte": "Osiris was also in the fields. In the month of **Khoiak**, priests filled moulds shaped like the god with earth and grain. When the seeds sprouted, life had returned. They also raised the **djed**, a pillar that later texts call his backbone.\n\nHe was a judge as well. In the Hall of Two Truths, he watched while each heart was weighed.\n\nPeople did not only fear him. They wrote letters to their own dead relatives and asked for help. For the Egyptians, death was a border, but messages could cross it."
+   }
+  ],
+  "a_retenir": [
+   "Osiris rules the dead while his son Horus rules the living.",
+   "His green or black skin stands for new plants and rich Nile mud.",
+   "At Abydos he took over the title of an older god, Khentiamentiu.",
+   "A yearly procession and sprouting grain figures celebrated his return to life.",
+   "A dead person was called \"the Osiris\" and hoped to live again like him."
+  ],
+  "personnages": [
+   "osiris",
+   "isis",
+   "nephthys",
+   "horus",
+   "khentiamentiu"
+  ],
+  "histoires": [
+   "weeping-sisters",
+   "letter-of-osiris",
+   "letter-to-the-dead"
+  ],
+  "quiz": [
+   {
+    "q": "What does the green skin of Osiris stand for?",
+    "choix": [
+     "Poison and sickness",
+     "The deep sea",
+     "Jealousy of his son",
+     "New plants and life"
+    ],
+    "bonne": 3,
+    "explication": "Black, his other colour, recalls the rich mud of the Nile."
+   },
+   {
+    "q": "What are the songs of Isis and Nephthys meant to do?",
+    "choix": [
+     "Wake Osiris",
+     "Frighten the enemies of Ra",
+     "Call the flood",
+     "Put the judges to sleep"
+    ],
+    "bonne": 0,
+    "explication": "They call to him to come back to his house."
+   },
+   {
+    "q": "Which older god was at home in Abydos?",
+    "choix": [
+     "Tatenen",
+     "Banebdjedet",
+     "Khentiamentiu",
+     "Heryshaf"
+    ],
+    "bonne": 2,
+    "explication": "His title means Foremost of the Westerners, and Osiris took it over."
+   },
+   {
+    "q": "What did priests put in moulds during Khoiak?",
+    "choix": [
+     "Gold and silver",
+     "Earth and grain",
+     "Sand and salt",
+     "Wax and honey"
+    ],
+    "bonne": 1,
+    "explication": "The sprouting seeds showed that life had returned."
+   },
+   {
+    "q": "What name did a dead person receive before their own?",
+    "choix": [
+     "The Osiris",
+     "The Horus",
+     "The Westerner of Ra",
+     "The Silent One"
+    ],
+    "bonne": 0,
+    "explication": "They hoped to live again in the same way as the god."
+   }
+  ],
+  "sources": [
+   "Lamentations of Isis and Nephthys (Berlin 3008) and Bremner-Rhind Papyrus",
+   "Stela of Ikhernofret (Berlin 1204)",
+   "Pyramid Texts",
+   "Book of the Dead, spell 125"
+  ],
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins (2017)",
+    "type": "game",
+    "note": "The game shows an Egypt of the first century BC in which people still pray to the old gods. Osiris appears through temples, tombs and beliefs about death, which fits how present he was in daily life."
+   }
+  ]
+ },
+ {
+  "id": "ptah-memphis",
+  "chapitre": 3,
+  "titre": "Ptah of Memphis",
+  "accroche": "Other gods create with their bodies. Ptah thinks of a thing, says its name, and there it is.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Craftsman God",
+    "texte": "**Ptah** is easy to recognise. He stands wrapped like a mummy, with a tight blue cap and a straight beard. His two hands hold a long sceptre made of signs for life, power and stability.\n\nHe was the god of people who make things: sculptors, builders, carpenters and metalworkers. His high priest had a fine title, \"Greatest of those who direct the craftsmen\".\n\nHis city was **Memphis**, near modern Cairo, the royal centre of Egypt for many centuries. The name of his temple there, Hut-ka-Ptah, became *Aigyptos* in Greek. From that word we get \"Egypt\"."
+   },
+   {
+    "titre": "Heart and Tongue",
+    "texte": "Around 700 BC, King **Shabaka** found an old papyrus in the temple, eaten by worms. He had the text carved in stone to save it. That is what the inscription says. Many scholars now think that the text was newer than he claimed.\n\nThe Shabaka Stone tells how Ptah made the world. First he thought of each thing in his heart, which the Egyptians saw as the place of thought. Then his tongue spoke its name.\n\nThe gods, the towns and all living things came from this thought and this word. Even **Atum**, the creator of Heliopolis, acted through the power of Ptah. Memphis was telling its rival: our god came first."
+   },
+   {
+    "titre": "A Family in Memphis",
+    "texte": "Egyptian temples often grouped three gods as a family. At Memphis, the wife of Ptah was **Sekhmet**, the lioness, and their son was **Nefertem**, the god of the sweet-smelling lotus.\n\nPtah was also joined with **Tatenen**, the first land to rise from the water.\n\nHis living image was the **Apis** bull. Only one Apis lived at a time. Priests knew it by special marks on its body. When it died, the country mourned, and it was buried like a great lord at Saqqara."
+   },
+   {
+    "titre": "The God Who Listens",
+    "texte": "Common people could not enter the inner temple. But Ptah had a kind title, \"he who hears prayers\". Near his temples people left stones carved with **ears**. The more ears, the better he would hear.\n\nThe Greek writer **Herodotus** tells a strange story about him. An Assyrian army marched on Egypt, and the king was a priest of Ptah whose soldiers would not fight. The god promised help in a dream.\n\nThat night, field mice ate the quivers, the bows and the shield handles of the enemy. In the morning, the army had no weapons left and could only run."
+   }
+  ],
+  "a_retenir": [
+   "Ptah, wrapped like a mummy with a blue cap, is the god of craftsmen and of Memphis.",
+   "On the Shabaka Stone, he creates by thinking with his heart and speaking with his tongue.",
+   "His family at Memphis is Sekhmet and Nefertem.",
+   "The Apis bull is his living image.",
+   "The name of his temple, Hut-ka-Ptah, is the origin of the word Egypt."
+  ],
+  "personnages": [
+   "ptah",
+   "sekhmet",
+   "nefertem",
+   "tatenen",
+   "apis",
+   "atum"
+  ],
+  "histoires": [
+   "astarte-and-the-sea"
+  ],
+  "quiz": [
+   {
+    "q": "Who prays to Ptah as their own god?",
+    "choix": [
+     "Sailors and fishermen",
+     "Craftsmen and builders",
+     "Hunters and soldiers",
+     "Dancers and singers"
+    ],
+    "bonne": 1,
+    "explication": "His high priest was the greatest of those who direct the craftsmen."
+   },
+   {
+    "q": "How does Ptah create on the Shabaka Stone?",
+    "choix": [
+     "By weaving a great cloth",
+     "By fighting a sea monster",
+     "By thought and speech",
+     "By planting a golden seed"
+    ],
+    "bonne": 2,
+    "explication": "He thinks with his heart, and his tongue speaks the name."
+   },
+   {
+    "q": "Why did Shabaka have the text carved in stone?",
+    "choix": [
+     "Worms had eaten the old papyrus",
+     "Enemies had stolen the temple keys",
+     "The priests could no longer write",
+     "The flood had washed the walls"
+    ],
+    "bonne": 0,
+    "explication": "That is his own claim, although scholars think the text was newer."
+   },
+   {
+    "q": "What is the Apis?",
+    "choix": [
+     "A boat used at his festivals",
+     "A hymn sung by craftsmen",
+     "A crown made of blue stone",
+     "A bull, the living image of Ptah"
+    ],
+    "bonne": 3,
+    "explication": "Only one Apis lived at a time, and it was known by its marks."
+   },
+   {
+    "q": "What do the mice do in the story of Herodotus?",
+    "choix": [
+     "They wake the sleeping king",
+     "They bring grain to the city",
+     "They eat the enemy's bows",
+     "They dig a tunnel under the wall"
+    ],
+    "bonne": 2,
+    "explication": "The Assyrian army cannot fight and runs away."
+   }
+  ],
+  "sources": [
+   "Shabaka Stone (British Museum EA 498)",
+   "Herodotus, Histories 2.141 (the mice) and 3.28 (the Apis)"
+  ]
+ },
+ {
+  "id": "amun-thebes",
+  "chapitre": 3,
+  "titre": "Amun, the Hidden God of Thebes",
+  "accroche": "He starts as a local god whom no one can see. He ends as king of the gods, with a temple like a city.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Hidden One",
+    "texte": "The name of **Amun** means \"the hidden one\". No one knew his true shape. A hymn kept in Leiden says that he is too secret to be uncovered and too great to be questioned, even by the other gods.\n\nArtists still had to draw something. They showed a man with blue or red skin and two very tall **plumes** on his crown. His sacred animal was the ram.\n\nAt first he was one of several gods in the south. In **Thebes**, the main god had been **Montu**, a falcon of war."
+   },
+   {
+    "titre": "From Town God to King",
+    "texte": "Everything changed when princes from Thebes became kings of all Egypt. This happened around 2000 BC, and again around 1550 BC, when they drove out foreign rulers called the Hyksos. Each victory brought thanks to Amun.\n\nHe was joined with the sun god and became **Amun-Ra**. The hidden one and the most visible one were now a single god.\n\nAt **Karnak**, king after king added halls, gates and obelisks. His family lived nearby: **Mut**, his wife, and **Khonsu**, their son, a god of the moon. During the Opet festival, their statues travelled to Luxor in golden boats."
+   },
+   {
+    "titre": "Father of Kings",
+    "texte": "Pharaohs said that Amun was their true father. Queen **Hatshepsut**, who ruled as king, had this story carved on her temple walls. Amun comes to her mother in the shape of the king, and the queen knows him by his wonderful scent.\n\nAt the battle of **Kadesh**, **Ramesses** II said that he was alone among his enemies. He called to Amun and found that the god gave him his hand.\n\nMuch later, Alexander the Great crossed the desert to **Siwa** to consult the god's oracle. In Plutarch's account, the priest greeted him as the son of the god."
+   },
+   {
+    "titre": "The God of the Poor",
+    "texte": "Amun was not only for kings. Workmen who built the royal tombs near Thebes left small stones with prayers. They called him the one who comes at the voice of the poor.\n\nOne text says that the Lord of Thebes does not spend a whole day in anger. His breath returns in mercy.\n\nAnother prayer calls him the vizier of the poor, a judge who takes no bribe. This mix explains his success. He was far away and impossible to know, but he could hear one person crying. The Greeks saw in him their own Zeus and called him Zeus Ammon."
+   }
+  ],
+  "a_retenir": [
+   "The name Amun means the hidden one, and he wears two tall plumes.",
+   "He rose with the princes of Thebes and was joined with the sun as Amun-Ra.",
+   "His family is Mut, his wife, and Khonsu, their son, a moon god.",
+   "Kings such as Hatshepsut and Ramesses II called him their father.",
+   "Ordinary people prayed to him as the helper of the poor."
+  ],
+  "personnages": [
+   "amun",
+   "mut",
+   "khonsu",
+   "montu",
+   "ra",
+   "hatshepsut",
+   "ramesses"
+  ],
+  "histoires": [
+   "divine-birth-hatshepsut",
+   "princess-of-bakhtan",
+   "amun-at-kadesh",
+   "alexander-at-siwa"
+  ],
+  "quiz": [
+   {
+    "q": "What does the name Amun mean?",
+    "choix": [
+     "The first king",
+     "The loud voice",
+     "The golden ram",
+     "The hidden one"
+    ],
+    "bonne": 3,
+    "explication": "Hymns say that even the other gods do not know his true shape."
+   },
+   {
+    "q": "What does Amun wear on his crown?",
+    "choix": [
+     "Two tall plumes",
+     "A silver crescent",
+     "A coiled scorpion",
+     "A closed lotus"
+    ],
+    "bonne": 0,
+    "explication": "His sacred animal is the ram."
+   },
+   {
+    "q": "Why did Amun become so important?",
+    "choix": [
+     "A flood destroyed all other temples",
+     "He defeated Ra in a great war",
+     "Princes of his city became kings of Egypt",
+     "The Greeks brought him to Karnak"
+    ],
+    "bonne": 2,
+    "explication": "Each victory of Thebes brought thanks and gifts to its god."
+   },
+   {
+    "q": "Who is Khonsu?",
+    "choix": [
+     "The father of Montu",
+     "The son of Amun and Mut",
+     "The architect of Karnak",
+     "The enemy at Kadesh"
+    ],
+    "bonne": 1,
+    "explication": "He is a god of the moon, and the three form the family of Thebes."
+   },
+   {
+    "q": "Why did Alexander go to Siwa?",
+    "choix": [
+     "To consult the oracle of Amun",
+     "To bury the Apis bull",
+     "To fight the Hyksos kings",
+     "To find the source of the Nile"
+    ],
+    "bonne": 0,
+    "explication": "Plutarch says that the priest greeted him as the son of the god."
+   }
+  ],
+  "sources": [
+   "Leiden Hymn to Amun (Papyrus Leiden I 350)",
+   "Birth reliefs of Hatshepsut at Deir el-Bahari",
+   "Poem of the Battle of Kadesh",
+   "Stela of Nebre (Berlin 20377) and Papyrus Anastasi II (prayers to Amun)",
+   "Arrian, Anabasis of Alexander 3.3-4",
+   "Plutarch, Life of Alexander 27"
+  ],
+  "fiction": [
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "The hero serves Khonsu, shown as a tall figure with the bare skull of a bird. The Egyptian Khonsu has a living falcon's head or the side lock of a child, and he was a moon god who could also heal the sick."
+   }
+  ]
+ },
+ {
+  "id": "khnum-elephantine",
+  "chapitre": 3,
+  "titre": "Khnum, the Potter of the Nile",
+  "accroche": "In the far south, a ram-headed god sits at his wheel. He is making you, and the river waits for his permission.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Island in the South",
+    "texte": "Egypt began at **Elephantine**, an island in the Nile near modern Aswan. South of it, rocks broke the river into rapids. People said that the yearly flood rose here, from hidden caves under the ground, where **Hapi**, the god of the flood, was waiting.\n\nThe lord of this place was **Khnum**. He has the head of a ram with long, wavy horns that stretch out to the sides.\n\nTwo goddesses lived with him. **Satet** guarded the border and poured out cool water. **Anuket** wore a tall crown of feathers. Sacred rams were mummified and buried on the island, some with gilded masks."
+   },
+   {
+    "titre": "Life on a Potter's Wheel",
+    "texte": "The Nile leaves behind soft clay, and Khnum was a potter. He shaped each child on his **wheel**, together with its *ka*, its life force. Then he placed the child in the mother's body.\n\nThe frog goddess **Heqet** often stands near the wheel and gives life to the new figure.\n\nThe walls of his temple at **Esna** carry a great hymn to him. It lists his work in detail: he made the hair grow, he built the bones, he set the skin over the body and gave the lungs their breath. He made foreign peoples too, with their own languages."
+   },
+   {
+    "titre": "Seven Years of Hunger",
+    "texte": "On the rocks of Sehel, near Elephantine, a long text describes a disaster. The Nile had failed for seven years. Grain was scarce, old people sat on the ground, and the temples were closed.\n\nKing **Djoser** asked for help from the wise **Imhotep**, who searched in old books. He learned that Khnum controlled the river at Elephantine.\n\nThen Khnum appeared in a dream and promised that the water would flow again. The king woke up full of hope. He thanked the god with land and taxes for his temple."
+   },
+   {
+    "titre": "Reading the Stone With Care",
+    "texte": "The story takes place around 2650 BC. But the writing shows that the text was carved more than two thousand years later, under the Greek kings of Egypt.\n\nMany scholars think that the priests of Khnum wrote it to defend their rights to the land. An old king was a strong witness.\n\nThat does not make it worthless. It shows what people feared most: a year without a flood. At Elephantine you can still see the **nilometer**, steps cut beside the river to measure the water. The potter's gift was counted, year after year."
+   }
+  ],
+  "a_retenir": [
+   "Khnum, a god with a ram's head, is the lord of Elephantine and its waters.",
+   "He shapes each person and their ka on a potter's wheel.",
+   "Satet and Anuket are the goddesses at his side in the far south.",
+   "The Famine Stela tells how he ended seven years of hunger under King Djoser.",
+   "That text was carved more than two thousand years after Djoser, probably by priests who wanted land."
+  ],
+  "personnages": [
+   "khnum",
+   "satet",
+   "anuket",
+   "heket",
+   "imhotep",
+   "hapi"
+  ],
+  "histoires": [
+   "khnum-potters-wheel",
+   "famine-stela"
+  ],
+  "quiz": [
+   {
+    "q": "What does Khnum shape on his wheel?",
+    "choix": [
+     "The boats of the river",
+     "Each child and its ka",
+     "The crowns of the kings",
+     "The stones of the rapids"
+    ],
+    "bonne": 1,
+    "explication": "The ka is the life force, made together with the body."
+   },
+   {
+    "q": "Which animal's head does Khnum have?",
+    "choix": [
+     "A hippopotamus",
+     "A jackal",
+     "A ram",
+     "An ibis"
+    ],
+    "bonne": 2,
+    "explication": "His long, wavy horns stretch out to the sides."
+   },
+   {
+    "q": "What disaster does the text at Sehel describe?",
+    "choix": [
+     "Seven years without a good flood",
+     "A long war against Nubia",
+     "A plague of desert scorpions",
+     "A fire in the temple"
+    ],
+    "bonne": 0,
+    "explication": "Grain was scarce, and even the temples were closed."
+   },
+   {
+    "q": "Who searches the old books for Djoser?",
+    "choix": [
+     "Hatshepsut",
+     "Djedi",
+     "Setna",
+     "Imhotep"
+    ],
+    "bonne": 3,
+    "explication": "He learns that Khnum controls the river at Elephantine."
+   },
+   {
+    "q": "Why do scholars doubt that the text dates from Djoser?",
+    "choix": [
+     "It was found in Greece",
+     "It is painted, not carved",
+     "Its writing is much later",
+     "It never names a god"
+    ],
+    "bonne": 2,
+    "explication": "It was carved more than two thousand years after his reign."
+   }
+  ],
+  "sources": [
+   "Famine Stela at Sehel",
+   "Great Hymn to Khnum, temple of Esna",
+   "Coffin Texts, spell 214",
+   "Herodotus, Histories 2.28 (the springs near Elephantine)"
+  ]
+ },
+ {
+  "id": "neith-sais",
+  "chapitre": 3,
+  "titre": "Neith, the Archer of Sais",
+  "accroche": "She is a warrior, a weaver, and the mother of the sun. When the gods cannot agree, they write to her.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "One of the Oldest",
+    "texte": "**Neith** was already worshipped when the first kings ruled, around 3000 BC. Several queens of that time carried her name, such as Neithhotep and Merneith.\n\nHer sign was a shield with two crossed **arrows**. She holds a bow and wears the **red crown** of the north, because her city was **Sais**, in the western Delta.\n\nShe was a hunter and a warrior. In tombs, she also protected the dead. People linked her with weaving and with the linen of mummies. She stood with **Isis**, **Nephthys** and **Serqet** around the coffin and guarded the jars that held the organs."
+   },
+   {
+    "titre": "The Mother Who Came First",
+    "texte": "Neith had no husband when she created. Late texts call her both mother and father: a being who gave birth when birth did not yet exist.\n\nThe walls of the temple at **Esna** tell the story. She came out of the first waters by herself. She turned into a cow and then into a great fish, the Nile perch. She made the land where she stood.\n\nThe text says that she created the world with **seven words**. Then she gave birth to **Ra**, the sun, and carried him to Sais. The crocodile god **Sobek** is also her son."
+   },
+   {
+    "titre": "A Letter to Neith",
+    "texte": "In the long quarrel between **Horus** and **Set**, the gods asked her for advice. She was old, wise and a little frightening.\n\nHer answer came by letter. Give the throne to Horus, she wrote. To make peace with Set, double his goods and give him two foreign goddesses, **Anat** and **Astarte**, as wives.\n\nThen came the warning. If they refused, she would be angry, and the sky would crash down on the earth. The court agreed that she was right. The sun god still argued, and the trial went on."
+   },
+   {
+    "titre": "Lamps in the Night",
+    "texte": "In the seventh and sixth centuries BC, kings from Sais ruled all Egypt, and Neith was at the height of her fame. The Greek traveller **Herodotus** described the city in the century that followed.\n\nHe tells of a festival when people burned lamps in the open air, around their houses, all night long. Those who could not come to Sais lit lamps at home. For one night, all Egypt shone.\n\nThe Greeks called her Athena, another goddess of weapons and weaving. **Plutarch** quotes the words on her statue: \"I am all that has been, that is, and that will be.\""
+   }
+  ],
+  "a_retenir": [
+   "Neith is one of the oldest Egyptian deities, with a sign of crossed arrows on a shield.",
+   "Her city is Sais, in the Delta, and she wears the red crown of the north.",
+   "At Esna she creates the world alone, with seven words, and gives birth to Ra.",
+   "In the trial of Horus and Set, she tells the gods to give the throne to Horus.",
+   "Herodotus describes her festival, when lamps burned all night across Egypt."
+  ],
+  "personnages": [
+   "neith",
+   "ra",
+   "sobek",
+   "horus",
+   "set",
+   "anat",
+   "astarte",
+   "isis",
+   "nephthys",
+   "serqet"
+  ],
+  "histoires": [
+   "neith-seven-words"
+  ],
+  "quiz": [
+   {
+    "q": "What is the sign of Neith?",
+    "choix": [
+     "A throne with two steps",
+     "A full moon in a small boat",
+     "A frog on a lotus",
+     "A shield with crossed arrows"
+    ],
+    "bonne": 3,
+    "explication": "She is a hunter and a warrior who carries a bow."
+   },
+   {
+    "q": "How does Neith create the world at Esna?",
+    "choix": [
+     "With seven words",
+     "With a potter's wheel",
+     "With a battle against Nun",
+     "With a gift from Khnum"
+    ],
+    "bonne": 0,
+    "explication": "She does it alone, without a husband."
+   },
+   {
+    "q": "What does Neith tell the court of the gods?",
+    "choix": [
+     "Divide Egypt into two parts",
+     "Send Isis into exile",
+     "Give the throne to Horus",
+     "Wait for another eighty years"
+    ],
+    "bonne": 2,
+    "explication": "She also offers Set rich gifts to keep the peace."
+   },
+   {
+    "q": "What did people do at the festival of Neith?",
+    "choix": [
+     "They raced boats to Sais",
+     "They burned lamps all night",
+     "They stayed silent for a week",
+     "They dressed as crocodiles"
+    ],
+    "bonne": 1,
+    "explication": "Those who could not travel lit their lamps at home."
+   },
+   {
+    "q": "Which Greek goddess was compared with Neith?",
+    "choix": [
+     "Athena",
+     "Hera",
+     "Aphrodite",
+     "Demeter"
+    ],
+    "bonne": 0,
+    "explication": "Both are linked with weapons and weaving."
+   }
+  ],
+  "sources": [
+   "Esna, cosmogony of Neith",
+   "The Contendings of Horus and Set, Papyrus Chester Beatty I",
+   "Herodotus, Histories 2.62",
+   "Plutarch, On Isis and Osiris 9"
+  ]
+ },
+ {
+  "id": "thoth-hermopolis",
+  "chapitre": 3,
+  "titre": "Thoth of Hermopolis",
+  "accroche": "A god with the head of an ibis writes everything down. His city remembers eight gods older than the sun.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Town of the Eight",
+    "texte": "In Middle Egypt stood a city whose name was simply \"Eight\": **Khemenu**. The Greeks called it **Hermopolis**.\n\nThe eight were the **Ogdoad**, four couples who lived in the dark before creation. Each couple was one quality of that world. **Nun** and Naunet were the water. Heh and Hauhet were endless space. Kek and Kauket were darkness. **Amun** and Amaunet were what is hidden.\n\nIn late temple pictures, the males had the heads of frogs, and the females had the heads of snakes, animals that seem to be born from mud. Together they prepared the birth of the sun."
+   },
+   {
+    "titre": "The Ibis and the Baboon",
+    "texte": "The great god of the city was **Thoth**. He has two animals.\n\nThe first is the **ibis**, a bird with a long curved bill. It touches the mud like a pen touching ink. The second is the **baboon**, which cries out at sunrise as if greeting the sun.\n\nThoth was also the moon, which helps people count the days. So he measured time, kept the calendar and knew every number. Millions of mummified ibises were buried in tunnels near his city, as gifts from pilgrims."
+   },
+   {
+    "titre": "Scribe of the Gods",
+    "texte": "Thoth invented **writing**, which the Egyptians called \"the words of god\". Every scribe was his student, and scribes prayed to him to make them skilled in their work.\n\nHe is the calm one in many stories. He healed the wounded **Eye of Horus**. He wrote the letters of the divine court. He stood beside the scales when the dead were judged and wrote down the result.\n\nIn **Plutarch**, he played a game against the moon and won five new days for **Nut**. His partner was often **Seshat**, the goddess of records and building plans. She wrote the years of the king on the leaves of a sacred tree."
+   },
+   {
+    "titre": "Is Writing Good for Us?",
+    "texte": "The Greek philosopher **Plato** tells a story about him, under the name Theuth. The god brings his inventions to King Thamus and praises writing. It will make people wiser, he says, and help their memory.\n\nThe king disagrees. People will trust marks outside themselves and will stop using their own memory. They will seem wise without being wise.\n\nThe story is Greek, not Egyptian, but it chose the right god. The Greeks also called Thoth Hermes, and later writers gave him a famous title: **Hermes Trismegistus**, \"three times great\"."
+   }
+  ],
+  "a_retenir": [
+   "Hermopolis was called Khemenu, the town of the Eight.",
+   "The Ogdoad is made of four couples: water, endless space, darkness and what is hidden.",
+   "Thoth, god of writing, the moon and measurement, appears as an ibis or a baboon.",
+   "He heals the Eye of Horus and records the judgement of the dead.",
+   "In Plato, King Thamus warns that writing may weaken memory."
+  ],
+  "personnages": [
+   "thoth",
+   "ogdoad",
+   "nun",
+   "amun",
+   "seshat",
+   "nut",
+   "horus"
+  ],
+  "histoires": [
+   "theuth-and-thamus"
+  ],
+  "quiz": [
+   {
+    "q": "What does the Egyptian name of Hermopolis mean?",
+    "choix": [
+     "Moon",
+     "Eight",
+     "Ink",
+     "Reed"
+    ],
+    "bonne": 1,
+    "explication": "The city was named after the eight gods who came before the sun."
+   },
+   {
+    "q": "Which heads do the males of the Ogdoad have?",
+    "choix": [
+     "Falcons",
+     "Rams",
+     "Frogs",
+     "Lions"
+    ],
+    "bonne": 2,
+    "explication": "The females have the heads of snakes."
+   },
+   {
+    "q": "Which two animals belong to Thoth?",
+    "choix": [
+     "The ibis and the baboon",
+     "The cat and the vulture",
+     "The bull and the goose",
+     "The jackal and the hippo"
+    ],
+    "bonne": 0,
+    "explication": "He also rules the moon, which measures time."
+   },
+   {
+    "q": "What does Thoth do when the dead are judged?",
+    "choix": [
+     "He eats the guilty heart",
+     "He opens the tomb door",
+     "He pleads against the dead",
+     "He writes down the result"
+    ],
+    "bonne": 3,
+    "explication": "He stands beside the scales as the scribe of the gods."
+   },
+   {
+    "q": "Why does King Thamus dislike writing?",
+    "choix": [
+     "It takes too much papyrus",
+     "It will anger the goddess Seshat",
+     "People will stop using their memory",
+     "Only the gods can read it"
+    ],
+    "bonne": 2,
+    "explication": "He says that people will seem wise without being wise."
+   }
+  ],
+  "sources": [
+   "Late temple texts on the Ogdoad (Thebes, Edfu)",
+   "Book of the Dead, spells 17 and 125",
+   "Plutarch, On Isis and Osiris 12",
+   "Plato, Phaedrus 274c-275b"
+  ]
+ },
+ {
+  "id": "maat-order",
+  "chapitre": 4,
+  "titre": "Maat, the Feather and the Order of the World",
+  "accroche": "She is a goddess with one feather on her head. She is also the reason the sun rises, the flood comes and a judge must listen to a poor man.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A Goddess and an Idea",
+    "texte": "**Maat** is one of the hardest Egyptian words to translate. It means truth, justice, balance and the right order of things, all at once.\n\nMaat is also a goddess, the daughter of **Ra**. She is easy to recognise: a woman with a tall **ostrich feather** on her head. The feather alone can stand for her name.\n\nShe travels with her father in the solar boat. The Egyptians saw one single order behind the path of the sun, the seasons, the king's laws and honest speech between neighbours."
+   },
+   {
+    "titre": "Against Isfet",
+    "texte": "The opposite of Maat is **isfet**: disorder, lies, violence, wrong. Creation did not remove it for ever. It keeps coming back, so order has to be renewed every day.\n\nThis was the first duty of the king. On temple walls he holds out a small seated figure of Maat to the gods. The gesture says that he has kept the world straight.\n\nEveryone else had a part too. An old book of advice, the *Instruction of Ptahhotep*, says that Maat is great and lasting, and that it has not been disturbed since the time of Osiris.\n\nJudges were expected to serve her as well. The chief minister of the king, the vizier, could be called a priest of Maat."
+   },
+   {
+    "titre": "The Peasant Who Would Not Be Quiet",
+    "texte": "A tale of the Middle Kingdom shows Maat at work. **Khunanup** is a poor man taking his goods to market. Nemtynakht, who works for a powerful official, tricks him, beats him and steals his donkeys.\n\nKhunanup complains to the high steward, **Rensi**. He speaks so well that the king is told. The king orders Rensi to stay silent, so that the peasant will go on speaking and each speech can be written down.\n\nKhunanup appeals **nine times**. He says that a judge should be like a balance that does not tilt. In the end he is given justice, and the property of the thief."
+   },
+   {
+    "titre": "Truth on Trial",
+    "texte": "Another story turns the idea into characters. In *Truth and Falsehood*, **Falsehood** accuses his brother **Truth** of losing a marvellous knife. The gods believe him, and Truth is blinded. Years later his son uses an equally clever trick to win the case again.\n\nBoth tales admit something uncomfortable: judges can be slow, and liars can win for a time. Maat is not automatic. People must speak it and do it.\n\nIt also follows them after death. In the hall of judgement, the heart is weighed against the feather of Maat."
+   }
+  ],
+  "a_retenir": [
+   "Maat means truth, justice and world order, and she is also a goddess, daughter of Ra.",
+   "Her sign is a single ostrich feather.",
+   "Her opposite is isfet, disorder and wrong, which must be pushed back again and again.",
+   "The king's first duty was to uphold Maat and offer it to the gods.",
+   "In the Eloquent Peasant, Khunanup appeals nine times before he gets justice."
+  ],
+  "personnages": [
+   "maat",
+   "ra",
+   "khunanup",
+   "osiris"
+  ],
+  "histoires": [
+   "truth-and-falsehood",
+   "eloquent-peasant"
+  ],
+  "quiz": [
+   {
+    "q": "What does Maat wear on her head?",
+    "choix": [
+     "A solar disk",
+     "An ostrich feather",
+     "A pair of horns",
+     "A red crown"
+    ],
+    "bonne": 1,
+    "explication": "The feather is so closely tied to her that it can write her name on its own."
+   },
+   {
+    "q": "What is isfet?",
+    "choix": [
+     "The hall of judgement",
+     "A gift of grain",
+     "Disorder and wrong",
+     "The daily path of the sun"
+    ],
+    "bonne": 2,
+    "explication": "Isfet is the opposite of Maat, and it always threatens to return."
+   },
+   {
+    "q": "What does the king hold out to the gods on temple walls?",
+    "choix": [
+     "A small figure of Maat",
+     "The knife of Truth",
+     "A model of the solar boat",
+     "A roll of written laws"
+    ],
+    "bonne": 0,
+    "explication": "The gesture claims that he has kept order in the land."
+   },
+   {
+    "q": "How many times does Khunanup make his appeal?",
+    "choix": [
+     "Three",
+     "Seven",
+     "Forty-two",
+     "Nine"
+    ],
+    "bonne": 3,
+    "explication": "The king wants more of his fine speeches, so the peasant is kept waiting."
+   },
+   {
+    "q": "What happens to Truth in the tale of Truth and Falsehood?",
+    "choix": [
+     "He is sent away in a small boat",
+     "He is blinded after a false charge",
+     "He becomes king of Egypt",
+     "He loses nine donkeys"
+    ],
+    "bonne": 1,
+    "explication": "Falsehood accuses him over a knife, and the gods believe the lie."
+   }
+  ],
+  "sources": [
+   "The Tale of the Eloquent Peasant (Middle Kingdom)",
+   "Truth and Falsehood, P. Chester Beatty II (New Kingdom)",
+   "The Instruction of Ptahhotep",
+   "Book of the Dead, Spell 125"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "hathor-and-bastet",
+  "chapitre": 4,
+  "titre": "Hathor and Bastet: Joy with Claws",
+  "accroche": "Music, dance, wine and love belong to Hathor. Cats belong to Bastet. Both goddesses can also show their teeth.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Lady with the Horns",
+    "texte": "**Hathor** is often shown as a woman wearing cow horns with the sun disk between them. She can also be a cow, or a face with cow's ears looking straight at us.\n\nHer name can be translated 'House of Horus'. Horus was a falcon of the sky, so the house may be the sky itself.\n\nHer greatest temple stood at **Dendera**. She was goddess of love, music, dance and drinking, but also of far places. At the mines of Sinai, workers honoured her as the Lady of Turquoise."
+   },
+   {
+    "titre": "The Other Side of Joy",
+    "texte": "Hathor is also an **Eye of Ra**, a daughter the sun can send out as a weapon. In the *Book of the Heavenly Cow* she goes out to punish rebellious humans, and in her fury she is linked with the lioness **Sekhmet**. Seven thousand jars of beer, coloured red like blood, finally stop her.\n\nA festival of drunkenness celebrated the return of the calmed goddess. Music and the rattle called the **sistrum** were meant to soothe her.\n\nA damaged old tale has the same uneasy feeling. A **herdsman** meets a goddess in the marsh and is terrified. The end is lost, and we are not told her name."
+   },
+   {
+    "titre": "From Lioness to Cat",
+    "texte": "**Bastet**, the goddess of **Bubastis** in the Delta, began as a lioness. Over time she became gentler. In the first millennium BC she was often shown as a woman with a cat's head, or simply as a seated cat.\n\nShe protected homes, women and children. Worshippers gave her many small bronze cats.\n\nShe never quite lost her old nature. Egyptians could describe Bastet as the calm form of the goddess, and Sekhmet as the raging one.\n\nHerodotus calls her temple at Bubastis one of the most pleasant to look at in Egypt. Water from the Nile surrounded almost the whole of it."
+   },
+   {
+    "titre": "The Party on the River",
+    "texte": "The Greek writer **Herodotus** described the feast of Bubastis in the fifth century BC. Men and women came by boat, playing flutes, shaking rattles, singing and clapping. Whenever they passed a town, the women on board called out jokes and insults to the women on shore.\n\nHe says that more wine was drunk at this feast than in all the rest of the year, and that people claimed 700,000 visitors came, not counting children.\n\nThe number is what he was told, and it is probably too high. The noise and the joy are easier to believe."
+   }
+  ],
+  "a_retenir": [
+   "Hathor is goddess of love, music, dance and drinking, with cow horns and a sun disk.",
+   "Her greatest temple was at Dendera.",
+   "Hathor is also an Eye of Ra, able to become furious and close to Sekhmet.",
+   "Bastet began as a lioness and later became a cat goddess, worshipped at Bubastis.",
+   "Herodotus describes the noisy river journey to the feast of Bubastis."
+  ],
+  "personnages": [
+   "hathor",
+   "bastet",
+   "sekhmet",
+   "ra",
+   "horus",
+   "ihy"
+  ],
+  "histoires": [
+   "feast-of-bubastis",
+   "herdsman-and-goddess"
+  ],
+  "quiz": [
+   {
+    "q": "Where was Hathor's greatest temple?",
+    "choix": [
+     "Bubastis",
+     "Memphis",
+     "Dendera",
+     "Sinai"
+    ],
+    "bonne": 2,
+    "explication": "Dendera, in Upper Egypt, was her main home."
+   },
+   {
+    "q": "What animal was Bastet at first?",
+    "choix": [
+     "A lioness",
+     "A cow",
+     "A falcon",
+     "A crocodile"
+    ],
+    "bonne": 0,
+    "explication": "Her gentler cat form became common only later."
+   },
+   {
+    "q": "How is the furious goddess stopped in the Book of the Heavenly Cow?",
+    "choix": [
+     "With a net of papyrus",
+     "With a song by Horus",
+     "With a wall of turquoise",
+     "With beer coloured red"
+    ],
+    "bonne": 3,
+    "explication": "She takes the beer for blood, drinks it and forgets her anger."
+   },
+   {
+    "q": "Which Greek writer described the feast of Bubastis?",
+    "choix": [
+     "Plutarch",
+     "Herodotus",
+     "Homer",
+     "Diodorus"
+    ],
+    "bonne": 1,
+    "explication": "He wrote about it in the fifth century BC."
+   },
+   {
+    "q": "What can the name Hathor mean?",
+    "choix": [
+     "Lady of the Cats",
+     "Drinker of Blood",
+     "Daughter of the Flood",
+     "House of Horus"
+    ],
+    "bonne": 3,
+    "explication": "The 'house' of the sky falcon may be the sky itself."
+   }
+  ],
+  "sources": [
+   "Book of the Heavenly Cow",
+   "Tale of the Herdsman, P. Berlin 3024",
+   "Herodotus, Histories 2.59-60 and 2.137-138"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "nile-hapi-sobek",
+  "chapitre": 4,
+  "titre": "The Nile: Hapi's Gift, Sobek's Teeth",
+  "accroche": "Once a year the river climbed over its banks and made the desert edge green. The same water was full of crocodiles. The Egyptians thanked one god and calmed the other.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Hapi Arrives",
+    "texte": "Before the modern dams, the **Nile** flooded every summer. Rain in the highlands of Ethiopia sent down a great wave of water. When it drew back, it left dark, fertile mud on the fields.\n\nThe Egyptians called this flood **Hapi**. He was not the river as a whole, but the rising water. Artists gave him blue or green skin, a round belly and hanging breasts, signs of plenty, and water plants on his head.\n\nThe year itself followed him: **Akhet**, the flood; **Peret**, growth; **Shemu**, harvest."
+   },
+   {
+    "titre": "Too Little, Too Much",
+    "texte": "A long *Hymn to the Nile Flood* praises Hapi. When he is slow, it says, noses are blocked and everyone is poor. When he rises, the land shouts for joy.\n\nThe flood was never guaranteed. A low one meant hunger. A very high one could break dykes and sweep away houses. Priests and officials measured the water on marked stairs or walls, now called **nilometers**.\n\nSome said that the flood came from caves near **Elephantine** in the south, in the region of the god **Khnum**.\n\nHapi has few myths of his own. People knew him through hymns, offerings and festivals. On the thrones of kings he often appears twice, as two figures who tie together the plants of Upper and Lower Egypt."
+   },
+   {
+    "titre": "The God in the Water",
+    "texte": "**Sobek** has the head of a Nile **crocodile**, or is one entirely. He is strong, greedy and fertile, like the river. In time he was joined to the sun god as Sobek-Ra.\n\nHis great city was **Shedet**, in the green basin of the Faiyum. The Greeks simply called it Crocodilopolis, 'crocodile city'. At **Kom Ombo** he shared a double temple with Horus the Elder.\n\nHonouring a dangerous god makes sense. If the crocodile is your friend, he may let you cross."
+   },
+   {
+    "titre": "Earrings and a Rescue",
+    "texte": "**Herodotus** reports that in some places people kept a tame crocodile, put ornaments of gold and glass in its ears, fed it and embalmed it when it died. Elsewhere, he adds, people ate crocodiles.\n\nMummified crocodiles have indeed been found in large numbers in the Faiyum.\n\nThe Greek author **Diodorus** tells a tale about the origin of this respect. King **Menes**, attacked by his own dogs, fled to the lake, and a crocodile carried him to the other side. He founded a city there in thanks. It is a late legend, not a record of the first king."
+   }
+  ],
+  "a_retenir": [
+   "Hapi is the god of the yearly flood, not of the whole river.",
+   "His belly and breasts are signs of plenty.",
+   "The Egyptian year had three seasons: flood, growth and harvest.",
+   "Sobek is the crocodile god, worshipped above all in the Faiyum and at Kom Ombo.",
+   "The story of Menes and the crocodile comes from the Greek author Diodorus."
+  ],
+  "personnages": [
+   "hapi",
+   "sobek",
+   "khnum",
+   "haroeris",
+   "menes",
+   "ra"
+  ],
+  "histoires": [
+   "menes-crocodile"
+  ],
+  "quiz": [
+   {
+    "q": "What exactly does Hapi stand for?",
+    "choix": [
+     "The deep sea",
+     "The desert wind",
+     "The harvest moon",
+     "The yearly flood"
+    ],
+    "bonne": 3,
+    "explication": "He is the rising water, which brings the fertile mud."
+   },
+   {
+    "q": "Which season is Akhet?",
+    "choix": [
+     "The harvest",
+     "The flood",
+     "The growing of the crops",
+     "The five extra days"
+    ],
+    "bonne": 1,
+    "explication": "The year opened with the rising of the river."
+   },
+   {
+    "q": "What was a nilometer for?",
+    "choix": [
+     "Trapping crocodiles",
+     "Counting the cargo boats",
+     "Measuring the water level",
+     "Storing seed grain"
+    ],
+    "bonne": 2,
+    "explication": "A low or a very high flood could mean disaster."
+   },
+   {
+    "q": "What did the Greeks call Sobek's city in the Faiyum?",
+    "choix": [
+     "Crocodilopolis",
+     "Heliopolis",
+     "Memphis",
+     "Elephantine"
+    ],
+    "bonne": 0,
+    "explication": "The Egyptian name of the city was Shedet."
+   },
+   {
+    "q": "Who carries King Menes across the lake in Diodorus's tale?",
+    "choix": [
+     "A falcon",
+     "One of his dogs",
+     "A crocodile",
+     "The god Hapi"
+    ],
+    "bonne": 2,
+    "explication": "He was fleeing from his own dogs at the time."
+   }
+  ],
+  "sources": [
+   "Hymn to the Nile Flood (Hymn to Hapi)",
+   "Herodotus, Histories 2.69",
+   "Diodorus Siculus, Library of History 1.89"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "bes-and-taweret",
+  "chapitre": 4,
+  "titre": "Bes and Taweret, Guardians of the House",
+  "accroche": "One is a bearded dwarf sticking out his tongue. The other is a pregnant hippopotamus with lion's paws. They were among the best loved protectors in Egypt.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Gods without a Throne",
+    "texte": "The great gods lived in stone temples that ordinary people could rarely enter. At home, families turned to other protectors.\n\nThey painted them on walls, carved them on beds and wore them as small **amulets** around the neck. At **Deir el-Medina**, the village of the craftsmen who made the royal tombs, such figures were part of daily life.\n\nTheir job was practical. They watched over sleep, pregnancy, birth and small children, the moments when a family felt most in danger."
+   },
+   {
+    "titre": "Bes, the Face That Frightens",
+    "texte": "**Bes** is short and strong, with a beard, a lion's mane and ears, and often a tall crown of feathers. Egyptian artists usually drew faces from the side, but Bes looks **straight at us**.\n\nHe pulls faces, sticks out his tongue, dances, plays music and waves knives. He looks dangerous because he is, to snakes and evil spirits. The family inside had nothing to fear.\n\nWhere he came from is debated. Some scholars look south to Nubia, others to old Egyptian lion figures. His fame later spread far beyond Egypt."
+   },
+   {
+    "titre": "Taweret, the Great One",
+    "texte": "The name of **Taweret** means 'the Great One'. She has the body of a **hippopotamus**, a round pregnant belly, lion's paws and the back or tail of a crocodile.\n\nA mother hippopotamus defends her young with terrible force. The Egyptians borrowed that anger to defend human mothers.\n\nShe often leans on a sign that means **protection**. Some small jugs in her shape were made so that liquid, perhaps milk, poured from her breast.\n\nHippos were also hated and hunted, because they ate the crops and overturned boats. The male hippopotamus could stand for **Set**. The female became a guardian. The same animal could be an enemy and a friend, depending on which side of its power you saw."
+   },
+   {
+    "titre": "Around the Cradle",
+    "texte": "Birth was dangerous for mother and child. Women gave birth squatting on bricks, and the goddess **Meskhenet** was the birth brick itself. The frog goddess **Heket** helped too.\n\nFrom the Middle Kingdom we have curved **wands** cut from hippopotamus ivory. A hippo goddess, lions, snakes and a figure like Bes march across them with knives. Worn tips suggest that people drew a circle of protection with them, perhaps on the ground around the bed.\n\nNo long myth explains Bes or Taweret. We know them from thousands of objects, held by people who needed help."
+   }
+  ],
+  "a_retenir": [
+   "Bes and Taweret were protectors of the home, of mothers and of children.",
+   "Bes is a lion-like dwarf, usually shown from the front.",
+   "Taweret is a pregnant hippopotamus with lion and crocodile features.",
+   "Meskhenet is the goddess of the birth brick.",
+   "We know these gods mostly from amulets, furniture and ivory wands, not from long myths."
+  ],
+  "personnages": [
+   "bes",
+   "taweret",
+   "meskhenet",
+   "heket"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "How is Bes usually shown?",
+    "choix": [
+     "From the front",
+     "From behind",
+     "Only as a shadow",
+     "As a tall king in profile"
+    ],
+    "bonne": 0,
+    "explication": "This is unusual in Egyptian art, where faces are normally in profile."
+   },
+   {
+    "q": "Which animal gives Taweret her body?",
+    "choix": [
+     "The elephant",
+     "The cow",
+     "The lioness",
+     "The hippopotamus"
+    ],
+    "bonne": 3,
+    "explication": "A mother hippopotamus is fierce when she defends her young."
+   },
+   {
+    "q": "What does the name Taweret mean?",
+    "choix": [
+     "The Birth Brick",
+     "The Great One",
+     "The Dancer",
+     "The Lady of the Reeds"
+    ],
+    "bonne": 1,
+    "explication": "It is a respectful title for a powerful protector."
+   },
+   {
+    "q": "What is Meskhenet linked with?",
+    "choix": [
+     "The temple gate",
+     "The royal crown",
+     "The birth brick",
+     "The fishing net"
+    ],
+    "bonne": 2,
+    "explication": "Women gave birth squatting on bricks."
+   },
+   {
+    "q": "What were many of the curved wands made of?",
+    "choix": [
+     "Wood of the cedar",
+     "Hippopotamus ivory",
+     "Solid gold",
+     "Polished granite"
+    ],
+    "bonne": 1,
+    "explication": "The material may have added the animal's strength."
+   }
+  ],
+  "sources": [
+   "Middle Kingdom ivory wands (birth tusks)",
+   "P. Westcar (Meskhenet and Heket at a birth)",
+   "Houses and amulets of Deir el-Medina"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "heka-magic",
+  "chapitre": 4,
+  "titre": "Heka, the Power Called Magic",
+  "accroche": "In Egypt, magic was not a trick and not a sin. It was a force older than people, and gods, doctors and priests all used it.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A Force and a God",
+    "texte": "The Egyptian word **heka** is usually translated as 'magic'. It names the power that makes words and images work.\n\nHeka is also a god. In the *Coffin Texts*, he says that he existed before there were two things in the world. The creator used him to bring everything into being.\n\nOther gods show how creation works: **Hu** is the spoken command and **Sia** is understanding. Know a thing, say it with power, and it exists. In the solar boat, such forces travel beside **Ra**."
+   },
+   {
+    "titre": "A Weapon for Humans",
+    "texte": "The *Instruction for Merikare*, a book of advice for a king, says that the creator gave heka to human beings as a **weapon** to push back the blows of what may happen. Magic was a gift, meant for defence.\n\nThe experts were often **lector priests**, who could read the old rolls. Doctors used it too. A medical text says that magic works well with medicine, and medicine with magic.\n\nThere was no wall between religion, science and spells. Magic became a crime only when it was used for harm, for example against the king. Kings needed it as much as anyone else."
+   },
+   {
+    "titre": "How a Spell Works",
+    "texte": "Many spells link the patient to a story. A child stung by a scorpion becomes the young **Horus**, whom **Isis** healed. What worked for him must work again.\n\nOn stone slabs such as the **Metternich Stela**, the child Horus stands on crocodiles and grips snakes and scorpions. Water was poured over the writing and then drunk, so the patient swallowed the words.\n\nThe same logic could attack. Names of enemies were written on pots or figures, which were then smashed and buried.\n\nIn Lower Nubia, at the fortress of **Mirgissa**, archaeologists have found hundreds of these broken red pots."
+   },
+   {
+    "titre": "When Fate Arrives",
+    "texte": "Stories explore the limits of this power. In the tale of the **shipwrecked sailor**, a lone survivor meets a huge golden serpent on a magic island, and the serpent correctly tells him that a ship will come.\n\nIn the *Doomed Prince*, the **Seven Hathors** announce at a boy's birth that he will die by crocodile, snake or dog. His wife saves him from the snake by staying awake and leaving out bowls of drink.\n\nThe papyrus breaks off before the end. We do not know if fate can be beaten. The Egyptians clearly thought that it was worth trying."
+   }
+  ],
+  "a_retenir": [
+   "Heka means magic, the power that makes words and images effective, and it is also a god.",
+   "The Instruction for Merikare calls magic a weapon given to humans by the creator.",
+   "Lector priests and doctors used spells alongside religion and medicine.",
+   "Healing spells often identify the patient with the child Horus.",
+   "The end of the Doomed Prince is lost."
+  ],
+  "personnages": [
+   "heka",
+   "hu-and-sia",
+   "ra",
+   "isis",
+   "horus",
+   "seven-hathors",
+   "doomed-prince"
+  ],
+  "histoires": [
+   "shipwrecked-sailor",
+   "doomed-prince"
+  ],
+  "quiz": [
+   {
+    "q": "What does the word heka mean?",
+    "choix": [
+     "Flood",
+     "Judgement",
+     "Magic",
+     "Kingship"
+    ],
+    "bonne": 2,
+    "explication": "It is the force that makes words and images act."
+   },
+   {
+    "q": "What does the Instruction for Merikare call the magic given to humans?",
+    "choix": [
+     "A burden",
+     "A game",
+     "A secret debt",
+     "A weapon"
+    ],
+    "bonne": 3,
+    "explication": "It serves to push back the blows of what may happen."
+   },
+   {
+    "q": "Which young god does a stung patient become in healing spells?",
+    "choix": [
+     "Horus",
+     "Anubis",
+     "Khonsu",
+     "Set"
+    ],
+    "bonne": 0,
+    "explication": "Isis healed him, so the patient hopes for the same result."
+   },
+   {
+    "q": "What did people do with the water poured over the Metternich Stela?",
+    "choix": [
+     "They froze it",
+     "They drank it",
+     "They boiled bread in it",
+     "They threw it at enemies"
+    ],
+    "bonne": 1,
+    "explication": "The water carried the power of the carved words."
+   },
+   {
+    "q": "Which three fates threaten the Doomed Prince?",
+    "choix": [
+     "Crocodile, snake or dog",
+     "Lion, fire or flood",
+     "Scorpion, hunger or war",
+     "Storm, thirst or sword"
+    ],
+    "bonne": 0,
+    "explication": "The Seven Hathors announce them at his birth."
+   }
+  ],
+  "sources": [
+   "Coffin Texts, Spell 261",
+   "The Instruction for Merikare",
+   "Metternich Stela",
+   "The Tale of the Shipwrecked Sailor",
+   "The Tale of the Doomed Prince, P. Harris 500"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "anubis-mummies",
+  "chapitre": 5,
+  "titre": "Anubis and the Making of a Mummy",
+  "accroche": "To live for ever, an Egyptian needed a body. Keeping it took skill, salt, linen and a god with the head of a jackal.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Black Jackal",
+    "texte": "**Anubis** is a black canine with tall ears, or a man with that animal's head. Jackals roam the desert edge where the dead were buried. The guardian of the tombs took their shape.\n\nHis colour is not that of a real jackal. **Black** was the colour of embalmed bodies, but also of the rich soil of the Nile, so it promised new life.\n\nOlder texts give him various parents. The Greek author **Plutarch** says that he was the son of Nephthys and Osiris, and that Isis raised him. He is never a cruel god. He is the one who takes care."
+   },
+   {
+    "titre": "Seventy Days",
+    "texte": "The model was **Osiris**. His broken body was made whole, and he lived again as king of the dead. Every mummy repeated that success.\n\nThe work traditionally took about **seventy days**, and methods changed greatly over the centuries. In the best version, embalmers removed the inner organs but left the **heart**, the seat of thought. They dried the body with **natron**, a natural salt, then oiled it and wrapped it in linen with amulets.\n\nHerodotus describes three price levels. Most Egyptians could never afford the finest.\n\nThe heart had to stay, because it would be needed at the judgement. The brain was usually thrown away, apparently because nobody saw a use for it."
+   },
+   {
+    "titre": "Four Sons, Four Organs",
+    "texte": "The liver, lungs, stomach and intestines were often dried and kept in containers now called **canopic jars**. The four **sons of Horus** protected them.\n\n**Imsety** has a human head, **Hapy** a baboon's, **Duamutef** a jackal's and **Qebehsenuef** a falcon's. The usual match is liver, lungs, stomach and intestines, in that order, but real tombs sometimes differ.\n\nThe four animal and human heads became standard on the lids only in the later New Kingdom. Do not confuse Hapy with Hapi, the god of the flood."
+   },
+   {
+    "titre": "Opening the Mouth",
+    "texte": "A wrapped body cannot eat, see or speak. So a priest performed the **Opening of the Mouth** at the tomb. He touched the face of the mummy with special tools, among them an **adze**, a woodworker's blade.\n\nThe ritual was first made for statues, and it turned them into something that could receive life. It did the same for the dead.\n\nA son or heir ideally took the leading part, as **Horus** had done for his father Osiris. After that, the dead person could breathe, eat the offerings and answer when called."
+   }
+  ],
+  "a_retenir": [
+   "Anubis, the black jackal god, protects tombs and the work of embalming.",
+   "Black stood for the embalmed body and for fertile soil, so also for rebirth.",
+   "A fine mummy traditionally took about seventy days, using natron, oils and linen.",
+   "The heart was normally left in the body.",
+   "The Opening of the Mouth gave the dead back the use of their senses."
+  ],
+  "personnages": [
+   "anubis",
+   "osiris",
+   "isis",
+   "nephthys",
+   "horus",
+   "sons-of-horus"
+  ],
+  "histoires": [
+   "opening-of-the-mouth",
+   "sons-of-horus-jars"
+  ],
+  "quiz": [
+   {
+    "q": "What was natron used for?",
+    "choix": [
+     "Painting the coffin",
+     "Drying the body",
+     "Lighting the tomb",
+     "Sharpening the adze"
+    ],
+    "bonne": 1,
+    "explication": "It is a natural salt that draws out water."
+   },
+   {
+    "q": "Which organ was normally left in the body?",
+    "choix": [
+     "The heart",
+     "The liver",
+     "The lungs",
+     "The stomach"
+    ],
+    "bonne": 0,
+    "explication": "It was seen as the seat of thought and would be needed later."
+   },
+   {
+    "q": "Who are the protectors of the organs?",
+    "choix": [
+     "The Seven Hathors",
+     "The forty-two judges",
+     "The four sons of Horus",
+     "Isis and Bastet"
+    ],
+    "bonne": 2,
+    "explication": "Imsety, Hapy, Duamutef and Qebehsenuef guard them."
+   },
+   {
+    "q": "What does the Opening of the Mouth do?",
+    "choix": [
+     "It weighs the heart",
+     "It removes the organs",
+     "It seals the tomb with a curse",
+     "It gives the dead back their senses"
+    ],
+    "bonne": 3,
+    "explication": "The mummy can then breathe, eat and speak."
+   },
+   {
+    "q": "What did the colour black promise?",
+    "choix": [
+     "Endless punishment",
+     "Bad luck",
+     "New life",
+     "A royal crown"
+    ],
+    "bonne": 2,
+    "explication": "It was the colour of the rich Nile soil as well as of embalmed bodies."
+   }
+  ],
+  "sources": [
+   "Herodotus, Histories 2.86-88",
+   "Plutarch, On Isis and Osiris 14",
+   "The Opening of the Mouth ritual (tomb of Rekhmire)",
+   "Book of the Dead, Spell 23"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "weighing-of-the-heart",
+  "chapitre": 5,
+  "titre": "The Weighing of the Heart",
+  "accroche": "On one side of the scales lies a human heart. On the other lies a feather. A monster waits to see which way the balance tips.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Hall of Two Truths",
+    "texte": "Before joining the blessed dead, an Egyptian had to pass a judgement. It took place in the **Hall of Two Truths**, before **Osiris**.\n\nThe best known version is **Spell 125** of the *Book of the Dead*, used from the New Kingdom on. The idea is older. The *Instruction for Merikare* already warns that the judges of the dead are not mild.\n\nRich people bought papyrus rolls with the words and pictures they would need. The rolls of the scribes **Ani** and **Hunefer** are among the most beautiful."
+   },
+   {
+    "titre": "I Have Not",
+    "texte": "First the dead person had to speak. Around the hall sat **forty-two judges**, with names such as Bone-Breaker. To each one, the dead denied a fault: I have not stolen, I have not killed, I have not told lies.\n\nThis is often called the **negative confession**. It is really a declaration of innocence.\n\nWas it honest, or was it a magic formula that worked if you said it correctly? Probably both. The list still shows what people thought a decent life looked like.\n\nSome of the denials are about everyday life. The dead say that they have not cheated with the measures of grain, not made anyone weep and not taken milk from the mouths of children."
+   },
+   {
+    "titre": "The Scales",
+    "texte": "Then the heart was weighed. **Anubis** led the dead to the scales and checked them. In the other pan lay the feather of **Maat**, or a small figure of her.\n\nThe heart had to balance with truth. It knew everything and could speak against its owner. A spell written on a **heart scarab**, an amulet placed on the chest, begs it not to be a hostile witness.\n\n**Thoth** wrote down the result. Then **Horus** led the person to Osiris, declared 'true of voice'."
+   },
+   {
+    "titre": "The Devourer",
+    "texte": "Beside the scales waits **Ammit**, 'Devourer of the Dead'. She has the head of a crocodile, the front of a lion and the back of a hippopotamus, all dangerous animals.\n\nIf the heart failed, she ate it. There was no second life after that. The Egyptians feared this end, a **second death**, as total loss.\n\nThe papyri almost never show it happening. They were made for the owner's success, so the scales always balance. The dead could also need help from the living: in one tale, a ghost asks the high priest **Khonsuemheb** to repair his ruined tomb."
+   }
+  ],
+  "a_retenir": [
+   "The heart is weighed against the feather of Maat in the Hall of Two Truths.",
+   "The best known text is Spell 125 of the Book of the Dead.",
+   "The dead declare their innocence before forty-two judges.",
+   "Anubis handles the scales, Thoth records the result and Osiris presides.",
+   "Ammit devours the hearts that fail, which means a second and final death."
+  ],
+  "personnages": [
+   "osiris",
+   "anubis",
+   "thoth",
+   "maat",
+   "ammit",
+   "horus"
+  ],
+  "histoires": [
+   "forty-two-judges",
+   "ghost-of-khonsuemheb"
+  ],
+  "quiz": [
+   {
+    "q": "What lies in the scale opposite the heart?",
+    "choix": [
+     "A gold coin",
+     "A canopic jar",
+     "The crown of Osiris",
+     "The feather of Maat"
+    ],
+    "bonne": 3,
+    "explication": "The heart must balance with truth."
+   },
+   {
+    "q": "Who writes down the result?",
+    "choix": [
+     "Ammit",
+     "Hunefer",
+     "Thoth",
+     "Nephthys"
+    ],
+    "bonne": 2,
+    "explication": "The god of writing acts as the scribe of the court."
+   },
+   {
+    "q": "How many judges hear the declaration of innocence?",
+    "choix": [
+     "Twelve",
+     "Forty-two",
+     "Seven",
+     "One hundred and ten"
+    ],
+    "bonne": 1,
+    "explication": "Each one hears a different fault denied."
+   },
+   {
+    "q": "What parts make up Ammit?",
+    "choix": [
+     "Crocodile, lion and hippopotamus",
+     "Jackal, falcon and baboon",
+     "Serpent, scorpion and wild bull",
+     "Cat, ram and vulture"
+    ],
+    "bonne": 0,
+    "explication": "She combines three dangerous animals."
+   },
+   {
+    "q": "What did the spell on a heart scarab ask?",
+    "choix": [
+     "That the heart should grow lighter each day",
+     "That Ammit should fall asleep",
+     "That the tomb should stay hidden",
+     "That the heart should not speak against its owner"
+    ],
+    "bonne": 3,
+    "explication": "The heart knew everything and could be a hostile witness."
+   }
+  ],
+  "sources": [
+   "Book of the Dead, Spells 30B and 125",
+   "The Papyri of Ani and Hunefer (British Museum)",
+   "The Instruction for Merikare",
+   "The Tale of Khonsuemheb and the Ghost"
+  ],
+  "fiction": [
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "Ammit is the great threat of the series, and hearts are weighed against a feather. In the show she wants to judge people before they do wrong; the Egyptian Ammit only waits beside the scales for the verdict."
+   }
+  ]
+ },
+ {
+  "id": "twelve-hours-duat",
+  "chapitre": 5,
+  "titre": "The Twelve Hours of the Night",
+  "accroche": "Every evening the sun goes down in the west. What happens before it rises again? The kings of Egypt had the answer painted on the walls of their tombs.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A Map of the Dark",
+    "texte": "At sunset **Ra** enters the **Duat**, the hidden world of night and of the dead. He crosses it by boat, and the night is divided into **twelve hours**, like twelve regions.\n\nThe *Amduat*, 'What Is in the Netherworld', describes them one by one, with the names of hundreds of beings. A very fine copy covers the burial chamber of King **Thutmose III** in the Valley of the Kings, with figures drawn as simply as on a papyrus.\n\nThe king wanted to travel with the sun, and be born again with him.\n\nThe text insists that knowing these names is useful on earth as well."
+   },
+   {
+    "titre": "The Sand of Sokar",
+    "texte": "The sun god is tired and has the head of a ram, the sign of his **ba**, his moving soul. In the first hours his boat sails through well watered land, bringing light and food to the dead.\n\nIn the **fourth hour** the water ends. This is the desert of **Sokar**, the falcon god of the burial ground near Memphis. A zigzag path cuts through it. The boat becomes a snake and has to be dragged over the sand.\n\nIn the fifth hour it passes above the secret cave of Sokar, where new life begins to stir."
+   },
+   {
+    "titre": "Midnight",
+    "texte": "The **sixth hour** is the deepest point. Here the ba of the sun meets his body, which is also **Osiris**. For a moment, the god of light and the god of the dead are one.\n\nThis union gives the sun new strength. Without it, there would be no morning.\n\nIt is also the most dangerous time. In the **seventh hour** the serpent **Apophis** blocks the way and drinks up the water. **Isis** uses her magic, the enemy is tied and cut with knives, and the coiled serpent **Mehen** shields Ra."
+   },
+   {
+    "titre": "Reborn as a Beetle",
+    "texte": "In the last hour, the boat is pulled through the body of a giant snake, from tail to mouth. Those who go in are old. Those who come out are young.\n\nThe sun appears as **Khepri**, the scarab, and **Shu** lifts him into the sky.\n\nOther royal books tell the journey differently. In the *Book of Gates*, a guarded gate closes each hour, and only those who know the guardians' names may pass. These were not rival beliefs to choose from. Each was another view of the same hidden road."
+   }
+  ],
+  "a_retenir": [
+   "Ra crosses the Duat by boat in twelve hours, from sunset to sunrise.",
+   "The Amduat describes each hour and was painted in royal tombs.",
+   "The fourth and fifth hours cross the desert of Sokar.",
+   "At midnight the sun unites with Osiris and gains new life.",
+   "At dawn the sun is reborn as Khepri, the scarab."
+  ],
+  "personnages": [
+   "ra",
+   "osiris",
+   "sokar",
+   "apophis",
+   "isis",
+   "mehen",
+   "khepri",
+   "shu"
+  ],
+  "histoires": [
+   "cave-of-sokar",
+   "midnight-union"
+  ],
+  "quiz": [
+   {
+    "q": "What is the Duat?",
+    "choix": [
+     "The boat of the moon and its crew",
+     "The hidden world of the dead",
+     "The red crown of the north",
+     "A busy harbour town near Memphis"
+    ],
+    "bonne": 1,
+    "explication": "The sun crosses it between sunset and sunrise."
+   },
+   {
+    "q": "What happens to the boat in the desert of Sokar?",
+    "choix": [
+     "It sinks and is rebuilt by the dead",
+     "It catches fire and burns until dawn",
+     "It becomes a snake and is dragged",
+     "It flies on falcon wings"
+    ],
+    "bonne": 2,
+    "explication": "There is no water to sail on in this region."
+   },
+   {
+    "q": "With whom does the sun unite at midnight?",
+    "choix": [
+     "Osiris",
+     "Set",
+     "Thoth",
+     "Hapi"
+    ],
+    "bonne": 0,
+    "explication": "This meeting gives the sun the strength to rise again."
+   },
+   {
+    "q": "Who blocks the way in the seventh hour?",
+    "choix": [
+     "Sokar",
+     "Mehen",
+     "Khepri",
+     "Apophis"
+    ],
+    "bonne": 3,
+    "explication": "He drinks up the water so that the boat cannot move."
+   },
+   {
+    "q": "In what form is the sun reborn at dawn?",
+    "choix": [
+     "A ram",
+     "A scarab",
+     "A jackal",
+     "A crocodile"
+    ],
+    "bonne": 1,
+    "explication": "Khepri is the sun of the morning."
+   }
+  ],
+  "sources": [
+   "The Amduat (tomb of Thutmose III, KV34)",
+   "The Book of Gates"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "field-of-reeds-life",
+  "chapitre": 5,
+  "titre": "Life in the Field of Reeds",
+  "accroche": "What comes after the judgement? Not clouds, but fields: blue water, tall barley, and work to do. So the Egyptians packed servants for the trip.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Fields Like Home, Only Better",
+    "texte": "The blessed dead could hope to live in the **Field of Reeds**. Its picture goes with **Spell 110** of the *Book of the Dead*: islands and canals, where the owner of the tomb ploughs, reaps, paddles a boat and greets the gods.\n\nIt is Egypt without its problems. One spell says that the barley there stands five cubits high, taller than any person.\n\nIt was not the only hope. The dead also wished to sail with **Ra**, to live near **Osiris**, or to leave the tomb by day and see the sun.\n\nThe dead arrive there with their families in mind, and some spells ask to meet them again."
+   },
+   {
+    "titre": "Getting There",
+    "texte": "The road crossed water, and there was a **ferryman**. In old spells he is difficult. He asks questions, and the traveller must wake him and name every part of the boat, as if each piece could speak.\n\nKnowledge opened the way. This is why spells were placed near the body: on coffins in the Middle Kingdom, on papyrus later.\n\nA person was made of several parts. The **ka** needed food offerings. The **ba**, a bird with a human head, could fly out and return. When all went well, the dead became an **akh**, a shining spirit."
+   },
+   {
+    "titre": "Here I Am",
+    "texte": "Fields need workers, and in Egypt people could be called up to dig canals and carry sand. The dead might be called up too.\n\nSo tombs contained small figures called **ushabtis**. **Spell 6** is written on many of them. If the owner is called to work, the figure must answer: '**Here I am**'.\n\nAt first one or two were enough. Later, some burials had one for every day of the year, with overseers holding whips to keep them busy. **Tutankhamun** had more than four hundred."
+   },
+   {
+    "titre": "Voices of Doubt",
+    "texte": "Not everyone was calm about death. In the *Dispute between a Man and His Ba*, a man tired of life longs for the west. His own soul argues back: burial brings tears, and even those with fine stone tombs are forgotten.\n\nThe ba tells him to enjoy the day. In the end it promises to stay with him whatever happens. The man's sadness is described with great respect.\n\nA harper's song goes further, saying that no one has come back to tell us how the dead are. Egyptian faith had room for questions."
+   }
+  ],
+  "a_retenir": [
+   "The Field of Reeds is an ideal Egypt with water, tall barley and farm work.",
+   "Its picture belongs to Spell 110 of the Book of the Dead.",
+   "The dead needed knowledge, for example to answer the ferryman.",
+   "Ushabtis are small figures that work in place of their owner.",
+   "Some Egyptian texts openly doubt what happens after death."
+  ],
+  "personnages": [
+   "osiris",
+   "ra"
+  ],
+  "histoires": [
+   "ferryman-of-the-dead",
+   "ushabti-answer",
+   "weary-man-and-his-ba"
+  ],
+  "quiz": [
+   {
+    "q": "What does the Field of Reeds look like?",
+    "choix": [
+     "A palace made of white clouds",
+     "A dark cave of stone",
+     "Farmland with tall barley",
+     "A city of gold in the desert"
+    ],
+    "bonne": 2,
+    "explication": "It is an improved version of Egypt itself."
+   },
+   {
+    "q": "What does an ushabti do?",
+    "choix": [
+     "It works in place of its owner",
+     "It weighs the heart in the great hall",
+     "It rows the sun boat",
+     "It guards the king's treasure"
+    ],
+    "bonne": 0,
+    "explication": "It steps forward when the dead person is called to work."
+   },
+   {
+    "q": "What must a traveller do for the ferryman?",
+    "choix": [
+     "Pay him with a gold ring",
+     "Beat him at a board game",
+     "Bring him a feather",
+     "Name the parts of the boat"
+    ],
+    "bonne": 3,
+    "explication": "In the old spells, knowing the names opens the way."
+   },
+   {
+    "q": "What does the ba look like?",
+    "choix": [
+     "A small servant made of clay",
+     "A bird with a human head",
+     "A black dog",
+     "A child on a lotus"
+    ],
+    "bonne": 1,
+    "explication": "It can fly out of the tomb and return."
+   },
+   {
+    "q": "Whom does the weary man argue with?",
+    "choix": [
+     "The ferryman",
+     "His ushabti",
+     "Osiris",
+     "His own ba"
+    ],
+    "bonne": 3,
+    "explication": "The text is a dialogue between a man and his soul."
+   }
+  ],
+  "sources": [
+   "Book of the Dead, Spells 6, 99, 109 and 110",
+   "The Dispute between a Man and His Ba, P. Berlin 3024",
+   "The Harper's Song from the Tomb of King Intef"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "apophis-the-enemy",
+  "chapitre": 5,
+  "titre": "Apophis, the Enemy of the Sun",
+  "accroche": "He has no temple, no priests who love him and no kind side. Every night he tries to stop the sun, and every night he loses.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Serpent in the Dark",
+    "texte": "**Apophis** is a gigantic snake who lives in the Duat and in the waters at the edge of the world. He wants the solar boat to stop. If it did, there would be no day, no harvest and no life.\n\nHe is the opposite of **Maat**, pure disorder. He is not a god of the dead and he does not judge anyone. He does not punish. He simply wants to undo.\n\nNearly every other power in Egypt received offerings, even the dangerous ones. Apophis received none."
+   },
+   {
+    "titre": "Where Did He Come From?",
+    "texte": "The oldest texts, the *Pyramid Texts*, mention hostile snakes but not Apophis by name. He appears clearly some centuries later, around the end of the third millennium BC.\n\nMost texts do not explain his birth. A very late one, carved at the temple of **Esna** in Roman times, says that he came from the spit of the goddess **Neith** in the first waters, and that he was 120 cubits long.\n\nSo even the enemy began inside creation. He was not there before everything."
+   },
+   {
+    "titre": "Defenders of the Boat",
+    "texte": "The crew of **Ra** fights back. **Set**, strongest of the gods, stands at the prow and stabs the snake with his spear. The murderer of Osiris is also the defender of the sun. In Egypt a god could be both.\n\nIn another picture, the sun is a great **cat** at Heliopolis. It cuts off the serpent's head with a knife under a sacred tree.\n\nIn the *Amduat*, **Isis** acts with magic, and the scorpion goddess **Serqet** helps to bind him. Defeating him takes strength, cunning and teamwork."
+   },
+   {
+    "titre": "The War in the Temple",
+    "texte": "Humans joined in. The **Bremner-Rhind papyrus**, copied in the fourth century BC, holds the *Book of Overthrowing Apophis*. It tells priests to make a wax snake and write the name on it. Then they must spit on it, trample it with the left foot, stab it and burn it.\n\nHis name was often written with little knives stuck into the snake sign, so that even the word could do no harm.\n\nYet Apophis is never finished for good. He will be back tomorrow night. Order, the Egyptians thought, is a task that must be done every day.\n\nSome modern writers link him with eclipses, when the sun seems to be swallowed. It is a tempting idea, but Egyptian texts say very little about eclipses, so it remains a guess."
+   }
+  ],
+  "a_retenir": [
+   "Apophis is the giant serpent who tries to stop the boat of the sun.",
+   "He received no offerings and stands for pure disorder.",
+   "He is not named in the Pyramid Texts; his birth from Neith's spit is a very late tradition.",
+   "Set defends Ra by spearing the serpent from the prow.",
+   "Priests fought him with rituals that destroyed wax images of the snake."
+  ],
+  "personnages": [
+   "apophis",
+   "ra",
+   "set",
+   "isis",
+   "serqet",
+   "maat",
+   "neith"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What does Apophis want?",
+    "choix": [
+     "To rule the dead with justice",
+     "To marry Neith",
+     "To drown the crocodiles",
+     "To stop the solar boat"
+    ],
+    "bonne": 3,
+    "explication": "Without the sun's journey, there would be no life."
+   },
+   {
+    "q": "Who spears the serpent from the prow of the boat?",
+    "choix": [
+     "Osiris",
+     "Set",
+     "Anubis",
+     "Khnum"
+    ],
+    "bonne": 1,
+    "explication": "The killer of Osiris is also the sun's strongest defender."
+   },
+   {
+    "q": "Where does the story of his birth from Neith's spit come from?",
+    "choix": [
+     "The oldest pyramid",
+     "A Greek play",
+     "The late temple of Esna",
+     "The tomb of Tutankhamun"
+    ],
+    "bonne": 2,
+    "explication": "It was carved in Roman times, very late in Egyptian history."
+   },
+   {
+    "q": "What did priests do with a wax figure of Apophis?",
+    "choix": [
+     "They stabbed and burned it",
+     "They wrapped it like a mummy",
+     "They fed it with honey",
+     "They carried it in a joyful parade"
+    ],
+    "bonne": 0,
+    "explication": "The Book of Overthrowing Apophis lists the steps."
+   },
+   {
+    "q": "Why does the fight never end?",
+    "choix": [
+     "Ra refuses to win",
+     "Set secretly lets him go free",
+     "Order must be renewed every day",
+     "The serpent has a twin"
+    ],
+    "bonne": 2,
+    "explication": "The Egyptians saw order as a daily task."
+   }
+  ],
+  "sources": [
+   "Bremner-Rhind papyrus, Book of Overthrowing Apophis",
+   "Coffin Texts, Spell 160, and Book of the Dead, Spells 17 and 108",
+   "The Amduat, seventh hour",
+   "Texts of the temple of Esna"
+  ],
+  "fiction": [
+   {
+    "work": "Gods of Egypt (2016)",
+    "type": "film",
+    "note": "Ra sails above the world and fights a monstrous Apophis every night, which is close to the ancient idea. The rest of the plot, about Horus and Set, is mostly invented."
+   }
+  ]
+ },
+ {
+  "id": "divine-pharaoh",
+  "chapitre": 6,
+  "titre": "The Pharaoh, a God on Duty",
+  "accroche": "He was called Horus, son of Ra and perfect god. He also fell ill, grew old and could be murdered. How did the Egyptians hold both ideas together?",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Horus on the Throne",
+    "texte": "The living king was **Horus**, and his dead father was **Osiris**. Each time the crown passed on, the myth happened again.\n\nHis official names said so. A full set had **five names**. The first called him Horus, and the last was introduced by '**Son of Ra**', a title that began in the Fourth Dynasty. The word **pharaoh** first meant 'great house', the palace, and only later the man.\n\nHis task was to keep **Maat**. In theory he alone served the gods in every temple. Priests did it in his place."
+   },
+   {
+    "titre": "Chosen by a God",
+    "texte": "Some rulers told stories to prove their right. The female king **Hatshepsut** had her divine birth shown on her temple walls: **Amun** visits her mother in the shape of the king, and **Khnum** shapes the child.\n\nThe *Dream Stela* stands between the paws of the great Sphinx. In it, prince **Thutmose** falls asleep in its shadow. The god promises him the crown if he clears away the sand.\n\nSuch texts are splendid and useful. Many scholars suspect that they answered doubts about who should rule."
+   },
+   {
+    "titre": "Hunger of a Dead King",
+    "texte": "After death, the king joined the gods, and early texts are not shy about it. In the pyramid of **Unas**, a passage now called the **Cannibal Hymn** says that the king hunts the gods, cooks them and eats their magic.\n\nIt is a picture of total power, not a report of a real meal.\n\nThe *Tale of Sinuhe* is gentler. When the old king dies, he flies up to the sky and joins the sun disk. **Sinuhe**, a courtier, panics at the news, flees abroad and spends his life longing to come home.\n\nKings also became heroes of adventure tales. In *The Taking of Joppa*, a general of Thutmose III hides soldiers in baskets to capture a city."
+   },
+   {
+    "titre": "The Human Under the Crown",
+    "texte": "So was the pharaoh a god? Scholars debate it. A common answer is that the **office** was divine and the man was not. He became sacred through crowning and rituals.\n\nAfter about thirty years a king celebrated the **Sed festival**, with a ritual run, to renew his strength. A god would hardly need that.\n\nCourt records show that plotters tried to kill **Ramesses III**. In tales, a farm boy like **Bata** can become king after many deaths and rebirths. The crown was eternal, but the head beneath it changed."
+   }
+  ],
+  "a_retenir": [
+   "The living king is Horus, and the dead king is Osiris.",
+   "The title Son of Ra became one of the king's five official names.",
+   "Hatshepsut and Thutmose IV used stories of divine choice to support their rule.",
+   "The Cannibal Hymn in the pyramid of Unas shows the dead king eating the gods' power.",
+   "Many scholars say that the office was divine, while the man was human."
+  ],
+  "personnages": [
+   "horus",
+   "osiris",
+   "ra",
+   "amun",
+   "khnum",
+   "hatshepsut",
+   "sinuhe",
+   "bata"
+  ],
+  "histoires": [
+   "dream-of-the-sphinx",
+   "king-who-ate-the-gods",
+   "two-brothers",
+   "sinuhe",
+   "taking-of-joppa"
+  ],
+  "quiz": [
+   {
+    "q": "Which god is the living king?",
+    "choix": [
+     "Horus",
+     "Osiris",
+     "Set",
+     "Ptah"
+    ],
+    "bonne": 0,
+    "explication": "His dead father is identified with Osiris."
+   },
+   {
+    "q": "What did the word pharaoh first mean?",
+    "choix": [
+     "Son of the falcon",
+     "Strong bull",
+     "Lord of the sand",
+     "Great house"
+    ],
+    "bonne": 3,
+    "explication": "It named the palace before it named the ruler."
+   },
+   {
+    "q": "What does the Sphinx ask Thutmose to do?",
+    "choix": [
+     "Build a new pyramid",
+     "Clear away the sand",
+     "Fight a serpent",
+     "Free the prisoners"
+    ],
+    "bonne": 1,
+    "explication": "In return, he is promised the crown."
+   },
+   {
+    "q": "What does the king do in the Cannibal Hymn?",
+    "choix": [
+     "He feeds the poor",
+     "He plays a board game with Thoth",
+     "He eats the gods and their magic",
+     "He runs a ritual race"
+    ],
+    "bonne": 2,
+    "explication": "It is an image of total power after death."
+   },
+   {
+    "q": "What was the Sed festival meant to do?",
+    "choix": [
+     "Celebrate the harvest",
+     "Renew the king's strength",
+     "Crown a new queen",
+     "Bury the old king"
+    ],
+    "bonne": 1,
+    "explication": "It normally came after about thirty years of rule."
+   }
+  ],
+  "sources": [
+   "Pyramid Texts, Utterances 273-274 (the Cannibal Hymn)",
+   "The birth scenes of Hatshepsut at Deir el-Bahari",
+   "The Dream Stela of Thutmose IV",
+   "The Tale of Sinuhe",
+   "The Judicial Papyrus of Turin"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "westcar-magicians",
+  "chapitre": 6,
+  "titre": "The Magicians of the Westcar Papyrus",
+  "accroche": "King Khufu, builder of the Great Pyramid, wants to hear a good story. His sons know several, and one of them knows a real magician.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A Papyrus without a Beginning",
+    "texte": "The **Westcar papyrus** is named after an English traveller and is now in **Berlin**. It was copied around the time of the Hyksos kings, about a thousand years after **Khufu**.\n\nIts first pages and its end are lost. What remains is a frame story: the sons of Khufu take turns telling their father about wonders worked by **lector priests** of the past.\n\nThis is literature, not history. It shows how later Egyptians imagined the great pyramid builders, with humour and a little malice.\n\nThe very first tale, set under King Djoser, is almost completely gone."
+   },
+   {
+    "titre": "A Crocodile and a Jewel",
+    "texte": "In one tale, a priest learns that his wife has a lover. He makes a small **crocodile of wax**. Thrown into the lake, it becomes real, seizes the man and holds him under water for seven days. The king sees it and judges the guilty.\n\nThe next is lighter. King **Sneferu** is bored, so twenty young women row him on the palace lake. One drops her turquoise fish pendant and refuses a new one. The priest **Djadjaemankh** folds one half of the lake on top of the other and picks up the jewel. The guilty are punished without mercy."
+   },
+   {
+    "titre": "Djedi",
+    "texte": "Prince **Hordedef** then offers a living wonder. **Djedi** is 110 years old. Every day he eats five hundred loaves and a shoulder of beef, and drinks a hundred jugs of beer. He can join a severed head back to its body.\n\nKhufu wants to test this on a prisoner. Djedi refuses: such a thing must not be done to people. He uses a goose, another bird and an ox instead, and all of them live again.\n\nIt is a striking moment. An old commoner tells the most powerful king in the world that there is a limit."
+   },
+   {
+    "titre": "Three Future Kings",
+    "texte": "Khufu asks about the secret chambers of **Thoth**. Djedi says that the eldest of three children, still in the womb of **Ruddedet**, will bring him the answer. They will be kings. Khufu's own line will end after his son and grandson.\n\nThe babies come. **Isis, Nephthys, Meskhenet, Heket** and **Khnum** arrive dressed as travelling musicians and help with the birth. They leave three crowns hidden in a sack of grain.\n\nThe three are the first kings of the **Fifth Dynasty**, who honoured Ra with sun temples. The real kings were not triplets."
+   }
+  ],
+  "a_retenir": [
+   "The Westcar papyrus is a set of tales told to King Khufu by his sons.",
+   "It was written about a thousand years after Khufu and is literature, not history.",
+   "Its wonders include a wax crocodile and a lake folded in half.",
+   "Djedi refuses to test his magic on a human being.",
+   "The last tale explains the birth of the first three kings of the Fifth Dynasty."
+  ],
+  "personnages": [
+   "khufu",
+   "djedi",
+   "ruddedet",
+   "thoth",
+   "isis",
+   "nephthys",
+   "meskhenet",
+   "heket",
+   "khnum",
+   "ra"
+  ],
+  "histoires": [
+   "wax-crocodile",
+   "boating-party-jewel",
+   "djedi-magician",
+   "birth-of-three-kings"
+  ],
+  "quiz": [
+   {
+    "q": "Who tells the stories to King Khufu?",
+    "choix": [
+     "His cooks",
+     "Greek visitors",
+     "His sons",
+     "The forty-two judges"
+    ],
+    "bonne": 2,
+    "explication": "The princes take turns, one tale after another."
+   },
+   {
+    "q": "What does the priest make out of wax?",
+    "choix": [
+     "A goose",
+     "A small boat",
+     "A sleeping lion",
+     "A crocodile"
+    ],
+    "bonne": 3,
+    "explication": "It becomes real when it touches the water."
+   },
+   {
+    "q": "How does Djadjaemankh find the lost pendant?",
+    "choix": [
+     "He folds the lake in half",
+     "He drains the lake with a pump",
+     "He sends a crocodile to fetch it",
+     "He asks Thoth in a dream"
+    ],
+    "bonne": 0,
+    "explication": "He lays one half of the water on top of the other."
+   },
+   {
+    "q": "What does Djedi refuse to do?",
+    "choix": [
+     "Eat at the king's table",
+     "Test his magic on a prisoner",
+     "Speak to Hordedef",
+     "Cut the head off a goose"
+    ],
+    "bonne": 1,
+    "explication": "He says that this must not be done to people."
+   },
+   {
+    "q": "Who are the three children of Ruddedet?",
+    "choix": [
+     "Future kings of the Fifth Dynasty",
+     "The sons of Horus",
+     "Builders of the great Sphinx",
+     "Three famous magicians"
+    ],
+    "bonne": 0,
+    "explication": "Djedi predicts that they will replace Khufu's line."
+   }
+  ],
+  "sources": [
+   "P. Westcar (P. Berlin 3033)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "setna-and-the-book",
+  "chapitre": 6,
+  "titre": "Setna and the Book of Thoth",
+  "accroche": "A prince who loves old writings breaks into a tomb to take a book written by a god. The dead owner is still there, and he likes to play board games.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Prince Who Read Old Walls",
+    "texte": "**Setna** was based on a real person: **Khaemwaset**, a son of **Ramesses II** and high priest of **Ptah** at Memphis, in the thirteenth century BC. He explored old monuments and restored the names on them. Some people today call him the first Egyptologist.\n\nA thousand years later, he had become the hero of adventure tales written in **demotic**, the everyday script of late Egypt. In them, he is learned, curious and not at all wise.\n\nThe tales mix horror, comedy and lessons about good behaviour."
+   },
+   {
+    "titre": "The Book at the Bottom of the River",
+    "texte": "In the tomb of prince **Naneferkaptah**, the ghost of his wife tells Setna their story. A book written by **Thoth** himself lay in the river at Coptos, in a nest of boxes, guarded by snakes and scorpions and an **undying serpent**.\n\nNaneferkaptah killed the serpent twice, and twice it came back to life. The third time he put sand between the two halves.\n\nWith the book he understood the birds and the fish. But Thoth was angry, and Ra gave him power over the thief. The couple's son, the wife and Naneferkaptah himself all drowned."
+   },
+   {
+    "titre": "Setna Does Not Listen",
+    "texte": "Setna still wants the book. He plays a board game against the ghost and loses three times, and each time he sinks deeper into the ground. A powerful amulet frees him, and he runs off with the roll.\n\nThen he meets **Tabubu**, a woman of dazzling beauty. She makes him sign away his property and even agree to the death of his children. When he reaches for her, he wakes up naked in the road. It was all a terrible vision.\n\nHis children are alive. Shaken, he returns the book and brings the bodies of the family together in one tomb. Many readers suspect that the dead prince had arranged it."
+   },
+   {
+    "titre": "The Wonderful Child",
+    "texte": "A second tale, known from a copy of Roman times, gives Setna a son, **Si-Osire**. The boy leads him through the land of the dead. There a rich man suffers, while a poor man sits near Osiris in fine linen. Deeds count, not funerals.\n\nLater a Nubian magician challenges Egypt to read a **sealed letter** without opening it. The twelve-year-old boy reads it and wins a duel of magic. Then he reveals that he is a great magician of the past, returned to help, and he vanishes.\n\nBoth tales agree on one point: some knowledge has a price."
+   }
+  ],
+  "a_retenir": [
+   "Setna is based on Khaemwaset, a real son of Ramesses II.",
+   "The Setna tales were written in demotic about a thousand years after his time.",
+   "Naneferkaptah takes the Book of Thoth from an undying serpent and loses his family.",
+   "Setna steals the book, suffers a terrible vision and brings it back.",
+   "Si-Osire shows his father that deeds matter more than a rich funeral."
+  ],
+  "personnages": [
+   "setna",
+   "naneferkaptah",
+   "thoth",
+   "undying-serpent",
+   "tabubu",
+   "si-osire",
+   "ptah",
+   "ra",
+   "osiris",
+   "ramesses"
+  ],
+  "histoires": [
+   "setna-book-of-thoth",
+   "si-osire-descent",
+   "sealed-letter"
+  ],
+  "quiz": [
+   {
+    "q": "Who was the real person behind Setna?",
+    "choix": [
+     "A Greek historian",
+     "A son of Ramesses II",
+     "The architect of Djoser",
+     "A king of Nubia"
+    ],
+    "bonne": 1,
+    "explication": "Khaemwaset was a high priest of Ptah who studied old monuments."
+   },
+   {
+    "q": "How does Naneferkaptah finally stop the serpent?",
+    "choix": [
+     "He puts sand between its halves",
+     "He sings it to sleep with a hymn",
+     "He burns it with natron",
+     "He traps it in a golden box"
+    ],
+    "bonne": 0,
+    "explication": "It had come back to life twice before."
+   },
+   {
+    "q": "What happens when Setna loses at the board game?",
+    "choix": [
+     "He grows older by a year",
+     "He forgets how to read spells",
+     "He sinks deeper into the ground",
+     "He turns into a statue"
+    ],
+    "bonne": 2,
+    "explication": "It happens three times before an amulet frees him."
+   },
+   {
+    "q": "What does the visit to the land of the dead teach Setna?",
+    "choix": [
+     "Only the kings of Egypt are judged by Osiris",
+     "The poor stay poor for ever",
+     "Books protect their owners",
+     "Deeds count more than a rich funeral"
+    ],
+    "bonne": 3,
+    "explication": "A poor man is honoured near Osiris, while a rich man suffers."
+   },
+   {
+    "q": "What is Si-Osire able to read?",
+    "choix": [
+     "The marks on an Apis bull",
+     "The hidden thoughts of Thoth",
+     "A letter that is still sealed",
+     "The stars on a coffin lid"
+    ],
+    "bonne": 2,
+    "explication": "He answers the challenge of a Nubian magician."
+   }
+  ],
+  "sources": [
+   "Setna I (P. Cairo 30646)",
+   "Setna II (P. British Museum 604)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "imhotep-the-wise",
+  "chapitre": 6,
+  "titre": "Imhotep, the Man Who Became a God",
+  "accroche": "He served a king and is linked to the first pyramid. More than two thousand years later, sick people came to sleep in his temple and dream of him.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Beside the King's Name",
+    "texte": "**Imhotep** lived in the 27th century BC, under King **Djoser** of the Third Dynasty. We know that he really existed because his name is carved on the base of a statue of the king, found at Saqqara.\n\nTo appear beside the king was a rare honour. His titles there make him one of the first men after the ruler, high priest of **Heliopolis** and a master of builders and sculptors.\n\nThat is nearly all that his own time tells us. Everything else was written later.\n\nA second inscription, scratched on a wall at the unfinished pyramid of the next king, Sekhemkhet, suggests that Imhotep lived longer than Djoser and went on working. We know nothing certain about his childhood, his face or his character."
+   },
+   {
+    "titre": "A Stairway of Stone",
+    "texte": "Djoser's tomb at Saqqara is the **Step Pyramid**, about 62 metres high, in six great steps. Before it, kings were buried under low buildings of mud brick. This was the first pyramid, and one of the first huge monuments in stone.\n\nImhotep is usually named as its architect. His titles make this likely, and later tradition agrees. The Egyptian priest **Manetho**, writing in the third century BC, credits him with inventing building in cut stone.\n\nNo text from Djoser's own time says it directly."
+   },
+   {
+    "titre": "From Scribe to Son of Ptah",
+    "texte": "Imhotep's fame grew slowly. A song from a royal tomb names him among the wise men whose words everyone repeats. No book by him has survived.\n\nIn the New Kingdom, scribes honoured him, and tradition says that they poured out a few drops of water for him before they wrote.\n\nIn the Late Period he became a real god, called son of **Ptah**. Bronze statuettes show him seated, with a smooth head and an open papyrus roll on his knees."
+   },
+   {
+    "titre": "The Healer",
+    "texte": "People now asked Imhotep for health and for children. The sick could sleep in his sanctuary, hoping for a healing dream. The Greeks identified him with their own god of medicine, **Asklepios**.\n\nYet nothing from his lifetime says that he was a doctor. The healer is the work of later faith.\n\nThe *Famine Stela* at Aswan, carved some 2,400 years after Djoser, also brings him in. When the Nile fails for seven years, Imhotep searches the old writings and points the king to **Khnum**.\n\nHis tomb has never been found. Many have looked for it at Saqqara."
+   }
+  ],
+  "a_retenir": [
+   "Imhotep really existed: his name is on a statue base of King Djoser.",
+   "He is usually seen as the architect of the Step Pyramid at Saqqara.",
+   "He was worshipped as a god and son of Ptah about two thousand years after his death.",
+   "The Greeks identified him with Asklepios, but no early text calls him a doctor.",
+   "His tomb has never been found."
+  ],
+  "personnages": [
+   "imhotep",
+   "ptah",
+   "khnum"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Which king did Imhotep serve?",
+    "choix": [
+     "Khufu",
+     "Ramesses II",
+     "Akhenaten",
+     "Djoser"
+    ],
+    "bonne": 3,
+    "explication": "He lived under the Third Dynasty."
+   },
+   {
+    "q": "How do we know that he really existed?",
+    "choix": [
+     "His mummy is in a Cairo museum",
+     "He signed a medical book",
+     "His name is on a royal statue base",
+     "Herodotus met his grandson"
+    ],
+    "bonne": 2,
+    "explication": "The base was found at Saqqara and dates from his lifetime."
+   },
+   {
+    "q": "Which building is linked with his name?",
+    "choix": [
+     "The Great Sphinx",
+     "The Step Pyramid",
+     "The temple of Karnak",
+     "The temple of Dendera"
+    ],
+    "bonne": 1,
+    "explication": "It was the first pyramid, with six steps."
+   },
+   {
+    "q": "Which god was he called the son of?",
+    "choix": [
+     "Ptah",
+     "Set",
+     "Amun",
+     "Sobek"
+    ],
+    "bonne": 0,
+    "explication": "Ptah was the great god of craftsmen at Memphis."
+   },
+   {
+    "q": "With which Greek god was he identified?",
+    "choix": [
+     "Apollo",
+     "Hermes",
+     "Dionysus",
+     "Asklepios"
+    ],
+    "bonne": 3,
+    "explication": "Both were asked for healing."
+   }
+  ],
+  "sources": [
+   "Statue base of Djoser (Cairo JE 49889)",
+   "The Harper's Song from the Tomb of King Intef",
+   "Famine Stela (Sehel Island, Aswan)",
+   "Manetho, History of Egypt (fragments)"
+  ],
+  "fiction": [
+   {
+    "work": "The Mummy (1999)",
+    "type": "film",
+    "note": "The villain, a high priest who returns from the dead, borrows the name Imhotep and nothing else. The real Imhotep was never cursed, and he was remembered as a wise man and a healer."
+   }
+  ]
+ },
+ {
+  "id": "egyptian-sources",
+  "chapitre": 7,
+  "titre": "How Do We Know Egyptian Myths?",
+  "accroche": "No Egyptian ever wrote 'the big book of our myths'. We have to put the stories together from tomb walls, coffins, spells and the notes of Greek visitors.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "Words for the Dead",
+    "texte": "The oldest long religious texts are the **Pyramid Texts**. They were carved inside the pyramid of King **Unas** around 2350 BC, and later in other royal pyramids.\n\nIn the Middle Kingdom, spells were written on the coffins of people outside the royal family: the **Coffin Texts**. From the New Kingdom on came the *Book of the Dead*, mostly on papyrus.\n\nThese are not storybooks. They are spells with a job to do. They mention myths in passing, because everybody was supposed to know them."
+   },
+   {
+    "titre": "Stories, Hymns and Stones",
+    "texte": "A few texts do tell stories. *The Contendings of Horus and Set* survives on one papyrus from the time of Ramesses V. The *Book of the Heavenly Cow* was carved in royal tombs.\n\nTemples add hymns and long inscriptions, many of them from Greek and Roman times.\n\nThe **Shabaka Stone** gives the creation story of Memphis. It claims to copy an old papyrus eaten by worms. Scholars once believed that the text was extremely ancient. Most now think that it was composed much later. Later still, the stone was reused, and part of the text was worn away.\n\nDifferent cities told creation in different ways, and nobody seems to have forced them to agree."
+   },
+   {
+    "titre": "Greek Visitors",
+    "texte": "The only complete story of the murder of **Osiris** comes from a Greek, **Plutarch**, writing around AD 100. Egyptian texts hint at the crime and avoid describing it. Perhaps writing it down felt dangerous.\n\n**Herodotus** visited Egypt in the fifth century BC, and **Diodorus** in the first. They are precious, but they did not read Egyptian, they relied on guides, and they gave the gods Greek names.\n\nSo it matters who is speaking. A detail found only in Plutarch may be old, late or changed for Greek readers."
+   },
+   {
+    "titre": "Lost and Found",
+    "texte": "The last known hieroglyphs were carved at **Philae** in AD 394. After that, the script could no longer be read.\n\nIn 1799 French soldiers found the **Rosetta Stone**, with the same decree in hieroglyphs, demotic and Greek. In 1822 **Jean-François Champollion** announced the key to the script, building on the work of others.\n\nOur picture is still uneven. Tombs in dry desert survive well. Towns and houses in the wet valley mostly do not. We know much about kings and death, and less about what a farmer told his children at night. We should say so honestly."
+   }
+  ],
+  "a_retenir": [
+   "There was never one single official book of Egyptian myths.",
+   "The Pyramid Texts, first carved for King Unas, are the oldest long religious texts.",
+   "The only complete story of the murder of Osiris comes from Plutarch, a Greek.",
+   "The Rosetta Stone and Champollion's work made hieroglyphs readable again.",
+   "Dry tombs survive better than houses, so our knowledge is uneven."
+  ],
+  "personnages": [
+   "osiris",
+   "horus",
+   "set",
+   "ptah"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Where were the Pyramid Texts first carved?",
+    "choix": [
+     "On the Rosetta Stone",
+     "In the pyramid of Unas",
+     "In the temple of Philae",
+     "On the great Sphinx"
+    ],
+    "bonne": 1,
+    "explication": "They date from around 2350 BC."
+   },
+   {
+    "q": "Who gives the only complete story of the murder of Osiris?",
+    "choix": [
+     "Champollion",
+     "King Shabaka",
+     "Plutarch",
+     "Unas"
+    ],
+    "bonne": 2,
+    "explication": "Egyptian texts only hint at the crime."
+   },
+   {
+    "q": "What do most scholars now think of the Memphis text on the Shabaka Stone?",
+    "choix": [
+     "It is younger than it claims",
+     "It is the oldest text in the world",
+     "It is a modern fake",
+     "It was written by Herodotus"
+    ],
+    "bonne": 0,
+    "explication": "The stone says that it copies an old papyrus, but its composition is now dated much later."
+   },
+   {
+    "q": "What made the Rosetta Stone so useful?",
+    "choix": [
+     "It lists all the kings of Egypt",
+     "It contains the whole Book of the Dead",
+     "It was written by Plutarch",
+     "It has the same decree in three scripts"
+    ],
+    "bonne": 3,
+    "explication": "The Greek part could be read and compared."
+   },
+   {
+    "q": "Why do we know less about the religion of farmers?",
+    "choix": [
+     "They had no gods of their own at all",
+     "Their houses have mostly disappeared",
+     "The law ordered them to keep it secret",
+     "The Greeks destroyed their books"
+    ],
+    "bonne": 1,
+    "explication": "Desert tombs survive much better than villages."
+   }
+  ],
+  "sources": [
+   "Pyramid Texts (pyramid of Unas)",
+   "The Contendings of Horus and Set, P. Chester Beatty I",
+   "Shabaka Stone (British Museum)",
+   "Plutarch, On Isis and Osiris",
+   "Rosetta Stone (196 BC)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "temples-and-priests",
+  "chapitre": 7,
+  "titre": "Temples and Priests: Serving the God at Home",
+  "accroche": "An Egyptian temple was not a place where crowds came to pray together. It was the house of a god, who had to be woken, washed, dressed and fed.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The House of the God",
+    "texte": "The usual word for a temple means '**house of the god**'. The owner lived there in a **statue**, kept in a small shrine in the darkest room.\n\nThe building led from light to shadow. After the great gate came an open court, then a hall of columns like a thicket of papyrus, then lower and darker rooms.\n\nMost people stayed outside or in the first court. A temple was also an estate, with fields, workshops, stores and many workers.\n\nAround the whole complex ran a high wall of mud brick. Some scholars compare the plan to creation itself: the dark shrine recalls the first mound, and the columns recall the plants growing around it in the marsh."
+   },
+   {
+    "titre": "Morning Service",
+    "texte": "Scenes in the temple of **Seti I** at **Abydos** show the daily ritual. At dawn a priest breaks the seal of the shrine and opens the doors. He greets the god, burns incense, cleans and dresses the statue, and offers food.\n\nThen he closes the shrine and wipes away his footprints.\n\nThe pictures always show the **king** doing this. In reality a priest took his place. The food was not wasted. After the god had enjoyed it, it was passed on to the staff."
+   },
+   {
+    "titre": "Part-Time and Pure",
+    "texte": "Many priests were not priests all year. They worked in **teams that took turns**, often one month in four, and then went home to other jobs. Full-time priests became more common in the New Kingdom.\n\nThey had to be **pure**. **Herodotus** says that they shaved their whole body every other day, washed twice each day and twice each night, and wore linen.\n\nWomen served too, above all as singers and musicians. At Thebes, the **God's Wife of Amun** became a very powerful office."
+   },
+   {
+    "titre": "Asking the God",
+    "texte": "Ordinary people had their own ways. They left small gifts, prayed at the outer walls, sometimes beside carved **ears** that helped the god to hear, and put questions to him during processions. The movement of the carried statue could mean yes or no.\n\nThe *Report of Wenamun* shows a temple's business abroad. **Wenamun** goes to Byblos to buy cedar for the boat of **Amun**. He is robbed, mocked and kept waiting.\n\nIt reads like a real report, but many scholars think it is a story. Either way, it shows a god whose name no longer opened every door."
+   }
+  ],
+  "a_retenir": [
+   "A temple was the house of a god, who lived there in a statue.",
+   "The daily service meant opening the shrine, cleaning, dressing and feeding the statue.",
+   "The king is shown doing the ritual, but priests replaced him.",
+   "Many priests worked in turns and had other jobs.",
+   "Ordinary people prayed at the outer parts and questioned the god during processions."
+  ],
+  "personnages": [
+   "amun",
+   "wenamun"
+  ],
+  "histoires": [
+   "wenamun"
+  ],
+  "quiz": [
+   {
+    "q": "What does the usual word for temple mean?",
+    "choix": [
+     "Hall of silence",
+     "School of scribes",
+     "House of the god",
+     "Place of the crowd"
+    ],
+    "bonne": 2,
+    "explication": "The god was thought to live there in a statue."
+   },
+   {
+    "q": "Who is always shown performing the ritual on the walls?",
+    "choix": [
+     "The king",
+     "The high priest's son",
+     "A Greek visitor",
+     "The cook of the god"
+    ],
+    "bonne": 0,
+    "explication": "In practice, priests acted in his place."
+   },
+   {
+    "q": "What happened to the food after the offering?",
+    "choix": [
+     "It was thrown into the Nile",
+     "It was locked in the shrine",
+     "It was sold to enemies",
+     "It was passed on to the staff"
+    ],
+    "bonne": 3,
+    "explication": "The god enjoyed it first, and then people ate it."
+   },
+   {
+    "q": "How did many priests organise their work?",
+    "choix": [
+     "By serving alone all their life",
+     "In teams that took turns",
+     "By lottery every morning",
+     "Only at night"
+    ],
+    "bonne": 1,
+    "explication": "They often served one month in four."
+   },
+   {
+    "q": "Why does Wenamun travel to Byblos?",
+    "choix": [
+     "To find the lost chest of Osiris",
+     "To study Greek medicine",
+     "To hide from the king",
+     "To buy cedar for the boat of Amun"
+    ],
+    "bonne": 3,
+    "explication": "The sacred boat needed good wood from abroad."
+   }
+  ],
+  "sources": [
+   "Daily ritual scenes, temple of Seti I at Abydos",
+   "Herodotus, Histories 2.37",
+   "The Report of Wenamun, P. Moscow 120"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "egyptian-festivals",
+  "chapitre": 7,
+  "titre": "Festivals: When the Gods Came Out",
+  "accroche": "Most days, the gods stayed hidden in the dark. On feast days they travelled in golden boats, and the whole town came to watch, drink and sing.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The God Leaves Home",
+    "texte": "The statue of a god normally stayed out of sight. A **festival** changed that. Priests lifted a model **boat** onto their shoulders, with the statue in a covered shrine on it.\n\nPeople could now come close, even if the god stayed behind curtains. They cheered, asked questions and hoped for a sign.\n\nTemples carved **calendars** of their feasts on the walls, with exact lists of bread, beer and meat. This is one reason why we know the dates so well. We know much less about how it felt. Songs, jokes and prayers in the street were rarely written down."
+   },
+   {
+    "titre": "Opet: The King Renewed",
+    "texte": "At Thebes, the **Opet** festival took place during the flood, when farmers could not work the fields. **Amun**, **Mut** and their son **Khonsu** went from **Karnak** to **Luxor**, nearly three kilometres away.\n\nUnder Thutmose III it lasted 11 days. Under Ramesses III it reached 24, and later 27.\n\nInside Luxor temple, hidden from the crowd, the king met Amun and his royal power was renewed. The details are uncertain, because the walls show offerings and boats rather than explain the secret."
+   },
+   {
+    "titre": "A Night with the Dead",
+    "texte": "In the **Beautiful Festival of the Valley**, Amun crossed the Nile to the west bank, the side of the tombs. Families visited their dead, brought flowers and food, and drank together at the graves.\n\nIn the month of **Khoiak**, Egypt remembered the death and return of **Osiris**. Priests made small figures of him from earth and **grain**, and watered them until green shoots appeared.\n\nIn the ritual songs, two women took the parts of **Isis** and **Nephthys**, weeping for their brother.\n\nSuch customs show that death was not the end of family life. The living and the dead could still share a meal, at least for one night each year."
+   },
+   {
+    "titre": "Drinking for the Goddess",
+    "texte": "Some feasts were loud. A **festival of drunkenness** celebrated the calmed goddess, **Hathor** or another Eye of Ra. Getting drunk was part of worship, a way to come closer to her.\n\nAt **Bubastis**, Herodotus describes boats full of singing pilgrims. At Sais, he says, people burned lamps around their houses all night.\n\nOld habits can change and last. In Luxor today, boats are carried in the feast of a Muslim holy man, Abu el-Haggag. Many people see an echo of Opet there. The link is attractive, but hard to prove."
+   }
+  ],
+  "a_retenir": [
+   "On feast days, the hidden statue of a god travelled in a carried boat.",
+   "Opet brought Amun, Mut and Khonsu from Karnak to Luxor and renewed the king's power.",
+   "During the Festival of the Valley, families visited the tombs of their dead.",
+   "In Khoiak, figures of Osiris made of earth and grain were watered until they sprouted.",
+   "Temple calendars give us precise dates and lists of offerings."
+  ],
+  "personnages": [
+   "amun",
+   "mut",
+   "khonsu",
+   "osiris",
+   "isis",
+   "nephthys",
+   "hathor",
+   "bastet"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "How did a god usually travel during a festival?",
+    "choix": [
+     "On the back of an elephant",
+     "In a chariot driven by the queen",
+     "Inside a sealed coffin",
+     "In a model boat carried by priests"
+    ],
+    "bonne": 3,
+    "explication": "The statue stood in a covered shrine on the boat."
+   },
+   {
+    "q": "Between which two temples did the Opet festival move?",
+    "choix": [
+     "Memphis and Sais",
+     "Karnak and Luxor",
+     "Abydos and Dendera",
+     "Philae and Esna"
+    ],
+    "bonne": 1,
+    "explication": "They are nearly three kilometres apart at Thebes."
+   },
+   {
+    "q": "What did families do at the Festival of the Valley?",
+    "choix": [
+     "They crowned a new priest",
+     "They hunted crocodiles",
+     "They visited the tombs of their dead",
+     "They planted barley on the pyramids"
+    ],
+    "bonne": 2,
+    "explication": "They brought flowers and food and drank together there."
+   },
+   {
+    "q": "What were the Khoiak figures of Osiris made of?",
+    "choix": [
+     "Earth and grain",
+     "Gold and turquoise",
+     "Wax and honey",
+     "Wood and ivory"
+    ],
+    "bonne": 0,
+    "explication": "Green shoots showed that life was returning."
+   },
+   {
+    "q": "Why was drinking part of some feasts?",
+    "choix": [
+     "The water of the Nile was forbidden all year",
+     "It was a punishment for priests",
+     "It brought people closer to the goddess",
+     "The king had to drink alone"
+    ],
+    "bonne": 2,
+    "explication": "The festival celebrated the calming of an Eye of Ra."
+   }
+  ],
+  "sources": [
+   "Opet scenes in Luxor temple",
+   "Festival calendar of Ramesses III at Medinet Habu",
+   "The Lamentations of Isis and Nephthys",
+   "Herodotus, Histories 2.59-62"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "akhenaten-and-aten",
+  "chapitre": 7,
+  "titre": "Akhenaten and the One Sun",
+  "accroche": "A king decides that only one god deserves worship: the disk of the sun. Within a few years of his death, Egypt begins to erase him.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "The Dazzling Disk",
+    "texte": "The **Aten** is the visible disk of the sun. The word was old, and the king's father, Amenhotep III, already liked it.\n\n**Amenhotep IV** came to the throne around 1350 BC. In about his fifth year he changed his name, which meant 'Amun is satisfied', to **Akhenaten**.\n\nHe left Thebes and built a new capital, **Akhetaten**, 'Horizon of the Aten', now called **Amarna**. Artists showed the Aten as a disk with long rays that end in little hands and hold out life to the king and his wife **Nefertiti**."
+   },
+   {
+    "titre": "A Hymn to Light",
+    "texte": "The *Great Hymn to the Aten* was carved in the Amarna tomb of the courtier **Ay**. It praises a god who makes the chick speak inside the egg and gives each people its own language and skin.\n\nWhen the disk sets, the world is dark, as if dead. When it rises, everyone wakes and works.\n\nThere is no battle with Apophis here, no Osiris and no family of gods. The hymn also says that only the king truly knows the Aten. Some lines resemble **Psalm 104** in the Bible. How that happened is debated.\n\nThe words are often said to be by the king himself. That is possible, but nobody can prove it."
+   },
+   {
+    "titre": "Closing the Doors",
+    "texte": "At some point the king turned against other gods, above all **Amun**. Workers cut his name out of walls all over the country, and sometimes even the plural word 'gods'.\n\nWas this the first **monotheism**, belief in one single god? Scholars disagree. Some say yes. Others say that he worshipped one god without denying all the rest, or that the royal couple were themselves almost divine.\n\nIn the houses of Amarna, archaeologists have found amulets of **Bes** and **Taweret**. Many people had clearly not given up their old protectors."
+   },
+   {
+    "titre": "The Return of the Gods",
+    "texte": "Akhenaten died after about seventeen years as king. The boy king Tutankhaten soon became **Tutankhamun**. His *Restoration Stela* says that the temples had fallen into ruin and that the gods had turned their backs on Egypt.\n\nThis is the voice of the winning side, so it must be read with care. Later kings pulled down Akhenaten's buildings and left his name off their lists. One text calls him 'the enemy of Akhetaten'.\n\nPeople have since made him a prophet, a dreamer or a tyrant. The evidence does not settle it."
+   }
+  ],
+  "a_retenir": [
+   "Akhenaten raised the Aten, the disk of the sun, above all other gods.",
+   "He built a new capital, Akhetaten, now called Amarna.",
+   "The name of Amun was cut out of monuments.",
+   "Scholars debate whether this was real monotheism.",
+   "Under Tutankhamun the old cults were restored, and Akhenaten was later erased."
+  ],
+  "personnages": [
+   "akhenaten",
+   "aten",
+   "amun",
+   "bes",
+   "taweret"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What is the Aten?",
+    "choix": [
+     "The disk of the sun",
+     "The full moon",
+     "The flood of the Nile",
+     "A sacred bull"
+    ],
+    "bonne": 0,
+    "explication": "Artists gave it long rays ending in small hands."
+   },
+   {
+    "q": "What is the modern name of Akhenaten's capital?",
+    "choix": [
+     "Karnak",
+     "Saqqara",
+     "Philae",
+     "Amarna"
+    ],
+    "bonne": 3,
+    "explication": "In its own time it was called Akhetaten, 'Horizon of the Aten'."
+   },
+   {
+    "q": "Which god's name was attacked above all?",
+    "choix": [
+     "Bes",
+     "Amun",
+     "Thoth",
+     "Hapi"
+    ],
+    "bonne": 1,
+    "explication": "It was cut out of walls all over the country."
+   },
+   {
+    "q": "What do finds in the houses of Amarna suggest?",
+    "choix": [
+     "Nobody ever lived in the city",
+     "Everyone worshipped Apophis",
+     "Many people kept their old gods",
+     "The people had no religion"
+    ],
+    "bonne": 2,
+    "explication": "Amulets of Bes and Taweret were found there."
+   },
+   {
+    "q": "How should we read the Restoration Stela?",
+    "choix": [
+     "As a neutral and exact report",
+     "As the voice of the winning side",
+     "As a letter by Akhenaten",
+     "As a Greek comedy"
+    ],
+    "bonne": 1,
+    "explication": "It describes the earlier reign as a disaster."
+   }
+  ],
+  "sources": [
+   "The Great Hymn to the Aten (tomb of Ay, Amarna)",
+   "The boundary stelae of Akhetaten",
+   "The Restoration Stela of Tutankhamun"
+  ],
+  "fiction": [
+   {
+    "work": "Akhnaten (1984)",
+    "type": "music",
+    "note": "This opera by Philip Glass follows the king from his crowning to his fall. It sings texts in ancient languages and includes a hymn to the Aten based on the real one."
+   },
+   {
+    "work": "Assassin's Creed Origins: The Curse of the Pharaohs (2018)",
+    "type": "game",
+    "note": "Akhenaten returns as a dead king to fight, in a dreamlike world of the Aten. The setting is inspired by Amarna; the curse belongs to modern legend, not to Egyptian belief."
+   }
+  ]
+ },
+ {
+  "id": "sacred-animals",
+  "chapitre": 7,
+  "titre": "Sacred Animals: Bulls, Cats and Ibises",
+  "accroche": "Greek visitors laughed: these people worship cats! The truth is stranger and more interesting, and it left millions of mummies in the sand.",
+  "duree": 5,
+  "sections": [
+   {
+    "titre": "A God in an Animal",
+    "texte": "Egyptians did not think that every cow or cat was a god. An animal could be an **image** of a god, a sign of the god's power, or a chosen body in which part of the god was present.\n\nThe falcon's height and sight speak of **Horus**. The ibis, picking with its curved bill, suits **Thoth**, lord of writing. The jackal of the desert edge belongs to **Anubis**.\n\nA god could have several shapes, and none was the whole truth. The animal head on a human body is a way of writing a character.\n\nWhich animals were honoured also changed from one city to the next."
+   },
+   {
+    "titre": "Apis, the Living Bull",
+    "texte": "The most famous sacred animal was the **Apis** bull of **Memphis**, the herald of **Ptah**. There was only one at a time. Priests searched for a calf with special marks. Herodotus speaks of a black coat and a white sign on the forehead.\n\nApis lived in comfort, and people asked him questions. When he died, he was mourned and embalmed. He joined Osiris as Osiris-Apis.\n\nThe bulls were buried at Saqqara, in the **Serapeum**. **Auguste Mariette** explored it from 1850 and found huge stone coffins. Mothers of the Apis bulls were honoured too, and had their own burial place at Saqqara."
+   },
+   {
+    "titre": "Did Cambyses Kill Apis?",
+    "texte": "Herodotus tells how the Persian king **Cambyses**, conqueror of Egypt, stabbed the Apis in the thigh and later went mad. It is a gripping scene.\n\nEgyptian evidence points elsewhere. An inscription shows Cambyses paying for the burial of an Apis in 524 BC, with a fine stone coffin, like a proper pharaoh. Many historians now doubt the crime. Priests who disliked him may have spread the tale.\n\nIt is a good lesson: when a story and an object disagree, we must ask who is speaking, and why."
+   },
+   {
+    "titre": "Millions of Mummies",
+    "texte": "In the last centuries BC, visitors to temples bought **mummified animals** as gifts for the gods: cats for **Bastet**, ibises for Thoth, falcons, dogs, crocodiles. They number in the millions.\n\nMany were bred for this and killed young. Scans show that some bundles hold only a few bones, or no animal at all. Was this fraud, or was a small part enough? Scholars debate it.\n\nYet **Diodorus** says that he saw a crowd kill a Roman who had killed a cat. Love for the living animal and trade in dead ones existed side by side."
+   }
+  ],
+  "a_retenir": [
+   "A sacred animal was an image or a chosen body of a god, not simply a god itself.",
+   "The Apis bull of Memphis was linked to Ptah, and there was only one at a time.",
+   "Herodotus says that Cambyses killed the Apis, but Egyptian evidence makes this doubtful.",
+   "Millions of animal mummies were given to the gods in the later periods.",
+   "Some animal mummies contain only a few bones or no animal at all."
+  ],
+  "personnages": [
+   "apis",
+   "ptah",
+   "osiris",
+   "horus",
+   "thoth",
+   "anubis",
+   "bastet"
+  ],
+  "histoires": [
+   "apis-and-cambyses"
+  ],
+  "quiz": [
+   {
+    "q": "How did Egyptians see sacred animals?",
+    "choix": [
+     "As ordinary food for priests",
+     "As enemies of the gods",
+     "As images or chosen bodies of a god",
+     "As dead kings living in disguise"
+    ],
+    "bonne": 2,
+    "explication": "Not every cat or cow was a god."
+   },
+   {
+    "q": "Which god is the Apis bull linked with?",
+    "choix": [
+     "Set",
+     "Sobek",
+     "Khonsu",
+     "Ptah"
+    ],
+    "bonne": 3,
+    "explication": "Both belong to Memphis."
+   },
+   {
+    "q": "Why do historians doubt that Cambyses killed the Apis?",
+    "choix": [
+     "He paid for the burial of an Apis",
+     "Herodotus never mentions his name",
+     "The Persians had no knives",
+     "Apis bulls never died"
+    ],
+    "bonne": 0,
+    "explication": "The object tells a different story from the Greek author."
+   },
+   {
+    "q": "What do scans of some animal mummies show?",
+    "choix": [
+     "Hidden gold coins",
+     "Few bones, or no animal at all",
+     "Letters from Diodorus",
+     "Living seeds in every one"
+    ],
+    "bonne": 1,
+    "explication": "Scholars debate whether this was fraud or accepted practice."
+   },
+   {
+    "q": "What does Diodorus say he saw?",
+    "choix": [
+     "A crowd killing a man over a cat",
+     "A cat crowned as king of Egypt",
+     "The burial of Cambyses",
+     "A bull swimming to Greece"
+    ],
+    "bonne": 0,
+    "explication": "It shows how strong feelings about cats could be."
+   }
+  ],
+  "sources": [
+   "Herodotus, Histories 2.65-67 and 3.27-29",
+   "Diodorus Siculus, Library of History 1.83",
+   "Apis burial inscriptions of the Serapeum (524 BC)"
+  ],
+  "fiction": []
+ }
+]

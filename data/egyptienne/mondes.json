@@ -1,0 +1,247 @@
+[
+ {
+  "id": "sky-of-nut",
+  "nom": "The Sky of Nut",
+  "nom_norrois": "Pet",
+  "niveau": "haut",
+  "habitants": "Ra and his crew, the Moon, the stars and the blessed dead",
+  "description": "The sky is the body of **Nut**, arched over the earth and held up by **Shu**. It is also a river: the sun crosses it by boat from east to west. In other images it is a cow, and stars shine on her belly.\n\nEach evening Nut swallows the sun, and each morning she gives birth to it. The stars near the pole never set, so the Egyptians called them \"the ones who know no destruction\". The kings of the Old Kingdom hoped to join them after death.",
+  "personnages": [
+   "nut",
+   "shu",
+   "ra",
+   "khepri",
+   "atum",
+   "haroeris",
+   "khonsu",
+   "mehet-weret",
+   "thoth",
+   "maat"
+  ],
+  "lieux": [
+   "The boat of the day",
+   "The stars that never set",
+   "The eastern horizon"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "heliopolis",
+  "nom": "Heliopolis",
+  "nom_norrois": "Iunu",
+  "niveau": "milieu",
+  "habitants": "Atum, Ra, the Bennu and their priests",
+  "description": "**Heliopolis**, \"city of the sun\" in Greek, stood where the suburbs of Cairo are today. Its priests taught that **Atum** rose here on the first mound, and that he made the family of nine gods, the Ennead.\n\nThe benben stone recalled that first mound, and the **Bennu** heron perched on it. The black bull **Mnevis** lived beside the temple. The city supplied the model for obelisks, whose shining tips catch the first ray of the sun. Almost everything is gone, but one obelisk of King Senusret I is still standing.",
+  "personnages": [
+   "atum",
+   "ra",
+   "shu",
+   "tefnut",
+   "geb",
+   "nut",
+   "bennu",
+   "mnevis",
+   "imhotep"
+  ],
+  "lieux": [
+   "The benben stone",
+   "The obelisk of Senusret I",
+   "The persea tree of the sun cat"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "memphis",
+  "nom": "Memphis",
+  "nom_norrois": "Men-nefer",
+  "niveau": "milieu",
+  "habitants": "Ptah, Sekhmet, Nefertem, the Apis bull and the court of the first kings",
+  "description": "**Memphis** lies where the valley of the Nile opens into the Delta. Tradition says that **Menes** founded it on land won from the river. It was the capital of the pyramid builders, and it stayed a great city for three thousand years.\n\n**Ptah**, god of craftsmen, imagined the world here, according to the Shabaka Stone. The **Apis** bull lived near his temple. One of the temple's Egyptian names, Hut-ka-Ptah, probably gave the Greeks their word for the whole country: Aigyptos, Egypt.",
+  "personnages": [
+   "ptah",
+   "sekhmet",
+   "nefertem",
+   "apis",
+   "sokar",
+   "tatenen",
+   "menes",
+   "khufu",
+   "imhotep",
+   "setna",
+   "tabubu",
+   "astarte"
+  ],
+  "lieux": [
+   "The temple of Ptah",
+   "The Step Pyramid of Saqqara",
+   "The Serapeum, tomb of the Apis bulls"
+  ],
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins (2017)",
+    "type": "game",
+    "note": "Memphis is one of the great cities the player can explore."
+   }
+  ]
+ },
+ {
+  "id": "abydos",
+  "nom": "Abydos",
+  "nom_norrois": "Abdju",
+  "niveau": "milieu",
+  "habitants": "Osiris, the first kings and pilgrims",
+  "description": "**Abydos** is the holy city of **Osiris**. The first kings of Egypt were buried in its desert, and later Egyptians came to believe that one of those old tombs was the tomb of Osiris himself.\n\nEvery year a festival acted out his story: **Wepwawet** went in front, enemies were struck down, and the god travelled by boat to his tomb and came home in triumph. Thousands of families set up small stones along the road, so as to share in it forever. King Seti I built a splendid temple there.",
+  "personnages": [
+   "osiris",
+   "khentiamentiu",
+   "wepwawet",
+   "isis",
+   "nephthys",
+   "bes"
+  ],
+  "lieux": [
+   "The temple of Seti I",
+   "The Osireion",
+   "The royal tombs of Umm el-Qaab"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "thebes",
+  "nom": "Thebes",
+  "nom_norrois": "Waset",
+  "niveau": "milieu",
+  "habitants": "Amun, Mut, Khonsu, and the kings in their valley",
+  "description": "**Thebes** stands on both banks of the Nile, where Luxor is today. On the east bank, the living and the temples: Karnak, house of **Amun**, and Luxor, joined to it by an avenue of sphinxes.\n\nOn the west bank, the dead: the Valley of the Kings, the temple of **Hatshepsut**, and the village of the men who painted the royal tombs, under the eye of the cobra **Meretseger**. Homer sang of its hundred gates. At the Opet festival, the gods travelled in golden boats while the whole city feasted.",
+  "personnages": [
+   "amun",
+   "mut",
+   "khonsu",
+   "montu",
+   "hathor",
+   "meretseger",
+   "qetesh",
+   "reshef",
+   "hatshepsut",
+   "ramesses",
+   "wenamun"
+  ],
+  "lieux": [
+   "Karnak",
+   "The Valley of the Kings",
+   "The village of Deir el-Medina"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "chemmis",
+  "nom": "Chemmis",
+  "nom_norrois": "Akh-bity",
+  "niveau": "milieu",
+  "habitants": "Isis, the child Horus and Wadjet",
+  "description": "**Chemmis** is a hidden island among the papyrus marshes of the Delta, near the city of Buto. **Isis** hides there with her baby, **Horus**, while **Set** searches for them.\n\nThe reeds are thick, but they do not keep out hunger, snakes and scorpions. One day Isis comes back to find her child poisoned, and her cry stops the boat of the sun. Herodotus was told that the island floated. He went to look, saw palm trees and a temple, and noted honestly that it did not seem to move.",
+  "personnages": [
+   "isis",
+   "horus",
+   "wadjet",
+   "serqet",
+   "nephthys",
+   "thoth"
+  ],
+  "lieux": [
+   "The papyrus thickets",
+   "The nest of Horus",
+   "The oracle of Buto"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "duat",
+  "nom": "The Duat",
+  "nom_norrois": "Duat",
+  "niveau": "bas",
+  "habitants": "Osiris, the dead, gate guardians and Apophis",
+  "description": "The **Duat** is the hidden world that the sun crosses at night. It has a river, deserts, caves, lakes of fire and gates kept by guardians with knives. The sun spends twelve hours there, and each hour is a new country.\n\nIn the fourth hour the river turns to sand. In the sixth, **Ra** meets **Osiris**, and light comes back to both of them. In the seventh, **Apophis** attacks. Painters covered royal tombs with maps of this journey, because a king had to know the names of everyone he would meet.",
+  "personnages": [
+   "osiris",
+   "ra",
+   "anubis",
+   "apophis",
+   "sokar",
+   "mehen",
+   "wepwawet",
+   "hu-and-sia",
+   "babi",
+   "neha-her",
+   "medjed",
+   "shezmu",
+   "si-osire"
+  ],
+  "lieux": [
+   "The cave of Sokar",
+   "The Lake of Fire",
+   "The twelve gates of the night"
+  ],
+  "fiction": [
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "The Duat is a sea of sand crossed by boat, with the hero's heart on a pair of scales. The scales and the boat are Egyptian ideas, and the hospital corridors are not."
+   }
+  ]
+ },
+ {
+  "id": "hall-of-two-truths",
+  "nom": "The Hall of Two Truths",
+  "nom_norrois": "Wesekhet Maaty",
+  "niveau": "bas",
+  "habitants": "Osiris, forty-two judges, Anubis, Thoth and Ammit",
+  "description": "This is where the dead are judged. **Anubis** leads you in. Forty-two judges sit in rows, each from a different place in Egypt, and to each you must swear that you have not done one particular wrong: \"I have not stolen. I have not lied.\"\n\nThen your heart is placed on the scales, against the feather of **Maat**. **Thoth** writes, and **Ammit** waits. If the scales balance, you are declared \"true of voice\", and **Horus** takes you to **Osiris**. The scene comes from spell 125 of the Book of the Dead.",
+  "personnages": [
+   "osiris",
+   "maat",
+   "anubis",
+   "thoth",
+   "ammit",
+   "horus",
+   "shai",
+   "sons-of-horus",
+   "isis",
+   "nephthys",
+   "meskhenet"
+  ],
+  "lieux": [
+   "The great scales",
+   "The benches of the forty-two judges",
+   "The throne of Osiris"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "field-of-reeds",
+  "nom": "The Field of Reeds",
+  "nom_norrois": "Sekhet-Iaru",
+  "niveau": "bas",
+  "habitants": "The justified dead and the gods",
+  "description": "For those who pass the judgment, there is the **Field of Reeds**: Egypt, only better. The canals are full, the barley grows taller than a man, and nobody is ill. People plough, sow, harvest, eat, drink and love there.\n\nWork remains work, though, so the rich were buried with small figures, the ushabtis, who answer \"Here I am!\" when they are called to the fields. Spell 110 of the Book of the Dead draws a map of the place, with its islands and waterways. Texts often place it in the east, where the sun rises.",
+  "personnages": [
+   "osiris",
+   "ra",
+   "nehebkau",
+   "hathor",
+   "horus"
+  ],
+  "lieux": [
+   "The canals of spell 110",
+   "The Field of Offerings",
+   "The giant barley"
+  ],
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins: The Curse of the Pharaohs (2018)",
+    "type": "game",
+    "note": "This expansion lets you walk through a golden Field of Reeds with giant barley. The \"curse\" of the title is a modern legend."
+   }
+  ]
+ }
+]

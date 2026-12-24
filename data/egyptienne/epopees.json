@@ -1,0 +1,434 @@
+[
+ {
+  "id": "isis",
+  "nom": "Isis: the search for Osiris",
+  "sous": "A lost husband, fourteen pieces, one child",
+  "p": "nile",
+  "img": "perso:isis",
+  "intro": "You walk with **Isis**. Her brother Set has made her husband disappear, and nobody dares to tell her where. She has magic, patience and very good ears. Most of this road was written down by the Greek author **Plutarch**; the end of it is older and Egyptian.",
+  "fin": "Osiris does not come back to the land of the living. He becomes king of the dead, the first mummy, and the hope of everyone who dies after him. In the marshes a boy is growing up, and he already knows whose throne it is.",
+  "source": "Plutarch, On Isis and Osiris 13-18; Great Hymn to Osiris (Louvre C 286); Metternich Stela",
+  "e": [
+   {
+    "l": "coptos",
+    "titre": "The news",
+    "t": "At a feast, Set showed his guests a splendid chest, and promised it to anyone who fitted inside. Osiris lay down in it, and it fitted him perfectly. Set's friends nailed down the lid.",
+    "q": "How could Set be so sure of the size?",
+    "c": [
+     "He had measured Osiris in secret",
+     "The chest could stretch by magic",
+     "Nephthys had told him"
+    ],
+    "r": "There were seventy-two plotters, and a queen named Aso. They sealed the chest with molten lead and threw it into the Nile."
+   },
+   {
+    "l": "coptos",
+    "titre": "A lock of hair",
+    "t": "The news reaches Isis.",
+    "q": "What does she do first?",
+    "c": [
+     "She cuts off a lock of her hair and puts on mourning clothes",
+     "She goes to fight Set",
+     "She asks Ra to stop the sun until Osiris is found"
+    ],
+    "r": "Plutarch says that this happened at Coptos, and that the town took its name from her grief. Then she starts walking, and asks everyone she meets."
+   },
+   {
+    "l": "avaris",
+    "titre": "Near the sea",
+    "t": "In the Delta the river splits into many arms. The chest went down one of them. Nobody will say which.",
+    "q": "Who finally tells her?",
+    "c": [
+     "Some children",
+     "An old fisherman who has lost his nets",
+     "The crocodiles"
+    ],
+    "r": "They had seen Set's men at work. Since then, says Plutarch, the Egyptians listen to what children shout when they play, because it may be a prophecy."
+   },
+   {
+    "l": "byblos",
+    "titre": "The tree",
+    "t": "The chest has crossed the sea to Byblos, in Lebanon. A tree grew around it, so tall and beautiful that the king cut it down.",
+    "q": "Where is Osiris now?",
+    "c": [
+     "Inside a pillar that holds up the king's roof",
+     "In the king's new ship",
+     "Buried in the royal garden, under the roots of the tree"
+    ],
+    "r": "The king has no idea what his new pillar holds."
+   },
+   {
+    "l": "byblos",
+    "titre": "By the spring",
+    "t": "Isis sits down by a spring, and says nothing to anyone, except to the queen's maids.",
+    "q": "How does she get into the palace?",
+    "c": [
+     "She braids the maids' hair and leaves her perfume on them",
+     "She turns into a cat",
+     "She offers to buy the pillar"
+    ],
+    "r": "The queen notices the scent, sends for the stranger, and makes her the nurse of her baby son."
+   },
+   {
+    "l": "byblos",
+    "titre": "The baby in the fire",
+    "t": "Isis grows fond of the child. Every night she lays him in the fire, and flies around the pillar as a swallow, crying.",
+    "q": "Why the fire?",
+    "c": [
+     "To burn away everything in him that can die",
+     "To take revenge on the king",
+     "To light up the pillar, so that she can find the chest"
+    ],
+    "r": "The queen walks in and screams, and the spell breaks: the boy will be mortal after all. Isis says who she is, and asks for the pillar."
+   },
+   {
+    "l": "buto",
+    "titre": "Hunting by moonlight",
+    "t": "Isis brings the chest back to Egypt, hides it in a lonely place near Buto, and goes to see her son Horus, who in Plutarch is already born. Set is out hunting that night, and he finds it.",
+    "q": "What does he do with the body?",
+    "c": [
+     "He tears it into fourteen pieces and scatters them",
+     "He burns it",
+     "He hides it inside a pyramid"
+    ],
+    "r": "Fourteen is Plutarch's number. Egyptian lists differ from temple to temple."
+   },
+   {
+    "l": "fayum",
+    "titre": "Among the crocodiles",
+    "t": "She starts again. The channels are shallow, full of reeds and full of crocodiles.",
+    "q": "What does she travel in?",
+    "c": [
+     "A boat made of papyrus",
+     "The boat of Ra",
+     "A chest, like her husband's"
+    ],
+    "r": "Plutarch says that crocodiles never touch people in papyrus boats, out of respect for her. He does not say that he tried it."
+   },
+   {
+    "l": "abydos",
+    "titre": "The tombs",
+    "t": "She finds the pieces one after the other. Fish have eaten one of them, so she makes a copy of it.",
+    "q": "What does she do each time she finds a piece?",
+    "c": [
+     "She holds a burial there",
+     "She sews it onto the last one",
+     "She throws it to the fish, as an offering"
+    ],
+    "r": "That is why so many towns claimed to have the grave of Osiris. Abydos was the most famous, and pilgrims came there for centuries."
+   },
+   {
+    "l": "dendera",
+    "titre": "A shadow of feathers",
+    "t": "The older Egyptian hymn tells the end differently. Isis has found her husband, and he does not breathe. On the roof of the temple of Dendera, you can still see her above him.",
+    "q": "Which shape does she take?",
+    "c": [
+     "A bird of prey, giving him air with her wings",
+     "A cow with the sun between her horns",
+     "A cobra, to guard his forehead"
+    ],
+    "r": "She makes shade with her feathers and wind with her wings, and wakes him for a moment. That is how Horus is conceived."
+   },
+   {
+    "l": "chemmis",
+    "titre": "The sting",
+    "t": "Isis hides her baby in the marshes of Chemmis. One evening she comes back and finds Horus stiff and silent. Something has stung him.",
+    "q": "She cries out to the sky. What stops?",
+    "c": [
+     "The boat of the sun",
+     "The flood of the Nile",
+     "The heart of Set"
+    ],
+    "r": "The light will not move until the child is healed. Thoth comes down with the words that drive out the poison, and Horus breathes."
+   }
+  ]
+ },
+ {
+  "id": "ra",
+  "nom": "Ra: twelve hours of night",
+  "sous": "The sun goes underground every evening",
+  "p": "duat",
+  "img": "perso:ra",
+  "intro": "You take a place in the boat of **Ra**. He is old and tired, and it is evening. Ahead lie the twelve hours of the Duat. If the boat stops, there will be no morning.",
+  "fin": "Shu lifts the disk into the sky, and the doors of the Duat close behind it. On the river the first fishermen are pushing out their boats. None of them knows how close it was. Tonight it starts again.",
+  "source": "Amduat; Book of Gates; Book of the Dead, chapter 126",
+  "e": [
+   {
+    "l": "western-horizon",
+    "titre": "The first hour",
+    "t": "The sun slips behind the mountains of the west. Baboons sing to welcome the boat. The sun god no longer looks the way he does at noon.",
+    "q": "What does he look like in the Duat?",
+    "c": [
+     "A man with the head of a ram",
+     "A child with a finger in his mouth",
+     "A ball of fire that nobody can look at"
+    ],
+    "r": "The Egyptian word for a ram and the word for a soul, ba, sound the same. By night the sun is a soul in search of its body."
+   },
+   {
+    "l": "wernes",
+    "titre": "The green country",
+    "t": "In the second hour the river widens. This is Wernes, and it does not look like a land of the dead at all.",
+    "q": "What do the people there carry?",
+    "c": [
+     "Ears of grain",
+     "Stones, one for each lie they told",
+     "Oars"
+    ],
+    "r": "Ra gives them fields. For one hour they have his light. When the boat leaves, they weep."
+   },
+   {
+    "l": "rosetau",
+    "titre": "No more water",
+    "t": "In the fourth hour the river ends. A zigzag road goes down through the sand of Sokar, blocked by doors, among snakes with legs and wings.",
+    "q": "How does a boat cross a desert?",
+    "c": [
+     "It turns into a serpent, and is towed",
+     "The crew carry it on their backs",
+     "It waits for the flood"
+    ],
+    "r": "There is a head at each end, and the fire from its mouth opens the way."
+   },
+   {
+    "l": "rosetau",
+    "titre": "Total darkness",
+    "t": "It is so dark that even the sun god cannot see who lives here.",
+    "q": "How do they know that he is passing?",
+    "c": [
+     "They hear his voice",
+     "He rings a bell",
+     "They smell the incense burning on the boat"
+    ],
+    "r": "He speaks, and that is enough. In the Duat, a word at the right moment is worth more than a lamp."
+   },
+   {
+    "l": "cave-of-sokar",
+    "titre": "The narrow place",
+    "t": "The road squeezes past a mound. Under it, in an oval of sand, the falcon god Sokar stands on a serpent. The rope is tight, and everyone is pulling.",
+    "q": "Who comes out of the mound to help?",
+    "c": [
+     "A scarab",
+     "A lion",
+     "Set, with his spear"
+    ],
+    "r": "It is Khepri, the morning, reaching down into the night to help pull. The night is not half over, and dawn is already at work."
+   },
+   {
+    "l": "lake-of-fire",
+    "titre": "The lake",
+    "t": "Now there is a lake, and it burns. The boat goes past slowly.",
+    "q": "What happens to the good people who come here to drink?",
+    "c": [
+     "For them it is cool water",
+     "They must jump over it",
+     "A crocodile carries them across"
+    ],
+    "r": "Only the guilty burn in it. The Book of the Dead sets four baboons around such a lake, to judge who may pass."
+   },
+   {
+    "l": "hall-of-two-truths",
+    "titre": "The court of Osiris",
+    "t": "This hall comes from another book, the Book of Gates. Osiris sits on his throne at the top of the steps, with the scales before him. A little boat is carrying an animal away, and a monkey stands over it with a stick.",
+    "q": "Which animal?",
+    "c": [
+     "A pig",
+     "A cat",
+     "A donkey"
+    ],
+    "r": "It stands for the enemies of Osiris, and it is being shown the door. The scene was painted in the tomb of King Horemheb."
+   },
+   {
+    "l": "midnight-cave",
+    "titre": "Midnight",
+    "t": "The sixth hour is the deepest point. A body lies there, inside the circle of a serpent with many heads.",
+    "q": "Whose body does the sun god find?",
+    "c": [
+     "His own, which is also Osiris",
+     "The body of Apophis",
+     "The body of the first king of Egypt"
+    ],
+    "r": "Soul and body meet, and the light comes back. From here on, the serpent Mehen coils around Ra and does not leave him."
+   },
+   {
+    "l": "apophis-sandbank",
+    "titre": "The boat stops",
+    "t": "In the seventh hour the boat scrapes on sand. Apophis lies across the way, longer than any ship.",
+    "q": "What has he done to the river?",
+    "c": [
+     "He has drunk it",
+     "He has frozen it",
+     "He has set it on fire"
+    ],
+    "r": "Without water the boat cannot move, and without the boat there is no sun. He tries it every night."
+   },
+   {
+    "l": "apophis-sandbank",
+    "titre": "Words and ropes",
+    "t": "Nobody can row on sand.",
+    "q": "What makes the boat move again?",
+    "c": [
+     "The magic of Isis",
+     "A flood sent by Hapi",
+     "The crew push it with their oars"
+    ],
+    "r": "She speaks from the prow, and the boat slides forward. Then the scorpion goddess Serqet throws a rope around the serpent, and the knives do the rest."
+   },
+   {
+    "l": "eastern-horizon",
+    "titre": "Through the serpent",
+    "t": "The last hour. Ra and all his crew are old and grey. In front of them lies a huge serpent.",
+    "q": "How do they become young again?",
+    "c": [
+     "They pass through its body, from the tail to the mouth",
+     "They eat its heart",
+     "They bathe in its tears"
+    ],
+    "r": "They go in as old men and come out as children. Time runs backwards for the length of one snake."
+   },
+   {
+    "l": "eastern-horizon",
+    "titre": "Morning",
+    "t": "The sky turns red. At the end of the Book of Gates, two arms rise out of the dark water and lift the boat.",
+    "q": "Whose arms are they?",
+    "c": [
+     "The arms of Nun, the first water",
+     "The arms of Osiris",
+     "The arms of Geb, the earth"
+    ],
+    "r": "The oldest thing in the world carries the youngest. The sun is a scarab now, and its name is Khepri."
+   }
+  ]
+ },
+ {
+  "id": "horus",
+  "nom": "Horus: eighty years in court",
+  "sous": "A nephew, an uncle and one throne",
+  "p": "nile",
+  "img": "perso:horus",
+  "intro": "You stand beside **Horus**, son of Isis. His father's throne is empty, and his uncle Set wants it. The gods have been arguing about it for eighty years. This is a comedy as well as a myth: the gods behave rather badly.",
+  "fin": "Horus sits on the throne of his father, with the white crown on his head. From now on every king of Egypt will be called Horus while he lives, and Osiris when he dies. Isis cries out for joy, and Set has a new job in the sky.",
+  "source": "The Contendings of Horus and Set (Papyrus Chester Beatty I)",
+  "e": [
+   {
+    "l": "heliopolis",
+    "titre": "The hearing",
+    "t": "Shu and Thoth say that the throne must go from father to son. Most of the gods agree. The president of the court, the sun god, does not.",
+    "q": "Whom does he prefer?",
+    "c": [
+     "Set, because he is big and strong",
+     "Thoth, because he is wise",
+     "Nobody: he wants to keep the throne"
+    ],
+    "r": "He thinks that Horus is too young, and tells him that he has bad breath. The court has been stuck here for eighty years."
+   },
+   {
+    "l": "sais",
+    "titre": "A letter to Neith",
+    "t": "The gods write to Neith, the oldest and wisest goddess, and ask what to do.",
+    "q": "What does she answer?",
+    "c": [
+     "Give the throne to Horus, or the sky will fall",
+     "Cut Egypt in two",
+     "Let them race for it, once around the walls of Memphis"
+    ],
+    "r": "She also suggests a consolation prize for Set: twice his wealth, and two foreign goddesses, Anat and Astarte."
+   },
+   {
+    "l": "heliopolis",
+    "titre": "The sulk",
+    "t": "Babi the baboon stands up and tells the sun god that his shrine is empty: nobody worships him. The great god lies down on his back and will not speak.",
+    "q": "Who gets the trial moving again?",
+    "c": [
+     "Hathor, who makes him laugh",
+     "Sekhmet, who frightens him",
+     "Ptah, who builds him a new shrine"
+    ],
+    "r": "She walks in and lifts her dress in front of him. He laughs, gets up and goes back to work. The papyrus tells it quite calmly."
+   },
+   {
+    "l": "heliopolis",
+    "titre": "The ferryman",
+    "t": "Set refuses to speak while Isis is there. The court moves to an island, and Nemty the ferryman has orders not to carry any woman who looks like Isis. She arrives as an old woman.",
+    "q": "How does she change his mind?",
+    "c": [
+     "With a gold ring",
+     "With a loaf of bread",
+     "With tears"
+    ],
+    "r": "She did offer a cake first, and he was insulted. The gold did better. He will pay dearly for it: the gods cut off the front of his feet."
+   },
+   {
+    "l": "heliopolis",
+    "titre": "The beautiful widow",
+    "t": "On the island Isis becomes a beautiful young woman, and Set comes running. She tells him that her husband is dead, and that a stranger has taken the cattle that belong to her son.",
+    "q": "What does Set say?",
+    "c": [
+     "That it is a scandal: the son must inherit",
+     "That the stranger is right",
+     "That she should marry the stranger"
+    ],
+    "r": "Isis turns into a bird, flies up into an acacia and tells him that his own mouth has judged him. Set goes to complain to the sun god, in tears."
+   },
+   {
+    "l": "edfu",
+    "titre": "Three months under water",
+    "t": "Set proposes a contest. Both will become hippopotamuses, and the first to come up within three months loses. The tale names no place, but the walls of Edfu show Horus harpooning a hippopotamus. Isis throws a copper harpoon and hits Set. He cries out that he is her brother.",
+    "q": "What does she do?",
+    "c": [
+     "She lets him go",
+     "She pulls harder",
+     "She asks the court for permission"
+    ],
+    "r": "Horus is so angry that he cuts off his mother's head, and climbs the mountain with it. She turns into a statue of flint. She recovers; this is Egypt."
+   },
+   {
+    "l": "siwa",
+    "titre": "The sleeper in the oasis",
+    "t": "Horus falls asleep under a tree in an oasis. The tale does not say which one. Set finds him, tears out his eyes and buries them, and two lotus flowers grow there.",
+    "q": "How does Hathor heal Horus?",
+    "c": [
+     "With the milk of a gazelle",
+     "With the two lotus flowers",
+     "With water from the Nile"
+    ],
+    "r": "She puts it on the right eye, then on the left, and tells him to open them. Then she reports to the court, which is still in session."
+   },
+   {
+    "l": "sais",
+    "titre": "The boat race",
+    "t": "Set wants a race in boats of stone. He cuts the top off a mountain, and makes a boat of it.",
+    "q": "What does Horus do?",
+    "c": [
+     "He builds a boat of wood and covers it with plaster",
+     "He borrows the boat of Ra",
+     "He carves his boat out of ice"
+    ],
+    "r": "Set's boat sinks at once, in front of everybody. Set turns into a hippopotamus and wrecks the other one. Horus sails to Sais, to complain to Neith."
+   },
+   {
+    "l": "abydos",
+    "titre": "A letter from below",
+    "t": "At last Thoth suggests writing to Osiris, king of the dead. The answer is not polite. Osiris reminds the gods that he makes the grain that feeds them.",
+    "q": "What does he threaten to send?",
+    "c": [
+     "Messengers who are afraid of no god",
+     "A flood that never ends",
+     "Every dead man in Egypt, to vote"
+    ],
+    "r": "He adds that everyone, gods included, comes down to his country in the end. The court suddenly finds that it agrees with him."
+   },
+   {
+    "l": "memphis",
+    "titre": "The verdict",
+    "t": "Isis brings Set in chains. He admits that the throne belongs to Horus. Horus is crowned, and Ptah asks what is to become of Set.",
+    "q": "What does the sun god decide?",
+    "c": [
+     "Set will live with him, and thunder in the sky",
+     "Set will be thrown to Ammit",
+     "Set will be his brother's servant in the Duat"
+    ],
+    "r": "So the loudest god of all gets the storm. Other texts give him a place at the front of the sun boat, with a spear, against Apophis."
+   }
+  ]
+ }
+]

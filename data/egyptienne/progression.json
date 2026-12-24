@@ -1,0 +1,1504 @@
+{
+ "arbre": {
+  "nom": "The Ished Tree",
+  "intro": "In the temple of Heliopolis, Thoth and Seshat write the king's name on the leaves of the sacred ished tree, to give him endless years. Each leaf you earn carries your name.",
+  "noeuds": {
+   "r1a": {
+    "nom": "Seshat's Reed",
+    "desc": "+5% XP. Seshat, goddess of writing, notches a palm rib to count the years of the king."
+   },
+   "r1b": {
+    "nom": "Montu's Arm",
+    "desc": "+5% damage. Montu of Thebes is the falcon god of war, and kings boasted that they fought like him."
+   },
+   "r1c": {
+    "nom": "Hours of the Night",
+    "desc": "+1 second per question. The Egyptians divided the night into twelve hours, and Ra crosses them one by one (Amduat)."
+   },
+   "r2a": {
+    "nom": "House of Life",
+    "desc": "+5% XP. In the House of Life, beside the temple, scribes copied the sacred books."
+   },
+   "r2b": {
+    "nom": "Harpoon of Horus",
+    "desc": "+3% critical chance. On the walls of Edfu, Horus harpoons Set, who has turned into a hippopotamus."
+   },
+   "r2c": {
+    "nom": "Knot of Isis",
+    "desc": "+1 heart. A red amulet laid on the neck of the dead, so that the magic of Isis protects them (Book of the Dead, 156)."
+   },
+   "r3a": {
+    "nom": "Flesh of the Gods",
+    "desc": "+10% currency. When Ra grew old, his bones were silver, his flesh gold and his hair lapis lazuli (Book of the Heavenly Cow)."
+   },
+   "r3b": {
+    "nom": "The Raging Eye",
+    "desc": "+10% damage. Ra sent his Eye against the rebels, and only beer dyed red could stop her (Book of the Heavenly Cow)."
+   },
+   "r3c": {
+    "nom": "Voice of Sia",
+    "desc": "+1 Insight. Sia, who is Understanding itself, stands in the boat of Ra through the night (Book of Gates)."
+   },
+   "r4a": {
+    "nom": "Shai's Favour",
+    "desc": "+10% card luck. Shai is destiny: he stands beside the scales when the heart is weighed (Papyrus of Ani)."
+   },
+   "r4b": {
+    "nom": "Coils of Mehen",
+    "desc": "Shield: your first wrong answer in each fight costs no heart. The serpent Mehen wraps himself around Ra all night long (Book of Gates)."
+   },
+   "r4c": {
+    "nom": "The Five Days",
+    "desc": "+2 seconds per question. Thoth won light from the Moon in a game, and made five new days of it (Plutarch)."
+   },
+   "r5a": {
+    "nom": "Page of Thoth",
+    "desc": "+10% XP. One page of the Book of Thoth let a prince understand the birds, the fish and the beasts (First Tale of Setna)."
+   },
+   "r5b": {
+    "nom": "The Healed Eye",
+    "desc": "Second wind: every 5-hit combo heals 1 heart. Set tore out the Eye of Horus, and it was made whole again."
+   },
+   "r5c": {
+    "nom": "Heart Scarab",
+    "desc": "+1 heart. A green stone scarab tells the heart not to speak against its owner (Book of the Dead, 30B)."
+   },
+   "cap": {
+    "nom": "Seat in the Boat of Ra",
+    "desc": "+15% damage and +5% XP. In the Pyramid Texts the king climbs to the sky and takes his seat in the boat of the sun."
+   }
+  }
+ },
+ "boss_secret": {
+  "id": "nun",
+  "nom": "Nun",
+  "sous": "The Waters of Nun · Before the First Morning",
+  "cri": "I was here before the sun, before the gods, before the first word. One day everything will come back to me.",
+  "titre": "Walker on the First Waters",
+  "image": "perso:nun",
+  "intro": "Apophis is beaten every night, but he is not the end. Before the sun and the gods there was only Nun, the dark water without shore or bottom. In chapter 175 of the Book of the Dead, a dead man asks Atum how long he will live. For millions of years, says the god. Then Atum adds that he will destroy all he has made: the land will become water again, as it was in the beginning, and only he and Osiris will remain. Nun is not evil, and no ancient text tells of a fight against him. This last gate is the app's own idea: hold back the waters for one more morning.",
+  "source": "Book of the Dead, chapter 175 (Papyrus of Ani); Pyramid Texts, Utterance 486; Book of Gates, closing scene"
+ },
+ "pouvoirs": {
+  "sekhmet": {
+   "type": "rage",
+   "nom": "Taste of Blood",
+   "desc": "In the Book of the Heavenly Cow she wades in blood and is glad of it, so below half health she attacks faster and you lose 3 seconds per question."
+  },
+  "set": {
+   "type": "illusion",
+   "nom": "Shape of the Hippopotamus",
+   "desc": "In the Contendings, Set turns into a hippopotamus as soon as he starts to lose, so nothing stays in place: the answers shuffle once, 1.5 seconds after they appear."
+  },
+  "maga": {
+   "type": "armure",
+   "nom": "Hide of the Nile",
+   "desc": "A crocodile's back turns blades aside, and Egyptians fought Maga with spells instead, so your first 3 hits only do half damage."
+  },
+  "babi": {
+   "type": "malediction",
+   "nom": "Your Shrine Is Empty",
+   "desc": "With one insult Babi upset Ra so much that the sun god lay down on his back and the court broke up. He shouts at you too: every fourth question you have half the time."
+  },
+  "ammit": {
+   "type": "regen",
+   "nom": "A Heavy Heart",
+   "desc": "Ammit swallows the hearts that fail on the scales, so after you miss twice in a row she eats, and heals 15% of her health."
+  },
+  "undying-serpent": {
+   "type": "regen",
+   "nom": "Alive Again",
+   "desc": "Naneferkaptah killed this serpent twice and twice it came back, until he put sand between the two halves. After you miss twice in a row it heals 15% of its health."
+  },
+  "shezmu": {
+   "type": "illusion",
+   "nom": "Wine or Blood",
+   "desc": "Shezmu is both the god of the winepress and a butcher of the condemned, and you never know what is in the cup: the answers shuffle once, 1.5 seconds after they appear."
+  },
+  "apophis": {
+   "type": "malediction",
+   "nom": "The Stare",
+   "desc": "In chapter 108 of the Book of the Dead, the serpent turns his eyes on Ra and the whole boat stands still. Every fourth question his stare catches you, and you have half the time."
+  },
+  "nun": {
+   "type": "armure",
+   "nom": "Water without Shore",
+   "desc": "You cannot wound water, and Nun has no edge and no bottom, so your first 3 hits only do half damage."
+  }
+ },
+ "reliques": [
+  {
+   "id": "red-beer",
+   "nom": "A Jar of the Red Beer",
+   "boss": "sekhmet",
+   "tier": 0,
+   "desc": "To save what was left of mankind, Ra had seven thousand jars of beer dyed red and poured over the fields in the night. At dawn the goddess took it for blood, drank it all and forgot why she had come.",
+   "source": "Book of the Heavenly Cow",
+   "effet": {
+    "temps": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "c": "#b9683f",
+     "h": "#e6a56e",
+     "d": "#7d3a24",
+     "r": "#b3202b",
+     "p": "#f4a894",
+     "b": "#2f6fb5",
+     "t": "#6cc3cf"
+    },
+    "grid": [
+     "......oooo......",
+     ".....oppppo.....",
+     "....oprrrrpo....",
+     "....ohcccdrro...",
+     ".....ohcdooro...",
+     ".....ohcdooro...",
+     "....ohcccdoro...",
+     "...ohccccddoro..",
+     "..ohccccccddoo..",
+     "..otbtbtbtbdoro.",
+     "..obtbtbtbtdoo..",
+     "..ohccccccddoro.",
+     "..ohcccccdddoro.",
+     "...ohccccddo.o..",
+     "....oohcdoo.....",
+     "......ooo......."
+    ]
+   }
+  },
+  {
+   "id": "uraeus",
+   "nom": "The Uraeus",
+   "boss": "sekhmet",
+   "tier": 3,
+   "desc": "The Eye of the creator went after his children, Shu and Tefnut. When she came back, another eye had taken her place, and she was furious. So he gave her a place on his face, to rule the whole land. Scholars see in her the uraeus, the rearing cobra on the brow of kings.",
+   "source": "Bremner-Rhind papyrus, Book of Overthrowing Apophis",
+   "effet": {
+    "dmg": 0.07
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "d": "#9a6418",
+     "r": "#c8382e",
+     "b": "#2b62b4",
+     "t": "#49b8b0",
+     "e": "#15110e",
+     "s": "#f0592f"
+    },
+    "grid": [
+     ".....ossro......",
+     "....ossrrro.....",
+     "....osrrrro.....",
+     ".....ohggdo.....",
+     "....ohggggeo....",
+     "....ohggegrro...",
+     "...ohrrggrrdo...",
+     "..ohgbbbbbbgdo..",
+     "..ohgtttttbgdo..",
+     "..ohgbbbbbbgdo..",
+     "...ohgttttgdo...",
+     "...ohgbbbbgdooo.",
+     "....ohgttgdoohgo",
+     "...oohgbbgdohgdo",
+     "..ohhggggggggdo.",
+     "..oggggddddddo.."
+    ]
+   }
+  },
+  {
+   "id": "chest-of-osiris",
+   "nom": "The Chest of Osiris",
+   "boss": "set",
+   "tier": 0,
+   "desc": "Set had it made in secret to the exact size of his brother and promised it, as a joke, to the guest who would fit. Osiris lay down in it. The plotters nailed the lid, sealed it with molten lead and gave it to the river. Only the Greek author Plutarch tells this scene.",
+   "source": "Plutarch, On Isis and Osiris 13",
+   "effet": {
+    "astuce": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "w": "#8a5428",
+     "h": "#c98a48",
+     "d": "#54301a",
+     "g": "#eebe45",
+     "b": "#2a63b0",
+     "t": "#50bdb8",
+     "l": "#aab3bd",
+     "m": "#6c7580"
+    },
+    "grid": [
+     "................",
+     "...oooooooooo...",
+     "..olllllllllmo..",
+     ".olhhhhhhhhhwmo.",
+     "olhgbgtgbgtgbwmo",
+     "olhhhhhhhhhhwwmo",
+     "omlmmlmmmlmmlmmo",
+     "ohlwwmwwwlwwmwdo",
+     "ohmbbbwggwbbbwdo",
+     "ohwbtbwggwbtbwdo",
+     "ohwbbbgggggbbwdo",
+     "ohwbtbwggwbtbwdo",
+     "ohwbbbwggwbbbwdo",
+     "ogggggggggggggdo",
+     ".oddooooooooddo.",
+     "..oo........oo.."
+    ]
+   }
+  },
+  {
+   "id": "copper-harpoon",
+   "nom": "The Harpoon of Isis",
+   "boss": "set",
+   "tier": 3,
+   "desc": "While Horus and Set fought under water as two hippopotamuses, Isis cast a copper harpoon and tied it to a line. Her first throw hit her own son. The second hit Set, but he called her sister, and she let him go.",
+   "source": "The Contendings of Horus and Set (Papyrus Chester Beatty I)",
+   "effet": {
+    "dmg": 0.07
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "c": "#d9753a",
+     "h": "#ffc08a",
+     "d": "#8f3f1c",
+     "w": "#8a5a2f",
+     "v": "#5a3718",
+     "r": "#e6d6a6",
+     "s": "#a48b56"
+    },
+    "grid": [
+     "............ohho",
+     ".........o.ohhco",
+     "........ohohhcdo",
+     "........ohhhcdo.",
+     ".....o..ohhcdo..",
+     "....ohoohhcdo...",
+     "....ohhhhcccdo..",
+     "....ohhhcdooo...",
+     ".....ohccddo....",
+     "....orrdooooo...",
+     "...owwvroorrro..",
+     "..owwvoorroooro.",
+     ".owwvo..oooorso.",
+     "owwvo....orsoo..",
+     "owvo.....orrso..",
+     ".oo.......ooo..."
+    ]
+   }
+  },
+  {
+   "id": "clay-egg",
+   "nom": "The Boatman's Egg",
+   "boss": "maga",
+   "tier": 0,
+   "desc": "A spell against crocodiles is spoken over an egg of clay. The man at the prow keeps it in his hand, and if anything comes up out of the river, he throws it on the water.",
+   "source": "Magical Papyrus Harris (British Museum EA 10042)",
+   "effet": {
+    "dmg": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "c": "#a8703f",
+     "h": "#e0ab72",
+     "d": "#6c4022",
+     "l": "#f3cf9b",
+     "b": "#2a63b0",
+     "t": "#6cc9d6",
+     "w": "#d8f4f4"
+    },
+    "grid": [
+     "......oooo......",
+     ".....ohhcco.....",
+     "....ohllhcco....",
+     "...ohllhhccdo...",
+     "...ohlhhcccdo...",
+     "..ohhhdddhccdo..",
+     "..ohhdhhhdccdo..",
+     "..ohhhddhhccdo..",
+     "..ohhcchddccdo..",
+     "..ohhcdddcccdo..",
+     "..ohhcccccdcdo..",
+     ".ooohcccccddooo.",
+     "owwoocccdddoowwo",
+     "wttwwtttttwwwttw",
+     "tbbttbbbbbtttbbt",
+     "obboobbbbbooobbo"
+    ]
+   }
+  },
+  {
+   "id": "potters-wheel",
+   "nom": "The Potter's Wheel of Khnum",
+   "boss": "maga",
+   "tier": 3,
+   "desc": "At Esna, hymns praise the ram god Khnum as a potter: he shapes gods, people and animals on his wheel, down to the bones, the skin and the breath in the nose.",
+   "source": "Hymns to Khnum, temple of Esna",
+   "effet": {
+    "coeur": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "c": "#c87a45",
+     "h": "#f0b27a",
+     "d": "#8a4a26",
+     "s": "#aeb0a6",
+     "k": "#15110e",
+     "t": "#dfe0d6",
+     "m": "#6e7068",
+     "w": "#7a4a24",
+     "g": "#eebe45",
+     "b": "#2a63b0"
+    },
+    "grid": [
+     ".....obbbbo.....",
+     "....obbccbbo....",
+     "....obkcckbo....",
+     "....obhccdbo....",
+     "....ogggggo.....",
+     "...ohhcccddo....",
+     "...ohohccodo....",
+     "...ohogggdo.....",
+     "....oohcdo......",
+     "....ohcocdo.....",
+     "..ooohcocdoooo..",
+     ".otttttttssssmo.",
+     ".otsssssssssmmo.",
+     "..ommmmmmmmmmo..",
+     "...ooohwwwooo...",
+     "...owwwwwwwwo..."
+    ]
+   }
+  },
+  {
+   "id": "sistrum",
+   "nom": "The Sistrum of Hathor",
+   "boss": "babi",
+   "tier": 0,
+   "desc": "A rattle with metal rods, often topped with the face of Hathor and her cow's ears. When Sinuhe came home after a life in exile, the royal children shook theirs and sang, asking the king to be kind to him.",
+   "source": "The Tale of Sinuhe",
+   "effet": {
+    "xp": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "d": "#9a6418",
+     "b": "#2b62b4",
+     "t": "#49b8b0",
+     "f": "#f2c890",
+     "k": "#1c1a2e",
+     "r": "#c8382e"
+    },
+    "grid": [
+     "....oohhggoo....",
+     "...ohhgoogddo...",
+     "..ohgoo..oogdo..",
+     "..ohgoooooogdo..",
+     ".ohhhhhhhhhhhgo.",
+     "..ohgotootogdo..",
+     ".ohhhhhhhhhhhgo.",
+     "..ohgoototogdo..",
+     "...ohgoooogdo...",
+     ".oobbhggggdbboo.",
+     "offbbfkffkfbbffo",
+     ".oobbffffffbboo.",
+     "..obbffrrffbbo..",
+     "...ootgggtooo...",
+     ".....ohgdo......",
+     ".....ohgdo......"
+    ]
+   }
+  },
+  {
+   "id": "eye-of-horus",
+   "nom": "The Eye of Horus",
+   "boss": "babi",
+   "tier": 3,
+   "desc": "Set tore it out, and it was healed. The Egyptians called it wedjat, the whole one, and wore it against every kind of harm. In the Book of the Dead it is Thoth who makes it whole; in the Contendings, Hathor uses the milk of a gazelle.",
+   "source": "Book of the Dead, chapter 17; The Contendings of Horus and Set",
+   "effet": {
+    "crit": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "b": "#1f3f8f",
+     "t": "#49b8b0",
+     "w": "#f6efdc",
+     "k": "#15110e",
+     "g": "#e8b63a",
+     "l": "#3d72cf"
+    },
+    "grid": [
+     "................",
+     "...ooooooooo....",
+     ".oollllllllboo..",
+     "olllbbbbbbbbbbo.",
+     "obooooooooooobbo",
+     ".oobbbbbbbbbooo.",
+     ".obwwwggkwwwbboo",
+     "obwwwggkkkwwwbbb",
+     ".obbwwgkkkwwbboo",
+     "..oobbbbbbbboo..",
+     "....otboootbo...",
+     "....otbo..otbo..",
+     "....otbo.oootbo.",
+     "....otboottootbo",
+     "....obo.otbootbo",
+     ".....o...otttbo."
+    ]
+   }
+  },
+  {
+   "id": "heart-scarab",
+   "nom": "The Heart Scarab",
+   "boss": "ammit",
+   "tier": 0,
+   "desc": "A scarab of green stone set in gold, laid on the chest of the mummy. The words cut under it speak to the heart itself: do not stand up against me as a witness, do not tip the scales.",
+   "source": "Book of the Dead, chapter 30B",
+   "effet": {
+    "temps": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "e": "#2f9e74",
+     "l": "#7be0ae",
+     "d": "#176048",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "a": "#a06a1c"
+    },
+    "grid": [
+     "....o..oo..o....",
+     "...ogooggoogo...",
+     "..ogohllldogo...",
+     "..ogolldddogo...",
+     "..oohleeeedoo...",
+     ".oghleeeeeedaoo.",
+     "ogolllleeeeedoao",
+     ".oohggggggggaoo.",
+     "ogglleegdeeddao.",
+     ".oolleegdeeddo..",
+     ".oolleegdeeddoo.",
+     "ogglleegdeeddaao",
+     "goolleegdeeddooa",
+     "o..oleegdeddo..o",
+     "....oeegdddo....",
+     ".....ogggoo....."
+    ]
+   }
+  },
+  {
+   "id": "feather-of-maat",
+   "nom": "The Feather of Maat",
+   "boss": "ammit",
+   "tier": 3,
+   "desc": "It lies on one side of the scales and your heart lies on the other. It is the sign of Maat, who is truth, justice and the right order of the world. A heart in balance goes on to Osiris.",
+   "source": "Book of the Dead, chapter 125 (Papyrus of Ani)",
+   "effet": {
+    "crit": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "w": "#fbf6e6",
+     "s": "#d5cdb4",
+     "g": "#e8b63a",
+     "d": "#9a6418",
+     "b": "#2b62b4"
+    },
+    "grid": [
+     "...oowwwwwoo....",
+     "..owwwwwwwwwo...",
+     ".owwwwwwwwwwso..",
+     ".owwswggggwwwso.",
+     "owwwwgwwwwwwsso.",
+     "owwwgwwwwswwsso.",
+     "owwsgwswwwswso..",
+     "owwwgswwwwsso...",
+     "owwwgwwswwso....",
+     ".owwgwswwwo.....",
+     ".owsgwwwso......",
+     ".owwgswwso......",
+     "..owgwsso.......",
+     "...ogsso........",
+     "..obgbo.........",
+     "...odo.........."
+    ]
+   }
+  },
+  {
+   "id": "turquoise-fish",
+   "nom": "The Fish Pendant",
+   "boss": "undying-serpent",
+   "tier": 0,
+   "desc": "Twenty young women were rowing King Sneferu across his lake when one of them lost a fish of green stone from her hair. She would not take another. So the priest Djadjaemankh folded one half of the lake over the other and picked it up from the bottom.",
+   "source": "Papyrus Westcar, third tale",
+   "effet": {
+    "xp": 0.05
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "t": "#3fc4bd",
+     "l": "#a8f2e4",
+     "d": "#1c7d86",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "a": "#9a6418",
+     "w": "#f6efdc",
+     "k": "#15110e"
+    },
+    "grid": [
+     ".....ohggo......",
+     "....ohoooao.....",
+     "....ogoooao.....",
+     ".....oggaoo.....",
+     "...oogghggao....",
+     "..ollllltttoo..o",
+     ".ollttllttttdoog",
+     "olwkltdltdttdgga",
+     "olkktltdltdtdgao",
+     "oltttltdltdtdgao",
+     "ohttdltdltdttgga",
+     ".ohttdttttttdooa",
+     "..ohhtttddddo..o",
+     "...ooggoggao....",
+     "....ogo.oao.....",
+     ".....o...o......"
+    ]
+   }
+  },
+  {
+   "id": "book-of-thoth",
+   "nom": "The Book of Thoth",
+   "boss": "undying-serpent",
+   "tier": 3,
+   "desc": "Thoth wrote it with his own hand and hid it in the river at Coptos, in a box of gold inside a box of silver, inside four more boxes, among snakes and scorpions. Naneferkaptah took it. He paid with his wife, his son and his own life.",
+   "source": "First Tale of Setna Khaemwaset",
+   "effet": {
+    "astuce": 1
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "p": "#e9d5a0",
+     "l": "#fbf0cc",
+     "s": "#b9985a",
+     "k": "#1d2f6e",
+     "r": "#c8382e",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "d": "#9a6418"
+    },
+    "grid": [
+     "ohhgooooooohhgo.",
+     "ohggggggggghgdo.",
+     "odlppppppppsddo.",
+     ".olkpkkpkppsoo..",
+     ".olpkppkpkpso...",
+     ".olkkpkpppkso...",
+     ".olppppppppso...",
+     ".olrpkpkkppso...",
+     ".olpkkppkpkso...",
+     ".olkppkpkkpso...",
+     ".olppppkpprpso..",
+     ".olkpkkprrrrso..",
+     "ohhgppppprrpgdo.",
+     "ohggggggggghgdo.",
+     "odgdooooooodgdo.",
+     ".ooo.......ooo.."
+    ]
+   }
+  },
+  {
+   "id": "great-cat-knife",
+   "nom": "The Knife of the Great Cat",
+   "boss": "apophis",
+   "tier": 0,
+   "desc": "On the night of the battle, Ra himself becomes a great cat beside the ished tree of Heliopolis. Painters show him holding the serpent's head down with one paw, and cutting it off with a knife in the other.",
+   "source": "Book of the Dead, chapter 17",
+   "effet": {
+    "crit": 0.04
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "f": "#c9ced4",
+     "l": "#f5f8fa",
+     "m": "#858d98",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "d": "#9a6418",
+     "b": "#2b62b4",
+     "r": "#c8382e"
+    },
+    "grid": [
+     "...........ooo..",
+     ".........oolllo.",
+     "........ollfflo.",
+     ".......olffffmo.",
+     "......olfffmmo..",
+     ".....olfmffmo...",
+     "....olfffmmo....",
+     "....olfmfmo.....",
+     "...olfffmo......",
+     "...olffmmo......",
+     "..ohhgfmo.......",
+     "..ohggddo.......",
+     ".obbgdoo........",
+     ".ohbbro.........",
+     "ohgdoro.........",
+     "ogdoorro........"
+    ]
+   }
+  },
+  {
+   "id": "spear-of-set",
+   "nom": "The Spear of Set",
+   "boss": "apophis",
+   "tier": 3,
+   "desc": "The murderer of Osiris is also the strongest guard in the boat of Ra. When Apophis swallows the river to stop the sun, Set strikes him with metal and makes him bring it all up again.",
+   "source": "Book of the Dead, chapter 108",
+   "effet": {
+    "dmg": 0.08
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "i": "#9fb0c4",
+     "l": "#eef6ff",
+     "m": "#5c6b80",
+     "w": "#7a3a24",
+     "v": "#4a2014",
+     "r": "#d9382c",
+     "p": "#ff8a5c",
+     "y": "#ffe066"
+    },
+    "grid": [
+     ".oo.........ooll",
+     "oyyo......ooliio",
+     ".oyyo....olliimo",
+     "..oyyo..olliimo.",
+     ".oyyyo.olliimmo.",
+     "oyyoo..oliiimo..",
+     ".oyo..olliimo...",
+     "..o...oliimmo...",
+     ".....orrimoooo..",
+     "....orwvro.oyyo.",
+     "...owwvorroyyo..",
+     "..owwvo.orpyyyo.",
+     ".owwvo..orpooyyo",
+     "owwvo....oroyyo.",
+     "wwvo......ooyo..",
+     "wvo.........o..."
+    ]
+   }
+  },
+  {
+   "id": "benben",
+   "nom": "The Benben",
+   "boss": "nun",
+   "tier": 0,
+   "desc": "The first solid thing in the world: a mound that rose out of the dark water, with Atum on top. Heliopolis kept a sacred stone of that name. The golden tips of pyramids and obelisks have its shape.",
+   "source": "Pyramid Texts, Utterance 600",
+   "effet": {
+    "xp": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "d": "#a86d1c",
+     "e": "#8a5a34",
+     "m": "#5a3820",
+     "b": "#1f4ea0",
+     "t": "#5cc0d8",
+     "y": "#fff6c8"
+    },
+    "grid": [
+     "..o...oyo...o...",
+     ".oyo..oyo..oyo..",
+     "..oyo..o..oyo...",
+     "o..o..oho..o..o.",
+     "yo...ohhdo...oyo",
+     "o....ohgdo....o.",
+     "....ohhgddo.....",
+     "....ohggddo.....",
+     "...ohhggdddo....",
+     "...ohgggdddo....",
+     "..ohhggggdddo...",
+     "..oeeeeeeemmo...",
+     ".oeeeeeeemmmmo..",
+     "oteeeeeeemmmmtoo",
+     "tbttbbttbbttbbtt",
+     "obbbbbbbbbbbbbbo"
+    ]
+   }
+  },
+  {
+   "id": "boat-of-millions",
+   "nom": "The Boat of Millions of Years",
+   "boss": "nun",
+   "tier": 3,
+   "desc": "Ra sails in it by day over the body of Nut, and by night through the Duat. In the last scene of the Book of Gates, two arms come up out of the deep. They belong to Nun himself, and he is lifting the boat into the morning.",
+   "source": "Book of Gates, closing scene",
+   "effet": {
+    "dmg": 0.06
+   },
+   "pixel": {
+    "palette": {
+     "o": "#15110e",
+     "g": "#e8b63a",
+     "h": "#ffe38a",
+     "d": "#9a6418",
+     "r": "#d9482c",
+     "s": "#ff9a52",
+     "w": "#a86a34",
+     "v": "#6a3d1c",
+     "b": "#1f4ea0",
+     "t": "#5cc0d8",
+     "n": "#2b62b4"
+    },
+    "grid": [
+     "......oooo......",
+     ".....ossrro.....",
+     "oo..osssrrro..oo",
+     "hho.ossrrrro.ohh",
+     "hgo.osrrrrro.ogd",
+     "hgo.oorrrroo.ogd",
+     "hgoohggggggdoogd",
+     "hgoohnhnhnhdoogd",
+     "hhgohnhnhnhdohgd",
+     "ohhghnhnhnhdhgdo",
+     "owwwwwwwwwwwwwvo",
+     ".owgwgwgwgwgwvo.",
+     "ooowwwwwwwvvvoo.",
+     "ttoottttoootttto",
+     "bbttbbbbtttbbbbt",
+     "obbbbbbbbbbbbbbo"
+    ]
+   }
+  }
+ ],
+ "fin": {
+  "titre": "One More Morning",
+  "texte": "The water is still. It has no edge and no bottom, and it was here before everything: this is **Nun**.\n\nAtum came out of it alone, on the first mound, and from him came the gods, the sky, the earth and every name you learned. He also said how it would end. In the Book of the Dead a dead man asks him how long he will live. For **millions of years**, the god answers. And then: I will destroy all that I have made. This land will be water again, a flood, **as it was in the beginning**.\n\nTwo will be left. **Atum** will take the form of a serpent that no man knows and no god can see, and he will stay with **Osiris**. The text does not say it with anger. It is only the other end of the story.\n\nBut that day is not today. In the last scene of the Book of Gates, two arms rise out of the dark water and lift the boat of the sun. They are the arms of Nun. The oldest thing in the world, the one that will swallow everything, is also the one that carries the light up every morning.\n\nThe scarab pushes the sun over the horizon. **Khepri** has come. The river shines, the baboons shout, and somebody in Heliopolis opens the doors of the temple. From the first mound to the last flood, you know the way now.",
+  "titre_ultime": "Keeper of the First Morning",
+  "source": "Book of the Dead, chapter 175; Book of Gates, closing scene; Amduat, twelfth hour"
+ },
+ "cartes": [
+  {
+   "id": "nun",
+   "rarete": "mythic"
+  },
+  {
+   "id": "atum",
+   "rarete": "mythic"
+  },
+  {
+   "id": "ogdoad",
+   "rarete": "mythic"
+  },
+  {
+   "id": "bennu",
+   "rarete": "rare"
+  },
+  {
+   "id": "tatenen",
+   "rarete": "rare"
+  },
+  {
+   "id": "mehet-weret",
+   "rarete": "rare"
+  },
+  {
+   "id": "ra",
+   "rarete": "legendary"
+  },
+  {
+   "id": "shu",
+   "rarete": "epic"
+  },
+  {
+   "id": "tefnut",
+   "rarete": "rare"
+  },
+  {
+   "id": "geb",
+   "rarete": "rare"
+  },
+  {
+   "id": "nut",
+   "rarete": "epic"
+  },
+  {
+   "id": "osiris",
+   "rarete": "legendary"
+  },
+  {
+   "id": "isis",
+   "rarete": "legendary"
+  },
+  {
+   "id": "set",
+   "rarete": "legendary"
+  },
+  {
+   "id": "nephthys",
+   "rarete": "epic"
+  },
+  {
+   "id": "horus",
+   "rarete": "legendary"
+  },
+  {
+   "id": "haroeris",
+   "rarete": "rare"
+  },
+  {
+   "id": "anubis",
+   "rarete": "legendary"
+  },
+  {
+   "id": "thoth",
+   "rarete": "legendary"
+  },
+  {
+   "id": "maat",
+   "rarete": "epic"
+  },
+  {
+   "id": "hathor",
+   "rarete": "epic"
+  },
+  {
+   "id": "sekhmet",
+   "rarete": "legendary"
+  },
+  {
+   "id": "bastet",
+   "rarete": "epic"
+  },
+  {
+   "id": "ptah",
+   "rarete": "epic"
+  },
+  {
+   "id": "khnum",
+   "rarete": "epic"
+  },
+  {
+   "id": "neith",
+   "rarete": "epic"
+  },
+  {
+   "id": "sobek",
+   "rarete": "epic"
+  },
+  {
+   "id": "amun",
+   "rarete": "legendary"
+  },
+  {
+   "id": "mut",
+   "rarete": "rare"
+  },
+  {
+   "id": "khonsu",
+   "rarete": "rare"
+  },
+  {
+   "id": "khepri",
+   "rarete": "epic"
+  },
+  {
+   "id": "hapi",
+   "rarete": "rare"
+  },
+  {
+   "id": "seshat",
+   "rarete": "rare"
+  },
+  {
+   "id": "heka",
+   "rarete": "rare"
+  },
+  {
+   "id": "hu-and-sia",
+   "rarete": "rare"
+  },
+  {
+   "id": "min",
+   "rarete": "rare"
+  },
+  {
+   "id": "montu",
+   "rarete": "rare"
+  },
+  {
+   "id": "aten",
+   "rarete": "epic"
+  },
+  {
+   "id": "nefertem",
+   "rarete": "common"
+  },
+  {
+   "id": "sokar",
+   "rarete": "rare"
+  },
+  {
+   "id": "wepwawet",
+   "rarete": "rare"
+  },
+  {
+   "id": "khentiamentiu",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "onuris",
+   "rarete": "rare"
+  },
+  {
+   "id": "satet",
+   "rarete": "common"
+  },
+  {
+   "id": "anuket",
+   "rarete": "common"
+  },
+  {
+   "id": "heket",
+   "rarete": "common"
+  },
+  {
+   "id": "meskhenet",
+   "rarete": "common"
+  },
+  {
+   "id": "shai",
+   "rarete": "common"
+  },
+  {
+   "id": "renenutet",
+   "rarete": "common"
+  },
+  {
+   "id": "meretseger",
+   "rarete": "common"
+  },
+  {
+   "id": "ihy",
+   "rarete": "common"
+  },
+  {
+   "id": "heryshaf",
+   "rarete": "common"
+  },
+  {
+   "id": "banebdjedet",
+   "rarete": "common"
+  },
+  {
+   "id": "hatmehit",
+   "rarete": "common"
+  },
+  {
+   "id": "pakhet",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "mafdet",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "maahes",
+   "rarete": "common"
+  },
+  {
+   "id": "bat",
+   "rarete": "common"
+  },
+  {
+   "id": "tayt",
+   "rarete": "common"
+  },
+  {
+   "id": "anat",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "astarte",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "qetesh",
+   "rarete": "common"
+  },
+  {
+   "id": "reshef",
+   "rarete": "common"
+  },
+  {
+   "id": "bes",
+   "rarete": "epic"
+  },
+  {
+   "id": "taweret",
+   "rarete": "rare"
+  },
+  {
+   "id": "serqet",
+   "rarete": "rare"
+  },
+  {
+   "id": "wadjet",
+   "rarete": "rare"
+  },
+  {
+   "id": "nekhbet",
+   "rarete": "rare"
+  },
+  {
+   "id": "sons-of-horus",
+   "rarete": "rare"
+  },
+  {
+   "id": "seven-hathors",
+   "rarete": "rare"
+  },
+  {
+   "id": "mehen",
+   "rarete": "rare"
+  },
+  {
+   "id": "nemty",
+   "rarete": "common"
+  },
+  {
+   "id": "medjed",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "apis",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "mnevis",
+   "rarete": "common"
+  },
+  {
+   "id": "apophis",
+   "rarete": "legendary"
+  },
+  {
+   "id": "ammit",
+   "rarete": "epic"
+  },
+  {
+   "id": "babi",
+   "rarete": "epic"
+  },
+  {
+   "id": "nehebkau",
+   "rarete": "rare"
+  },
+  {
+   "id": "shezmu",
+   "rarete": "epic"
+  },
+  {
+   "id": "maga",
+   "rarete": "rare"
+  },
+  {
+   "id": "neha-her",
+   "rarete": "uncommon"
+  },
+  {
+   "id": "undying-serpent",
+   "rarete": "epic"
+  },
+  {
+   "id": "menes",
+   "rarete": "rare"
+  },
+  {
+   "id": "khufu",
+   "rarete": "rare"
+  },
+  {
+   "id": "djedi",
+   "rarete": "common"
+  },
+  {
+   "id": "ruddedet",
+   "rarete": "common"
+  },
+  {
+   "id": "imhotep",
+   "rarete": "epic"
+  },
+  {
+   "id": "hatshepsut",
+   "rarete": "rare"
+  },
+  {
+   "id": "akhenaten",
+   "rarete": "epic"
+  },
+  {
+   "id": "ramesses",
+   "rarete": "epic"
+  },
+  {
+   "id": "setna",
+   "rarete": "epic"
+  },
+  {
+   "id": "naneferkaptah",
+   "rarete": "rare"
+  },
+  {
+   "id": "tabubu",
+   "rarete": "common"
+  },
+  {
+   "id": "si-osire",
+   "rarete": "common"
+  },
+  {
+   "id": "anpu",
+   "rarete": "common"
+  },
+  {
+   "id": "bata",
+   "rarete": "common"
+  },
+  {
+   "id": "doomed-prince",
+   "rarete": "common"
+  },
+  {
+   "id": "sinuhe",
+   "rarete": "common"
+  },
+  {
+   "id": "khunanup",
+   "rarete": "common"
+  },
+  {
+   "id": "wenamun",
+   "rarete": "common"
+  },
+  {
+   "id": "queen-aso",
+   "rarete": "common"
+  }
+ ],
+ "cartes_extra": [
+  {
+   "id": "sky-of-nut",
+   "nom": "The Sky of Nut",
+   "rarete": "mythic",
+   "texte": "The goddess arches over the earth on her hands and feet, covered in stars. She swallows the sun every evening and gives birth to it every morning.",
+   "image": "monde:sky-of-nut",
+   "bonus": "xp"
+  },
+  {
+   "id": "duat",
+   "nom": "The Duat",
+   "rarete": "mythic",
+   "texte": "The land of the night, where the sun travels for twelve hours among the dead, past gates, deserts, lakes of fire and the great serpent.",
+   "image": "monde:duat",
+   "bonus": "crit"
+  },
+  {
+   "id": "hall-of-two-truths",
+   "nom": "The Hall of Two Truths",
+   "rarete": "mythic",
+   "texte": "The court of Osiris, where the heart is weighed against the feather of Maat in front of forty-two judges.",
+   "image": "monde:hall-of-two-truths",
+   "bonus": "astuce"
+  },
+  {
+   "id": "field-of-reeds",
+   "nom": "The Field of Reeds",
+   "rarete": "mythic",
+   "texte": "The home of the blessed dead, an Egypt without sorrow, cut by canals, where the grain grows taller than a man.",
+   "image": "monde:field-of-reeds",
+   "bonus": "coeur"
+  }
+ ],
+ "sets": [
+  {
+   "id": "ennead",
+   "nom": "The Ennead of Heliopolis",
+   "cartes": [
+    "atum",
+    "shu",
+    "tefnut",
+    "geb",
+    "nut",
+    "osiris",
+    "isis",
+    "set",
+    "nephthys"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.06
+   },
+   "titre": "Tenth of the Nine"
+  },
+  {
+   "id": "first-morning",
+   "nom": "The First Morning",
+   "cartes": [
+    "nun",
+    "ogdoad",
+    "tatenen",
+    "mehet-weret",
+    "bennu",
+    "khepri",
+    "nefertem"
+   ],
+   "bonus": {
+    "type": "temps",
+    "val": 1
+   },
+   "titre": "Witness of the First Morning"
+  },
+  {
+   "id": "lords-of-cities",
+   "nom": "Lords of the Cities",
+   "cartes": [
+    "ptah",
+    "amun",
+    "mut",
+    "khonsu",
+    "khnum",
+    "satet",
+    "anuket",
+    "neith",
+    "sobek",
+    "montu",
+    "min",
+    "banebdjedet",
+    "hatmehit",
+    "heryshaf"
+   ],
+   "bonus": {
+    "type": "monnaie",
+    "val": 0.06
+   },
+   "titre": "Pilgrim of the Nile"
+  },
+  {
+   "id": "eyes-of-ra",
+   "nom": "Lionesses and Eyes of Ra",
+   "cartes": [
+    "sekhmet",
+    "hathor",
+    "bastet",
+    "pakhet",
+    "mafdet",
+    "maahes",
+    "onuris",
+    "wadjet"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.04
+   },
+   "titre": "Friend of the Lioness"
+  },
+  {
+   "id": "crew-of-ra",
+   "nom": "The Crew of the Sun Boat",
+   "cartes": [
+    "ra",
+    "maat",
+    "thoth",
+    "heka",
+    "hu-and-sia",
+    "mehen",
+    "wepwawet",
+    "set",
+    "isis",
+    "horus"
+   ],
+   "bonus": {
+    "type": "astuce",
+    "val": 1
+   },
+   "titre": "Rower of Ra"
+  },
+  {
+   "id": "judgment",
+   "nom": "Before the Scales",
+   "cartes": [
+    "osiris",
+    "anubis",
+    "maat",
+    "thoth",
+    "ammit",
+    "shai",
+    "renenutet",
+    "meskhenet",
+    "sons-of-horus",
+    "khentiamentiu"
+   ],
+   "bonus": {
+    "type": "coeur",
+    "val": 1
+   },
+   "titre": "True of Voice"
+  },
+  {
+   "id": "terrors",
+   "nom": "Terrors of the Night",
+   "cartes": [
+    "apophis",
+    "ammit",
+    "babi",
+    "nehebkau",
+    "shezmu",
+    "maga",
+    "neha-her",
+    "undying-serpent"
+   ],
+   "bonus": {
+    "type": "crit",
+    "val": 0.04
+   },
+   "titre": "Snake-Breaker"
+  },
+  {
+   "id": "cradle",
+   "nom": "Guardians of the Cradle",
+   "cartes": [
+    "bes",
+    "taweret",
+    "heket",
+    "meskhenet",
+    "seven-hathors",
+    "serqet",
+    "hapi",
+    "ihy",
+    "tayt",
+    "bat"
+   ],
+   "bonus": {
+    "type": "xp",
+    "val": 0.05
+   },
+   "titre": "Guest of the Birth House"
+  },
+  {
+   "id": "from-abroad",
+   "nom": "Gods from Abroad",
+   "cartes": [
+    "anat",
+    "astarte",
+    "qetesh",
+    "reshef"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.04
+   },
+   "titre": "Friend of Foreign Gods"
+  },
+  {
+   "id": "tales-on-papyrus",
+   "nom": "Kings and Tales on Papyrus",
+   "cartes": [
+    "seshat",
+    "menes",
+    "khufu",
+    "djedi",
+    "ruddedet",
+    "imhotep",
+    "hatshepsut",
+    "akhenaten",
+    "ramesses",
+    "setna",
+    "naneferkaptah",
+    "tabubu",
+    "si-osire",
+    "anpu",
+    "bata",
+    "doomed-prince",
+    "sinuhe",
+    "khunanup",
+    "wenamun",
+    "queen-aso"
+   ],
+   "bonus": {
+    "type": "dmg",
+    "val": 0.06
+   },
+   "titre": "Reader of Lost Papyri"
+  }
+ ],
+ "paquets": [
+  {
+   "id": "gods",
+   "nom": "Gods of the Two Lands",
+   "desc": "The first powers, the nine of Heliopolis and the gods of the cities.",
+   "groupes": [
+    "Primordial",
+    "Ennead",
+    "God"
+   ]
+  },
+  {
+   "id": "monsters",
+   "nom": "Guardians and Monsters",
+   "desc": "Household protectors, sacred animals, and the things that wait in the dark.",
+   "groupes": [
+    "Guardian",
+    "Monster",
+    "Creature"
+   ]
+  },
+  {
+   "id": "mortals",
+   "nom": "Kings, Sages and Mortals",
+   "desc": "Pharaohs, magicians, travellers and the heroes of the papyrus tales.",
+   "groupes": [
+    "Mortal",
+    "Human",
+    "People",
+    "Other"
+   ]
+  },
+  {
+   "id": "relics",
+   "nom": "Relics and Wonders",
+   "desc": "Amulets and treasures, spells and oaths, far places and great events.",
+   "groupes": [
+    "Object",
+    "Spell",
+    "Place",
+    "Event",
+    "Cosmos"
+   ]
+  }
+ ]
+}

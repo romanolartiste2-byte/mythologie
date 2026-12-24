@@ -3,7 +3,7 @@
    sans WebGL ou quand le système demande moins de mouvement. */
 const vif = (id, fixe, c, l, h, alt = '') => `<img class="${c}" src="${fixe}" data-gl="${id}" width="${l}" height="${h}" alt="${alt}">`;
 /* Portraits : respiration et clignement en CSS (rien à calculer) */
-const SANS_CLIN = new Set(['hod', 'oedipus', 'tiresias', 'chaos', 'fenrir', 'chimera']); // aveugles, et Chaos n'a pas d'yeux
+const SANS_CLIN = new Set(['hod', 'oedipus', 'tiresias', 'chaos', 'aten']); // aveugles, et Chaos n'a pas d'yeux
 const avatarVif = (id, c = '') => `<span class="av-px av-vif ${c}" style="--d:-${(id.length * 7 + id.charCodeAt(0)) % 40 / 10}s">${avatar(id)}${SANS_CLIN.has(id) ? '' : `<img class="clin" src="img/clins/${esc(id)}.webp" alt="" onerror="this.remove()">`}</span>`;
 
 /* Ambiances : couleurs, nombre, vitesse (largeurs de scène par seconde), balancement */
@@ -15,14 +15,14 @@ const FX_AIR = {
   or: { c: ['#fff3c0', '#f0c75a', '#c9922e'], n: 16, vx: .008, vy: -.03, b: .012 },
 };
 const FX_DE = {
-  feu: 'surt chimera typhon cerberus garm fafnir talos nidhogg kronos erinyes gigantes',
+  feu: 'sekhmet ammit surt chimera typhon cerberus garm fafnir talos nidhogg kronos erinyes gigantes',
   neige: 'ymir thrym thjazi fenrir skoll-hati utgarda-loki icelands-guardians',
-  mer: 'jormungand scylla-charybdis lyngbakr hafgufa trojan-sea-monster',
-  brume: 'hydra medusa python glam mara thanatos lejre-beast thora-serpent grafvitnir-snakes ladon sphinx',
+  mer: 'nun maga undying-serpent jormungand scylla-charybdis lyngbakr hafgufa trojan-sea-monster',
+  brume: 'apophis shezmu hydra medusa python glam mara thanatos lejre-beast thora-serpent grafvitnir-snakes ladon sphinx',
 };
 const airDe = id => Object.keys(FX_DE).find(k => FX_DE[k].split(' ').includes(id.replace('-reborn', ''))) || 'or';
 /* Souplesse : les serpents ondulent, les bêtes un peu, les géants de pierre presque pas */
-const SOUPLE = { jormungand: 2.6, python: 2.6, hydra: 2.4, ladon: 2.4, medusa: 1.2, typhon: 1.1, 'grafvitnir-snakes': 2.6, 'thora-serpent': 2.4, 'trojan-sea-monster': 2.2, 'scylla-charybdis': 1.6, fafnir: 1.4, 'nidhogg-reborn': 1.5, lyngbakr: .8, chimera: .9, cerberus: .8, erinyes: .8, 'icelands-guardians': .6, thjazi: .8, harpies: .8, talos: .15, mokkurkalfi: .2, hafgufa: .3, njord: .25, hermes: .25 };
+const SOUPLE = { jormungand: 2.6, python: 2.6, hydra: 2.4, ladon: 2.4, medusa: 1.2, typhon: 1.1, 'grafvitnir-snakes': 2.6, 'thora-serpent': 2.4, 'trojan-sea-monster': 2.2, 'scylla-charybdis': 1.6, fafnir: 1.4, 'nidhogg-reborn': 1.5, lyngbakr: .8, chimera: .9, cerberus: .8, erinyes: .8, 'icelands-guardians': .6, thjazi: .8, harpies: .8, talos: .15, mokkurkalfi: .2, hafgufa: .3, njord: .25, hermes: .25, thoth: .25, apophis: 2.6, 'undying-serpent': 2.6, maga: 1.1, nun: 1.2, 'serpent-of-the-ka': 2.4, 'winged-snakes': 1.6, 'many-faced-serpent': 2, 'gate-serpent-flame-face': 2.2, nehebkau: .8, 'long-necked-beasts': 1, 'great-cat-of-heliopolis': .6, 'gengen-wer': .4, 'tutu-of-kellis': .5, set: .5, shezmu: .4 };
 
 const GL_V = `attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x,1.-a.y);gl_Position=vec4(a*2.-1.,0.,1.);}`;
 const GL_F = `precision highp float;varying vec2 v;uniform sampler2D x;uniform vec2 T,A,O,C,K;uniform float t,m,s,e,h,z,cl;
@@ -50,7 +50,7 @@ function moteur(id) {
   const prog = (v, f, at) => { const p = g.createProgram(); for (const [k, s] of [[g.VERTEX_SHADER, v], [g.FRAGMENT_SHADER, f]]) { const o = g.createShader(k); g.shaderSource(o, s); g.compileShader(o); g.attachShader(p, o); } at.forEach((n, i) => g.bindAttribLocation(p, i, n)); g.linkProgram(p); return g.getProgramParameter(p, g.LINK_STATUS) ? p : null; };
   const P1 = prog(GL_V, GL_F, ['a']), P2 = prog(GL_PV, GL_PF, ['p', 'c']); if (!P1 || !P2) { console.warn('pixel art : dessin fixe', g.getError()); return null; }
   cv.className = 'px-gl'; cv.setAttribute('aria-hidden', 'true');
-  const air = FX_AIR[id === 'njord' ? 'mer' : id === 'hermes' ? 'or' : id === 'flamme' ? 'feu' : airDe(id)], n = id === 'flamme' ? 7 : /njord|hermes/.test(id) ? 9 : air.n;
+  const air = FX_AIR[id === 'njord' ? 'mer' : /^(hermes|thoth)$/.test(id) ? 'or' : id === 'flamme' ? 'feu' : airDe(id)], n = id === 'flamme' ? 7 : /^(njord|hermes|thoth)$/.test(id) ? 9 : air.n;
   const m = { id, cv, g, P1, P2, u: {}, air, W: 0, H: 0, pret: false, t: Math.random() * 20, coup: 9, att: 9, clin: 2, mx: 0, my: 0, kx: 0, ky: 0, e: [], vu: true,
     p: Array.from({ length: n }, () => ({ x: Math.random(), y: Math.random(), v: .6 + Math.random() * .9, f: Math.random() * 6.3, t: Math.random() < .25 ? 2 : 1, c: RVB(air.c[Math.floor(Math.random() * 3)]) })) };
   for (const k of ['T', 'A', 'O', 'C', 'K', 't', 'm', 's', 'e', 'h', 'z', 'cl']) m.u[k] = g.getUniformLocation(P1, k);
@@ -59,7 +59,7 @@ function moteur(id) {
   const im = new Image(); im.onload = () => {
     g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); g.bindTexture(g.TEXTURE_2D, g.createTexture()); g.texImage2D(g.TEXTURE_2D, 0, g.RGBA, g.RGBA, g.UNSIGNED_BYTE, im);
     for (const [k, v] of [[g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE], [g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE], [g.TEXTURE_MIN_FILTER, g.LINEAR], [g.TEXTURE_MAG_FILTER, g.LINEAR]]) g.texParameteri(g.TEXTURE_2D, k, v);
-    m.piece = id === 'hermes'; m.A = [im.width, im.height]; m.T = [im.width / 2, im.height / (m.piece ? 3 : 2)]; m.pret = true; relancer();
+    m.piece = /^(hermes|thoth)$/.test(id); m.A = [im.width, im.height]; m.T = [im.width / 2, im.height / (m.piece ? 3 : 2)]; m.pret = true; relancer();
   }; im.src = `img/calques/${id}.webp`;
   cv.addEventListener('webglcontextlost', () => { MOT.delete(id); cv.remove(); }); MOT.set(id, m); return m;
 }

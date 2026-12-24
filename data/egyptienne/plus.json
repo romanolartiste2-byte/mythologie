@@ -1,0 +1,883 @@
+{
+ "suites": [
+  {
+   "titre": "The first morning of the world",
+   "lien": "lecon-first-mound",
+   "etapes": [
+    "The dark waters of Nun lie without end",
+    "A first mound rises out of the water",
+    "Atum appears and stands on it",
+    "He brings forth Shu and Tefnut",
+    "Geb and Nut are born from them",
+    "Osiris, Isis, Set and Nephthys follow"
+   ]
+  },
+  {
+   "titre": "The five extra days",
+   "lien": "histoire-nut-five-days",
+   "etapes": [
+    "The sun god forbids Nut to give birth on any day of the year",
+    "Thoth plays a board game against the Moon",
+    "He wins a small part of its light",
+    "He makes five new days out of it",
+    "Nut gives birth to one child on each of them"
+   ]
+  },
+  {
+   "titre": "Ra's secret name",
+   "lien": "histoire-ra-secret-name",
+   "etapes": [
+    "Ra grows old and dribbles on the ground",
+    "Isis kneads his saliva with earth into a snake",
+    "The snake bites Ra on his path",
+    "Ra lists his titles but hides his real name",
+    "The name passes into the body of Isis",
+    "Isis drives out the poison"
+   ]
+  },
+  {
+   "titre": "The beer that saved mankind",
+   "lien": "lecon-eye-of-ra",
+   "etapes": [
+    "Human beings plot against the ageing Ra",
+    "Ra sends his Eye to punish them",
+    "The goddess slaughters them in the desert",
+    "Beer is dyed red like blood",
+    "The fields are flooded with it at night",
+    "The goddess drinks, forgets and goes home"
+   ]
+  },
+  {
+   "titre": "The murder of Osiris",
+   "lien": "lecon-murder-of-osiris",
+   "etapes": [
+    "Set has the body of Osiris secretly measured",
+    "He shows a beautiful chest at a banquet",
+    "Osiris lies down in it and the lid is nailed shut",
+    "The chest drifts to Byblos",
+    "Isis finds it and brings it home",
+    "Set cuts the body into pieces"
+   ]
+  },
+  {
+   "titre": "The trial for the throne",
+   "lien": "lecon-horus-and-set",
+   "etapes": [
+    "Horus claims the throne of his father",
+    "The gods argue about it for eighty years",
+    "Horus and Set become hippopotamuses",
+    "Set sinks in his boat of stone",
+    "A letter from Osiris threatens the gods",
+    "Horus receives the crown of Egypt"
+   ]
+  },
+  {
+   "titre": "Isis and the seven scorpions",
+   "lien": "histoire-seven-scorpions",
+   "etapes": [
+    "Isis sets out with seven scorpions",
+    "A rich woman shuts her door on her",
+    "The scorpions put their poison together in one sting",
+    "The rich woman's child is stung",
+    "Isis speaks the spell and saves the child"
+   ]
+  },
+  {
+   "titre": "The sun's journey through the night",
+   "lien": "lecon-twelve-hours-duat",
+   "etapes": [
+    "The sun enters the western horizon",
+    "The boat is dragged over the sands of Sokar",
+    "At midnight Ra is united with his body",
+    "Apophis is bound and cut with knives",
+    "The sun rises at dawn as the scarab Khepri"
+   ]
+  },
+  {
+   "titre": "Making a mummy",
+   "lien": "lecon-anubis-mummies",
+   "etapes": [
+    "The brain is drawn out through the nose",
+    "The side is opened with a stone blade",
+    "The body is dried in natron",
+    "The body is washed",
+    "It is wrapped in bands of linen",
+    "It is laid in a coffin shaped like a man"
+   ]
+  },
+  {
+   "titre": "Before the scales",
+   "lien": "lecon-weighing-of-the-heart",
+   "etapes": [
+    "The dead person enters the Hall of Two Truths",
+    "They declare the wrongs they have not done",
+    "The heart is weighed against the feather of Maat",
+    "Thoth writes down the result",
+    "Horus leads them to Osiris"
+   ]
+  },
+  {
+   "titre": "The lives of Bata",
+   "lien": "histoire-two-brothers",
+   "etapes": [
+    "Bata runs from his brother's spear",
+    "He hides his heart in the flower of a tree",
+    "The tree is cut down and he dies",
+    "He comes back as a bull",
+    "He becomes two persea trees",
+    "He is reborn as a prince"
+   ]
+  },
+  {
+   "titre": "The cursed book of Thoth",
+   "lien": "histoire-setna-book-of-thoth",
+   "etapes": [
+    "A priest reveals where the book lies",
+    "Naneferkaptah defeats the undying serpent",
+    "He drinks the words of the book",
+    "His whole family drowns",
+    "Setna steals the book from his tomb",
+    "Setna brings it back with fire on his head"
+   ]
+  },
+  {
+   "titre": "The prince with three fates",
+   "lien": "histoire-doomed-prince",
+   "etapes": [
+    "The Hathors announce how he will die",
+    "He is shut in a house in the desert",
+    "He is given a puppy",
+    "He leaps to the window of a princess",
+    "His wife kills the snake",
+    "The crocodile offers him a bargain"
+   ]
+  },
+  {
+   "titre": "The exile of Sinuhe",
+   "lien": "histoire-sinuhe",
+   "etapes": [
+    "King Amenemhat I dies",
+    "Sinuhe crosses the Nile without a rudder",
+    "A Bedouin chief gives him water",
+    "He marries the daughter of Amunenshi",
+    "He defeats the champion of Retenu",
+    "He comes home to be buried in Egypt"
+   ]
+  },
+  {
+   "titre": "Akhenaten and the sun disk",
+   "lien": "lecon-akhenaten-and-aten",
+   "etapes": [
+    "Amenhotep IV becomes king",
+    "He takes the name Akhenaten",
+    "He moves his court to a new city, Akhetaten",
+    "The name of Amun is hacked out of monuments",
+    "Tutankhamun restores the old cults"
+   ]
+  }
+ ],
+ "glossaire": [
+  {
+   "mot": "Maat",
+   "original": "mꜣꜥt",
+   "pron": "mah-AHT",
+   "sens": "\"What is right\": truth, justice and the order of the world. The king must keep it alive, and it is also a goddess with a feather.",
+   "lien": "lecon-maat-order"
+  },
+  {
+   "mot": "Isfet",
+   "original": "jzft",
+   "pron": "IS-fet",
+   "sens": "The opposite of Maat: lies, violence and disorder. Kings are shown driving it out.",
+   "lien": "lecon-maat-order"
+  },
+  {
+   "mot": "Ka",
+   "original": "kꜣ",
+   "pron": "KAH",
+   "sens": "The life force of a person, born with them. After death it still needs food and drink, which is why offerings are made.",
+   "lien": "lecon-osiris-king-of-the-dead"
+  },
+  {
+   "mot": "Ba",
+   "original": "bꜣ",
+   "pron": "BAH",
+   "sens": "The part of a person that can move about after death. It is drawn as a bird with a human head.",
+   "lien": "histoire-weary-man-and-his-ba"
+  },
+  {
+   "mot": "Akh",
+   "original": "ꜣḫ",
+   "pron": "AHKH",
+   "sens": "A dead person who has passed every trial and become a shining, powerful spirit. People wrote letters to them.",
+   "lien": "histoire-letter-to-the-dead"
+  },
+  {
+   "mot": "Ren",
+   "original": "rn",
+   "pron": "REN",
+   "sens": "\"Name\". It is a living part of a person: to erase a name is to attack its owner, and to know a secret one gives power.",
+   "lien": "histoire-ra-secret-name"
+  },
+  {
+   "mot": "Shut",
+   "original": "šwt",
+   "pron": "SHOOT",
+   "sens": "\"Shadow\". It counts as one of the parts of a person, along with the body, the name, the ka and the ba.",
+   "lien": "lecon-osiris-king-of-the-dead"
+  },
+  {
+   "mot": "Ib",
+   "original": "jb",
+   "pron": "IB",
+   "sens": "\"Heart\". For the Egyptians it was the seat of thought and memory, so embalmers normally left it in the body.",
+   "lien": "lecon-weighing-of-the-heart"
+  },
+  {
+   "mot": "Heka",
+   "original": "ḥkꜣ",
+   "pron": "HEH-kah",
+   "sens": "\"Magic\": a force as old as creation, used by gods and people alike. It is also the name of a god.",
+   "lien": "lecon-heka-magic"
+  },
+  {
+   "mot": "Netjer",
+   "original": "nṯr",
+   "pron": "NET-jer",
+   "sens": "\"God\". The hieroglyph looks like a pole with a strip of cloth. The feminine form, for a goddess, is netjeret.",
+   "lien": "lecon-egyptian-sources"
+  },
+  {
+   "mot": "Duat",
+   "original": "dwꜣt",
+   "pron": "doo-AHT",
+   "sens": "The hidden world that the sun crosses at night, and where the dead live with Osiris.",
+   "lien": "lecon-twelve-hours-duat"
+  },
+  {
+   "mot": "Nun",
+   "original": "nwn",
+   "pron": "NOON",
+   "sens": "The dark, endless waters that existed before the world, and still surround it.",
+   "lien": "perso-nun"
+  },
+  {
+   "mot": "Benben",
+   "original": "bnbn",
+   "pron": "BEN-ben",
+   "sens": "The sacred stone of Heliopolis, linked to the first mound of creation. The tip of a pyramid recalls its shape.",
+   "lien": "lecon-first-mound"
+  },
+  {
+   "mot": "Bennu",
+   "original": "bnw",
+   "pron": "BEN-noo",
+   "sens": "The sacred bird of Heliopolis, shown as a heron. Many scholars link it to the Greek phoenix.",
+   "lien": "histoire-bennu-first-cry"
+  },
+  {
+   "mot": "Ennead",
+   "original": "psḏt",
+   "pron": "EN-ee-ad",
+   "sens": "A Greek word for \"group of nine\", in Egyptian pesedjet. The best known is the family of Atum at Heliopolis.",
+   "lien": "groupe-ennead"
+  },
+  {
+   "mot": "Ogdoad",
+   "original": "ḫmnyw",
+   "pron": "OG-doh-ad",
+   "sens": "A Greek word for \"group of eight\": four frogs and four snakes who embody the waters before creation at Hermopolis.",
+   "lien": "perso-ogdoad"
+  },
+  {
+   "mot": "Ankh",
+   "original": "ꜥnḫ",
+   "pron": "AHNKH",
+   "sens": "\"Life\". In temple scenes, gods hold this looped cross to the nose of the king.",
+   "lien": "lecon-temples-and-priests"
+  },
+  {
+   "mot": "Djed",
+   "original": "ḏd",
+   "pron": "JED",
+   "sens": "\"Stability\". A pillar with bars across the top, understood as the backbone of Osiris.",
+   "lien": "lecon-osiris-king-of-the-dead"
+  },
+  {
+   "mot": "Was",
+   "original": "wꜣs",
+   "pron": "WAHS",
+   "sens": "\"Power\". A long sceptre with a forked foot and the head of an animal, carried by the gods.",
+   "lien": "lecon-divine-pharaoh"
+  },
+  {
+   "mot": "Wedjat",
+   "original": "wḏꜣt",
+   "pron": "WED-jaht",
+   "sens": "\"The whole one\": the healed Eye of Horus. It was one of the most common protective amulets.",
+   "lien": "histoire-healing-of-the-eye"
+  },
+  {
+   "mot": "Scarab",
+   "original": "ḫprr",
+   "pron": "SKA-rab",
+   "sens": "The dung beetle, in Egyptian kheprer. It stands for the morning sun and rebirth, never for death.",
+   "lien": "perso-khepri"
+  },
+  {
+   "mot": "Uraeus",
+   "original": "jꜥrt",
+   "pron": "yoo-REE-us",
+   "sens": "The rearing cobra on the brow of kings and gods. It spits fire at their enemies.",
+   "lien": "perso-wadjet"
+  },
+  {
+   "mot": "Nemes",
+   "original": "nms",
+   "pron": "NEM-es",
+   "sens": "The striped headcloth of the king, famous from the gold mask of Tutankhamun.",
+   "lien": "lecon-divine-pharaoh"
+  },
+  {
+   "mot": "Pschent",
+   "original": "sḫmty",
+   "pron": "SKENT",
+   "sens": "The double crown: the white of Upper Egypt and the red of Lower Egypt. The Egyptian name means \"the two powerful ones\".",
+   "lien": "lecon-divine-pharaoh"
+  },
+  {
+   "mot": "Atef",
+   "original": "ꜣtf",
+   "pron": "AH-tef",
+   "sens": "The tall crown of Osiris, white with a feather on each side.",
+   "lien": "perso-osiris"
+  },
+  {
+   "mot": "Cartouche",
+   "original": "šnw",
+   "pron": "kar-TOOSH",
+   "sens": "The oval loop around a royal name. The Egyptian word comes from \"to encircle\". The modern one is French.",
+   "lien": "lecon-divine-pharaoh"
+  },
+  {
+   "mot": "Pharaoh",
+   "original": "pr-ꜥꜣ",
+   "pron": "FAIR-oh",
+   "sens": "\"Great House\". It first meant the palace, and from the New Kingdom also the king himself.",
+   "lien": "lecon-divine-pharaoh"
+  },
+  {
+   "mot": "Kemet",
+   "original": "kmt",
+   "pron": "KEM-et",
+   "sens": "\"The Black Land\": the Egyptians' own name for Egypt, after the dark soil left by the flood.",
+   "lien": "lecon-nile-hapi-sobek"
+  },
+  {
+   "mot": "Deshret",
+   "original": "dšrt",
+   "pron": "DESH-ret",
+   "sens": "\"The Red Land\": the desert on both sides of the valley. It is also the name of the red crown.",
+   "lien": "perso-set"
+  },
+  {
+   "mot": "Akhet",
+   "original": "ꜣḫt",
+   "pron": "AH-khet",
+   "sens": "The horizon, the place where the sun rises and sets. Khufu's pyramid was called \"the Horizon of Khufu\".",
+   "lien": "lecon-ra-solar-boat"
+  },
+  {
+   "mot": "Natron",
+   "original": "nṯrj",
+   "pron": "NAY-tron",
+   "sens": "A natural salt from dry lake beds. It dried the bodies of the dead and purified priests and temples.",
+   "lien": "lecon-anubis-mummies"
+  },
+  {
+   "mot": "Ushabti",
+   "original": "wšbtj",
+   "pron": "oo-SHAB-tee",
+   "sens": "A small figure placed in the tomb to work in place of the dead. The name was understood as \"the one who answers\".",
+   "lien": "histoire-ushabti-answer"
+  },
+  {
+   "mot": "Medu netjer",
+   "original": "mdw-nṯr",
+   "pron": "MEH-doo NET-jer",
+   "sens": "\"Words of the god\": the Egyptian name for hieroglyphs, a gift of Thoth.",
+   "lien": "lecon-thoth-hermopolis"
+  },
+  {
+   "mot": "Per-ankh",
+   "original": "pr-ꜥnḫ",
+   "pron": "per AHNKH",
+   "sens": "\"House of Life\": the place, linked to a temple, where scribes copied sacred, magical and medical texts.",
+   "lien": "lecon-temples-and-priests"
+  },
+  {
+   "mot": "Lector priest",
+   "original": "ẖry-ḥbt",
+   "pron": "LEK-tor",
+   "sens": "\"The one who carries the festival scroll\". He read the rituals aloud, and in tales he is the magician.",
+   "lien": "lecon-westcar-magicians"
+  },
+  {
+   "mot": "Heb sed",
+   "original": "ḥb-sd",
+   "pron": "HEB SED",
+   "sens": "A festival that renewed the king's strength, usually first held after thirty years of reign.",
+   "lien": "lecon-egyptian-festivals"
+  },
+  {
+   "mot": "Sistrum",
+   "original": "sššt",
+   "pron": "SIS-trum",
+   "sens": "A sacred rattle played for Hathor. Its Egyptian name, sesheshet, imitates the rustle it makes.",
+   "lien": "perso-hathor"
+  },
+  {
+   "mot": "Sekhet-Iaru",
+   "original": "sḫt-jꜣrw",
+   "pron": "SEH-khet YAH-roo",
+   "sens": "\"Field of Reeds\": a perfect Egypt for the blessed dead, with canals and very tall grain.",
+   "lien": "lecon-field-of-reeds-life"
+  },
+  {
+   "mot": "Wepet-ra",
+   "original": "wpt-r",
+   "pron": "WEH-pet RAH",
+   "sens": "\"Opening of the Mouth\": the ritual that lets a mummy or a statue breathe, speak and eat.",
+   "lien": "histoire-opening-of-the-mouth"
+  },
+  {
+   "mot": "Maa-kheru",
+   "original": "mꜣꜥ-ḫrw",
+   "pron": "mah-ah KHEH-roo",
+   "sens": "\"True of voice\": the title of a dead person who has won the case before Osiris.",
+   "lien": "lecon-weighing-of-the-heart"
+  }
+ ],
+ "ordre": {
+  "ra-secret-name": [
+   "Isis kneads earth with the spit of the ageing Ra.",
+   "A snake bites Ra on the road he walks each day.",
+   "Ra calls for every god who knows healing words.",
+   "Ra recites his titles, but the poison keeps burning.",
+   "The hidden name passes into Isis and Ra is cured."
+  ],
+  "nut-five-days": [
+   "Nut and Geb love each other in secret.",
+   "The Sun forbids Nut to give birth in any month.",
+   "Thoth beats the Moon at a board game.",
+   "Five new days are added to the year of 360.",
+   "Osiris, Horus the Elder, Set, Isis and Nephthys are born."
+  ],
+  "distant-goddess": [
+   "Tefnut quarrels with Ra and leaves for Nubia.",
+   "Thoth reaches her in the shape of a small baboon.",
+   "Thoth begins to tell fables and she spares him.",
+   "She turns into a fire-breathing lioness and scares him.",
+   "Egypt welcomes her home with music and celebration."
+  ],
+  "bennu-first-cry": [
+   "Only the dark water of Nun exists.",
+   "A mound with the benben stone rises from the flood.",
+   "Atum sneezes out Shu and spits out Tefnut.",
+   "The Egyptian dead hope to take the shape of the Bennu.",
+   "Herodotus hears of a sacred bird he calls the phoenix."
+  ],
+  "lotus-of-nefertem": [
+   "A closed bud floats on the dark water of Nun.",
+   "The flower opens and the sun child sits inside.",
+   "King Unas asks to appear as the lotus at the nose of Ra.",
+   "The Book of the Dead offers a spell for becoming a lotus.",
+   "Plutarch explains that the image is a way to write sunrise."
+  ],
+  "tears-of-ra": [
+   "The creator brings Shu and Tefnut out of himself.",
+   "The Eye goes after the two children in the water.",
+   "Shu and Tefnut come home and bring the Eye with them.",
+   "The creator weeps and his tears become people.",
+   "The angry Eye is set on his forehead as a cobra."
+  ],
+  "set-against-apophis": [
+   "The snake of flint waits on the ridge of its mountain.",
+   "Its stare stops the boat and stuns the crew.",
+   "The snake swallows the water under the boat.",
+   "Set throws his spear and makes it spit the water out.",
+   "Ra goes down safely into the western horizon."
+  ],
+  "cat-of-heliopolis": [
+   "Night falls and the enemies of Ra gather.",
+   "They force their way into the eastern sky.",
+   "A battle spreads through heaven and earth.",
+   "The great cat strikes beside the ished tree.",
+   "The enemies of the Lord of All are destroyed."
+  ],
+  "pillar-of-byblos": [
+   "The chest drifts across the sea to Byblos.",
+   "A tree grows round the chest and hides it.",
+   "The king turns the tree into a pillar of his house.",
+   "Isis becomes the nurse of the royal baby.",
+   "Isis takes the chest and sails back to Egypt."
+  ],
+  "weeping-sisters": [
+   "Set strikes Osiris down on the bank at Nedyt.",
+   "Isis and Nephthys fly in as kites and find him.",
+   "Isis makes breath for Osiris with her wings.",
+   "The child Horus is conceived.",
+   "The sisters keep calling the king of the dead."
+  ],
+  "seven-scorpions": [
+   "Thoth advises Isis to flee and hide with her child.",
+   "A rich lady shuts her doors when Isis approaches.",
+   "A marsh girl welcomes Isis into her simple hut.",
+   "Tefen carries the poison of all seven and stings the boy.",
+   "Isis commands the poison to leave and the boy lives."
+  ],
+  "horus-in-the-marshes": [
+   "Isis flees to the marshes of the Delta.",
+   "Horus is born in a nest of papyrus at Chemmis.",
+   "Isis leaves the reeds each day to look for food.",
+   "The arm of the boy grows strong.",
+   "Isis leads Horus into the hall of Geb."
+  ],
+  "sting-of-horus": [
+   "Isis comes back and finds Horus lifeless.",
+   "A lady of the marsh guesses that a scorpion stung him.",
+   "Isis cries to heaven and the sun boat stops.",
+   "Thoth comes down and recites his spell.",
+   "Horus lives and the sun moves again."
+  ],
+  "nemty-ferryman": [
+   "Ra orders Nemty not to ferry any woman like Isis.",
+   "An old woman pays the ferryman with a gold ring.",
+   "A beautiful stranger tells Set about a stolen herd.",
+   "Set declares that the son must keep the cattle.",
+   "Isis flies up as a kite and mocks him."
+  ],
+  "stone-boats": [
+   "Set demands a race in ships of stone.",
+   "Horus covers a cedar boat with plaster.",
+   "Set cuts off a mountain peak to carve his ship.",
+   "The stone ship sinks in front of the gods.",
+   "Horus sails to Sais to complain to Neith."
+  ],
+  "hippopotamus-contest": [
+   "Set and Horus dive as hippopotamuses.",
+   "The harpoon of Isis strikes Horus by mistake.",
+   "Isis takes pity on Set and lets him go.",
+   "Horus comes out furious and strikes off his mother's head.",
+   "The gods set out to punish Horus."
+  ],
+  "healing-of-the-eye": [
+   "Set finds Horus lying under a tree in the desert.",
+   "Set takes his eyes and buries them on the mountain.",
+   "Lotus flowers grow from the buried eyes.",
+   "Set lies to Ra and says that he did not find Horus.",
+   "Hathor heals Horus with the milk of a gazelle."
+  ],
+  "letter-of-osiris": [
+   "Thoth writes to Osiris to ask for his opinion.",
+   "Osiris reminds the gods that he gave them grain.",
+   "Ra answers that grain would exist without him.",
+   "Osiris threatens to send his savage messengers.",
+   "Set gives way and Horus receives the White Crown."
+  ],
+  "anat-and-astarte": [
+   "Banebdjedet advises the gods to consult Neith.",
+   "Neith proposes the crown for Horus and gifts for Set.",
+   "Ra insults Horus and calls him a boy.",
+   "Babi offends Ra, who lies down and refuses to speak.",
+   "Hathor makes Ra laugh and the trial begins again."
+  ],
+  "winged-disk-of-edfu": [
+   "Horus warns Ra about a plot against him.",
+   "Horus strikes the rebels as a winged disk.",
+   "Enemies turn into crocodiles and hippopotamuses.",
+   "The last rebels in Nubia die of fear.",
+   "Ra has the disk placed in every sanctuary."
+  ],
+  "khnum-potters-wheel": [
+   "Khnum sits down at his wheel and takes the clay.",
+   "He ties the flow of blood to the bones.",
+   "He shapes foreigners, animals and even gods.",
+   "He places a wheel inside every female being.",
+   "The temple of Esna celebrates the gift with a yearly feast."
+  ],
+  "famine-stela": [
+   "The Nile fails to rise properly for seven years.",
+   "Djoser asks where the flood is born.",
+   "An expert names Elephantine and its god Khnum.",
+   "Khnum appears in a dream and promises good floods.",
+   "Djoser grants land and taxes to the temple of Khnum."
+  ],
+  "neith-seven-words": [
+   "Neith appears alone in the dark waters.",
+   "She speaks, and the first land rises.",
+   "She names thirty gods, who come to life.",
+   "Ra is born from an egg and weeps for his mother.",
+   "Neith carries the young sun between her horns."
+  ],
+  "divine-birth-hatshepsut": [
+   "Amun promises the gods a daughter who will rule.",
+   "Amun visits Queen Ahmose in the shape of the king.",
+   "Khnum shapes the child and her ka on his wheel.",
+   "Khnum and Heket lead the queen to give birth.",
+   "Hathor presents the newborn child to Amun."
+  ],
+  "princess-of-bakhtan": [
+   "Ramesses marries the eldest daughter of the prince of Bakhtan.",
+   "The scribe Thutemheb fails to heal Bentresh.",
+   "Khonsu the Provider travels to Bakhtan with great pomp.",
+   "The spirit asks for a feast and leaves in peace.",
+   "The prince dreams of a golden falcon and frees the god."
+  ],
+  "amun-at-kadesh": [
+   "Ramesses camps near Kadesh ahead of his army.",
+   "Hittite chariots scatter the division of Ra.",
+   "Surrounded, the king prays to his father Amun.",
+   "Ramesses charges the enemy six times.",
+   "His soldiers creep back to camp in the evening."
+  ],
+  "alexander-at-siwa": [
+   "Alexander leaves the coast and enters the desert.",
+   "Heavy rain saves the army from thirst.",
+   "Animals show the way to the lost guides.",
+   "An old priest greets Alexander as the son of the god.",
+   "Alexander asks if he will rule the whole world."
+  ],
+  "dream-of-the-sphinx": [
+   "The prince goes out to the desert in his chariot.",
+   "At noon he falls asleep in the shadow of the Sphinx.",
+   "The Sphinx offers him the throne of Egypt.",
+   "The god complains about the sand around his body.",
+   "Thutmose, now king, sets up a stela between the paws."
+  ],
+  "astarte-and-the-sea": [
+   "The Sea demands tribute from the gods.",
+   "Renenutet sends a messenger to the sleeping Astarte.",
+   "The Sea sees Astarte sitting on the shore.",
+   "Nut lays her necklace on the scales.",
+   "Set appears just before the papyrus breaks off."
+  ],
+  "menes-crocodile": [
+   "Menes is chased by his own dogs.",
+   "He reaches the shore of the Lake of Moeris.",
+   "A crocodile carries him across on its back.",
+   "He founds the City of the Crocodiles.",
+   "He orders the people to honour crocodiles as gods."
+  ],
+  "feast-of-bubastis": [
+   "Men and women board the boats together.",
+   "They sail along the river with rattles and flutes.",
+   "They stop at each town to joke and dance.",
+   "They reach Bubastis and offer great sacrifices.",
+   "The crowd drinks more wine than in the rest of the year."
+  ],
+  "theuth-and-thamus": [
+   "Theuth invents numbers, games and writing.",
+   "He brings his inventions to King Thamus.",
+   "The king praises some and criticises others.",
+   "Theuth says that writing will improve memory.",
+   "Thamus answers that it will make people forget."
+  ],
+  "shipwrecked-sailor": [
+   "A storm sinks the ship, and one sailor survives.",
+   "A golden serpent carries him gently to its den.",
+   "The serpent tells how a star killed its family.",
+   "A ship arrives after four months, as foretold.",
+   "The sailor returns home with gifts for the king."
+  ],
+  "herdsman-and-goddess": [
+   "The herdsman sees a strange woman in the marsh.",
+   "He refuses to do what she asks.",
+   "He calls the herd to cross the water and go home.",
+   "The herdsmen rely on a spell against crocodiles.",
+   "At dawn the goddess comes to meet him at the pool."
+  ],
+  "opening-of-the-mouth": [
+   "The coffin is set upright in front of the tomb.",
+   "Priests purify it with water, natron and incense.",
+   "The foreleg of a bull is held out to the face.",
+   "The sem priest touches the mouth and eyes with an adze.",
+   "The dead person receives clothes and a full meal."
+  ],
+  "ferryman-of-the-dead": [
+   "The dead person calls out to the boatmen.",
+   "The mooring post asks for its name.",
+   "The sail, the paddles and the planks ask in turn.",
+   "The river and the far bank want their names too.",
+   "The passenger may enter the Field of Reeds."
+  ],
+  "sons-of-horus-jars": [
+   "The embalmers open the left side of the body.",
+   "They take out the organs but leave the heart.",
+   "Each organ is dried in natron and wrapped in linen.",
+   "The organs go into four jars, each with a guardian.",
+   "The four sons stand before Osiris at the judgement."
+  ],
+  "forty-two-judges": [
+   "The dead person enters the Hall of the Two Truths.",
+   "He greets Osiris and the forty-two gods.",
+   "He denies one fault to each judge.",
+   "Anubis weighs the heart against the feather.",
+   "The gods answer: \"Come in peace.\""
+  ],
+  "ushabti-answer": [
+   "A small figure is made in the shape of a mummy.",
+   "The owner's name and a spell are written on it.",
+   "The figure is placed in the tomb with its owner.",
+   "The dead person is called to work in the fields.",
+   "The shabti answers: \"Here I am!\""
+  ],
+  "cave-of-sokar": [
+   "The river ends, and the boat reaches the sand.",
+   "The boat becomes a serpent that breathes fire.",
+   "Seven gods and seven goddesses pull the rope.",
+   "Khepri leans down from a hill to help them.",
+   "Ra passes above the hidden cave of Sokar."
+  ],
+  "midnight-union": [
+   "The boat leaves the sand and floats on Nun again.",
+   "Ra greets the dead kings of the two lands.",
+   "He finds a body surrounded by a five-headed snake.",
+   "The soul of Ra joins the body of Osiris.",
+   "The boat sails on towards the serpent Apophis."
+  ],
+  "weary-man-and-his-ba": [
+   "The man asks his ba not to leave him.",
+   "The ba tells him to follow the happy day.",
+   "The man sings that he has no one to talk to.",
+   "He compares death to coming home after captivity.",
+   "The ba asks him to hold on to life, and stays with him."
+  ],
+  "king-who-ate-the-gods": [
+   "The sky darkens when Unas appears in glory.",
+   "Helpers catch the gods with a lasso.",
+   "Khonsu kills them, and Shezmu cooks them.",
+   "The king eats the great, the middle and the small gods.",
+   "Their magic and their souls stay in his belly."
+  ],
+  "wax-crocodile": [
+   "The wife of Webaoner sends a chest of clothes to a townsman.",
+   "The caretaker tells his master what he has seen.",
+   "The wax figure becomes a crocodile and seizes the townsman.",
+   "King Nebka comes to see the marvel after seven days.",
+   "The crocodile dives for ever with its prey."
+  ],
+  "boating-party-jewel": [
+   "King Sneferu searches the palace for something to cheer him up.",
+   "Twenty young women row up and down the lake.",
+   "A turquoise fish pendant falls into the water.",
+   "Djadjaemonkh folds one half of the lake over the other.",
+   "The rower gets back her own pendant."
+  ],
+  "djedi-magician": [
+   "Prince Hardedef tells his father about a living magician.",
+   "Djedi sails to the palace with his children and his books.",
+   "Khufu offers a prisoner, and Djedi refuses.",
+   "A beheaded goose stands up and cackles.",
+   "Djedi reveals that three children will rule Egypt."
+  ],
+  "birth-of-three-kings": [
+   "Ra sends five gods to help Ruddedet.",
+   "Isis receives three boys and calls them by name.",
+   "The gods hide three crowns in a sack of barley.",
+   "The maid hears royal music in the locked room.",
+   "A crocodile takes the maid beside the water."
+  ],
+  "setna-book-of-thoth": [
+   "Naneferkaptah finds the book of Thoth in the river at Coptos.",
+   "Merib, Ahure and Naneferkaptah drown in the Nile.",
+   "Setna opens the tomb and loses three games.",
+   "Setna runs off with the book and meets Tabubu.",
+   "Setna brings the book back with fire on his head."
+  ],
+  "si-osire-descent": [
+   "Setna sees two funerals pass below his window.",
+   "Si-Osire leads his father into the land of the dead.",
+   "Setna sees people plaiting ropes that donkeys chew up.",
+   "Setna stands before Osiris and the scales.",
+   "Father and son climb back hand in hand."
+  ],
+  "sealed-letter": [
+   "A Nubian magician brings a sealed letter to Memphis.",
+   "Si-Osire laughs at his father's despair.",
+   "The boy reads the letter aloud without opening it.",
+   "The boy reveals that he is a magician born again.",
+   "Si-Osire fades away like a shadow."
+  ],
+  "two-brothers": [
+   "Anpu's wife accuses Bata, and Anpu waits for him with a spear.",
+   "Bata places his heart on the flower of an acacia.",
+   "Pharaoh takes Bata's wife, and the tree is cut down.",
+   "Anpu finds the heart and brings his brother back to life.",
+   "Bata returns as a bull, then as two persea trees."
+  ],
+  "doomed-prince": [
+   "The Hathors announce three fates for a newborn boy.",
+   "The boy asks for a dog and receives a puppy.",
+   "The prince leaps to a window seventy cubits high.",
+   "His wife gets a snake drunk and kills it.",
+   "The crocodile offers the prince a bargain."
+  ],
+  "truth-and-falsehood": [
+   "Falsehood has his brother blinded over a dagger.",
+   "Servants spare Truth instead of giving him to a lion.",
+   "A boy learns that the blind doorkeeper is his father.",
+   "Falsehood takes the boy's magnificent ox.",
+   "Falsehood is blinded and becomes a doorkeeper."
+  ],
+  "eloquent-peasant": [
+   "Khunanup loads his donkeys and leaves the Salt Field.",
+   "Nemtynakht blocks the path with a cloth.",
+   "Khunanup complains to the high steward Rensi.",
+   "The king orders the speeches to be written down.",
+   "Khunanup receives the property of the man who robbed him."
+  ],
+  "sinuhe": [
+   "Sinuhe overhears the news of the king's death.",
+   "A Bedouin chief saves Sinuhe from thirst.",
+   "Sinuhe marries the eldest daughter of Amunenshi.",
+   "Sinuhe kills the champion of Retenu.",
+   "The royal children sing for Sinuhe's pardon."
+  ],
+  "ghost-of-khonsuemheb": [
+   "Khonsuemheb calls the spirit from the roof of his house.",
+   "The ghost gives his name and that of his parents.",
+   "The high priest sits down and weeps beside the ghost.",
+   "The ghost describes his ruined tomb.",
+   "Three men find an excellent place at Deir el-Bahari."
+  ],
+  "taking-of-joppa": [
+   "Djehuty drinks with the prince of Joppa outside the walls.",
+   "Djehuty strikes the prince with the king's baton.",
+   "Two hundred soldiers climb into baskets.",
+   "The charioteer announces a false victory.",
+   "The soldiers come out and seize the city."
+  ],
+  "wenamun": [
+   "A sailor steals the money of Wenamun at Dor.",
+   "The prince of Byblos tells Wenamun to leave his harbour.",
+   "A young man falls into a trance and speaks for Amun.",
+   "Three hundred men cut down the cedars.",
+   "The wind throws Wenamun on the coast of Alashiya."
+  ],
+  "letter-to-the-dead": [
+   "A young man marries Ankhiri and rises in the army.",
+   "Ankhiri falls ill, and he sends for a chief physician.",
+   "He leaves for the south with Pharaoh for eight months.",
+   "He weeps for his wife in front of the house.",
+   "Unwell and unhappy, he writes to her spirit."
+  ],
+  "apis-and-cambyses": [
+   "Cambyses loses much of his army in the desert.",
+   "Cambyses finds Memphis feasting and grows angry.",
+   "The priests bring the bull Apis before the king.",
+   "Cambyses strikes the bull in the thigh.",
+   "Cambyses is wounded by his own sword."
+  ]
+ }
+}

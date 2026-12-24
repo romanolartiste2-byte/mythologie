@@ -142,3 +142,7 @@ html[data-mytho=nordique] .cx-tr i{background:#c8f2ff;box-shadow:0 0 0 2px rgba(
 
 .tr-im .scene-px~.scene-px{position:absolute;inset:0;opacity:0;z-index:1}.tr-duel.coup .scene-px~.scene-px{animation:flashPx .42s ease-out}.scene-px,.px-ic{image-rendering:pixelated}
 @media (min-width:821px){.tr-duel .tr-im:has(.scene-px){height:200px}}
+/* Égypte : bande de carrés peints, comme au bord des murs de tombe */
+html[data-mytho=egyptienne] .cx{--or:#e3b04b;--papier:#0e1638;--trait:rgba(227,176,75,.5);background:#070b20}
+html[data-mytho=egyptienne] .cx-cadre{border-image-source:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='42' height='42'%3E%3Cpath d='M0 0h42v42H0zM14 14v14h14V14z' fill='%23d9a441' fill-rule='evenodd'/%3E%3Cg fill='%2317306e'%3E%3Cpath d='M1.500 1.500h11v11h-11zM29.500 1.500h11v11h-11zM1.500 29.500h11v11h-11zM29.500 29.500h11v11h-11z'/%3E%3C/g%3E%3Cg fill='%232b9c92'%3E%3Cpath d='M15 2h5v10h-5zM15 30h5v10h-5zM2 15h10v5H2zM30 15h10v5H30z'/%3E%3C/g%3E%3Cg fill='%23a63d2a'%3E%3Cpath d='M22 2h5v10h-5zM22 30h5v10h-5zM2 22h10v5H2zM30 22h10v5H30z'/%3E%3C/g%3E%3C/svg%3E")}
+html[data-mytho=egyptienne] .cx-tr i{background:#fff0b8;box-shadow:0 0 0 2px rgba(0,0,0,.55),0 0 9px 2px #2fd0c0}

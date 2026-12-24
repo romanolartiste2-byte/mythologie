@@ -1,246 +1,368 @@
 {
- "nordique": [
-  {
-   "niveau": 1,
-   "nom": "Thrall",
-   "desc": "A bound servant. Everyone starts here."
-  },
-  {
-   "niveau": 5,
-   "nom": "Karl",
-   "desc": "A free farmer with a voice at the Thing."
-  },
-  {
-   "niveau": 10,
-   "nom": "Drengr",
-   "desc": "A young warrior who has proven his nerve."
-  },
-  {
-   "niveau": 15,
-   "nom": "Skald",
-   "desc": "A poet who carries the memory of the gods."
-  },
-  {
-   "niveau": 20,
-   "nom": "Huscarl",
-   "desc": "A sworn guard of a chieftain's household."
-  },
-  {
-   "niveau": 25,
-   "nom": "Berserkr",
-   "desc": "A fighter whose fury frightens friend and foe."
-  },
-  {
-   "niveau": 30,
-   "nom": "Hersir",
-   "desc": "A local war leader with men at his back."
-  },
-  {
-   "niveau": 35,
-   "nom": "Rune-Carver",
-   "desc": "One who reads and cuts the secret signs."
-  },
-  {
-   "niveau": 40,
-   "nom": "Jarl",
-   "desc": "A great lord who rules a land."
-  },
-  {
-   "niveau": 50,
-   "nom": "Konungr",
-   "desc": "A king, whose name is sung in the halls."
-  },
-  {
-   "niveau": 60,
-   "nom": "Einherjar",
-   "desc": "Chosen by the Valkyries, you feast in Valhalla."
-  },
-  {
-   "niveau": 70,
-   "nom": "Champion of Valhalla",
-   "desc": "First among Odin's chosen dead."
-  },
-  {
-   "niveau": 80,
-   "nom": "Seer of the Well",
-   "desc": "You have drunk from Mimir's well."
-  },
-  {
-   "niveau": 90,
-   "nom": "Demigod",
-   "desc": "Half mortal, half divine. The gods know your name."
-  },
-  {
-   "niveau": 100,
-   "nom": "Ascended Aesir",
-   "desc": "You stand among the gods of Asgard."
-  },
-  {
-   "niveau": 125,
-   "nom": "Rider of Sleipnir",
-   "desc": "Eight legs beneath you, and no road is closed."
-  },
-  {
-   "niveau": 150,
-   "nom": "Keeper of the Nine Worlds",
-   "desc": "You know every branch and every root of the ash."
-  },
-  {
-   "niveau": 200,
-   "nom": "Guest of Hlidskjalf",
-   "desc": "From Odin's high seat, you see all the worlds."
-  },
-  {
-   "niveau": 250,
-   "nom": "Serpent-Bane",
-   "desc": "The sea boils, and you do not step back."
-  },
-  {
-   "niveau": 300,
-   "nom": "Wolf-Binder",
-   "desc": "You would put your hand where Tyr put his."
-  },
-  {
-   "niveau": 350,
-   "nom": "Bearer of Gjallarhorn",
-   "desc": "When you sound it, all the worlds listen."
-  },
-  {
-   "niveau": 400,
-   "nom": "Survivor of Ragnarok",
-   "desc": "The world sank, then rose green, and you were there."
-  },
-  {
-   "niveau": 450,
-   "nom": "Heir of Idavoll",
-   "desc": "You find the golden game pieces in the new grass."
-  },
-  {
-   "niveau": 500,
-   "nom": "Dweller in Gimle",
-   "desc": "The hall fairer than the sun is yours."
-  }
- ],
- "grecque": [
-  {
-   "niveau": 1,
-   "nom": "Shepherd",
-   "desc": "You tend goats on a hillside. The gods have not noticed you yet."
-  },
-  {
-   "niveau": 5,
-   "nom": "Hoplite",
-   "desc": "A citizen soldier with a bronze shield and a spear."
-  },
-  {
-   "niveau": 10,
-   "nom": "Olympic Athlete",
-   "desc": "You ran at Olympia, crowned with an olive wreath."
-  },
-  {
-   "niveau": 15,
-   "nom": "Rhapsode",
-   "desc": "A singer of Homer, who knows the songs by heart."
-  },
-  {
-   "niveau": 20,
-   "nom": "Argonaut",
-   "desc": "You rowed the Argo to the edge of the known world."
-  },
-  {
-   "niveau": 25,
-   "nom": "Spartan",
-   "desc": "Come back with your shield, or on it."
-  },
-  {
-   "niveau": 30,
-   "nom": "Strategos",
-   "desc": "A general who leads armies and wins councils."
-  },
-  {
-   "niveau": 35,
-   "nom": "Oracle-Seeker",
-   "desc": "You climbed to Delphi and understood the answer."
-  },
-  {
-   "niveau": 40,
-   "nom": "Basileus",
-   "desc": "A king, like Agamemnon or Odysseus."
-  },
-  {
-   "niveau": 50,
-   "nom": "Hero",
-   "desc": "Your deeds are sung. Monsters fear your name."
-  },
-  {
-   "niveau": 60,
-   "nom": "Demigod",
-   "desc": "Divine blood runs in your veins."
-  },
-  {
-   "niveau": 70,
-   "nom": "Champion of Olympus",
-   "desc": "The gods call on you when they need a mortal hand."
-  },
-  {
-   "niveau": 80,
-   "nom": "Titan-Slayer",
-   "desc": "You have faced the oldest powers and stood."
-  },
-  {
-   "niveau": 90,
-   "nom": "Immortal",
-   "desc": "You have tasted ambrosia. Death no longer reaches you."
-  },
-  {
-   "niveau": 100,
-   "nom": "Olympian",
-   "desc": "A throne waits for you on Mount Olympus."
-  },
-  {
-   "niveau": 125,
-   "nom": "Cup-Bearer of the Gods",
-   "desc": "You pour nectar at the table of Zeus."
-  },
-  {
-   "niveau": 150,
-   "nom": "Bearer of the Aegis",
-   "desc": "Even Ares looks away from your shield."
-  },
-  {
-   "niveau": 200,
-   "nom": "Giant-Bane",
-   "desc": "The Giants fall only when a mortal like you helps the gods."
-  },
-  {
-   "niveau": 250,
-   "nom": "Guest of Elysium",
-   "desc": "No snow, no storm, only the west wind."
-  },
-  {
-   "niveau": 300,
-   "nom": "Master of the Winds",
-   "desc": "Aeolus handed you the bag, and you kept it shut."
-  },
-  {
-   "niveau": 350,
-   "nom": "Tamer of Cerberus",
-   "desc": "Three heads lie down when you walk by."
-  },
-  {
-   "niveau": 400,
-   "nom": "Breaker of Chains",
-   "desc": "As Heracles freed Prometheus, you free what the gods bound."
-  },
-  {
-   "niveau": 450,
-   "nom": "Companion of the Fates",
-   "desc": "Clotho spins, and she lets you watch."
-  },
-  {
-   "niveau": 500,
-   "nom": "Child of Chaos",
-   "desc": "You reach back to what was there before everything."
-  }
- ]
+  "nordique": [
+    {
+      "niveau": 1,
+      "nom": "Thrall",
+      "desc": "A bound servant. Everyone starts here."
+    },
+    {
+      "niveau": 5,
+      "nom": "Karl",
+      "desc": "A free farmer with a voice at the Thing."
+    },
+    {
+      "niveau": 10,
+      "nom": "Drengr",
+      "desc": "A young warrior who has proven his nerve."
+    },
+    {
+      "niveau": 15,
+      "nom": "Skald",
+      "desc": "A poet who carries the memory of the gods."
+    },
+    {
+      "niveau": 20,
+      "nom": "Huscarl",
+      "desc": "A sworn guard of a chieftain's household."
+    },
+    {
+      "niveau": 25,
+      "nom": "Berserkr",
+      "desc": "A fighter whose fury frightens friend and foe."
+    },
+    {
+      "niveau": 30,
+      "nom": "Hersir",
+      "desc": "A local war leader with men at his back."
+    },
+    {
+      "niveau": 35,
+      "nom": "Rune-Carver",
+      "desc": "One who reads and cuts the secret signs."
+    },
+    {
+      "niveau": 40,
+      "nom": "Jarl",
+      "desc": "A great lord who rules a land."
+    },
+    {
+      "niveau": 50,
+      "nom": "Konungr",
+      "desc": "A king, whose name is sung in the halls."
+    },
+    {
+      "niveau": 60,
+      "nom": "Einherjar",
+      "desc": "Chosen by the Valkyries, you feast in Valhalla."
+    },
+    {
+      "niveau": 70,
+      "nom": "Champion of Valhalla",
+      "desc": "First among Odin's chosen dead."
+    },
+    {
+      "niveau": 80,
+      "nom": "Seer of the Well",
+      "desc": "You have drunk from Mimir's well."
+    },
+    {
+      "niveau": 90,
+      "nom": "Demigod",
+      "desc": "Half mortal, half divine. The gods know your name."
+    },
+    {
+      "niveau": 100,
+      "nom": "Ascended Aesir",
+      "desc": "You stand among the gods of Asgard."
+    },
+    {
+      "niveau": 125,
+      "nom": "Rider of Sleipnir",
+      "desc": "Eight legs beneath you, and no road is closed."
+    },
+    {
+      "niveau": 150,
+      "nom": "Keeper of the Nine Worlds",
+      "desc": "You know every branch and every root of the ash."
+    },
+    {
+      "niveau": 200,
+      "nom": "Guest of Hlidskjalf",
+      "desc": "From Odin's high seat, you see all the worlds."
+    },
+    {
+      "niveau": 250,
+      "nom": "Serpent-Bane",
+      "desc": "The sea boils, and you do not step back."
+    },
+    {
+      "niveau": 300,
+      "nom": "Wolf-Binder",
+      "desc": "You would put your hand where Tyr put his."
+    },
+    {
+      "niveau": 350,
+      "nom": "Bearer of Gjallarhorn",
+      "desc": "When you sound it, all the worlds listen."
+    },
+    {
+      "niveau": 400,
+      "nom": "Survivor of Ragnarok",
+      "desc": "The world sank, then rose green, and you were there."
+    },
+    {
+      "niveau": 450,
+      "nom": "Heir of Idavoll",
+      "desc": "You find the golden game pieces in the new grass."
+    },
+    {
+      "niveau": 500,
+      "nom": "Dweller in Gimle",
+      "desc": "The hall fairer than the sun is yours."
+    }
+  ],
+  "grecque": [
+    {
+      "niveau": 1,
+      "nom": "Shepherd",
+      "desc": "You tend goats on a hillside. The gods have not noticed you yet."
+    },
+    {
+      "niveau": 5,
+      "nom": "Hoplite",
+      "desc": "A citizen soldier with a bronze shield and a spear."
+    },
+    {
+      "niveau": 10,
+      "nom": "Olympic Athlete",
+      "desc": "You ran at Olympia, crowned with an olive wreath."
+    },
+    {
+      "niveau": 15,
+      "nom": "Rhapsode",
+      "desc": "A singer of Homer, who knows the songs by heart."
+    },
+    {
+      "niveau": 20,
+      "nom": "Argonaut",
+      "desc": "You rowed the Argo to the edge of the known world."
+    },
+    {
+      "niveau": 25,
+      "nom": "Spartan",
+      "desc": "Come back with your shield, or on it."
+    },
+    {
+      "niveau": 30,
+      "nom": "Strategos",
+      "desc": "A general who leads armies and wins councils."
+    },
+    {
+      "niveau": 35,
+      "nom": "Oracle-Seeker",
+      "desc": "You climbed to Delphi and understood the answer."
+    },
+    {
+      "niveau": 40,
+      "nom": "Basileus",
+      "desc": "A king, like Agamemnon or Odysseus."
+    },
+    {
+      "niveau": 50,
+      "nom": "Hero",
+      "desc": "Your deeds are sung. Monsters fear your name."
+    },
+    {
+      "niveau": 60,
+      "nom": "Demigod",
+      "desc": "Divine blood runs in your veins."
+    },
+    {
+      "niveau": 70,
+      "nom": "Champion of Olympus",
+      "desc": "The gods call on you when they need a mortal hand."
+    },
+    {
+      "niveau": 80,
+      "nom": "Titan-Slayer",
+      "desc": "You have faced the oldest powers and stood."
+    },
+    {
+      "niveau": 90,
+      "nom": "Immortal",
+      "desc": "You have tasted ambrosia. Death no longer reaches you."
+    },
+    {
+      "niveau": 100,
+      "nom": "Olympian",
+      "desc": "A throne waits for you on Mount Olympus."
+    },
+    {
+      "niveau": 125,
+      "nom": "Cup-Bearer of the Gods",
+      "desc": "You pour nectar at the table of Zeus."
+    },
+    {
+      "niveau": 150,
+      "nom": "Bearer of the Aegis",
+      "desc": "Even Ares looks away from your shield."
+    },
+    {
+      "niveau": 200,
+      "nom": "Giant-Bane",
+      "desc": "The Giants fall only when a mortal like you helps the gods."
+    },
+    {
+      "niveau": 250,
+      "nom": "Guest of Elysium",
+      "desc": "No snow, no storm, only the west wind."
+    },
+    {
+      "niveau": 300,
+      "nom": "Master of the Winds",
+      "desc": "Aeolus handed you the bag, and you kept it shut."
+    },
+    {
+      "niveau": 350,
+      "nom": "Tamer of Cerberus",
+      "desc": "Three heads lie down when you walk by."
+    },
+    {
+      "niveau": 400,
+      "nom": "Breaker of Chains",
+      "desc": "As Heracles freed Prometheus, you free what the gods bound."
+    },
+    {
+      "niveau": 450,
+      "nom": "Companion of the Fates",
+      "desc": "Clotho spins, and she lets you watch."
+    },
+    {
+      "niveau": 500,
+      "nom": "Child of Chaos",
+      "desc": "You reach back to what was there before everything."
+    }
+  ],
+  "egyptienne": [
+    {
+      "niveau": 1,
+      "nom": "Field Worker",
+      "desc": "Sekhety. You sow and harvest the black land. Everyone eats because of you."
+    },
+    {
+      "niveau": 5,
+      "nom": "Door-Keeper",
+      "desc": "Iry-aa. You guard the gate of the temple and know who comes and goes."
+    },
+    {
+      "niveau": 10,
+      "nom": "Offering Bearer",
+      "desc": "You carry bread, beer and geese to the altar, and eat a share afterwards."
+    },
+    {
+      "niveau": 15,
+      "nom": "Scribe",
+      "desc": "Sesh. You read, write and count. No door in Egypt stays closed for long."
+    },
+    {
+      "niveau": 20,
+      "nom": "Medjay",
+      "desc": "A desert scout and guard, quick on the trail and good with a bow."
+    },
+    {
+      "niveau": 25,
+      "nom": "Servant in the Place of Truth",
+      "desc": "You cut and paint the hidden tombs of the kings, by lamplight."
+    },
+    {
+      "niveau": 30,
+      "nom": "Wab Priest",
+      "desc": "A pure one. You wash in the sacred lake before you touch the god's things."
+    },
+    {
+      "niveau": 35,
+      "nom": "Standard-Bearer",
+      "desc": "You carry your regiment's emblem, and the men follow it into battle."
+    },
+    {
+      "niveau": 40,
+      "nom": "Lector Priest",
+      "desc": "Khery-hebet. You read the sacred scrolls aloud, and people say you know magic."
+    },
+    {
+      "niveau": 50,
+      "nom": "Hour-Priest",
+      "desc": "You watch the stars from the temple roof and tell the hours of the night."
+    },
+    {
+      "niveau": 60,
+      "nom": "Sem Priest",
+      "desc": "In a panther skin, you open the mouth of the dead so that they can speak again."
+    },
+    {
+      "niveau": 70,
+      "nom": "God's Father",
+      "desc": "It-netjer. A senior priest who walks before the god's boat."
+    },
+    {
+      "niveau": 80,
+      "nom": "Servant of the God",
+      "desc": "Hem-netjer. You break the seal of the shrine at dawn and see the statue's face."
+    },
+    {
+      "niveau": 90,
+      "nom": "Royal Scribe",
+      "desc": "Sesh nesu. The king's words pass through your pen."
+    },
+    {
+      "niveau": 100,
+      "nom": "Nomarch",
+      "desc": "You govern a whole province, with its canals, its grain and its quarrels."
+    },
+    {
+      "niveau": 125,
+      "nom": "Overseer of the Treasury",
+      "desc": "Gold, linen, incense and lapis: you know where everything is."
+    },
+    {
+      "niveau": 150,
+      "nom": "Fan-Bearer on the Right of the King",
+      "desc": "A single ostrich plume on a long handle, and the king's ear within reach."
+    },
+    {
+      "niveau": 200,
+      "nom": "Vizier",
+      "desc": "Tjaty. Judge of judges, second only to the throne."
+    },
+    {
+      "niveau": 250,
+      "nom": "Greatest of Seers",
+      "desc": "Wer-mau. You are the high priest of the sun at Heliopolis."
+    },
+    {
+      "niveau": 300,
+      "nom": "First Prophet of Amun",
+      "desc": "You lead the largest temple in the land, at Karnak."
+    },
+    {
+      "niveau": 350,
+      "nom": "Pharaoh",
+      "desc": "Per-aa, \"great house\". You wear the double crown and must do maat."
+    },
+    {
+      "niveau": 400,
+      "nom": "Osiris",
+      "desc": "The name given to every dead person who hopes to live again. Now it is yours."
+    },
+    {
+      "niveau": 450,
+      "nom": "Akh",
+      "desc": "A shining, effective spirit. You move freely between the sky and the earth."
+    },
+    {
+      "niveau": 500,
+      "nom": "Justified Beside Ra",
+      "desc": "Maa-kheru, \"true of voice\". The scales balanced, and there is a seat for you in the boat of Ra."
+    }
+  ]
 }

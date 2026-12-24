@@ -1,0 +1,500 @@
+{
+ "lecon:first-mound": [
+  {
+   "titre": "Wikipedia: Ancient Egyptian creation myths",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_creation_myths",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Nu",
+   "url": "https://en.wikipedia.org/wiki/Nu_(mythology)",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Atum",
+   "url": "https://en.wikipedia.org/wiki/Atum",
+   "type": "wiki"
+  }
+ ],
+ "lecon:shu-and-tefnut": [
+  {
+   "titre": "Wikipedia: Shu",
+   "url": "https://en.wikipedia.org/wiki/Shu_(Egyptian_god)",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Tefnut",
+   "url": "https://en.wikipedia.org/wiki/Tefnut",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Atum",
+   "url": "https://en.wikipedia.org/wiki/Atum",
+   "type": "wiki"
+  }
+ ],
+ "lecon:nut-and-geb": [
+  {
+   "titre": "Wikipedia: Nut",
+   "url": "https://en.wikipedia.org/wiki/Nut_(goddess)",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Geb",
+   "url": "https://en.wikipedia.org/wiki/Geb",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Shu",
+   "url": "https://en.wikipedia.org/wiki/Shu_(Egyptian_god)",
+   "type": "wiki"
+  }
+ ],
+ "lecon:ra-solar-boat": [
+  {
+   "titre": "Wikipedia: Ra",
+   "url": "https://en.wikipedia.org/wiki/Ra",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Solar barque",
+   "url": "https://en.wikipedia.org/wiki/Solar_barque",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Apep",
+   "url": "https://en.wikipedia.org/wiki/Apep",
+   "type": "wiki"
+  }
+ ],
+ "lecon:eye-of-ra": [
+  {
+   "titre": "Wikipedia: Eye of Ra",
+   "url": "https://en.wikipedia.org/wiki/Eye_of_Ra",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Sekhmet",
+   "url": "https://en.wikipedia.org/wiki/Sekhmet",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Hathor",
+   "url": "https://en.wikipedia.org/wiki/Hathor",
+   "type": "wiki"
+  }
+ ],
+ "lecon:murder-of-osiris": [
+  {
+   "titre": "Wikipedia: Osiris myth",
+   "url": "https://en.wikipedia.org/wiki/Osiris_myth",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Osiris",
+   "url": "https://en.wikipedia.org/wiki/Osiris",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Djed",
+   "url": "https://en.wikipedia.org/wiki/Djed",
+   "type": "wiki"
+  }
+ ],
+ "lecon:isis-the-magician": [
+  {
+   "titre": "Wikipedia: Isis",
+   "url": "https://en.wikipedia.org/wiki/Isis",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Heka",
+   "url": "https://en.wikipedia.org/wiki/Heka_(god)",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Eye of Ra",
+   "url": "https://en.wikipedia.org/wiki/Eye_of_Ra",
+   "type": "wiki"
+  }
+ ],
+ "lecon:isis-and-horus": [
+  {
+   "titre": "Wikipedia: Isis",
+   "url": "https://en.wikipedia.org/wiki/Isis",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Horus",
+   "url": "https://en.wikipedia.org/wiki/Horus",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Metternich Stela",
+   "url": "https://en.wikipedia.org/wiki/Metternich_Stela",
+   "type": "wiki"
+  }
+ ],
+ "lecon:horus-and-set": [
+  {
+   "titre": "Wikipedia: Osiris myth",
+   "url": "https://en.wikipedia.org/wiki/Osiris_myth",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Horus",
+   "url": "https://en.wikipedia.org/wiki/Horus",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Set",
+   "url": "https://en.wikipedia.org/wiki/Set_(deity)",
+   "type": "wiki"
+  }
+ ],
+ "lecon:osiris-king-of-the-dead": [
+  {
+   "titre": "Wikipedia: Osiris",
+   "url": "https://en.wikipedia.org/wiki/Osiris",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Duat",
+   "url": "https://en.wikipedia.org/wiki/Duat",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Abydos, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+   "type": "wiki"
+  }
+ ],
+ "lecon:ptah-memphis": [
+  {
+   "titre": "Wikipedia: Ptah",
+   "url": "https://en.wikipedia.org/wiki/Ptah",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Memphis, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
+   "type": "wiki"
+  }
+ ],
+ "lecon:amun-thebes": [
+  {
+   "titre": "Wikipedia: Amun",
+   "url": "https://en.wikipedia.org/wiki/Amun",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Thebes, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Thebes,_Egypt",
+   "type": "wiki"
+  }
+ ],
+ "lecon:khnum-elephantine": [
+  {
+   "titre": "Wikipedia: Khnum",
+   "url": "https://en.wikipedia.org/wiki/Khnum",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Elephantine",
+   "url": "https://en.wikipedia.org/wiki/Elephantine",
+   "type": "wiki"
+  }
+ ],
+ "lecon:neith-sais": [
+  {
+   "titre": "Wikipedia: Neith",
+   "url": "https://en.wikipedia.org/wiki/Neith",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Sais, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Sais,_Egypt",
+   "type": "wiki"
+  }
+ ],
+ "lecon:thoth-hermopolis": [
+  {
+   "titre": "Wikipedia: Thoth",
+   "url": "https://en.wikipedia.org/wiki/Thoth",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Hermopolis",
+   "url": "https://en.wikipedia.org/wiki/Hermopolis",
+   "type": "wiki"
+  }
+ ],
+ "lecon:maat-order": [
+  {
+   "titre": "Wikipedia: Maat",
+   "url": "https://en.wikipedia.org/wiki/Maat",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Weighing of souls",
+   "url": "https://en.wikipedia.org/wiki/Weighing_of_souls",
+   "type": "wiki"
+  }
+ ],
+ "lecon:hathor-and-bastet": [
+  {
+   "titre": "Wikipedia: Hathor",
+   "url": "https://en.wikipedia.org/wiki/Hathor",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Bastet",
+   "url": "https://en.wikipedia.org/wiki/Bastet",
+   "type": "wiki"
+  }
+ ],
+ "lecon:nile-hapi-sobek": [
+  {
+   "titre": "Wikipedia: Hapi",
+   "url": "https://en.wikipedia.org/wiki/Hapi_(Nile_god)",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Sobek",
+   "url": "https://en.wikipedia.org/wiki/Sobek",
+   "type": "wiki"
+  }
+ ],
+ "lecon:bes-and-taweret": [
+  {
+   "titre": "Wikipedia: Bes",
+   "url": "https://en.wikipedia.org/wiki/Bes",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Taweret",
+   "url": "https://en.wikipedia.org/wiki/Taweret",
+   "type": "wiki"
+  }
+ ],
+ "lecon:heka-magic": [
+  {
+   "titre": "Wikipedia: Heka",
+   "url": "https://en.wikipedia.org/wiki/Heka_(god)",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Coffin Texts",
+   "url": "https://en.wikipedia.org/wiki/Coffin_Texts",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Book of the Dead",
+   "url": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+   "type": "wiki"
+  }
+ ],
+ "lecon:anubis-mummies": [
+  {
+   "titre": "Wikipedia: Anubis",
+   "url": "https://en.wikipedia.org/wiki/Anubis",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Canopic jar",
+   "url": "https://en.wikipedia.org/wiki/Canopic_jar",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Opening of the mouth ceremony",
+   "url": "https://en.wikipedia.org/wiki/Opening_of_the_mouth_ceremony",
+   "type": "wiki"
+  }
+ ],
+ "lecon:weighing-of-the-heart": [
+  {
+   "titre": "Wikipedia: Book of the Dead",
+   "url": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Ammit",
+   "url": "https://en.wikipedia.org/wiki/Ammit",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Assessors of Maat",
+   "url": "https://en.wikipedia.org/wiki/Assessors_of_Maat",
+   "type": "wiki"
+  }
+ ],
+ "lecon:twelve-hours-duat": [
+  {
+   "titre": "Wikipedia: Amduat",
+   "url": "https://en.wikipedia.org/wiki/Amduat",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Duat",
+   "url": "https://en.wikipedia.org/wiki/Duat",
+   "type": "wiki"
+  }
+ ],
+ "lecon:field-of-reeds-life": [
+  {
+   "titre": "Wikipedia: Aaru",
+   "url": "https://en.wikipedia.org/wiki/Aaru",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Ushabti",
+   "url": "https://en.wikipedia.org/wiki/Ushabti",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Ancient Egyptian conception of the soul",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_conception_of_the_soul",
+   "type": "wiki"
+  }
+ ],
+ "lecon:apophis-the-enemy": [
+  {
+   "titre": "Wikipedia: Apep",
+   "url": "https://en.wikipedia.org/wiki/Apep",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Ra",
+   "url": "https://en.wikipedia.org/wiki/Ra",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Set",
+   "url": "https://en.wikipedia.org/wiki/Set_(deity)",
+   "type": "wiki"
+  }
+ ],
+ "lecon:divine-pharaoh": [
+  {
+   "titre": "Wikipedia: Pharaoh",
+   "url": "https://en.wikipedia.org/wiki/Pharaoh",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Narmer",
+   "url": "https://en.wikipedia.org/wiki/Narmer",
+   "type": "wiki"
+  }
+ ],
+ "lecon:westcar-magicians": [
+  {
+   "titre": "Wikipedia: Westcar Papyrus",
+   "url": "https://en.wikipedia.org/wiki/Westcar_Papyrus",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Khufu",
+   "url": "https://en.wikipedia.org/wiki/Khufu",
+   "type": "wiki"
+  }
+ ],
+ "lecon:setna-and-the-book": [
+  {
+   "titre": "Wikipedia: Thoth",
+   "url": "https://en.wikipedia.org/wiki/Thoth",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Ancient Egyptian literature",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_literature",
+   "type": "wiki"
+  }
+ ],
+ "lecon:imhotep-the-wise": [
+  {
+   "titre": "Wikipedia: Imhotep",
+   "url": "https://en.wikipedia.org/wiki/Imhotep",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Memphis, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
+   "type": "wiki"
+  }
+ ],
+ "lecon:egyptian-sources": [
+  {
+   "titre": "Wikipedia: Pyramid Texts",
+   "url": "https://en.wikipedia.org/wiki/Pyramid_Texts",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Coffin Texts",
+   "url": "https://en.wikipedia.org/wiki/Coffin_Texts",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Book of the Dead",
+   "url": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+   "type": "wiki"
+  }
+ ],
+ "lecon:temples-and-priests": [
+  {
+   "titre": "Wikipedia: Egyptian temple",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_temple",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Dendera Temple complex",
+   "url": "https://en.wikipedia.org/wiki/Dendera_Temple_complex",
+   "type": "wiki"
+  }
+ ],
+ "lecon:egyptian-festivals": [
+  {
+   "titre": "Wikipedia: Opet Festival",
+   "url": "https://en.wikipedia.org/wiki/Opet_Festival",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Thebes, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Thebes,_Egypt",
+   "type": "wiki"
+  }
+ ],
+ "lecon:akhenaten-and-aten": [
+  {
+   "titre": "Wikipedia: Akhenaten",
+   "url": "https://en.wikipedia.org/wiki/Akhenaten",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Atenism",
+   "url": "https://en.wikipedia.org/wiki/Atenism",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Aten",
+   "url": "https://en.wikipedia.org/wiki/Aten",
+   "type": "wiki"
+  }
+ ],
+ "lecon:sacred-animals": [
+  {
+   "titre": "Wikipedia: Apis",
+   "url": "https://en.wikipedia.org/wiki/Apis_(deity)",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Sobek",
+   "url": "https://en.wikipedia.org/wiki/Sobek",
+   "type": "wiki"
+  },
+  {
+   "titre": "Wikipedia: Bastet",
+   "url": "https://en.wikipedia.org/wiki/Bastet",
+   "type": "wiki"
+  }
+ ]
+}

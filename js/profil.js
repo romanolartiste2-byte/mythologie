@@ -23,7 +23,7 @@ function vSerie() {
     ${but ? `<div class="pf-but"><p><span>Next goal: <b>${but} days</b></span><small>${but - s} to go</small></p><div class="barre sysbar"><i style="width:${(s - avant) / (but - avant) * 100}%"></i></div></div>` : ''}
     <ol class="pf-jt" aria-hidden="true">${['M', 'T', 'W', 'T', 'F', 'S', 'S'].map(x => `<li>${x}</li>`).join('')}</ol><ol class="pf-cal">${cases}</ol>
     <p class="pf-leg"><span class="plein">Streak day</span><span class="joue">Played</span><span class="vide">No play</span></p>
-    <p class="meta">${fil ? `<b>Thread of Fate: ${fil}.</b> It saves your streak if you miss one day.` : 'A Thread of Fate from the <a href="#boutique">shop</a> saves your streak if you miss one day.'}</p></section>`;
+    <p class="meta">${fil ? `<b>${esc(nomArtId('fil'))}: ${fil}.</b> It saves your streak if you miss one day.` : 'A lucky charm from the <a href="#boutique">shop</a> saves your streak if you miss one day.'}</p></section>`;
 }
 
 const vHebdo = () => `<section class="syswin"><p class="sys-h">◆ SYSTEM · WEEKLY MISSIONS</p><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${jMon()}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul></section>`;

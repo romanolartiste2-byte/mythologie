@@ -1,0 +1,3623 @@
+[
+ {
+  "id": "nun",
+  "nom": "Nun",
+  "autres_noms": [
+   "Nu",
+   "Father of the Gods"
+  ],
+  "groupe": "Primordial",
+  "role": "The dark, endless water before the world",
+  "resume": "Before the sky, the earth or the gods, there is **Nun**: deep, dark, motionless water without a surface or a shore. In the Heliopolis story, **Atum** is alone inside it until he rises on the first mound.\n\nNun never goes away. The Egyptians thought his waters still surrounded the world, fed the Nile flood and lay under every temple. In the Book of the Heavenly Cow, **Ra** asks him for advice as the oldest of the gods. One spell of the Book of the Dead even warns that Atum will one day dissolve all he made back into these waters.",
+  "attributs": [
+   "Dark, still water",
+   "The first mound",
+   "Arms lifting the boat of the sun"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Everything came out of him, and everything may go back.",
+   "He was never born: he was simply there, silent and without a shore.",
+   "The dark waters from which the first mound rose."
+  ],
+  "lecon": "first-mound",
+  "sources": [
+   "Pyramid Texts 600",
+   "Book of the Heavenly Cow",
+   "Book of the Dead 17 and 175"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "atum",
+  "nom": "Atum",
+  "autres_noms": [
+   "Tem",
+   "Temu"
+  ],
+  "groupe": "Primordial",
+  "role": "The creator who made himself, and the evening sun",
+  "resume": "**Atum** wakes alone in the waters of **Nun** and rises on the first mound at **Heliopolis**. With nobody beside him, he makes **Shu** and **Tefnut** from his own body: the Pyramid Texts speak of his seed, and of spitting and sneezing them out.\n\nHis name can mean both \"the complete one\" and \"the one who is not yet\". He is also the sun when it sets. The same sun is **Khepri** at dawn and **Ra** at noon. As the old sun, he goes down into the west each evening, leaning on a staff.",
+  "attributs": [
+   "The double crown",
+   "The first mound",
+   "The setting sun"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "shu",
+   "tefnut"
+  ],
+  "monde": "heliopolis",
+  "indices": [
+   "He started a family entirely on his own.",
+   "He is the same light as his morning self, but older.",
+   "The creator of Heliopolis, who is also the evening sun."
+  ],
+  "lecon": "first-mound",
+  "sources": [
+   "Pyramid Texts 527 and 600",
+   "Book of the Dead 17 and 175",
+   "Turin papyrus of the secret name of Ra"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "ogdoad",
+  "nom": "The Ogdoad",
+  "autres_noms": [
+   "The Eight",
+   "The Eight of Hermopolis"
+  ],
+  "groupe": "Primordial",
+  "role": "Eight beings of the dark waters, four frogs and four snakes",
+  "resume": "At **Hermopolis**, the city of **Thoth**, the priests told of eight beings who lived in the water before creation. They come in pairs: **Nun** and Naunet, Huh and Hauhet, Kuk and Kauket, **Amun** and Amaunet. They stand for water, endlessness, darkness and what is hidden.\n\nLate temple images give the males frog heads and the females snake heads. Together they prepare the place where the first light appears, in some versions from an egg, in others from a lotus. The city's Egyptian name, Khemenu, simply means \"Eight Town\". The lists of names vary from text to text.",
+  "attributs": [
+   "Frog heads and snake heads",
+   "Four couples",
+   "The city of Hermopolis"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Their city was named after how many they were.",
+   "Four of them croak and four of them hiss.",
+   "The frogs and snakes of Thoth's city, who lived in the water before creation."
+  ],
+  "lecon": "thoth-hermopolis",
+  "sources": [
+   "Coffin Texts 76-80",
+   "Theban temple texts of the Ptolemaic period"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "bennu",
+  "nom": "Bennu",
+  "autres_noms": [
+   "Benu"
+  ],
+  "groupe": "Primordial",
+  "role": "The heron of the first morning, soul of the sun",
+  "resume": "The **Bennu** is a sacred bird, shown in the New Kingdom as a tall grey heron with two long feathers behind its head. The Pyramid Texts place it at **Heliopolis**, beside **Atum** on the benben, the first stone to stand above the water.\n\nIt was called the soul of **Ra**, and the Book of the Dead has a spell for turning into it. Herodotus describes a red and gold bird of Heliopolis, the phoenix, which carries its dead father to the temple every five hundred years. The two birds are often linked, but the fiery rebirth is not in Egyptian texts.",
+  "attributs": [
+   "The benben stone",
+   "Two long head feathers",
+   "The temple of Heliopolis"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "heliopolis",
+  "indices": [
+   "A Greek traveller was shown its picture, and called it by another name.",
+   "It perched on the first stone that stood above the water.",
+   "The heron of Heliopolis, often compared to the phoenix."
+  ],
+  "lecon": "first-mound",
+  "sources": [
+   "Pyramid Texts 600",
+   "Book of the Dead 17 and 83",
+   "Herodotus, Histories 2.73"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "tatenen",
+  "nom": "Tatenen",
+  "autres_noms": [
+   "Ta-tenen",
+   "The Risen Land"
+  ],
+  "groupe": "Primordial",
+  "role": "The land that rose out of the flood",
+  "resume": "**Tatenen** means \"the risen land\". He is the earth itself at the moment it lifts out of the water, like the fields of Egypt when the Nile flood goes down and leaves fresh black mud.\n\nHe belongs to **Memphis**, where he was joined with **Ptah** as Ptah-Tatenen, the maker of the gods. The Shabaka Stone gives this double god the credit for creation. He is usually shown as a man with two tall feathers and a pair of twisting ram's horns, and hymns praise him as the depth from which plants, metals and food all come.",
+  "attributs": [
+   "Twisting ram's horns",
+   "Two tall feathers",
+   "Fresh black mud"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "Every year, when the river went down, people could see what he was.",
+   "Memphis joined him to its craftsman god.",
+   "The god of the first ground to come out of the water."
+  ],
+  "lecon": "ptah-memphis",
+  "sources": [
+   "Shabaka Stone",
+   "Berlin Hymn to Ptah (P. Berlin 3048)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "mehet-weret",
+  "nom": "Mehet-Weret",
+  "autres_noms": [
+   "Methyer",
+   "The Great Flood"
+  ],
+  "groupe": "Primordial",
+  "role": "The cow of the great flood, who carried the sun",
+  "resume": "**Mehet-Weret**, \"the great flood\", is a cow who rises from the first waters with the newborn sun between her horns. She is the river of the sky, on which the boat of **Ra** can sail.\n\nIn spell 17 of the Book of the Dead, a commentary explains that the great flood is this cow, and that the sun is born from her each day. Artists show her lying on a reed mat with a sun disk on her head. She is close to other heavenly cows, **Neith** and **Hathor**, and sometimes the texts treat them as one.",
+  "attributs": [
+   "A sun disk between her horns",
+   "A reed mat",
+   "The river of the sky"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "sky-of-nut",
+  "indices": [
+   "The sun's boat can sail on her.",
+   "She lies on a mat with a newborn star between her horns.",
+   "The heavenly cow of the first waters, who carries the sun."
+  ],
+  "lecon": "ra-solar-boat",
+  "sources": [
+   "Pyramid Texts 317",
+   "Book of the Dead 17 and 71"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "ra",
+  "nom": "Ra",
+  "autres_noms": [
+   "Re",
+   "Ra-Horakhty"
+  ],
+  "groupe": "Ennead",
+  "role": "The sun god, ruler of gods and people",
+  "resume": "**Ra** is the sun, and in most stories the king of the gods. By day he crosses the sky in a boat. By night he sails through the **Duat**, brings light to the dead and faces the serpent **Apophis** before rising again.\n\nHe first ruled on earth. When he grew old, people plotted against him, and he sent his Eye to punish them, then left for the sky on the back of **Nut**. **Isis** once tricked him into giving up his secret name. He is one sun in three ages: **Khepri** at dawn, Ra at noon, **Atum** at dusk.",
+  "attributs": [
+   "A falcon's head with a sun disk",
+   "The boat of the day and the boat of the night",
+   "A secret name"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "maat",
+   "hathor",
+   "sekhmet",
+   "bastet",
+   "onuris",
+   "hu-and-sia",
+   "anat",
+   "astarte"
+  ],
+  "monde": "sky-of-nut",
+  "indices": [
+   "He has a name that nobody was supposed to know.",
+   "He grows old every single day.",
+   "He crosses the sky by boat and the underworld by night."
+  ],
+  "lecon": "ra-solar-boat",
+  "sources": [
+   "Book of the Heavenly Cow",
+   "Turin papyrus of the secret name of Ra",
+   "Amduat",
+   "Pyramid Texts"
+  ],
+  "fiction": [
+   {
+    "work": "Stargate (1994)",
+    "type": "film",
+    "note": "An alien who poses as the sun god rules a desert planet. The film keeps the name and the falcon and jackal guards, and invents the rest."
+   },
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Ra is one of the three major gods an Egyptian player can choose."
+   }
+  ]
+ },
+ {
+  "id": "shu",
+  "nom": "Shu",
+  "autres_noms": [],
+  "groupe": "Ennead",
+  "role": "The air that holds up the sky",
+  "resume": "**Shu** is the first son of **Atum**, breathed or spat out at the beginning of the world. He is dry air, light and empty space: without him nothing would have room to exist.\n\nHis great work is to separate his own children. He stands on **Geb**, the earth, and lifts **Nut**, the sky, with his raised arms, so that the sun can pass between them. The Coffin Texts let him speak about it himself and say he brings the breath of life. In the Book of the Heavenly Cow, he holds up the sky cow's belly.",
+  "attributs": [
+   "An ostrich feather on his head",
+   "Two raised arms",
+   "The breath of life"
+  ],
+  "pere": "atum",
+  "mere": null,
+  "conjoints": [
+   "tefnut"
+  ],
+  "enfants": [
+   "geb",
+   "nut"
+  ],
+  "monde": "sky-of-nut",
+  "indices": [
+   "If he lowered his arms, the day would end for everyone.",
+   "He keeps his own two children apart.",
+   "The god of air, who stands on the earth and lifts the sky."
+  ],
+  "lecon": "shu-and-tefnut",
+  "sources": [
+   "Pyramid Texts 527 and 600",
+   "Coffin Texts 75-80",
+   "Book of the Heavenly Cow"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "tefnut",
+  "nom": "Tefnut",
+  "autres_noms": [],
+  "groupe": "Ennead",
+  "role": "Twin sister of the air, a lioness with a temper",
+  "resume": "**Tefnut** comes into the world with her twin **Shu**, made by **Atum** alone. She is usually explained as moisture, though Egyptian texts say little about it. With Shu she has **Geb** and **Nut**.\n\nShe is also one of the goddesses called the Eye of **Ra**. In the story of the Distant Goddess, the Eye quarrels with her father and storms off to Nubia as a lioness. Shu and **Thoth** go after her, and Thoth talks her home with fables. Her return was celebrated with music, dance and drink.",
+  "attributs": [
+   "A lioness's head",
+   "The sun disk and cobra",
+   "Her twin brother"
+  ],
+  "pere": "atum",
+  "mere": null,
+  "conjoints": [
+   "shu"
+  ],
+  "enfants": [
+   "geb",
+   "nut"
+  ],
+  "monde": "heliopolis",
+  "indices": [
+   "A small ape had to tell her stories to change her mind.",
+   "She and her brother were made without a mother.",
+   "The lioness born with the god of air."
+  ],
+  "lecon": "shu-and-tefnut",
+  "sources": [
+   "Pyramid Texts 527 and 600",
+   "Demotic Myth of the Eye of the Sun (P. Leiden I 384)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "geb",
+  "nom": "Geb",
+  "autres_noms": [
+   "Seb (old reading)"
+  ],
+  "groupe": "Ennead",
+  "role": "The earth, lying under the sky",
+  "resume": "**Geb** is the ground of Egypt. In many cultures the earth is a mother, but here he is a man, stretched out under **Nut**, the sky, with green plants growing on his body. **Shu** stands between them.\n\nHe is the father of **Osiris**, **Isis**, **Set** and **Nephthys**, and he once ruled as king: the pharaoh's throne was called \"the seat of Geb\". On the Shabaka Stone he judges between **Horus** and Set. First he gives each of them half of the land, then he changes his mind and gives everything to Horus.",
+  "attributs": [
+   "Green plants on his skin",
+   "A goose on his head",
+   "The throne of Egypt"
+  ],
+  "pere": "shu",
+  "mere": "tefnut",
+  "conjoints": [
+   "nut"
+  ],
+  "enfants": [
+   "osiris",
+   "isis",
+   "set",
+   "nephthys",
+   "haroeris"
+  ],
+  "monde": null,
+  "indices": [
+   "The kings of Egypt said they were sitting on his seat.",
+   "He looks up at his wife and cannot reach her.",
+   "The earth god, lying beneath the sky."
+  ],
+  "lecon": "nut-and-geb",
+  "sources": [
+   "Pyramid Texts",
+   "Shabaka Stone",
+   "Plutarch, On Isis and Osiris 12 (as Kronos)"
+  ],
+  "fiction": [
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable god of the earth, shown as a giant of rock."
+   }
+  ]
+ },
+ {
+  "id": "nut",
+  "nom": "Nut",
+  "autres_noms": [],
+  "groupe": "Ennead",
+  "role": "The sky, arched over the world",
+  "resume": "**Nut** is the sky. She bends over **Geb**, the earth, on her fingers and toes, her body covered with stars. Each evening she swallows the sun, and each morning she gives birth to it again.\n\nPlutarch tells how the sun forbade her to have children on any day of the year. **Thoth** won some light from the Moon at a game and made five extra days, on which her children were born: **Osiris**, **Horus the Elder**, **Set**, **Isis** and **Nephthys**. She was painted inside coffins, so that the dead would lie in her arms.",
+  "attributs": [
+   "A body covered with stars",
+   "Hands and feet on the horizon",
+   "A water pot on her head"
+  ],
+  "pere": "shu",
+  "mere": "tefnut",
+  "conjoints": [
+   "geb"
+  ],
+  "enfants": [
+   "osiris",
+   "isis",
+   "set",
+   "nephthys",
+   "haroeris"
+  ],
+  "monde": "sky-of-nut",
+  "indices": [
+   "She eats the same thing every evening and is never full.",
+   "Five extra days were won so that she could become a mother.",
+   "The starry goddess arched over the earth."
+  ],
+  "lecon": "nut-and-geb",
+  "sources": [
+   "Pyramid Texts",
+   "Book of Nut",
+   "Book of the Heavenly Cow",
+   "Plutarch, On Isis and Osiris 12 (as Rhea)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "osiris",
+  "nom": "Osiris",
+  "autres_noms": [
+   "Wennefer",
+   "Usir"
+  ],
+  "groupe": "Ennead",
+  "role": "The murdered king who rules the dead",
+  "resume": "**Osiris**, first son of **Geb** and **Nut**, was a good king of Egypt until his brother **Set** killed him. Egyptian texts only hint at the crime. The tale of the beautiful chest, thrown into the Nile and carried to Byblos, comes from the Greek writer Plutarch.\n\n**Isis** and **Nephthys** found his body, mourned him and brought him back long enough for Isis to conceive **Horus**. He never returned to the living. Wrapped like a mummy, his skin green or black like plants and wet earth, he rules the **Duat** and presides over the judgment. Every dead person hoped to become \"an Osiris\".",
+  "attributs": [
+   "Green or black skin",
+   "The atef crown",
+   "The crook and the flail",
+   "The djed pillar"
+  ],
+  "pere": "geb",
+  "mere": "nut",
+  "conjoints": [
+   "isis"
+  ],
+  "enfants": [
+   "horus",
+   "anubis"
+  ],
+  "monde": "duat",
+  "indices": [
+   "Every dead person in Egypt hoped to share his name.",
+   "He tried a gift for size, says a Greek author, and never climbed out.",
+   "The green-skinned king of the dead."
+  ],
+  "lecon": "murder-of-osiris",
+  "sources": [
+   "Pyramid Texts",
+   "Great Hymn to Osiris (Louvre C 286)",
+   "Book of the Dead 125",
+   "Plutarch, On Isis and Osiris 13-20"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Osiris is a minor god. In the story campaign, the heroes gather the scattered pieces of his body."
+   },
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable god, half wrapped in bandages."
+   }
+  ]
+ },
+ {
+  "id": "isis",
+  "nom": "Isis",
+  "autres_noms": [
+   "Aset"
+  ],
+  "groupe": "Ennead",
+  "role": "The great magician, wife of Osiris and mother of Horus",
+  "resume": "**Isis** is cleverer than a million gods, says one Egyptian papyrus. She proves it by making a snake from **Ra**'s own spittle and earth, then healing him only when he gives up his secret name.\n\nWhen **Set** kills her husband **Osiris**, she searches for him, mourns him with **Nephthys** and conceives **Horus**. She raises the child in the marshes of **Chemmis**, hidden from Set, and defends his right to the throne with tricks and spells. Her worship later spread across the Roman Empire, as far as Britain.",
+  "attributs": [
+   "A throne on her head",
+   "Wings",
+   "The tyet knot",
+   "Words of power"
+  ],
+  "pere": "geb",
+  "mere": "nut",
+  "conjoints": [
+   "osiris"
+  ],
+  "enfants": [
+   "horus"
+  ],
+  "monde": "chemmis",
+  "indices": [
+   "She got an old king to whisper a word he had never told anyone.",
+   "She hid her son among the reeds.",
+   "The magician with a throne on her head, wife of Osiris."
+  ],
+  "lecon": "isis-the-magician",
+  "sources": [
+   "Turin papyrus of the secret name of Ra",
+   "Great Hymn to Osiris (Louvre C 286)",
+   "Metternich Stela",
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Plutarch, On Isis and Osiris"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Isis is one of the three major gods an Egyptian player can choose."
+   },
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable goddess with great wings."
+   }
+  ]
+ },
+ {
+  "id": "set",
+  "nom": "Set",
+  "autres_noms": [
+   "Seth",
+   "Sutekh"
+  ],
+  "groupe": "Ennead",
+  "role": "God of storms, the desert and brute strength",
+  "resume": "**Set** is the god of disorder: storms, deserts, foreign lands and raw strength. He kills his brother **Osiris** and fights his nephew **Horus** for the throne through a long and sometimes ridiculous trial.\n\nHe is not a devil. Kings such as Seti carried his name, and every night he stands at the front of the sun boat to spear **Apophis**, the one enemy no other god can face. When he loses the trial, **Ra** keeps him close, to roar in the sky and be feared. Only in late times was he hunted out of the temples.",
+  "attributs": [
+   "The unknown Set animal",
+   "A curved snout and square-tipped ears",
+   "The was-sceptre",
+   "Red, the desert's colour"
+  ],
+  "pere": "geb",
+  "mere": "nut",
+  "conjoints": [
+   "nephthys"
+  ],
+  "enfants": [
+   "maga"
+  ],
+  "monde": null,
+  "indices": [
+   "Nobody has ever identified the animal whose head he wears.",
+   "The sun needs him every night, whatever his family thinks.",
+   "The storm god who killed his brother Osiris."
+  ],
+  "lecon": "horus-and-set",
+  "sources": [
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Pyramid Texts",
+   "Book of the Dead 39 and 108",
+   "Plutarch, On Isis and Osiris 13-19 (as Typhon)"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Set is one of the three major gods, with an army helped by wild animals."
+   },
+   {
+    "work": "Gods of Egypt (2016)",
+    "type": "film",
+    "note": "Set is the villain who steals the throne and blinds Horus. The film forgets that he also protects Ra."
+   }
+  ]
+ },
+ {
+  "id": "nephthys",
+  "nom": "Nephthys",
+  "autres_noms": [
+   "Nebet-Hut"
+  ],
+  "groupe": "Ennead",
+  "role": "The mourner who watches over the dead",
+  "resume": "**Nephthys** is the sister of **Isis** and the wife of **Set**, yet when **Osiris** dies she sides with the victim. The two sisters search for the body, weep over it as kites, and guard it through the night.\n\nShe is almost always beside Isis: at the head of the coffin while Isis stands at the foot, or behind the throne of Osiris in the judgment hall. According to Plutarch, she had **Anubis** by Osiris and abandoned the baby out of fear of Set. Older texts give Anubis other parents.",
+  "attributs": [
+   "A house and a basket on her head",
+   "The wings of a kite",
+   "The head of the coffin"
+  ],
+  "pere": "geb",
+  "mere": "nut",
+  "conjoints": [
+   "set"
+  ],
+  "enfants": [
+   "anubis"
+  ],
+  "monde": "abydos",
+  "indices": [
+   "She turned against her husband's crime.",
+   "Two birds wept over a body, and she was one of them.",
+   "The sister of Isis, who mourns Osiris with her."
+  ],
+  "lecon": "osiris-king-of-the-dead",
+  "sources": [
+   "Pyramid Texts",
+   "Songs of Isis and Nephthys (Bremner-Rhind papyrus)",
+   "Plutarch, On Isis and Osiris 12, 14 and 38"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Nephthys is a minor god the Egyptian player can worship."
+   }
+  ]
+ },
+ {
+  "id": "horus",
+  "nom": "Horus",
+  "autres_noms": [
+   "Hor",
+   "Harsiese (Horus, son of Isis)",
+   "Harpocrates (Horus the Child)"
+  ],
+  "groupe": "God",
+  "role": "The falcon god, rightful king of Egypt",
+  "resume": "**Horus** is the son of **Isis** and **Osiris**, born after his father's murder and hidden in the marshes of **Chemmis**. When he grows up, he claims the throne that **Set** has taken.\n\nThe Contendings tell of eighty years of trial, with boat races, hippopotamus fights and tricks on both sides. In the struggle he loses an eye, which **Thoth** or **Hathor** heals, depending on the text. It becomes the wedjat, the most popular amulet in Egypt. In the end the gods crown him, and every living pharaoh was called a Horus.",
+  "attributs": [
+   "The falcon's cheek mark",
+   "The wedjat eye",
+   "The double crown"
+  ],
+  "pere": "osiris",
+  "mere": "isis",
+  "conjoints": [
+   "hathor"
+  ],
+  "enfants": [
+   "ihy",
+   "sons-of-horus"
+  ],
+  "monde": "chemmis",
+  "indices": [
+   "His case lasted eighty years.",
+   "Something he lost in a fight became a lucky charm.",
+   "The falcon god, son of Isis, who wins back his father's throne."
+  ],
+  "lecon": "horus-and-set",
+  "sources": [
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Pyramid Texts",
+   "Great Hymn to Osiris (Louvre C 286)",
+   "Plutarch, On Isis and Osiris 19 and 55"
+  ],
+  "fiction": [
+   {
+    "work": "Gods of Egypt (2016)",
+    "type": "film",
+    "note": "Horus is a proud young god who loses both eyes to Set. In the texts he wins his case with the help of his mother."
+   },
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable warrior with falcon wings."
+   }
+  ]
+ },
+ {
+  "id": "haroeris",
+  "nom": "Horus the Elder",
+  "autres_noms": [
+   "Haroeris",
+   "Horwer"
+  ],
+  "groupe": "God",
+  "role": "The older falcon, brother of Osiris",
+  "resume": "Egypt had more than one falcon called **Horus**. **Horus the Elder**, Haroeris in Greek, is a great god of the sky whose two eyes are the sun and the moon.\n\nPlutarch counts him among the children of **Nut** born on the five extra days, after **Osiris** and before **Set**. That makes him the uncle of Horus son of **Isis**. At Kom Ombo he shares a double temple with the crocodile **Sobek**: each god has his own half, his own doorway and his own sanctuary. When his eyes are hidden, he can be a blind and dangerous god.",
+  "attributs": [
+   "Two eyes: the sun and the moon",
+   "Half of the temple of Kom Ombo",
+   "A falcon's head"
+  ],
+  "pere": "geb",
+  "mere": "nut",
+  "conjoints": [],
+  "enfants": [],
+  "monde": "sky-of-nut",
+  "indices": [
+   "He shares his house, wall to wall, with a crocodile.",
+   "He has a nephew with the same name.",
+   "The older falcon god, born on one of the five extra days."
+  ],
+  "lecon": "nut-and-geb",
+  "sources": [
+   "Plutarch, On Isis and Osiris 12",
+   "Temple of Kom Ombo"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "anubis",
+  "nom": "Anubis",
+  "autres_noms": [
+   "Anpu",
+   "Inpu"
+  ],
+  "groupe": "God",
+  "role": "Embalmer and guardian of the dead",
+  "resume": "**Anubis** has the head of a black canid, usually called a jackal. Black is not the colour of evil here: it is the colour of the Nile's mud and of new life. He watches over cemeteries, prepares the mummy and leads the dead by the hand to the scales.\n\nIn the Pyramid Texts he is already a great lord of the dead, before **Osiris** takes that place. Plutarch says he is the son of **Nephthys** and Osiris, left outside as a baby, found by **Isis** with the help of dogs, and raised as her faithful guard. Older texts name other parents.",
+  "attributs": [
+   "A black canid with tall ears",
+   "The embalming tent",
+   "The scales of judgment"
+  ],
+  "pere": "osiris",
+  "mere": "nephthys",
+  "conjoints": [],
+  "enfants": [],
+  "monde": "hall-of-two-truths",
+  "indices": [
+   "Dogs led his adoptive mother to him.",
+   "He leads you by the hand to a place where you will be weighed.",
+   "The black jackal-headed god who prepares mummies."
+  ],
+  "lecon": "anubis-mummies",
+  "sources": [
+   "Pyramid Texts",
+   "Book of the Dead 125 and 151",
+   "Plutarch, On Isis and Osiris 14 and 44"
+  ],
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins (2017)",
+    "type": "game",
+    "note": "A giant Anubis is one of the special bosses. The game makes him a threat, while Egyptians prayed to him for protection."
+   },
+   {
+    "work": "American Gods by Neil Gaiman (2001)",
+    "type": "book",
+    "note": "He appears as Mr Jacquel, who runs a small-town American funeral home."
+   }
+  ]
+ },
+ {
+  "id": "thoth",
+  "nom": "Thoth",
+  "autres_noms": [
+   "Djehuty"
+  ],
+  "groupe": "God",
+  "role": "Scribe of the gods, lord of the Moon and of writing",
+  "resume": "**Thoth**, with the head of a sacred ibis, is the god of writing, counting, medicine and magic. He keeps the calendar and the Moon. In Plutarch he wins five extra days for **Nut** at a game.\n\nHe is the one the gods call when things go wrong. He heals the Eye of **Horus**, helps **Isis** with her spells, brings back the angry goddess from Nubia and writes letters during the trial of Horus and **Set**. In the judgment hall he writes down the result of the scales. His city is **Hermopolis**, and the baboon is his other animal.",
+  "attributs": [
+   "An ibis's long curved bill",
+   "A reed pen and palette",
+   "The moon disk",
+   "The baboon"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "hall-of-two-truths",
+  "indices": [
+   "He writes the result down, whatever it is.",
+   "He won some extra time at a game.",
+   "The ibis-headed scribe of the gods."
+  ],
+  "lecon": "thoth-hermopolis",
+  "sources": [
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Book of the Dead 17 and 125",
+   "Plutarch, On Isis and Osiris 12 and 19",
+   "Plato, Phaedrus 274c-275b"
+  ],
+  "fiction": [
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable ibis-headed god who fights with written signs."
+   },
+   {
+    "work": "American Gods by Neil Gaiman (2001)",
+    "type": "book",
+    "note": "He is Mr Ibis, who writes stories and runs a funeral home with Mr Jacquel."
+   }
+  ]
+ },
+ {
+  "id": "maat",
+  "nom": "Maat",
+  "autres_noms": [
+   "Mayet"
+  ],
+  "groupe": "God",
+  "role": "Truth, justice and the right order of the world",
+  "resume": "**Maat** is a goddess and an idea at once: truth, justice, balance, the way things should be. The sun rises, the river floods and a fair judge decides, all because of her. She is called the daughter of **Ra** and stands at the front of his boat.\n\nThe first duty of a king is to \"do maat\", and temple walls show him offering a small figure of her to the gods. When someone dies, their heart is weighed against her feather. In court, high judges are thought to have worn her image around the neck.",
+  "attributs": [
+   "A single ostrich feather",
+   "The ankh",
+   "The scales"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "hall-of-two-truths",
+  "indices": [
+   "Kings held a small figure of her in the palm of one hand.",
+   "She is lighter than almost anything, and you must not weigh more.",
+   "The goddess of truth, whose feather lies on the scales."
+  ],
+  "lecon": "maat-order",
+  "sources": [
+   "Book of the Dead 125",
+   "Coffin Texts 80",
+   "Instruction of Ptahhotep"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "hathor",
+  "nom": "Hathor",
+  "autres_noms": [
+   "Hwt-Hor",
+   "The Golden One"
+  ],
+  "groupe": "God",
+  "role": "Goddess of love, music and joy",
+  "resume": "**Hathor** is the lady of music, dance, drink, love and far-off lands, from the turquoise mines of Sinai to Byblos. She has the ears or horns of a cow, with the sun between them. Her great temple stands at Dendera.\n\nShe has a second face. As the Eye of **Ra**, she goes out to punish the people who plotted against him, and is only stopped by beer dyed red like blood. The raging lioness is then called **Sekhmet**. In the west of **Thebes** she comes out of the mountain as a cow to welcome the dead.",
+  "attributs": [
+   "Cow's ears and horns",
+   "The sistrum",
+   "The sun disk",
+   "Turquoise"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [
+   "horus"
+  ],
+  "enfants": [
+   "ihy"
+  ],
+  "monde": "thebes",
+  "indices": [
+   "A lake of beer saved everyone from her.",
+   "Shake a rattle with a woman's face on it, and you are calling her.",
+   "The goddess of love and music with the ears of a cow."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Book of the Heavenly Cow",
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Book of the Dead 186",
+   "Temple of Dendera"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Hathor is a minor god the Egyptian player can worship."
+   },
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "She appears through a human avatar, as an old friend of Khonsu."
+   }
+  ]
+ },
+ {
+  "id": "sekhmet",
+  "nom": "Sekhmet",
+  "autres_noms": [
+   "Sachmis"
+  ],
+  "groupe": "God",
+  "role": "The raging Eye of Ra",
+  "resume": "**Sekhmet**, \"the powerful one\", is a woman with the head of a lioness. When people plot against the old **Ra**, his Eye goes out against them as **Hathor** and wades in their blood. This is how Sekhmet came to be, says the Book of the Heavenly Cow.\n\nRa regrets it. During the night he has beer dyed red and poured over the fields. In the morning she drinks it, believing it is blood, and forgets her anger. She sends plague with her arrows, but she can take it away too: her priests were known as healers. At **Memphis** she is the wife of **Ptah**.",
+  "attributs": [
+   "A lioness's head without a mane",
+   "The sun disk and cobra",
+   "Arrows of plague"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [
+   "ptah"
+  ],
+  "enfants": [
+   "nefertem"
+  ],
+  "monde": "memphis",
+  "indices": [
+   "Beer saved the world from her.",
+   "People feared her for sickness and prayed to her for health.",
+   "The lioness-headed goddess born from the anger of Ra."
+  ],
+  "lecon": "eye-of-ra",
+  "sources": [
+   "Book of the Heavenly Cow",
+   "Statues of Sekhmet from the reign of Amenhotep III",
+   "Ebers papyrus"
+  ],
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins (2017)",
+    "type": "game",
+    "note": "Sekhmet is one of the giant god bosses, a lioness surrounded by smaller lions."
+   },
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Sekhmet is a minor god linked to war."
+   }
+  ]
+ },
+ {
+  "id": "bastet",
+  "nom": "Bastet",
+  "autres_noms": [
+   "Bast",
+   "Ubasti"
+  ],
+  "groupe": "God",
+  "role": "The cat goddess of Bubastis",
+  "resume": "**Bastet** begins as a lioness and becomes, over the centuries, the calm goddess we know: a cat, or a woman with a cat's head, holding a sistrum. Her city is Bubastis, in the Nile Delta.\n\nHerodotus calls her Artemis and describes her festival: boats full of men and women, singing and clapping all the way, and more wine drunk than in all the rest of the year. Thousands of cats were mummified in her honour. She never lost her claws completely: one late text says the raging goddess is **Sekhmet**, and the peaceful one Bastet.",
+  "attributs": [
+   "A cat's head and a golden earring",
+   "The sistrum",
+   "Kittens at her feet"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "maahes"
+  ],
+  "monde": null,
+  "indices": [
+   "She used to be a much bigger animal.",
+   "People sang on boats all the way to her party.",
+   "The cat-headed goddess of Bubastis."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Herodotus, Histories 2.59-60, 67 and 137-138",
+   "Demotic Myth of the Eye of the Sun (P. Leiden I 384)"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Under the name Bast, she is a minor god the Egyptian player can worship."
+   },
+   {
+    "work": "American Gods by Neil Gaiman (2001)",
+    "type": "book",
+    "note": "Bast appears as a cat, and as a woman in a dream."
+   }
+  ]
+ },
+ {
+  "id": "ptah",
+  "nom": "Ptah",
+  "autres_noms": [
+   "Peteh"
+  ],
+  "groupe": "God",
+  "role": "The craftsman who made the world by thinking",
+  "resume": "**Ptah** is the god of **Memphis**, patron of sculptors, smiths and builders. He is wrapped tightly like a statue not yet unveiled, with a blue skullcap and a straight beard.\n\nThe Shabaka Stone, carved around 700 BC, gives him the deepest creation story in Egypt. He imagines the world in his heart, then says it with his tongue, and it exists: gods, towns, animals, crafts. The living bull **Apis** is his herald. With **Sekhmet** and **Nefertem** he forms the family of gods worshipped at Memphis.",
+  "attributs": [
+   "A tight white wrapping",
+   "A blue cap",
+   "A sceptre joining was, djed and ankh"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "sekhmet"
+  ],
+  "enfants": [
+   "nefertem"
+  ],
+  "monde": "memphis",
+  "indices": [
+   "He needed only a thought and a word.",
+   "He looks like a statue that is not quite finished.",
+   "The craftsman god of Memphis in a blue cap."
+  ],
+  "lecon": "ptah-memphis",
+  "sources": [
+   "Shabaka Stone",
+   "Berlin Hymn to Ptah (P. Berlin 3048)",
+   "Herodotus, Histories 2.99 and 3.37 (as Hephaestus)"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Ptah is a minor god the Egyptian player can worship."
+   }
+  ]
+ },
+ {
+  "id": "khnum",
+  "nom": "Khnum",
+  "autres_noms": [
+   "Chnum"
+  ],
+  "groupe": "God",
+  "role": "The ram who shapes people on a potter's wheel",
+  "resume": "**Khnum** is a god with the head of a ram, whose long horns stretch out sideways like waves. On his potter's wheel he models every child out of clay, together with its ka, its life force.\n\nHis home is Elephantine, at the southern border, where the Egyptians imagined the Nile flood coming out of caves. The Famine Stela says he appeared to King Djoser in a dream and promised to bring back the river after seven years of hunger. In the Westcar papyrus he gives health to three newborn kings. Hymns at Esna make him the creator of all people.",
+  "attributs": [
+   "Long wavy ram's horns",
+   "The potter's wheel",
+   "The caves of the Nile"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "satet",
+   "heket"
+  ],
+  "enfants": [
+   "anuket"
+  ],
+  "monde": null,
+  "indices": [
+   "You came out of his workshop.",
+   "A king met him in a dream during a famine.",
+   "The ram-headed potter of Elephantine."
+  ],
+  "lecon": "khnum-elephantine",
+  "sources": [
+   "Famine Stela",
+   "Esna temple hymns",
+   "Westcar papyrus",
+   "Divine birth reliefs of Deir el-Bahri"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "neith",
+  "nom": "Neith",
+  "autres_noms": [
+   "Nit"
+  ],
+  "groupe": "God",
+  "role": "The archer who may have woven the world",
+  "resume": "**Neith** of Sais is one of the oldest goddesses of Egypt. Her sign is a shield with two crossed arrows, and she is a hunter, a weaver and a mother of gods. The Pyramid Texts call **Sobek** her son.\n\nThe gods listen to her. During the trial of **Horus** and **Set** they write to her, and she answers: give the throne to Horus, or the sky will fall. The temple of Esna says she created the world alone with seven words. A Greek author quotes a statue at Sais: \"I am all that has been, that is and that will be\".",
+  "attributs": [
+   "Two crossed arrows",
+   "The red crown",
+   "The weaver's shuttle"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "sobek"
+  ],
+  "monde": null,
+  "indices": [
+   "When the gods cannot agree, they send her a letter.",
+   "She threatened to let the sky crash down.",
+   "The archer goddess of Sais."
+  ],
+  "lecon": "neith-sais",
+  "sources": [
+   "Pyramid Texts 317",
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Esna temple cosmogony",
+   "Plutarch, On Isis and Osiris 9"
+  ],
+  "fiction": [
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable archer and weaver, called the Weaver of Fate."
+   }
+  ]
+ },
+ {
+  "id": "sobek",
+  "nom": "Sobek",
+  "autres_noms": [
+   "Suchos"
+  ],
+  "groupe": "God",
+  "role": "The crocodile lord of the river",
+  "resume": "**Sobek** has the head of a Nile crocodile: dangerous, quick and strong. The Egyptians feared the animal and honoured the god, because where there are crocodiles there is water, and where there is water things grow. The Pyramid Texts call him a son of **Neith** and lord of the green banks.\n\nHis greatest home was the Faiyum, whose capital the Greeks named Crocodilopolis. Herodotus saw tame crocodiles there with gold and glass in their ears and bracelets on their front feet. At Kom Ombo he shares a double temple with **Horus the Elder**, and mummified crocodiles were found nearby.",
+  "attributs": [
+   "A crocodile's head",
+   "A crown of two feathers and a disk",
+   "Jewels in his ears"
+  ],
+  "pere": null,
+  "mere": "neith",
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "In his city, some very dangerous animals wore earrings.",
+   "Green banks grow wherever he swims.",
+   "The crocodile-headed god of the Faiyum."
+  ],
+  "lecon": "nile-hapi-sobek",
+  "sources": [
+   "Pyramid Texts 317",
+   "Herodotus, Histories 2.69 and 2.148",
+   "Temple of Kom Ombo",
+   "Strabo, Geography 17.1.38"
+  ],
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins (2017)",
+    "type": "game",
+    "note": "Sobek is one of the giant god bosses, fought in a flooded arena."
+   },
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable guardian with a crocodile's head and jaws."
+   }
+  ]
+ },
+ {
+  "id": "amun",
+  "nom": "Amun",
+  "autres_noms": [
+   "Amun-Ra",
+   "Ammon"
+  ],
+  "groupe": "God",
+  "role": "The hidden one, king of the gods at Thebes",
+  "resume": "**Amun** means \"the hidden one\". He begins as a local god of **Thebes** and one of the eight of Hermopolis. When Theban kings reunite Egypt, he rises with them, joins the sun as Amun-**Ra**, and becomes king of the gods.\n\nHis temple at Karnak grew for some two thousand years. The Greeks called him Zeus, and Alexander crossed the desert to question his oracle at Siwa. He also has a gentler side: ordinary workers prayed to him as the judge of the poor who takes no bribes. **Akhenaten** tried to erase his name, and failed.",
+  "attributs": [
+   "Two tall plumes",
+   "Blue skin",
+   "A ram with curved horns"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "mut"
+  ],
+  "enfants": [
+   "khonsu"
+  ],
+  "monde": "thebes",
+  "indices": [
+   "A king had his name chiselled off the walls.",
+   "Alexander the Great crossed a desert to ask him a question.",
+   "The hidden god of Karnak with two tall plumes."
+  ],
+  "lecon": "amun-thebes",
+  "sources": [
+   "Leiden Hymn to Amun (P. Leiden I 350)",
+   "Berlin stela 20377 of Nebre",
+   "Herodotus, Histories 2.42",
+   "Arrian, Anabasis 3.3-4"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "mut",
+  "nom": "Mut",
+  "autres_noms": [],
+  "groupe": "God",
+  "role": "The mother and queen of Karnak",
+  "resume": "**Mut** simply means \"mother\", and her name is written with a vulture. She is the wife of **Amun** and the mother of **Khonsu**. Together they form the great family of **Thebes**.\n\nShe wears the double crown of Egypt, which very few goddesses do. South of the temple of Amun she had her own temple beside a crescent-shaped lake, crowded with hundreds of black statues of **Sekhmet**: she too can become a lioness. At the Opet festival, the boats of Mut, Amun and Khonsu travelled together to Luxor while the city celebrated.",
+  "attributs": [
+   "The double crown",
+   "The vulture headdress",
+   "A crescent-shaped lake"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "amun"
+  ],
+  "enfants": [
+   "khonsu"
+  ],
+  "monde": "thebes",
+  "indices": [
+   "She lived beside a lake shaped like a young moon.",
+   "She wears a crown usually kept for the king.",
+   "The mother goddess of Thebes, wife of Amun."
+  ],
+  "lecon": "amun-thebes",
+  "sources": [
+   "Karnak, temple of Mut",
+   "Reliefs of the Opet festival at Luxor",
+   "Book of the Dead 164"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "khonsu",
+  "nom": "Khonsu",
+  "autres_noms": [
+   "Khons",
+   "Chonsu"
+  ],
+  "groupe": "God",
+  "role": "The young Moon who travels across the sky",
+  "resume": "**Khonsu** means \"the traveller\". He is the Moon, a young man wrapped like a mummy, with a child's lock of hair and the full moon above a crescent on his head. At **Thebes** he is the son of **Amun** and **Mut**.\n\nHe was not always gentle: in the Pyramid Texts he catches gods for the dead king to eat. Later he is a healer. The Bentresh Stela tells how his statue was sent to the far country of Bakhtan to free a princess from a spirit, and how the local prince kept it for years, until a dream changed his mind.",
+  "attributs": [
+   "The full moon in a crescent",
+   "The sidelock of youth",
+   "A falcon's head"
+  ],
+  "pere": "amun",
+  "mere": "mut",
+  "conjoints": [],
+  "enfants": [],
+  "monde": "thebes",
+  "indices": [
+   "His statue went on a very long medical trip.",
+   "He never stops travelling, and he is never quite the same shape.",
+   "The young moon god of Thebes."
+  ],
+  "lecon": "amun-thebes",
+  "sources": [
+   "Pyramid Texts 273-274",
+   "Bentresh Stela (Louvre C 284)",
+   "Khonsu temple at Karnak"
+  ],
+  "fiction": [
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "Khonsu is a tall figure with a bird's skull who makes a man his fighter. That look comes from the comics: in Egypt he is a youth or a falcon."
+   }
+  ]
+ },
+ {
+  "id": "khepri",
+  "nom": "Khepri",
+  "autres_noms": [
+   "Khepera",
+   "Kheper"
+  ],
+  "groupe": "God",
+  "role": "The scarab who pushes up the morning sun",
+  "resume": "**Khepri** is the sun at dawn. His name comes from a word meaning \"to become\", \"to take shape\". He is a scarab beetle, or a man with a whole beetle in place of his face.\n\nThe Egyptians watched scarabs roll their balls of dung, and saw young beetles come out of the ground as if from nothing. It looked like the sun being pushed over the horizon and born by itself. The scarab is a sign of new life, not of death. **Ra** says it in one papyrus: I am Khepri in the morning, Ra at noon, **Atum** in the evening.",
+  "attributs": [
+   "A scarab for a face",
+   "The rising sun",
+   "Scarab amulets"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "sky-of-nut",
+  "indices": [
+   "He is only a third of someone.",
+   "A small insect gave him his shape, because of what it rolls.",
+   "The scarab god of the rising sun."
+  ],
+  "lecon": "ra-solar-boat",
+  "sources": [
+   "Turin papyrus of the secret name of Ra",
+   "Amduat, twelfth hour",
+   "Pyramid Texts"
+  ],
+  "fiction": [
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable guardian in the form of a giant scarab."
+   }
+  ]
+ },
+ {
+  "id": "hapi",
+  "nom": "Hapi",
+  "autres_noms": [
+   "Hapy (the flood)"
+  ],
+  "groupe": "God",
+  "role": "The spirit of the Nile flood",
+  "resume": "**Hapi** is not quite the river itself: he is its yearly flood, which covers the fields with rich black mud. He has blue or green skin, a round belly and heavy breasts, signs of plenty, and wears water plants on his head.\n\nA famous hymn thanks him: when he is late, everyone goes hungry, and when he comes, the whole land laughs. Too little water meant famine, too much meant ruined villages. On royal thrones, two figures like him tie together the lotus and the papyrus, the plants of Upper and Lower Egypt. Do not confuse him with Hapy, one of the **Sons of Horus**.",
+  "attributs": [
+   "Blue-green skin and a round belly",
+   "Papyrus and lotus on his head",
+   "A tray of food"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Everyone was happy when he came to flood their fields.",
+   "If he is late, there is no bread.",
+   "The round-bellied spirit of the Nile flood."
+  ],
+  "lecon": "nile-hapi-sobek",
+  "sources": [
+   "Hymn to the Nile Flood (P. Sallier II and others)",
+   "Famine Stela"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "seshat",
+  "nom": "Seshat",
+  "autres_noms": [
+   "Sefkhet-Abwy"
+  ],
+  "groupe": "God",
+  "role": "The keeper of records who measures temples",
+  "resume": "**Seshat** is the goddess of writing, numbers and building plans. She wears a panther skin and a strange sign above her head, like a flower or star with seven points, which nobody has explained for certain.\n\nBefore a temple is built, she helps the king \"stretch the cord\": they knock in stakes and pull a rope tight to mark the corners. She counts the years of each reign, and writes the king's name on the leaves of a sacred tree. The Pyramid Texts already call her lady of builders. **Thoth** is her father, brother or husband, depending on the text.",
+  "attributs": [
+   "A seven-pointed sign",
+   "A panther skin",
+   "A notched palm rib and a pen",
+   "The builder's cord"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "A king and she pull on the same rope.",
+   "She counts your years on a branch.",
+   "The goddess of records with a seven-pointed sign above her head."
+  ],
+  "lecon": "thoth-hermopolis",
+  "sources": [
+   "Pyramid Texts 364",
+   "Foundation scenes at Karnak and Edfu",
+   "Ramesseum, scene of the sacred tree"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "heka",
+  "nom": "Heka",
+  "autres_noms": [
+   "Hike"
+  ],
+  "groupe": "God",
+  "role": "Magic itself, older than the gods",
+  "resume": "**Heka** is the Egyptian word for magic, and also a god. In the Coffin Texts he says that he existed before two things had come into being in this world: the gods came after him.\n\nMagic was not a trick or a sin. It was the force that made creation work, and gods, priests, doctors and mothers all used it. In the books of the night, Heka rides in the boat of **Ra** and helps cast a spell on the serpent **Apophis**. At Esna he is worshipped as the young son of **Khnum**.",
+  "attributs": [
+   "Two crossed snakes",
+   "The boat of the night",
+   "Words of power"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He says he was there before there were two of anything.",
+   "Doctors, mothers and gods all used him.",
+   "The god whose name simply means \"magic\"."
+  ],
+  "lecon": "heka-magic",
+  "sources": [
+   "Coffin Texts 261",
+   "Amduat, seventh hour",
+   "Esna temple hymns",
+   "Instruction for King Merikare"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "hu-and-sia",
+  "nom": "Hu and Sia",
+  "autres_noms": [
+   "Hu",
+   "Sia"
+  ],
+  "groupe": "God",
+  "role": "The spoken word and the understanding mind",
+  "resume": "**Hu** is the word that makes things happen when it is spoken. **Sia** is the understanding that comes before the word. In spell 17 of the Book of the Dead they are born from drops of **Ra**'s own blood.\n\nThey almost always travel as a pair, in the boat of the sun. In the Book of Gates, Sia stands at the front of the boat and calls out to the guardians, and each gate opens. The idea is close to the Memphis story, where **Ptah** thinks of the world and then names it. A king was praised for having both on his lips and in his heart.",
+  "attributs": [
+   "The front of the sun boat",
+   "A command that is obeyed",
+   "A pair that is never apart"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "One thinks, the other speaks.",
+   "A few drops of blood were enough to make them.",
+   "The pair who stand for the command and the understanding of Ra."
+  ],
+  "lecon": "heka-magic",
+  "sources": [
+   "Book of the Dead 17",
+   "Book of Gates",
+   "Pyramid Texts"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "min",
+  "nom": "Min",
+  "autres_noms": [
+   "Menu"
+  ],
+  "groupe": "God",
+  "role": "God of fertility and desert roads",
+  "resume": "**Min** is one of the first Egyptian gods we can see: giant stone statues of him from Coptos are more than five thousand years old. He stands upright, one arm raised behind him with a flail, and he is shown with an erect member, because he makes fields, animals and families grow.\n\nHis plant is a tall lettuce with milky juice. The king opened the harvest at his festival by cutting the first sheaf. From his cities of Coptos and Akhmim, caravans left for the eastern desert, and miners and travellers asked him for a safe return. The Greeks compared him to Pan.",
+  "attributs": [
+   "A raised arm with a flail",
+   "Two tall plumes",
+   "Lettuce"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "His favourite food is a salad leaf.",
+   "Caravans prayed to him before crossing the desert.",
+   "The very old fertility god of Coptos."
+  ],
+  "lecon": "egyptian-festivals",
+  "sources": [
+   "Coptos colossi (Ashmolean Museum)",
+   "Min festival at Medinet Habu",
+   "Wadi Hammamat inscriptions"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "montu",
+  "nom": "Montu",
+  "autres_noms": [
+   "Monthu"
+  ],
+  "groupe": "God",
+  "role": "The falcon god of war",
+  "resume": "**Montu** is the war god of the region of **Thebes**. He has a falcon's head with a sun disk, two cobras and two tall plumes. Before **Amun** rose to power, he was the great god there, and several kings were called Mentuhotep, \"Montu is content\".\n\nWhen a pharaoh charges into battle, the poets say he is \"like Montu\". That is how **Ramesses** is described at Kadesh. **Sinuhe** gives him praise after winning a duel. His sacred animal is the Buchis bull, white with a black face, who had its own cemetery at Armant.",
+  "attributs": [
+   "A sun disk and two tall plumes",
+   "Two cobras",
+   "The Buchis bull"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "thebes",
+  "indices": [
+   "A white bull with a black face belonged to him.",
+   "Kings at war were always compared to him.",
+   "The falcon god of war near Thebes."
+  ],
+  "lecon": "amun-thebes",
+  "sources": [
+   "Kadesh inscriptions of Ramesses II",
+   "Tale of Sinuhe",
+   "Bucheum at Armant"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "aten",
+  "nom": "Aten",
+  "autres_noms": [
+   "Aton",
+   "The Disk"
+  ],
+  "groupe": "God",
+  "role": "The disk of the sun with many hands",
+  "resume": "**Aten** first just means the visible disk of the sun. Then King **Akhenaten** makes it his only god, closes other temples and builds a new city, Akhetaten, far from **Thebes**.\n\nThe Aten has no human body, no family and no adventures. It is a disk whose rays end in little hands, giving the sign of life to the king and queen. The Great Hymn praises it for feeding every creature: the chick in its egg, the fish in the river, foreign peoples too. After the king's death, the old gods came back and the Aten became an ordinary disk again.",
+  "attributs": [
+   "Rays that end in hands",
+   "The sign of life",
+   "Open-air temples"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He has many hands and no face.",
+   "One king wanted him to have no company at all.",
+   "The shining circle worshipped by Akhenaten alone."
+  ],
+  "lecon": "akhenaten-and-aten",
+  "sources": [
+   "Great Hymn to the Aten (tomb of Ay, Amarna)",
+   "Boundary stelae of Akhetaten"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "nefertem",
+  "nom": "Nefertem",
+  "autres_noms": [
+   "Nefertum"
+  ],
+  "groupe": "God",
+  "role": "The blue lotus at the nose of the sun",
+  "resume": "**Nefertem** is the lotus flower that opens at dawn. A version of creation tells that a great lotus rose from the dark waters and opened to show the young sun. The Pyramid Texts call him the lotus at the nose of **Ra**.\n\nHe is a handsome young man with a blue lotus on his head, god of perfume and sweet smells. But his mother is **Sekhmet**, the lioness, and he can appear with a lion's head himself. With her and **Ptah** he completes the family of **Memphis**. Small Nefertem amulets were worn for protection.",
+  "attributs": [
+   "A blue lotus on his head",
+   "Perfume",
+   "A lion's head at times"
+  ],
+  "pere": "ptah",
+  "mere": "sekhmet",
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "He smells wonderful, but do not forget his mother.",
+   "He opens in the morning and closes later in the day.",
+   "The young god of the blue lotus."
+  ],
+  "lecon": "first-mound",
+  "sources": [
+   "Pyramid Texts 249",
+   "Book of the Dead 81 and 174"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "sokar",
+  "nom": "Sokar",
+  "autres_noms": [
+   "Seker"
+  ],
+  "groupe": "God",
+  "role": "The falcon of the silent sand",
+  "resume": "**Sokar** is the falcon god of the cemeteries of **Memphis**. The name of Saqqara, the great field of tombs, may come from his. He is shown as a wrapped mummy with a falcon's head, or as a mound of sand with a boat on top.\n\nIn the Amduat, the sun's boat reaches his land in the fourth hour of the night. There is no river there: only sand, darkness and snakes, and the boat itself must become a serpent to slide along. Even **Ra** does not see Sokar, he only speaks to him. Later he is joined with **Ptah** and **Osiris** as one god.",
+  "attributs": [
+   "A wrapped body and a falcon's head",
+   "The henu boat",
+   "A cave under the sand"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "The sun passes his home and cannot see him.",
+   "In his land, a boat has to crawl like a snake.",
+   "The falcon god of the desert cemeteries near Memphis."
+  ],
+  "lecon": "twelve-hours-duat",
+  "sources": [
+   "Amduat, fourth and fifth hours",
+   "Pyramid Texts",
+   "Sokar festival at Medinet Habu"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "wepwawet",
+  "nom": "Wepwawet",
+  "autres_noms": [
+   "Ophois",
+   "Upuaut"
+  ],
+  "groupe": "God",
+  "role": "The opener of the ways",
+  "resume": "**Wepwawet** means \"opener of the ways\". He is a canid standing on a pole, close to **Anubis** but not the same: later art often makes him grey or white rather than black. The Greeks saw a wolf and named his city, Asyut, Lycopolis.\n\nHe goes in front. His standard walks before the king in war and in processions, on some of the oldest royal objects of Egypt. At **Abydos**, his procession opened the great festival of **Osiris** and struck down the god's enemies. For the dead, he clears the difficult roads of the **Duat**.",
+  "attributs": [
+   "A canid on a standard",
+   "The colour grey or white",
+   "A cobra in front of him"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "abydos",
+  "indices": [
+   "He always walks first.",
+   "A Greek city name confuses him with a wolf.",
+   "The canid god whose name means \"opener of the ways\"."
+  ],
+  "lecon": "osiris-king-of-the-dead",
+  "sources": [
+   "Stela of Ikhernofret (Berlin 1204)",
+   "Narmer Palette",
+   "Pyramid Texts"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "khentiamentiu",
+  "nom": "Khentiamentiu",
+  "autres_noms": [
+   "Khenti-Amentiu",
+   "First of the Westerners"
+  ],
+  "groupe": "God",
+  "role": "First of the Westerners, the old lord of Abydos",
+  "resume": "\"Westerners\" is a polite Egyptian word for the dead, because the sun sets and the tombs lie in the west. **Khentiamentiu**, \"first of the Westerners\", is the old god of the cemetery of **Abydos**, where the first kings of Egypt were buried.\n\nHe was probably shown as a canid, like **Anubis** and **Wepwawet**. Seals from the royal tombs name him beside the earliest kings. Little by little, a stronger god took his place: from the end of the Old Kingdom, his name becomes one of the titles of **Osiris**. He did not vanish, he was absorbed.",
+  "attributs": [
+   "The west, land of the dead",
+   "The royal tombs of Abydos",
+   "A lying canid"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "abydos",
+  "indices": [
+   "Someone more famous took his name as a title.",
+   "He ruled over people who live where the sun goes down.",
+   "The first lord of Abydos, before Osiris."
+  ],
+  "lecon": "osiris-king-of-the-dead",
+  "sources": [
+   "Royal seal impressions from Abydos",
+   "Pyramid Texts",
+   "Stela of Ikhernofret (Berlin 1204)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "onuris",
+  "nom": "Onuris",
+  "autres_noms": [
+   "Anhur",
+   "Inheret"
+  ],
+  "groupe": "God",
+  "role": "The hunter who brought back the distant one",
+  "resume": "**Onuris** means \"he who brings back the distant one\". In the story of the Eye of **Ra**, the angry goddess leaves for Nubia, and a hunter must follow her. In his city of This, near **Abydos**, that hunter is Onuris.\n\nHe is a bearded man in a long robe, with four tall feathers on his head and a spear raised in his hand. The lioness he brings home, Mehit, becomes his wife. He is often joined with **Shu**, who does the same job in other versions. The Greeks compared him to Ares, their god of war.",
+  "attributs": [
+   "Four tall feathers",
+   "A raised spear",
+   "A long robe"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He came back from a hunt with a wife.",
+   "His whole story is hidden in the meaning of his name.",
+   "The spearman with four feathers who fetched the angry lioness."
+  ],
+  "lecon": "eye-of-ra",
+  "sources": [
+   "Demotic Myth of the Eye of the Sun (P. Leiden I 384)",
+   "Contendings of Horus and Set (P. Chester Beatty I)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "satet",
+  "nom": "Satet",
+  "autres_noms": [
+   "Satis",
+   "Satjit"
+  ],
+  "groupe": "God",
+  "role": "The lady of Elephantine who pours the flood",
+  "resume": "**Satet** guards the southern border of Egypt, at Elephantine, where the Nile comes roaring through the rocks of the First Cataract. She wears the tall white crown with two antelope horns curving up its sides.\n\nHer temple there is one of the oldest in Egypt: it began as a small shrine between granite boulders. The Pyramid Texts say she washes the dead king clean with four jars of water. With **Khnum** and **Anuket** she forms the family of gods who watch over the beginning of the flood. She can also shoot arrows at Egypt's enemies.",
+  "attributs": [
+   "The white crown with antelope horns",
+   "Jars of fresh water",
+   "A bow and arrows"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "khnum"
+  ],
+  "enfants": [
+   "anuket"
+  ],
+  "monde": null,
+  "indices": [
+   "Her first house was a gap between big rocks.",
+   "She washes a king with four jars.",
+   "The goddess of Elephantine with antelope horns on her crown."
+  ],
+  "lecon": "khnum-elephantine",
+  "sources": [
+   "Pyramid Texts 508",
+   "Famine Stela",
+   "Temple of Satet at Elephantine"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "anuket",
+  "nom": "Anuket",
+  "autres_noms": [
+   "Anukis",
+   "Anqet"
+  ],
+  "groupe": "God",
+  "role": "The young goddess of the cataract islands",
+  "resume": "**Anuket** lives among the islands of the First Cataract, on the edge of Nubia. You can recognise her at once by her crown: a high headdress of upright feathers, unlike any other in Egypt.\n\nHer animal is the gazelle, quick and light like water running between rocks. At Elephantine she is usually the daughter of **Khnum** and **Satet**, and sometimes a second wife. On the island of Sehel, travellers and officials carved her image on the boulders, and her boat went out in procession on the river. Queens are shown being nursed by her.",
+  "attributs": [
+   "A crown of upright feathers",
+   "The gazelle",
+   "The island of Sehel"
+  ],
+  "pere": "khnum",
+  "mere": "satet",
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "People drew her on boulders in the middle of the river.",
+   "Her animal is a gazelle, and her hat is hard to miss.",
+   "The feather-crowned goddess of the First Cataract."
+  ],
+  "lecon": "khnum-elephantine",
+  "sources": [
+   "Famine Stela",
+   "Rock inscriptions of Sehel"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "heket",
+  "nom": "Heket",
+  "autres_noms": [
+   "Heqet",
+   "Heqat"
+  ],
+  "groupe": "God",
+  "role": "The frog who helps babies into the world",
+  "resume": "After the flood, the banks of the Nile filled with thousands of tiny frogs. It is easy to see why a frog became a goddess of birth. **Heket** is a frog, or a woman with a frog's head.\n\nWhen **Khnum** finishes a child on his wheel, she holds out the sign of life to it. In the Westcar papyrus she travels disguised as a dancer with **Isis**, **Nephthys** and **Meskhenet** to help **Ruddedet**, and it is she who speeds up the birth of three future kings. Frog amulets promised new life to mothers and to the dead.",
+  "attributs": [
+   "A frog's head",
+   "The sign of life",
+   "Frog amulets"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "khnum"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "She once went to work dressed as a dancer.",
+   "Her relatives appear by thousands when the river goes down.",
+   "The frog goddess of childbirth."
+  ],
+  "lecon": "khnum-elephantine",
+  "sources": [
+   "Westcar papyrus",
+   "Divine birth reliefs of Deir el-Bahri",
+   "Pyramid Texts"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "meskhenet",
+  "nom": "Meskhenet",
+  "autres_noms": [
+   "Mesenet"
+  ],
+  "groupe": "God",
+  "role": "The birth brick that knows your future",
+  "resume": "Egyptian women gave birth squatting on two painted bricks. **Meskhenet** is that brick turned into a goddess: she appears as a brick with a woman's head, or as a woman with a curling sign on her head.\n\nShe does more than help. When a child arrives, she says what it will become. In the Westcar papyrus she walks up to each of **Ruddedet**'s three sons and announces: \"A king who will rule this whole land.\" She can be seen again near the scales in the judgment hall, with **Shai**, because death was also a kind of birth.",
+  "attributs": [
+   "A brick with a woman's head",
+   "A curling sign on her head",
+   "The first words about a life"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "She is the first to know how you will turn out.",
+   "Every mother in Egypt stood on her.",
+   "The goddess of the birth brick."
+  ],
+  "lecon": "westcar-magicians",
+  "sources": [
+   "Westcar papyrus",
+   "Papyrus of Ani, judgment scene (British Museum EA 10470)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "shai",
+  "nom": "Shai",
+  "autres_noms": [
+   "Shay"
+  ],
+  "groupe": "God",
+  "role": "The share of life given to each person",
+  "resume": "**Shai** means \"what is decided\". He is a person's lot: how long they will live, and how much luck they will have. Under **Akhenaten**, even the **Aten** was praised as Shai.\n\nHe is often paired with **Renenutet**, who feeds and raises the child. In the papyrus of Ani, he stands close to the scales, for he knows the life that is being weighed. Egyptian fate is not a wall, though. Stories such as the **Doomed Prince** let people struggle with it, and prayers ask the gods to add years to what was written.",
+  "attributs": [
+   "The scales of judgment",
+   "The length of a life",
+   "A human-headed birth brick nearby"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "hall-of-two-truths",
+  "indices": [
+   "You were given him on your first day.",
+   "He stands near the scales, for he knows how long you had.",
+   "The god of each person's fate."
+  ],
+  "lecon": "weighing-of-the-heart",
+  "sources": [
+   "Papyrus of Ani, judgment scene (British Museum EA 10470)",
+   "Instruction of Amenemope",
+   "Hymns to the Aten"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "renenutet",
+  "nom": "Renenutet",
+  "autres_noms": [
+   "Termuthis",
+   "Ernutet"
+  ],
+  "groupe": "God",
+  "role": "The cobra who guards the granary",
+  "resume": "In the harvest fields, snakes came to hunt the mice that ate the grain. **Renenutet** is that useful cobra: a goddess of harvests, full granaries and babies who grow well. She may be a cobra, or a woman with a cobra's head.\n\nFarmers set up small shrines to her near the threshing floor and the wine press, and offered her the first of the crop. She is also a nurse, who gives a child its name and its luck. That is why she often stands beside **Shai**, fate. The Instruction of Amenemope speaks of the two together. The harvest month of Renenutet carries her name.",
+  "attributs": [
+   "A cobra with a sun disk and plumes",
+   "Full granaries",
+   "A child on her lap"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Mice had good reason to be afraid of her.",
+   "A month of the harvest season is named after her.",
+   "The cobra goddess of the harvest."
+  ],
+  "lecon": "egyptian-festivals",
+  "sources": [
+   "Instruction of Amenemope",
+   "Tomb of Khaemhat (TT 57)",
+   "Pyramid Texts"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "meretseger",
+  "nom": "Meretseger",
+  "autres_noms": [
+   "Mertseger",
+   "The Peak of the West"
+  ],
+  "groupe": "God",
+  "role": "She who loves silence, cobra of the valley of tombs",
+  "resume": "Above the Valley of the Kings rises a peak shaped like a pyramid. **Meretseger**, \"she who loves silence\", lives there. She is a cobra, sometimes with a woman's head, and she watches the men who dig and paint the royal tombs.\n\nThe workers of Deir el-Medina were her neighbours. One of them, Neferabu, carved a stela to confess that he had offended the Peak and that she had punished him: he could not breathe, and sat like a woman in labour. He called to her, and she came to him as a sweet breeze. She strikes hard, then forgives.",
+  "attributs": [
+   "A cobra on a mountain",
+   "The peak above the Valley of the Kings",
+   "Silence"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "thebes",
+  "indices": [
+   "Do not speak too loudly near her mountain.",
+   "A workman took his own bad breathing for her anger.",
+   "The cobra goddess who watches over the Valley of the Kings."
+  ],
+  "lecon": "temples-and-priests",
+  "sources": [
+   "Stela of Neferabu (Turin 50058)",
+   "Stelae from Deir el-Medina"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "ihy",
+  "nom": "Ihy",
+  "autres_noms": [
+   "Ehy"
+  ],
+  "groupe": "God",
+  "role": "The child who shakes the sistrum",
+  "resume": "**Ihy** is a naked boy with a finger to his mouth and a lock of hair on one side of his head. He holds a sistrum, the sacred rattle, whose sound pleases his mother **Hathor** and keeps her in a good mood.\n\nThat is a real job. An angry Hathor is dangerous, and music calms her. At Dendera he is her son by **Horus**, and a special building beside the temple celebrates his birth. The Coffin Texts already give him a hymn of his own. He is the joy of a feast that begins, as a child and as a god.",
+  "attributs": [
+   "The sistrum",
+   "The sidelock of childhood",
+   "The birth house of Dendera"
+  ],
+  "pere": "horus",
+  "mere": "hathor",
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He keeps his mother calm with a rattle.",
+   "He never grows up, and never stops playing.",
+   "The child musician, son of Hathor."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Coffin Texts 334",
+   "Temple of Dendera, birth houses"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "heryshaf",
+  "nom": "Heryshaf",
+  "autres_noms": [
+   "Arsaphes",
+   "Harsaphes"
+  ],
+  "groupe": "God",
+  "role": "The ram upon his lake",
+  "resume": "**Heryshaf** means \"he who is upon his lake\". He is a god with the head of a long-horned ram, worshipped at Herakleopolis, near the Faiyum, where his temple had a sacred lake. The Greeks saw in him their hero Heracles, which gave the city its Greek name.\n\nThe **Eloquent Peasant** begs for justice at the door of his temple. And on a stela found at Pompeii, a man named Somtutefnakht tells how Heryshaf spoke to him in a dream during a war between Persians and Greeks, and told him to go home, alone and safe. The god kept his word.",
+  "attributs": [
+   "A ram's head with long horns",
+   "The atef crown",
+   "A sacred lake"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "A stone about him was found under the ashes of Pompeii.",
+   "The Greeks took him for their strongest hero.",
+   "The ram god of Herakleopolis, upon his lake."
+  ],
+  "lecon": "maat-order",
+  "sources": [
+   "Stela of Somtutefnakht (Naples 1035)",
+   "Tale of the Eloquent Peasant"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "banebdjedet",
+  "nom": "Banebdjedet",
+  "autres_noms": [
+   "Banebdjed",
+   "The Ram of Mendes"
+  ],
+  "groupe": "God",
+  "role": "The ram of Mendes, asked to judge",
+  "resume": "**Banebdjedet** is the ram god of Mendes, in the Nile Delta. His name means \"the ba, lord of Djedet\", and it plays on two words that sound alike: ba, a kind of soul, and the voice of the ram. He can have four heads, for **Ra**, **Shu**, **Geb** and **Osiris**.\n\nIn the Contendings the gods call him to settle the quarrel between **Horus** and **Set**. He is careful. He refuses to decide without knowing, and tells them to write to **Neith** instead. Herodotus says that in this region people honoured goats and never sacrificed them.",
+  "attributs": [
+   "A ram with long wavy horns",
+   "Four heads",
+   "The city of Mendes"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "hatmehit"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Asked to give his opinion, he suggested writing to a goddess.",
+   "His sacred animal has long wavy horns.",
+   "The four-headed god asked to judge between Horus and Set."
+  ],
+  "lecon": "horus-and-set",
+  "sources": [
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Mendes Stela (Cairo CG 22181)",
+   "Herodotus, Histories 2.42 and 2.46"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "hatmehit",
+  "nom": "Hatmehit",
+  "autres_noms": [
+   "Hatmehyt"
+  ],
+  "groupe": "God",
+  "role": "Foremost of the fish",
+  "resume": "**Hatmehit** is the fish goddess of Mendes, in the watery north of the Delta. She wears a fish on her head, or simply is one. Her name can be read \"foremost of the fish\", or perhaps \"foremost of the flood\".\n\nFor a long time her fish was called a dolphin or a carp. The latest studies identify it as a schilbe, a small catfish that swims in the Nile. She was the older goddess of the district, and when the ram **Banebdjedet** became the great god of the town, she was made his wife. A form of the child Horus was their son.",
+  "attributs": [
+   "A fish on her head",
+   "The Nile Delta",
+   "The 16th district of Lower Egypt"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "banebdjedet"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Scholars argued for years about what she wears on her head.",
+   "She became the wife of a ram, though she lives in water.",
+   "The fish goddess of Mendes."
+  ],
+  "lecon": "sacred-animals",
+  "sources": [
+   "Mendes Stela (Cairo CG 22181)",
+   "Reliefs from the pyramid temple of Sahure"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "pakhet",
+  "nom": "Pakhet",
+  "autres_noms": [
+   "Pasht"
+  ],
+  "groupe": "God",
+  "role": "She who scratches, lioness of the desert valleys",
+  "resume": "**Pakhet** means \"she who scratches\". She is a lioness who prowls the mouths of desert valleys in Middle Egypt, where sudden storms send water rushing down.\n\nQueen **Hatshepsut** had a temple cut for her in the cliff near Beni Hasan. Long afterwards the Greeks named it Speos Artemidos, \"the cave of Artemis\", because they saw a huntress in her. In the long inscription above its door, Hatshepsut boasts of rebuilding what had fallen into ruin. Many mummified cats were buried in the area, which tells us how close she was to **Bastet**.",
+  "attributs": [
+   "A lioness's head",
+   "Sharp claws",
+   "A temple cut in the cliff"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "The Greeks named her cave after their huntress.",
+   "A queen carved a long boast above her door.",
+   "The lioness whose name means \"she who scratches\"."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Speos Artemidos inscription of Hatshepsut",
+   "Coffin Texts"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "mafdet",
+  "nom": "Mafdet",
+  "autres_noms": [
+   "Mafded"
+  ],
+  "groupe": "God",
+  "role": "The swift killer of snakes",
+  "resume": "**Mafdet** is one of the oldest goddesses of Egypt, already named under the first kings. She is a fast, slim hunting animal: perhaps a cheetah, a genet or a mongoose. The artists do not make it easy to decide.\n\nHer enemies are snakes and scorpions. In the Pyramid Texts she leaps on the neck of a serpent that threatens the dead king and tears it with her claws. She is also linked to punishment: her picture shows her climbing a pole with a blade tied to it, the tool of the executioner. Families could call on her against bites in their own homes.",
+  "attributs": [
+   "Sharp claws",
+   "A pole with a blade",
+   "A slim hunting cat or mongoose"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Nobody is sure which animal she is.",
+   "She jumps for the neck, and only snakes need to worry.",
+   "The ancient goddess who claws serpents."
+  ],
+  "lecon": "maat-order",
+  "sources": [
+   "Pyramid Texts 295-298",
+   "Royal annals of the First Dynasty (Palermo Stone)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "maahes",
+  "nom": "Maahes",
+  "autres_noms": [
+   "Mihos",
+   "Miysis"
+  ],
+  "groupe": "God",
+  "role": "The lion with a knife",
+  "resume": "**Maahes** is a lion, or a man with a lion's head, holding a long knife. He is the son of **Bastet**, or of **Sekhmet** in other places, and has all the family's bad temper.\n\nHis titles call him lord of slaughter, yet he slaughters the right people: the enemies of order. He helps the sun against **Apophis** and guards sacred places. The Greeks named his city Leontopolis, \"city of lions\", in the Delta, and the Greek author Aelian tells of tame lions fed there by priests, who sang while they ate.",
+  "attributs": [
+   "A lion's head",
+   "A long knife",
+   "The atef crown"
+  ],
+  "pere": null,
+  "mere": "bastet",
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Dinner in his city came with songs, for some very large guests.",
+   "His mother is a cat, or worse.",
+   "The lion-headed god of Leontopolis."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Aelian, On the Characteristics of Animals 12.7",
+   "Reliefs from Leontopolis (Tell el-Muqdam)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "bat",
+  "nom": "Bat",
+  "autres_noms": [
+   "Bata (feminine form)"
+  ],
+  "groupe": "God",
+  "role": "The cow face from the dawn of Egypt",
+  "resume": "**Bat** is a woman's face with the ears and curling horns of a cow. She looks straight at you, which is rare in Egyptian art, where most faces are in profile.\n\nTwo such faces look down from the top of the Narmer Palette, one of the first royal monuments, carved around 3100 BC. Many scholars see Bat there, others see **Hathor**. The Pyramid Texts mention \"Bat with her two faces\". Her district was the seventh of Upper Egypt. In time Hathor took over her role, and also her sistrum, the rattle shaped like that same face.",
+  "attributs": [
+   "Curling horns",
+   "A face seen from the front",
+   "The sistrum"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "She looks you straight in the eye.",
+   "Someone more famous took her place, and her rattle.",
+   "The very old cow goddess, perhaps on the Narmer Palette."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Pyramid Texts 506",
+   "Narmer Palette"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "tayt",
+  "nom": "Tayt",
+  "autres_noms": [
+   "Tait"
+  ],
+  "groupe": "God",
+  "role": "The weaver who wraps the dead",
+  "resume": "Every mummy needs hundreds of metres of linen, and **Tayt** is the goddess who weaves it. The cloth that covers statues in the temples is her work as well.\n\nIn the Pyramid Texts she dresses the dead king, guards his head and gathers his bones so that they do not come apart. When **Sinuhe** grows old far from home, the king's letter promises him a proper Egyptian burial: a night with oils \"and wrappings from the hands of Tayt\". For an exile, those words mean everything. Linen from her was protection, not only cloth.",
+  "attributs": [
+   "Fine white linen",
+   "Mummy wrappings",
+   "The curtain of the embalming tent"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "An exile was promised something made by her hands.",
+   "She holds you together when you no longer can.",
+   "The goddess of weaving and mummy cloth."
+  ],
+  "lecon": "anubis-mummies",
+  "sources": [
+   "Pyramid Texts 415 and 417",
+   "Tale of Sinuhe"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "anat",
+  "nom": "Anat",
+  "autres_noms": [
+   "Anath"
+  ],
+  "groupe": "God",
+  "role": "The warrior who came from Syria",
+  "resume": "**Anat** is a goddess of war from the lands north-east of Egypt, known from the myths of Ugarit, in Syria. She arrives with foreign settlers and traders, and the Egyptians adopt her: a woman in a tall crown, with a shield, a spear and an axe.\n\n**Ramesses** II loved her. He named a daughter Bint-Anat, \"daughter of Anat\", and one of his hounds \"Anat protects\". In the Contendings, **Neith** calls her and **Astarte** daughters of the lord of the universe, and proposes giving both to **Set** to console him for losing the throne.",
+  "attributs": [
+   "A shield, a spear and an axe",
+   "A tall crown with plumes",
+   "A Syrian homeland"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "A royal dog was named after her.",
+   "She and another foreigner were offered as a consolation prize.",
+   "The warrior goddess from Syria, beloved of Ramesses II."
+  ],
+  "lecon": "horus-and-set",
+  "sources": [
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Baal Cycle (Ugarit)",
+   "Stelae and statues of Ramesses II"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "astarte",
+  "nom": "Astarte",
+  "autres_noms": [
+   "Ashtart"
+  ],
+  "groupe": "God",
+  "role": "The foreign goddess on horseback",
+  "resume": "**Astarte** comes from Syria and Phoenicia. In Egypt she becomes a goddess of horses and chariots, which were themselves newcomers. A stela of the young Amenhotep II says that she was delighted by the way he looked after his horses.\n\nA damaged papyrus tells how the greedy Sea demanded tribute from the gods, and how Astarte was sent to deal with him. In the Contendings she is offered to **Set** along with **Anat**. Plutarch gives the name Astarte to the queen of Byblos who took **Isis** into her house, perhaps a memory of the city's great goddess.",
+  "attributs": [
+   "A horse, ridden bareback",
+   "A shield and weapons",
+   "The atef crown"
+  ],
+  "pere": "ra",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "She approved of a prince who looked after his horses.",
+   "The Sea wanted a gift, and the gods sent her.",
+   "The foreign goddess of horses and chariots."
+  ],
+  "lecon": "ptah-memphis",
+  "sources": [
+   "Astarte papyrus (P. Amherst)",
+   "Sphinx Stela of Amenhotep II",
+   "Contendings of Horus and Set (P. Chester Beatty I)",
+   "Plutarch, On Isis and Osiris 15"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "qetesh",
+  "nom": "Qetesh",
+  "autres_noms": [
+   "Qadesh",
+   "Qudshu"
+  ],
+  "groupe": "God",
+  "role": "The lady who stands on a lion",
+  "resume": "**Qetesh** has a name that comes from a Semitic word for \"holy\". She was called \"lady of heaven\" and great of magic. Older books make her a goddess of love, but no clear evidence supports it. Unlike almost every Egyptian goddess, she is shown naked and from the front, standing on a walking lion.\n\nShe holds lotus flowers in one hand and snakes in the other. On stelae carved by the workers of Deir el-Medina, she stands between two gods: **Min**, lord of fertility, and **Reshef**, the warrior from Syria. Curiously, no text from her supposed homeland clearly names her, so some scholars think that she took shape in Egypt itself.",
+  "attributs": [
+   "A lion under her feet",
+   "Lotus flowers and snakes",
+   "A face seen from the front"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "thebes",
+  "indices": [
+   "She has flowers in one hand and something worse in the other.",
+   "She stands between a very old god and a foreign warrior.",
+   "The naked goddess standing on a lion."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Stela of Qeh (British Museum EA 191)",
+   "Stela of Ramose (Turin 50066)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "reshef",
+  "nom": "Reshef",
+  "autres_noms": [
+   "Resheph",
+   "Reshep"
+  ],
+  "groupe": "God",
+  "role": "The Syrian warrior with a gazelle on his brow",
+  "resume": "**Reshef** is a god of war and plague from Syria and Canaan. In Egypt he looks almost like a pharaoh in a white crown, but there is a gazelle's head on his forehead where the king's cobra should be. He lifts a mace or an axe above his head.\n\nKing Amenhotep II made him a protector of his chariots and horses, beside **Astarte**. Ordinary people prayed to him for health: a god who can send sickness can also hold it back. The workers of Deir el-Medina carved him next to **Min** and **Qetesh**.",
+  "attributs": [
+   "A gazelle's head on his forehead",
+   "A raised mace or axe",
+   "A shield"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "thebes",
+  "indices": [
+   "He wears a small horned head where a king wears a cobra.",
+   "He can bring sickness or send it away.",
+   "The Syrian war god adopted by Amenhotep II."
+  ],
+  "lecon": "hathor-and-bastet",
+  "sources": [
+   "Sphinx Stela of Amenhotep II",
+   "Stela of Qeh (British Museum EA 191)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "bes",
+  "nom": "Bes",
+  "autres_noms": [
+   "Besa",
+   "Aha (the Fighter)"
+  ],
+  "groupe": "Guardian",
+  "role": "The lion-faced dwarf who protects homes",
+  "resume": "**Bes** is short, bandy-legged and ugly on purpose. He has a lion's mane and ears, and he sticks out his tongue. Egyptian art usually shows faces from the side, but he stares straight at you, so that no evil spirit can sneak past.\n\nHe had almost no temples of his own, yet he was everywhere: on beds, mirrors, pots and the walls of birth houses. He dances, bangs a tambourine and waves knives to protect sleeping people, mothers in labour and newborn babies. In Roman times, people slept at **Abydos** hoping he would speak to them in a dream.",
+  "attributs": [
+   "A lion's mane and a tongue sticking out",
+   "A plumed crown",
+   "A tambourine and knives"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He makes a horrible face, and it is for your own good.",
+   "He was carved on beds more often than in temples.",
+   "The lion-faced dwarf who guards mothers and children."
+  ],
+  "lecon": "bes-and-taweret",
+  "sources": [
+   "Birth house of Dendera",
+   "Magical ivories of the Middle Kingdom",
+   "Oracle of Bes at Abydos (Ammianus Marcellinus 19.12)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "taweret",
+  "nom": "Taweret",
+  "autres_noms": [
+   "Taurt",
+   "Thoueris"
+  ],
+  "groupe": "Guardian",
+  "role": "The hippopotamus who guards mothers",
+  "resume": "**Taweret** means \"the great one\". She has the body of a pregnant hippopotamus, the paws of a lion and the back and tail of a crocodile. Every part of her is dangerous, and she uses all of it to protect mothers and babies.\n\nShe leans on a sign that means \"protection\". Her image was worn as an amulet and shaped into milk jugs that poured from the breast. In the sky she is a group of stars that holds down the foreleg of **Set**. Plutarch says that a certain Thoueris left Set's side to join **Horus**.",
+  "attributs": [
+   "A pregnant hippopotamus's body",
+   "Lion's paws",
+   "The sa sign, for protection"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "She is made of three animals that could kill you, and mothers loved her.",
+   "A Greek author says she changed sides in a war.",
+   "The hippopotamus goddess who guards pregnant women."
+  ],
+  "lecon": "bes-and-taweret",
+  "sources": [
+   "Plutarch, On Isis and Osiris 19 (as Thoueris)",
+   "Book of the Dead 186",
+   "Astronomical ceiling of Seti I"
+  ],
+  "fiction": [
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "She guides the dead on a boat across the Duat, cheerful and slightly nervous. Guiding souls was not her main job in Egypt."
+   }
+  ]
+ },
+ {
+  "id": "serqet",
+  "nom": "Serqet",
+  "autres_noms": [
+   "Selket",
+   "Serket",
+   "Selkis"
+  ],
+  "groupe": "Guardian",
+  "role": "The scorpion who lets you breathe",
+  "resume": "**Serqet** wears a scorpion on her head. Her full name means \"she who lets the throat breathe\". A scorpion's sting can stop your breath, and she is the one who gives it back.\n\nHealers who treated bites called themselves her priests. She also protects the dead: with **Isis**, **Nephthys** and **Neith** she stands guard around the coffin and watches over the jar of Qebehsenuef, one of the **Sons of Horus**. In the Amduat she helps hold the bound serpent **Apophis** while the sun's boat goes by.",
+  "attributs": [
+   "A scorpion on her head",
+   "The breath of life",
+   "A golden shrine"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Doctors for bites called themselves her priests.",
+   "Her name is about your throat.",
+   "The goddess with a scorpion on her head."
+  ],
+  "lecon": "isis-and-horus",
+  "sources": [
+   "Amduat, seventh hour",
+   "Canopic shrine of Tutankhamun",
+   "Pyramid Texts"
+  ],
+  "fiction": [
+   {
+    "work": "Smite (2014)",
+    "type": "game",
+    "note": "A playable assassin who fights with poison. In Egypt she was called on to cure it."
+   }
+  ]
+ },
+ {
+  "id": "wadjet",
+  "nom": "Wadjet",
+  "autres_noms": [
+   "Wadjyt",
+   "Uto",
+   "Buto"
+  ],
+  "groupe": "Guardian",
+  "role": "The cobra on the king's brow",
+  "resume": "**Wadjet**, \"the green one\", is the cobra goddess of Buto, in the marshes of the Delta, and the protector of Lower Egypt. The rearing cobra on the king's forehead is often her, ready to spit fire at his enemies.\n\nWith the vulture **Nekhbet** she forms the \"Two Ladies\", and every pharaoh had a name placed under their care. Herodotus, who calls her Leto, says that she took in the baby **Horus** and hid him from **Set** on the floating island of **Chemmis**. He admits that he saw the island himself, and that it did not move.",
+  "attributs": [
+   "A rearing cobra",
+   "The red crown",
+   "Papyrus stems"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "chemmis",
+  "indices": [
+   "She spits fire from the forehead of a king.",
+   "A Greek visitor waited for her island to float, and was disappointed.",
+   "The cobra goddess of Lower Egypt."
+  ],
+  "lecon": "isis-and-horus",
+  "sources": [
+   "Herodotus, Histories 2.155-156",
+   "Pyramid Texts",
+   "Nebty names of the kings"
+  ],
+  "fiction": [
+   {
+    "work": "Age of Mythology (2002)",
+    "type": "game",
+    "note": "Wadjets are giant fire-spitting cobras, a unit named after the goddess."
+   }
+  ]
+ },
+ {
+  "id": "nekhbet",
+  "nom": "Nekhbet",
+  "autres_noms": [
+   "Nekhebet"
+  ],
+  "groupe": "Guardian",
+  "role": "The white vulture of the south",
+  "resume": "**Nekhbet** is the vulture goddess of Nekheb, today Elkab, and the protector of Upper Egypt. With **Wadjet**, the cobra of the north, she forms the \"Two Ladies\" who watch over a united land.\n\nIn temples she flies above the king with her wings spread, holding a ring in her claws, the shen, which means eternity. To the Egyptians a vulture was not a sinister scavenger but a good mother with wide wings. The Pyramid Texts call her a great wild cow who nurses the king. She sits beside the cobra on the brow of Tutankhamun's gold mask, though some scholars see other goddesses there.",
+  "attributs": [
+   "Spread vulture's wings",
+   "The shen ring",
+   "The white crown"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "She flies over the king with a ring in her claws.",
+   "Her partner lives in the north and has no wings.",
+   "The vulture goddess of Upper Egypt."
+  ],
+  "lecon": "divine-pharaoh",
+  "sources": [
+   "Pyramid Texts",
+   "Temple reliefs of Elkab and Deir el-Bahri",
+   "Nebty names of the kings"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "sons-of-horus",
+  "nom": "The Sons of Horus",
+  "autres_noms": [
+   "Imsety, Hapy, Duamutef and Qebehsenuef"
+  ],
+  "groupe": "Guardian",
+  "role": "Four guardians of the body's organs",
+  "resume": "Their names are Imsety, Hapy, Duamutef and Qebehsenuef. They are the sons of **Horus**, and they look after the organs taken out of the body during mummification. Most often, Imsety has the liver, Hapy the lungs, Duamutef the stomach and Qebehsenuef the intestines.\n\nFrom the late New Kingdom, the lids of their jars show a man, a baboon, a jackal and a falcon. Each of them is guarded in turn by a goddess: **Isis**, **Nephthys**, **Neith** and **Serqet**. In judgment scenes they stand in front of **Osiris**, tiny, on an open lotus flower.",
+  "attributs": [
+   "Four canopic jars",
+   "Heads of a man, a baboon, a jackal and a falcon",
+   "An open lotus"
+  ],
+  "pere": "horus",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "hall-of-two-truths",
+  "indices": [
+   "Together they keep what the embalmers take out.",
+   "They are four brothers, and only one has a human face.",
+   "The guardians of the four canopic jars."
+  ],
+  "lecon": "anubis-mummies",
+  "sources": [
+   "Pyramid Texts 541",
+   "Coffin Texts 157-158",
+   "Book of the Dead 125 and 151"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "seven-hathors",
+  "nom": "The Seven Hathors",
+  "autres_noms": [
+   "The Hathors"
+  ],
+  "groupe": "Guardian",
+  "role": "Seven visitors who announce a child's fate",
+  "resume": "When a child is born, seven women may come to the cradle and say how it will die. These are the **Seven Hathors**, seven forms of the goddess **Hathor**.\n\nTheir words can be terrible. In the Tale of the **Doomed Prince** they announce death by the crocodile, the snake or the dog. In the Tale of Two Brothers they look at the wife made for **Bata** and say that she will die by the knife. The Book of the Dead shows seven heavenly cows with a bull, who feed the dead. Love spells ask the Seven Hathors for help as well.",
+  "attributs": [
+   "Seven women with tambourines",
+   "A cradle",
+   "Red ribbons"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Do not expect good news when they visit a baby.",
+   "A crocodile, a snake or a dog, they once said.",
+   "The group of goddesses who announce a baby's fate."
+  ],
+  "lecon": "heka-magic",
+  "sources": [
+   "Tale of the Doomed Prince (P. Harris 500)",
+   "Tale of Two Brothers (P. d'Orbiney)",
+   "Book of the Dead 148"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "mehen",
+  "nom": "Mehen",
+  "autres_noms": [
+   "The Coiled One"
+  ],
+  "groupe": "Guardian",
+  "role": "The serpent coiled around the sun",
+  "resume": "Not every great snake is an enemy. **Mehen**, \"the coiled one\", wraps his long body around the cabin of **Ra** during the night journey, and makes a living wall between the sun and the dangers of the **Duat**.\n\nHe appears on the boat in the Amduat from the seventh hour, exactly when **Apophis** attacks: one serpent protects, while the other tries to swallow. Mehen is also the name of a very old board game, played on a round board shaped like a coiled snake with a head in the middle. Its rules are lost. Nobody knows which came first, the god or the game.",
+  "attributs": [
+   "Coils around a cabin",
+   "A round snake-shaped board",
+   "The boat of the night"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "People played a game on him, and forgot the rules.",
+   "He hugs the sun all night long.",
+   "The good serpent wrapped around Ra's cabin."
+  ],
+  "lecon": "twelve-hours-duat",
+  "sources": [
+   "Coffin Texts",
+   "Amduat, seventh hour",
+   "Mehen game boards of the Old Kingdom"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "nemty",
+  "nom": "Nemty",
+  "autres_noms": [
+   "Anti (old reading)",
+   "Antaeus"
+  ],
+  "groupe": "Guardian",
+  "role": "The ferryman who took the ring",
+  "resume": "**Nemty** is a falcon standing on a boat, the ferryman of the gods. During the trial of **Horus** and **Set**, the judges move to an island and give him one order: do not carry any woman who looks like **Isis**.\n\nAn old woman comes to the shore, and offers him a cake. He refuses. Then she shows him a gold ring, and he takes her across. It was Isis. The gods punish him by cutting off the front of his feet, a cruel thing for a bird that has to perch. After that, says the tale, gold was hated in his town.",
+  "attributs": [
+   "A falcon on a boat",
+   "A gold ring",
+   "The river crossing"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He said no to a cake and yes to a jewel.",
+   "Since then, his town has hated gold.",
+   "The ferryman who carried Isis across by mistake."
+  ],
+  "lecon": "horus-and-set",
+  "sources": [
+   "Contendings of Horus and Set (P. Chester Beatty I)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "medjed",
+  "nom": "Medjed",
+  "autres_noms": [
+   "The Smiter"
+  ],
+  "groupe": "Guardian",
+  "role": "The mysterious smiter with two feet",
+  "resume": "**Medjed** is one of the strangest figures in Egyptian art: a white dome with two eyes and two feet. He comes from spell 17 of the Book of the Dead, where the dead person says that he knows this being's name.\n\n\"The smiter\", says the text, lives in the house of **Osiris**, shoots with his eye, and cannot be seen. That is almost all we know. Only a small number of papyri draw him, and the most famous is the Greenfield Papyrus, made for a priestess called Nesitanebetisheru. In 2012, visitors in Japan fell in love with the picture, and he became a star online.",
+  "attributs": [
+   "A white dome with two feet",
+   "Eyes that shoot rays",
+   "Invisibility"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "The text says you cannot see him, and yet somebody drew him.",
+   "He became famous some three thousand years late.",
+   "The small ghost-like figure of the Greenfield Papyrus."
+  ],
+  "lecon": "egyptian-sources",
+  "sources": [
+   "Book of the Dead 17",
+   "Greenfield Papyrus (British Museum EA 10554)"
+  ],
+  "fiction": [
+   {
+    "work": "Persona 5 (2016)",
+    "type": "game",
+    "note": "A mysterious group of hackers uses the name Medjed."
+   }
+  ]
+ },
+ {
+  "id": "apis",
+  "nom": "Apis",
+  "autres_noms": [
+   "Hapis"
+  ],
+  "groupe": "Guardian",
+  "role": "The living bull of Memphis",
+  "resume": "**Apis** is a real bull, chosen for his markings: a black coat with special white patches. When one dies, the priests search the whole country for the calf that will replace him. He is the herald of **Ptah**, and he lives in comfort at **Memphis**.\n\nHis movements gave oracles. After death he was mummified like a king and laid in a huge stone coffin at Saqqara, in the tunnels of the Serapeum. Herodotus says that the Persian king Cambyses stabbed an Apis in the thigh and went mad. Egyptian records of the bulls make scholars doubt it.",
+  "attributs": [
+   "White patches on a black coat",
+   "A sun disk between the horns",
+   "The Serapeum of Saqqara"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "He got the job because of the spots on his coat.",
+   "A Persian king is said to have stabbed him.",
+   "The sacred bull of Memphis."
+  ],
+  "lecon": "sacred-animals",
+  "sources": [
+   "Herodotus, Histories 2.153 and 3.27-29",
+   "Serapeum stelae (Louvre)",
+   "Plutarch, On Isis and Osiris 20 and 43"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "mnevis",
+  "nom": "Mnevis",
+  "autres_noms": [
+   "Mer-wer",
+   "Nem-wer"
+  ],
+  "groupe": "Guardian",
+  "role": "The black bull of the sun",
+  "resume": "**Mnevis** is the sacred bull of **Heliopolis**, and the city's answer to the **Apis** of Memphis. He is completely black, wears a sun disk between his horns and is called the herald of **Ra**.\n\nThere was only one Mnevis at a time. He had his own house, his own cows and his own cemetery near the temple. Even **Akhenaten**, who turned his back on most of the old gods, respected him: a boundary stone of his new city promises a tomb for the bull there. Plutarch says that he came second in honour, just after Apis.",
+  "attributs": [
+   "A black coat",
+   "A sun disk between the horns",
+   "The temple of Heliopolis"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "heliopolis",
+  "indices": [
+   "A king who gave up almost every god still promised him a tomb.",
+   "A Greek author ranks him second among animals of his kind.",
+   "The black bull of Heliopolis."
+  ],
+  "lecon": "sacred-animals",
+  "sources": [
+   "Boundary stelae of Akhetaten",
+   "Plutarch, On Isis and Osiris 33",
+   "Diodorus Siculus 1.21 and 1.84"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "apophis",
+  "nom": "Apophis",
+  "autres_noms": [
+   "Apep",
+   "Aapep"
+  ],
+  "groupe": "Monster",
+  "role": "The giant serpent who wants to end the world",
+  "resume": "Every night, in the darkness of the **Duat**, a serpent waits for the boat of **Ra**. **Apophis** is so huge that he can drink the river dry and leave the boat stuck on the sand. If he wins once, the sun will never rise again.\n\nHe cannot be killed for good: he is cut up, burned and bound, and he comes back the next night. **Set** spears him, **Isis** casts spells, and **Serqet** ties him up. On earth, priests helped by trampling, spitting on and burning a wax snake that bore his name. Nobody ever prayed to him.",
+  "attributs": [
+   "Endless coils",
+   "A sandbank in the seventh hour",
+   "Knives stuck in his body"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "Priests spat on his picture to help the sun.",
+   "He loses every night, and he only needs to win once.",
+   "The giant serpent, enemy of Ra."
+  ],
+  "lecon": "apophis-the-enemy",
+  "sources": [
+   "Amduat, seventh hour",
+   "Book of Gates",
+   "Book of Overthrowing Apophis (Bremner-Rhind papyrus)",
+   "Book of the Dead 7, 39 and 108"
+  ],
+  "fiction": [
+   {
+    "work": "Assassin's Creed Origins (2017)",
+    "type": "game",
+    "note": "A giant Apophis is fought from a boat, bow in hand, as Ra's crew might have done."
+   },
+   {
+    "work": "Gods of Egypt (2016)",
+    "type": "film",
+    "note": "Ra fights him every night from a ship in the sky, which is quite faithful to the idea."
+   }
+  ]
+ },
+ {
+  "id": "ammit",
+  "nom": "Ammit",
+  "autres_noms": [
+   "Ammut",
+   "The Devourer"
+  ],
+  "groupe": "Monster",
+  "role": "The Devourer who waits beside the scales",
+  "resume": "**Ammit** has the head of a crocodile, the front of a lion and the back of a hippopotamus: the most dangerous animals Egyptians knew. She sits beside the scales in the Hall of Two Truths, watching.\n\nIf your heart balances with the feather of **Maat**, she stays hungry. If it is heavy with wrongdoing, she eats it, and you simply stop existing. The Egyptians feared this second death more than any torture. She is not evil and nobody worshipped her: she does her job. On papyri she always waits, for the owner of the book always passes.",
+  "attributs": [
+   "A crocodile's head",
+   "A lion's front and a hippopotamus's back",
+   "The scales"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "hall-of-two-truths",
+  "indices": [
+   "On every painting she is still waiting for her meal.",
+   "She is made of three animals, and she eats only one thing.",
+   "The creature with a crocodile's head, waiting beside the scales."
+  ],
+  "lecon": "weighing-of-the-heart",
+  "sources": [
+   "Book of the Dead 30B and 125",
+   "Papyrus of Hunefer (British Museum EA 9901)",
+   "Papyrus of Ani (British Museum EA 10470)"
+  ],
+  "fiction": [
+   {
+    "work": "Moon Knight (2022)",
+    "type": "series",
+    "note": "Ammit is a goddess who wants to punish people before they do wrong. In Egypt she never judges: she waits for the verdict."
+   }
+  ]
+ },
+ {
+  "id": "babi",
+  "nom": "Babi",
+  "autres_noms": [
+   "Baba",
+   "Bebon"
+  ],
+  "groupe": "Monster",
+  "role": "The bull of the baboons, eater of entrails",
+  "resume": "**Babi** is a wild male baboon turned into a god: strong, shameless and violent. The Pyramid Texts call him lord of the night sky and bull of the baboons, and say that he lives on entrails.\n\nThe dead had to be careful near him, and one spell asks for protection from him at the judgment. Yet his power could be borrowed. Another spell turns his erect member into the mast of the ferry that carries the dead across the sky. A late papyrus tells how he accused **Thoth** of theft, lied, and lost. One text calls him first-born son of **Osiris**.",
+  "attributs": [
+   "A baboon's fangs",
+   "Red ears and rump",
+   "The bolt of the sky's doors"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "He once accused an honest scribe of stealing.",
+   "He lives on what other hunters throw away.",
+   "The violent baboon god of the Pyramid Texts."
+  ],
+  "lecon": "weighing-of-the-heart",
+  "sources": [
+   "Pyramid Texts 313 and 320",
+   "Book of the Dead 99 and 125",
+   "Papyrus Jumilhac"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "nehebkau",
+  "nom": "Nehebkau",
+  "autres_noms": [
+   "Neheb-Kau"
+  ],
+  "groupe": "Monster",
+  "role": "The serpent who learned to serve the sun",
+  "resume": "**Nehebkau** is a snake with human arms and legs, often raising two small jars to his mouth. In the oldest texts he is a danger: he has swallowed seven cobras, and no spell can hurt him.\n\nThen **Atum** pressed a fingernail on his spine, and he grew calm. After that he feeds the dead, guards the **Duat** and travels with the sun, and he is counted among the forty-two judges. His name is about joining or giving the ka, the life force. His feast on the first day of the season of growth was kept like a new year. Texts disagree about his parents.",
+  "attributs": [
+   "A snake with arms and legs",
+   "Seven swallowed cobras",
+   "Two round jars"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "field-of-reeds",
+  "indices": [
+   "He swallowed seven dangerous things and felt fine.",
+   "One fingernail was enough to calm him.",
+   "The serpent with arms and legs who protects the dead."
+  ],
+  "lecon": "field-of-reeds-life",
+  "sources": [
+   "Pyramid Texts 229",
+   "Coffin Texts 84-88",
+   "Book of the Dead 125"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "shezmu",
+  "nom": "Shezmu",
+  "autres_noms": [
+   "Shesmu",
+   "Schesmu"
+  ],
+  "groupe": "Monster",
+  "role": "Lord of the winepress, butcher of the gods",
+  "resume": "**Shezmu** makes wine, perfumes and fine oils. He is also the butcher of the underworld. Red wine looks like blood, and in him the two are never far apart.\n\nIn the Pyramid Texts he cuts up the gods and cooks them in his evening pots, so that the dead king can eat their power. Some papyri draw his winepress squeezing out the heads of the wicked. But the same god offers sweet oils to the blessed dead and was honoured with grape-treading songs. Late images give him a lion's head.",
+  "attributs": [
+   "A winepress",
+   "A butcher's knife",
+   "Perfumed oil"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "He can offer you a drink or make you into one.",
+   "He did the cooking for a king with a terrible appetite.",
+   "The god of the winepress who butchers the wicked."
+  ],
+  "lecon": "apophis-the-enemy",
+  "sources": [
+   "Pyramid Texts 273-274",
+   "Coffin Texts 473",
+   "Book of the Dead 17 and 153"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "maga",
+  "nom": "Maga",
+  "autres_noms": [
+   "Mag"
+  ],
+  "groupe": "Monster",
+  "role": "The crocodile, son of Set",
+  "resume": "**Maga** is a crocodile who lies in wait under the water, and he is called the son of **Set**. We know him from a book of spells against the dangers of the river, the Magical Papyrus Harris.\n\nThe magician orders him to stop: do not steer with your tail, do not move your arms, do not open your mouth. The water in front of him must turn into fire. Boatmen and herdsmen feared crocodiles every day, and a spell like this was as useful as a rope. Unlike **Sobek**, Maga never receives a prayer. He is only told to go away.",
+  "attributs": [
+   "A Nile crocodile's jaws",
+   "The dark water",
+   "Bonds made of spells"
+  ],
+  "pere": "set",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "A magician forbade him to open his mouth.",
+   "Boatmen spoke to him only to send him away.",
+   "The crocodile who is called the son of Set."
+  ],
+  "lecon": "nile-hapi-sobek",
+  "sources": [
+   "Magical Papyrus Harris (British Museum EA 10042)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "neha-her",
+  "nom": "Neha-her",
+  "autres_noms": [
+   "Nehaher",
+   "Horrible of Face"
+  ],
+  "groupe": "Monster",
+  "role": "The horrible of face, serpent of the seventh hour",
+  "resume": "In the seventh hour of the night, the sun's boat meets a sandbank where the water has disappeared. On it lies a serpent named **Neha-her**, \"horrible of face\". Many scholars take him for **Apophis** under another name.\n\nHe has swallowed the river, so **Isis** has to move the boat forward with magic alone. **Serqet** throws a rope around his head, another helper ties his tail, and knives are planted in his body. The walls of royal tombs show this scene in the Valley of the Kings. Once it is over, **Ra** can sail on towards the dawn.",
+  "attributs": [
+   "A body pierced with knives",
+   "A dry sandbank",
+   "Ropes at the head and tail"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "He drank the road.",
+   "He is tied at both ends while a boat goes by.",
+   "The snake on the sandbank, often taken for Apophis himself."
+  ],
+  "lecon": "twelve-hours-duat",
+  "sources": [
+   "Amduat, seventh hour (tomb of Thutmose III, KV 34)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "undying-serpent",
+  "nom": "The Undying Serpent",
+  "autres_noms": [
+   "The Deathless Snake"
+  ],
+  "groupe": "Monster",
+  "role": "The guard of the Book of Thoth",
+  "resume": "The Book of **Thoth** lies at the bottom of the river near Coptos, inside a box within a box within a box. Snakes and scorpions swarm around it, and around the last box is coiled a serpent that cannot die.\n\nPrince **Naneferkaptah** freezes the small creatures with a spell and fights the great one. He kills it, and it comes back to life. He kills it again, and it returns in a new shape. The third time, he cuts it in two and puts sand between the halves, so that they can never join again. He wins the book, and loses everything else.",
+  "attributs": [
+   "Coils around a chest",
+   "A body that joins again",
+   "The river at Coptos"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Death does not work on him, but a handful of sand does.",
+   "He guards something you should not read.",
+   "The creature coiled around the Book of Thoth."
+  ],
+  "lecon": "setna-and-the-book",
+  "sources": [
+   "Setna I (P. Cairo 30646)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "menes",
+  "nom": "Menes",
+  "autres_noms": [
+   "Meni",
+   "Min (in Herodotus)"
+  ],
+  "groupe": "Mortal",
+  "role": "The first king of a united Egypt",
+  "resume": "For the Egyptians, the line of human kings begins with **Menes**, who joined Upper and Lower Egypt around 3100 BC. Historians usually identify him with Narmer, or with his successor Aha. The debate is still open.\n\nHerodotus says that he turned the course of the Nile with a dam and founded **Memphis** on the dry land. Diodorus tells a stranger story: chased by his own dogs, Menes reaches a lake, and a crocodile carries him safely across on its back. In thanks he founds the City of Crocodiles. Manetho, however, says that a hippopotamus killed him.",
+  "attributs": [
+   "The double crown",
+   "The dam of Memphis",
+   "A crocodile's back"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "One river animal saved him, and another is said to have killed him.",
+   "He moved a river to make room for a city.",
+   "The first king of a united Egypt."
+  ],
+  "lecon": "divine-pharaoh",
+  "sources": [
+   "Herodotus, Histories 2.4 and 2.99",
+   "Diodorus Siculus 1.89",
+   "Manetho, fragments 6-7",
+   "Turin King List"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "khufu",
+  "nom": "Khufu",
+  "autres_noms": [
+   "Cheops"
+  ],
+  "groupe": "Mortal",
+  "role": "The pyramid builder who loved magic tales",
+  "resume": "**Khufu** ruled around 2600 BC and built the Great Pyramid of Giza. It was the work of paid and fed teams of Egyptian workers, whose villages and tombs have been found nearby, and not of slaves.\n\nIn the Westcar papyrus he is bored, and his sons take turns telling him about wonders. The last one brings him a living magician, **Djedi**. The king wants to know the number of secret chambers in the sanctuary of **Thoth**, and learns instead that another family will one day take the throne. Herodotus, two thousand years later, paints him as a tyrant.",
+  "attributs": [
+   "The Great Pyramid",
+   "A tiny ivory statue",
+   "Bored evenings at the palace"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "He asked for a story and heard bad news about his family.",
+   "The biggest building of his time, and one tiny ivory portrait.",
+   "The king of the Great Pyramid."
+  ],
+  "lecon": "westcar-magicians",
+  "sources": [
+   "Westcar papyrus (P. Berlin 3033)",
+   "Herodotus, Histories 2.124-126",
+   "Diary of Merer (Wadi al-Jarf papyri)"
+  ],
+  "fiction": [
+   {
+    "work": "Land of the Pharaohs (1955)",
+    "type": "film",
+    "note": "Howard Hawks's film about the building of the Great Pyramid. It shows enslaved peoples at work, which archaeology does not support."
+   }
+  ]
+ },
+ {
+  "id": "djedi",
+  "nom": "Djedi",
+  "autres_noms": [
+   "Dedi",
+   "Djedi of Djed-Sneferu"
+  ],
+  "groupe": "Mortal",
+  "role": "The magician who could put a head back on",
+  "resume": "**Djedi** is a hundred and ten years old, eats five hundred loaves and a side of beef, and drinks a hundred jugs of beer a day. So says Prince Hardjedef, who fetches him by boat for King **Khufu**.\n\nKhufu wants to test him on a prisoner. Djedi refuses: such a thing must not be done to people. He uses a goose instead. He says his words, the head hops towards the body, and the goose stands up and cackles. Then he tells the king about **Ruddedet**, whose three sons will rule. He is a character in a story, not a known historical person.",
+  "attributs": [
+   "A goose with its head back on",
+   "A lion that follows him",
+   "A huge appetite"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He could have breakfast for five hundred.",
+   "He refused to do his best trick on a man.",
+   "The old magician who puts a goose back together for Khufu."
+  ],
+  "lecon": "westcar-magicians",
+  "sources": [
+   "Westcar papyrus (P. Berlin 3033)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "ruddedet",
+  "nom": "Ruddedet",
+  "autres_noms": [
+   "Reddjedet",
+   "Rededjet"
+  ],
+  "groupe": "Mortal",
+  "role": "Mother of three future kings",
+  "resume": "**Ruddedet** is the wife of a priest of **Ra**, and the sun god himself is the father of the three boys she carries. Her labour is long and hard, so Ra sends help.\n\n**Isis**, **Nephthys**, **Meskhenet** and **Heket** arrive dressed as dancers, with **Khnum** as their porter. One by one the babies come, with limbs covered in gold and headdresses of lapis lazuli. The goddesses hide three crowns in a sack of barley. Later she hears music and royal cheers coming from the store room. A servant tries to betray the secret, and a crocodile stops her.",
+  "attributs": [
+   "Three golden babies",
+   "A sack of barley that sings",
+   "Dancers at the door"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Four goddesses in disguise came to her door with a porter.",
+   "There was music in her sack of barley.",
+   "The mother of three kings in the Westcar papyrus."
+  ],
+  "lecon": "westcar-magicians",
+  "sources": [
+   "Westcar papyrus (P. Berlin 3033)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "imhotep",
+  "nom": "Imhotep",
+  "autres_noms": [
+   "Imouthes"
+  ],
+  "groupe": "Mortal",
+  "role": "The builder and sage who became a god",
+  "resume": "**Imhotep** was a real man. Around 2650 BC he served King Djoser as chancellor and high priest of **Heliopolis**, and he is credited with the Step Pyramid of Saqqara, the first great building in cut stone. His name is on the base of one of Djoser's statues.\n\nHe was remembered as a wise man, then as a healer. Scribes poured a few drops of water for him before writing. More than two thousand years after his death he was worshipped as a god, called son of **Ptah**, and the Greeks compared him to Asclepius. His tomb has never been found.",
+  "attributs": [
+   "The Step Pyramid",
+   "A scroll on his knees",
+   "A shaven head and a cap"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "Scribes spilled a little water for him before starting work.",
+   "He was a man first and a god much later.",
+   "The architect of the Step Pyramid."
+  ],
+  "lecon": "imhotep-the-wise",
+  "sources": [
+   "Base of a statue of Djoser (Cairo JE 49889)",
+   "Famine Stela",
+   "Statuettes and temple of the Late Period"
+  ],
+  "fiction": [
+   {
+    "work": "The Mummy (1932)",
+    "type": "film",
+    "note": "Boris Karloff plays a priest named Imhotep, buried alive for a forbidden love. He shares only the name with the real one."
+   },
+   {
+    "work": "The Mummy (1999)",
+    "type": "film",
+    "note": "The name goes to a cursed priest again. The real Imhotep was honoured as a healer."
+   }
+  ]
+ },
+ {
+  "id": "hatshepsut",
+  "nom": "Hatshepsut",
+  "autres_noms": [
+   "Maatkare"
+  ],
+  "groupe": "Mortal",
+  "role": "The woman who ruled as pharaoh",
+  "resume": "**Hatshepsut** was queen, then regent for the young Thutmose III, and finally pharaoh in full, around 1479 to 1458 BC. Her statues often show her with the king's kilt and false beard.\n\nAt Deir el-Bahri, her temple tells of her birth as a myth. **Amun** takes the form of her father and visits her mother, Queen Ahmose. **Khnum** models the child and her ka on his wheel, and the gods recognise a king. The same temple shows her ships coming back from Punt with incense trees. After her death, many of her images were destroyed, for reasons that are still debated.",
+  "attributs": [
+   "The false beard of kings",
+   "The terraces of Deir el-Bahri",
+   "Incense trees from Punt"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "thebes",
+  "indices": [
+   "She said a god had come to see her mother.",
+   "She wore a beard for the job.",
+   "The woman pharaoh of Deir el-Bahri."
+  ],
+  "lecon": "amun-thebes",
+  "sources": [
+   "Divine birth and Punt reliefs of Deir el-Bahri",
+   "Speos Artemidos inscription"
+  ],
+  "fiction": [
+   {
+    "work": "Civilization IV (2005)",
+    "type": "game",
+    "note": "She is the leader of Egypt in the original game."
+   }
+  ]
+ },
+ {
+  "id": "akhenaten",
+  "nom": "Akhenaten",
+  "autres_noms": [
+   "Amenhotep IV",
+   "Akhenaton"
+  ],
+  "groupe": "Mortal",
+  "role": "The king who kept only one god",
+  "resume": "**Akhenaten** came to the throne around 1350 BC as Amenhotep IV. A few years later he changed his name, left **Thebes** for a brand-new city, Akhetaten, and honoured one god alone: the **Aten**, the disk of the sun.\n\nHe had the name of **Amun** chiselled off monuments all over Egypt. Artists now showed the royal family with long faces and round bellies, kissing their daughters under the sun's rays. It lasted less than twenty years. His successors went back to the old gods, abandoned his city and left him out of the lists of kings.",
+  "attributs": [
+   "The Aten's rays ending in hands",
+   "A long face",
+   "The city of Akhetaten"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Later kings left him out of the list.",
+   "He built a whole city, and nobody stayed there.",
+   "The king who worshipped the Aten alone."
+  ],
+  "lecon": "akhenaten-and-aten",
+  "sources": [
+   "Great Hymn to the Aten (tomb of Ay, Amarna)",
+   "Boundary stelae of Akhetaten"
+  ],
+  "fiction": [
+   {
+    "work": "Akhnaten by Philip Glass (1984)",
+    "type": "music",
+    "note": "An opera about his rise and fall, with parts sung in ancient Egyptian and Akkadian."
+   },
+   {
+    "work": "The Egyptian by Mika Waltari (1945)",
+    "type": "book",
+    "note": "A physician watches his reign and its collapse."
+   }
+  ]
+ },
+ {
+  "id": "ramesses",
+  "nom": "Ramesses II",
+  "autres_noms": [
+   "Ramses the Great",
+   "Ozymandias (Greek)",
+   "Usermaatre"
+  ],
+  "groupe": "Mortal",
+  "role": "The great builder and hero of Kadesh",
+  "resume": "**Ramesses** II ruled for about sixty-six years, from 1279 to 1213 BC, and covered Egypt with temples and giant statues. He is the father of **Setna**, the magician prince of the later tales.\n\nAt Kadesh, against the Hittites, he fell into a trap. The poem on his temple walls says that he prayed to **Amun**, alone among thousands of chariots, and that the god took his hand. The battle was really closer to a draw, and it ended years later with one of the oldest peace treaties we can still read. In the Bentresh Stela, a king with his names sends **Khonsu** to heal a princess.",
+  "attributs": [
+   "The blue crown",
+   "The war chariot",
+   "The colossi of Abu Simbel"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "setna"
+  ],
+  "monde": "thebes",
+  "indices": [
+   "He called a draw a victory, on a great many walls.",
+   "A god took his hand among the enemy's chariots.",
+   "The pharaoh of Kadesh and Abu Simbel."
+  ],
+  "lecon": "amun-thebes",
+  "sources": [
+   "Poem and Bulletin of Kadesh",
+   "Egyptian-Hittite peace treaty",
+   "Bentresh Stela (Louvre C 284)"
+  ],
+  "fiction": [
+   {
+    "work": "The Prince of Egypt (1998)",
+    "type": "film",
+    "note": "Rameses is the pharaoh facing Moses. The Bible never names that pharaoh."
+   }
+  ]
+ },
+ {
+  "id": "setna",
+  "nom": "Setna",
+  "autres_noms": [
+   "Khaemwaset",
+   "Setne"
+  ],
+  "groupe": "Mortal",
+  "role": "The prince who wanted the forbidden book",
+  "resume": "Behind **Setna** stands a real man: Khaemwaset, son of **Ramesses** II and high priest of **Ptah**, who restored old monuments and labelled them. Centuries later, storytellers turned him into a scholar mad about magic.\n\nHe breaks into the tomb of **Naneferkaptah** to take the Book of **Thoth**. The dead man's wife warns him, but he plays for it, sinks into the floor up to his ears, cheats with an amulet and leaves with the book. Then he meets **Tabubu**. In a second tale, his wonderful son **Si-Osire** shows him the land of the dead.",
+  "attributs": [
+   "The Book of Thoth",
+   "A forked stick and a fire on his head",
+   "The panther skin of a priest"
+  ],
+  "pere": "ramesses",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "si-osire"
+  ],
+  "monde": "memphis",
+  "indices": [
+   "He sank into the ground up to his ears over a board game.",
+   "He had to return a book in a very humiliating way.",
+   "The magician prince, son of Ramesses II."
+  ],
+  "lecon": "setna-and-the-book",
+  "sources": [
+   "Setna I (P. Cairo 30646)",
+   "Setna II (P. British Museum EA 10822)",
+   "Restoration inscriptions of Khaemwaset"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "naneferkaptah",
+  "nom": "Naneferkaptah",
+  "autres_noms": [
+   "Neferkaptah"
+  ],
+  "groupe": "Mortal",
+  "role": "The dead prince who paid for the book",
+  "resume": "**Naneferkaptah** is a prince who reads everything, even the walls of tombs. An old priest sells him a secret: where the Book of **Thoth** lies hidden. He sails to Coptos, cuts the **Undying Serpent** in two and takes it.\n\nHe copies the spells, washes the ink off in beer and drinks it, so that he will know them forever. Thoth complains to **Ra**. On the way home his little son Merib drowns, then his wife Ahura, then he drowns too, with the book tied to his body. From his tomb, he faces **Setna** over a game board and never really loses the book.",
+  "attributs": [
+   "A book tied to his chest",
+   "A cup of beer and ink",
+   "A game board"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He drank a book.",
+   "He played a board game after his own death.",
+   "The prince who took the Book of Thoth before Setna."
+  ],
+  "lecon": "setna-and-the-book",
+  "sources": [
+   "Setna I (P. Cairo 30646)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "tabubu",
+  "nom": "Tabubu",
+  "autres_noms": [
+   "Taboubu"
+  ],
+  "groupe": "Mortal",
+  "role": "The beautiful trap",
+  "resume": "**Tabubu** walks past the temple of **Ptah** with her servants, covered in gold. She is the daughter of a priest of **Bastet**, she says, and **Setna** can think of nothing else.\n\nShe receives him in her house, upstairs, among cups of wine, and asks for one thing after another. First he signs away all he owns. Then his children must sign too. Then she wants them dead, and he agrees. At the moment he reaches for her, she screams, and he wakes up naked on a road. Nothing was real: his children are alive. **Naneferkaptah** is behind it, wanting his book back.",
+  "attributs": [
+   "A house at Ankhtawy",
+   "Gold jewellery",
+   "A contract to sign"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "memphis",
+  "indices": [
+   "She kept adding one more line to the contract.",
+   "When he touched her, everything disappeared.",
+   "The woman who tricks Setna into giving up everything."
+  ],
+  "lecon": "setna-and-the-book",
+  "sources": [
+   "Setna I (P. Cairo 30646)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "si-osire",
+  "nom": "Si-Osire",
+  "autres_noms": [
+   "Siosiris"
+  ],
+  "groupe": "Mortal",
+  "role": "The child who knew more than his teachers",
+  "resume": "**Si-Osire** is the longed-for son of **Setna** and his wife Mehusekhe, promised to them in a dream. He grows faster than other children and soon beats all the scribes of Memphis.\n\nOne day, father and son see two funerals: a rich man's, loud and splendid, and a poor man's, with nobody. The boy leads Setna down into the **Duat** and shows him the poor man dressed in fine linen near **Osiris**, and the rich man in torment. At twelve he reads a sealed letter without opening it, defeats a Nubian sorcerer, reveals that he is an ancient magician come back, and vanishes.",
+  "attributs": [
+   "A sealed letter",
+   "The road to the Duat",
+   "Royal linen"
+  ],
+  "pere": "setna",
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "duat",
+  "indices": [
+   "He read a letter without opening it.",
+   "He took his father on a visit to the dead.",
+   "The marvellous son of Setna."
+  ],
+  "lecon": "setna-and-the-book",
+  "sources": [
+   "Setna II (P. British Museum EA 10822)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "anpu",
+  "nom": "Anpu",
+  "autres_noms": [
+   "Anubis (the farmer)"
+  ],
+  "groupe": "Mortal",
+  "role": "The elder brother who believed a lie",
+  "resume": "**Anpu** is a farmer who lives with his wife and his younger brother **Bata**, who works for him like a son. His name is the same as the Egyptian name of **Anubis**, and many scholars think that the story hides two gods.\n\nHis wife tries to seduce Bata, is refused, and accuses him. Anpu hides behind the stable door with a spear. When he finally learns the truth, he kills his wife. Years later his beer foams in the cup, a sign that Bata is in danger. He spends more than three years looking for his brother's heart, finds it, and brings him back. In the end he becomes king himself.",
+  "attributs": [
+   "A spear behind a door",
+   "A cup of foaming beer",
+   "A bowl of cool water"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "His beer warned him that something was wrong.",
+   "He looked for a heart for more than three years.",
+   "The elder of the two brothers in the famous tale."
+  ],
+  "lecon": "divine-pharaoh",
+  "sources": [
+   "Tale of Two Brothers (P. d'Orbiney, British Museum EA 10183)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "bata",
+  "nom": "Bata",
+  "autres_noms": [
+   "Batau"
+  ],
+  "groupe": "Mortal",
+  "role": "The younger brother who lived many lives",
+  "resume": "**Bata** understands the language of cows, and they warn him that his brother **Anpu** is waiting to kill him. **Ra** puts a river full of crocodiles between them. Bata swears that he is innocent, cuts himself to prove it, and leaves.\n\nHe places his heart on top of a tree in the Valley of the Pine. The gods make him a wife, and she betrays him to the pharaoh. Killed, he returns as a bull. Killed again, he grows into two persea trees. When they are cut down, a splinter flies into the queen's mouth, and she gives birth to him. He becomes king of Egypt.",
+  "attributs": [
+   "A heart in a tree",
+   "A great bull",
+   "Two persea trees"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Cows gave him very good advice.",
+   "He kept his heart at the top of a tree.",
+   "The younger brother who comes back as a bull and as two trees."
+  ],
+  "lecon": "divine-pharaoh",
+  "sources": [
+   "Tale of Two Brothers (P. d'Orbiney, British Museum EA 10183)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "doomed-prince",
+  "nom": "The Doomed Prince",
+  "autres_noms": [
+   "The Prince Who Was Threatened by Three Fates"
+  ],
+  "groupe": "Mortal",
+  "role": "The prince with three deaths to choose from",
+  "resume": "When he is born, the **Seven Hathors** announce his fate: he will die by the crocodile, the snake or the dog. His father the king locks him in a stone house in the desert. But the boy sees a dog from the roof, and wants one.\n\nGrown up, he leaves with his dog. In Naharin, in Syria, a princess lives behind a window high above the ground, and whoever reaches it will marry her. He jumps and wins her. She saves him from the snake with bowls of beer and wine. Then the dog speaks, the crocodile appears, and the papyrus breaks off. Nobody knows the end.",
+  "attributs": [
+   "A greyhound",
+   "A window seventy cubits high",
+   "A torn papyrus"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "His pet was on the list of dangers.",
+   "We will never know how his story ends.",
+   "The king's son threatened by a crocodile, a snake or a dog."
+  ],
+  "lecon": "heka-magic",
+  "sources": [
+   "Tale of the Doomed Prince (P. Harris 500, British Museum EA 10060)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "sinuhe",
+  "nom": "Sinuhe",
+  "autres_noms": [
+   "Sanehat"
+  ],
+  "groupe": "Mortal",
+  "role": "The runaway who wanted to come home",
+  "resume": "**Sinuhe** serves at the royal court. When he overhears that King Amenemhat I is dead, he panics and runs. He never manages to explain why. He crosses the border by night, nearly dies of thirst, and is saved by desert nomads.\n\nIn Syria he marries a chief's daughter, grows rich and defeats a champion in a duel, praising **Montu** over the body. But he grows old and thinks only of being buried in Egypt. King Senusret I forgives him by letter. He comes back, throws himself on the ground, and is shaved, washed and given a tomb. Egyptians copied this story for centuries.",
+  "attributs": [
+   "A bow and an axe",
+   "A royal letter",
+   "A tomb among the pyramids"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He could not say what had made him run.",
+   "He won a duel, but what he wanted was a grave at home.",
+   "The exile who returns to Egypt in his old age."
+  ],
+  "lecon": "divine-pharaoh",
+  "sources": [
+   "Tale of Sinuhe (P. Berlin 3022 and 10499)"
+  ],
+  "fiction": [
+   {
+    "work": "The Egyptian by Mika Waltari (1945)",
+    "type": "book",
+    "note": "The hero is called Sinuhe after the man in the tale, but he lives some six centuries later, under Akhenaten."
+   }
+  ]
+ },
+ {
+  "id": "khunanup",
+  "nom": "Khunanup",
+  "autres_noms": [
+   "The Eloquent Peasant",
+   "Khun-Anup"
+  ],
+  "groupe": "Mortal",
+  "role": "The eloquent peasant",
+  "resume": "**Khunanup** is a poor man who leads his donkeys to market. A greedy official, Nemtynakht, spreads a cloth across the path. When a donkey eats a mouthful of grain at the edge, he takes all the animals and beats the owner.\n\nThe peasant goes to complain to the high steward Rensi, and he speaks so beautifully that the king orders them not to answer him, so that he will keep talking. He pleads nine times, more and more bitterly, about justice and **Maat**. At last everything is read back to him from a papyrus, and he receives the property of the man who robbed him.",
+  "attributs": [
+   "Loaded donkeys",
+   "Nine speeches",
+   "A cloth across the path"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "The judges kept him waiting because they liked listening to him.",
+   "A mouthful of grain cost him everything he had.",
+   "The poor man who pleads nine times for justice."
+  ],
+  "lecon": "maat-order",
+  "sources": [
+   "Tale of the Eloquent Peasant (P. Berlin 3023, 3025 and 10499)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "wenamun",
+  "nom": "Wenamun",
+  "autres_noms": [
+   "Wen-Amon"
+  ],
+  "groupe": "Mortal",
+  "role": "The priest nobody respected any more",
+  "resume": "Around 1075 BC, **Wenamun** leaves **Thebes** to buy cedar wood for the sacred boat of **Amun**. Egypt has lost its power, and he will notice it at every stop. In the port of Dor, one of his own sailors steals all his silver.\n\nAt Byblos, the prince Zakarbaal orders him every day to leave the harbour. A young man seized by a god saves him, and the prince makes him pay for every tree. Then storms carry him to Alashiya, where he meets Queen Hatiba, and the papyrus stops. Scholars debate whether it is a real report or a very good story.",
+  "attributs": [
+   "Cedar logs",
+   "A travelling statue of Amun",
+   "Stolen silver"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": "thebes",
+  "indices": [
+   "He was told to leave the harbour every day for weeks.",
+   "A sailor of his ran away with the money.",
+   "The Theban envoy who goes to Byblos for cedar wood."
+  ],
+  "lecon": "temples-and-priests",
+  "sources": [
+   "Report of Wenamun (P. Moscow 120)"
+  ],
+  "fiction": []
+ },
+ {
+  "id": "queen-aso",
+  "nom": "Queen Aso",
+  "autres_noms": [
+   "Aso"
+  ],
+  "groupe": "Mortal",
+  "role": "The Ethiopian queen in the plot",
+  "resume": "We know **Queen Aso** from a single line. Plutarch, writing in Greek around AD 100, says that **Set** killed **Osiris** with seventy-two accomplices and the help of a queen from Ethiopia named Aso, who happened to be in Egypt.\n\nShe has no speech, no reason and no punishment. Plutarch suggests one meaning himself: Aso stands for the hot winds from the south, which hold back the clouds and leave the Nile low. No Egyptian text known so far mentions her. She is a good reminder that some famous details of the myth come to us only from a Greek author.",
+  "attributs": [
+   "A foreign crown",
+   "Seventy-two accomplices",
+   "The wind from the south"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "One line in one author is all she has.",
+   "Seventy-two others were in it with her.",
+   "The queen of Ethiopia who joined the plot against Osiris."
+  ],
+  "lecon": "murder-of-osiris",
+  "sources": [
+   "Plutarch, On Isis and Osiris 13 and 39"
+  ],
+  "fiction": []
+ }
+]

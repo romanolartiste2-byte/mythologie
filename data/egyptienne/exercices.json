@@ -1,0 +1,4924 @@
+{
+ "h": {
+  "ra-secret-name": [
+   {
+    "q": "How does Isis get hold of the snake that bites Ra?",
+    "choix": [
+     "She borrows it from the goddess Wadjet",
+     "She catches it at the edge of the desert",
+     "She moulds it from earth and the god's spit",
+     "She buys it from a magician in Memphis"
+    ],
+    "bonne": 2,
+    "explication": "Something of Ra's own body goes into the snake, which is why the creator does not recognise it."
+   },
+   {
+    "q": "Why does the first answer of Ra fail to cure him?",
+    "choix": [
+     "He lists his titles but not the hidden name",
+     "He speaks too softly for Isis to hear him",
+     "He gives the name of his father instead",
+     "He lies about being the maker of the sky"
+    ],
+    "bonne": 0,
+    "explication": "Khepri, Ra and Atum are names everyone knows. Isis notices that the real one is missing."
+   },
+   {
+    "q": "What was this story used for in ancient Egypt?",
+    "choix": [
+     "Teaching children how to count",
+     "Crowning a new king at Heliopolis",
+     "Blessing boats before a voyage",
+     "Healing people bitten by snakes"
+    ],
+    "bonne": 3,
+    "explication": "The text is a spell: as Ra was cured, so the patient would be cured."
+   }
+  ],
+  "nut-five-days": [
+   {
+    "q": "Why can the five new days escape the curse on Nut?",
+    "choix": [
+     "They are hidden from the Sun by clouds",
+     "They belong to no month of the year",
+     "They fall when the Sun is asleep",
+     "They were blessed by Geb beforehand"
+    ],
+    "bonne": 1,
+    "explication": "The curse covers every month and year. The added days stand outside all twelve months."
+   },
+   {
+    "q": "What does Thoth win from the Moon?",
+    "choix": [
+     "A promise to shine on only half the year",
+     "A seventieth part of each of its lights",
+     "A secret name that can break any curse",
+     "A silver boat that can cross the night"
+    ],
+    "bonne": 1,
+    "explication": "The slices add up to five days, which join the 360 days of the old year."
+   },
+   {
+    "q": "How is Set born, according to Plutarch?",
+    "choix": [
+     "He hatches from an egg on the mound",
+     "He rises from a lotus on dark water",
+     "He is carried in by a desert storm",
+     "He bursts out through his mother's side"
+    ],
+    "bonne": 3,
+    "explication": "His violent birth on the third day announces his character, and kings avoided work on that day."
+   }
+  ],
+  "distant-goddess": [
+   {
+    "q": "Why does Ra send Thoth to Nubia?",
+    "choix": [
+     "To persuade his angry daughter to return",
+     "To punish the people who had rebelled",
+     "To count the gold in the southern mines",
+     "To find the hidden source of the Nile"
+    ],
+    "bonne": 0,
+    "explication": "The goddess is too dangerous to be dragged home, so Ra chooses the best speaker."
+   },
+   {
+    "q": "How does Thoth keep the goddess from killing him?",
+    "choix": [
+     "He gives her the crown of the two lands",
+     "He hides behind the shield of Onuris",
+     "He tells her animal fables with a lesson",
+     "He turns himself into a lion to scare her"
+    ],
+    "bonne": 2,
+    "explication": "The fables amuse her and also show that wrongdoing is punished in the end."
+   },
+   {
+    "q": "What does the name of the god Onuris seem to mean?",
+    "choix": [
+     "He who sleeps under the hot sand",
+     "He who counts the stars at night",
+     "He who opens the gates of the west",
+     "He who brings back the distant one"
+    ],
+    "bonne": 3,
+    "explication": "In some versions this hunter, and not Thoth, goes to fetch the goddess."
+   }
+  ],
+  "bennu-first-cry": [
+   {
+    "q": "What is the benben?",
+    "choix": [
+     "The boat that carries the sun at night",
+     "The feather used to weigh a dead heart",
+     "The sacred stone linked to the first mound",
+     "The lake where the Nile was thought to begin"
+    ],
+    "bonne": 2,
+    "explication": "In the Pyramid Texts Atum rises as the benben in his temple at Heliopolis."
+   },
+   {
+    "q": "What must be said about the famous first cry of the Bennu?",
+    "choix": [
+     "It is told in full inside every pyramid",
+     "Scholars pieced it together from short texts",
+     "It was invented by the Greek poet Homer",
+     "Herodotus heard it himself at Heliopolis"
+    ],
+    "bonne": 1,
+    "explication": "No surviving Egyptian text tells the whole scene from beginning to end."
+   },
+   {
+    "q": "What does Herodotus say the phoenix brings to Heliopolis?",
+    "choix": [
+     "Its dead father in an egg of myrrh",
+     "Five hundred grains of golden sand",
+     "A burning branch from the far east",
+     "A feather for the crown of the king"
+    ],
+    "bonne": 0,
+    "explication": "He knew the bird only from a painting and says that he does not believe the tale."
+   }
+  ],
+  "lotus-of-nefertem": [
+   {
+    "q": "What did the Egyptians notice about the blue water lily?",
+    "choix": [
+     "It grows only once in a hundred years",
+     "It turns red when the Nile is rising",
+     "It opens in the morning and closes later",
+     "It blooms only in the deepest desert"
+    ],
+    "bonne": 2,
+    "explication": "The daily opening of the flower looked like a small repeat of the first sunrise."
+   },
+   {
+    "q": "What does Nefertem do for Ra in the Pyramid Texts?",
+    "choix": [
+     "He is the lotus held at the god's nose",
+     "He is the rower who steers his night boat",
+     "He is the snake that guards his forehead",
+     "He is the shield carried on his left arm"
+    ],
+    "bonne": 0,
+    "explication": "The scent of the flower greets the sun when he leaves the horizon each day."
+   },
+   {
+    "q": "Who are the parents of Nefertem at Memphis?",
+    "choix": [
+     "Osiris and usually Isis",
+     "Geb and usually Nut",
+     "Amun and usually Mut",
+     "Ptah and usually Sekhmet"
+    ],
+    "bonne": 3,
+    "explication": "Some texts name Bastet as his mother. His lioness side comes from this family."
+   }
+  ],
+  "tears-of-ra": [
+   {
+    "q": "Who follows Shu and Tefnut when they are far away in the water?",
+    "choix": [
+     "The boat of the night",
+     "The Eye of the creator",
+     "The first falcon",
+     "The voice of Thoth"
+    ],
+    "bonne": 1,
+    "explication": "The Eye can leave his face and act alone, like a goddess in her own right."
+   },
+   {
+    "q": "Why is the Eye furious when she comes back?",
+    "choix": [
+     "The first humans have refused to kneel",
+     "Another Eye has been put in her place",
+     "The water has washed away her colours",
+     "Her two children have been left behind"
+    ],
+    "bonne": 1,
+    "explication": "To calm her, the creator sets her on his forehead as the royal cobra."
+   },
+   {
+    "q": "In the Coffin Texts, where does human wrongdoing come from?",
+    "choix": [
+     "From the anger of the Eye",
+     "From an order of the creator",
+     "From the poison of Apophis",
+     "From the choice of human hearts"
+    ],
+    "bonne": 3,
+    "explication": "The creator says that he made people alike and did not command them to do wrong."
+   }
+  ],
+  "set-against-apophis": [
+   {
+    "q": "How does the great snake first stop the boat of Ra?",
+    "choix": [
+     "By staring at it late in the day",
+     "By biting through the steering oar",
+     "By covering the sky with black sand",
+     "By singing the rowers to sleep"
+    ],
+    "bonne": 0,
+    "explication": "Its gaze stuns the crew. Only then does it swallow the water under the boat."
+   },
+   {
+    "q": "What two weapons does Set use against the snake?",
+    "choix": [
+     "A stone club and the poison of a scorpion",
+     "A golden sword and the mirror of Hathor",
+     "A metal spear and the words of a spell",
+     "A net of fire and a crown of feathers"
+    ],
+    "bonne": 2,
+    "explication": "The spear makes the snake spit out the water, and the spell drives it back."
+   },
+   {
+    "q": "How does Set use this fight when he claims the throne?",
+    "choix": [
+     "He says Horus ran away from the snake",
+     "He says the snake obeys his orders now",
+     "He says Ra has promised him the boat",
+     "He says no other god can do this task"
+    ],
+    "bonne": 3,
+    "explication": "In the Contendings this service to Ra is his strongest argument before the gods."
+   }
+  ],
+  "cat-of-heliopolis": [
+   {
+    "q": "Who is the great cat, according to the commentary?",
+    "choix": [
+     "The son of Bastet",
+     "The guardian of Thoth",
+     "Ra himself",
+     "A dead king of Memphis"
+    ],
+    "bonne": 2,
+    "explication": "The text gives this answer first, then keeps a second explanation next to it."
+   },
+   {
+    "q": "Why is the place of the battle so important?",
+    "choix": [
+     "It is in the south, where the flood begins",
+     "It is in the east, where the sun must rise",
+     "It is in the palace, where the crown is kept",
+     "It is in the west, where the dead arrive"
+    ],
+    "bonne": 1,
+    "explication": "If the enemies held the eastern sky, there could be no new morning."
+   },
+   {
+    "q": "What pun explains why Ra is called a cat?",
+    "choix": [
+     "\"Cat\" sounds like the word \"like\"",
+     "\"Cat\" sounds like the word \"night\"",
+     "\"Cat\" sounds like the word \"tree\"",
+     "\"Cat\" sounds like the word \"knife\""
+    ],
+    "bonne": 0,
+    "explication": "Sia says that Ra is \"like\" what he has done, and miu can be heard in both words."
+   }
+  ],
+  "pillar-of-byblos": [
+   {
+    "q": "How does the chest end up inside the palace?",
+    "choix": [
+     "A fisherman sold it to the royal treasury",
+     "The queen dreamed of it and dug it up",
+     "A tree grew round it and became a pillar",
+     "Set sent it as a gift to the young prince"
+    ],
+    "bonne": 2,
+    "explication": "The king admired the tree and had it cut. He did not know what the trunk contained."
+   },
+   {
+    "q": "What does Isis do to the baby prince at night?",
+    "choix": [
+     "She burns away his mortal part in a fire",
+     "She hides him in a basket on the river",
+     "She paints his eyes with the dust of stars",
+     "She teaches him the secret name of Ra"
+    ],
+    "bonne": 0,
+    "explication": "The queen's scream interrupts her, and the child loses the chance to live for ever."
+   },
+   {
+    "q": "How sure can we be that Egyptians told this episode?",
+    "choix": [
+     "It is told twice in the Book of the Dead",
+     "It is carved inside the oldest pyramids",
+     "It is painted on the walls at Abydos",
+     "It is known only from a Greek writer"
+    ],
+    "bonne": 3,
+    "explication": "Plutarch alone tells it. Egyptian texts do not mention the journey to Byblos."
+   }
+  ],
+  "weeping-sisters": [
+   {
+    "q": "Why are Isis and Nephthys shown as kites?",
+    "choix": [
+     "The bird was sacred to the god Set",
+     "The bird's high call sounds like mourning",
+     "The bird only flies on moonless nights",
+     "The bird carries letters to the dead"
+    ],
+    "bonne": 1,
+    "explication": "Kites also fly far in search of the dead, as the sisters search for Osiris."
+   },
+   {
+    "q": "What does Isis do with her wings in the Great Hymn?",
+    "choix": [
+     "She sweeps the sand away from his tomb",
+     "She makes shade and breath for Osiris",
+     "She hides the moon from the eyes of Set",
+     "She drives the boat of Ra to the west"
+    ],
+    "bonne": 1,
+    "explication": "The breath stirs Osiris long enough for Horus to be conceived."
+   },
+   {
+    "q": "Who sang the lamentations in the temples of Osiris?",
+    "choix": [
+     "A choir of forty-two old judges",
+     "Two priests wearing masks of Anubis",
+     "The king and his eldest daughter",
+     "Two women playing Isis and Nephthys"
+    ],
+    "bonne": 3,
+    "explication": "The names of the two goddesses were written on their arms."
+   }
+  ],
+  "seven-scorpions": [
+   {
+    "q": "Why do the scorpions sting the rich woman's son?",
+    "choix": [
+     "She closed her doors when Isis came near",
+     "She had stolen a jewel from the goddess",
+     "She was a spy in the service of Set",
+     "She had stepped on one of the seven"
+    ],
+    "bonne": 0,
+    "explication": "They pool their venom on the sting of Tefen to punish the insult to Isis."
+   },
+   {
+    "q": "Why does Isis decide to save the boy?",
+    "choix": [
+     "He knows the way through the marshes",
+     "He has promised to serve her temple",
+     "He is innocent of what his mother did",
+     "He is a hidden son of the god Thoth"
+    ],
+    "bonne": 2,
+    "explication": "The text says that her heart was set on giving life back to the guiltless one."
+   },
+   {
+    "q": "What does the rich lady do in the end?",
+    "choix": [
+     "She offers her house to the god Set",
+     "She leaves the town and never returns",
+     "She builds a golden temple for Tefen",
+     "She brings her goods to the marsh girl"
+    ],
+    "bonne": 3,
+    "explication": "The poor girl had opened her door, and she is the one who receives the reward."
+   }
+  ],
+  "horus-in-the-marshes": [
+   {
+    "q": "Why must Isis hide her son?",
+    "choix": [
+     "He was born with the marks of Apophis",
+     "He has stolen the crown of the north",
+     "He has a better claim to the throne",
+     "He cannot live in the light of the sun"
+    ],
+    "bonne": 2,
+    "explication": "As the son of Osiris, Horus is the rightful heir, and so a danger to Set."
+   },
+   {
+    "q": "Where does Horus grow up?",
+    "choix": [
+     "In the royal palace at Memphis",
+     "In the papyrus marshes of Chemmis",
+     "In a temple garden at Heliopolis",
+     "In a cave near the first cataract"
+    ],
+    "bonne": 1,
+    "explication": "Chemmis lies near Buto in the Delta, the land of the cobra goddess Wadjet."
+   },
+   {
+    "q": "What did Herodotus think of the famous island?",
+    "choix": [
+     "He never saw it float or move",
+     "He found no trees growing there",
+     "He saw it sail across the lake",
+     "He lived on it for a whole year"
+    ],
+    "bonne": 0,
+    "explication": "He was told that it floated, and he was surprised to find it perfectly still."
+   }
+  ],
+  "sting-of-horus": [
+   {
+    "q": "What makes the boat of the sun stop?",
+    "choix": [
+     "The rowers are stung by scorpions",
+     "Thoth has lost the steering oar",
+     "The scream of Isis reaches the sky",
+     "Set has blocked the river with sand"
+    ],
+    "bonne": 2,
+    "explication": "Nephthys and Serqet tell her to call to heaven, and the sun halts."
+   },
+   {
+    "q": "What is Isis angry about when Thoth arrives?",
+    "choix": [
+     "He is slow although he has great magic",
+     "He has brought Set along in the boat",
+     "He wants to be paid before he helps",
+     "He has forgotten the name of her son"
+    ],
+    "bonne": 0,
+    "explication": "Thoth stays calm, tells her not to be afraid, and begins his long spell."
+   },
+   {
+    "q": "How did sick Egyptians use stones like this one?",
+    "choix": [
+     "They wrote their own names on the back",
+     "They slept with the stone under the bed",
+     "They broke off a piece and wore it",
+     "They drank water poured over the spells"
+    ],
+    "bonne": 3,
+    "explication": "The water was thought to take up the power of the words it had touched."
+   }
+  ],
+  "nemty-ferryman": [
+   {
+    "q": "What finally persuades Nemty to take the old woman across?",
+    "choix": [
+     "Her bowl of flour",
+     "Her golden ring",
+     "Her fresh cake",
+     "Her magic song"
+    ],
+    "bonne": 1,
+    "explication": "He turns down the cake. The gold makes him forget the order that Ra gave him."
+   },
+   {
+    "q": "How does Set condemn himself?",
+    "choix": [
+     "He says that the old woman stole the ring",
+     "He says a son should keep his father's cattle",
+     "He says that Horus is stronger than he is",
+     "He says a stranger may take what he likes"
+    ],
+    "bonne": 1,
+    "explication": "It is exactly the situation of Horus, the son whose inheritance a rival wants to take."
+   },
+   {
+    "q": "Why does the trick work so well in Egyptian?",
+    "choix": [
+     "\"Ring\" sounds like \"crown\"",
+     "\"Island\" sounds like \"throne\"",
+     "\"Kite\" sounds like \"judge\"",
+     "\"Cattle\" sounds like \"office\""
+    ],
+    "bonne": 3,
+    "explication": "Set believes that he is speaking about a herd, but he has spoken about the throne."
+   }
+  ],
+  "stone-boats": [
+   {
+    "q": "What is the boat of Horus really made of?",
+    "choix": [
+     "Cedar wood covered with plaster",
+     "Papyrus stems tied with gold wire",
+     "Black granite from the far south",
+     "Mud bricks painted like marble"
+    ],
+    "bonne": 0,
+    "explication": "It only looks like stone. Set is completely taken in."
+   },
+   {
+    "q": "Where does Set find the material for his ship?",
+    "choix": [
+     "He pulls down an old temple wall",
+     "He digs up the bed of the Nile",
+     "He cuts off the top of a mountain",
+     "He takes blocks from a pyramid"
+    ],
+    "bonne": 2,
+    "explication": "He shapes the peak into a ship 138 cubits long, and it sinks at once."
+   },
+   {
+    "q": "What does Horus complain about to Neith?",
+    "choix": [
+     "He has never been allowed to speak at all",
+     "He has lost his boat and wants a new one",
+     "He has been banned from the court of Ra",
+     "He has won for eighty years without result"
+    ],
+    "bonne": 3,
+    "explication": "Set ignores every verdict, so being found right has not brought Horus the crown."
+   }
+  ],
+  "hippopotamus-contest": [
+   {
+    "q": "What are the rules of the contest that Set proposes?",
+    "choix": [
+     "Swim from the Delta up to Thebes and back",
+     "Catch the first fish of the Nile flood",
+     "Stay under water for three whole months",
+     "Carry a mountain across the deep river"
+    ],
+    "bonne": 2,
+    "explication": "Both dive as hippopotamuses. Whoever comes up early loses the crown."
+   },
+   {
+    "q": "Why does Isis release Set from the harpoon?",
+    "choix": [
+     "He threatens to wound her son again",
+     "He reminds her that he is her brother",
+     "He promises to leave Egypt for ever",
+     "He offers her the crown of the north"
+    ],
+    "bonne": 1,
+    "explication": "She is moved by pity, and Horus is furious with her for it."
+   },
+   {
+    "q": "What does Isis become after Horus strikes her?",
+    "choix": [
+     "A statue of flint without a head",
+     "A star beside Orion",
+     "A kite on top of an acacia tree",
+     "A cow with golden horns"
+    ],
+    "bonne": 0,
+    "explication": "Ra does not recognise her, and Thoth has to tell him who she is."
+   }
+  ],
+  "healing-of-the-eye": [
+   {
+    "q": "How does Hathor heal Horus?",
+    "choix": [
+     "With water from the first flood",
+     "With honey from a sacred bee",
+     "With the milk of a gazelle",
+     "With the ashes of a lotus"
+    ],
+    "bonne": 2,
+    "explication": "She catches the animal in the desert and pours the milk into both his eyes."
+   },
+   {
+    "q": "What does the word wedjat mean?",
+    "choix": [
+     "The whole or sound one",
+     "The hidden or secret one",
+     "The first or oldest one",
+     "The burning or angry one"
+    ],
+    "bonne": 0,
+    "explication": "The name recalls that the wounded eye has been made complete again."
+   },
+   {
+    "q": "Whose disguise is the black boar in the Book of the Dead?",
+    "choix": [
+     "Osiris's",
+     "Ra's",
+     "Sobek's",
+     "Set's"
+    ],
+    "bonne": 3,
+    "explication": "Horus faints from the pain when he looks at it, and the pig becomes hateful to him."
+   }
+  ],
+  "letter-of-osiris": [
+   {
+    "q": "What does Osiris boast of in his first letter?",
+    "choix": [
+     "Killing the great snake at the end of each day",
+     "Creating the barley and wheat that feed the gods",
+     "Building the first stone temple in Heliopolis",
+     "Teaching Thoth how to read and how to write"
+    ],
+    "bonne": 1,
+    "explication": "Ra answers rudely that the grain would exist even without him."
+   },
+   {
+    "q": "How does Osiris frighten the judges?",
+    "choix": [
+     "His curse will stop the sun in the sky",
+     "His fierce messengers can fetch their hearts",
+     "His priests will close all the temples",
+     "His armies are already crossing the river"
+    ],
+    "bonne": 1,
+    "explication": "He also reminds them that everyone goes down to the west in the end."
+   },
+   {
+    "q": "What happens to Set after the verdict?",
+    "choix": [
+     "Osiris makes him the ferryman of the dead",
+     "Horus locks him for ever in a chest of stone",
+     "Isis turns him into a black boar in the marsh",
+     "Ra keeps him at his side to thunder in the sky"
+    ],
+    "bonne": 3,
+    "explication": "His strength finds a place in the order of the world instead of being destroyed."
+   }
+  ],
+  "anat-and-astarte": [
+   {
+    "q": "What does Neith advise the judges to do?",
+    "choix": [
+     "Crown Horus and reward Set generously",
+     "Cut Egypt into two equal kingdoms",
+     "Let the two rivals fight on an island",
+     "Give the throne back to old Ra himself"
+    ],
+    "bonne": 0,
+    "explication": "She wants justice for the son and a compensation that will keep Set quiet."
+   },
+   {
+    "q": "Where did Anat and Astarte come from?",
+    "choix": [
+     "The mountains of Nubia",
+     "The islands of Greece",
+     "Syria and Canaan",
+     "The deserts of Libya"
+    ],
+    "bonne": 2,
+    "explication": "They joined the Egyptian gods in the New Kingdom, as goddesses of war."
+   },
+   {
+    "q": "Why does Neith's plan fail?",
+    "choix": [
+     "Thoth loses the letter on the way",
+     "Set refuses to leave his desert",
+     "Horus does not want the crown",
+     "Ra is angry and prefers Set"
+    ],
+    "bonne": 3,
+    "explication": "All the gods agree with her, but Ra insults Horus and the court falls apart."
+   }
+  ],
+  "winged-disk-of-edfu": [
+   {
+    "q": "What happens when Horus first attacks as a winged disk?",
+    "choix": [
+     "The enemies kneel and beg to be forgiven",
+     "The enemies escape across the great desert",
+     "The enemies are dazed and kill one another",
+     "The enemies turn into birds and fly away"
+    ],
+    "bonne": 2,
+    "explication": "They can no longer see or hear, so they strike at whoever is next to them."
+   },
+   {
+    "q": "What are the two cobras beside the disk?",
+    "choix": [
+     "Sekhmet of the war and Bastet of the peace",
+     "Nekhbet of the south and Wadjet of the north",
+     "Neith of the bow and Serqet of the sting",
+     "Isis of the east and Nephthys of the west"
+    ],
+    "bonne": 1,
+    "explication": "Together they stand for the whole of Egypt, protected by the winged sun."
+   },
+   {
+    "q": "Why does the winged disk appear above temple doors?",
+    "choix": [
+     "Ra ordered it placed there to drive evil away",
+     "It tells travellers the hour of the next feast",
+     "The kings wanted to show where the gold was",
+     "It marks the place where the priests may sleep"
+    ],
+    "bonne": 0,
+    "explication": "Thoth carries out the order in every sanctuary of the south and the north."
+   }
+  ],
+  "khnum-potters-wheel": [
+   {
+    "q": "In the hymns of Esna, what does Khnum use to make living beings?",
+    "choix": [
+     "A smith's fire and copper",
+     "A scribe's pen and ink",
+     "A weaver's loom and thread",
+     "A potter's wheel and clay"
+    ],
+    "bonne": 3,
+    "explication": "The hymns picture Khnum as a craftsman who turns each body on his wheel, part by part."
+   },
+   {
+    "q": "Whom did Khnum create, according to the hymns of Esna?",
+    "choix": [
+     "Only the animals kept in the temples",
+     "Egyptians, foreigners, animals and gods",
+     "Only the people living beside the Nile",
+     "Only the kings and queens of Egypt"
+    ],
+    "bonne": 1,
+    "explication": "The hymn even says that he gave the peoples of other lands their different languages."
+   },
+   {
+    "q": "How did Khnum let births go on without shaping each child himself?",
+    "choix": [
+     "He placed a wheel inside every female being",
+     "He taught the priests of Esna to work clay",
+     "He left his tools to his wife Satet",
+     "He asked the Nile to carry the clay to homes"
+    ],
+    "bonne": 0,
+    "explication": "Esna celebrated this gift each year with the feast of the Installation of the Potter's Wheel."
+   }
+  ],
+  "famine-stela": [
+   {
+    "q": "What disaster troubles King Djoser at the start of the Famine Stela?",
+    "choix": [
+     "A foreign army has occupied Elephantine town",
+     "A plague has killed the sacred rams",
+     "The Nile has flooded too low for seven years",
+     "Fire has destroyed the temple of Khnum"
+    ],
+    "bonne": 2,
+    "explication": "Without a good flood there was no grain, and even the temples stood closed and dusty."
+   },
+   {
+    "q": "What does Khnum complain about when he appears in the king's dream?",
+    "choix": [
+     "The farmers have moved the river's banks",
+     "Nobody uses the stones to repair the temples",
+     "The king has married a foreign princess",
+     "The priests have forgotten his secret name"
+    ],
+    "bonne": 1,
+    "explication": "The hills near Elephantine were full of stone, yet the shrines of the gods lay in ruins."
+   },
+   {
+    "q": "Why do many scholars doubt that the Famine Stela dates from Djoser's time?",
+    "choix": [
+     "It mentions the Roman emperors",
+     "It was found far away in the Delta",
+     "It was carved under the Ptolemies",
+     "It is written in Greek letters"
+    ],
+    "bonne": 2,
+    "explication": "It was made some 2,500 years later, probably to support the claims of the priests of Khnum."
+   }
+  ],
+  "neith-seven-words": [
+   {
+    "q": "How does Neith create the land and the first gods at Esna?",
+    "choix": [
+     "By weaving them on a loom of light",
+     "By cutting them out of a giant snake",
+     "By shaping them from wet river clay",
+     "By speaking, and naming them aloud"
+    ],
+    "bonne": 3,
+    "explication": "She says \"Let this place become land\", and the ground rises. The gods come when she names them."
+   },
+   {
+    "q": "Where do human beings come from in the creation story of Esna?",
+    "choix": [
+     "From the tears of the newborn Ra",
+     "From the spittle of Neith",
+     "From the milk of the sky cow",
+     "From the scales of a Nile perch"
+    ],
+    "bonne": 0,
+    "explication": "The child sun wept because he could not see his mother, and people were born from his tears."
+   },
+   {
+    "q": "What does Neith do with the young sun at the end of the story?",
+    "choix": [
+     "She locks him inside a stone egg",
+     "She carries him between her horns",
+     "She hides him in a papyrus marsh",
+     "She gives him to Nut to swallow"
+    ],
+    "bonne": 1,
+    "explication": "In the form of a cow she swims through the water and brings Ra safely home."
+   }
+  ],
+  "divine-birth-hatshepsut": [
+   {
+    "q": "What wakes Queen Ahmose when Amun enters her room?",
+    "choix": [
+     "The sweet perfume of the god",
+     "A sudden burst of thunder",
+     "The cry of a falcon",
+     "The voice of her husband"
+    ],
+    "bonne": 0,
+    "explication": "The text says that all his odours came from Punt, the distant land of incense."
+   },
+   {
+    "q": "What odd detail appears when Khnum shapes the child on his wheel?",
+    "choix": [
+     "The two figures have falcon heads",
+     "The wheel is turned by a crocodile",
+     "The child already wears a beard",
+     "The two figures are carved as boys"
+    ],
+    "bonne": 3,
+    "explication": "The sculptors copied an old model made for kings, even though the words speak of a girl."
+   },
+   {
+    "q": "What did these birth scenes help Hatshepsut to do?",
+    "choix": [
+     "Announce a war against Punt",
+     "Replace Amun with a new god",
+     "Support her claim to rule Egypt",
+     "Prove that Thutmose I was a god"
+    ],
+    "bonne": 2,
+    "explication": "Every king was called the child of a god. She used that tradition to justify an unusual reign."
+   }
+  ],
+  "princess-of-bakhtan": [
+   {
+    "q": "What is wrong with Princess Bentresh?",
+    "choix": [
+     "A snake has bitten her foot",
+     "She has been cursed by Ramesses",
+     "She has lost her sight in a storm",
+     "A spirit has taken hold of her"
+    ],
+    "bonne": 3,
+    "explication": "The scribe Thutemheb recognises the spirit but does not drive it out."
+   },
+   {
+    "q": "What does the spirit ask for before it leaves the princess?",
+    "choix": [
+     "A golden falcon statue",
+     "A boat to sail to Thebes",
+     "A feast day in its honour",
+     "The hand of the princess"
+    ],
+    "bonne": 2,
+    "explication": "The god agrees, and the spirit leaves in peace after an offering. There is no battle."
+   },
+   {
+    "q": "Why does the prince of Bakhtan finally send Khonsu home?",
+    "choix": [
+     "He dreams of the god flying off as a falcon",
+     "The princess falls ill for a second time",
+     "The statue refuses to accept his offerings",
+     "Ramesses threatens to invade his country"
+    ],
+    "bonne": 0,
+    "explication": "After keeping the statue for almost four years, he understood the dream and let the god go."
+   }
+  ],
+  "amun-at-kadesh": [
+   {
+    "q": "How does Ramesses II find himself in danger at Kadesh?",
+    "choix": [
+     "His own generals plot to hand him to the enemy",
+     "Chariots surround him while his army is far behind",
+     "His guards fall asleep and leave the gates open",
+     "A flood cuts his camp off from the river bank"
+    ],
+    "bonne": 1,
+    "explication": "He had pushed ahead with one division, and the Hittites were hidden behind the town."
+   },
+   {
+    "q": "In the poem, what does Ramesses remind Amun of when he prays?",
+    "choix": [
+     "The dream he had before leaving Thebes",
+     "The victories won by his grandfather",
+     "The temples and offerings he has given",
+     "The prophecy made on the day of his birth"
+    ],
+    "bonne": 2,
+    "explication": "He asks whether a father can forget his son, and lists monuments, obelisks and cattle."
+   },
+   {
+    "q": "How do historians usually judge the battle of Kadesh?",
+    "choix": [
+     "As a battle that neither side really won",
+     "As a legend with no real battle behind it",
+     "As the final defeat of Ramesses II",
+     "As a complete conquest of the Hittite land"
+    ],
+    "bonne": 0,
+    "explication": "Egypt did not take the town. A peace treaty followed about fifteen years later."
+   }
+  ],
+  "alexander-at-siwa": [
+   {
+    "q": "What guides Alexander's lost army, according to Aristobulus?",
+    "choix": [
+     "Two lions walking in front",
+     "Two ravens flying ahead",
+     "A star shining at noon",
+     "A priest riding a camel"
+    ],
+    "bonne": 1,
+    "explication": "Ptolemy told it differently: in his version two talking snakes led the way."
+   },
+   {
+    "q": "How does the god of Siwa give his answers?",
+    "choix": [
+     "By a voice that rises out of the spring",
+     "By the flight of doves above the palms",
+     "By letters that appear on the temple wall",
+     "By the movements of his image in a boat"
+    ],
+    "bonne": 3,
+    "explication": "Priests carry the image in a golden boat on their shoulders and explain its movements."
+   },
+   {
+    "q": "What does Alexander say about the secret answers he received?",
+    "choix": [
+     "He will have them carved at Alexandria",
+     "He has forgotten them on the way back",
+     "He will tell them to his mother in person",
+     "He will share them with his generals"
+    ],
+    "bonne": 2,
+    "explication": "He wrote this in a letter to her, but he never saw his mother again."
+   }
+  ],
+  "dream-of-the-sphinx": [
+   {
+    "q": "What does the Sphinx promise the sleeping prince?",
+    "choix": [
+     "A treasure under its paws",
+     "The secret of the pyramids",
+     "A long war and victory",
+     "The throne of Egypt"
+    ],
+    "bonne": 3,
+    "explication": "He will wear the White Crown and the Red Crown and rule the whole land."
+   },
+   {
+    "q": "What does the Sphinx ask of Thutmose in return?",
+    "choix": [
+     "To free it from the sand",
+     "To stop hunting in the desert",
+     "To build it a new head",
+     "To move it closer to the Nile"
+    ],
+    "bonne": 0,
+    "explication": "The god complains that his body is in a poor state because the desert sand has reached him."
+   },
+   {
+    "q": "Why do some historians think the dream was useful to Thutmose IV?",
+    "choix": [
+     "He wanted to leave the worship of the sun",
+     "He may not have been first in line for the throne",
+     "He had lost a battle against the people of Memphis",
+     "He needed gold to finish his own pyramid"
+    ],
+    "bonne": 1,
+    "explication": "A promise from the sun god would have made his right to rule look much stronger."
+   }
+  ],
+  "astarte-and-the-sea": [
+   {
+    "q": "What does the Sea demand from the gods?",
+    "choix": [
+     "The return of a stolen ship",
+     "Tribute, and then Astarte as well",
+     "A temple built on dry land",
+     "The crown of the king of Egypt"
+    ],
+    "bonne": 1,
+    "explication": "He threatens to take the gods captive and cover the land if he does not get his way."
+   },
+   {
+    "q": "How is Astarte presented in this Egyptian story?",
+    "choix": [
+     "As a servant of the Sea",
+     "As a mortal queen of Byblos",
+     "As a gentle sister of Isis",
+     "As a fierce daughter of Ptah"
+    ],
+    "bonne": 3,
+    "explication": "She came from Syria, but the papyrus gives her an Egyptian father and a famous temper."
+   },
+   {
+    "q": "Why do scholars think that Set defeats the Sea at the end?",
+    "choix": [
+     "A statue in Memphis shows the final sea battle",
+     "Herodotus heard the ending from a priest",
+     "He appears on one of the last scraps of papyrus",
+     "The victory is told in full on the last page"
+    ],
+    "bonne": 2,
+    "explication": "The ending is lost. In a related Syrian tale the storm god Baal, linked with Set, beats Yam."
+   }
+  ],
+  "menes-crocodile": [
+   {
+    "q": "Who is chasing King Menes in the story told by Diodorus?",
+    "choix": [
+     "His own dogs",
+     "A pack of lions",
+     "His jealous brothers",
+     "Libyan robbers"
+    ],
+    "bonne": 0,
+    "explication": "Diodorus does not explain why the king's dogs had turned against him."
+   },
+   {
+    "q": "How does Menes thank the crocodile that carried him across the lake?",
+    "choix": [
+     "He bans all fishing on the river Nile",
+     "He has the animal covered with gold leaf",
+     "He takes it to live in his palace at Memphis",
+     "He founds a city and has crocodiles honoured"
+    ],
+    "bonne": 3,
+    "explication": "He also gave them the lake for their food, according to Diodorus."
+   },
+   {
+    "q": "Who really built the pyramid and Labyrinth that Diodorus credits to Menes?",
+    "choix": [
+     "Amenemhat III, much later",
+     "Imhotep, for King Djoser",
+     "Alexander, after visiting Siwa",
+     "Khufu, at the time of Giza"
+    ],
+    "bonne": 0,
+    "explication": "He lived more than a thousand years after the first kings. The legend mixes up different ages."
+   }
+  ],
+  "feast-of-bubastis": [
+   {
+    "q": "What do pilgrims do when their boat passes a town on the way to Bubastis?",
+    "choix": [
+     "They stop the music and bow in silence",
+     "They hide so that no one will count them",
+     "They pull in to the bank, joke and dance",
+     "They throw flowers and bread to the shore"
+    ],
+    "bonne": 2,
+    "explication": "Some women shout jokes at the women on shore, while others dance or lift their skirts."
+   },
+   {
+    "q": "What does Herodotus say about the wine at the feast of Bubastis?",
+    "choix": [
+     "It is brought from Greece on special ships",
+     "More is drunk than in the rest of the year",
+     "It is poured into the Nile for the cats",
+     "Only the priests are allowed to taste it"
+    ],
+    "bonne": 1,
+    "explication": "He calls it the festival that Egyptians attend with the greatest zeal."
+   },
+   {
+    "q": "How did the temple of Bastet look to visitors, according to Herodotus?",
+    "choix": [
+     "Like a fortress on top of a steep hill",
+     "Almost like an island, ringed by canals",
+     "Like a cave cut deep into the rock",
+     "Like a tower that rose above the town"
+    ],
+    "bonne": 1,
+    "explication": "The town had been built up around it, so people looked down on the shrine and its trees."
+   }
+  ],
+  "theuth-and-thamus": [
+   {
+    "q": "What does Theuth promise that writing will do for the Egyptians?",
+    "choix": [
+     "Make them richer than the Greeks",
+     "Let them speak with the dead",
+     "Improve their wisdom and memory",
+     "Protect their fields from floods"
+    ],
+    "bonne": 2,
+    "explication": "He calls it a remedy for memory and for wisdom. The king is not convinced."
+   },
+   {
+    "q": "Why does King Thamus criticise the invention of writing?",
+    "choix": [
+     "People will stop using their own memory",
+     "Only priests will be able to afford it",
+     "It will take farmers away from the fields",
+     "It will reveal the secrets of the gods"
+    ],
+    "bonne": 0,
+    "explication": "He says that people will rely on marks outside themselves and only seem to be wise."
+   },
+   {
+    "q": "Where does this story about Theuth and Thamus come from?",
+    "choix": [
+     "The walls of a royal tomb at Thebes",
+     "A letter from an Egyptian scribe to his son",
+     "A papyrus found in the temple of Thoth",
+     "A dialogue by the Greek philosopher Plato"
+    ],
+    "bonne": 3,
+    "explication": "No Egyptian text tells it. In Egypt writing was called \"the words of the god\"."
+   }
+  ],
+  "shipwrecked-sailor": [
+   {
+    "q": "What does the serpent look like when the sailor first sees it?",
+    "choix": [
+     "Small and green, coiled around a fig tree",
+     "Covered in gold, with lapis lazuli eyebrows",
+     "White as salt, with the wings of a falcon",
+     "Black as night, with three hissing heads"
+    ],
+    "bonne": 1,
+    "explication": "It is about fifteen metres long, and gold and lapis lazuli mark it out as a divine being."
+   },
+   {
+    "q": "What happened to the serpent's family on the island?",
+    "choix": [
+     "They sailed off to live in Punt",
+     "Hunters from Egypt killed them",
+     "A great wave carried them away",
+     "A falling star burned them all"
+    ],
+    "bonne": 3,
+    "explication": "The serpent was away that day. It knows what it means to be the only survivor."
+   },
+   {
+    "q": "What does the serpent ask for when the sailor offers it treasures?",
+    "choix": [
+     "A yearly ship full of incense",
+     "A temple built beside the mines",
+     "Only a good name in his city",
+     "The first catch of every sailor"
+    ],
+    "bonne": 2,
+    "explication": "It laughs at the offer of perfumes, because it already owns all the incense of Punt."
+   }
+  ],
+  "herdsman-and-goddess": [
+   {
+    "q": "How does the herdsman react when he first meets the woman in the marsh?",
+    "choix": [
+     "He is terrified and refuses her request",
+     "He laughs and invites her to his boat",
+     "He offers her the best of his calves",
+     "He falls to his knees and asks her name"
+    ],
+    "bonne": 0,
+    "explication": "The awe of her is in his body, he says, and he will never do what she asked."
+   },
+   {
+    "q": "What do the herdsmen use the water spell for?",
+    "choix": [
+     "To call the goddess out of the pool",
+     "To make the river flood all the pastures",
+     "To turn salt water into sweet water",
+     "To keep crocodiles away from the cattle"
+    ],
+    "bonne": 3,
+    "explication": "The animals had to swim behind the boat, and crocodiles were a real danger."
+   },
+   {
+    "q": "Why do we not know what finally happens between the two?",
+    "choix": [
+     "Its ending has not survived",
+     "The scribe was forbidden to tell it",
+     "The story exists only in a painting",
+     "The ending is written in secret signs"
+    ],
+    "bonne": 0,
+    "explication": "The main papyrus keeps about twenty-five lines. New fragments published in 2017 do not give a complete ending."
+   }
+  ],
+  "opening-of-the-mouth": [
+   {
+    "q": "Why does the mouth of the dead need to be opened?",
+    "choix": [
+     "So that evil spirits can leave the body",
+     "So that they can breathe, eat and speak",
+     "So that the heart can be taken out",
+     "So that a jewel can be hidden inside"
+    ],
+    "bonne": 1,
+    "explication": "The body had been closed and wrapped. The ritual gave it back its senses for the next life."
+   },
+   {
+    "q": "Which tool does the priest use to touch the mouth and the eyes?",
+    "choix": [
+     "A bow, like a hunter's",
+     "A sickle, like a farmer's",
+     "An adze, like a carpenter's",
+     "A net, like a fisherman's"
+    ],
+    "bonne": 2,
+    "explication": "He also used a chisel, his little finger and a blade shaped like a fish's tail."
+   },
+   {
+    "q": "What else besides mummies went through this ritual?",
+    "choix": [
+     "Boats before a long journey",
+     "Fields before the sowing",
+     "Swords before a battle",
+     "Statues of gods and people"
+    ],
+    "bonne": 3,
+    "explication": "Statues came first. Once their mouths were opened, a god or a dead person could live in them."
+   }
+  ],
+  "ferryman-of-the-dead": [
+   {
+    "q": "What must the dead do before the boat will carry them?",
+    "choix": [
+     "Row against the current for one night",
+     "Name every part of the boat correctly",
+     "Defeat a crocodile that guards the oars",
+     "Pay the boatman with a gold ring"
+    ],
+    "bonne": 1,
+    "explication": "The mooring post, the rope, the sail and even the wind each ask: \"Tell me my name.\""
+   },
+   {
+    "q": "What is the ferryman like in the Pyramid Texts?",
+    "choix": [
+     "He is young, cheerful and quick to help",
+     "He has a jackal's head and never speaks",
+     "His face looks backwards, and he must be woken",
+     "He is blind and steers by listening to birds"
+    ],
+    "bonne": 2,
+    "explication": "The dead king has to call him again and again before he gets an answer."
+   },
+   {
+    "q": "What is the sail of the boat called in the spell?",
+    "choix": [
+     "Nut, the goddess of the sky",
+     "Isis, the goddess of magic",
+     "Hathor, the lady of the west",
+     "Maat, the goddess of truth"
+    ],
+    "bonne": 0,
+    "explication": "Each part of the boat turns out to be a god or a piece of the divine world."
+   }
+  ],
+  "sons-of-horus-jars": [
+   {
+    "q": "Which organ did the embalmers leave inside the body?",
+    "choix": [
+     "The stomach",
+     "The liver",
+     "The lungs",
+     "The heart"
+    ],
+    "bonne": 3,
+    "explication": "The dead would need their heart at the judgement, so it was not placed in a jar."
+   },
+   {
+    "q": "Which Son of Horus has the head of a baboon?",
+    "choix": [
+     "Imsety, guardian of the liver",
+     "Qebehsenuef, guardian of the intestines",
+     "Hapy, guardian of the lungs",
+     "Duamutef, guardian of the stomach"
+    ],
+    "bonne": 2,
+    "explication": "Imsety is human, Duamutef is a jackal and Qebehsenuef is a falcon."
+   },
+   {
+    "q": "Why are some late canopic jars solid, with no hollow inside?",
+    "choix": [
+     "The organs were put back in the body",
+     "The jars were used as weights in shops",
+     "The tomb robbers had filled them with clay",
+     "The potters no longer knew the craft"
+    ],
+    "bonne": 0,
+    "explication": "The guardians were still wanted in the tomb, even when the jars held nothing."
+   }
+  ],
+  "forty-two-judges": [
+   {
+    "q": "What does the dead person say to each of the forty-two judges?",
+    "choix": [
+     "One gift that he promises to deliver",
+     "One fault that he has not committed",
+     "One secret that he kept all his life",
+     "One prayer that he learned as a child"
+    ],
+    "bonne": 1,
+    "explication": "The list is called the Negative Confession: \"I have not stolen, I have not lied\", and so on."
+   },
+   {
+    "q": "Which of these appears among the forty-two denials?",
+    "choix": [
+     "I have not looked at the sun at noon",
+     "I have not cheated with the grain measure",
+     "I have not eaten fish during the flood",
+     "I have not sailed on the river at night"
+    ],
+    "bonne": 1,
+    "explication": "Honest measures were part of Maat, along with truth, kindness and good manners."
+   },
+   {
+    "q": "What does the number of judges seem to match?",
+    "choix": [
+     "The steps of the throne",
+     "The stars near the pole",
+     "The days of a month",
+     "The provinces of Egypt"
+    ],
+    "bonne": 3,
+    "explication": "Forty-two is the traditional number of nomes, and many judges come from known towns."
+   }
+  ],
+  "ushabti-answer": [
+   {
+    "q": "What was a shabti supposed to do for its owner?",
+    "choix": [
+     "Work in the fields of the next world",
+     "Carry messages to living relatives",
+     "Guard the door of the tomb at night",
+     "Defend the heart before the judges"
+    ],
+    "bonne": 0,
+    "explication": "The dead could be called to plough, water the land and carry sand. The figure went instead."
+   },
+   {
+    "q": "What does the shabti say when its owner's name is called?",
+    "choix": [
+     "\"Who dares to wake me?\"",
+     "\"The fields are already full.\"",
+     "\"Here I am! I will do it.\"",
+     "\"My master is asleep.\""
+    ],
+    "bonne": 2,
+    "explication": "The answer is part of the spell written on the figure's own body."
+   },
+   {
+    "q": "Why is 401 often given as the ideal number of these figures?",
+    "choix": [
+     "One for each year they hoped to live",
+     "One for each day, plus thirty-six foremen",
+     "One for each of the known gods of Egypt",
+     "One for each spell in the Book of the Dead"
+    ],
+    "bonne": 1,
+    "explication": "With 365 workers and 36 foremen, no day of the year was left without help."
+   }
+  ],
+  "cave-of-sokar": [
+   {
+    "q": "How does the boat of Ra move through the land of Sokar?",
+    "choix": [
+     "It sinks and travels under the ground",
+     "The wind carries it above the dunes",
+     "Fish pull it along a hidden stream",
+     "Gods drag it over the sand by a rope"
+    ],
+    "bonne": 3,
+    "explication": "There is no water in this region. The boat turns into a serpent whose fiery breath gives light."
+   },
+   {
+    "q": "How do the beings of the fourth hour recognise Ra in the dark?",
+    "choix": [
+     "By his footsteps",
+     "By his perfume",
+     "By his voice",
+     "By his golden crown"
+    ],
+    "bonne": 2,
+    "explication": "The darkness is so deep that he cannot see them, but he calls, and they hear him."
+   },
+   {
+    "q": "Which god leans out of a dark hill to help pull the rope?",
+    "choix": [
+     "Khepri, as a scarab beetle",
+     "Thoth, as a white ibis",
+     "Sobek, as a crocodile",
+     "Anubis, as a black jackal"
+    ],
+    "bonne": 0,
+    "explication": "Khepri is the form of the rising sun, so morning is already at work in the deepest night."
+   }
+  ],
+  "midnight-union": [
+   {
+    "q": "Why does the night sun have the head of a ram?",
+    "choix": [
+     "\"Ram\" and \"soul\" sound the same in Egyptian",
+     "He has borrowed it from the god Khnum",
+     "The ram was the first animal ever created",
+     "A ram can see better than a man in the dark"
+    ],
+    "bonne": 0,
+    "explication": "The word is ba in both cases, so the picture tells us that the soul of the sun is travelling."
+   },
+   {
+    "q": "What happens to Ra in the sixth hour of the night?",
+    "choix": [
+     "He loses his eye in the deep water",
+     "His soul joins his body, which is Osiris",
+     "He is swallowed by the sky goddess Nut",
+     "He fights Set for the throne of Egypt"
+    ],
+    "bonne": 1,
+    "explication": "This union at midnight gives the old sun new life, and the dead wake with him."
+   },
+   {
+    "q": "What surrounds the body in the middle of the sixth hour?",
+    "choix": [
+     "A ring of forty-two burning lamps",
+     "A circle of armed kings",
+     "A great snake with five heads",
+     "A wall built of white limestone"
+    ],
+    "bonne": 2,
+    "explication": "The snake is called Many-Faces and forms a living wall around the sleeping body."
+   }
+  ],
+  "weary-man-and-his-ba": [
+   {
+    "q": "Whom is the weary man talking to in this poem?",
+    "choix": [
+     "A priest in the temple of Ra",
+     "An old friend from his village",
+     "The judge of the dead, Osiris",
+     "His own ba, a part of himself"
+    ],
+    "bonne": 3,
+    "explication": "The ba was drawn as a bird with a human head. Here it argues, scolds and comforts."
+   },
+   {
+    "q": "What advice does the ba give to the man in the middle of the debate?",
+    "choix": [
+     "Follow the happy day and forget your worries",
+     "Take revenge on the people who hurt you",
+     "Build a larger tomb before it is too late",
+     "Leave Egypt and look for work in Syria"
+    ],
+    "bonne": 0,
+    "explication": "It reminds him that even those with granite tombs have empty offering tables."
+   },
+   {
+    "q": "What does the ba promise at the end of the poem?",
+    "choix": [
+     "To find him a new name and a new house",
+     "To speak to the king about his troubles",
+     "To carry him off to the stars that same night",
+     "To stay with him, now and after a natural death"
+    ],
+    "bonne": 3,
+    "explication": "It asks him to hold on to life, and says: \"We shall make our home together.\""
+   }
+  ],
+  "king-who-ate-the-gods": [
+   {
+    "q": "Why does the king eat the gods in the Cannibal Hymn?",
+    "choix": [
+     "To punish them for a rebellion",
+     "To take in their magic and power",
+     "To win a bet with the god Set",
+     "To save Egypt from a famine"
+    ],
+    "bonne": 1,
+    "explication": "The text says that he swallows their wisdom and that their souls are in his belly."
+   },
+   {
+    "q": "What is Shezmu's task in the hymn?",
+    "choix": [
+     "Opening the doors of the sky",
+     "Counting the stars of the night",
+     "Cutting up and cooking the gods",
+     "Singing while the king is eating"
+    ],
+    "bonne": 2,
+    "explication": "Shezmu is the god of the winepress. Here he works as the king's butcher and cook."
+   },
+   {
+    "q": "How do most scholars understand the Cannibal Hymn today?",
+    "choix": [
+     "As a curse against robbers of the pyramid",
+     "As a joke scratched by the tomb workers",
+     "As a report of real feasts at the royal court",
+     "As an image based on the slaughter of cattle"
+    ],
+    "bonne": 3,
+    "explication": "There is no good evidence of cannibalism in this period. The language comes from the butcher's yard."
+   }
+  ],
+  "wax-crocodile": [
+   {
+    "q": "What does Webaoner do when he learns that his wife has a lover?",
+    "choix": [
+     "He models a crocodile in wax",
+     "He challenges the townsman to a duel",
+     "He begs King Nebka to exile the townsman",
+     "He locks the garden pavilion"
+    ],
+    "bonne": 0,
+    "explication": "The figure is only seven fingers long, until it touches the water of the lake."
+   },
+   {
+    "q": "Where does the townsman spend the seven days before the king comes?",
+    "choix": [
+     "In the king's prison at Memphis",
+     "At the bottom of the lake",
+     "Hidden in the pavilion of the garden",
+     "In the temple of Ptah"
+    ],
+    "bonne": 1,
+    "explication": "The crocodile holds him under water, without a breath, while Webaoner stays with the king."
+   },
+   {
+    "q": "What does King Nebka say to the crocodile at the end?",
+    "choix": [
+     "Turn back into wax",
+     "Let this man go free",
+     "Take what is yours",
+     "Guard my lake for ever"
+    ],
+    "bonne": 2,
+    "explication": "The beast then dives with its prisoner, and nobody ever learns where it went."
+   }
+  ],
+  "boating-party-jewel": [
+   {
+    "q": "Why does King Sneferu go out on the palace lake?",
+    "choix": [
+     "He is looking for a lost crown",
+     "He wants to test a new warship for his army",
+     "He is fleeing from a plot",
+     "He is bored and wants to cheer up"
+    ],
+    "bonne": 3,
+    "explication": "His magician Djadjaemonkh recommends the trip, with twenty women at the oars."
+   },
+   {
+    "q": "Why does one side of the boat stop rowing?",
+    "choix": [
+     "A crocodile has bitten an oar",
+     "The king has ordered them to be silent",
+     "Their leader has dropped her pendant",
+     "The lake is too shallow there"
+    ],
+    "bonne": 2,
+    "explication": "It was a fish of new turquoise, and she refuses to accept a replacement."
+   },
+   {
+    "q": "How does Djadjaemonkh reach the bottom of the lake?",
+    "choix": [
+     "He lays half of the water on the other half",
+     "He drinks the lake dry with a spell",
+     "He sends down a fish made of wax to fetch it",
+     "He turns the water into solid ice"
+    ],
+    "bonne": 0,
+    "explication": "The water, twelve cubits deep, then stands twenty-four cubits high on one side."
+   }
+  ],
+  "djedi-magician": [
+   {
+    "q": "Whom does Djedi refuse to use for his trick with the severed head?",
+    "choix": [
+     "A goose",
+     "An ox",
+     "A waterbird",
+     "A prisoner"
+    ],
+    "bonne": 3,
+    "explication": "It is forbidden, he says, to do that to mankind, the noble cattle of the god."
+   },
+   {
+    "q": "What has King Khufu been looking for, to copy in his tomb?",
+    "choix": [
+     "The golden throne of Osiris",
+     "The secret chambers of Thoth",
+     "The first mound of creation",
+     "The ship of the sun god"
+    ],
+    "bonne": 1,
+    "explication": "Djedi knows where the secret is kept: in a chest of flint at Heliopolis."
+   },
+   {
+    "q": "What news makes Khufu gloomy?",
+    "choix": [
+     "His pyramid will collapse before it is finished",
+     "Another woman's children will rule Egypt",
+     "Djedi will die before the next flood",
+     "The Nile will not rise for seven years"
+    ],
+    "bonne": 1,
+    "explication": "Djedi calms him: his son and his grandson will reign first."
+   }
+  ],
+  "birth-of-three-kings": [
+   {
+    "q": "How do the goddesses enter the house of Ruddedet?",
+    "choix": [
+     "In the shape of white geese",
+     "As servants sent by King Khufu",
+     "Hidden inside sacks of barley",
+     "Disguised as travelling dancers"
+    ],
+    "bonne": 3,
+    "explication": "Khnum goes with them as their porter."
+   },
+   {
+    "q": "What is hidden in the sack of barley?",
+    "choix": [
+     "Three royal crowns",
+     "Three wax crocodiles",
+     "A letter from the king",
+     "The book of Thoth"
+    ],
+    "bonne": 0,
+    "explication": "The gods made them as a marvel for the children, and music fit for a king comes out of the sack."
+   },
+   {
+    "q": "What happens to the maid who wants to tell King Khufu?",
+    "choix": [
+     "She is locked in a chest",
+     "Her brother takes her to the palace",
+     "A crocodile carries her off",
+     "Isis turns her to stone"
+    ],
+    "bonne": 2,
+    "explication": "She had gone to draw water after her half-brother struck her."
+   }
+  ],
+  "setna-book-of-thoth": [
+   {
+    "q": "How does Naneferkaptah finally stop the serpent that cannot die?",
+    "choix": [
+     "He puts sand between its two halves",
+     "He burns it with a spell from the book",
+     "He seals it in a golden box",
+     "He gives it beer until it sleeps"
+    ],
+    "bonne": 0,
+    "explication": "Twice he killed it and twice it came back. The third time the halves could not join again."
+   },
+   {
+    "q": "How does Naneferkaptah take in all the words of the book?",
+    "choix": [
+     "He has them carved on the walls of his tomb",
+     "He washes them off in beer and drinks it",
+     "He sings them for three nights",
+     "He eats the papyrus, page by page"
+    ],
+    "bonne": 1,
+    "explication": "He first copied the text on papyrus. Drinking dissolved spells was a real magical practice."
+   },
+   {
+    "q": "Setna wakes from his vision of Tabubu. What does he find?",
+    "choix": [
+     "The book has turned to ashes",
+     "He has become an old man",
+     "His children are alive after all",
+     "His father has lost the throne"
+    ],
+    "bonne": 2,
+    "explication": "The nightmare was the work of Naneferkaptah, who wanted his book back."
+   }
+  ],
+  "si-osire-descent": [
+   {
+    "q": "Why is Setna upset by what his small son says?",
+    "choix": [
+     "The boy says that the gods are asleep",
+     "The boy refuses to go to school",
+     "The boy predicts the fall of the city of Memphis",
+     "The boy wishes him a poor man's fate"
+    ],
+    "bonne": 3,
+    "explication": "He does not yet know that the poor man is honoured among the dead, and the rich one punished."
+   },
+   {
+    "q": "Where does Setna see the rich man again?",
+    "choix": [
+     "Beside the throne of Osiris, dressed in royal linen",
+     "On the boat of Ra, rowing without rest",
+     "Under the pivot of a door, which turns in his eye",
+     "In a field, sowing grain with his servants"
+    ],
+    "bonne": 2,
+    "explication": "His evil deeds were found more numerous than his good ones."
+   },
+   {
+    "q": "Who are the people whose ropes are chewed up by donkeys?",
+    "choix": [
+     "Those who worked while others ate their earnings",
+     "Those who stole ropes and grain from the temples",
+     "Those who beat their animals too hard",
+     "Those who never made offerings to Osiris"
+    ],
+    "bonne": 0,
+    "explication": "What happened to them on earth happens to them again below."
+   }
+  ],
+  "sealed-letter": [
+   {
+    "q": "What does the Nubian magician challenge the court to do?",
+    "choix": [
+     "Make a statue of the king speak",
+     "Bring a dead ox back to life",
+     "Cross the Nile without a boat",
+     "Read a letter without opening it"
+    ],
+    "bonne": 3,
+    "explication": "If nobody can, he will carry the shame of Egypt home with him."
+   },
+   {
+    "q": "In the letter, how was Pharaoh carried to Nubia and back in one night?",
+    "choix": [
+     "By a wild gander the size of a ship",
+     "By bearers made of wax and brought to life",
+     "In a papyrus boat pulled by enchanted crocodiles",
+     "On the back of the winged sun disk"
+    ],
+    "bonne": 1,
+    "explication": "He received five hundred blows there, all in the space of six hours."
+   },
+   {
+    "q": "Who is Si-Osire in reality?",
+    "choix": [
+     "The god Thoth in the body of a child",
+     "A magician of long ago, born again",
+     "The son of the Nubian sorcerer",
+     "The ghost of an ancient pharaoh"
+    ],
+    "bonne": 1,
+    "explication": "He is Horus, son of Paneshe. Osiris let him return to defend Egypt."
+   }
+  ],
+  "two-brothers": [
+   {
+    "q": "Who warns Bata that his brother is waiting to kill him?",
+    "choix": [
+     "The god Khnum",
+     "The Seven Hathors",
+     "A fish in the river",
+     "His own cows"
+    ],
+    "bonne": 3,
+    "explication": "Bata understands the speech of his cattle, and then he sees his brother's feet under the door."
+   },
+   {
+    "q": "Where does Bata place his heart?",
+    "choix": [
+     "On the top flower of an acacia",
+     "In a jar of beer in his brother's house",
+     "Under the throne of Pharaoh",
+     "Inside a box at the bottom of the sea"
+    ],
+    "bonne": 0,
+    "explication": "When the tree is cut down he falls dead, and Anpu must search for the heart."
+   },
+   {
+    "q": "How does Bata finally return as a prince?",
+    "choix": [
+     "Pharaoh adopts him after a great battle",
+     "Khnum models him a new body on the potter's wheel",
+     "A splinter of wood makes his former wife pregnant",
+     "He hatches from an egg laid by a goose"
+    ],
+    "bonne": 2,
+    "explication": "He had become a bull, then two persea trees. As king, he has her judged."
+   }
+  ],
+  "doomed-prince": [
+   {
+    "q": "Which three animals threaten the prince?",
+    "choix": [
+     "Crocodile, snake and dog",
+     "Lion, scorpion and hippo",
+     "Snake, vulture and bull",
+     "Crocodile, jackal and bee"
+    ],
+    "bonne": 0,
+    "explication": "The Hathors announce these three fates at his birth."
+   },
+   {
+    "q": "How does the prince win the daughter of the ruler of Naharin?",
+    "choix": [
+     "He kills a crocodile for her",
+     "He leaps up to her window",
+     "He guesses her secret name",
+     "He beats her father in a race"
+    ],
+    "bonne": 1,
+    "explication": "The window is seventy cubits above the ground, and all the other young men had failed."
+   },
+   {
+    "q": "How is the snake defeated?",
+    "choix": [
+     "The prince's dog bites it behind the head",
+     "The crocodile drags it into the lake",
+     "It gets drunk, and his wife kills it",
+     "The prince crushes it with a stone"
+    ],
+    "bonne": 2,
+    "explication": "She had set out bowls of beer and wine and stayed awake beside her sleeping husband."
+   }
+  ],
+  "truth-and-falsehood": [
+   {
+    "q": "What is Truth accused of?",
+    "choix": [
+     "Of stealing a magnificent ox from the gods",
+     "Of telling a lie before the Ennead",
+     "Of sleeping at his post as doorkeeper",
+     "Of failing to return a borrowed dagger"
+    ],
+    "bonne": 3,
+    "explication": "The dagger is absurdly huge, with a mountain for a blade, and yet the gods believe it."
+   },
+   {
+    "q": "Why does the boy describe an impossibly big ox?",
+    "choix": [
+     "To frighten the herdsman into silence",
+     "To win the hand of a goddess",
+     "To show that the first verdict was absurd",
+     "To sell his own animal at a much better price"
+    ],
+    "bonne": 2,
+    "explication": "If no ox is that big, then no dagger could be as big as the one Falsehood described."
+   },
+   {
+    "q": "What becomes of Falsehood in the end?",
+    "choix": [
+     "He is blinded and guards his brother's door",
+     "He is devoured by a lion and its lionesses",
+     "He is drowned with his cattle in the Nile",
+     "He is forgiven and becomes a judge"
+    ],
+    "bonne": 0,
+    "explication": "He had sworn to accept that punishment if Truth were ever found alive."
+   }
+  ],
+  "eloquent-peasant": [
+   {
+    "q": "What excuse does Nemtynakht use to seize the donkeys?",
+    "choix": [
+     "They had been stolen from the king's stables",
+     "They trampled his clothes in the mud",
+     "Khunanup had no right to travel",
+     "One of them ate some of his barley"
+    ],
+    "bonne": 3,
+    "explication": "He had blocked the path with a cloth himself, so that the animals had to pass by the field."
+   },
+   {
+    "q": "Why is the peasant left without an answer for so long?",
+    "choix": [
+     "The steward has lost his written petition",
+     "The king wants more of his speeches",
+     "The judges are away at a festival",
+     "Nemtynakht has bribed the court"
+    ],
+    "bonne": 1,
+    "explication": "The king has the speeches written down, and secretly feeds the man and his family."
+   },
+   {
+    "q": "How does the affair end?",
+    "choix": [
+     "The peasant is sent to work in the mines",
+     "The peasant receives his enemy's property",
+     "The two men agree to share the donkeys",
+     "The king makes Nemtynakht a steward"
+    ],
+    "bonne": 1,
+    "explication": "The king let Rensi give the verdict, after nine speeches."
+   }
+  ],
+  "sinuhe": [
+   {
+    "q": "What makes Sinuhe run away?",
+    "choix": [
+     "He is accused of stealing a crown",
+     "He loses a battle against the Libyans",
+     "He refuses to marry a princess",
+     "He overhears that the king is dead"
+    ],
+    "bonne": 3,
+    "explication": "Nobody accuses him of anything. He never manages to explain his own panic."
+   },
+   {
+    "q": "How does Sinuhe defeat the champion of Retenu?",
+    "choix": [
+     "With an arrow in the neck",
+     "With a sling and a stone",
+     "By setting fire to his tent",
+     "By leading him into quicksand"
+    ],
+    "bonne": 0,
+    "explication": "He dodges all the enemy's weapons first, then finishes him with the man's own axe."
+   },
+   {
+    "q": "What does Sinuhe long for in his old age?",
+    "choix": [
+     "To become king of Upper Retenu",
+     "To see his eldest son become a king",
+     "To be buried in the land of his birth",
+     "To take revenge on the palace"
+    ],
+    "bonne": 2,
+    "explication": "The king's letter promises him a proper coffin, so that he will not be wrapped in a sheepskin."
+   }
+  ],
+  "ghost-of-khonsuemheb": [
+   {
+    "q": "What has happened to the tomb of Nebusemekh?",
+    "choix": [
+     "The ground has collapsed and the wind blows in",
+     "Robbers have broken in and taken his gold coffin",
+     "Another family has been buried in his place",
+     "A flood of the Nile has washed it away"
+    ],
+    "bonne": 0,
+    "explication": "It is a very old tomb, with a shaft ten cubits deep."
+   },
+   {
+    "q": "Why does the ghost doubt the high priest?",
+    "choix": [
+     "He knows that priests cannot see spirits",
+     "He has already been promised a new tomb",
+     "He was murdered by a priest of Amun",
+     "He wants to go on frightening people"
+    ],
+    "bonne": 1,
+    "explication": "Four times he was promised one, he says, and nothing was ever done."
+   },
+   {
+    "q": "What do the three men find in the hills of Thebes?",
+    "choix": [
+     "The lost treasure of the ghost",
+     "A papyrus written by Thoth",
+     "An excellent site for a new tomb",
+     "The body of King Mentuhotep"
+    ],
+    "bonne": 2,
+    "explication": "It lies at Deir el-Bahari. The end of the story is lost."
+   }
+  ],
+  "taking-of-joppa": [
+   {
+    "q": "What does the prince of Joppa ask to see?",
+    "choix": [
+     "The gold bowl of the general",
+     "The crown of Upper Egypt",
+     "The two hundred baskets",
+     "The great baton of Thutmose III"
+    ],
+    "bonne": 3,
+    "explication": "Djehuty is glad to show it, and strikes him down with it."
+   },
+   {
+    "q": "What do the people of Joppa believe is in the baskets?",
+    "choix": [
+     "Grain for a hungry city",
+     "Statues of the god Amun",
+     "Tribute from a defeated general",
+     "The bodies of dead soldiers"
+    ],
+    "bonne": 2,
+    "explication": "They are told that Set has delivered Djehuty into their hands."
+   },
+   {
+    "q": "What is really inside the two hundred baskets?",
+    "choix": [
+     "Two hundred soldiers with ropes",
+     "Two hundred jars of strong beer",
+     "Stones to block the city gate",
+     "Snakes to frighten the guards"
+    ],
+    "bonne": 0,
+    "explication": "Once inside the walls, they are let out and tie up the inhabitants."
+   }
+  ],
+  "wenamun": [
+   {
+    "q": "Why has Wenamun been sent to Byblos?",
+    "choix": [
+     "To arrange a marriage with a princess",
+     "To buy horses for the royal army",
+     "To free some Egyptian prisoners",
+     "To fetch cedar for the boat of Amun"
+    ],
+    "bonne": 3,
+    "explication": "The sacred boat carried the statue of the god on the Nile at Thebes."
+   },
+   {
+    "q": "What finally persuades the prince of Byblos to receive him?",
+    "choix": [
+     "A fleet of Egyptian warships arrives",
+     "A young man in a trance speaks for Amun",
+     "Wenamun gives him a purse of gold",
+     "A storm destroys part of the harbour"
+    ],
+    "bonne": 1,
+    "explication": "For twenty-nine days the prince had only told him to leave the harbour."
+   },
+   {
+    "q": "What does the prince do when he hears Wenamun weeping?",
+    "choix": [
+     "He has him thrown into a dark prison",
+     "He sends him wine, a sheep and a singer",
+     "He burns the Tjeker ships in the harbour",
+     "He gives him the crown of Byblos"
+    ],
+    "bonne": 1,
+    "explication": "He will not arrest a messenger of Amun, but he does tell the Tjeker they may chase him at sea."
+   }
+  ],
+  "letter-to-the-dead": [
+   {
+    "q": "Why does the widower write to his dead wife?",
+    "choix": [
+     "He wants to know where she hid her jewels",
+     "He needs her permission to marry again",
+     "He wishes to invite her to a festival",
+     "He thinks that she is causing his troubles"
+    ],
+    "bonne": 3,
+    "explication": "A dead person could become an akh, a powerful spirit who helps or harms the living."
+   },
+   {
+    "q": "How does he try to convince her?",
+    "choix": [
+     "He lists all he did for her in life",
+     "He threatens to stop all her offerings",
+     "He offers her a statue of gold",
+     "He asks Osiris to punish her"
+    ],
+    "bonne": 0,
+    "explication": "The letter reads like a defence in court: he never left her, never hid anything, and paid for a doctor."
+   },
+   {
+    "q": "Why were many letters to the dead written on bowls?",
+    "choix": [
+     "Papyrus was forbidden inside tombs",
+     "Clay was thought to carry voices to the dead",
+     "The dead would come for the food and see them",
+     "The bowls were thrown into the Nile"
+    ],
+    "bonne": 2,
+    "explication": "The offering placed in the bowl brought the reader to the message."
+   }
+  ],
+  "apis-and-cambyses": [
+   {
+    "q": "Why is Cambyses angry when he returns to Memphis?",
+    "choix": [
+     "He thinks the city is celebrating his defeat",
+     "The gates of the city are closed to him",
+     "His own brother has been crowned pharaoh there",
+     "The priests have hidden their treasure"
+    ],
+    "bonne": 0,
+    "explication": "He had lost much of his army in the desert. The Egyptians were in fact greeting a new Apis."
+   },
+   {
+    "q": "Which sign marks an Apis bull, according to Herodotus?",
+    "choix": [
+     "Two golden horns of equal length",
+     "The figure of an eagle on the back",
+     "A coat as white as linen",
+     "A voice like that of a man"
+    ],
+    "bonne": 1,
+    "explication": "He also lists a white mark on the forehead, double hairs in the tail and a beetle on the tongue."
+   },
+   {
+    "q": "What makes historians doubt that Cambyses killed the bull?",
+    "choix": [
+     "Herodotus denies the story himself",
+     "Cambyses never set foot in Egypt",
+     "He dedicated a sarcophagus to an Apis",
+     "No Apis ever lived in Memphis"
+    ],
+    "bonne": 2,
+    "explication": "The inscription found at Saqqara shows him honouring the bull like any pharaoh."
+   }
+  ]
+ },
+ "l": {
+  "first-mound": {
+   "q": [
+    {
+     "q": "What kind of bird is the Bennu usually shown as?",
+     "choix": [
+      "A heron",
+      "A goose",
+      "An owl",
+      "A swallow"
+     ],
+     "bonne": 0,
+     "explication": "The Pyramid Texts place Atum in the House of the Bennu at Heliopolis."
+    },
+    {
+     "q": "What happened to Nun after the world was made?",
+     "choix": [
+      "He dried up under the first sun",
+      "He was swallowed by Tatenen",
+      "He became the first king of Egypt",
+      "He still surrounded the ordered world"
+     ],
+     "bonne": 3,
+     "explication": "Creation is like a bubble of order, with the old waters still outside it."
+    },
+    {
+     "q": "How does Atum come into being?",
+     "choix": [
+      "He is shaped on a potter's wheel",
+      "He makes himself",
+      "He is born from the sky goddess",
+      "He is carved from the benben"
+     ],
+     "bonne": 1,
+     "explication": "No parent comes before him, and he already holds everything that will exist."
+    },
+    {
+     "q": "What does Nefertem embody?",
+     "choix": [
+      "The mud of the Nile flood",
+      "The darkness before creation",
+      "The lotus of the young sun",
+      "The shadow of the pyramids"
+     ],
+     "bonne": 2,
+     "explication": "One image of the beginning is a flower that opens on the water with the sun inside."
+    },
+    {
+     "q": "What did the Egyptians call the moment of creation?",
+     "choix": [
+      "The Long Night",
+      "The First Time",
+      "The Great Flood",
+      "The Last Hour"
+     ],
+     "bonne": 1,
+     "explication": "The different city versions all describe this same event."
+    }
+   ],
+   "etapes": [
+    "Nun lies dark and still",
+    "Atum makes himself inside the water",
+    "The creator finds nowhere to stand",
+    "The first mound rises",
+    "Heliopolis keeps the benben stone"
+   ]
+  },
+  "shu-and-tefnut": {
+   "q": [
+    {
+     "q": "What does Shu often wear on his head?",
+     "choix": [
+      "A lotus flower",
+      "A red crown",
+      "A tall feather",
+      "A pair of ram horns"
+     ],
+     "bonne": 2,
+     "explication": "The same sign is used to write his name."
+    },
+    {
+     "q": "What is Tefnut called in the Coffin Texts?",
+     "choix": [
+      "Nun, the dark water",
+      "Maat, order and truth",
+      "Heka, the power of magic",
+      "Sia, the power of insight"
+     ],
+     "bonne": 1,
+     "explication": "In the same passage her brother is called Life."
+    },
+    {
+     "q": "What do modern books often call Tefnut, without clear ancient proof?",
+     "choix": [
+      "Thunder",
+      "Moonlight",
+      "Fire",
+      "Moisture"
+     ],
+     "bonne": 3,
+     "explication": "Scholars still discuss her exact role."
+    },
+    {
+     "q": "Who are the children of Shu and Tefnut?",
+     "choix": [
+      "Geb and Nut",
+      "Osiris and Isis",
+      "Set and Nephthys",
+      "Ptah and Sekhmet"
+     ],
+     "bonne": 0,
+     "explication": "The earth and the sky form the next generation of gods."
+    },
+    {
+     "q": "What does the Eye become on the creator's forehead?",
+     "choix": [
+      "A golden scarab",
+      "A silver moon",
+      "A black vulture",
+      "A burning cobra"
+     ],
+     "bonne": 3,
+     "explication": "This place of honour calms its anger."
+    }
+   ],
+   "etapes": [
+    "Atum is alone in the water",
+    "Shu and Tefnut come from his body",
+    "The two children are lost in Nun",
+    "The Eye brings them back",
+    "The creator weeps and humans appear"
+   ]
+  },
+  "nut-and-geb": {
+   "q": [
+    {
+     "q": "What animal does Nut become in the Book of the Heavenly Cow?",
+     "choix": [
+      "A huge cow",
+      "A giant falcon",
+      "A white gazelle",
+      "A great lioness"
+     ],
+     "bonne": 0,
+     "explication": "She carries Ra on her back and trembles because of the height."
+    },
+    {
+     "q": "Which bird sometimes sits on the head of Geb?",
+     "choix": [
+      "A falcon",
+      "An ibis",
+      "A vulture",
+      "A goose"
+     ],
+     "bonne": 3,
+     "explication": "The same sign is used to write his name."
+    },
+    {
+     "q": "Why does Geb quarrel with Nut in the Book of Nut?",
+     "choix": [
+      "She refuses to hold up the sun",
+      "She eats their children, the stars",
+      "She loves the moon in secret",
+      "She drops stones on his fields"
+     ],
+     "bonne": 1,
+     "explication": "The text compares her to a sow with her piglets, but the stars return."
+    },
+    {
+     "q": "How many days did the old calendar have before the game?",
+     "choix": [
+      "300",
+      "340",
+      "360",
+      "400"
+     ],
+     "bonne": 2,
+     "explication": "Five days were added, which makes 365."
+    },
+    {
+     "q": "Which extra child does Plutarch add to the family?",
+     "choix": [
+      "Anubis the jackal",
+      "Horus the Elder",
+      "Khonsu the traveller",
+      "Sobek the crocodile"
+     ],
+     "bonne": 1,
+     "explication": "The other four children are Osiris, Isis, Set and Nephthys."
+    }
+   ],
+   "etapes": [
+    "Nut and Geb hold each other tightly",
+    "Shu pushes the sky away from the earth",
+    "The sun puts a curse on Nut",
+    "Thoth wins light from the moon",
+    "Nut gives birth on the five extra days"
+   ]
+  },
+  "ra-solar-boat": {
+   "q": [
+    {
+     "q": "What does Ra often have in his noon form?",
+     "choix": [
+      "A crocodile's head",
+      "A ram's horns only",
+      "A falcon's head",
+      "A lion's tail"
+     ],
+     "bonne": 2,
+     "explication": "At noon he is strong and high in the sky."
+    },
+    {
+     "q": "According to the Book of the Dead, who is the great cat?",
+     "choix": [
+      "The goddess Tefnut",
+      "Ra himself",
+      "A servant of Set",
+      "The mother of Khepri"
+     ],
+     "bonne": 1,
+     "explication": "The cat cuts the serpent with a knife at Heliopolis."
+    },
+    {
+     "q": "What did priests do to help the sun?",
+     "choix": [
+      "They pulled a real boat up a mountain",
+      "They covered every temple in black",
+      "They stopped speaking until dawn",
+      "They destroyed wax figures of the serpent"
+     ],
+     "bonne": 3,
+     "explication": "They also read spells against the enemy of the sun."
+    },
+    {
+     "q": "In which direction does the day boat travel?",
+     "choix": [
+      "From east to west",
+      "From west to east",
+      "From north to south",
+      "From south to north"
+     ],
+     "bonne": 0,
+     "explication": "The night boat makes the return journey through the Duat."
+    },
+    {
+     "q": "Which member of the crew is magic itself?",
+     "choix": [
+      "Sia",
+      "Maat",
+      "Khepri",
+      "Heka"
+     ],
+     "bonne": 3,
+     "explication": "The crew brings together the powers that keep the world working."
+    }
+   ],
+   "etapes": [
+    "Khepri rolls the sun over the horizon",
+    "Ra shines at noon",
+    "Atum goes down in the west",
+    "The sun changes to the night boat",
+    "The boat comes back to the east"
+   ]
+  },
+  "eye-of-ra": {
+   "q": [
+    {
+     "q": "What was the hair of the old Ra made of?",
+     "choix": [
+      "Lapis lazuli",
+      "Red copper",
+      "White linen",
+      "Black stone"
+     ],
+     "bonne": 0,
+     "explication": "His bones were silver and his flesh was gold."
+    },
+    {
+     "q": "What does the name Sekhmet mean?",
+     "choix": [
+      "The hidden one",
+      "The silent one",
+      "The golden one",
+      "The powerful one"
+     ],
+     "bonne": 3,
+     "explication": "The lioness represents heat, war and disease."
+    },
+    {
+     "q": "How many jars of beer are prepared?",
+     "choix": [
+      "Seventy",
+      "Seven thousand",
+      "Seven hundred",
+      "Seventy thousand"
+     ],
+     "bonne": 1,
+     "explication": "The beer is poured over the fields before dawn."
+    },
+    {
+     "q": "Where do the messengers go to find the red mineral?",
+     "choix": [
+      "Heliopolis",
+      "Memphis",
+      "Elephantine",
+      "Byblos"
+     ],
+     "bonne": 2,
+     "explication": "It lies in the far south of Egypt."
+    },
+    {
+     "q": "Who brings the runaway Eye home from Nubia?",
+     "choix": [
+      "Nun or Geb",
+      "Shu or Thoth",
+      "Set or Horus",
+      "Ptah or Khnum"
+     ],
+     "bonne": 1,
+     "explication": "The versions differ, but she is calmed with gentle words."
+    }
+   ],
+   "etapes": [
+    "The humans plot against the old Ra",
+    "Hathor kills the rebels in the desert",
+    "Servants colour the beer red",
+    "The goddess drinks and forgets the humans",
+    "Ra rises into the sky on the cow"
+   ]
+  },
+  "murder-of-osiris": {
+   "q": [
+    {
+     "q": "Who watches over Egypt while Osiris travels?",
+     "choix": [
+      "Aso",
+      "Nut",
+      "Isis",
+      "Set"
+     ],
+     "bonne": 2,
+     "explication": "Set cannot act as long as she is on guard."
+    },
+    {
+     "q": "How do the plotters seal the chest?",
+     "choix": [
+      "With rope and wet clay",
+      "With nails and melted lead",
+      "With wax and a royal ring",
+      "With stones and river mud"
+     ],
+     "bonne": 1,
+     "explication": "They run up as soon as Osiris lies down inside."
+    },
+    {
+     "q": "What does the king of Byblos make from the tree?",
+     "choix": [
+      "A boat for his son",
+      "A throne for his queen",
+      "A gate for his city",
+      "A pillar for his palace"
+     ],
+     "bonne": 3,
+     "explication": "He does not know that the chest is inside the trunk."
+    },
+    {
+     "q": "What happened at Nedyt, according to the Pyramid Texts?",
+     "choix": [
+      "Set threw Osiris down on his side",
+      "Isis found the pillar",
+      "Geb crowned a new king",
+      "Osiris taught people to farm"
+     ],
+     "bonne": 0,
+     "explication": "The old texts give only this short, careful line."
+    },
+    {
+     "q": "How many helpers does Set find, besides the queen?",
+     "choix": [
+      "Seven",
+      "Fourteen",
+      "Forty-two",
+      "Seventy-two"
+     ],
+     "bonne": 3,
+     "explication": "Plutarch gives this number for the plotters at the feast."
+    }
+   ],
+   "etapes": [
+    "Osiris rules Egypt and teaches farming",
+    "Set orders a chest of the right size",
+    "Osiris lies down and the lid is closed",
+    "Isis brings the chest back from Byblos",
+    "Set scatters the pieces of the body"
+   ]
+  },
+  "isis-the-magician": {
+   "q": [
+    {
+     "q": "Whose side does Nephthys take in the search?",
+     "choix": [
+      "The side of her sister Isis",
+      "The side of her husband Set",
+      "The side of the serpent",
+      "No side at all"
+     ],
+     "bonne": 0,
+     "explication": "She is married to Set, but she helps to find Osiris."
+    },
+    {
+     "q": "How does Isis give air to Osiris in the Great Hymn?",
+     "choix": [
+      "With a palm leaf",
+      "With a reed pipe",
+      "With the sail of a boat",
+      "With her wings"
+     ],
+     "bonne": 3,
+     "explication": "She also makes shade with her feathers."
+    },
+    {
+     "q": "Why can no god heal the bite at first?",
+     "choix": [
+      "The gods were afraid of the dark",
+      "Ra had not created the serpent",
+      "Isis had locked the palace doors",
+      "The poison was made of sunlight"
+     ],
+     "bonne": 1,
+     "explication": "The creature was the work of Isis, so its pain was unknown to him."
+    },
+    {
+     "q": "Who prepares the body with linen bands in later scenes?",
+     "choix": [
+      "Horus",
+      "Ra",
+      "Anubis",
+      "Geb"
+     ],
+     "bonne": 2,
+     "explication": "Osiris becomes the first mummy."
+    },
+    {
+     "q": "Where was one of the last working temples of Isis?",
+     "choix": [
+      "In the city of Byblos",
+      "On the island of Philae",
+      "On the hill of Heliopolis",
+      "In the oasis of Siwa"
+     ],
+     "bonne": 1,
+     "explication": "It closed only in the sixth century AD."
+    }
+   ],
+   "etapes": [
+    "Ra grows old and his spit falls",
+    "Isis shapes a serpent from earth",
+    "The serpent bites Ra on his path",
+    "Isis refuses the titles he offers",
+    "The secret name passes to Isis"
+   ]
+  },
+  "isis-and-horus": {
+   "q": [
+    {
+     "q": "Who warns Isis to run away with the child?",
+     "choix": [
+      "Geb",
+      "Serqet",
+      "Thoth",
+      "Tefen"
+     ],
+     "bonne": 2,
+     "explication": "He promises that Horus will sit on his father's throne."
+    },
+    {
+     "q": "Who opens her door to Isis?",
+     "choix": [
+      "A priestess of Memphis",
+      "A poor woman of the marsh",
+      "The wife of a scribe",
+      "The queen of Byblos"
+     ],
+     "bonne": 1,
+     "explication": "The rich woman had closed hers when she saw the scorpions."
+    },
+    {
+     "q": "Which goddess is linked with scorpions?",
+     "choix": [
+      "Hathor",
+      "Tefnut",
+      "Nut",
+      "Serqet"
+     ],
+     "bonne": 3,
+     "explication": "She comes with Nephthys and tells Isis to call to the sky."
+    },
+    {
+     "q": "What does Isis do for the rich woman's son?",
+     "choix": [
+      "She calls the poison out and saves him",
+      "She leaves him as a warning",
+      "She takes him to live in the marsh",
+      "She asks Set to decide"
+     ],
+     "bonne": 0,
+     "explication": "The child had done nothing wrong."
+    },
+    {
+     "q": "What does the young Horus stand on in the carved images?",
+     "choix": [
+      "Lions",
+      "Lotus flowers",
+      "Broken crowns",
+      "Crocodiles"
+     ],
+     "bonne": 3,
+     "explication": "He also holds dangerous animals in his hands."
+    }
+   ],
+   "etapes": [
+    "Thoth warns Isis to run away",
+    "Isis hides Horus at Chemmis",
+    "She finds the child stung and still",
+    "Her cry stops the boat of Ra",
+    "Thoth drives out the poison"
+   ]
+  },
+  "horus-and-set": {
+   "q": [
+    {
+     "q": "How does Isis persuade the ferryman Nemty?",
+     "choix": [
+      "She pays him with a gold ring",
+      "She threatens him with a harpoon",
+      "She shows him a letter from Neith",
+      "She promises him the throne"
+     ],
+     "bonne": 0,
+     "explication": "He had been told not to carry her, but she came as an old woman."
+    },
+    {
+     "q": "How long must the two rivals stay under water as hippos?",
+     "choix": [
+      "Three days",
+      "One year",
+      "Seven nights",
+      "Three months"
+     ],
+     "bonne": 3,
+     "explication": "Isis throws a harpoon but spares her brother."
+    },
+    {
+     "q": "What does Hathor use to heal the eyes of Horus?",
+     "choix": [
+      "Honey and wine",
+      "Gazelle milk",
+      "River mud",
+      "The oil of a lotus"
+     ],
+     "bonne": 1,
+     "explication": "In other texts it is Thoth who restores the Eye."
+    },
+    {
+     "q": "Whose letter finally makes the court decide?",
+     "choix": [
+      "The letter of Nemty",
+      "The letter of Hathor",
+      "The letter of Osiris",
+      "The letter of Geb"
+     ],
+     "bonne": 2,
+     "explication": "He speaks of messengers who fear no god."
+    },
+    {
+     "q": "What was every living king of Egypt?",
+     "choix": [
+      "A Set",
+      "A Horus",
+      "An Osiris",
+      "A Thoth"
+     ],
+     "bonne": 1,
+     "explication": "When he died, he became an Osiris."
+    }
+   ],
+   "etapes": [
+    "Horus asks the court for the crown",
+    "Isis tricks Set on the island",
+    "Horus and Set become hippopotamuses",
+    "The boat of Set sinks",
+    "Osiris writes and Horus is crowned"
+   ]
+  },
+  "osiris-king-of-the-dead": {
+   "q": [
+    {
+     "q": "Which two objects does Osiris hold?",
+     "choix": [
+      "The bow and the arrow",
+      "The pen and the palette",
+      "The crook and the flail",
+      "The harpoon and the net"
+     ],
+     "bonne": 2,
+     "explication": "They are the signs of a king."
+    },
+    {
+     "q": "Why is the west the land of the dead?",
+     "choix": [
+      "The Nile begins there",
+      "The sun goes down there",
+      "The oldest temples stand there",
+      "The wind never blows there"
+     ],
+     "bonne": 1,
+     "explication": "That is why the dead were called Westerners."
+    },
+    {
+     "q": "Who describes how he led the procession at Abydos?",
+     "choix": [
+      "Plutarch",
+      "Imhotep",
+      "Ramesses",
+      "Ikhernofret"
+     ],
+     "bonne": 3,
+     "explication": "This official says that he beat back the enemies of the god."
+    },
+    {
+     "q": "What do later texts call the djed pillar?",
+     "choix": [
+      "The backbone of Osiris",
+      "The spear of Horus",
+      "The mast of the sun boat",
+      "The leg of the sky cow"
+     ],
+     "bonne": 0,
+     "explication": "Raising it was part of the festival of Khoiak."
+    },
+    {
+     "q": "How could Egyptians ask dead relatives for help?",
+     "choix": [
+      "By sending them scarabs",
+      "By lighting a fire on the roof",
+      "By sailing to Byblos",
+      "By writing them letters"
+     ],
+     "bonne": 3,
+     "explication": "Death was a border, but messages could cross it."
+    }
+   ],
+   "etapes": [
+    "Isis and Nephthys weep for Osiris",
+    "Osiris becomes king of the dead",
+    "The procession leaves the temple of Abydos",
+    "It reaches the old royal tomb",
+    "The people hope to live again like Osiris"
+   ]
+  },
+  "ptah-memphis": {
+   "q": [
+    {
+     "q": "What does Ptah wear on his head?",
+     "choix": [
+      "A tight blue cap",
+      "A tall white crown",
+      "A pair of ram horns",
+      "A lion's mane"
+     ],
+     "bonne": 0,
+     "explication": "He is wrapped like a mummy and holds a long sceptre."
+    },
+    {
+     "q": "Which modern word comes from the name of his temple?",
+     "choix": [
+      "Pharaoh",
+      "Pyramid",
+      "Nile",
+      "Egypt"
+     ],
+     "bonne": 3,
+     "explication": "Hut-ka-Ptah became Aigyptos in Greek."
+    },
+    {
+     "q": "Who is the son of Ptah and Sekhmet?",
+     "choix": [
+      "Khonsu",
+      "Nefertem",
+      "Horus",
+      "Anubis"
+     ],
+     "bonne": 1,
+     "explication": "He is the god of the sweet-smelling lotus."
+    },
+    {
+     "q": "Why did people leave stones carved with ears?",
+     "choix": [
+      "So that thieves would be afraid",
+      "So that musicians would play well",
+      "So that Ptah would hear their prayers",
+      "So that the Apis would find its way"
+     ],
+     "bonne": 2,
+     "explication": "One of his titles is he who hears prayers."
+    },
+    {
+     "q": "Where did the Egyptians place thought?",
+     "choix": [
+      "In the hands",
+      "In the heart",
+      "In the eyes",
+      "In the shadow"
+     ],
+     "bonne": 1,
+     "explication": "That is why Ptah first plans the world with his heart."
+    }
+   ],
+   "etapes": [
+    "Ptah thinks of each thing in his heart",
+    "His tongue speaks its name",
+    "Worms eat an old papyrus in his temple",
+    "King Shabaka has the text carved in stone",
+    "Scholars discuss the true age of the text"
+   ]
+  },
+  "amun-thebes": {
+   "q": [
+    {
+     "q": "Which god was important in Thebes before Amun?",
+     "choix": [
+      "Sobek, a crocodile",
+      "Khnum, a ram",
+      "Montu, a falcon of war",
+      "Bes, a dwarf"
+     ],
+     "bonne": 2,
+     "explication": "Amun rose when the princes of Thebes took control of the whole country."
+    },
+    {
+     "q": "How does the queen know that Amun has visited her?",
+     "choix": [
+      "By his silver ring",
+      "By his wonderful scent",
+      "By the sound of thunder",
+      "By a letter at her door"
+     ],
+     "bonne": 1,
+     "explication": "He has taken the shape of the king, her husband."
+    },
+    {
+     "q": "When does Ramesses II call to Amun?",
+     "choix": [
+      "When his son is born",
+      "When the Nile fails to rise again",
+      "When he plans a new temple",
+      "When he is alone among his enemies"
+     ],
+     "bonne": 3,
+     "explication": "He says that the god answered and gave him his hand at Kadesh."
+    },
+    {
+     "q": "What happened during the Opet festival?",
+     "choix": [
+      "Statues of the gods travelled to Luxor",
+      "The king fought a lion in public",
+      "Lamps burned all night in Sais",
+      "The priests changed the calendar"
+     ],
+     "bonne": 0,
+     "explication": "The gods of Thebes were carried in golden boats."
+    },
+    {
+     "q": "Which Greek god did the Greeks see in Amun?",
+     "choix": [
+      "Hermes",
+      "Apollo",
+      "Ares",
+      "Zeus"
+     ],
+     "bonne": 3,
+     "explication": "They called him Zeus Ammon."
+    }
+   ],
+   "etapes": [
+    "Amun is one of several gods in the south",
+    "Princes of Thebes become kings of Egypt",
+    "The Hyksos rulers are driven out",
+    "Ramesses II calls to Amun at Kadesh",
+    "Alexander visits the oracle at Siwa"
+   ]
+  },
+  "khnum-elephantine": {
+   "q": [
+    {
+     "q": "What does Anuket wear?",
+     "choix": [
+      "A tall crown of feathers",
+      "A solar disk with horns",
+      "A red crown",
+      "A blue cap"
+     ],
+     "bonne": 0,
+     "explication": "She lives at Elephantine with Khnum and Satet."
+    },
+    {
+     "q": "Who stands near the wheel and gives life to the figure?",
+     "choix": [
+      "Tefnut, the lioness",
+      "Nut, the sky",
+      "Serqet, the scorpion",
+      "Heqet, the frog goddess"
+     ],
+     "bonne": 3,
+     "explication": "She is often shown beside Khnum as he works."
+    },
+    {
+     "q": "What is a nilometer?",
+     "choix": [
+      "A boat that carries clay",
+      "Steps that measure the river",
+      "A bell that announces the flood",
+      "A wheel that lifts water"
+     ],
+     "bonne": 1,
+     "explication": "One can still be seen at Elephantine."
+    },
+    {
+     "q": "How does Khnum speak to Djoser in the story?",
+     "choix": [
+      "Through a ram",
+      "In a letter from Esna",
+      "In a dream",
+      "Through a child in the crowd"
+     ],
+     "bonne": 2,
+     "explication": "He promises that the water will flow again."
+    },
+    {
+     "q": "What else does the hymn at Esna say that Khnum made?",
+     "choix": [
+      "The laws of the Greek kings",
+      "Foreign peoples and their languages",
+      "The stars that never set in the sky",
+      "The first iron weapons"
+     ],
+     "bonne": 1,
+     "explication": "The hymn also lists hair, bones, skin and breath."
+    }
+   ],
+   "etapes": [
+    "The Nile fails for seven years",
+    "Imhotep searches in old books",
+    "Khnum appears to the king in a dream",
+    "The king gives land to the temple",
+    "Priests carve the story long afterwards"
+   ]
+  },
+  "neith-sais": {
+   "q": [
+    {
+     "q": "Which crown does Neith wear?",
+     "choix": [
+      "The white crown of the south",
+      "The blue crown of war",
+      "The red crown of the north",
+      "A crown of green reeds"
+     ],
+     "bonne": 2,
+     "explication": "Her city, Sais, lies in the western Delta."
+    },
+    {
+     "q": "Which crocodile god is a son of Neith?",
+     "choix": [
+      "Khnum",
+      "Sobek",
+      "Montu",
+      "Thoth"
+     ],
+     "bonne": 1,
+     "explication": "She is also the mother of the sun god."
+    },
+    {
+     "q": "What does Neith threaten in her letter?",
+     "choix": [
+      "The lamps will go out",
+      "The sun will marry Anat",
+      "The dead will leave their tombs",
+      "The sky will crash down"
+     ],
+     "bonne": 3,
+     "explication": "She expects the gods to follow her advice."
+    },
+    {
+     "q": "Which fish does Neith become at Esna?",
+     "choix": [
+      "The Nile perch",
+      "The catfish",
+      "The eel",
+      "The tilapia"
+     ],
+     "bonne": 0,
+     "explication": "Before that, she takes the shape of a cow."
+    },
+    {
+     "q": "What did Neith guard in tombs?",
+     "choix": [
+      "The boats of the king",
+      "The seeds for the harvest",
+      "The gold of the priests",
+      "The jars with the organs"
+     ],
+     "bonne": 3,
+     "explication": "She shares this task with Isis, Nephthys and Serqet."
+    }
+   ],
+   "etapes": [
+    "Neith comes out of the first waters",
+    "She turns into a cow and a fish",
+    "She creates with seven words",
+    "She gives birth to Ra",
+    "She carries the sun to Sais"
+   ]
+  },
+  "thoth-hermopolis": {
+   "q": [
+    {
+     "q": "Which couple of the Ogdoad stands for darkness?",
+     "choix": [
+      "Kek and Kauket",
+      "Nun and Naunet",
+      "Heh and Hauhet",
+      "Amun and Amaunet"
+     ],
+     "bonne": 0,
+     "explication": "The other couples are the water, endless space and what is hidden."
+    },
+    {
+     "q": "Why is the baboon linked with the sun?",
+     "choix": [
+      "It never sleeps at night",
+      "It has golden fur in summer",
+      "It lives on high obelisks",
+      "It cries out at sunrise"
+     ],
+     "bonne": 3,
+     "explication": "The Egyptians saw this as a greeting to the sun."
+    },
+    {
+     "q": "What did pilgrims leave near Hermopolis?",
+     "choix": [
+      "Broken swords",
+      "Mummified ibises",
+      "Golden frogs",
+      "Painted eggs"
+     ],
+     "bonne": 1,
+     "explication": "Millions of them were buried in tunnels."
+    },
+    {
+     "q": "What does Seshat write on the leaves of a sacred tree?",
+     "choix": [
+      "The names of the stars",
+      "The crimes of the dead",
+      "The years of the king",
+      "The songs of the Ogdoad"
+     ],
+     "bonne": 2,
+     "explication": "She is the goddess of records and building plans."
+    },
+    {
+     "q": "Who tells the story of Theuth and Thamus?",
+     "choix": [
+      "Herodotus",
+      "Plato",
+      "Homer",
+      "Plutarch"
+     ],
+     "bonne": 1,
+     "explication": "The story is Greek, but it chose the Egyptian god of writing."
+    }
+   ],
+   "etapes": [
+    "The Eight live in the dark water",
+    "The sun is born",
+    "Thoth invents writing",
+    "Plato writes about Theuth and Thamus",
+    "Later writers call him three times great"
+   ]
+  },
+  "maat-order": {
+   "q": [
+    {
+     "q": "Whose daughter is Maat?",
+     "choix": [
+      "Ra's",
+      "Thoth's",
+      "Ptah's",
+      "Rensi's"
+     ],
+     "bonne": 0,
+     "explication": "She travels in the solar boat beside her father."
+    },
+    {
+     "q": "Why does the king order Rensi to stay silent?",
+     "choix": [
+      "So that the thief can escape",
+      "Because the law forbids any answer",
+      "Because he fears the gods",
+      "So that the peasant goes on speaking"
+     ],
+     "bonne": 3,
+     "explication": "The speeches are so good that he wants them written down."
+    },
+    {
+     "q": "What does Khunanup compare a good judge to?",
+     "choix": [
+      "A boat without a rudder",
+      "A balance that does not tilt",
+      "A lion that sleeps by day",
+      "A wall without a door"
+     ],
+     "bonne": 1,
+     "explication": "A fair judge, like honest scales, leans to neither side."
+    },
+    {
+     "q": "What did Nemtynakht steal?",
+     "choix": [
+      "A sacred feather",
+      "The king's grain boat",
+      "The peasant's donkeys",
+      "A marvellous knife"
+     ],
+     "bonne": 2,
+     "explication": "He used a trick on the road as an excuse to take them."
+    },
+    {
+     "q": "Who wins justice for Truth in the end?",
+     "choix": [
+      "His brother",
+      "His son",
+      "The high steward",
+      "The peasant"
+     ],
+     "bonne": 1,
+     "explication": "The son answers Falsehood's trick with one of his own."
+    }
+   ],
+   "etapes": [
+    "Nemtynakht steals the donkeys of Khunanup",
+    "Khunanup brings his complaint to Rensi",
+    "The king orders that the speeches be written down",
+    "Khunanup makes his ninth appeal",
+    "The thief's property is given to the peasant"
+   ]
+  },
+  "hathor-and-bastet": {
+   "q": [
+    {
+     "q": "What instrument was used to soothe Hathor?",
+     "choix": [
+      "The war trumpet",
+      "The harp, with strings",
+      "The sistrum, a rattle",
+      "The bronze gong"
+     ],
+     "bonne": 2,
+     "explication": "Its rustling sound was important in her worship."
+    },
+    {
+     "q": "What title did Hathor have at the mines of Sinai?",
+     "choix": [
+      "Mistress of the Wine Jar",
+      "Queen of the Delta",
+      "Lady of the Marsh",
+      "Lady of Turquoise"
+     ],
+     "bonne": 3,
+     "explication": "Miners there honoured her as the goddess of the blue-green stone."
+    },
+    {
+     "q": "Why is the ending of the herdsman's tale unknown?",
+     "choix": [
+      "The text is damaged",
+      "The scribe kept it secret",
+      "Herodotus refused to tell it",
+      "The priests forbade it"
+     ],
+     "bonne": 0,
+     "explication": "Only part of the story has survived."
+    },
+    {
+     "q": "What did the women on the boats do when they passed a town?",
+     "choix": [
+      "They threw bronze cats ashore",
+      "They called out jokes and insults",
+      "They covered their faces",
+      "They begged for silence"
+     ],
+     "bonne": 1,
+     "explication": "Herodotus presents the journey as loud and cheeky."
+    },
+    {
+     "q": "What should we think of the figure of 700,000 visitors?",
+     "choix": [
+      "It is a claim Herodotus was told, probably too high",
+      "It was carved on the temple as an exact count",
+      "It counts only the children",
+      "It comes from modern archaeology"
+     ],
+     "bonne": 0,
+     "explication": "Ancient crowd figures are often exaggerated."
+    }
+   ],
+   "etapes": [
+    "Bastet is worshipped as a lioness",
+    "The goddess is shown more and more often as a cat",
+    "Boats full of singing pilgrims set out for Bubastis",
+    "The women call out jokes to the towns on the way",
+    "The visitors drink wine at the great feast"
+   ]
+  },
+  "nile-hapi-sobek": {
+   "q": [
+    {
+     "q": "Where did the water of the flood really come from?",
+     "choix": [
+      "Melting snow in Greece",
+      "Rain in the highlands of Ethiopia",
+      "Hidden springs under Memphis",
+      "Storms on the Red Sea"
+     ],
+     "bonne": 1,
+     "explication": "The summer rains there swelled the river far downstream."
+    },
+    {
+     "q": "Who shared the double temple of Kom Ombo with Sobek?",
+     "choix": [
+      "Horus the Elder",
+      "Khnum of Elephantine",
+      "Hapi",
+      "King Menes"
+     ],
+     "bonne": 0,
+     "explication": "One temple there served two gods side by side."
+    },
+    {
+     "q": "What did people put in the ears of the tame crocodile, according to Herodotus?",
+     "choix": [
+      "Plugs of wax and linen",
+      "Lotus flowers",
+      "Gold and glass jewels",
+      "Beads of bread"
+     ],
+     "bonne": 2,
+     "explication": "He says that it was also fed and later embalmed."
+    },
+    {
+     "q": "What does the hymn say when Hapi is slow to come?",
+     "choix": [
+      "The crocodiles leave",
+      "The sun stands still",
+      "The king must flee",
+      "Everyone is poor"
+     ],
+     "bonne": 3,
+     "explication": "The whole land depended on the flood."
+    },
+    {
+     "q": "Why did a very high flood worry people?",
+     "choix": [
+      "It dried the canals",
+      "It turned the mud to sand",
+      "It could sweep away houses",
+      "It brought the desert wind"
+     ],
+     "bonne": 2,
+     "explication": "Too much water was as dangerous as too little."
+    }
+   ],
+   "etapes": [
+    "Rain falls far away in the highlands of Ethiopia",
+    "The Nile rises over its banks in Egypt",
+    "The water draws back and leaves dark mud",
+    "The crops grow during Peret",
+    "The harvest is gathered during Shemu"
+   ]
+  },
+  "bes-and-taweret": {
+   "q": [
+    {
+     "q": "Why does Bes look so frightening?",
+     "choix": [
+      "To punish lazy craftsmen",
+      "To guard the treasure of the king",
+      "To warn of a flood",
+      "To scare away snakes and evil spirits"
+     ],
+     "bonne": 3,
+     "explication": "His threats point outward, never at the family."
+    },
+    {
+     "q": "Who lived in Deir el-Medina?",
+     "choix": [
+      "The priests of Bastet",
+      "The pilots of the king's ships",
+      "The craftsmen of the royal tombs",
+      "Soldiers from Nubia"
+     ],
+     "bonne": 2,
+     "explication": "Their village gives us a rare view of everyday religion."
+    },
+    {
+     "q": "What do scholars debate about Bes?",
+     "choix": [
+      "Whether he had a beard",
+      "Where he came from",
+      "Whether he helped children",
+      "Which hand held his tongue"
+     ],
+     "bonne": 1,
+     "explication": "Nubia and old Egyptian lion figures are both suggested."
+    },
+    {
+     "q": "What clue suggests that the ivory wands were used to draw on surfaces?",
+     "choix": [
+      "Their tips are worn",
+      "They still hold wet ink",
+      "A myth describes it in full",
+      "They were found inside temples in piles"
+     ],
+     "bonne": 0,
+     "explication": "Repeated rubbing leaves marks on the ends."
+    },
+    {
+     "q": "What does the sign that Taweret leans on mean?",
+     "choix": [
+      "Silence",
+      "Victory",
+      "Harvest",
+      "Protection"
+     ],
+     "bonne": 3,
+     "explication": "It sums up her work in one symbol."
+    }
+   ],
+   "etapes": [
+    "A family hangs an amulet of Taweret for the pregnancy",
+    "The protective circle is drawn around the bed",
+    "The mother squats on the birth bricks",
+    "The child is born",
+    "Images of Bes watch over the sleeping baby"
+   ]
+  },
+  "heka-magic": {
+   "q": [
+    {
+     "q": "Which pair stands for the spoken command and understanding?",
+     "choix": [
+      "Isis and Horus",
+      "Hu and Sia",
+      "Shu and Tefnut",
+      "Bes and Taweret"
+     ],
+     "bonne": 1,
+     "explication": "Creation needs a clear thought and a powerful word."
+    },
+    {
+     "q": "Who were often the experts in reading spells?",
+     "choix": [
+      "Ship captains",
+      "Royal gardeners",
+      "Lector priests",
+      "Foreign envoys"
+     ],
+     "bonne": 2,
+     "explication": "They could read the old rolls."
+    },
+    {
+     "q": "Why were pots with enemies' names smashed?",
+     "choix": [
+      "To harm the people named",
+      "To make room in the kitchen",
+      "To hide a theft of grain",
+      "To thank the potter"
+     ],
+     "bonne": 0,
+     "explication": "Breaking the name was meant to break the person."
+    },
+    {
+     "q": "Who saves the prince from the snake?",
+     "choix": [
+      "His dog",
+      "The golden serpent",
+      "A lector priest",
+      "His wife"
+     ],
+     "bonne": 3,
+     "explication": "She stays awake and leaves out bowls of drink."
+    },
+    {
+     "q": "When could magic count as a crime?",
+     "choix": [
+      "When it was written down",
+      "When it was used for harm",
+      "When a doctor used it",
+      "When it named a god"
+     ],
+     "bonne": 1,
+     "explication": "The force itself was not evil in Egyptian eyes."
+    }
+   ],
+   "etapes": [
+    "The Seven Hathors announce three possible deaths",
+    "The prince grows up and leaves home",
+    "He marries",
+    "His wife saves him from the snake",
+    "The papyrus breaks off before the end"
+   ]
+  },
+  "anubis-mummies": {
+   "q": [
+    {
+     "q": "Which head does Duamutef have?",
+     "choix": [
+      "A falcon's",
+      "A baboon's",
+      "A jackal's",
+      "A human's"
+     ],
+     "bonne": 2,
+     "explication": "He is usually matched with the stomach."
+    },
+    {
+     "q": "According to Plutarch, who raised Anubis?",
+     "choix": [
+      "Isis",
+      "Nephthys alone",
+      "Hathor",
+      "Sekhmet"
+     ],
+     "bonne": 0,
+     "explication": "She brought up the child of Nephthys and Osiris."
+    },
+    {
+     "q": "Which god was the model for every mummy?",
+     "choix": [
+      "Ptah",
+      "Ra",
+      "Bes",
+      "Osiris"
+     ],
+     "bonne": 3,
+     "explication": "His body was made whole and he lived again."
+    },
+    {
+     "q": "What is an adze?",
+     "choix": [
+      "A jar for the lungs",
+      "A woodworker's blade",
+      "A linen mask",
+      "A priest's crown"
+     ],
+     "bonne": 1,
+     "explication": "It was one of the tools that touched the face of the mummy."
+    },
+    {
+     "q": "How many price levels does Herodotus describe?",
+     "choix": [
+      "Four",
+      "Seven",
+      "Seventy",
+      "Three"
+     ],
+     "bonne": 3,
+     "explication": "Quality depended on what the family could pay."
+    }
+   ],
+   "etapes": [
+    "The embalmers remove the inner organs",
+    "The body is dried with natron",
+    "The body is oiled and wrapped in linen",
+    "The mummy is carried to the tomb",
+    "A priest opens the mouth of the mummy"
+   ]
+  },
+  "weighing-of-the-heart": {
+   "q": [
+    {
+     "q": "Before which god does the judgement take place?",
+     "choix": [
+      "Ptah",
+      "Ra-Horakhty of Giza",
+      "Sobek",
+      "Osiris"
+     ],
+     "bonne": 3,
+     "explication": "He is the king of the dead."
+    },
+    {
+     "q": "What happens after a heart fails the test?",
+     "choix": [
+      "It is weighed again each year",
+      "Ammit eats it, and all is lost",
+      "It goes back to the living family",
+      "It becomes a star"
+     ],
+     "bonne": 1,
+     "explication": "This was feared as a second, final death."
+    },
+    {
+     "q": "Why do the papyri almost always show balanced scales?",
+     "choix": [
+      "No Egyptian ever told a lie",
+      "Painters could not draw tilted scales",
+      "They were made to help their owner",
+      "The priests destroyed the others"
+     ],
+     "bonne": 2,
+     "explication": "A picture was meant to help bring about what it showed."
+    },
+    {
+     "q": "What did 'true of voice' mean?",
+     "choix": [
+      "The dead person had passed the judgement",
+      "The dead person had been a singer",
+      "The priest had read without error",
+      "The ghost could be heard in the tomb"
+     ],
+     "bonne": 0,
+     "explication": "It is the verdict that lets a person join the blessed dead."
+    },
+    {
+     "q": "What does the ghost ask of Khonsuemheb?",
+     "choix": [
+      "To weigh his heart again",
+      "To bring him a book of Thoth",
+      "To repair his ruined tomb",
+      "To feed the monster"
+     ],
+     "bonne": 2,
+     "explication": "The dead still depended on the care of the living."
+    }
+   ],
+   "etapes": [
+    "The dead person enters the Hall of Two Truths",
+    "The dead person denies each fault before the judges",
+    "Anubis checks the scales with the heart and the feather",
+    "Thoth writes down the result",
+    "Horus leads the person to Osiris"
+   ]
+  },
+  "twelve-hours-duat": {
+   "q": [
+    {
+     "q": "What does the ram's head of the night sun stand for?",
+     "choix": [
+      "His ba, or soul",
+      "His anger at the dead",
+      "His love of shepherds",
+      "His rule over the flood"
+     ],
+     "bonne": 0,
+     "explication": "In Egyptian, the word for ram sounded like the word ba."
+    },
+    {
+     "q": "What does the serpent Mehen do?",
+     "choix": [
+      "He drinks up the water",
+      "He guards the cave alone",
+      "He swallows the king",
+      "He shields Ra with his coils"
+     ],
+     "bonne": 3,
+     "explication": "Not every snake in the Duat is an enemy."
+    },
+    {
+     "q": "Why did kings want these pictures in their tombs?",
+     "choix": [
+      "They wished to frighten thieves",
+      "They hoped to be reborn with the sun",
+      "They used them to teach sailors",
+      "They had promised them to Apophis"
+     ],
+     "bonne": 1,
+     "explication": "Travelling with Ra meant sharing his return to life."
+    },
+    {
+     "q": "What must one know to pass in the Book of Gates?",
+     "choix": [
+      "The number of the stars",
+      "The price of the ferry",
+      "The guardians' names",
+      "The age of the king"
+     ],
+     "bonne": 2,
+     "explication": "A guarded gate closes each hour."
+    },
+    {
+     "q": "What do the travellers pass through in the last hour?",
+     "choix": [
+      "A forest of cedars",
+      "The body of a giant snake",
+      "The hall of forty-two judges",
+      "A river of wine"
+     ],
+     "bonne": 1,
+     "explication": "They enter old at the tail and come out young at the mouth."
+    }
+   ],
+   "etapes": [
+    "Ra enters the Duat at sunset",
+    "The boat is dragged through the desert of Sokar",
+    "The sun unites with Osiris at midnight",
+    "Apophis is defeated in the seventh hour",
+    "The sun rises as Khepri"
+   ]
+  },
+  "field-of-reeds-life": {
+   "q": [
+    {
+     "q": "What do the figures answer when their owner is called?",
+     "choix": [
+      "I have not stolen",
+      "Not today",
+      "Here I am",
+      "Open the gate"
+     ],
+     "bonne": 2,
+     "explication": "The words come from Spell 6 of the Book of the Dead."
+    },
+    {
+     "q": "What did the ka need?",
+     "choix": [
+      "A pair of oars",
+      "A written permit",
+      "A golden mask",
+      "Offerings of food"
+     ],
+     "bonne": 3,
+     "explication": "The living had to go on feeding the dead."
+    },
+    {
+     "q": "What did some figures with whips do in later burials?",
+     "choix": [
+      "They kept the others at work",
+      "They chased away tomb robbers",
+      "They punished the ferryman",
+      "They drove the plough oxen of Ra"
+     ],
+     "bonne": 0,
+     "explication": "Large teams of figures needed overseers."
+    },
+    {
+     "q": "What does the harper's song point out?",
+     "choix": [
+      "The barley of the blessed grows only for the kings",
+      "No one has come back from the dead to tell us",
+      "The ferryman never sleeps",
+      "Every tomb lasts for ever"
+     ],
+     "bonne": 1,
+     "explication": "It is a rare and open expression of doubt."
+    },
+    {
+     "q": "What is an akh?",
+     "choix": [
+      "A shining spirit of the dead",
+      "A clay jar for offering beer",
+      "A gate of the Duat",
+      "A canal in the fields"
+     ],
+     "bonne": 0,
+     "explication": "A person becomes one when all has gone well."
+    }
+   ],
+   "etapes": [
+    "The body is buried with its spells and offerings",
+    "The dead person wakes the ferryman",
+    "The dead person names the parts of the boat",
+    "The boat crosses the water",
+    "The dead person begins life in the Field of Reeds"
+   ]
+  },
+  "apophis-the-enemy": {
+   "q": [
+    {
+     "q": "In which animal form does the sun cut off the serpent's head at Heliopolis?",
+     "choix": [
+      "A ram",
+      "A cat",
+      "A bull",
+      "A beetle"
+     ],
+     "bonne": 1,
+     "explication": "The scene takes place under a sacred tree."
+    },
+    {
+     "q": "How did scribes make his written name harmless?",
+     "choix": [
+      "They added knives to the snake sign",
+      "They wrote it upside down in gold",
+      "They used only Greek letters",
+      "They hid it behind a flower"
+     ],
+     "bonne": 0,
+     "explication": "Writing something could give it power, so they wounded it."
+    },
+    {
+     "q": "How is Apophis different from Ammit?",
+     "choix": [
+      "He has a famous temple",
+      "He helps to weigh the heart",
+      "He does not judge or punish anyone",
+      "He lives only in the desert mines"
+     ],
+     "bonne": 2,
+     "explication": "He wants to undo the world, not to carry out a verdict."
+    },
+    {
+     "q": "What do the Pyramid Texts tell us about him?",
+     "choix": [
+      "They call him the first king",
+      "They describe his temple",
+      "They make him the son of Isis",
+      "They do not mention him by name"
+     ],
+     "bonne": 3,
+     "explication": "Hostile snakes appear there, but Apophis is named only later."
+    },
+    {
+     "q": "With which foot were priests told to trample the image?",
+     "choix": [
+      "The right",
+      "Both together",
+      "The left",
+      "Neither, they used a staff"
+     ],
+     "bonne": 2,
+     "explication": "The ritual book gives very exact instructions."
+    }
+   ],
+   "etapes": [
+    "The solar boat enters the night",
+    "Apophis blocks the way of the boat",
+    "Isis uses her magic against him",
+    "The serpent is bound and cut with knives",
+    "The sun rises safely"
+   ]
+  },
+  "divine-pharaoh": {
+   "q": [
+    {
+     "q": "Who shapes the child Hatshepsut in the birth scenes?",
+     "choix": [
+      "Set",
+      "Sokar",
+      "Imhotep",
+      "Khnum"
+     ],
+     "bonne": 3,
+     "explication": "The ram god forms bodies on his potter's wheel."
+    },
+    {
+     "q": "Why does Sinuhe flee Egypt?",
+     "choix": [
+      "He has stolen the crown",
+      "He is chased by the Sphinx",
+      "He panics when the king dies",
+      "He wants to marry a Nubian queen"
+     ],
+     "bonne": 2,
+     "explication": "He then spends his life longing to return."
+    },
+    {
+     "q": "Who performed the daily temple service in practice?",
+     "choix": [
+      "Soldiers from foreign lands",
+      "Priests, in the king's place",
+      "Only the queen",
+      "The king's enemies"
+     ],
+     "bonne": 1,
+     "explication": "In theory, the king alone served the gods everywhere."
+    },
+    {
+     "q": "What is a common answer to the question of the king's divinity?",
+     "choix": [
+      "The office was divine, the man was not",
+      "The king was only a rich farmer",
+      "The king was a god from birth and never aged",
+      "Only dead queens were divine"
+     ],
+     "bonne": 0,
+     "explication": "Crowning and ritual made the person sacred."
+    },
+    {
+     "q": "What do court records tell us about Ramesses III?",
+     "choix": [
+      "He refused the title Son of Ra",
+      "He wrote the Cannibal Hymn",
+      "He never held a festival",
+      "Plotters tried to kill him"
+     ],
+     "bonne": 3,
+     "explication": "Being called a god did not protect a king from conspiracy."
+    }
+   ],
+   "etapes": [
+    "Prince Thutmose rests in the shadow of the Sphinx",
+    "The god speaks to him in a dream",
+    "The god promises him the crown",
+    "Thutmose becomes king",
+    "A stela telling the dream stands between the paws"
+   ]
+  },
+  "westcar-magicians": {
+   "q": [
+    {
+     "q": "How old is Djedi?",
+     "choix": [
+      "42",
+      "110",
+      "70",
+      "500"
+     ],
+     "bonne": 1,
+     "explication": "He still has a huge appetite at that age."
+    },
+    {
+     "q": "How do the gods disguise themselves for the birth?",
+     "choix": [
+      "As royal guards",
+      "As fishermen",
+      "As travelling musicians",
+      "As three old scribes"
+     ],
+     "bonne": 2,
+     "explication": "They arrive at the house of Ruddedet looking like performers."
+    },
+    {
+     "q": "Where do the gods hide the three crowns?",
+     "choix": [
+      "In a sack of grain",
+      "Under the bed",
+      "Inside a wax crocodile",
+      "At the bottom of the lake"
+     ],
+     "bonne": 0,
+     "explication": "They are left behind in the house as a sign."
+    },
+    {
+     "q": "What does the rowing woman do when the king offers a new pendant?",
+     "choix": [
+      "She asks for two",
+      "She jumps into the lake",
+      "She gives it away to the priest",
+      "She refuses it and wants her own"
+     ],
+     "bonne": 3,
+     "explication": "The rowing stops until her own jewel is found."
+    },
+    {
+     "q": "Where is the papyrus kept today?",
+     "choix": [
+      "In Turin",
+      "In Berlin",
+      "In Athens",
+      "In Philae"
+     ],
+     "bonne": 1,
+     "explication": "It is listed there as Papyrus Berlin 3033."
+    }
+   ],
+   "etapes": [
+    "Prince Hordedef tells Khufu about Djedi",
+    "Djedi refuses to use a prisoner for the test",
+    "Djedi joins the head of a goose back to its body",
+    "Djedi announces that three children will be kings",
+    "The gods help Ruddedet give birth"
+   ]
+  },
+  "setna-and-the-book": {
+   "q": [
+    {
+     "q": "Where did the Book of Thoth lie?",
+     "choix": [
+      "Under the Sphinx",
+      "In a temple at Philae",
+      "In the river at Coptos",
+      "In the royal library"
+     ],
+     "bonne": 2,
+     "explication": "It was hidden there in a nest of boxes."
+    },
+    {
+     "q": "In which script were the tales written?",
+     "choix": [
+      "Demotic",
+      "Greek",
+      "Latin",
+      "Cuneiform"
+     ],
+     "bonne": 0,
+     "explication": "It was the everyday script of late Egypt."
+    },
+    {
+     "q": "What does Setna find after his encounter with Tabubu?",
+     "choix": [
+      "He has become king of Egypt",
+      "The book has burned to ashes",
+      "He is locked in the tomb for ever",
+      "It was only a vision"
+     ],
+     "bonne": 3,
+     "explication": "The shock convinces him to return the book."
+    },
+    {
+     "q": "Who tells Setna the story of the book in the tomb?",
+     "choix": [
+      "An old talking serpent",
+      "The ghost of a dead wife",
+      "The god Ptah",
+      "His son Si-Osire"
+     ],
+     "bonne": 1,
+     "explication": "She warns him with the story of her family's deaths."
+    },
+    {
+     "q": "Who is Si-Osire really?",
+     "choix": [
+      "The brother of Tabubu",
+      "A disguised Nubian king",
+      "The undying serpent",
+      "A magician of the past"
+     ],
+     "bonne": 3,
+     "explication": "He came back to help Egypt, and then he vanishes."
+    }
+   ],
+   "etapes": [
+    "Naneferkaptah takes the book from the serpent",
+    "Naneferkaptah and his family drown",
+    "Setna loses three games to the ghost",
+    "Setna meets Tabubu",
+    "Setna returns the book to the tomb"
+   ]
+  },
+  "imhotep-the-wise": {
+   "q": [
+    {
+     "q": "What is surprising about his fame as a doctor?",
+     "choix": [
+      "He refused to treat the poor",
+      "He wrote about it in Greek",
+      "The king had forbidden him to heal",
+      "No text from his lifetime mentions it"
+     ],
+     "bonne": 3,
+     "explication": "The healing god belongs to a much later age."
+    },
+    {
+     "q": "What did kings use for tombs before the Step Pyramid?",
+     "choix": [
+      "Caves cut in the cliffs of Thebes",
+      "Low buildings of mud brick",
+      "Wooden ships in the desert",
+      "Tall towers of granite"
+     ],
+     "bonne": 1,
+     "explication": "Djoser's monument changed both the shape and the material."
+    },
+    {
+     "q": "What does Imhotep hold on his knees in bronze statuettes?",
+     "choix": [
+      "A small pyramid",
+      "A healing snake",
+      "A papyrus roll",
+      "A bowl of fruit"
+     ],
+     "bonne": 2,
+     "explication": "It shows him as a learned scribe."
+    },
+    {
+     "q": "What does he do in the story of the Famine Stela?",
+     "choix": [
+      "He searches the old writings",
+      "He digs a new river",
+      "He fights a crocodile",
+      "He leaves Egypt for Greece"
+     ],
+     "bonne": 0,
+     "explication": "His search leads the king to Khnum."
+    },
+    {
+     "q": "Why did the sick sleep in his sanctuary?",
+     "choix": [
+      "The nights were cooler there",
+      "The priests locked them in",
+      "They hoped for a healing dream",
+      "They were guarding his tomb"
+     ],
+     "bonne": 2,
+     "explication": "The god was thought to visit them in their sleep."
+    }
+   ],
+   "etapes": [
+    "Imhotep serves King Djoser",
+    "The Step Pyramid rises at Saqqara",
+    "New Kingdom scribes honour him as a wise man",
+    "He is worshipped as a god, son of Ptah",
+    "The Greeks identify him with Asklepios"
+   ]
+  },
+  "egyptian-sources": {
+   "q": [
+    {
+     "q": "Why do Egyptian spells often mention myths only briefly?",
+     "choix": [
+      "People already knew them",
+      "The scribes disliked stories",
+      "The myths had been forgotten",
+      "The gods had forbidden any names"
+     ],
+     "bonne": 0,
+     "explication": "The spells had a practical job and did not need to retell everything."
+    },
+    {
+     "q": "What limited Herodotus as a witness?",
+     "choix": [
+      "He never left Greece",
+      "He lived before the pyramids",
+      "He wrote only about birds",
+      "He could not read Egyptian"
+     ],
+     "bonne": 3,
+     "explication": "His report is valuable, but it is seen through Greek eyes."
+    },
+    {
+     "q": "What happened at Philae in AD 394?",
+     "choix": [
+      "The Rosetta Stone was found",
+      "The last known hieroglyphs were carved",
+      "Osiris received his first temple",
+      "Champollion was born"
+     ],
+     "bonne": 1,
+     "explication": "After that, the knowledge of the script died out."
+    },
+    {
+     "q": "On what were the Coffin Texts mainly written?",
+     "choix": [
+      "Walls of late Greek temples",
+      "Jars of beer",
+      "Coffins of the Middle Kingdom",
+      "Statues of cats"
+     ],
+     "bonne": 2,
+     "explication": "These spells were used by people outside the royal family."
+    },
+    {
+     "q": "How should we treat a detail found only in Plutarch?",
+     "choix": [
+      "As certainly the oldest version",
+      "With care, for it may be changed",
+      "As a lie told on purpose",
+      "As a modern invention"
+     ],
+     "bonne": 1,
+     "explication": "He wrote in Greek, for Greek readers."
+    }
+   ],
+   "etapes": [
+    "The Pyramid Texts are carved for King Unas",
+    "Spells are written on Middle Kingdom coffins",
+    "Plutarch writes down the story of Osiris",
+    "The last known hieroglyphs are carved at Philae",
+    "Champollion announces the key to the script"
+   ]
+  },
+  "temples-and-priests": {
+   "q": [
+    {
+     "q": "What does the priest do as he leaves the shrine?",
+     "choix": [
+      "He sings to the crowd",
+      "He puts out the sun lamp of Ra",
+      "He wipes away his footprints",
+      "He takes the statue home"
+     ],
+     "bonne": 2,
+     "explication": "The room must be left pure and undisturbed."
+    },
+    {
+     "q": "What were the carved ears for?",
+     "choix": [
+      "To show that priests were spying",
+      "To mark the kitchen door",
+      "To honour dead musicians",
+      "To help the god hear prayers"
+     ],
+     "bonne": 3,
+     "explication": "People could pray there without entering the inner rooms."
+    },
+    {
+     "q": "How could a carried statue answer a question?",
+     "choix": [
+      "By its movement",
+      "By writing on papyrus",
+      "By a voice from the sky",
+      "By changing colour"
+     ],
+     "bonne": 0,
+     "explication": "In processions, a movement could be read as yes or no."
+    },
+    {
+     "q": "How does Herodotus describe the priests?",
+     "choix": [
+      "Bearded and dressed in fur",
+      "Shaved, clean and dressed in linen",
+      "Silent and always armed",
+      "Painted green from head to foot"
+     ],
+     "bonne": 1,
+     "explication": "Purity was a condition for serving the god."
+    },
+    {
+     "q": "What do scholars debate about the Report of Wenamun?",
+     "choix": [
+      "Whether it is fact or fiction",
+      "Whether Byblos existed",
+      "Whether cedar is a kind of wood",
+      "Whether Amun had a temple"
+     ],
+     "bonne": 0,
+     "explication": "It has the form of an official report but the style of a tale."
+    }
+   ],
+   "etapes": [
+    "The priest breaks the seal of the shrine at dawn",
+    "He greets the god and burns incense",
+    "He cleans and dresses the statue",
+    "He offers food to the god",
+    "He closes the shrine and wipes away his footprints"
+   ]
+  },
+  "egyptian-festivals": {
+   "q": [
+    {
+     "q": "When in the year did Opet take place?",
+     "choix": [
+      "At the harvest",
+      "During the flood",
+      "On the longest night",
+      "Only when a king died"
+     ],
+     "bonne": 1,
+     "explication": "Farmers could not work the fields at that time."
+    },
+    {
+     "q": "What happened to the length of Opet over time?",
+     "choix": [
+      "It grew from 11 to 27 days",
+      "It shrank to a single hour",
+      "It stayed at 11 days",
+      "It became a whole year"
+     ],
+     "bonne": 0,
+     "explication": "The feast became longer during the New Kingdom."
+    },
+    {
+     "q": "Why are the details of the king's meeting with Amun uncertain?",
+     "choix": [
+      "The temple was never finished",
+      "Herodotus was asked to stay silent",
+      "The walls do not explain them",
+      "Nobody believed in it"
+     ],
+     "bonne": 2,
+     "explication": "The scenes show boats and offerings instead."
+    },
+    {
+     "q": "What did the people of Sais do, according to Herodotus?",
+     "choix": [
+      "They fasted for a month",
+      "They sailed to Karnak",
+      "They buried their boats",
+      "They burned lamps all night"
+     ],
+     "bonne": 3,
+     "explication": "The lights stood around the houses."
+    },
+    {
+     "q": "What can we say about the modern boat feast in Luxor and Opet?",
+     "choix": [
+      "It is exactly the same ritual",
+      "It was invented by Thutmose III",
+      "The link is attractive but hard to prove",
+      "It honours Khonsu under his old name"
+     ],
+     "bonne": 2,
+     "explication": "Similar customs do not always share one origin."
+    }
+   ],
+   "etapes": [
+    "The boat of Amun is lifted at Karnak",
+    "The procession travels to Luxor",
+    "The gods enter Luxor temple",
+    "The king meets Amun away from the crowd",
+    "The gods go back to Karnak"
+   ]
+  },
+  "akhenaten-and-aten": {
+   "q": [
+    {
+     "q": "What did the king's first name, Amenhotep, mean?",
+     "choix": [
+      "Horizon of the Aten",
+      "Son of the scribe",
+      "Lord of the two rivers",
+      "Amun is satisfied"
+     ],
+     "bonne": 3,
+     "explication": "He gave it up in about his fifth year as king."
+    },
+    {
+     "q": "Where was the Great Hymn carved?",
+     "choix": [
+      "On the Rosetta Stone",
+      "In the pyramid of Unas",
+      "In the tomb of Ay",
+      "In Luxor temple"
+     ],
+     "bonne": 2,
+     "explication": "Ay was a courtier with a tomb at Amarna."
+    },
+    {
+     "q": "What does the hymn leave out?",
+     "choix": [
+      "The light of the sun",
+      "The battle with Apophis",
+      "The chick in the egg",
+      "The languages of different peoples"
+     ],
+     "bonne": 1,
+     "explication": "It also says nothing of Osiris or a family of gods."
+    },
+    {
+     "q": "Which biblical text does the hymn resemble in places?",
+     "choix": [
+      "Psalm 104",
+      "The story of Noah",
+      "The book of Job",
+      "The Ten Commandments"
+     ],
+     "bonne": 0,
+     "explication": "How the resemblance came about is debated."
+    },
+    {
+     "q": "What do scholars disagree about?",
+     "choix": [
+      "Whether Amarna ever existed",
+      "Whether Nefertiti was his wife",
+      "Whether the Aten was the sun",
+      "Whether this was true monotheism"
+     ],
+     "bonne": 3,
+     "explication": "He may have worshipped one god without denying the others."
+    }
+   ],
+   "etapes": [
+    "Amenhotep IV becomes king",
+    "He changes his name to Akhenaten",
+    "The court moves to Akhetaten",
+    "Akhenaten dies",
+    "Tutankhamun restores the old cults"
+   ]
+  },
+  "sacred-animals": {
+   "q": [
+    {
+     "q": "Where were the Apis bulls buried?",
+     "choix": [
+      "In the Valley of the Kings",
+      "In the Serapeum at Saqqara",
+      "Under the temple of Philae",
+      "In the harbour of Byblos"
+     ],
+     "bonne": 1,
+     "explication": "Mariette explored these underground galleries from 1850."
+    },
+    {
+     "q": "How many Apis bulls were there at one time?",
+     "choix": [
+      "Seven",
+      "Twelve",
+      "One",
+      "Forty-two"
+     ],
+     "bonne": 2,
+     "explication": "A new calf with the right marks was sought after a death."
+    },
+    {
+     "q": "Which bird belongs to Thoth?",
+     "choix": [
+      "The ibis",
+      "The falcon",
+      "The vulture",
+      "The goose"
+     ],
+     "bonne": 0,
+     "explication": "Its curved bill suits the lord of writing."
+    },
+    {
+     "q": "Who may have spread the tale of the stabbed bull?",
+     "choix": [
+      "Soldiers of Alexander",
+      "The sons of Khufu",
+      "Farmers who came from Nubia",
+      "Priests who disliked Cambyses"
+     ],
+     "bonne": 3,
+     "explication": "A hostile source can shape what a historian writes."
+    },
+    {
+     "q": "Why did visitors buy animal mummies?",
+     "choix": [
+      "As food for the journey",
+      "As gifts for the gods",
+      "As toys for children",
+      "As payment for taxes"
+     ],
+     "bonne": 1,
+     "explication": "Cats went to Bastet and ibises to Thoth, for example."
+    }
+   ],
+   "etapes": [
+    "The old Apis dies and is mourned",
+    "The bull is embalmed",
+    "The bull is buried in the Serapeum",
+    "Priests search for a calf with the right marks",
+    "The new Apis is welcomed at Memphis"
+   ]
+  }
+ },
+ "p": [
+  {
+   "id": "ra-three-names",
+   "t": "I am Khepera in the morning, and Ra at the time of his culmination, and Temu in the evening.",
+   "qui": "Ra",
+   "a": [
+    "Ptah",
+    "Amun",
+    "Horus"
+   ],
+   "ctx": "Bitten by a snake, he recites his titles but still hides his secret name. Khepera and Temu are Khepri and Atum.",
+   "src": "Turin papyrus, Legend of Ra and Isis, tr. Budge, Legends of the Gods",
+   "lien": "histoire-ra-secret-name"
+  },
+  {
+   "id": "ra-colder-than-water",
+   "t": "I am colder than water, I am hotter than fire, all my members sweat, I myself quake, mine eye is unsteady.",
+   "qui": "Ra",
+   "a": [
+    "Osiris",
+    "Set",
+    "Khonsu"
+   ],
+   "ctx": "To the gods around him, as snake poison burns through his body.",
+   "src": "Turin papyrus, Legend of Ra and Isis, tr. Budge, Legends of the Gods",
+   "lien": "histoire-ra-secret-name"
+  },
+  {
+   "id": "ra-weary",
+   "t": "I live, but my heart hath become exceedingly weary with existence with them",
+   "qui": "Ra",
+   "a": [
+    "Geb",
+    "Shu",
+    "Thoth"
+   ],
+   "ctx": "An old king of the gods explains why he will leave the earth, and humankind, behind.",
+   "src": "Book of the Heavenly Cow, tomb of Seti I, tr. Budge, Legends of the Gods",
+   "lien": "lecon-eye-of-ra"
+  },
+  {
+   "id": "nun-to-ra",
+   "t": "Thou art the god who art greater than he who made thee, thou art the sovereign of those who were created with thee",
+   "qui": "Nun",
+   "a": [
+    "Osiris",
+    "Set",
+    "Khnum"
+   ],
+   "ctx": "The oldest of the gods answers the sun, who has asked for advice against human rebels.",
+   "src": "Book of the Heavenly Cow, tomb of Seti I, tr. Budge, Legends of the Gods",
+   "lien": "lecon-eye-of-ra"
+  },
+  {
+   "id": "hathor-sweet",
+   "t": "Thou hast made me to live, for when I gained the mastery over men and women it was sweet to my heart",
+   "qui": "Hathor",
+   "a": [
+    "Nephthys",
+    "Nut",
+    "Maat"
+   ],
+   "ctx": "The Eye of the sun returns from hunting the rebels in the desert.",
+   "src": "Book of the Heavenly Cow, tomb of Seti I, tr. Budge, Legends of the Gods",
+   "lien": "lecon-eye-of-ra"
+  },
+  {
+   "id": "isis-name",
+   "t": "Father, tell me thy name, for he who can utter his own name liveth.",
+   "qui": "Isis",
+   "a": [
+    "Tefnut",
+    "Sekhmet",
+    "Hathor"
+   ],
+   "ctx": "Offering a cure to the poisoned sun god, at a price.",
+   "src": "Turin papyrus, Legend of Ra and Isis, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "lecon-isis-the-magician"
+  },
+  {
+   "id": "isis-life-in-mouth",
+   "t": "There is life in my mouth. I am a woman well known in her town. I can destroy the devil of death by a spell which my father taught me.",
+   "qui": "Isis",
+   "a": [
+    "Serqet",
+    "Nephthys",
+    "Hathor"
+   ],
+   "ctx": "To a rich woman who shut her door on her, and whose child has now been stung.",
+   "src": "Metternich Stela, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "histoire-seven-scorpions"
+  },
+  {
+   "id": "isis-search",
+   "t": "I cannot see thee, and my heart weepeth for thee; my eyes follow thee about.",
+   "qui": "Isis",
+   "a": [
+    "Hathor",
+    "Nut",
+    "Sekhmet"
+   ],
+   "ctx": "A lament sung to a murdered husband, calling him back to his house.",
+   "src": "Lamentations of Isis and Nephthys, Berlin papyrus, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "histoire-weeping-sisters"
+  },
+  {
+   "id": "nephthys-lament",
+   "t": "Turn thou towards us thy face, O our Sovereign Lord. At the sight of thy face life cometh to our faces; turn not thou thy face from us.",
+   "qui": "Nephthys",
+   "a": [
+    "Tefnut",
+    "Neith",
+    "Bastet"
+   ],
+   "ctx": "The second mourner beside the bier, singing after the widow.",
+   "src": "Lamentations of Isis and Nephthys, Berlin papyrus, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "histoire-weeping-sisters"
+  },
+  {
+   "id": "isis-forgotten-marvel",
+   "t": "Wherefore have we come without doing a marvel for these children, that we may tell it to their father who has sent us?",
+   "qui": "Isis",
+   "a": [
+    "Ruddedet",
+    "Seshat",
+    "Mut"
+   ],
+   "ctx": "To her fellow goddesses, disguised as dancing girls, after three royal births.",
+   "src": "Papyrus Westcar, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-birth-of-three-kings"
+  },
+  {
+   "id": "thoth-heals",
+   "t": "I have come from the Boat of the Disk to heal Horus.",
+   "qui": "Thoth",
+   "a": [
+    "Anubis",
+    "Khonsu",
+    "Ptah"
+   ],
+   "ctx": "To a mother in the marshes, whose cry has stopped the boat of the sun.",
+   "src": "Metternich Stela, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "histoire-sting-of-horus"
+  },
+  {
+   "id": "thoth-verdict",
+   "t": "The heart of Osiris hath in very truth been weighed, and his soul hath stood as a witness for him; it hath been found true by trial in the Great Balance.",
+   "qui": "Thoth",
+   "a": [
+    "Anubis",
+    "Horus",
+    "Ra"
+   ],
+   "ctx": "Announcing the result to the gods. Every dead person is called \"Osiris\" here.",
+   "src": "Book of the Dead, Papyrus of Ani, Plate III, tr. Budge",
+   "lien": "lecon-weighing-of-the-heart"
+  },
+  {
+   "id": "horus-presents",
+   "t": "His heart is righteous coming forth from the balance, and it hath not sinned against god or goddess.",
+   "qui": "Horus",
+   "a": [
+    "Set",
+    "Thoth",
+    "Sobek"
+   ],
+   "ctx": "Leading a dead scribe by the hand to the throne of his father.",
+   "src": "Book of the Dead, Papyrus of Ani, Plate IV, tr. Budge",
+   "lien": "lecon-weighing-of-the-heart"
+  },
+  {
+   "id": "horus-horse",
+   "t": "Though the lion is the more serviceable creature to one who stands in need of help, yet is the horse more useful in overtaking and cutting off a flying enemy.",
+   "qui": "Horus",
+   "a": [
+    "Set",
+    "Anubis",
+    "Montu"
+   ],
+   "ctx": "A young prince answers his father, who has come back from the other world to train him.",
+   "src": "Plutarch, On Isis and Osiris, 19, English text in Budge, Legends of the Gods",
+   "lien": "lecon-horus-and-set"
+  },
+  {
+   "id": "anubis-door",
+   "t": "Dost thou know the name of this door to declare it unto me?",
+   "qui": "Anubis",
+   "a": [
+    "Osiris",
+    "Ptah",
+    "Khnum"
+   ],
+   "ctx": "Questioning a dead scribe at the entrance to the judgment hall.",
+   "src": "Book of the Dead, Papyrus of Ani, chapter 125, tr. Budge",
+   "lien": "lecon-weighing-of-the-heart"
+  },
+  {
+   "id": "sons-bones",
+   "t": "I have come to protect thee. I have collected thy bones, and I have gathered together thy members.",
+   "qui": "The Sons of Horus",
+   "a": [
+    "The Seven Hathors",
+    "The Ogdoad",
+    "Hu and Sia"
+   ],
+   "ctx": "Spoken by one of a group, the falcon-headed Qebehsenuef, beside a mummy.",
+   "src": "Book of the Dead, Papyrus of Ani, chapter 151, tr. Budge",
+   "lien": "histoire-sons-of-horus-jars"
+  },
+  {
+   "id": "neith-veil",
+   "t": "I am everything that has been, that is, and that shall be: and my veil no man hath raised.",
+   "qui": "Neith",
+   "a": [
+    "Maat",
+    "Nut",
+    "Mut"
+   ],
+   "ctx": "Carved on her statue at Sais, according to a Greek author who calls her Athena and says she is also Isis.",
+   "src": "Plutarch, On Isis and Osiris, 9, English text in Budge, Legends of the Gods",
+   "lien": "lecon-neith-sais"
+  },
+  {
+   "id": "khnum-knit",
+   "t": "My two hands grasped thee and knitted together thy body; I made thy members sound, and I gave thee thy heart.",
+   "qui": "Khnum",
+   "a": [
+    "Ptah",
+    "Hapi",
+    "Amun"
+   ],
+   "ctx": "To King Djoser, who stands before him during a seven-year famine.",
+   "src": "Famine Stela, Sehel Island, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "histoire-famine-stela"
+  },
+  {
+   "id": "khnum-hatshepsut",
+   "t": "Her form shall be more exalted than the gods, in her great dignity of King of Upper and Lower Egypt.",
+   "qui": "Khnum",
+   "a": [
+    "Thoth",
+    "Amun",
+    "Sobek"
+   ],
+   "ctx": "The maker of bodies accepts an order: to shape a daughter who will be king.",
+   "src": "Birth reliefs, Deir el-Bahari, tr. Breasted, Ancient Records of Egypt II, § 201",
+   "lien": "histoire-divine-birth-hatshepsut"
+  },
+  {
+   "id": "amun-rays",
+   "t": "I have commanded for thee that they should hear thy roarings, and run away into holes in the ground.",
+   "qui": "Amun",
+   "a": [
+    "Ptah",
+    "Khnum",
+    "Osiris"
+   ],
+   "ctx": "To the conquering king Thutmose III, in his temple at Karnak.",
+   "src": "Poetical Stela of Thutmose III, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "lecon-amun-thebes"
+  },
+  {
+   "id": "sphinx-sand",
+   "t": "The sand of this desert upon which I am, has reached me",
+   "qui": "The Great Sphinx",
+   "a": [
+    "Apis",
+    "Bennu",
+    "The Undying Serpent"
+   ],
+   "ctx": "In a dream, to a prince asleep at midday in the shadow of a huge statue.",
+   "src": "Dream Stela of Thutmose IV, Giza, tr. Breasted, Ancient Records of Egypt II, § 815",
+   "lien": "histoire-dream-of-the-sphinx"
+  },
+  {
+   "id": "hathors-fate",
+   "t": "She will die a sharp death.",
+   "qui": "The Seven Hathors",
+   "a": [
+    "The Sons of Horus",
+    "The Ogdoad",
+    "Hu and Sia"
+   ],
+   "ctx": "With one mouth, on seeing the wife the gods have just made for Bata.",
+   "src": "Papyrus d'Orbiney, tr. Petrie, Egyptian Tales II",
+   "lien": "histoire-two-brothers"
+  },
+  {
+   "id": "meskhenet-king",
+   "t": "This is a king who shall reign over all the land.",
+   "qui": "Meskhenet",
+   "a": [
+    "Tefnut",
+    "Sekhmet",
+    "Neith"
+   ],
+   "ctx": "Said over each of three newborn boys, by the goddess who fixes destiny at birth.",
+   "src": "Papyrus Westcar, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-birth-of-three-kings"
+  },
+  {
+   "id": "khufu-head",
+   "t": "Is it true, that which men say, that thou canst restore the head which is smitten off?",
+   "qui": "Khufu",
+   "a": [
+    "Menes",
+    "Akhenaten",
+    "Ramesses II"
+   ],
+   "ctx": "A king tests a very old magician brought to his palace.",
+   "src": "Papyrus Westcar, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-djedi-magician"
+  },
+  {
+   "id": "djedi-not-a-man",
+   "t": "Let it not be a man, O king, my lord; behold we do not even thus to our cattle.",
+   "qui": "Djedi",
+   "a": [
+    "Imhotep",
+    "Setna",
+    "Sinuhe"
+   ],
+   "ctx": "When the king offers a prisoner to try his magic on.",
+   "src": "Papyrus Westcar, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-djedi-magician"
+  },
+  {
+   "id": "djedi-called",
+   "t": "He who is called it is that comes; the king calls me, and behold I come",
+   "qui": "Djedi",
+   "a": [
+    "Wenamun",
+    "Khunanup",
+    "Imhotep"
+   ],
+   "ctx": "His answer when the king asks why he has never seen him before.",
+   "src": "Papyrus Westcar, tr. Petrie, Egyptian Tales I",
+   "lien": "lecon-westcar-magicians"
+  },
+  {
+   "id": "ruddedet-servant",
+   "t": "It is because of this little wretch that was in the house; behold she went out saying, 'I will go and tell it.'",
+   "qui": "Ruddedet",
+   "a": [
+    "Tabubu",
+    "Queen Aso",
+    "Hatshepsut"
+   ],
+   "ctx": "Head on her knees, a mother fears that her maid will betray her sons to the king.",
+   "src": "Papyrus Westcar, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-birth-of-three-kings"
+  },
+  {
+   "id": "peasant-voice",
+   "t": "You beat me, you steal my goods, and now would take away even my voice",
+   "qui": "Khunanup",
+   "a": [
+    "Bata",
+    "Wenamun",
+    "Sinuhe"
+   ],
+   "ctx": "To the man who has taken his donkeys and tells him to keep quiet.",
+   "src": "The Eloquent Peasant, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-eloquent-peasant"
+  },
+  {
+   "id": "peasant-orphan",
+   "t": "For thou art the orphan's father, the widow's husband, The desolate woman's brother, the garment of the motherless.",
+   "qui": "Khunanup",
+   "a": [
+    "Sinuhe",
+    "Setna",
+    "Anpu"
+   ],
+   "ctx": "Pleading for justice before the high steward.",
+   "src": "The Eloquent Peasant, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-eloquent-peasant"
+  },
+  {
+   "id": "sinuhe-thirst",
+   "t": "This is the taste of death.",
+   "qui": "Sinuhe",
+   "a": [
+    "Wenamun",
+    "Khunanup",
+    "Bata"
+   ],
+   "ctx": "His throat dry, a fugitive nearly dies of thirst in the desert.",
+   "src": "The Tale of Sinuhe, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-sinuhe"
+  },
+  {
+   "id": "sinuhe-home",
+   "t": "How great a thing is it that my body should be embalmed in the land where I was born!",
+   "qui": "Sinuhe",
+   "a": [
+    "Wenamun",
+    "The Doomed Prince",
+    "Naneferkaptah"
+   ],
+   "ctx": "Rich but old in a foreign country, he writes to the king of Egypt.",
+   "src": "The Tale of Sinuhe, tr. Petrie, Egyptian Tales I",
+   "lien": "histoire-sinuhe"
+  },
+  {
+   "id": "bata-prayer",
+   "t": "My good Lord! Thou art he who divides the evil from the good.",
+   "qui": "Bata",
+   "a": [
+    "Anpu",
+    "Setna",
+    "The Doomed Prince"
+   ],
+   "ctx": "Crying out to the sun god as a man with a knife runs after him.",
+   "src": "Papyrus d'Orbiney, tr. Petrie, Egyptian Tales II",
+   "lien": "histoire-two-brothers"
+  },
+  {
+   "id": "bata-soul",
+   "t": "I shall draw out my soul, and I shall put it upon the top of the flowers of the acacia",
+   "qui": "Bata",
+   "a": [
+    "Naneferkaptah",
+    "Djedi",
+    "Si-Osire"
+   ],
+   "ctx": "To his brother across the water, before leaving for a far valley.",
+   "src": "Papyrus d'Orbiney, tr. Petrie, Egyptian Tales II",
+   "lien": "histoire-two-brothers"
+  },
+  {
+   "id": "prince-dog",
+   "t": "I am not going to kill my dog, which I have brought up from when it was small.",
+   "qui": "The Doomed Prince",
+   "a": [
+    "Bata",
+    "Anpu",
+    "Setna"
+   ],
+   "ctx": "To his wife, who has just learned which three creatures threaten his life.",
+   "src": "Papyrus Harris 500, tr. Petrie, Egyptian Tales II",
+   "lien": "histoire-doomed-prince"
+  },
+  {
+   "id": "wenamun-birds",
+   "t": "Consider the kashu birds that fly to Egypt again and again! And consider how they flock to the cool water brooks! Until the coming of whom must I remain cast aside hither?",
+   "qui": "Wenamun",
+   "a": [
+    "Sinuhe",
+    "Setna",
+    "The Doomed Prince"
+   ],
+   "ctx": "In tears on the beach at Byblos, as ships close in to stop him leaving.",
+   "src": "The Journey of Wenamun, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "histoire-wenamun"
+  },
+  {
+   "id": "wenamun-sea",
+   "t": "there is not a single boat that floateth that doth not belong to Amen. To him belong the sea and the cedars of Lebanon",
+   "qui": "Wenamun",
+   "a": [
+    "Sinuhe",
+    "Djedi",
+    "Imhotep"
+   ],
+   "ctx": "A robbed envoy argues with the prince of Byblos over the price of timber. Amen is Amun.",
+   "src": "The Journey of Wenamun, tr. Budge, The Literature of the Ancient Egyptians",
+   "lien": "histoire-wenamun"
+  },
+  {
+   "id": "setna-force",
+   "t": "Give me the book which I see between you and Na-nefer-ka-ptah; for if you do not I will take it by force.",
+   "qui": "Setna",
+   "a": [
+    "Si-Osire",
+    "Anpu",
+    "Imhotep"
+   ],
+   "ctx": "A prince inside a tomb, speaking to the ghost of a dead woman.",
+   "src": "First Tale of Setna, tr. Petrie, Egyptian Tales II",
+   "lien": "histoire-setna-book-of-thoth"
+  },
+  {
+   "id": "nanefer-stick",
+   "t": "Do not let your heart be sad; I will make him bring back this book, with a forked stick in his hand, and a fire-pan on his head.",
+   "qui": "Naneferkaptah",
+   "a": [
+    "Djedi",
+    "Si-Osire",
+    "Khufu"
+   ],
+   "ctx": "A dead man comforts his wife after a thief has robbed their tomb.",
+   "src": "First Tale of Setna, tr. Petrie, Egyptian Tales II",
+   "lien": "histoire-setna-book-of-thoth"
+  },
+  {
+   "id": "tabubu-priestess",
+   "t": "I am a priestess, no mean person am I.",
+   "qui": "Tabubu",
+   "a": [
+    "Ruddedet",
+    "Queen Aso",
+    "Hatshepsut"
+   ],
+   "ctx": "Her reply to a prince who offered gold for an hour with her.",
+   "src": "First Tale of Setna, tr. Griffith, Stories of the High Priests of Memphis",
+   "lien": "lecon-setna-and-the-book"
+  },
+  {
+   "id": "siosire-letter",
+   "t": "I shall be able to read the letter that was brought to Egypt without opening it, and to find what is written upon it without breaking its seal.",
+   "qui": "Si-Osire",
+   "a": [
+    "Djedi",
+    "Imhotep",
+    "Naneferkaptah"
+   ],
+   "ctx": "A twelve-year-old laughs at the problem that has sent his father to bed.",
+   "src": "Second Tale of Setna, tr. Griffith, Stories of the High Priests of Memphis",
+   "lien": "histoire-sealed-letter"
+  },
+  {
+   "id": "hatshepsut-obelisks",
+   "t": "I sat in the palace, I remembered him who fashioned me, my heart led me to make for him two obelisks",
+   "qui": "Hatshepsut",
+   "a": [
+    "Tabubu",
+    "Ruddedet",
+    "Queen Aso"
+   ],
+   "ctx": "Explaining a gift to Amun, on the base of a monument at Karnak.",
+   "src": "Karnak obelisk inscription, tr. Breasted, Ancient Records of Egypt II, § 317",
+   "lien": "histoire-divine-birth-hatshepsut"
+  },
+  {
+   "id": "akhenaten-landmark",
+   "t": "I shall not pass beyond it toward the south, forever and ever.",
+   "qui": "Akhenaten",
+   "a": [
+    "Khufu",
+    "Ramesses II",
+    "Menes"
+   ],
+   "ctx": "An oath at the edge of the new city he has founded for his god.",
+   "src": "Boundary Stelae of Amarna, tr. Breasted, Ancient Records of Egypt II, § 962",
+   "lien": "lecon-akhenaten-and-aten"
+  },
+  {
+   "id": "ramesses-alone",
+   "t": "I charged all countries, while I was alone, my infantry and my chariotry having forsaken me.",
+   "qui": "Ramesses II",
+   "a": [
+    "Khufu",
+    "Menes",
+    "Akhenaten"
+   ],
+   "ctx": "His own account of a battle against the Hittites.",
+   "src": "Record of the Battle of Kadesh, tr. Breasted, Ancient Records of Egypt III, § 327",
+   "lien": "histoire-amun-at-kadesh"
+  },
+  {
+   "id": "cambyses-apis",
+   "t": "O ye wretched creatures, are gods born such as this, with blood and flesh, and sensible of the stroke of iron weapons?",
+   "qui": "Cambyses",
+   "a": [
+    "Akhenaten",
+    "Menes",
+    "Khufu"
+   ],
+   "ctx": "A foreign conqueror mocks the priests after stabbing the sacred bull Apis.",
+   "src": "Herodotus, Histories, III.29, tr. Macaulay",
+   "lien": "histoire-apis-and-cambyses"
+  }
+ ]
+}

@@ -1,0 +1,691 @@
+{
+ "monstres": [
+  {
+   "id": "serpent-of-the-ka",
+   "p": "nile",
+   "xy": [
+    2690,
+    3170
+   ],
+   "r": "Somewhere on the Red Sea there is an island that is not on any chart. Its only neighbour is a voice like thunder.",
+   "t": "Trees crack, the ground shakes. A golden serpent with a long beard bends over you and asks, for the third time, who brought you here.",
+   "q": [
+    {
+     "q": "What are his eyebrows made of?",
+     "c": [
+      "Real lapis lazuli",
+      "Green malachite",
+      "Beaten silver"
+     ]
+    },
+    {
+     "q": "What killed the rest of his family?",
+     "c": [
+      "A falling star",
+      "A great wave",
+      "A crocodile"
+     ]
+    },
+    {
+     "q": "What does he say will happen to his island?",
+     "c": [
+      "It will sink under the waves",
+      "It will burn",
+      "A king will conquer it"
+     ]
+    }
+   ],
+   "f": "He wishes you a safe journey home, little one. When you look back, there is only water.",
+   "s": "Tale of the Shipwrecked Sailor, P. Hermitage 1115"
+  },
+  {
+   "id": "great-cat-of-heliopolis",
+   "p": "nile",
+   "xy": [
+    905,
+    1800
+   ],
+   "r": "In the city of the sun, something is sharpening a knife under a tree. It has whiskers.",
+   "t": "A cat as big as a house sits beside the ished tree, one paw on a serpent, a knife in the other. It has not decided yet whether you are a serpent.",
+   "q": [
+    {
+     "q": "Who is the Great Cat, according to the text itself?",
+     "c": [
+      "Ra",
+      "Bastet",
+      "Anubis"
+     ]
+    },
+    {
+     "q": "Beside which tree does it fight?",
+     "c": [
+      "The ished tree of Heliopolis",
+      "A fig tree in Memphis",
+      "The cedar of Byblos"
+     ]
+    },
+    {
+     "q": "In which book do we read about it?",
+     "c": [
+      "The Book of the Dead",
+      "The Book of Gates",
+      "The Contendings of Horus and Set"
+     ]
+    }
+   ],
+   "f": "The cat yawns, and lets you go. A knife is a strange thing to see in a paw.",
+   "s": "Book of the Dead, chapter 17"
+  },
+  {
+   "id": "gengen-wer",
+   "p": "nile",
+   "xy": [
+    1180,
+    1690
+   ],
+   "r": "Before the first word there was a honk. The one who made it is still near the city of Thoth, and still sitting on something.",
+   "t": "A goose the size of a temple guards one egg. In this silence, you can hear it breathing.",
+   "q": [
+    {
+     "q": "What does Gengen-Wer mean?",
+     "c": [
+      "The Great Honker",
+      "The Golden Wing",
+      "The Mother of Eggs"
+     ]
+    },
+    {
+     "q": "In chapter 54 of the Book of the Dead, what does the dead person ask for?",
+     "c": [
+      "Air to breathe",
+      "Bread and beer",
+      "A boat"
+     ]
+    },
+    {
+     "q": "In a hymn from Leiden, which god cackles like her and breaks the first silence?",
+     "c": [
+      "Amun",
+      "Set",
+      "Ptah"
+     ]
+    }
+   ],
+   "f": "She settles back on the egg. You leave on tiptoe. It is the only egg of its kind.",
+   "s": "Book of the Dead, chapters 54 and 56; Coffin Texts, spell 223; Hymn to Amun, P. Leiden I 350"
+  },
+  {
+   "id": "winged-snakes",
+   "p": "nile",
+   "xy": [
+    1730,
+    1000
+   ],
+   "r": "East of Buto, in a narrow pass, a Greek traveller found heaps and heaps of small spines.",
+   "t": "Something hisses above you, not below. Snakes with the wings of bats are coming over the pass, just as they do every spring.",
+   "q": [
+    {
+     "q": "Which birds stop them at the border?",
+     "c": [
+      "Ibises",
+      "Falcons",
+      "Vultures"
+     ]
+    },
+    {
+     "q": "Which author went to see their bones?",
+     "c": [
+      "Herodotus",
+      "Homer",
+      "Plato"
+     ]
+    },
+    {
+     "q": "What are their wings like, in his account?",
+     "c": [
+      "The wings of a bat",
+      "The wings of a goose",
+      "The wings of a bee"
+     ]
+    }
+   ],
+   "f": "The ibises arrive, and the sky is empty again. Nobody has found out what bones he was really shown.",
+   "s": "Herodotus, Histories 2.75-76 (a Greek account; no Egyptian text is known to tell it)",
+   "nom": "The Winged Snakes"
+  },
+  {
+   "id": "sag-of-beni-hasan",
+   "p": "nile",
+   "xy": [
+    1440,
+    1650
+   ],
+   "r": "In a painted tomb above the river, hunters chase gazelles, hares, and one animal that nobody has ever met.",
+   "t": "It has the head of a hawk, the front of a lion and the back of a horse. Its tail ends in a flower. It looks as surprised as you are.",
+   "q": [
+    {
+     "q": "What grows at the end of its tail?",
+     "c": [
+      "A lotus",
+      "A snake's head",
+      "An ear of barley"
+     ]
+    },
+    {
+     "q": "Where was it painted?",
+     "c": [
+      "In a tomb at Beni Hasan",
+      "In the tomb of Tutankhamun",
+      "On the pyramid of Khufu"
+     ]
+    },
+    {
+     "q": "Which story do the Egyptians tell about it?",
+     "c": [
+      "None has survived",
+      "It pulls the sun's boat",
+      "It raised the young Horus"
+     ]
+    }
+   ],
+   "f": "It trots away with its flower in the air. We know its name, and nothing else at all.",
+   "s": "Tomb of Baqet III, Beni Hasan (P. E. Newberry, Beni Hasan II, pl. IV)"
+  },
+  {
+   "id": "long-necked-beasts",
+   "p": "nile",
+   "xy": [
+    1610,
+    2335
+   ],
+   "r": "South of Esna, in one of the oldest cities in Egypt, two animals were found tied together by the neck. They were made of stone.",
+   "t": "Two lionesses walk up to you. Their heads arrive long before their feet.",
+   "q": [
+    {
+     "q": "On which famous object do their necks cross?",
+     "c": [
+      "The Narmer Palette",
+      "The Rosetta Stone",
+      "The mask of Tutankhamun"
+     ]
+    },
+    {
+     "q": "What do their crossed necks frame there?",
+     "c": [
+      "A round hollow for grinding make-up",
+      "A throne",
+      "A list of kings"
+     ]
+    },
+    {
+     "q": "What did the Egyptians call them?",
+     "c": [
+      "Nobody knows",
+      "Serpopards",
+      "Sphinxes"
+     ]
+    }
+   ],
+   "f": "Their keepers pull on the ropes. \"Serpopard\" is a modern word. The old one is lost.",
+   "s": "Narmer Palette, Cairo JE 32169; Oxford Palette, Ashmolean Museum",
+   "nom": "The Long-Necked Beasts"
+  },
+  {
+   "id": "tutu-of-kellis",
+   "p": "nile",
+   "xy": [
+    1015,
+    2240
+   ],
+   "r": "Far out in the western desert, one temple belongs to the master of all bad dreams. He is on your side. Probably.",
+   "t": "A sphinx strides out of the dark and turns its face to look straight at you. Its tail is looking at you too.",
+   "q": [
+    {
+     "q": "What is his tail?",
+     "c": [
+      "A living cobra",
+      "A lotus",
+      "A bundle of arrows"
+     ]
+    },
+    {
+     "q": "Over whom is he master?",
+     "c": [
+      "Demons",
+      "Fishermen",
+      "Bees"
+     ]
+    },
+    {
+     "q": "Who is his mother?",
+     "c": [
+      "Neith",
+      "Nephthys",
+      "Taweret"
+     ]
+    }
+   ],
+   "f": "He walks on, and the demons follow him in a line. Tonight you will sleep well.",
+   "s": "Temple of Tutu at Kellis, Dakhla Oasis; O. E. Kaper, The Egyptian God Tutu (2003)"
+  },
+  {
+   "id": "medjed",
+   "p": "duat",
+   "xy": [
+    1215,
+    2560
+   ],
+   "r": "In the house of Osiris lives someone whom nobody can see. His feet, however, are visible.",
+   "t": "A white shape stands in front of you. Two eyes, two feet, and no explanation.",
+   "q": [
+    {
+     "q": "What does he shoot from his eye?",
+     "c": [
+      "Rays of light",
+      "Arrows",
+      "Sand"
+     ]
+    },
+    {
+     "q": "In whose house does he live?",
+     "c": [
+      "Osiris's",
+      "Ra's",
+      "Set's"
+     ]
+    },
+    {
+     "q": "Which papyrus made him famous?",
+     "c": [
+      "The Greenfield Papyrus",
+      "The Westcar Papyrus",
+      "The Ebers Papyrus"
+     ]
+    }
+   ],
+   "f": "He goes back to being invisible. You can still see the feet.",
+   "s": "Book of the Dead, chapter 17; Greenfield Papyrus, British Museum EA 10554"
+  },
+  {
+   "id": "nehebkau",
+   "p": "duat",
+   "xy": [
+    820,
+    1880
+   ],
+   "r": "A snake with arms sits somewhere in the dark. He has eaten seven cobras, and says that he feels fine.",
+   "t": "A great serpent sits up on two human legs. He lifts two round jars with two human hands, and offers you one.",
+   "q": [
+    {
+     "q": "How many cobras did he swallow?",
+     "c": [
+      "Seven",
+      "Two",
+      "Forty-two"
+     ]
+    },
+    {
+     "q": "Who calmed him, with one fingernail?",
+     "c": [
+      "Atum",
+      "Isis",
+      "Sekhmet"
+     ]
+    },
+    {
+     "q": "In which court does he also sit?",
+     "c": [
+      "Among the forty-two judges",
+      "Among the gods of Olympus",
+      "In the court of Khufu"
+     ]
+    }
+   ],
+   "f": "You drink. It is good. He was a danger once, and now he feeds the dead.",
+   "s": "Pyramid Texts 229; Coffin Texts; Book of the Dead, chapter 125"
+  },
+  {
+   "id": "many-faced-serpent",
+   "p": "duat",
+   "xy": [
+    1830,
+    4330
+   ],
+   "r": "At midnight, at the lowest point of the night, five faces keep watch over one sleeper.",
+   "t": "The wall around the sleeping god begins to move. It has scales. It has five heads, and they all turn to you.",
+   "q": [
+    {
+     "q": "Whose body does it surround?",
+     "c": [
+      "The sun god's",
+      "Set's",
+      "Khufu's"
+     ]
+    },
+    {
+     "q": "In which hour of the Amduat does it lie there?",
+     "c": [
+      "The sixth",
+      "The first",
+      "The twelfth"
+     ]
+    },
+    {
+     "q": "What sits on the head of the sleeper?",
+     "c": [
+      "A scarab beetle",
+      "A falcon",
+      "A frog"
+     ]
+    }
+   ],
+   "f": "Five heads go down again, one after the other. The sun sleeps on, and so begins tomorrow.",
+   "s": "Amduat, sixth hour"
+  },
+  {
+   "id": "apshait",
+   "p": "duat",
+   "xy": [
+    2220,
+    1540
+   ],
+   "r": "You hear very small teeth, or something like teeth. The dead cannot stand that sound.",
+   "t": "It is a beetle. It is a very large beetle. Its lips are already open.",
+   "q": [
+    {
+     "q": "Which god does the dead person claim to be, to chase it away?",
+     "c": [
+      "Khnum",
+      "Thoth",
+      "Hapi"
+     ]
+    },
+    {
+     "q": "What does it do to the dead?",
+     "c": [
+      "It gnaws their bodies",
+      "It steals their names",
+      "It blows out their lamps"
+     ]
+    },
+    {
+     "q": "How does the dead person fight it in some of the pictures?",
+     "c": [
+      "With a spear",
+      "With a net",
+      "With a lamp"
+     ]
+    }
+   ],
+   "f": "\"Away from me!\" It works on beetles too. Some scholars see a cockroach in it.",
+   "s": "Book of the Dead, chapter 36"
+  },
+  {
+   "id": "eternal-devourer",
+   "p": "duat",
+   "xy": [
+    1690,
+    3110
+   ],
+   "r": "At a bend of the Lake of Fire, a dog's face is waiting for its dinner. It prefers hearts.",
+   "t": "The smoke opens. You see the face of a hound, with the eyebrows of a man. The prayers were right to be afraid.",
+   "q": [
+    {
+     "q": "What is his name, in one answer of the text?",
+     "c": [
+      "Devourer for millions of years",
+      "Lord of the winepress",
+      "Bull of the baboons"
+     ]
+    },
+    {
+     "q": "Beside which lake does he keep watch?",
+     "c": [
+      "The Lake of Fire",
+      "Lake Moeris",
+      "The lake of Snefru"
+     ]
+    },
+    {
+     "q": "Which god is asked for protection against him?",
+     "c": [
+      "Ra-Atum",
+      "Hapi",
+      "Min"
+     ]
+    }
+   ],
+   "f": "He looks at your heart, sniffs, and lets it go. The text says that nobody can see him. Lucky you.",
+   "s": "Book of the Dead, chapter 17"
+  },
+  {
+   "id": "demons-with-knives",
+   "p": "duat",
+   "xy": [
+    1330,
+    2100
+   ],
+   "r": "Seven gates stand before the house of Osiris. At each of them, three people would like to know if you know their names.",
+   "t": "A hare, a serpent and a crocodile block the gate. All three are sitting down. All three have knives.",
+   "q": [
+    {
+     "q": "What must you know to pass them?",
+     "c": [
+      "Their names",
+      "Their ages",
+      "The way back"
+     ]
+    },
+    {
+     "q": "Which head does one of the guards of the first gate have?",
+     "c": [
+      "A hare's",
+      "A bear's",
+      "A swan's"
+     ]
+    },
+    {
+     "q": "Do these guards serve Apophis?",
+     "c": [
+      "No, they protect the house of Osiris",
+      "Yes, all of them",
+      "Only at midnight"
+     ]
+    }
+   ],
+   "f": "You say the names. The knives go down. They were never angry, only careful.",
+   "s": "Book of the Dead, chapter 147 (Papyrus of Ani, British Museum EA 10470)"
+  },
+  {
+   "id": "gate-serpent-flame-face",
+   "p": "duat",
+   "xy": [
+    880,
+    2720
+   ],
+   "r": "Between two hours of the night there is a door, and behind the door a snake that stands on its tail.",
+   "t": "A serpent as tall as the gate rears up on its tail. Its face lights the whole wall.",
+   "q": [
+    {
+     "q": "What does its name, Teka-hra, mean?",
+     "c": [
+      "Flaming Face",
+      "Long Tooth",
+      "Closed Door"
+     ]
+    },
+    {
+     "q": "In which book do serpents like this one guard every gate?",
+     "c": [
+      "The Book of Gates",
+      "The Westcar Papyrus",
+      "The Tale of Sinuhe"
+     ]
+    },
+    {
+     "q": "Whose boat must it let through?",
+     "c": [
+      "The boat of Ra",
+      "The boat of Charon",
+      "The boat of Wenamun"
+     ]
+    }
+   ],
+   "f": "The serpent bends, the door opens, and it closes behind you with a cry.",
+   "s": "Book of Gates"
+  }
+ ],
+ "quetes": [
+  {
+   "id": "notebook-of-herodotus",
+   "p": "nile",
+   "nom": "A Tourist's Notebook",
+   "xy": [
+    620,
+    3260
+   ],
+   "intro": "A notebook in Greek lies half buried in the sand. The owner asked everyone everything, and believed about half of it.",
+   "fin": "Five stops with the first great travel writer. He was sometimes wrong, but he usually said who told him.",
+   "s": "Herodotus, Histories 2.28, 2.60, 2.62, 2.156 and 3.27-29",
+   "e": [
+    {
+     "l": "elephantine",
+     "d": "I am an island at the edge of Egypt. A scribe swore that the Nile comes out of two mountains next to me. He may have been joking.",
+     "t": "The mountains were called Crophi and Mophi. Herodotus says that the scribe did not seem serious."
+    },
+    {
+     "l": "memphis",
+     "d": "A foreign king stabbed my bull, and laughed.",
+     "t": "The king was Cambyses, and the bull was Apis. Egyptian records make scholars doubt the story."
+    },
+    {
+     "l": "bubastis",
+     "d": "Come by boat, come singing, and shout something rude at the towns on the way.",
+     "t": "More wine was drunk at this feast than in all the rest of the year, he says."
+    },
+    {
+     "l": "sais",
+     "d": "One night a year, I sleep with every lamp on.",
+     "t": "The lamps were saucers of oil and salt, with a wick floating on top. The goddess of the city is Neith."
+    },
+    {
+     "l": "chemmis",
+     "d": "They told him that I float. He stared at me for a long time.",
+     "t": "He never saw the island move. Here, they said, the young Horus was hidden from Set."
+    }
+   ]
+  },
+  {
+   "id": "beyond-the-black-land",
+   "p": "nile",
+   "nom": "Beyond the Black Land",
+   "xy": [
+    2830,
+    2140
+   ],
+   "intro": "An old sandal, a cedar chip, a grain of incense: someone came home from very far away, and dropped a few things.",
+   "fin": "The Egyptians called their country the Black Land, after its soil. These five roads all led out of it, and home again.",
+   "s": "Report of Wenamun; Taking of Joppa (P. Harris 500); Poem of Kadesh; Punt reliefs, Deir el-Bahari; Plutarch, Life of Alexander 26-27",
+   "e": [
+    {
+     "l": "byblos",
+     "d": "I sell wood. For twenty-nine days I told my customer to go away.",
+     "t": "Wenamun came to buy cedar for the boat of Amun, without the money. It had been stolen on the way."
+    },
+    {
+     "l": "joppa",
+     "d": "Two hundred baskets came in through my gate. I should have looked inside.",
+     "t": "Each basket hid a soldier. The trick was told long before anyone wrote down the tale of Ali Baba."
+    },
+    {
+     "l": "kadesh",
+     "d": "A king was alone here with his horses, his god, and a great many chariots.",
+     "t": "Ramesses II had the story carved on temple after temple. The Hittites told it differently."
+    },
+    {
+     "l": "siwa",
+     "d": "No water, no road, only sand. At the end, a god who answers by moving his boat.",
+     "t": "Alexander the Great came to ask a question. Nobody knows for certain what he was told."
+    },
+    {
+     "l": "punt",
+     "d": "My houses stand on legs. A woman who was king sent five ships to me for incense.",
+     "t": "The ships of Hatshepsut brought home living incense trees, with their roots in baskets."
+    }
+   ]
+  },
+  {
+   "id": "how-not-to-die-twice",
+   "p": "duat",
+   "nom": "How Not to Die Twice",
+   "xy": [
+    2560,
+    2120
+   ],
+   "intro": "A roll of papyrus, badly folded. The owner's name has been left blank. It is a guide for the newly dead, and tonight it is yours.",
+   "fin": "You have the names, the answers and a field to plough. The rest is eternity.",
+   "s": "Book of the Dead, chapters 109, 125, 126 and 147",
+   "e": [
+    {
+     "l": "rosetau",
+     "d": "I am made of sand, doors and darkness. My name means the mouth of the passages.",
+     "t": "It was also a name for the cemetery of Memphis, so the road of the dead began in a real place."
+    },
+    {
+     "l": "lake-of-fire",
+     "d": "Four baboons sit at my corners. They will burn away what you did wrong, if you ask politely.",
+     "t": "\"Come, then,\" the four baboons answer in the text. The dead are washed by fire here."
+    },
+    {
+     "l": "hall-of-two-truths",
+     "d": "Forty-two judges, one heart, one feather. Say what you have not done.",
+     "t": "\"I have not stolen\" is on the list. So is \"I have not made anyone weep.\""
+    },
+    {
+     "l": "field-of-reeds",
+     "d": "I am just like home, but the wheat is taller than you are.",
+     "t": "Five cubits, says the text: more than two and a half metres."
+    }
+   ]
+  },
+  {
+   "id": "five-hours-of-the-night",
+   "p": "duat",
+   "nom": "Five Hours of the Night",
+   "xy": [
+    430,
+    1180
+   ],
+   "intro": "Everyone knows where the sun goes in the evening. Nobody asks what it does all night. A small light is moving in the dark.",
+   "fin": "The sun is up again. It was never certain, the Egyptians thought, and that is why it was worth a prayer.",
+   "s": "Amduat, hours 1, 2, 5, 6 and 12",
+   "e": [
+    {
+     "l": "western-horizon",
+     "d": "Baboons open my doors in the evening, and an old god with a ram's head goes in.",
+     "t": "In the first hour nine baboons open the doors, and nine more sing."
+    },
+    {
+     "l": "wernes",
+     "d": "I am the green part of the night. There is grain here, and a wide river.",
+     "t": "The second hour is a land of fields. It does not last."
+    },
+    {
+     "l": "cave-of-sokar",
+     "d": "A falcon-headed god lives in me, on a snake. Not even the sun has ever seen him.",
+     "t": "The boat is pulled over the mound on a rope. Sokar stays in the dark below."
+    },
+    {
+     "l": "midnight-cave",
+     "d": "The sun finds something of his here, and it is his own body.",
+     "t": "The soul of the sun meets its body, and the light begins again. That is midnight."
+    },
+    {
+     "l": "eastern-horizon",
+     "d": "Go in by the tail, old. Come out by the mouth, young.",
+     "t": "In the twelfth hour the boat is dragged through a long serpent. At the other end it is morning."
+    }
+   ]
+  }
+ ]
+}

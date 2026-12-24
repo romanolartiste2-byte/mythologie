@@ -322,5 +322,329 @@
     "lien": "Both are a war among divine families at the start of the world, between two groups of gods.",
     "diff": "The Aesir-Vanir war ends in a truce, with hostages (Njord and Freyr to the Aesir) and a shared place among the gods. The Titanomachy ends in total victory for the Olympians, with the Titans imprisoned in Tartarus.",
     "source": "Voluspa 21-24; Prose Edda (Skaldskaparmal, Ynglinga saga 4); Hesiod, Theogony 617-735"
+  },
+  {
+    "id": "isis-demeter",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Isis",
+        "perso": "isis"
+      },
+      {
+        "m": "grecque",
+        "nom": "Demeter",
+        "perso": "demeter"
+      }
+    ],
+    "lien": "Herodotus says plainly that Isis is Demeter in Greek. Both are goddesses who wander in grief. In Plutarch, Isis nurses a queen's baby at Byblos and holds him in the fire to make him immortal, just as Demeter does at Eleusis.",
+    "diff": "Demeter looks for a living daughter, Isis for a murdered husband. Isis is above all a magician and the mother of a king. The scene with the baby is found only in Greek, so Plutarch or his source may have borrowed it from Demeter's hymn.",
+    "source": "Herodotus, Histories 2.59 and 2.156; Plutarch, On Isis and Osiris 15-16; Homeric Hymn to Demeter 231-274"
+  },
+  {
+    "id": "osiris-dionysus",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Osiris",
+        "perso": "osiris"
+      },
+      {
+        "m": "grecque",
+        "nom": "Dionysus",
+        "perso": "dionysus"
+      }
+    ],
+    "lien": "Herodotus reports that the Egyptians say Osiris is Dionysus. Plutarch agrees: both are linked to plants and moisture, both are torn apart in some stories, and both are honoured with processions.",
+    "diff": "Dionysus is a living god who arrives, dances and upsets cities. Osiris is a dead king who stays below and judges. The tearing apart of Dionysus belongs to one particular Greek tradition, not to his most common story.",
+    "source": "Herodotus, Histories 2.42, 2.48 and 2.144; Plutarch, On Isis and Osiris 13 and 34-35"
+  },
+  {
+    "id": "thoth-hermes",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Thoth",
+        "perso": "thoth"
+      },
+      {
+        "m": "grecque",
+        "nom": "Hermes",
+        "perso": "hermes"
+      }
+    ],
+    "lien": "The Greeks called Thoth Hermes, and his city became Hermopolis, \"city of Hermes\". Both are clever, speak for the gods and serve as go-betweens. The two later merged into Hermes Trismegistus.",
+    "diff": "Hermes is a runner, a thief and a guide of travellers. Thoth is a scribe and a judge's clerk who keeps the Moon and the calendar. He does not steal: he counts.",
+    "source": "Herodotus, Histories 2.67 and 2.138; Plato, Phaedrus 274c-275b; Plutarch, On Isis and Osiris 12"
+  },
+  {
+    "id": "horus-apollo",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Horus",
+        "perso": "horus"
+      },
+      {
+        "m": "grecque",
+        "nom": "Apollo",
+        "perso": "apollo"
+      }
+    ],
+    "lien": "Herodotus writes that Horus is called Apollo in Greek. Both are young, bright gods whose mother is hunted while a dangerous enemy looks for them, and both have to defeat that enemy.",
+    "diff": "Apollo kills Python soon after his birth and founds an oracle. Horus grows up in hiding and spends eighty years in court. His story is about inheriting a throne, which Apollo never wants.",
+    "source": "Herodotus, Histories 2.144 and 2.156; Homeric Hymn to Apollo; Contendings of Horus and Set"
+  },
+  {
+    "id": "bastet-artemis",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Bastet",
+        "perso": "bastet"
+      },
+      {
+        "m": "grecque",
+        "nom": "Artemis",
+        "perso": "artemis"
+      }
+    ],
+    "lien": "\"Bubastis in Greek is Artemis\", says Herodotus. He even explains that Artemis was hidden in Egypt as a child. Both goddesses are close to animals and to women's lives.",
+    "diff": "Artemis is a hunter who avoids men and crowds. Bastet's festival was the merriest in Egypt, with boats, songs and wine. The Greek hunting goddess has no cat's head, and the match rests on only a few shared traits.",
+    "source": "Herodotus, Histories 2.59-60, 2.137-138 and 2.156"
+  },
+  {
+    "id": "neith-athena",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Neith",
+        "perso": "neith"
+      },
+      {
+        "m": "grecque",
+        "nom": "Athena",
+        "perso": "athena"
+      }
+    ],
+    "lien": "In Plato, a priest of Sais says that the goddess of his city is called Neith in Egyptian and Athena in Greek. Both carry weapons, both are linked to weaving, and both are listened to for their judgment.",
+    "diff": "Athena is born from the head of Zeus and stays a virgin. Neith is older than the other gods in her own temples, a mother of the sun and of Sobek, and at Esna she makes the world with words.",
+    "source": "Plato, Timaeus 21e; Herodotus, Histories 2.59 and 2.62; Esna temple cosmogony"
+  },
+  {
+    "id": "amun-zeus",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Amun",
+        "perso": "amun"
+      },
+      {
+        "m": "grecque",
+        "nom": "Zeus",
+        "perso": "zeus"
+      }
+    ],
+    "lien": "\"The Egyptians call Zeus Amun\", writes Herodotus. Each is king of the gods, and each has a famous oracle: Dodona for Zeus, Siwa for Amun. Herodotus was told that the two oracles had been founded by women from Thebes.",
+    "diff": "Zeus is a sky god full of adventures, who throws thunderbolts. Amun is \"the hidden one\", with almost no myths of his own, because nobody can see what he really is.",
+    "source": "Herodotus, Histories 2.42 and 2.54-57; Leiden Hymn to Amun"
+  },
+  {
+    "id": "ptah-hephaestus",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Ptah",
+        "perso": "ptah"
+      },
+      {
+        "m": "grecque",
+        "nom": "Hephaestus",
+        "perso": "hephaestus"
+      }
+    ],
+    "lien": "Greek writers always call the great temple of Memphis the temple of Hephaestus. Both gods are the masters of craftsmen, metal and skilled hands.",
+    "diff": "Hephaestus makes things for others at his forge, and the gods laugh at his limp. Ptah makes the world itself, by thinking it in his heart and saying it. No Egyptian text makes fun of him.",
+    "source": "Herodotus, Histories 2.99 and 3.37; Shabaka Stone; Homer, Iliad 1.571-600 and 18.368-617"
+  },
+  {
+    "id": "hathor-aphrodite",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Hathor",
+        "perso": "hathor"
+      },
+      {
+        "m": "grecque",
+        "nom": "Aphrodite",
+        "perso": "aphrodite"
+      }
+    ],
+    "lien": "The Greeks living in Egypt called Hathor Aphrodite, and named one of her cities Aphroditopolis. Both are goddesses of love and beauty, called golden by their poets.",
+    "diff": "Aphrodite's anger ruins people through love. Hathor's anger is a lioness's, and it nearly ended the human race. Hathor is also a cow, a sky and a welcome for the dead.",
+    "source": "Herodotus, Histories 2.41; Strabo, Geography 17.1.35 and 17.1.47; Book of the Heavenly Cow; Homer, Iliad 3.64"
+  },
+  {
+    "id": "set-typhon",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Set",
+        "perso": "set"
+      },
+      {
+        "m": "grecque",
+        "nom": "Typhon",
+        "perso": "typhon"
+      }
+    ],
+    "lien": "For the Greeks, Set was Typhon, the monster who attacked Zeus. Herodotus and Plutarch use only that name. Both bring storms, and both threaten the rightful king of the gods.",
+    "diff": "Typhon is a monster with snakes, beaten once and buried. Set is a great god with temples, who defends the sun every night against Apophis. The Greek name made him look far more evil than he was in most of Egypt's history.",
+    "source": "Herodotus, Histories 2.144 and 2.156; Plutarch, On Isis and Osiris 13-19 and 41; Hesiod, Theogony 820-880"
+  },
+  {
+    "id": "apophis-jormungand",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Apophis",
+        "perso": "apophis"
+      },
+      {
+        "m": "nordique",
+        "nom": "Jormungand",
+        "perso": "jormungand"
+      }
+    ],
+    "lien": "Both are giant serpents, enemies of the gods, tied to the edge or the depths of the world, and each has a god who faces him again and again.",
+    "diff": "Apophis attacks every night, and the world is saved every morning. Jormungand waits for one last day, Ragnarok, when he and Thor kill each other. Jormungand has parents and a place in the sea, while Apophis is almost pure destruction. No ancient author compares them: this is a modern comparison.",
+    "source": "Amduat, seventh hour; Bremner-Rhind papyrus; Voluspa; Prose Edda (Gylfaginning 34, 48 and 51)"
+  },
+  {
+    "id": "set-thor",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Set",
+        "perso": "set"
+      },
+      {
+        "m": "nordique",
+        "nom": "Thor",
+        "perso": "thor"
+      }
+    ],
+    "lien": "Two strong, quick-tempered storm gods, each standing in a boat with a great serpent before him: Set spears Apophis from the boat of the sun, and Thor hooks Jormungand from Hymir's boat.",
+    "diff": "Thor is the loyal friend of gods and farmers. Set murders his brother and fights his nephew, and his own family fears him. No ancient author compares them: this is a modern comparison.",
+    "source": "Book of the Dead 39 and 108; Contendings of Horus and Set; Hymiskvida; Prose Edda (Gylfaginning 48)"
+  },
+  {
+    "id": "osiris-baldr",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Osiris",
+        "perso": "osiris"
+      },
+      {
+        "m": "nordique",
+        "nom": "Baldr",
+        "perso": "baldr"
+      }
+    ],
+    "lien": "Two loved gods who are killed through a plot close to home. Their whole world weeps, and both stay in the land of the dead.",
+    "diff": "Baldr is a guest in Hel's hall and should return after Ragnarok. Osiris never comes back, but he becomes king down there, and he has a son who avenges him. Baldr's own avenger is his half-brother Vali. No ancient author compares them: this is a modern comparison.",
+    "source": "Great Hymn to Osiris; Plutarch, On Isis and Osiris 13-19; Voluspa 31-33 and 62; Prose Edda (Gylfaginning 49)"
+  },
+  {
+    "id": "ra-skoll-hati",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Ra",
+        "perso": "ra"
+      },
+      {
+        "m": "nordique",
+        "nom": "Skoll and Hati",
+        "perso": "skoll-hati"
+      }
+    ],
+    "lien": "In both worlds the sun is in danger on its road. Apophis tries to stop the boat of Ra, and the wolf Skoll chases Sol across the sky while Hati runs ahead after the moon.",
+    "diff": "Ra is a king with a crew, and he wins each night. Sol is a goddess who can only flee, and at Ragnarok a wolf swallows her, though her daughter takes over the road. No ancient author compares them: this is a modern comparison.",
+    "source": "Amduat; Book of Gates; Grimnismal 39; Vafthrudnismal 46-47; Prose Edda (Gylfaginning 12 and 51)"
+  },
+  {
+    "id": "thoth-odin",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Thoth",
+        "perso": "thoth"
+      },
+      {
+        "m": "nordique",
+        "nom": "Odin",
+        "perso": "odin"
+      }
+    ],
+    "lien": "Both are masters of written signs that hold power: Thoth gives the hieroglyphs, and Odin wins the runes. Both know spells that others do not.",
+    "diff": "Odin pays for it, hanging for nine nights on a tree, and gives an eye for wisdom. Thoth simply knows, and he heals the eye of someone else. Odin is a king of war and the slain, while Thoth serves a king. No ancient author compares them: this is a modern comparison.",
+    "source": "Plato, Phaedrus 274c-275b; Book of the Dead 17; Havamal 138-146; Prose Edda (Gylfaginning 15)"
+  },
+  {
+    "id": "seven-hathors-nornes",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "The Seven Hathors",
+        "perso": "seven-hathors"
+      },
+      {
+        "m": "nordique",
+        "nom": "The Norns",
+        "perso": "nornes"
+      }
+    ],
+    "lien": "Women who come at a birth and decide a life. The Seven Hathors speak over the Doomed Prince, and the Norns shape the fate of the baby Helgi on the night he is born.",
+    "diff": "The Hathors only announce how a person will die, and the end of the tale is lost, so escape may be possible. The Norns also water the world tree, and in the sagas nobody escapes their judgment. No ancient author compares them: this is a modern comparison.",
+    "source": "Tale of the Doomed Prince; Tale of Two Brothers; Helgakvida Hundingsbana I 2-4; Prose Edda (Gylfaginning 15-16)"
+  },
+  {
+    "id": "mehet-weret-audhumla",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Mehet-Weret",
+        "perso": "mehet-weret"
+      },
+      {
+        "m": "nordique",
+        "nom": "Audhumla",
+        "perso": "audhumla"
+      }
+    ],
+    "lien": "At the very beginning, there is a cow. Mehet-Weret rises from the first waters and carries the sun. Audhumla comes out of melting ice and feeds the giant Ymir.",
+    "diff": "Mehet-Weret is a sky and a flood, and the sun is born from her each day. Audhumla gives milk, licks salty ice until the first god, Buri, appears, and is not mentioned again. No ancient author compares them: this is a modern comparison.",
+    "source": "Book of the Dead 17; Prose Edda (Gylfaginning 6)"
+  },
+  {
+    "id": "khnum-ask-embla",
+    "p": [
+      {
+        "m": "egyptienne",
+        "nom": "Khnum",
+        "perso": "khnum"
+      },
+      {
+        "m": "nordique",
+        "nom": "Ask and Embla",
+        "perso": "ask-embla"
+      }
+    ],
+    "lien": "Two ways to make human beings from simple material. Khnum shapes each person from clay on his wheel, and three gods turn two pieces of wood found on the shore into Ask and Embla.",
+    "diff": "Odin and his companions do it once, for the first couple. Khnum never stops: each new baby comes from his wheel, together with its ka. No ancient author compares them: this is a modern comparison.",
+    "source": "Esna temple hymns; Divine birth reliefs of Deir el-Bahri; Voluspa 17-18; Prose Edda (Gylfaginning 9)"
   }
 ]

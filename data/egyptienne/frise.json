@@ -1,0 +1,152 @@
+[
+ {
+  "id": "nun",
+  "titre": "The dark waters",
+  "texte": "Before anything there is only **Nun**, a dark ocean without shore or surface. There is no sky, no earth and no death. Everything that will exist already sleeps in it.",
+  "lecon": "first-mound"
+ },
+ {
+  "id": "mound",
+  "titre": "The first mound",
+  "texte": "A hill of earth rises from the water, as fields do when the flood goes down. **Atum** comes into being by himself and stands on it. The first light appears.",
+  "lecon": "first-mound"
+ },
+ {
+  "id": "shu-tefnut",
+  "titre": "Air and moisture",
+  "texte": "Alone, Atum brings forth **Shu**, the air, and **Tefnut**, moisture. The Pyramid Texts say that he sneezed one and spat out the other. The world now has its first couple.",
+  "lecon": "shu-and-tefnut"
+ },
+ {
+  "id": "mankind",
+  "titre": "The tears that became people",
+  "texte": "Human beings are born from the tears of the sun god's **Eye**. In Egyptian, the words for \"tears\" and \"people\" sound almost alike.",
+  "lecon": "eye-of-ra"
+ },
+ {
+  "id": "sky-earth",
+  "titre": "Sky and earth are parted",
+  "texte": "**Nut**, the sky, lies upon **Geb**, the earth. Their father **Shu** lifts her up on his arms, and between them there is room for life.",
+  "lecon": "nut-and-geb"
+ },
+ {
+  "id": "five-days",
+  "titre": "The five extra days",
+  "texte": "Plutarch, a Greek author, tells how **Thoth** wins five new days from the Moon. On them Nut bears **Osiris**, **Horus the Elder**, **Set**, **Isis** and **Nephthys**.",
+  "lecon": "nut-and-geb"
+ },
+ {
+  "id": "eye-beer",
+  "titre": "The beer that saves mankind",
+  "texte": "The sun god **Ra** rules on earth and grows old. When people plot against him, he sends his Eye, who becomes **Sekhmet**. Red beer tricks her into sparing the survivors.",
+  "lecon": "eye-of-ra"
+ },
+ {
+  "id": "cow",
+  "titre": "Ra leaves the earth",
+  "texte": "Weary of ruling, **Ra** climbs onto the back of **Nut**, who has become a cow. She rises and forms the sky. From now on, gods and people live apart.",
+  "lecon": "ra-solar-boat"
+ },
+ {
+  "id": "secret-name",
+  "titre": "Isis learns the secret name",
+  "texte": "**Isis** shapes a snake from earth and the saliva of the ageing **Ra**. Bitten and burning, he gives up his hidden name so that she will heal him.",
+  "lecon": "isis-the-magician"
+ },
+ {
+  "id": "osiris-king",
+  "titre": "The reign of Osiris",
+  "texte": "**Osiris** becomes king, with Isis beside him. According to Plutarch, he teaches the Egyptians to grow crops, obey laws and honour the gods.",
+  "lecon": "murder-of-osiris"
+ },
+ {
+  "id": "murder",
+  "titre": "Set kills his brother",
+  "texte": "Egyptian texts speak of the crime only in hints: Osiris was struck down at Nedyt. Plutarch tells of a splendid chest in which **Set** shuts him at a banquet.",
+  "lecon": "murder-of-osiris"
+ },
+ {
+  "id": "search",
+  "titre": "The search of Isis",
+  "texte": "**Isis** and **Nephthys** look for the body and mourn over it like two kites. Set tears it apart, and the sisters gather the pieces.",
+  "lecon": "isis-the-magician"
+ },
+ {
+  "id": "first-mummy",
+  "titre": "The first mummy",
+  "texte": "**Anubis** embalms Osiris. Isis beats her wings to give him breath, and conceives a son. Osiris goes down to rule the dead.",
+  "lecon": "osiris-king-of-the-dead"
+ },
+ {
+  "id": "marshes",
+  "titre": "A child in the marshes",
+  "texte": "Isis hides the young **Horus** in the papyrus thickets of Chemmis. Scorpions, snakes and illness threaten him, and her magic protects him.",
+  "lecon": "isis-and-horus"
+ },
+ {
+  "id": "trial",
+  "titre": "Eighty years of trial",
+  "texte": "Grown up, **Horus** claims his father's throne. **Set** wants it too. The gods argue for eighty years, between contests, tricks and letters.",
+  "lecon": "horus-and-set"
+ },
+ {
+  "id": "eye-healed",
+  "titre": "The Eye is healed",
+  "texte": "In the struggle Horus loses his eye. **Thoth** makes it whole again, and it becomes the wedjat, the sign of everything that can be repaired.",
+  "lecon": "horus-and-set"
+ },
+ {
+  "id": "horus-king",
+  "titre": "Horus is crowned",
+  "texte": "**Horus** receives the crown, and every living king of Egypt will bear his name. **Set** is not destroyed: he joins Ra and thunders in the sky.",
+  "lecon": "horus-and-set"
+ },
+ {
+  "id": "every-night",
+  "titre": "The battle of every night",
+  "texte": "Each night the sun crosses the Duat in twelve hours. **Apophis** attacks the boat, and Set himself fights him. Each morning **Khepri** rises.",
+  "lecon": "twelve-hours-duat"
+ },
+ {
+  "id": "every-heart",
+  "titre": "The judgement of every heart",
+  "texte": "For each person who dies, **Anubis** weighs the heart against the feather of **Maat**. Thoth writes the result. Those who pass live in the Field of Reeds.",
+  "lecon": "weighing-of-the-heart"
+ },
+ {
+  "id": "last-word",
+  "titre": "Atum's last word",
+  "texte": "In the Book of the Dead, **Atum** tells Osiris how it will end, after millions of years. All he has made will return to the waters. Only the two of them will remain.",
+  "lecon": "first-mound"
+ },
+ {
+  "id": "magicians",
+  "titre": "Back in time: Khufu and the magicians",
+  "texte": "The end is far away, and people tell stories. In one of them King **Khufu** meets **Djedi**, who can put a severed head back on, and hears of three future kings.",
+  "lecon": "westcar-magicians"
+ },
+ {
+  "id": "sinuhe",
+  "titre": "Sinuhe runs away",
+  "texte": "At the death of Amenemhat I, the courtier **Sinuhe** flees to Syria. He finds wealth and glory there, and grows old dreaming of an Egyptian tomb.",
+  "lecon": "divine-pharaoh"
+ },
+ {
+  "id": "bata",
+  "titre": "The lives of Bata",
+  "texte": "A papyrus of the 19th Dynasty tells of two brothers, **Anpu** and **Bata**. Betrayed and killed, Bata returns as a bull, as trees, and at last as king.",
+  "lecon": "divine-pharaoh"
+ },
+ {
+  "id": "setna",
+  "titre": "Setna and the forbidden book",
+  "texte": "**Setna**, a son of Ramesses the Great, steals the book written by **Thoth** from a tomb. The dead teach him that some knowledge costs too much.",
+  "lecon": "setna-and-the-book"
+ },
+ {
+  "id": "apis",
+  "titre": "The bull and the conqueror",
+  "texte": "Persia conquers Egypt. Herodotus says that King Cambyses stabbed the sacred bull **Apis**, but the monuments of Saqqara show him honouring the god.",
+  "lecon": "sacred-animals"
+ }
+]

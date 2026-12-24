@@ -21,3 +21,7 @@ t = bruit(4, 4, 7) * 9 + bruit(100, 100, 8) * 6; pq = (bruit(45, 45, 9) > 2.35) 
 ecrire('argile', np.array([196, 104, 58.]) + (t + pq)[..., None] * np.array([1, .8, .6]) + bruit(2, 30, 10)[..., None] * 3)
 # Vernis noir usé
 ecrire('vernis', np.array([27, 21, 19.]) + (bruit(6, 6, 11) * 3 + bruit(110, 110, 12) * 3)[..., None] + ((bruit(26, 26, 13) > 2.5) * 1.)[..., None] * np.array([85, 42, 22]))
+# Papyrus (fibres croisées) et faïence (glaçure bleue), pour l'Égypte
+p = .5 + .055 * bruit(.9, 40, 14) + .05 * bruit(45, 1.1, 15) + .04 * bruit(30, 30, 16)
+ecrire('papyrus', rampe(p * 1.1, [(150, 112, 62), (236, 208, 150)]))
+ecrire('faience', rampe(.5 + .10 * bruit(20, 2, 17) + .05 * bruit(30, 30, 18), [(14, 38, 66), (44, 120, 140)]))

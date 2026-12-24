@@ -657,7 +657,7 @@ body:has(>.ouverture) #toast{pointer-events:none;bottom:auto;top:12px;transform:
 .vit-v{display:grid;place-content:center;justify-items:center;gap:6px;aspect-ratio:5/7;border:2px dashed var(--line);border-radius:12px;color:var(--mute);text-decoration:none;text-align:center;font-size:14px}.vit-v b{font-size:34px;color:var(--gold2)}
 .vit-b{display:flex;justify-content:center;gap:8px;margin-top:10px}.vit-b .btn{min-width:44px;min-height:44px;padding:4px 12px;margin:0;width:auto}@media(max-width:560px){.vit{padding:12px;gap:16px 10px}.vit .tcg-nom{font-size:11px}.vit .tcg-pied{font-size:9px}.vit-b{gap:4px}.vit-v span{font-size:12px}}
 .et .q{font-size:1.2rem;font-weight:700}.et-c{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;margin-top:18px;align-items:start}@media(max-width:480px){.et-c{grid-template-columns:96px minmax(0,1fr);gap:12px}}
-.tt-t{overflow-x:auto;margin:16px 0}.tt-t table{border-collapse:collapse;width:100%;max-width:560px}.tt-t th,.tt-t td{padding:7px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.tt-t th:first-child{text-align:left}.tt-s{width:14px}#ttQ{width:100%;max-width:420px;min-height:46px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;margin:6px 0}
+.tt-t{overflow-x:auto;margin:16px 0}.tt-t table{border-collapse:collapse;width:100%;max-width:560px}.tt-t th,.tt-t td{padding:7px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.tt-t th:first-child{text-align:left;position:sticky;left:0;background:var(--bg)}.tt-s{width:14px}#ttQ{width:100%;max-width:420px;min-height:46px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;margin:6px 0}
 .tcg-m{position:absolute;z-index:1;bottom:46px;right:12px;background:rgba(0,0,0,.75);color:var(--gold2);border-radius:999px;padding:1px 8px;font-size:13px;font-weight:700}
 /* Page du jour et paquets à thème */
 .jour-b{display:flex;align-items:center;gap:18px;padding:16px 22px;margin:18px 0;border:1px solid rgba(var(--sysrgb),.45);border-radius:14px;background:var(--bg2);color:var(--ink);text-decoration:none}.jour-b:hover{border-color:var(--gold)}.jour-b>span:nth-child(2){flex:1;min-width:0}.jour-b small{display:block;color:var(--mute)}.jour-n{font-size:1.2rem;color:var(--mute)}.jour-n b{font-size:1.9rem;color:var(--gold2)}
@@ -957,3 +957,24 @@ main>h1{margin-top:0}.intro{color:var(--mute);margin:0 0 16px}
 /* bilan de la semaine */
 .sem-b{margin:12px 0 0;border-color:var(--gold)}.jour-b.sem-b>span:first-child{flex:1;min-width:0}.jour-b.sem-b>span:last-child{flex:none;font-size:26px;color:var(--gold2)}
 .sem-j{max-width:520px}.sem-l,.sem-p{list-style:none;margin:0 0 12px;padding:0}.sem-l li,.sem-p li{border-top:1px solid var(--line);padding:8px 0}.sem-l a,.sem-p a{display:inline-block;padding:4px 0}.ac-b h3{font:700 14px var(--sans);color:var(--mute);margin:8px 0 6px}.sem-p span{margin:0 8px;color:var(--mute)}.sem-p small{display:block;color:var(--mute)}.mieux{color:var(--ok)}
+
+/* ===== Égypte : nuit de lapis, or et turquoise, comme un plafond de tombe étoilé ===== */
+html[data-mytho=egyptienne]{--bg:#090d22;--bg2:#10173a;--bg3:#18214e;--line:#2b376f;--ink:#f1ecdc;--mute:#b0b6d6;--faint:#8790b9;--gold:#e3b04b;--gold2:#ffdf94;--accent:#2fb5aa;
+  --sys:#3fd0c0;--sys2:#c4fff4;--sysrgb:63,208,192;--sysbg:rgba(8,14,44,.94)}
+html[data-mytho=egyptienne] body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='156'%3E%3Cdefs%3E%3Cpath id='e' d='M0-5L1.200-1.500 5-1.500 2 .8 3 4.500 0 2.200-3 4.500-2 .8-5-1.500-1.200-1.500Z'/%3E%3C/defs%3E%3Cg fill='%23e3b04b' fill-opacity='.17'%3E%3Cuse href='%23e' x='45' y='39'/%3E%3Cuse href='%23e' x='135' y='117'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(1100px 520px at 85% -10%,rgba(227,176,75,.15),transparent 60%),radial-gradient(900px 460px at -10% 12%,rgba(47,181,170,.13),transparent 60%),var(--bg) fixed}
+html[data-mytho=egyptienne] .top{border-bottom-color:rgba(227,176,75,.4)}
+html[data-mytho=egyptienne] :is(.ph,.rune-c b,.logo .rune,.lv-anneau,.nd,.nd-b,.noeud){font-family:Cinzel,Hiero,serif}
+@font-face{font-family:Hiero;src:url(hiero.woff2) format("woff2");font-display:swap;unicode-range:U+13000-1345F}
+/* Arbre : un perséa peint sur papyrus, noms sur plaquettes de faïence */
+.papyrus{border:0;padding:20px 0;background:#c99a3c linear-gradient(90deg,#17306e 0 25%,#c99a3c 25% 30%,#2b9c92 30% 50%,#c99a3c 50% 55%,#a63d2a 55% 75%,#c99a3c 75% 80%,#f0e2bd 80% 95%,#c99a3c 95%) 0 0/84px 100%}
+.papyrus .ar-z{background:url(tex/papyrus.jpg);height:min(72vh,820px);border-block:3px solid #17306e}
+.papyrus .ar-bois path{fill:#7a4a22;stroke:#2a1608;stroke-width:1.4}.papyrus .ar-jour path{stroke:rgba(240,196,120,.55);stroke-width:1.3}
+.papyrus .ar-feu{fill:#2f7d4a;stroke:#173d28;stroke-width:.7}.papyrus .ar-feu ellipse{fill:#c8482c;stroke:#6d1f12}
+.papyrus .ar-seve path{stroke:#1e49b8;stroke-width:4;filter:none}
+.papyrus .ar-m{background:#17306e;padding:6px;box-shadow:inset 0 0 0 2px #0b1738,inset 0 0 0 4px #e3b04b,0 3px 6px rgba(60,30,5,.5)}.papyrus .ar-m>span{box-shadow:0 0 0 1.5px #e3b04b}
+.papyrus .ar-n b{color:#fff3cf;background:url(tex/faience.jpg);border:1.5px solid #e3b04b;border-radius:3px;box-shadow:0 2px 4px rgba(60,30,5,.45);text-shadow:0 1px 2px #06122a}
+.papyrus .on .ar-m{box-shadow:0 0 0 4px #1e49b8,0 0 0 6px #ffdf94}.papyrus .ar-p{background:#e3b04b;border-color:#17306e;color:#0b1738}
+.papyrus .ar-zoom{top:34px}.papyrus .ar-zoom button{background:#17306e;border-color:#e3b04b;color:#ffdf94}
+.papyrus .ar-fiche{background:linear-gradient(rgba(9,16,46,.8),rgba(9,16,46,.88)),url(tex/faience.jpg);border-color:#e3b04b}
+@media (max-width:600px){.papyrus .ar-z{height:64vh}}
+@media (max-width:520px){.tt-t th,.tt-t td{padding:7px 7px}}

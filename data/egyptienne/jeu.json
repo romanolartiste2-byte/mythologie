@@ -1,0 +1,173 @@
+{
+ "nom": "Egyptian",
+ "chapitres": {
+  "1": "The First Morning",
+  "2": "Osiris and the Throne",
+  "3": "Gods of the Cities",
+  "4": "Powers and Protectors",
+  "5": "The Road to Eternity",
+  "6": "Kings, Sages and Magicians",
+  "7": "Living with the Gods"
+ },
+ "groupes": [
+  "Primordial",
+  "Ennead",
+  "God",
+  "Guardian",
+  "Monster",
+  "Mortal"
+ ],
+ "boss": [
+  {
+   "id": "sekhmet",
+   "chapitre": 1,
+   "nom": "Sekhmet",
+   "sous": "The Raging Eye",
+   "perso": "sekhmet",
+   "titre": "Eye-Calmer",
+   "cri": "Ra sent me out, and Ra cannot call me back. Did you bring beer, or only answers?"
+  },
+  {
+   "id": "set",
+   "chapitre": 2,
+   "nom": "Set",
+   "sous": "Lord of Storms",
+   "perso": "set",
+   "titre": "Storm-Breaker",
+   "cri": "Eighty years I argued for that throne. You will not last eighty seconds."
+  },
+  {
+   "id": "maga",
+   "chapitre": 3,
+   "nom": "Maga",
+   "sous": "Crocodile, Son of Set",
+   "perso": "maga",
+   "titre": "Crocodile-Charmer",
+   "cri": "Every boatman knows a spell against me. Say yours, and say it without a mistake."
+  },
+  {
+   "id": "babi",
+   "chapitre": 4,
+   "nom": "Babi",
+   "sous": "Bull of the Baboons",
+   "perso": "babi",
+   "titre": "Baboon-Tamer",
+   "cri": "I insulted Ra to his face, in front of all the gods. What do you think I will say to you?"
+  },
+  {
+   "id": "ammit",
+   "chapitre": 5,
+   "nom": "Ammit",
+   "sous": "Devourer of the Dead",
+   "perso": "ammit",
+   "titre": "Light-Heart",
+   "cri": "I wait beside the scales, and I am always hungry. How heavy is your heart today?"
+  },
+  {
+   "id": "undying-serpent",
+   "chapitre": 6,
+   "nom": "The Undying Serpent",
+   "sous": "Keeper of the Book of Thoth",
+   "perso": "undying-serpent",
+   "titre": "Serpent-Parter",
+   "cri": "Cut me and I come back. Cut me again and I come back. The book stays under the water."
+  },
+  {
+   "id": "shezmu",
+   "chapitre": 7,
+   "nom": "Shezmu",
+   "sous": "Lord of the Winepress",
+   "perso": "shezmu",
+   "titre": "Press-Breaker",
+   "cri": "Wine for the good, and the press for the rest. Let me see which one you are."
+  },
+  {
+   "id": "apophis",
+   "chapitre": 0,
+   "nom": "Apophis",
+   "sous": "Final Gate · Enemy of the Sun",
+   "perso": "apophis",
+   "titre": "Bane of Apophis",
+   "cri": "Every night they cut me to pieces, and every night I come back. Everything you learned, now."
+  }
+ ],
+ "textes": {
+  "sur": "Egyptian mythology",
+  "h1": "Learn the myths of ancient Egypt",
+  "lead": "Short lessons, stories, art and videos, drawn from the tomb walls and papyri of Egypt, plus where the myths show up in games and films. Lessons and games earn you hieroglyphs.",
+  "recompense": "hieroglyph",
+  "recompenses": "hieroglyphs",
+  "Recompenses": "Hieroglyphs",
+  "histoiresIntro": "Short tales that stay true to the ancient sources. Read them short, or in full.",
+  "carteNav": "Map",
+  "carteTitre": "The Nile and the Duat",
+  "carteModule": "Map of the Nile and the Duat",
+  "carteModuleDesc": "Follow the river by day and the sun by night",
+  "carteAria": "Map of the Egyptian world, from the sky of Nut to the Duat",
+  "cartePanneau": "Nut arches above as the sky, and her son Osiris rules below. Between them the Nile runs north through the cities of the gods. Each evening Ra goes down in the west and crosses the Duat, the land of the night and the dead, to rise again in the east.",
+  "monde": "place",
+  "friseIntro": "The whole story of Egypt's gods and kings, from the dark waters of Nun to the last temples.",
+  "pied": "Based on the Pyramid Texts, the Book of the Dead, the Amduat, the tales on papyrus and Plutarch",
+  "runesTitre": "Hieroglyphs",
+  "runesIntro": "Egyptian writing used hundreds of signs. These 24 stand for one single sound each, and they are the first ones students learn today. The first 19 lessons unlock one each; the last five reward the games.",
+  "ecrireTitre": "Write your name in hieroglyphs",
+  "ecrireIntro": "A simple transliteration, sign by sign. The Egyptians did not write vowels, so a few signs stand in for ours by modern habit, and the result is approximate.",
+  "runesNote": "Sounds as Egyptologists usually pronounce them today. Nobody knows exactly how the ancient words were spoken.",
+  "finalCond": "Defeat Apophis at the final gate",
+  "modules": {
+   "parcours": "lecon:first-mound",
+   "histoires": "histoire:shipwrecked-sailor",
+   "carte": "monde:duat",
+   "personnages": "perso:ra",
+   "qsj": "perso:set",
+   "revision": "perso:thoth",
+   "frise": "lecon:divine-pharaoh",
+   "jeux": "perso:apophis"
+  },
+  "gatesDesc": "Boss fights against Sekhmet, Ammit, Apophis and more",
+  "sources": "<p>Egypt never had one single holy book. Each great city told the beginning of the world in its own way, for about three thousand years, and the texts often assume that the reader already knows the story. The app's rule: <strong>when versions differ, pick one and stick to it everywhere.</strong> The creation follows the version of Heliopolis. Famous variants appear only in the \"Did you know?\" boxes.</p><h2>Texts used</h2><ul><li><strong>The Pyramid Texts</strong> (from about 2350 BC) and the <strong>Coffin Texts</strong>: the oldest spells for the dead, and the oldest traces of most myths.</li><li><strong>The Book of the Dead</strong>, the <strong>Amduat</strong> and the <strong>Book of Gates</strong> (New Kingdom): the judgment, and the journey of the sun through the night.</li><li><strong>The Book of the Heavenly Cow</strong>, the <strong>Great Hymn to Osiris</strong>, the <strong>Shabaka Stone</strong>, the <strong>Metternich Stela</strong>, and the temple texts of Edfu and Esna.</li><li><strong>The Contendings of Horus and Set</strong> (Papyrus Chester Beatty I): the trial for the throne.</li><li><strong>The tales on papyrus</strong>: Westcar, d'Orbiney, Harris 500, and the two stories of Setna.</li><li><strong>Greek and Roman authors</strong>: Herodotus, Diodorus and above all <strong>Plutarch, <em>On Isis and Osiris</em></strong>. Only Plutarch tells the death of Osiris from beginning to end; the Egyptian texts merely hint at it. The app says so each time a detail comes from him.</li><li>Not used as sources: modern retellings. Games, films and series appear only in the \"Parallels with games and films\" boxes.</li></ul>"
+ },
+ "carte": {
+  "decor": "nil"
+ },
+ "translit": {
+  "sh": "𓈙",
+  "ch": "𓍿",
+  "th": "𓍿",
+  "kh": "𓐍",
+  "ph": "𓆑",
+  "dj": "𓆓",
+  "oo": "𓅱",
+  "ou": "𓅱",
+  "ee": "𓇌",
+  "a": "𓄿",
+  "b": "𓃀",
+  "c": "𓎡",
+  "d": "𓂧",
+  "e": "𓇋",
+  "f": "𓆑",
+  "g": "𓎼",
+  "h": "𓉔",
+  "i": "𓇋",
+  "j": "𓆓",
+  "k": "𓎡",
+  "l": "𓃭",
+  "m": "𓅓",
+  "n": "𓈖",
+  "o": "𓍯",
+  "p": "𓊪",
+  "q": "𓈎",
+  "r": "𓂋",
+  "s": "𓋴",
+  "t": "𓏏",
+  "u": "𓅱",
+  "v": "𓆑",
+  "w": "𓅱",
+  "x": "𓎡𓋴",
+  "y": "𓇌",
+  "z": "𓊃",
+  " ": " "
+ },
+ "exemple": "Isis",
+ "tuiles": {}
+}

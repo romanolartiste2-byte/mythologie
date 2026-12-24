@@ -9,6 +9,7 @@ mythologie('grecque', {
   succes: ['all-greek', 'Pupil of the Muses'], bourse: 'Hermes sells for drachmas',
   glossaire: 'The pronunciations are the usual English ones, not those of ancient Greek.',
   ennemis: ['typhon', 'python', 'hydra', 'polyphemus', 'cerberus', 'medusa', 'minotaur', 'scylla-charybdis', 'sphinx', 'chimera', 'talos', 'harpies', 'calydonian-boar', 'antaeus', 'ladon', 'laestrygonians', 'trojan-sea-monster', 'otus-ephialtes'],
+  nomsArticles: { pomme: 'Golden Apple', source: 'Water of Memory', bouclier: 'Aegis', marteau: 'Edge of Hephaestus', hydromel: 'Cup of Hippocrene', fil: 'Thread of the Fates' },
   objets: { atk: ['Club of Heracles', 'the weapon of the twelve labours'], garde: ['Hide of the Nemean lion', 'no blade can cut it'], temps: ['Sandals of Hermes', 'the winged sandals of the messenger'], or: ['Golden Fleece', 'the prize of the Argonauts'], soin: ['Ambrosia', 'the food of the gods'], vie: ['Remedy of Asclepius', 'the healer who could raise the dead'], combo: ['Lyre of Orpheus', 'even the rocks listen'], crit: ['Arrow of Apollo', 'the god who strikes from afar'] },
   rencontres: [
     ['The cave of Chiron', 'The wise centaur has taught Achilles and Jason. He looks at you closely. “Show me what you know.”', ['Answer his question', 'q'], ['Rest in his cave', 'pv+20', 'His herbs close your wounds.']],
