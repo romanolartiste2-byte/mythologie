@@ -1505,8 +1505,8 @@
    "nom": "Hedjedjet",
    "rarete": "common",
    "type": "god",
-   "texte": "A goddess of the scorpion, this gentle figure sits nursing a child on small protective amulets. In later times she was merged into Isis.",
-   "source": "Goddess-and-child amulets",
+   "texte": "A goddess of the scorpion, this gentle figure is shown nursing a child. In later times she was merged into Isis, who had scorpions of her own.",
+   "source": "Late Period figures of a scorpion goddess nursing a child",
    "icone": "scorpion",
    "bonus": "dmg"
   },
@@ -1515,7 +1515,7 @@
    "nom": "Petbe",
    "rarete": "uncommon",
    "type": "god",
-   "texte": "His name means \"the requiter\". Late Egyptians prayed to this god of payback to return every wrong to the person who had done it.",
+   "texte": "His name is usually read as \"the requiter\". Late Egyptians prayed to this god of payback to return every wrong to the person who had done it.",
    "source": "Coptic Invocation of Petbe, Papyrus Carlsberg 52; cult of the Akhmim region",
    "icone": "gavel",
    "bonus": "dmg"
@@ -1585,8 +1585,8 @@
    "nom": "Sahekek, the Headache Demon",
    "rarete": "rare",
    "type": "creature",
-   "texte": "Egyptian healers gave some pains a name and a face. Sahekek is the headache demon: one artist sketched him as a young man covering his face with his hand.",
-   "source": "Ostracon Leipzig 5152; Ramesside spells from Deir el-Medina",
+   "texte": "Egyptian healers gave some pains a name. Sahekek is the demon of headaches, and spells written on flakes of stone were used to drive him away.",
+   "source": "Ostracon Leipzig ÄMUL 5251; Ramesside spells from Deir el-Medina",
    "icone": "cracked-mask",
    "bonus": "crit"
   },
@@ -1605,7 +1605,7 @@
    "nom": "Iunmutef, Pillar of His Mother",
    "rarete": "common",
    "type": "god",
-   "texte": "A god shaped as a priest, with a leopard skin and a child's sidelock, Iunmutef purifies the queen's statue. He is Horus as the perfect son.",
+   "texte": "A god shaped as a priest, with a leopard skin and a child's sidelock, Iunmutef cares for the dead as a perfect son. He is a form of Horus, painted in the tomb of Nefertari.",
    "source": "Tomb of Nefertari; temple of Seti I, Abydos",
    "icone": "ionic-column",
    "bonus": "xp"
@@ -1625,7 +1625,7 @@
    "nom": "Renpet, the Year",
    "rarete": "common",
    "type": "god",
-   "texte": "The year was a woman wearing a long, notched palm shoot above her head, because scribes counted time by cutting notches in palm ribs.",
+   "texte": "The year was a woman wearing a long palm shoot above her head. In temple scenes the goddess of writing counts a king's years on a notched palm branch like hers.",
    "source": "Temple reliefs; hieroglyph for \"year\"",
    "icone": "palm-tree",
    "bonus": "monnaie"
@@ -1875,8 +1875,8 @@
    "nom": "Sobek-Ra",
    "rarete": "uncommon",
    "type": "god",
-   "texte": "Join a crocodile to the sun and you get Sobek-Ra, who rises from the water at dawn with a solar disc between his horns.",
-   "source": "Middle Kingdom hymns to Sobek, Papyrus Ramesseum VI",
+   "texte": "Join a crocodile to the sun and you get Sobek-Ra, shown with a solar disc above his crocodile head.",
+   "source": "Hymns to Sobek; Theban stela of Ramesses V",
    "icone": "croc-jaws",
    "bonus": "dmg"
   },
@@ -2175,7 +2175,7 @@
    "nom": "The Birth Brick With a Face",
    "rarete": "common",
    "type": "object",
-   "texte": "Women gave birth crouching on bricks. One found at Abydos is painted with a mother, her new child and two helpers of Hathor.",
+   "texte": "Women gave birth crouching on bricks. One found at Abydos is painted with a mother, her new child and two helpers, between images of Hathor.",
    "source": "Painted birth brick, Abydos, about 1700 BC",
    "icone": "brick-wall",
    "bonus": "coeur"
@@ -2445,8 +2445,8 @@
    "nom": "The Atef Crown",
    "rarete": "uncommon",
    "type": "object",
-   "texte": "Osiris wears a white crown flanked by two curling ostrich feathers. One text says its heat swelled his head and that Ra had to cure him.",
-   "source": "Book of the Dead, chapter 175",
+   "texte": "Osiris wears this tall white crown flanked by two curling ostrich feathers. Kings wear it too in some temple scenes.",
+   "source": "Reliefs of Osiris and of kings in New Kingdom temples",
    "icone": "crown",
    "bonus": "xp"
   },
@@ -2485,7 +2485,7 @@
    "nom": "The Two Plumes",
    "rarete": "common",
    "type": "object",
-   "texte": "Two tall straight feathers rise from the flat cap of Amun. Each is divided into sections, like a palm rib marked with years.",
+   "texte": "Two tall straight feathers rise from the flat cap of Amun. The god Min wears the same pair, a sign of how close the two gods were.",
    "source": "Reliefs of Karnak",
    "icone": "feathered-wing",
    "bonus": "xp"
@@ -2995,8 +2995,8 @@
    "nom": "The Sag",
    "rarete": "epic",
    "type": "creature",
-   "texte": "A hawk's head, a lion's front, a horse's back and a lotus on its tail: this painted animal has a name, but no story has survived.",
-   "source": "Tomb of Baqet III, Beni Hasan",
+   "texte": "A hawk's head, the body of a lioness and a tail ending in a lotus flower: this painted animal has a name, but no story has survived.",
+   "source": "Middle Kingdom tomb paintings, Beni Hasan",
    "icone": "griffin-symbol",
    "bonus": "xp"
   },
@@ -3925,7 +3925,7 @@
    "nom": "Kenhirkhopeshef",
    "rarete": "uncommon",
    "type": "hero",
-   "texte": "This village scribe owned a library with a book of dreams, and a headrest carved with creatures to guard his sleep.",
+   "texte": "This village scribe owned a library with a book of dreams. A headrest made for his burial is carved with creatures to guard his rest.",
    "source": "Papyrus Chester Beatty III; headrest, British Museum",
    "icone": "person-in-bed",
    "bonus": "temps"
@@ -4635,7 +4635,7 @@
    "nom": "The Hall of Esna",
    "rarete": "common",
    "type": "place",
-   "texte": "Two hymns to Khnum on its columns are written almost only with one sign each: the ram for one, the crocodile for the other.",
+   "texte": "Two hymns to Khnum in this temple are written almost only with one sign each: the ram for one, the crocodile for the other.",
    "source": "Temple of Khnum, Esna",
    "icone": "stone-block",
    "bonus": "xp"
@@ -4655,7 +4655,7 @@
    "nom": "The Temple That Moved",
    "rarete": "uncommon",
    "type": "event",
-   "texte": "In the 1960s Abu Simbel was sawn into blocks and rebuilt sixty-five metres higher, to save it from the lake of a new dam.",
+   "texte": "In the 1960s Abu Simbel was cut into blocks and rebuilt some sixty metres higher, to save it from the lake of a new dam.",
    "source": "UNESCO rescue campaign, 1964-1968",
    "icone": "stone-crafting",
    "bonus": "temps"
@@ -5165,7 +5165,7 @@
    "nom": "The Tomb of Petosiris",
    "rarete": "common",
    "type": "place",
-   "texte": "A high priest of Thoth built a tomb shaped like a temple, where farm workers in Greek dress appear on an Egyptian wall.",
+   "texte": "A high priest of Thoth built a tomb shaped like a temple. The farm workers on its walls are carved in a style that mixes Egyptian and Greek art.",
    "source": "Tomb of Petosiris, Tuna el-Gebel (about 300 BC)",
    "icone": "grapes",
    "bonus": "xp"
@@ -5655,7 +5655,7 @@
    "nom": "Hounds and Jackals",
    "rarete": "common",
    "type": "object",
-   "texte": "Players moved ivory pegs with the heads of dogs and jackals over a board of fifty-eight holes. Some holes were linked as shortcuts.",
+   "texte": "Players moved ivory pegs with the heads of dogs and jackals over a board of fifty-eight holes. Lines link some holes, perhaps as shortcuts or penalties.",
    "source": "Game from Thebes, Metropolitan Museum",
    "icone": "jumping-dog",
    "bonus": "astuce"
