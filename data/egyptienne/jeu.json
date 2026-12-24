@@ -169,5 +169,30 @@
   " ": " "
  },
  "exemple": "Isis",
- "tuiles": {}
+ "tuiles": {
+  "qui-a-dit": "i-scribe-and-thoth-baboon",
+  "ou-est-ce": "l-temple-of-dendur",
+  "talents": "l-sennedjem-fields",
+  "boutique": "p-thoth-ibis-maat",
+  "cartes": "l-sennedjem-shabtis",
+  "reliques": "h-gold-wedjat",
+  "succes": "p-horus-nectanebo",
+  "runes": "i-nauny-forty-two-judges",
+  "echos": "horus-set-crowning",
+  "expedition": "i-meketre-sailboat",
+  "fin": "sunrise-creation",
+  "defi": "h-seth-serpent",
+  "duel": "q-apophis-cat",
+  "survie": "l-mehen-night-barque",
+  "chronologie": "l-senenmut-sky",
+  "tour": "l-perneb-tomb",
+  "epopees": "l-journey-abydos",
+  "galerie": "p-hathor-ramesses",
+  "qui": "p-bennu-heron",
+  "glossaire": "l-khnumnakht-coffin",
+  "arbre": "p-nut-panel",
+  "etude": "q-si-osire-writing",
+  "vitrine": "nefertari-wall",
+  "toutes": "i-sons-of-horus-osiris"
+ }
 }
