@@ -2113,7 +2113,8 @@
       "A swallow"
      ],
      "bonne": 0,
-     "explication": "The Pyramid Texts place Atum in the House of the Bennu at Heliopolis."
+     "explication": "The Pyramid Texts place Atum in the House of the Bennu at Heliopolis.",
+     "s": 3
     },
     {
      "q": "What happened to Nun after the world was made?",
@@ -2124,7 +2125,8 @@
       "He still surrounded the ordered world"
      ],
      "bonne": 3,
-     "explication": "Creation is like a bubble of order, with the old waters still outside it."
+     "explication": "Creation is like a bubble of order, with the old waters still outside it.",
+     "s": 1
     },
     {
      "q": "How does Atum come into being?",
@@ -2135,7 +2137,8 @@
       "He is carved from the benben"
      ],
      "bonne": 1,
-     "explication": "No parent comes before him, and he already holds everything that will exist."
+     "explication": "No parent comes before him, and he already holds everything that will exist.",
+     "s": 2
     },
     {
      "q": "What does Nefertem embody?",
@@ -2146,7 +2149,8 @@
       "The shadow of the pyramids"
      ],
      "bonne": 2,
-     "explication": "One image of the beginning is a flower that opens on the water with the sun inside."
+     "explication": "One image of the beginning is a flower that opens on the water with the sun inside.",
+     "s": 4
     },
     {
      "q": "What did the Egyptians call the moment of creation?",
@@ -2157,7 +2161,8 @@
       "The Last Hour"
      ],
      "bonne": 1,
-     "explication": "The different city versions all describe this same event."
+     "explication": "The different city versions all describe this same event.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2179,7 +2184,8 @@
       "A pair of ram horns"
      ],
      "bonne": 2,
-     "explication": "The same sign is used to write his name."
+     "explication": "The same sign is used to write his name.",
+     "s": 2
     },
     {
      "q": "What is Tefnut called in the Coffin Texts?",
@@ -2190,7 +2196,8 @@
       "Sia, the power of insight"
      ],
      "bonne": 1,
-     "explication": "In the same passage her brother is called Life."
+     "explication": "In the same passage her brother is called Life.",
+     "s": 2
     },
     {
      "q": "What do modern books often call Tefnut, without clear ancient proof?",
@@ -2201,7 +2208,8 @@
       "Moisture"
      ],
      "bonne": 3,
-     "explication": "Scholars still discuss her exact role."
+     "explication": "Scholars still discuss her exact role.",
+     "s": 2
     },
     {
      "q": "Who are the children of Shu and Tefnut?",
@@ -2212,7 +2220,8 @@
       "Ptah and Sekhmet"
      ],
      "bonne": 0,
-     "explication": "The earth and the sky form the next generation of gods."
+     "explication": "The earth and the sky form the next generation of gods.",
+     "s": 4
     },
     {
      "q": "What does the Eye become on the creator's forehead?",
@@ -2223,7 +2232,8 @@
       "A burning cobra"
      ],
      "bonne": 3,
-     "explication": "This place of honour calms its anger."
+     "explication": "This place of honour calms its anger.",
+     "s": 3
     }
    ],
    "etapes": [
@@ -2245,7 +2255,8 @@
       "A great lioness"
      ],
      "bonne": 0,
-     "explication": "She carries Ra on her back and trembles because of the height."
+     "explication": "She carries Ra on her back and trembles because of the height.",
+     "s": 2
     },
     {
      "q": "Which bird sometimes sits on the head of Geb?",
@@ -2256,7 +2267,8 @@
       "A goose"
      ],
      "bonne": 3,
-     "explication": "The same sign is used to write his name."
+     "explication": "The same sign is used to write his name.",
+     "s": 1
     },
     {
      "q": "Why does Geb quarrel with Nut in the Book of Nut?",
@@ -2267,7 +2279,8 @@
       "She drops stones on his fields"
      ],
      "bonne": 1,
-     "explication": "The text compares her to a sow with her piglets, but the stars return."
+     "explication": "The text compares her to a sow with her piglets, but the stars return.",
+     "s": 3
     },
     {
      "q": "How many days did the old calendar have before the game?",
@@ -2278,7 +2291,8 @@
       "400"
      ],
      "bonne": 2,
-     "explication": "Five days were added, which makes 365."
+     "explication": "Five days were added, which makes 365.",
+     "s": 4
     },
     {
      "q": "Which extra child does Plutarch add to the family?",
@@ -2289,7 +2303,8 @@
       "Sobek the crocodile"
      ],
      "bonne": 1,
-     "explication": "The other four children are Osiris, Isis, Set and Nephthys."
+     "explication": "The other four children are Osiris, Isis, Set and Nephthys.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2311,7 +2326,8 @@
       "A lion's tail"
      ],
      "bonne": 2,
-     "explication": "At noon he is strong and high in the sky."
+     "explication": "At noon he is strong and high in the sky.",
+     "s": 1
     },
     {
      "q": "According to the Book of the Dead, who is the great cat?",
@@ -2322,7 +2338,8 @@
       "The mother of Khepri"
      ],
      "bonne": 1,
-     "explication": "The cat cuts the serpent with a knife at Heliopolis."
+     "explication": "The cat cuts the serpent with a knife at Heliopolis.",
+     "s": 4
     },
     {
      "q": "What did priests do to help the sun?",
@@ -2333,7 +2350,8 @@
       "They destroyed wax figures of the serpent"
      ],
      "bonne": 3,
-     "explication": "They also read spells against the enemy of the sun."
+     "explication": "They also read spells against the enemy of the sun.",
+     "s": 4
     },
     {
      "q": "In which direction does the day boat travel?",
@@ -2344,7 +2362,8 @@
       "From south to north"
      ],
      "bonne": 0,
-     "explication": "The night boat makes the return journey through the Duat."
+     "explication": "The night boat makes the return journey through the Duat.",
+     "s": 2
     },
     {
      "q": "Which member of the crew is magic itself?",
@@ -2355,7 +2374,8 @@
       "Heka"
      ],
      "bonne": 3,
-     "explication": "The crew brings together the powers that keep the world working."
+     "explication": "The crew brings together the powers that keep the world working.",
+     "s": 3
     }
    ],
    "etapes": [
@@ -2377,7 +2397,8 @@
       "Black stone"
      ],
      "bonne": 0,
-     "explication": "His bones were silver and his flesh was gold."
+     "explication": "His bones were silver and his flesh was gold.",
+     "s": 1
     },
     {
      "q": "What does the name Sekhmet mean?",
@@ -2388,7 +2409,8 @@
       "The powerful one"
      ],
      "bonne": 3,
-     "explication": "The lioness represents heat, war and disease."
+     "explication": "The lioness represents heat, war and disease.",
+     "s": 2
     },
     {
      "q": "How many jars of beer are prepared?",
@@ -2399,7 +2421,8 @@
       "Seventy thousand"
      ],
      "bonne": 1,
-     "explication": "The beer is poured over the fields before dawn."
+     "explication": "The beer is poured over the fields before dawn.",
+     "s": 3
     },
     {
      "q": "Where do the messengers go to find the red mineral?",
@@ -2410,7 +2433,8 @@
       "Byblos"
      ],
      "bonne": 2,
-     "explication": "It lies in the far south of Egypt."
+     "explication": "It lies in the far south of Egypt.",
+     "s": 3
     },
     {
      "q": "Who brings the runaway Eye home from Nubia?",
@@ -2421,7 +2445,8 @@
       "Ptah or Khnum"
      ],
      "bonne": 1,
-     "explication": "The versions differ, but she is calmed with gentle words."
+     "explication": "The versions differ, but she is calmed with gentle words.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2443,7 +2468,8 @@
       "Set"
      ],
      "bonne": 2,
-     "explication": "Set cannot act as long as she is on guard."
+     "explication": "Set cannot act as long as she is on guard.",
+     "s": 1
     },
     {
      "q": "How do the plotters seal the chest?",
@@ -2454,7 +2480,8 @@
       "With stones and river mud"
      ],
      "bonne": 1,
-     "explication": "They run up as soon as Osiris lies down inside."
+     "explication": "They run up as soon as Osiris lies down inside.",
+     "s": 2
     },
     {
      "q": "What does the king of Byblos make from the tree?",
@@ -2465,7 +2492,8 @@
       "A pillar for his palace"
      ],
      "bonne": 3,
-     "explication": "He does not know that the chest is inside the trunk."
+     "explication": "He does not know that the chest is inside the trunk.",
+     "s": 3
     },
     {
      "q": "What happened at Nedyt, according to the Pyramid Texts?",
@@ -2476,7 +2504,8 @@
       "Osiris taught people to farm"
      ],
      "bonne": 0,
-     "explication": "The old texts give only this short, careful line."
+     "explication": "The old texts give only this short, careful line.",
+     "s": 4
     },
     {
      "q": "How many helpers does Set find, besides the queen?",
@@ -2487,7 +2516,8 @@
       "Seventy-two"
      ],
      "bonne": 3,
-     "explication": "Plutarch gives this number for the plotters at the feast."
+     "explication": "Plutarch gives this number for the plotters at the feast.",
+     "s": 2
     }
    ],
    "etapes": [
@@ -2509,7 +2539,8 @@
       "No side at all"
      ],
      "bonne": 0,
-     "explication": "She is married to Set, but she helps to find Osiris."
+     "explication": "She is married to Set, but she helps to find Osiris.",
+     "s": 1
     },
     {
      "q": "How does Isis give air to Osiris in the Great Hymn?",
@@ -2520,7 +2551,8 @@
       "With her wings"
      ],
      "bonne": 3,
-     "explication": "She also makes shade with her feathers."
+     "explication": "She also makes shade with her feathers.",
+     "s": 2
     },
     {
      "q": "Why can no god heal the bite at first?",
@@ -2531,7 +2563,8 @@
       "The poison was made of sunlight"
      ],
      "bonne": 1,
-     "explication": "The creature was the work of Isis, so its pain was unknown to him."
+     "explication": "The creature was the work of Isis, so its pain was unknown to him.",
+     "s": 3
     },
     {
      "q": "Who prepares the body with linen bands in later scenes?",
@@ -2542,7 +2575,8 @@
       "Geb"
      ],
      "bonne": 2,
-     "explication": "Osiris becomes the first mummy."
+     "explication": "Osiris becomes the first mummy.",
+     "s": 2
     },
     {
      "q": "Where was one of the last working temples of Isis?",
@@ -2553,7 +2587,8 @@
       "In the oasis of Siwa"
      ],
      "bonne": 1,
-     "explication": "It closed only in the sixth century AD."
+     "explication": "It closed only in the sixth century AD.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2575,7 +2610,8 @@
       "Tefen"
      ],
      "bonne": 2,
-     "explication": "He promises that Horus will sit on his father's throne."
+     "explication": "He promises that Horus will sit on his father's throne.",
+     "s": 1
     },
     {
      "q": "Who opens her door to Isis?",
@@ -2586,7 +2622,8 @@
       "The queen of Byblos"
      ],
      "bonne": 1,
-     "explication": "The rich woman had closed hers when she saw the scorpions."
+     "explication": "The rich woman had closed hers when she saw the scorpions.",
+     "s": 2
     },
     {
      "q": "Which goddess is linked with scorpions?",
@@ -2597,7 +2634,8 @@
       "Serqet"
      ],
      "bonne": 3,
-     "explication": "She comes with Nephthys and tells Isis to call to the sky."
+     "explication": "She comes with Nephthys and tells Isis to call to the sky.",
+     "s": 3
     },
     {
      "q": "What does Isis do for the rich woman's son?",
@@ -2608,7 +2646,8 @@
       "She asks Set to decide"
      ],
      "bonne": 0,
-     "explication": "The child had done nothing wrong."
+     "explication": "The child had done nothing wrong.",
+     "s": 2
     },
     {
      "q": "What does the young Horus stand on in the carved images?",
@@ -2619,7 +2658,8 @@
       "Crocodiles"
      ],
      "bonne": 3,
-     "explication": "He also holds dangerous animals in his hands."
+     "explication": "He also holds dangerous animals in his hands.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2641,7 +2681,8 @@
       "She promises him the throne"
      ],
      "bonne": 0,
-     "explication": "He had been told not to carry her, but she came as an old woman."
+     "explication": "He had been told not to carry her, but she came as an old woman.",
+     "s": 2
     },
     {
      "q": "How long must the two rivals stay under water as hippos?",
@@ -2652,7 +2693,8 @@
       "Three months"
      ],
      "bonne": 3,
-     "explication": "Isis throws a harpoon but spares her brother."
+     "explication": "Isis throws a harpoon but spares her brother.",
+     "s": 3
     },
     {
      "q": "What does Hathor use to heal the eyes of Horus?",
@@ -2663,7 +2705,8 @@
       "The oil of a lotus"
      ],
      "bonne": 1,
-     "explication": "In other texts it is Thoth who restores the Eye."
+     "explication": "In other texts it is Thoth who restores the Eye.",
+     "s": 3
     },
     {
      "q": "Whose letter finally makes the court decide?",
@@ -2674,7 +2717,8 @@
       "The letter of Geb"
      ],
      "bonne": 2,
-     "explication": "He speaks of messengers who fear no god."
+     "explication": "He speaks of messengers who fear no god.",
+     "s": 4
     },
     {
      "q": "What was every living king of Egypt?",
@@ -2685,7 +2729,8 @@
       "A Thoth"
      ],
      "bonne": 1,
-     "explication": "When he died, he became an Osiris."
+     "explication": "When he died, he became an Osiris.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2707,7 +2752,8 @@
       "The harpoon and the net"
      ],
      "bonne": 2,
-     "explication": "They are the signs of a king."
+     "explication": "They are the signs of a king.",
+     "s": 2
     },
     {
      "q": "Why is the west the land of the dead?",
@@ -2718,7 +2764,8 @@
       "The wind never blows there"
      ],
      "bonne": 1,
-     "explication": "That is why the dead were called Westerners."
+     "explication": "That is why the dead were called Westerners.",
+     "s": 3
     },
     {
      "q": "Who describes how he led the procession at Abydos?",
@@ -2729,7 +2776,8 @@
       "Ikhernofret"
      ],
      "bonne": 3,
-     "explication": "This official says that he beat back the enemies of the god."
+     "explication": "This official says that he beat back the enemies of the god.",
+     "s": 3
     },
     {
      "q": "What do later texts call the djed pillar?",
@@ -2740,7 +2788,8 @@
       "The leg of the sky cow"
      ],
      "bonne": 0,
-     "explication": "Raising it was part of the festival of Khoiak."
+     "explication": "Raising it was part of the festival of Khoiak.",
+     "s": 4
     },
     {
      "q": "How could Egyptians ask dead relatives for help?",
@@ -2751,7 +2800,8 @@
       "By writing them letters"
      ],
      "bonne": 3,
-     "explication": "Death was a border, but messages could cross it."
+     "explication": "Death was a border, but messages could cross it.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2773,7 +2823,8 @@
       "A lion's mane"
      ],
      "bonne": 0,
-     "explication": "He is wrapped like a mummy and holds a long sceptre."
+     "explication": "He is wrapped like a mummy and holds a long sceptre.",
+     "s": 1
     },
     {
      "q": "Which modern word comes from the name of his temple?",
@@ -2784,7 +2835,8 @@
       "Egypt"
      ],
      "bonne": 3,
-     "explication": "Hut-ka-Ptah became Aigyptos in Greek."
+     "explication": "Hut-ka-Ptah became Aigyptos in Greek.",
+     "s": 1
     },
     {
      "q": "Who is the son of Ptah and Sekhmet?",
@@ -2795,7 +2847,8 @@
       "Anubis"
      ],
      "bonne": 1,
-     "explication": "He is the god of the sweet-smelling lotus."
+     "explication": "He is the god of the sweet-smelling lotus.",
+     "s": 3
     },
     {
      "q": "Why did people leave stones carved with ears?",
@@ -2806,7 +2859,8 @@
       "So that the Apis would find its way"
      ],
      "bonne": 2,
-     "explication": "One of his titles is he who hears prayers."
+     "explication": "One of his titles is he who hears prayers.",
+     "s": 4
     },
     {
      "q": "Where did the Egyptians place thought?",
@@ -2817,7 +2871,8 @@
       "In the shadow"
      ],
      "bonne": 1,
-     "explication": "That is why Ptah first plans the world with his heart."
+     "explication": "That is why Ptah first plans the world with his heart.",
+     "s": 2
     }
    ],
    "etapes": [
@@ -2839,7 +2894,8 @@
       "Bes, a dwarf"
      ],
      "bonne": 2,
-     "explication": "Amun rose when the princes of Thebes took control of the whole country."
+     "explication": "Amun rose when the princes of Thebes took control of the whole country.",
+     "s": 1
     },
     {
      "q": "How does the queen know that Amun has visited her?",
@@ -2850,7 +2906,8 @@
       "By a letter at her door"
      ],
      "bonne": 1,
-     "explication": "He has taken the shape of the king, her husband."
+     "explication": "He has taken the shape of the king, her husband.",
+     "s": 3
     },
     {
      "q": "When does Ramesses II call to Amun?",
@@ -2861,7 +2918,8 @@
       "When he is alone among his enemies"
      ],
      "bonne": 3,
-     "explication": "He says that the god answered and gave him his hand at Kadesh."
+     "explication": "He says that the god answered and gave him his hand at Kadesh.",
+     "s": 3
     },
     {
      "q": "What happened during the Opet festival?",
@@ -2872,7 +2930,8 @@
       "The priests changed the calendar"
      ],
      "bonne": 0,
-     "explication": "The gods of Thebes were carried in golden boats."
+     "explication": "The gods of Thebes were carried in golden boats.",
+     "s": 2
     },
     {
      "q": "Which Greek god did the Greeks see in Amun?",
@@ -2883,7 +2942,8 @@
       "Zeus"
      ],
      "bonne": 3,
-     "explication": "They called him Zeus Ammon."
+     "explication": "They called him Zeus Ammon.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -2905,7 +2965,8 @@
       "A blue cap"
      ],
      "bonne": 0,
-     "explication": "She lives at Elephantine with Khnum and Satet."
+     "explication": "She lives at Elephantine with Khnum and Satet.",
+     "s": 1
     },
     {
      "q": "Who stands near the wheel and gives life to the figure?",
@@ -2916,7 +2977,8 @@
       "Heqet, the frog goddess"
      ],
      "bonne": 3,
-     "explication": "She is often shown beside Khnum as he works."
+     "explication": "She is often shown beside Khnum as he works.",
+     "s": 2
     },
     {
      "q": "What is a nilometer?",
@@ -2927,7 +2989,8 @@
       "A wheel that lifts water"
      ],
      "bonne": 1,
-     "explication": "One can still be seen at Elephantine."
+     "explication": "One can still be seen at Elephantine.",
+     "s": 4
     },
     {
      "q": "How does Khnum speak to Djoser in the story?",
@@ -2938,7 +3001,8 @@
       "Through a child in the crowd"
      ],
      "bonne": 2,
-     "explication": "He promises that the water will flow again."
+     "explication": "He promises that the water will flow again.",
+     "s": 3
     },
     {
      "q": "What else does the hymn at Esna say that Khnum made?",
@@ -2949,7 +3013,8 @@
       "The first iron weapons"
      ],
      "bonne": 1,
-     "explication": "The hymn also lists hair, bones, skin and breath."
+     "explication": "The hymn also lists hair, bones, skin and breath.",
+     "s": 2
     }
    ],
    "etapes": [
@@ -2971,7 +3036,8 @@
       "A crown of green reeds"
      ],
      "bonne": 2,
-     "explication": "Her city, Sais, lies in the western Delta."
+     "explication": "Her city, Sais, lies in the western Delta.",
+     "s": 1
     },
     {
      "q": "Which crocodile god is a son of Neith?",
@@ -2982,7 +3048,8 @@
       "Thoth"
      ],
      "bonne": 1,
-     "explication": "She is also the mother of the sun god."
+     "explication": "She is also the mother of the sun god.",
+     "s": 2
     },
     {
      "q": "What does Neith threaten in her letter?",
@@ -2993,7 +3060,8 @@
       "The sky will crash down"
      ],
      "bonne": 3,
-     "explication": "She expects the gods to follow her advice."
+     "explication": "She expects the gods to follow her advice.",
+     "s": 3
     },
     {
      "q": "Which fish does Neith become at Esna?",
@@ -3004,7 +3072,8 @@
       "The tilapia"
      ],
      "bonne": 0,
-     "explication": "Before that, she takes the shape of a cow."
+     "explication": "Before that, she takes the shape of a cow.",
+     "s": 2
     },
     {
      "q": "What did Neith guard in tombs?",
@@ -3015,7 +3084,8 @@
       "The jars with the organs"
      ],
      "bonne": 3,
-     "explication": "She shares this task with Isis, Nephthys and Serqet."
+     "explication": "She shares this task with Isis, Nephthys and Serqet.",
+     "s": 1
     }
    ],
    "etapes": [
@@ -3037,7 +3107,8 @@
       "Amun and Amaunet"
      ],
      "bonne": 0,
-     "explication": "The other couples are the water, endless space and what is hidden."
+     "explication": "The other couples are the water, endless space and what is hidden.",
+     "s": 1
     },
     {
      "q": "Why is the baboon linked with the sun?",
@@ -3048,7 +3119,8 @@
       "It cries out at sunrise"
      ],
      "bonne": 3,
-     "explication": "The Egyptians saw this as a greeting to the sun."
+     "explication": "The Egyptians saw this as a greeting to the sun.",
+     "s": 2
     },
     {
      "q": "What did pilgrims leave near Hermopolis?",
@@ -3059,7 +3131,8 @@
       "Painted eggs"
      ],
      "bonne": 1,
-     "explication": "Millions of them were buried in tunnels."
+     "explication": "Millions of them were buried in tunnels.",
+     "s": 2
     },
     {
      "q": "What does Seshat write on the leaves of a sacred tree?",
@@ -3070,7 +3143,8 @@
       "The songs of the Ogdoad"
      ],
      "bonne": 2,
-     "explication": "She is the goddess of records and building plans."
+     "explication": "She is the goddess of records and building plans.",
+     "s": 3
     },
     {
      "q": "Who tells the story of Theuth and Thamus?",
@@ -3081,7 +3155,8 @@
       "Plutarch"
      ],
      "bonne": 1,
-     "explication": "The story is Greek, but it chose the Egyptian god of writing."
+     "explication": "The story is Greek, but it chose the Egyptian god of writing.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3103,7 +3178,8 @@
       "Rensi's"
      ],
      "bonne": 0,
-     "explication": "She travels in the solar boat beside her father."
+     "explication": "She travels in the solar boat beside her father.",
+     "s": 1
     },
     {
      "q": "Why does the king order Rensi to stay silent?",
@@ -3114,7 +3190,8 @@
       "So that the peasant goes on speaking"
      ],
      "bonne": 3,
-     "explication": "The speeches are so good that he wants them written down."
+     "explication": "The speeches are so good that he wants them written down.",
+     "s": 3
     },
     {
      "q": "What does Khunanup compare a good judge to?",
@@ -3125,7 +3202,8 @@
       "A wall without a door"
      ],
      "bonne": 1,
-     "explication": "A fair judge, like honest scales, leans to neither side."
+     "explication": "A fair judge, like honest scales, leans to neither side.",
+     "s": 3
     },
     {
      "q": "What did Nemtynakht steal?",
@@ -3136,7 +3214,8 @@
       "A marvellous knife"
      ],
      "bonne": 2,
-     "explication": "He used a trick on the road as an excuse to take them."
+     "explication": "He used a trick on the road as an excuse to take them.",
+     "s": 3
     },
     {
      "q": "Who wins justice for Truth in the end?",
@@ -3147,7 +3226,8 @@
       "The peasant"
      ],
      "bonne": 1,
-     "explication": "The son answers Falsehood's trick with one of his own."
+     "explication": "The son answers Falsehood's trick with one of his own.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3169,7 +3249,8 @@
       "The bronze gong"
      ],
      "bonne": 2,
-     "explication": "Its rustling sound was important in her worship."
+     "explication": "Its rustling sound was important in her worship.",
+     "s": 2
     },
     {
      "q": "What title did Hathor have at the mines of Sinai?",
@@ -3180,7 +3261,8 @@
       "Lady of Turquoise"
      ],
      "bonne": 3,
-     "explication": "Miners there honoured her as the goddess of the blue-green stone."
+     "explication": "Miners there honoured her as the goddess of the blue-green stone.",
+     "s": 1
     },
     {
      "q": "Why is the ending of the herdsman's tale unknown?",
@@ -3191,7 +3273,8 @@
       "The priests forbade it"
      ],
      "bonne": 0,
-     "explication": "Only part of the story has survived."
+     "explication": "Only part of the story has survived.",
+     "s": 2
     },
     {
      "q": "What did the women on the boats do when they passed a town?",
@@ -3202,7 +3285,8 @@
       "They begged for silence"
      ],
      "bonne": 1,
-     "explication": "Herodotus presents the journey as loud and cheeky."
+     "explication": "Herodotus presents the journey as loud and cheeky.",
+     "s": 4
     },
     {
      "q": "What should we think of the figure of 700,000 visitors?",
@@ -3213,7 +3297,8 @@
       "It comes from modern archaeology"
      ],
      "bonne": 0,
-     "explication": "Ancient crowd figures are often exaggerated."
+     "explication": "Ancient crowd figures are often exaggerated.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3235,7 +3320,8 @@
       "Storms on the Red Sea"
      ],
      "bonne": 1,
-     "explication": "The summer rains there swelled the river far downstream."
+     "explication": "The summer rains there swelled the river far downstream.",
+     "s": 1
     },
     {
      "q": "Who shared the double temple of Kom Ombo with Sobek?",
@@ -3246,7 +3332,8 @@
       "King Menes"
      ],
      "bonne": 0,
-     "explication": "One temple there served two gods side by side."
+     "explication": "One temple there served two gods side by side.",
+     "s": 3
     },
     {
      "q": "What did people put in the ears of the tame crocodile, according to Herodotus?",
@@ -3257,7 +3344,8 @@
       "Beads of bread"
      ],
      "bonne": 2,
-     "explication": "He says that it was also fed and later embalmed."
+     "explication": "He says that it was also fed and later embalmed.",
+     "s": 4
     },
     {
      "q": "What does the hymn say when Hapi is slow to come?",
@@ -3268,7 +3356,8 @@
       "Everyone is poor"
      ],
      "bonne": 3,
-     "explication": "The whole land depended on the flood."
+     "explication": "The whole land depended on the flood.",
+     "s": 2
     },
     {
      "q": "Why did a very high flood worry people?",
@@ -3279,7 +3368,8 @@
       "It brought the desert wind"
      ],
      "bonne": 2,
-     "explication": "Too much water was as dangerous as too little."
+     "explication": "Too much water was as dangerous as too little.",
+     "s": 2
     }
    ],
    "etapes": [
@@ -3301,7 +3391,8 @@
       "To scare away snakes and evil spirits"
      ],
      "bonne": 3,
-     "explication": "His threats point outward, never at the family."
+     "explication": "His threats point outward, never at the family.",
+     "s": 2
     },
     {
      "q": "Who lived in Deir el-Medina?",
@@ -3312,7 +3403,8 @@
       "Soldiers from Nubia"
      ],
      "bonne": 2,
-     "explication": "Their village gives us a rare view of everyday religion."
+     "explication": "Their village gives us a rare view of everyday religion.",
+     "s": 1
     },
     {
      "q": "What do scholars debate about Bes?",
@@ -3323,7 +3415,8 @@
       "Which hand held his tongue"
      ],
      "bonne": 1,
-     "explication": "Nubia and old Egyptian lion figures are both suggested."
+     "explication": "Nubia and old Egyptian lion figures are both suggested.",
+     "s": 2
     },
     {
      "q": "What clue suggests that the ivory wands were used to draw on surfaces?",
@@ -3334,7 +3427,8 @@
       "They were found inside temples in piles"
      ],
      "bonne": 0,
-     "explication": "Repeated rubbing leaves marks on the ends."
+     "explication": "Repeated rubbing leaves marks on the ends.",
+     "s": 4
     },
     {
      "q": "What does the sign that Taweret leans on mean?",
@@ -3345,7 +3439,8 @@
       "Protection"
      ],
      "bonne": 3,
-     "explication": "It sums up her work in one symbol."
+     "explication": "It sums up her work in one symbol.",
+     "s": 3
     }
    ],
    "etapes": [
@@ -3367,7 +3462,8 @@
       "Bes and Taweret"
      ],
      "bonne": 1,
-     "explication": "Creation needs a clear thought and a powerful word."
+     "explication": "Creation needs a clear thought and a powerful word.",
+     "s": 1
     },
     {
      "q": "Who were often the experts in reading spells?",
@@ -3378,7 +3474,8 @@
       "Foreign envoys"
      ],
      "bonne": 2,
-     "explication": "They could read the old rolls."
+     "explication": "They could read the old rolls.",
+     "s": 2
     },
     {
      "q": "Why were pots with enemies' names smashed?",
@@ -3389,7 +3486,8 @@
       "To thank the potter"
      ],
      "bonne": 0,
-     "explication": "Breaking the name was meant to break the person."
+     "explication": "Breaking the name was meant to break the person.",
+     "s": 3
     },
     {
      "q": "Who saves the prince from the snake?",
@@ -3400,7 +3498,8 @@
       "His wife"
      ],
      "bonne": 3,
-     "explication": "She stays awake and leaves out bowls of drink."
+     "explication": "She stays awake and leaves out bowls of drink.",
+     "s": 4
     },
     {
      "q": "When could magic count as a crime?",
@@ -3411,7 +3510,8 @@
       "When it named a god"
      ],
      "bonne": 1,
-     "explication": "The force itself was not evil in Egyptian eyes."
+     "explication": "The force itself was not evil in Egyptian eyes.",
+     "s": 2
     }
    ],
    "etapes": [
@@ -3433,7 +3533,8 @@
       "A human's"
      ],
      "bonne": 2,
-     "explication": "He is usually matched with the stomach."
+     "explication": "He is usually matched with the stomach.",
+     "s": 3
     },
     {
      "q": "According to Plutarch, who raised Anubis?",
@@ -3444,7 +3545,8 @@
       "Sekhmet"
      ],
      "bonne": 0,
-     "explication": "She brought up the child of Nephthys and Osiris."
+     "explication": "She brought up the child of Nephthys and Osiris.",
+     "s": 1
     },
     {
      "q": "Which god was the model for every mummy?",
@@ -3455,7 +3557,8 @@
       "Osiris"
      ],
      "bonne": 3,
-     "explication": "His body was made whole and he lived again."
+     "explication": "His body was made whole and he lived again.",
+     "s": 2
     },
     {
      "q": "What is an adze?",
@@ -3466,7 +3569,8 @@
       "A priest's crown"
      ],
      "bonne": 1,
-     "explication": "It was one of the tools that touched the face of the mummy."
+     "explication": "It was one of the tools that touched the face of the mummy.",
+     "s": 4
     },
     {
      "q": "How many price levels does Herodotus describe?",
@@ -3477,7 +3581,8 @@
       "Three"
      ],
      "bonne": 3,
-     "explication": "Quality depended on what the family could pay."
+     "explication": "Quality depended on what the family could pay.",
+     "s": 2
     }
    ],
    "etapes": [
@@ -3499,7 +3604,8 @@
       "Osiris"
      ],
      "bonne": 3,
-     "explication": "He is the king of the dead."
+     "explication": "He is the king of the dead.",
+     "s": 1
     },
     {
      "q": "What happens after a heart fails the test?",
@@ -3510,7 +3616,8 @@
       "It becomes a star"
      ],
      "bonne": 1,
-     "explication": "This was feared as a second, final death."
+     "explication": "This was feared as a second, final death.",
+     "s": 4
     },
     {
      "q": "Why do the papyri almost always show balanced scales?",
@@ -3521,7 +3628,8 @@
       "The priests destroyed the others"
      ],
      "bonne": 2,
-     "explication": "A picture was meant to help bring about what it showed."
+     "explication": "A picture was meant to help bring about what it showed.",
+     "s": 4
     },
     {
      "q": "What did 'true of voice' mean?",
@@ -3532,7 +3640,8 @@
       "The ghost could be heard in the tomb"
      ],
      "bonne": 0,
-     "explication": "It is the verdict that lets a person join the blessed dead."
+     "explication": "It is the verdict that lets a person join the blessed dead.",
+     "s": 3
     },
     {
      "q": "What does the ghost ask of Khonsuemheb?",
@@ -3543,7 +3652,8 @@
       "To feed the monster"
      ],
      "bonne": 2,
-     "explication": "The dead still depended on the care of the living."
+     "explication": "The dead still depended on the care of the living.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3565,7 +3675,8 @@
       "His rule over the flood"
      ],
      "bonne": 0,
-     "explication": "In Egyptian, the word for ram sounded like the word ba."
+     "explication": "In Egyptian, the word for ram sounded like the word ba.",
+     "s": 2
     },
     {
      "q": "What does the serpent Mehen do?",
@@ -3576,7 +3687,8 @@
       "He shields Ra with his coils"
      ],
      "bonne": 3,
-     "explication": "Not every snake in the Duat is an enemy."
+     "explication": "Not every snake in the Duat is an enemy.",
+     "s": 3
     },
     {
      "q": "Why did kings want these pictures in their tombs?",
@@ -3587,7 +3699,8 @@
       "They had promised them to Apophis"
      ],
      "bonne": 1,
-     "explication": "Travelling with Ra meant sharing his return to life."
+     "explication": "Travelling with Ra meant sharing his return to life.",
+     "s": 1
     },
     {
      "q": "What must one know to pass in the Book of Gates?",
@@ -3598,7 +3711,8 @@
       "The age of the king"
      ],
      "bonne": 2,
-     "explication": "A guarded gate closes each hour."
+     "explication": "A guarded gate closes each hour.",
+     "s": 4
     },
     {
      "q": "What do the travellers pass through in the last hour?",
@@ -3609,7 +3723,8 @@
       "A river of wine"
      ],
      "bonne": 1,
-     "explication": "They enter old at the tail and come out young at the mouth."
+     "explication": "They enter old at the tail and come out young at the mouth.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3631,7 +3746,8 @@
       "Open the gate"
      ],
      "bonne": 2,
-     "explication": "The words come from Spell 6 of the Book of the Dead."
+     "explication": "The words come from Spell 6 of the Book of the Dead.",
+     "s": 3
     },
     {
      "q": "What did the ka need?",
@@ -3642,7 +3758,8 @@
       "Offerings of food"
      ],
      "bonne": 3,
-     "explication": "The living had to go on feeding the dead."
+     "explication": "The living had to go on feeding the dead.",
+     "s": 2
     },
     {
      "q": "What did some figures with whips do in later burials?",
@@ -3653,7 +3770,8 @@
       "They drove the plough oxen of Ra"
      ],
      "bonne": 0,
-     "explication": "Large teams of figures needed overseers."
+     "explication": "Large teams of figures needed overseers.",
+     "s": 3
     },
     {
      "q": "What does the harper's song point out?",
@@ -3664,7 +3782,8 @@
       "Every tomb lasts for ever"
      ],
      "bonne": 1,
-     "explication": "It is a rare and open expression of doubt."
+     "explication": "It is a rare and open expression of doubt.",
+     "s": 4
     },
     {
      "q": "What is an akh?",
@@ -3675,7 +3794,8 @@
       "A canal in the fields"
      ],
      "bonne": 0,
-     "explication": "A person becomes one when all has gone well."
+     "explication": "A person becomes one when all has gone well.",
+     "s": 2
     }
    ],
    "etapes": [
@@ -3697,7 +3817,8 @@
       "A beetle"
      ],
      "bonne": 1,
-     "explication": "The scene takes place under a sacred tree."
+     "explication": "The scene takes place under a sacred tree.",
+     "s": 3
     },
     {
      "q": "How did scribes make his written name harmless?",
@@ -3708,7 +3829,8 @@
       "They hid it behind a flower"
      ],
      "bonne": 0,
-     "explication": "Writing something could give it power, so they wounded it."
+     "explication": "Writing something could give it power, so they wounded it.",
+     "s": 4
     },
     {
      "q": "How is Apophis different from Ammit?",
@@ -3719,7 +3841,8 @@
       "He lives only in the desert mines"
      ],
      "bonne": 2,
-     "explication": "He wants to undo the world, not to carry out a verdict."
+     "explication": "He wants to undo the world, not to carry out a verdict.",
+     "s": 1
     },
     {
      "q": "What do the Pyramid Texts tell us about him?",
@@ -3730,7 +3853,8 @@
       "They do not mention him by name"
      ],
      "bonne": 3,
-     "explication": "Hostile snakes appear there, but Apophis is named only later."
+     "explication": "Hostile snakes appear there, but Apophis is named only later.",
+     "s": 2
     },
     {
      "q": "With which foot were priests told to trample the image?",
@@ -3741,7 +3865,8 @@
       "Neither, they used a staff"
      ],
      "bonne": 2,
-     "explication": "The ritual book gives very exact instructions."
+     "explication": "The ritual book gives very exact instructions.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3763,7 +3888,8 @@
       "Khnum"
      ],
      "bonne": 3,
-     "explication": "The ram god forms bodies on his potter's wheel."
+     "explication": "The ram god forms bodies on his potter's wheel.",
+     "s": 2
     },
     {
      "q": "Why does Sinuhe flee Egypt?",
@@ -3774,7 +3900,8 @@
       "He wants to marry a Nubian queen"
      ],
      "bonne": 2,
-     "explication": "He then spends his life longing to return."
+     "explication": "He then spends his life longing to return.",
+     "s": 3
     },
     {
      "q": "Who performed the daily temple service in practice?",
@@ -3785,7 +3912,8 @@
       "The king's enemies"
      ],
      "bonne": 1,
-     "explication": "In theory, the king alone served the gods everywhere."
+     "explication": "In theory, the king alone served the gods everywhere.",
+     "s": 1
     },
     {
      "q": "What is a common answer to the question of the king's divinity?",
@@ -3796,7 +3924,8 @@
       "Only dead queens were divine"
      ],
      "bonne": 0,
-     "explication": "Crowning and ritual made the person sacred."
+     "explication": "Crowning and ritual made the person sacred.",
+     "s": 4
     },
     {
      "q": "What do court records tell us about Ramesses III?",
@@ -3807,7 +3936,8 @@
       "Plotters tried to kill him"
      ],
      "bonne": 3,
-     "explication": "Being called a god did not protect a king from conspiracy."
+     "explication": "Being called a god did not protect a king from conspiracy.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3829,7 +3959,8 @@
       "500"
      ],
      "bonne": 1,
-     "explication": "He still has a huge appetite at that age."
+     "explication": "He still has a huge appetite at that age.",
+     "s": 3
     },
     {
      "q": "How do the gods disguise themselves for the birth?",
@@ -3840,7 +3971,8 @@
       "As three old scribes"
      ],
      "bonne": 2,
-     "explication": "They arrive at the house of Ruddedet looking like performers."
+     "explication": "They arrive at the house of Ruddedet looking like performers.",
+     "s": 4
     },
     {
      "q": "Where do the gods hide the three crowns?",
@@ -3851,7 +3983,8 @@
       "At the bottom of the lake"
      ],
      "bonne": 0,
-     "explication": "They are left behind in the house as a sign."
+     "explication": "They are left behind in the house as a sign.",
+     "s": 4
     },
     {
      "q": "What does the rowing woman do when the king offers a new pendant?",
@@ -3862,7 +3995,8 @@
       "She refuses it and wants her own"
      ],
      "bonne": 3,
-     "explication": "The rowing stops until her own jewel is found."
+     "explication": "The rowing stops until her own jewel is found.",
+     "s": 2
     },
     {
      "q": "Where is the papyrus kept today?",
@@ -3873,7 +4007,8 @@
       "In Philae"
      ],
      "bonne": 1,
-     "explication": "It is listed there as Papyrus Berlin 3033."
+     "explication": "It is listed there as Papyrus Berlin 3033.",
+     "s": 1
     }
    ],
    "etapes": [
@@ -3895,7 +4030,8 @@
       "In the royal library"
      ],
      "bonne": 2,
-     "explication": "It was hidden there in a nest of boxes."
+     "explication": "It was hidden there in a nest of boxes.",
+     "s": 2
     },
     {
      "q": "In which script were the tales written?",
@@ -3906,7 +4042,8 @@
       "Cuneiform"
      ],
      "bonne": 0,
-     "explication": "It was the everyday script of late Egypt."
+     "explication": "It was the everyday script of late Egypt.",
+     "s": 1
     },
     {
      "q": "What does Setna find after his encounter with Tabubu?",
@@ -3917,7 +4054,8 @@
       "It was only a vision"
      ],
      "bonne": 3,
-     "explication": "The shock convinces him to return the book."
+     "explication": "The shock convinces him to return the book.",
+     "s": 3
     },
     {
      "q": "Who tells Setna the story of the book in the tomb?",
@@ -3928,7 +4066,8 @@
       "His son Si-Osire"
      ],
      "bonne": 1,
-     "explication": "She warns him with the story of her family's deaths."
+     "explication": "She warns him with the story of her family's deaths.",
+     "s": 2
     },
     {
      "q": "Who is Si-Osire really?",
@@ -3939,7 +4078,8 @@
       "A magician of the past"
      ],
      "bonne": 3,
-     "explication": "He came back to help Egypt, and then he vanishes."
+     "explication": "He came back to help Egypt, and then he vanishes.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -3961,7 +4101,8 @@
       "No text from his lifetime mentions it"
      ],
      "bonne": 3,
-     "explication": "The healing god belongs to a much later age."
+     "explication": "The healing god belongs to a much later age.",
+     "s": 4
     },
     {
      "q": "What did kings use for tombs before the Step Pyramid?",
@@ -3972,7 +4113,8 @@
       "Tall towers of granite"
      ],
      "bonne": 1,
-     "explication": "Djoser's monument changed both the shape and the material."
+     "explication": "Djoser's monument changed both the shape and the material.",
+     "s": 2
     },
     {
      "q": "What does Imhotep hold on his knees in bronze statuettes?",
@@ -3983,7 +4125,8 @@
       "A bowl of fruit"
      ],
      "bonne": 2,
-     "explication": "It shows him as a learned scribe."
+     "explication": "It shows him as a learned scribe.",
+     "s": 3
     },
     {
      "q": "What does he do in the story of the Famine Stela?",
@@ -3994,7 +4137,8 @@
       "He leaves Egypt for Greece"
      ],
      "bonne": 0,
-     "explication": "His search leads the king to Khnum."
+     "explication": "His search leads the king to Khnum.",
+     "s": 4
     },
     {
      "q": "Why did the sick sleep in his sanctuary?",
@@ -4005,7 +4149,8 @@
       "They were guarding his tomb"
      ],
      "bonne": 2,
-     "explication": "The god was thought to visit them in their sleep."
+     "explication": "The god was thought to visit them in their sleep.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -4027,7 +4172,8 @@
       "The gods had forbidden any names"
      ],
      "bonne": 0,
-     "explication": "The spells had a practical job and did not need to retell everything."
+     "explication": "The spells had a practical job and did not need to retell everything.",
+     "s": 1
     },
     {
      "q": "What limited Herodotus as a witness?",
@@ -4038,7 +4184,8 @@
       "He could not read Egyptian"
      ],
      "bonne": 3,
-     "explication": "His report is valuable, but it is seen through Greek eyes."
+     "explication": "His report is valuable, but it is seen through Greek eyes.",
+     "s": 3
     },
     {
      "q": "What happened at Philae in AD 394?",
@@ -4049,7 +4196,8 @@
       "Champollion was born"
      ],
      "bonne": 1,
-     "explication": "After that, the knowledge of the script died out."
+     "explication": "After that, the knowledge of the script died out.",
+     "s": 4
     },
     {
      "q": "On what were the Coffin Texts mainly written?",
@@ -4060,7 +4208,8 @@
       "Statues of cats"
      ],
      "bonne": 2,
-     "explication": "These spells were used by people outside the royal family."
+     "explication": "These spells were used by people outside the royal family.",
+     "s": 1
     },
     {
      "q": "How should we treat a detail found only in Plutarch?",
@@ -4071,7 +4220,8 @@
       "As a modern invention"
      ],
      "bonne": 1,
-     "explication": "He wrote in Greek, for Greek readers."
+     "explication": "He wrote in Greek, for Greek readers.",
+     "s": 3
     }
    ],
    "etapes": [
@@ -4093,7 +4243,8 @@
       "He takes the statue home"
      ],
      "bonne": 2,
-     "explication": "The room must be left pure and undisturbed."
+     "explication": "The room must be left pure and undisturbed.",
+     "s": 2
     },
     {
      "q": "What were the carved ears for?",
@@ -4104,7 +4255,8 @@
       "To help the god hear prayers"
      ],
      "bonne": 3,
-     "explication": "People could pray there without entering the inner rooms."
+     "explication": "People could pray there without entering the inner rooms.",
+     "s": 4
     },
     {
      "q": "How could a carried statue answer a question?",
@@ -4115,7 +4267,8 @@
       "By changing colour"
      ],
      "bonne": 0,
-     "explication": "In processions, a movement could be read as yes or no."
+     "explication": "In processions, a movement could be read as yes or no.",
+     "s": 4
     },
     {
      "q": "How does Herodotus describe the priests?",
@@ -4126,7 +4279,8 @@
       "Painted green from head to foot"
      ],
      "bonne": 1,
-     "explication": "Purity was a condition for serving the god."
+     "explication": "Purity was a condition for serving the god.",
+     "s": 3
     },
     {
      "q": "What do scholars debate about the Report of Wenamun?",
@@ -4137,7 +4291,8 @@
       "Whether Amun had a temple"
      ],
      "bonne": 0,
-     "explication": "It has the form of an official report but the style of a tale."
+     "explication": "It has the form of an official report but the style of a tale.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -4159,7 +4314,8 @@
       "Only when a king died"
      ],
      "bonne": 1,
-     "explication": "Farmers could not work the fields at that time."
+     "explication": "Farmers could not work the fields at that time.",
+     "s": 2
     },
     {
      "q": "What happened to the length of Opet over time?",
@@ -4170,7 +4326,8 @@
       "It became a whole year"
      ],
      "bonne": 0,
-     "explication": "The feast became longer during the New Kingdom."
+     "explication": "The feast became longer during the New Kingdom.",
+     "s": 2
     },
     {
      "q": "Why are the details of the king's meeting with Amun uncertain?",
@@ -4181,7 +4338,8 @@
       "Nobody believed in it"
      ],
      "bonne": 2,
-     "explication": "The scenes show boats and offerings instead."
+     "explication": "The scenes show boats and offerings instead.",
+     "s": 2
     },
     {
      "q": "What did the people of Sais do, according to Herodotus?",
@@ -4192,7 +4350,8 @@
       "They burned lamps all night"
      ],
      "bonne": 3,
-     "explication": "The lights stood around the houses."
+     "explication": "The lights stood around the houses.",
+     "s": 4
     },
     {
      "q": "What can we say about the modern boat feast in Luxor and Opet?",
@@ -4203,7 +4362,8 @@
       "It honours Khonsu under his old name"
      ],
      "bonne": 2,
-     "explication": "Similar customs do not always share one origin."
+     "explication": "Similar customs do not always share one origin.",
+     "s": 4
     }
    ],
    "etapes": [
@@ -4225,7 +4385,8 @@
       "Amun is satisfied"
      ],
      "bonne": 3,
-     "explication": "He gave it up in about his fifth year as king."
+     "explication": "He gave it up in about his fifth year as king.",
+     "s": 1
     },
     {
      "q": "Where was the Great Hymn carved?",
@@ -4236,7 +4397,8 @@
       "In Luxor temple"
      ],
      "bonne": 2,
-     "explication": "Ay was a courtier with a tomb at Amarna."
+     "explication": "Ay was a courtier with a tomb at Amarna.",
+     "s": 2
     },
     {
      "q": "What does the hymn leave out?",
@@ -4247,7 +4409,8 @@
       "The languages of different peoples"
      ],
      "bonne": 1,
-     "explication": "It also says nothing of Osiris or a family of gods."
+     "explication": "It also says nothing of Osiris or a family of gods.",
+     "s": 2
     },
     {
      "q": "Which biblical text does the hymn resemble in places?",
@@ -4258,7 +4421,8 @@
       "The Ten Commandments"
      ],
      "bonne": 0,
-     "explication": "How the resemblance came about is debated."
+     "explication": "How the resemblance came about is debated.",
+     "s": 2
     },
     {
      "q": "What do scholars disagree about?",
@@ -4269,7 +4433,8 @@
       "Whether this was true monotheism"
      ],
      "bonne": 3,
-     "explication": "He may have worshipped one god without denying the others."
+     "explication": "He may have worshipped one god without denying the others.",
+     "s": 3
     }
    ],
    "etapes": [
@@ -4291,7 +4456,8 @@
       "In the harbour of Byblos"
      ],
      "bonne": 1,
-     "explication": "Mariette explored these underground galleries from 1850."
+     "explication": "Mariette explored these underground galleries from 1850.",
+     "s": 2
     },
     {
      "q": "How many Apis bulls were there at one time?",
@@ -4302,7 +4468,8 @@
       "Forty-two"
      ],
      "bonne": 2,
-     "explication": "A new calf with the right marks was sought after a death."
+     "explication": "A new calf with the right marks was sought after a death.",
+     "s": 2
     },
     {
      "q": "Which bird belongs to Thoth?",
@@ -4313,7 +4480,8 @@
       "The goose"
      ],
      "bonne": 0,
-     "explication": "Its curved bill suits the lord of writing."
+     "explication": "Its curved bill suits the lord of writing.",
+     "s": 1
     },
     {
      "q": "Who may have spread the tale of the stabbed bull?",
@@ -4324,7 +4492,8 @@
       "Priests who disliked Cambyses"
      ],
      "bonne": 3,
-     "explication": "A hostile source can shape what a historian writes."
+     "explication": "A hostile source can shape what a historian writes.",
+     "s": 3
     },
     {
      "q": "Why did visitors buy animal mummies?",
@@ -4335,7 +4504,8 @@
       "As payment for taxes"
      ],
      "bonne": 1,
-     "explication": "Cats went to Bastet and ibises to Thoth, for example."
+     "explication": "Cats went to Bastet and ibises to Thoth, for example.",
+     "s": 4
     }
    ],
    "etapes": [

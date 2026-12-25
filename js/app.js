@@ -246,11 +246,10 @@ function etapes(l) {
   if (l.avant) cartes.push({ t: 'avant' });
   if (l.personnages?.length > 1) cartes.push({ t: 'qui' });
   const paras = [];
-  (l.sections || []).forEach((s, k) => String(s.texte || '').split(/\n\s*\n/).filter(p => p.trim()).forEach((p, i) => paras.push({ t: 'texte', h: i === 0 ? s.titre : '', p, video: k === 0 && i === 0 })));
-  const qs = tirage(l), pas = Math.max(2, Math.floor(paras.length / Math.max(1, qs.length)));
-  let qi = 0;
-  paras.forEach((c, i) => { cartes.push(c); if ((i + 1) % pas === 0 && qi < qs.length) cartes.push({ t: 'q', q: qs[qi++] }); });
-  while (qi < qs.length) cartes.push({ t: 'q', q: qs[qi++] });
+  (l.sections || []).forEach((s, k) => String(s.texte || '').split(/\n\s*\n/).filter(p => p.trim()).forEach((p, i) => paras.push({ t: 'texte', k: k + 1, h: i === 0 ? s.titre : '', p, video: k === 0 && i === 0 })));
+  // Une question vient toujours après la section (q.s) qui donne sa réponse.
+  const der = (l.sections || []).length, fin = q => Math.min(Math.max(q.s ?? der, 1), der), qs = tirage(l);
+  paras.forEach((c, i) => { cartes.push(c); if (paras[i + 1]?.k !== c.k) qs.filter(q => fin(q) === c.k).forEach(q => cartes.push({ t: 'q', q })); });
   cartes.push(...exosLecon(l));
   if (l.a_retenir?.length) cartes.push({ t: 'retenir' });
   cartes.push({ t: 'fin' });
