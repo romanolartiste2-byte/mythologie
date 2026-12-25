@@ -456,7 +456,7 @@
   ],
   "ordre": {
     "birth-of-athena": [
-      "Gaia and Uranus warn Zeus about the children of Metis.",
+      "Earth and Heaven warn Zeus about the children of Metis.",
       "Zeus tricks the pregnant Metis and swallows her whole.",
       "An axe blow strikes the head of Zeus.",
       "Athena springs out fully grown in shining golden armour.",
@@ -477,7 +477,7 @@
       "Hermes gives Apollo the lyre and keeps the cattle."
     ],
     "apollo-python": [
-      "Apollo chooses Krisa and lays the foundations of his temple.",
+      "Apollo finds a place and lays the foundations of his temple.",
       "Apollo shoots the savage she-serpent with his silver bow.",
       "The body of the serpent rots under the sun.",
       "Apollo leaps aboard a Cretan ship as a dolphin.",
@@ -505,8 +505,8 @@
       "Nymphs find a flower where the body of Narcissus lay."
     ],
     "phaethon": [
-      "A friend mocks Phaethon for believing Helios is his father.",
-      "Helios swears to grant his son Phaethon any request.",
+      "A friend mocks Phaethon for believing the Sun is his father.",
+      "The Sun swears to grant his son Phaethon any request.",
       "Phaethon takes the chariot into the sky despite his father's warnings.",
       "Phaethon drops the reins, and the earth catches fire.",
       "Zeus strikes Phaethon down with a thunderbolt."
@@ -533,7 +533,7 @@
       "The ferryman refuses to take Orpheus back across the river."
     ],
     "oedipus-sphinx": [
-      "A shepherd from Corinth receives the baby son of Laius.",
+      "A shepherd from Corinth receives the baby Oedipus.",
       "The oracle tells Oedipus he will kill his father.",
       "Oedipus kills an old man where three roads meet.",
       "Oedipus solves the riddle of the Sphinx and marries Jocasta.",
@@ -561,7 +561,7 @@
       "Eurystheus refuses to count the labour because Heracles had help."
     ],
     "cerberus": [
-      "Heracles is initiated into the mysteries of Eleusis.",
+      "Eurystheus orders Heracles to fetch Cerberus from the dead.",
       "Heracles pulls Theseus free from a stone seat.",
       "Hades lets Heracles take Cerberus if he uses no weapons.",
       "Heracles squeezes Cerberus until the great hound gives in.",
@@ -589,7 +589,7 @@
       "Artemis carries Iphigenia away and places a deer on the altar."
     ],
     "wooden-horse": [
-      "Epeius builds a hollow wooden horse for the Greek warriors.",
+      "A craftsman builds a hollow wooden horse for the Greek warriors.",
       "The Greek army burns its camp and sails away.",
       "The Trojans drag the giant horse inside their walls.",
       "Helen walks around the horse and calls to the hidden Greeks.",
@@ -618,13 +618,13 @@
     ],
     "argos-the-dog": [
       "Odysseus raises the young dog Argos before leaving for Troy.",
-      "Odysseus comes home to Ithaca disguised as an old beggar.",
+      "Odysseus comes home disguised as an old beggar.",
       "Argos recognizes his master and wags his tail.",
       "Odysseus turns his face away and secretly wipes a tear.",
       "Argos dies just after seeing his master."
     ],
     "sisyphus": [
-      "Zeus carries off Aegina, the daughter of Asopus.",
+      "Zeus carries off the daughter of Asopus.",
       "Sisyphus tells Asopus who took his daughter.",
       "Sisyphus dies and goes down to the kingdom of Hades.",
       "Sisyphus pushes a huge stone up a steep hill.",
@@ -638,7 +638,7 @@
       "Worn out with weeping, Niobe remembers to eat."
     ],
     "atlas-apples": [
-      "Heracles forces Nereus to tell him the road.",
+      "Heracles forces an old sea god to tell him the road.",
       "Heracles frees Prometheus, who advises him to send Atlas.",
       "Atlas fetches the apples while Heracles holds the sky.",
       "Heracles tricks Atlas into taking back the sky.",
@@ -719,14 +719,14 @@
       "Hippomenes sees Atalanta run and decides to race her.",
       "Aphrodite gives Hippomenes three golden apples.",
       "Hippomenes throws the golden apples and wins the race.",
-      "Cybele changes Atalanta and Hippomenes into lions."
+      "An angry goddess changes Atalanta and Hippomenes into lions."
     ],
     "melampus": [
       "Young snakes clean the ears of Melampus while he sleeps.",
       "Melampus is locked up for trying to obtain the cattle.",
       "Woodworms warn Melampus that the roof beam will soon break.",
-      "A vulture tells Melampus how to cure Iphiclus.",
-      "Melampus drives the cattle home, and Bias marries Pero."
+      "A vulture tells Melampus how to cure the king's son.",
+      "Melampus drives the cattle home, and his brother can marry."
     ],
     "ceyx-alcyone": [
       "Ceyx sails away to consult an oracle, leaving Alcyone behind.",
@@ -751,7 +751,7 @@
     ],
     "antilochus-race": [
       "Nestor advises his son Antilochus before the chariot race.",
-      "Athena breaks the yoke of Eumelus, who is thrown down.",
+      "The race starts, and Antilochus drives behind Menelaus.",
       "Antilochus forces Menelaus to slow down on the narrow road.",
       "Menelaus accuses Antilochus of cheating after the race.",
       "Menelaus forgives Antilochus and gives him back the mare."
@@ -768,7 +768,7 @@
       "Nausicaa and her maids wash clothes at the river.",
       "A lost ball makes the girls cry out and wakes Odysseus.",
       "Odysseus asks Nausicaa for a rag and the way to town.",
-      "Nausicaa tells Odysseus to go straight to Queen Arete."
+      "Nausicaa tells Odysseus to go straight to her mother."
     ],
     "telephus": [
       "The spear of Achilles wounds Telephus in the thigh.",
@@ -778,7 +778,7 @@
       "Telephus tells the Greeks what course to steer to Troy."
     ],
     "philoctetes-bow": [
-      "Odysseus abandons the wounded Philoctetes on the island of Lemnos.",
+      "Odysseus abandons the wounded Philoctetes on an island.",
       "Neoptolemus wins the trust of Philoctetes with a lie.",
       "Philoctetes gives Neoptolemus his bow before falling asleep.",
       "Neoptolemus confesses the truth and returns the bow.",
@@ -801,13 +801,13 @@
     "erysichthon": [
       "Erysichthon cuts down the sacred oak of Demeter.",
       "The dryads go to Demeter dressed in black.",
-      "Famine breathes into Erysichthon while he sleeps.",
+      "Hunger breathes into Erysichthon while he sleeps.",
       "Erysichthon spends his fortune and sells his daughter Mestra.",
       "Erysichthon turns his teeth upon himself."
     ],
     "midas-ears": [
       "Pan boasts that his music is better than Apollo's.",
-      "Midas complains when Tmolus declares Apollo the winner.",
+      "Midas complains when the judge declares Apollo the winner.",
       "Apollo gives Midas the ears of a donkey.",
       "The barber whispers the secret into a hole in the ground.",
       "Reeds grow and repeat that the king has donkey's ears."
@@ -828,7 +828,7 @@
     ],
     "palamedes": [
       "Odysseus pretends to be mad to avoid the war.",
-      "Palamedes threatens little Telemachus and exposes the trick.",
+      "Palamedes threatens a baby and exposes the trick.",
       "Odysseus frames Palamedes with a false letter and buried gold.",
       "The army stones Palamedes as a traitor.",
       "Nauplius lights a false beacon that wrecks the Greek ships."
@@ -843,7 +843,7 @@
     "arion-dolphin": [
       "The sailors decide to throw Arion overboard for his money.",
       "Arion sings in full costume and leaps into the sea.",
-      "A dolphin carries Arion to land at Cape Taenarum.",
+      "A dolphin carries Arion safely to land.",
       "The sailors tell Periander that Arion is safe in Italy.",
       "Arion appears before the sailors, who can deny nothing."
     ]

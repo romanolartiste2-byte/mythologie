@@ -24,15 +24,15 @@
     "explication": "Khepri, Ra and Atum are names everyone knows. Isis notices that the real one is missing."
    },
    {
-    "q": "What was this story used for in ancient Egypt?",
+    "q": "Where does Isis leave the snake she has made?",
     "choix": [
-     "Teaching children how to count",
-     "Crowning a new king at Heliopolis",
-     "Blessing boats before a voyage",
-     "Healing people bitten by snakes"
+     "On the road where Ra walks daily",
+     "Inside the boat where Ra is sleeping",
+     "Under the throne where Ra sits down",
+     "Beside the river where Ra is bathing"
     ],
-    "bonne": 3,
-    "explication": "The text is a spell: as Ra was cured, so the patient would be cured."
+    "bonne": 0,
+    "explication": "She leaves it on Ra's daily path, and it bites him there."
    }
   ],
   "nut-five-days": [
@@ -153,7 +153,7 @@
     "explication": "The daily opening of the flower looked like a small repeat of the first sunrise."
    },
    {
-    "q": "What does Nefertem do for Ra in the Pyramid Texts?",
+    "q": "What does Nefertem do for Ra in the oldest royal tomb texts?",
     "choix": [
      "He is the lotus held at the god's nose",
      "He is the rower who steers his night boat",
@@ -199,7 +199,7 @@
     "explication": "To calm her, the creator sets her on his forehead as the royal cobra."
    },
    {
-    "q": "In the Coffin Texts, where does human wrongdoing come from?",
+    "q": "In the words painted on coffins, where does human wrongdoing come from?",
     "choix": [
      "From the anger of the Eye",
      "From an order of the creator",
@@ -207,7 +207,7 @@
      "From the choice of human hearts"
     ],
     "bonne": 3,
-    "explication": "The creator says that he made people alike and did not command them to do wrong."
+    "explication": "The creator says that he never ordered anyone to do wrong."
    }
   ],
   "set-against-apophis": [
@@ -242,7 +242,7 @@
      "He says no other god can do this task"
     ],
     "bonne": 3,
-    "explication": "In the Contendings this service to Ra is his strongest argument before the gods."
+    "explication": "This service to Ra is his strongest argument before the gods."
    }
   ],
   "cat-of-heliopolis": [
@@ -328,7 +328,7 @@
     "explication": "Kites also fly far in search of the dead, as the sisters search for Osiris."
    },
    {
-    "q": "What does Isis do with her wings in the Great Hymn?",
+    "q": "What does Isis do with her wings in an old hymn?",
     "choix": [
      "She sweeps the sand away from his tomb",
      "She makes shade and breath for Osiris",
@@ -435,7 +435,7 @@
    {
     "q": "What is Isis angry about when Thoth arrives?",
     "choix": [
-     "He is slow although he has great magic",
+     "He is great of heart but slow to plan",
      "He has brought Set along in the boat",
      "He wants to be paid before he helps",
      "He has forgotten the name of her son"
@@ -737,7 +737,7 @@
   ],
   "famine-stela": [
    {
-    "q": "What disaster troubles King Djoser at the start of the Famine Stela?",
+    "q": "What disaster troubles King Djoser at the start of the story?",
     "choix": [
      "A foreign army has occupied Elephantine town",
      "A plague has killed the sacred rams",
@@ -759,7 +759,7 @@
     "explication": "The hills near Elephantine were full of stone, yet the shrines of the gods lay in ruins."
    },
    {
-    "q": "Why do many scholars doubt that the Famine Stela dates from Djoser's time?",
+    "q": "Why do many scholars doubt that this carved stone dates from Djoser's time?",
     "choix": [
      "It mentions the Roman emperors",
      "It was found far away in the Delta",
@@ -837,7 +837,7 @@
      "Prove that Thutmose I was a god"
     ],
     "bonne": 2,
-    "explication": "Every king was called the child of a god. She used that tradition to justify an unusual reign."
+    "explication": "The scenes show that Amun wanted her to rule before she was born."
    }
   ],
   "princess-of-bakhtan": [
@@ -1238,7 +1238,7 @@
     "explication": "The mooring post, the rope, the sail and even the wind each ask: \"Tell me my name.\""
    },
    {
-    "q": "What is the ferryman like in the Pyramid Texts?",
+    "q": "What is the ferryman like in the old royal spells?",
     "choix": [
      "He is young, cheerful and quick to help",
      "He has a jackal's head and never speaks",
@@ -1319,15 +1319,15 @@
     "explication": "Honest measures were part of Maat, along with truth, kindness and good manners."
    },
    {
-    "q": "What does the number of judges seem to match?",
+    "q": "Where does the judge called Wide of Stride come from?",
     "choix": [
-     "The steps of the throne",
-     "The stars near the pole",
-     "The days of a month",
-     "The provinces of Egypt"
+     "Elephantine",
+     "Memphis",
+     "Thebes",
+     "Heliopolis"
     ],
     "bonne": 3,
-    "explication": "Forty-two is the traditional number of nomes, and many judges come from known towns."
+    "explication": "Each judge has a name and a home, and Wide of Stride comes from Heliopolis."
    }
   ],
   "ushabti-answer": [
@@ -1494,15 +1494,15 @@
     "explication": "Shezmu is the god of the winepress. Here he works as the king's butcher and cook."
    },
    {
-    "q": "How do most scholars understand the Cannibal Hymn today?",
+    "q": "What may the violent images of the Cannibal Hymn be based on?",
     "choix": [
-     "As a curse against robbers of the pyramid",
-     "As a joke scratched by the tomb workers",
-     "As a report of real feasts at the royal court",
-     "As an image based on the slaughter of cattle"
+     "On curses against tomb robbers",
+     "On jokes made by tomb workers",
+     "On real feasts at the royal court",
+     "On the slaughter of cattle"
     ],
     "bonne": 3,
-    "explication": "There is no good evidence of cannibalism in this period. The language comes from the butcher's yard."
+    "explication": "The steps in the hymn are like the butchering of an ox."
    }
   ],
   "wax-crocodile": [
@@ -1747,7 +1747,7 @@
      "The ghost of an ancient pharaoh"
     ],
     "bonne": 1,
-    "explication": "He is Horus, son of Paneshe. Osiris let him return to defend Egypt."
+    "explication": "Osiris, king of the dead, let the old magician return to defend Egypt."
    }
   ],
   "two-brothers": [
@@ -1903,7 +1903,7 @@
     "explication": "Nobody accuses him of anything. He never manages to explain his own panic."
    },
    {
-    "q": "How does Sinuhe defeat the champion of Retenu?",
+    "q": "How does Sinuhe defeat the champion who challenges him?",
     "choix": [
      "With an arrow in the neck",
      "With a sling and a stone",
@@ -2002,10 +2002,10 @@
      "To arrange a marriage with a princess",
      "To buy horses for the royal army",
      "To free some Egyptian prisoners",
-     "To fetch cedar for the boat of Amun"
+     "To fetch timber for the boat of Amun"
     ],
     "bonne": 3,
-    "explication": "The sacred boat carried the statue of the god on the Nile at Thebes."
+    "explication": "He is sent for timber for the great river boat of the god."
    },
    {
     "q": "What finally persuades the prince of Byblos to receive him?",
