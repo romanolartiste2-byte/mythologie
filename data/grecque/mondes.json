@@ -5,7 +5,7 @@
     "nom_norrois": "Ὄλυμπος",
     "niveau": "haut",
     "habitants": "The Olympian gods, the Muses, the Seasons",
-    "description": "**Mount Olympus** is the highest mountain in Greece, and its summit, lost in the clouds, is the home of the gods. **Hephaestus** built each god a palace there, and **Zeus** holds court in the greatest hall.\n\nHomer says no wind shakes it, no rain soaks it and no snow falls on it: only clear, shining light. The gods feast on **nectar** and **ambrosia** while the **Muses** sing. When the brothers divided the world, Olympus stayed shared by all three, and so did the earth.",
+    "description": "Stand up here and there is nothing above you but light. Homer, the great early poet, says that no wind shakes this peak, no rain soaks it and no snow falls on it. It is the top of the highest mountain in Greece, lost in the clouds.\n\nThe gods live here. **Hephaestus**, the smith god, built each of them a house, and **Zeus** holds court in the greatest hall. They feast on **nectar** and **ambrosia**, the drink and food of the gods, while the **Muses**, goddesses of the arts, sing.\n\nWhen Zeus and his two brothers divided the world, this mountain stayed shared by all three, and so did the earth.",
     "personnages": [
       "zeus",
       "hera",
@@ -46,7 +46,10 @@
         "type": "film",
         "note": "Disney's Olympus is a golden city on clouds, where baby Hercules is born. In the myths he is born a mortal in Thebes, far from Olympus."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-titanomachy#4"
+    }
   },
   {
     "id": "delphi",
@@ -54,7 +57,7 @@
     "nom_norrois": "Δελφοί",
     "niveau": "milieu",
     "habitants": "Apollo's priestess the Pythia, priests and pilgrims",
-    "description": "**Delphi** sits on the slopes of Mount Parnassus, in a wild landscape of cliffs. The Greeks called it the navel of the world: Zeus released two eagles from the ends of the earth, and they met here.\n\nThe young **Apollo** killed the serpent **Python** on this spot and founded his oracle. His priestess, the **Pythia**, gives his answers to kings and cities, often in riddles. Every great myth seems to pass through Delphi: Oedipus's fate, Heracles' labours and countless wars are decided here.",
+    "description": "You are on a steep slope under Mount Parnassus, with wild cliffs all around. The Greeks called this spot the navel of the world. Zeus let two eagles fly from the two ends of the earth, and they met here.\n\nA huge serpent called **Python** lived by a spring here. The young **Apollo**, god of music and prophecy, killed it and founded his oracle, a place where people ask a god their questions.\n\nHis priestess, the **Pythia**, gives the answers to kings and cities, often in riddles. Oedipus, a prince, hears his terrible fate here. Heracles, the strong man, comes to learn how to pay for a crime.",
     "personnages": [
       "apollo",
       "python",
@@ -76,7 +79,10 @@
         "type": "book",
         "note": "(spoiler) Python has taken over the Oracle of Delphi, and Apollo must win it back. Riordan's Delphi is a cave full of monster fumes."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-apollo-python"
+    }
   },
   {
     "id": "athens",
@@ -84,7 +90,7 @@
     "nom_norrois": "Ἀθῆναι",
     "niveau": "milieu",
     "habitants": "The Athenians, their kings, Athena's people",
-    "description": "**Athens** belongs to **Athena**. **Poseidon** and Athena once competed for it: he struck the rock of the Acropolis and made a salt spring gush out, she planted the first **olive tree**. The olive won, and so did the goddess.\n\nIt is the city of **Theseus**, who sails from here to fight the **Minotaur**, and of his father Aegeus, who throws himself into the sea named after him. Athens was also the city where tragedy was born, at the festivals of **Dionysus**.",
+    "description": "Look up and you see the Acropolis, a high rock in the middle of the city. Here two gods once competed to own the place. **Poseidon**, god of the sea, struck the rock, and salt water gushed out. **Athena**, goddess of wisdom, made the first **olive tree** grow. The olive won, and so did she.\n\nFrom this city the hero **Theseus** sails off to fight the Minotaur, a monster with a bull's head. Thinking his son is dead, his father, King Aegeus, throws himself into the sea that now carries his name.\n\nAthens is also where tragedy, serious theatre, was born, at the festivals of Dionysus, god of wine.",
     "personnages": [
       "athena",
       "poseidon",
@@ -106,7 +112,11 @@
         "type": "game",
         "note": "Ares lays siege to Athens, and Kratos fights through the burning city to stop him. The siege is the game's invention."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-poseidon#3",
+      "1": "lecon-theseus#4"
+    }
   },
   {
     "id": "crete",
@@ -114,7 +124,7 @@
     "nom_norrois": "Κρήτη",
     "niveau": "milieu",
     "habitants": "King Minos, Daedalus, the Minotaur",
-    "description": "**Crete** is the great island in the south of the Aegean, and it holds two big secrets. On it, **Rhea** hid the baby **Zeus** in a cave so that Kronos would not swallow him.\n\nLater, it is the kingdom of **Minos**. Under his palace, the inventor **Daedalus** builds the **Labyrinth**, where the **Minotaur** waits for its victims from Athens. **Ariadne** gives **Theseus** the thread that leads him out, and **Icarus** takes off from here on his wings of wax.",
+    "description": "This is the big island at the southern end of the Aegean, the sea beside Greece. It hides two large secrets.\n\nThe first is a baby. **Rhea**, his mother, hid the newborn **Zeus** in a cave here, because his father Kronos was swallowing his children.\n\nThe second comes later, under the palace of King **Minos**. His inventor, **Daedalus**, builds the Labyrinth, a maze where the Minotaur, half man and half bull, waits for victims sent from Athens. The princess **Ariadne** gives the hero Theseus a thread to find his way out. And from this island a boy called Icarus takes off on wings of wax.",
     "personnages": [
       "minotaur",
       "ariadne",
@@ -140,7 +150,11 @@
         "type": "book",
         "note": "Madeline Miller takes Circe to Crete to help with the Minotaur's birth, where she meets Daedalus."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-kronos#2",
+      "2": "lecon-theseus#3"
+    }
   },
   {
     "id": "troy",
@@ -148,7 +162,7 @@
     "nom_norrois": "Τροία",
     "niveau": "milieu",
     "habitants": "King Priam, Hector, Paris, the Trojans",
-    "description": "**Troy**, also called Ilion, is a rich city near the Hellespont, in Asia Minor. Its walls were built by **Poseidon** and **Apollo**, and for years the Greeks cannot break them.\n\nFor ten years the Greeks camp on the beach to get **Helen** back. **Achilles** kills **Hector** under its walls; then the Greeks pretend to leave and leave behind a **wooden horse**. The Trojans drag it into the city. That night the city burns.",
+    "description": "A rich city with huge walls stands near the Hellespont, the narrow strait in what is now Turkey. Two gods built those walls, **Poseidon** of the sea and **Apollo** of the bow. The city is also called Ilion.\n\nOn the beach below, the Greeks camp for ten years. They want back **Helen**, a Greek queen who left with a Trojan prince. The great fighter **Achilles** kills **Hector**, the best man of Troy, under these walls. Still the walls hold.\n\nSo the Greeks pretend to sail home. All they leave is a huge **wooden horse**. The Trojans drag it inside, with Greek soldiers hidden in it. That night the city burns.",
     "personnages": [
       "hector",
       "paris",
@@ -178,7 +192,10 @@
         "type": "game",
         "note": "The campaign soon reaches the siege of Troy and ends it with a wooden horse, before moving on to its own story."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-wooden-horse"
+    }
   },
   {
     "id": "ithaca",
@@ -186,7 +203,7 @@
     "nom_norrois": "Ἰθάκη",
     "niveau": "milieu",
     "habitants": "Penelope, Telemachus, the suitors, the faithful dog Argos",
-    "description": "**Ithaca** is a small, rocky island off western Greece, good for goats rather than horses. It is the kingdom of **Odysseus**, and all he wants, for ten years, is to see the smoke of its chimneys again.\n\nWhile he is away, **Penelope** holds off over a hundred suitors in the palace. When the Phaeacians finally drop Odysseus on its shore asleep, he does not recognize his own island, until **Athena** lifts the mist.",
+    "description": "It is small and rocky, off the west coast of Greece, and better for goats than for horses. This is the kingdom of **Odysseus**. For ten years after the war of Troy, all he wants is to see the smoke from its chimneys again.\n\nWhile he is away, his wife **Penelope** holds off more than a hundred men who want to marry her and are eating his herds. When friendly sailors at last leave him on the shore, asleep, he wakes in a mist and does not know his own island. Then the goddess **Athena** lifts the mist.",
     "personnages": [
       "odysseus",
       "penelope"
@@ -207,7 +224,10 @@
         "type": "music",
         "note": "The Ithaca Saga brings Odysseus home to face the suitors and Penelope's test."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-odyssey#4"
+    }
   },
   {
     "id": "underworld",
@@ -215,7 +235,7 @@
     "nom_norrois": "Ἅιδης",
     "niveau": "bas",
     "habitants": "The dead, Hades and Persephone, Cerberus, Charon",
-    "description": "The **underworld** is the misty kingdom of the dead, ruled by **Hades** and **Persephone**. The god gave his name to the place: Greeks went 'to the house of Hades'. Its rivers include the **Styx**, the river of oaths.\n\nMost of the dead drift there as pale shades in the Fields of Asphodel. Later traditions add **Charon**, the ferryman who wants a coin, and the hound **Cerberus** keeps anyone from leaving. Only a few living heroes come down and go back up: **Odysseus**, **Heracles**, **Orpheus**.",
+    "description": "It is grey and misty down here. The king is **Hades** and the queen is **Persephone**. The god gave his name to the place, so Greeks said that the dead went to the house of Hades. One of its rivers is the **Styx**, and gods swear their oaths by it.\n\nMost of the dead drift as pale shades, thin copies of themselves, in meadows of asphodel, a pale flower. Later stories add **Charon**, a ferryman who wants a coin. The dog **Cerberus** makes sure that nobody leaves. Only a few living heroes go down and come back.",
     "personnages": [
       "hades",
       "persephone",
@@ -244,7 +264,10 @@
         "type": "film",
         "note": "Disney's underworld is a green-lit cavern with a river of souls, run by a scheming Hades."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-greek-underworld#3"
+    }
   },
   {
     "id": "elysium",
@@ -252,7 +275,7 @@
     "nom_norrois": "Ἠλύσιον πεδίον",
     "niveau": "bas",
     "habitants": "Favoured heroes and the righteous dead",
-    "description": "The **Elysian Fields** are where the lucky few go. In the Odyssey, they lie at the ends of the earth, where there is no snow or storm, only a gentle breeze from the ocean. **Menelaus**, as Helen's husband and Zeus's son-in-law, is promised a place there.\n\nLater Greeks place Elysium inside the underworld, a sunlit meadow for heroes and the just, the opposite of **Tartarus**. Hesiod speaks of a similar place, the Isles of the Blessed.",
+    "description": "No snow, no storm, only a soft breeze coming from the ocean. These are the **Elysian Fields**, where the lucky few go. In the Odyssey, Homer's poem about a long journey home, they lie at the ends of the earth. **Menelaus**, king of Sparta, is promised a place there because he married Helen, a daughter of Zeus.\n\nLater Greeks move Elysium down into the world of the dead, as a sunny meadow for heroes and good people. The poet Hesiod speaks of a similar place, the Isles of the Blessed.",
     "personnages": [],
     "lieux": [
       "The Isles of the Blessed",
@@ -269,7 +292,10 @@
         "type": "game",
         "note": "The first episode takes place in Elysium, where Persephone rules as a queen. A strong image, though the myths give her no such realm."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-greek-underworld#4"
+    }
   },
   {
     "id": "tartarus",
@@ -277,7 +303,7 @@
     "nom_norrois": "Τάρταρος",
     "niveau": "bas",
     "habitants": "The defeated Titans, Typhon, the great sinners",
-    "description": "**Tartarus** is the deepest pit of the universe. Hesiod says a bronze anvil dropped from the sky would fall for nine days to reach the earth, and nine more to reach Tartarus. It is ringed with a bronze wall and endless night.\n\nAfter their defeat, the **Titans** are locked in here, guarded by the Hundred-Handers. **Typhon** joins them. Later stories also put the great sinners here: **Sisyphus** with his boulder and **Tantalus**, forever hungry.",
+    "description": "This is the deepest pit in the universe, with a bronze wall around it and night without end. How deep? The poet Hesiod says that a bronze anvil, a smith's heavy iron block, would fall nine days from the sky to the earth, and nine more to get here.\n\nThe **Titans**, the older gods, are locked inside after losing their war against Zeus. Giants with a hundred arms guard them. **Typhon**, a monster with a hundred snake heads, joins them later.\n\nLater stories send great sinners here too, like **Sisyphus**, who pushes a boulder for ever, and **Tantalus**, who is always hungry.",
     "personnages": [
       "kronos",
       "typhon",
@@ -299,6 +325,9 @@
         "type": "game",
         "note": "Typhon escapes from Tartaros at the start of the game, which sets the whole story in motion."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-titanomachy#4"
+    }
   }
 ]

@@ -2,151 +2,223 @@
  {
   "id": "nun",
   "titre": "The dark waters",
-  "texte": "Before anything there is only **Nun**, a dark ocean without shore or surface. There is no sky, no earth and no death. Everything that will exist already sleeps in it.",
-  "lecon": "first-mound"
+  "texte": "Before anything, there is only **Nun**, dark water with no shore and no surface. No sky, no earth, not even death. Nothing has happened yet, but everything that will ever exist is asleep in there, waiting. Somebody has to make a start.",
+  "lecon": "first-mound",
+  "plus": {
+   "0": "lecon-first-mound#1"
+  }
  },
  {
   "id": "mound",
   "titre": "The first mound",
-  "texte": "A hill of earth rises from the water, as fields do when the flood goes down. **Atum** comes into being by himself and stands on it. The first light appears.",
-  "lecon": "first-mound"
+  "texte": "A creator floating in water has a problem: nowhere to stand. So a hill of earth rises out of it, like a field after the yearly flood. **Atum**, a god who made himself, stands on it. The first light appears, and the world has a place to begin.",
+  "lecon": "first-mound",
+  "plus": {
+   "0": "histoire-bennu-first-cry"
+  }
  },
  {
   "id": "shu-tefnut",
   "titre": "Air and moisture",
-  "texte": "Alone, Atum brings forth **Shu**, the air, and **Tefnut**, moisture. The Pyramid Texts say that he sneezed one and spat out the other. The world now has its first couple.",
-  "lecon": "shu-and-tefnut"
+  "texte": "The creator Atum is alone, with nobody to be a mother. So he makes children from his own body: **Shu**, the air, and **Tefnut**, often called moisture. Old spells in the pyramids say that he sneezed one and spat out the other. Now there is a first couple.",
+  "lecon": "shu-and-tefnut",
+  "plus": {
+   "0": "histoire-tears-of-ra"
+  }
  },
  {
   "id": "mankind",
   "titre": "The tears that became people",
-  "texte": "Human beings are born from the tears of the sun god's **Eye**. In Egyptian, the words for \"tears\" and \"people\" sound almost alike.",
-  "lecon": "eye-of-ra"
+  "texte": "The two children drift off into the dark water. Their father sends his **Eye**, which can leave his face and act like a person, to bring them back. When he has them again, he weeps. From those tears come human beings. In Egyptian, \"tears\" and \"people\" sound almost alike.",
+  "lecon": "eye-of-ra",
+  "plus": {
+   "0": "lecon-shu-and-tefnut#4"
+  }
  },
  {
   "id": "sky-earth",
   "titre": "Sky and earth are parted",
-  "texte": "**Nut**, the sky, lies upon **Geb**, the earth. Their father **Shu** lifts her up on his arms, and between them there is room for life.",
-  "lecon": "nut-and-geb"
+  "texte": "Air and moisture, Shu and Tefnut, have two children: **Geb**, the earth, and **Nut**, the sky. These two love each other and hold on so tightly that nothing can fit between them. So their father Shu lifts Nut up on his arms. At last there is room for life.",
+  "lecon": "nut-and-geb",
+  "plus": {
+   "0": "lecon-nut-and-geb#2"
+  }
  },
  {
   "id": "five-days",
   "titre": "The five extra days",
-  "texte": "Plutarch, a Greek author, tells how **Thoth** wins five new days from the Moon. On them Nut bears **Osiris**, **Horus the Elder**, **Set**, **Isis** and **Nephthys**.",
-  "lecon": "nut-and-geb"
+  "texte": "Nut, the sky, is expecting children, but the sun god, angry about her love for Geb, has cursed her: she may not give birth in any month of any year. The Greek writer Plutarch says that **Thoth**, a clever god, wins light from the Moon and makes five extra days. On them are born Osiris, an older falcon god called **Horus the Elder**, **Set**, Isis and her sister **Nephthys**.",
+  "lecon": "nut-and-geb",
+  "plus": {
+   "0": "histoire-nut-five-days"
+  }
  },
  {
   "id": "eye-beer",
   "titre": "The beer that saves mankind",
-  "texte": "The sun god **Ra** rules on earth and grows old. When people plot against him, he sends his Eye, who becomes **Sekhmet**. Red beer tricks her into sparing the survivors.",
-  "lecon": "eye-of-ra"
+  "texte": "**Ra**, the sun god, rules on earth and grows old. People see his weakness and plot against him, so he sends his Eye to punish them. The Eye turns into **Sekhmet**, a raging lioness. Then Ra changes his mind. Red beer, looking like blood, makes her drunk, and the survivors are saved.",
+  "lecon": "eye-of-ra",
+  "plus": {
+   "0": "lecon-eye-of-ra#3"
+  }
  },
  {
   "id": "cow",
   "titre": "Ra leaves the earth",
-  "texte": "Weary of ruling, **Ra** climbs onto the back of **Nut**, who has become a cow. She rises and forms the sky. From now on, gods and people live apart.",
-  "lecon": "ra-solar-boat"
+  "texte": "Humans are saved, but Ra is tired of ruling people who wished him harm. He climbs onto the back of Nut, the sky goddess, who has taken the shape of a cow. She rises high and forms the sky. From now on, gods and people live apart.",
+  "lecon": "ra-solar-boat",
+  "plus": {
+   "0": "lecon-eye-of-ra#4"
+  }
  },
  {
   "id": "secret-name",
   "titre": "Isis learns the secret name",
-  "texte": "**Isis** shapes a snake from earth and the saliva of the ageing **Ra**. Bitten and burning, he gives up his hidden name so that she will heal him.",
-  "lecon": "isis-the-magician"
+  "texte": "Another story of Ra's old age. His true name is hidden, and Isis wants it. She mixes his spit with earth and shapes a snake, which bites him. Burning with pain, he gives up the name so that she will heal him. Isis becomes mightier in magic.",
+  "lecon": "isis-the-magician",
+  "plus": {
+   "0": "histoire-ra-secret-name"
+  }
  },
  {
   "id": "osiris-king",
   "titre": "The reign of Osiris",
-  "texte": "**Osiris** becomes king, with Isis beside him. According to Plutarch, he teaches the Egyptians to grow crops, obey laws and honour the gods.",
-  "lecon": "murder-of-osiris"
+  "texte": "Now comes the turn of Nut's children. **Osiris** becomes king on earth, with his sister and wife Isis beside him. According to Plutarch, he teaches the Egyptians to grow crops, obey laws and honour the gods. It goes very well. One person is not happy.",
+  "lecon": "murder-of-osiris",
+  "plus": {
+   "0": "lecon-murder-of-osiris#1"
+  }
  },
  {
   "id": "murder",
   "titre": "Set kills his brother",
-  "texte": "Egyptian texts speak of the crime only in hints: Osiris was struck down at Nedyt. Plutarch tells of a splendid chest in which **Set** shuts him at a banquet.",
-  "lecon": "murder-of-osiris"
+  "texte": "**Set** wants the throne of his brother Osiris. Egyptian texts only hint at what happens next: Osiris is struck down at a place called Nedyt. Plutarch tells more. At a banquet, Set offers a splendid chest to whoever fits inside. Osiris fits. The lid is shut and sealed, the chest goes into the Nile, and Set has the throne.",
+  "lecon": "murder-of-osiris",
+  "plus": {
+   "0": "lecon-murder-of-osiris#2"
+  }
  },
  {
   "id": "search",
   "titre": "The search of Isis",
-  "texte": "**Isis** and **Nephthys** look for the body and mourn over it like two kites. Set tears it apart, and the sisters gather the pieces.",
-  "lecon": "isis-the-magician"
+  "texte": "Isis will not give up her husband. With her sister **Nephthys** she searches for the body, finds it and mourns, crying like two kites, which are birds of prey. But Set, the killer, tears the body apart and scatters it. So the sisters start again and gather the pieces.",
+  "lecon": "isis-the-magician",
+  "plus": {
+   "0": "lecon-murder-of-osiris#3"
+  }
  },
  {
   "id": "first-mummy",
   "titre": "The first mummy",
-  "texte": "**Anubis** embalms Osiris. Isis beats her wings to give him breath, and conceives a son. Osiris goes down to rule the dead.",
-  "lecon": "osiris-king-of-the-dead"
+  "texte": "With the body found, **Anubis**, the jackal god, wraps and preserves it: the first mummy. Isis beats her wings to give Osiris breath, long enough to conceive a son. Osiris cannot return to his old life. He goes down to rule the dead.",
+  "lecon": "osiris-king-of-the-dead",
+  "plus": {
+   "0": "lecon-isis-the-magician#2"
+  }
  },
  {
   "id": "marshes",
   "titre": "A child in the marshes",
-  "texte": "Isis hides the young **Horus** in the papyrus thickets of Chemmis. Scorpions, snakes and illness threaten him, and her magic protects him.",
-  "lecon": "isis-and-horus"
+  "texte": "That son is **Horus**, the true heir, so his uncle Set has every reason to kill him. Isis hides the baby among the reeds of Chemmis, a marsh in the north. Scorpions, snakes and illness still find him there, and her magic keeps him alive.",
+  "lecon": "isis-and-horus",
+  "plus": {
+   "0": "histoire-horus-in-the-marshes"
+  }
  },
  {
   "id": "trial",
   "titre": "Eighty years of trial",
-  "texte": "Grown up, **Horus** claims his father's throne. **Set** wants it too. The gods argue for eighty years, between contests, tricks and letters.",
-  "lecon": "horus-and-set"
+  "texte": "Horus grows up and asks the court of the gods for his father's throne. His uncle **Set** wants to keep it, and he has strong friends. So the gods argue for eighty years, between contests, tricks and letters. Courts can be slow.",
+  "lecon": "horus-and-set",
+  "plus": {
+   "0": "lecon-horus-and-set#1"
+  }
  },
  {
   "id": "eye-healed",
   "titre": "The Eye is healed",
-  "texte": "In the struggle Horus loses his eye. **Thoth** makes it whole again, and it becomes the wedjat, the sign of everything that can be repaired.",
-  "lecon": "horus-and-set"
+  "texte": "The quarrel turns violent, and Horus loses his eye to his uncle Set. **Thoth**, the clever god, often makes it whole again; one tale gives that job to the goddess Hathor. The mended eye, the wedjat, becomes the sign of everything that can be repaired.",
+  "lecon": "horus-and-set",
+  "plus": {
+   "0": "histoire-healing-of-the-eye"
+  }
  },
  {
   "id": "horus-king",
   "titre": "Horus is crowned",
-  "texte": "**Horus** receives the crown, and every living king of Egypt will bear his name. **Set** is not destroyed: he joins Ra and thunders in the sky.",
-  "lecon": "horus-and-set"
+  "texte": "At last the gods ask Osiris, now king of the dead, and his answer comes with a threat. That settles it. **Horus** receives the crown, and every living king of Egypt will bear his name. His uncle **Set** is not destroyed: he goes to live with Ra and thunders in the sky.",
+  "lecon": "horus-and-set",
+  "plus": {
+   "0": "histoire-letter-of-osiris"
+  }
  },
  {
   "id": "every-night",
   "titre": "The battle of every night",
-  "texte": "Each night the sun crosses the Duat in twelve hours. **Apophis** attacks the boat, and Set himself fights him. Each morning **Khepri** rises.",
-  "lecon": "twelve-hours-duat"
+  "texte": "The strength of Set, the wild uncle of Horus, now has a use. Each night the sun crosses the Duat, the hidden world below, in twelve hours. **Apophis**, a giant snake, attacks the boat to bring back the dark, and Set himself fights him. Each morning the sun rises as **Khepri**, the scarab beetle.",
+  "lecon": "twelve-hours-duat",
+  "plus": {
+   "0": "histoire-set-against-apophis"
+  }
  },
  {
   "id": "every-heart",
   "titre": "The judgement of every heart",
-  "texte": "For each person who dies, **Anubis** weighs the heart against the feather of **Maat**. Thoth writes the result. Those who pass live in the Field of Reeds.",
-  "lecon": "weighing-of-the-heart"
+  "texte": "Osiris now rules the dead, so every person who dies must come before him. **Anubis**, the jackal god, weighs the heart against the feather of **Maat**, goddess of truth, and **Thoth**, the scribe god, writes down the result. Those who pass live in the Field of Reeds, a better Egypt.",
+  "lecon": "weighing-of-the-heart",
+  "plus": {
+   "0": "lecon-weighing-of-the-heart#3"
+  }
  },
  {
   "id": "last-word",
   "titre": "Atum's last word",
-  "texte": "In the Book of the Dead, **Atum** tells Osiris how it will end, after millions of years. All he has made will return to the waters. Only the two of them will remain.",
+  "texte": "Will it last forever? In the Book of the Dead, a collection of spells, the creator **Atum** tells Osiris, king of the dead, how it ends. After millions of years, all that Atum has made will sink back into the first waters. Only the two of them will remain.",
   "lecon": "first-mound"
  },
  {
   "id": "magicians",
   "titre": "Back in time: Khufu and the magicians",
-  "texte": "The end is far away, and people tell stories. In one of them King **Khufu** meets **Djedi**, who can put a severed head back on, and hears of three future kings.",
-  "lecon": "westcar-magicians"
+  "texte": "That end is far away, so there is time for stories. Back to the age of pyramids: King **Khufu** hears of wonders. He meets **Djedi**, an old magician who can put a cut-off head back on, and learns that three future kings will one day take his family's throne.",
+  "lecon": "westcar-magicians",
+  "plus": {
+   "0": "histoire-djedi-magician"
+  }
  },
  {
   "id": "sinuhe",
   "titre": "Sinuhe runs away",
-  "texte": "At the death of Amenemhat I, the courtier **Sinuhe** flees to Syria. He finds wealth and glory there, and grows old dreaming of an Egyptian tomb.",
-  "lecon": "divine-pharaoh"
+  "texte": "Later kings have their tales too. When King **Amenemhat I** dies, **Sinuhe**, a man of the court, panics and runs away to Syria, without ever knowing why. He finds wealth and glory there. But he grows old, and longs for a tomb in Egypt.",
+  "lecon": "divine-pharaoh",
+  "plus": {
+   "0": "histoire-sinuhe"
+  }
  },
  {
   "id": "bata",
   "titre": "The lives of Bata",
-  "texte": "A papyrus of the 19th Dynasty tells of two brothers, **Anpu** and **Bata**. Betrayed and killed, Bata returns as a bull, as trees, and at last as king.",
-  "lecon": "divine-pharaoh"
+  "texte": "Another tale, on a papyrus about 3,200 years old, follows two brothers, **Anpu** and **Bata**. A lie by Anpu's wife drives them apart. Later Bata is betrayed and killed, and comes back as a bull, then as trees, and finally as king.",
+  "lecon": "divine-pharaoh",
+  "plus": {
+   "0": "histoire-two-brothers"
+  }
  },
  {
   "id": "setna",
   "titre": "Setna and the forbidden book",
-  "texte": "**Setna**, a son of Ramesses the Great, steals the book written by **Thoth** from a tomb. The dead teach him that some knowledge costs too much.",
-  "lecon": "setna-and-the-book"
+  "texte": "Magic books make good stories too. **Setna**, a son of the great king Ramesses II, takes from a tomb a book written by the god **Thoth**, although its dead owners warn him. What follows teaches him that some knowledge costs too much, and he takes it back.",
+  "lecon": "setna-and-the-book",
+  "plus": {
+   "0": "histoire-setna-book-of-thoth"
+  }
  },
  {
   "id": "apis",
   "titre": "The bull and the conqueror",
-  "texte": "Persia conquers Egypt. Herodotus says that King Cambyses stabbed the sacred bull **Apis**, but the monuments of Saqqara show him honouring the god.",
-  "lecon": "sacred-animals"
+  "texte": "Now we reach real history. Persia conquers Egypt. Herodotus, a Greek traveller, says that the Persian king Cambyses stabbed the **Apis**, the sacred living bull of Memphis. But monuments where the bulls were buried show him honouring it, so many historians doubt the crime.",
+  "lecon": "sacred-animals",
+  "plus": {
+   "0": "histoire-apis-and-cambyses"
+  }
  }
 ]

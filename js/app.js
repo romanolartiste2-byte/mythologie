@@ -536,7 +536,8 @@ function detail(v) {
   if (!h && !s) return '';
   return `<details class="plus-h"><summary><small>${h ? 'The story in detail' : 'More about this'}</small><b>${esc(h ? h.titre : s.titre)}</b></summary><div>${fmt(h ? h.texte : s.texte)}<a class="btn sec" href="#${h ? 'histoire-' + esc(h.id) : 'lecon-' + esc(l.id)}">${h ? 'Open the full story' : 'Open the lesson'}</a></div></details>`;
 }
-const resumeP = p => p.resume.split(/\n\s*\n/).map((x, i) => fmt(x) + detail(p.plus?.[i])).join('');
+const avecPlus = (t, plus) => t.split(/\n\s*\n/).map((x, i) => fmt(x) + detail(plus?.[i])).join('');
+const resumeP = p => avecPlus(p.resume, p.plus);
 function vPerso(id) {
   const p = P(id); if (!p) return v404();
   const f = famille(p);
@@ -603,7 +604,7 @@ function qsjTour() {
 const INTERVALLES = [0, 1, 3, 7, 16, 35, 90]; // jours (la révision est dans plus.js)
 function vFrise() {
   return `<a class="retour" href="#jeux">← Games</a><h1>The great timeline</h1><p>${esc(T('friseIntro'))}</p>
-  <ol class="frise">${D.frise.map(f => `<li><h3>${esc(f.titre)}</h3><p>${inl(f.texte)}</p>${f.lecon && L(f.lecon) ? `<a href="#lecon-${esc(f.lecon)}">Lesson: ${esc(L(f.lecon).titre)}</a>` : ''}</li>`).join('')}</ol>`;
+  <ol class="frise">${D.frise.map(f => `<li><h3>${esc(f.titre)}</h3>${avecPlus(f.texte, f.plus)}${f.lecon && L(f.lecon) && !Object.values(f.plus || {}).some(v => v.startsWith('lecon-' + f.lecon + '#')) ? `<a href="#lecon-${esc(f.lecon)}">Lesson: ${esc(L(f.lecon).titre)}</a>` : ''}</li>`).join('')}</ol>`;
 }
 
 

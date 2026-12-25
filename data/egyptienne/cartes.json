@@ -17,7 +17,7 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "The city of the sun. Here priests told how Atum rose from the dark water onto the first mound. One obelisk of its great temple still stands in Cairo.",
+     "t": "The city of the sun. Here priests told how Atum, the creator, rose from the dark water onto the first mound. One obelisk, a tall stone needle from his great temple, still stands in Cairo.",
      "m": "heliopolis",
      "l": [
       "first-mound",
@@ -69,7 +69,7 @@
      ],
      "k": "tombe",
      "n": 1,
-     "t": "The Great Pyramid of Khufu and the Sphinx. A thousand years later a sleeping prince heard the Sphinx promise him the throne.",
+     "t": "The Great Pyramid of King Khufu and the Sphinx, a lion with a human head. A thousand years later, a sleeping prince heard the Sphinx promise him the throne.",
      "l": [
       "divine-pharaoh",
       "westcar-magicians"
@@ -81,7 +81,8 @@
      "p": [
       "khufu",
       "djedi"
-     ]
+     ],
+     "plus": "histoire-dream-of-the-sphinx"
     },
     {
      "id": "saqqara",
@@ -92,7 +93,7 @@
      ],
      "k": "tombe",
      "n": 2,
-     "t": "The Step Pyramid, linked to the name of Imhotep. The oldest long religious texts we know are carved in pyramids here.",
+     "t": "The Step Pyramid, linked to Imhotep, a wise man later worshipped as a god. The oldest long religious texts we know are carved inside pyramids here.",
      "l": [
       "imhotep-the-wise",
       "egyptian-sources"
@@ -103,7 +104,8 @@
      "p": [
       "imhotep",
       "sokar"
-     ]
+     ],
+     "plus": "histoire-king-who-ate-the-gods"
     },
     {
      "id": "fayum",
@@ -114,7 +116,7 @@
      ],
      "k": "eau",
      "n": 1,
-     "t": "A green basin around a great lake. Its people worshipped Sobek. Herodotus says they put gold rings and bracelets on a tame crocodile.",
+     "t": "A green basin around a great lake. Its people worshipped Sobek, the crocodile god. Herodotus, a Greek traveller, says that they put gold rings and bracelets on a tame crocodile.",
      "l": [
       "nile-hapi-sobek"
      ],
@@ -123,7 +125,8 @@
      ],
      "p": [
       "sobek"
-     ]
+     ],
+     "plus": "histoire-menes-crocodile"
     },
     {
      "id": "buto",
@@ -134,13 +137,14 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "The city of Wadjet, the cobra who protects Lower Egypt and rears up on the king's forehead.",
+     "t": "The city of Wadjet, a cobra goddess. She protects the north of Egypt and rears up on the king's forehead, ready to strike.",
      "l": [
       "isis-and-horus"
      ],
      "p": [
       "wadjet"
-     ]
+     ],
+     "plus": "histoire-horus-in-the-marshes"
     },
     {
      "id": "chemmis",
@@ -151,7 +155,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The hidden papyrus marsh where Isis raised Horus. Herodotus was shown an island said to float near Buto, and saw it stay perfectly still. Its true place is unknown.",
+     "t": "The hidden papyrus marsh where Isis raised her son Horus. A Greek visitor was shown an island said to float near here, and saw it stay perfectly still. The true place is unknown.",
      "m": "chemmis",
      "l": [
       "isis-and-horus"
@@ -176,13 +180,14 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "The city of Neith, goddess of the bow and of weaving. Plato says Solon the Athenian came here to listen to her priests.",
+     "t": "The city of Neith, goddess of the bow and of weaving. The Greek thinker Plato says that Solon, a wise man from Athens, came here to listen to her priests.",
      "l": [
       "neith-sais"
      ],
      "p": [
       "neith"
-     ]
+     ],
+     "plus": "histoire-neith-seven-words"
     },
     {
      "id": "avaris",
@@ -193,7 +198,7 @@
      ],
      "k": "hall",
      "n": 1,
-     "t": "A busy river port of the eastern Delta. Set was worshipped here, and the foreign Hyksos kings made it their capital.",
+     "t": "A busy river port in the northeast. Set, the rough god of storms and deserts, was worshipped here. Foreign kings, called the Hyksos, made it their capital.",
      "l": [
       "horus-and-set"
      ],
@@ -211,7 +216,7 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "The city of Bastet. Herodotus says crowds came by boat with music, clapping and more wine than in all the rest of the year.",
+     "t": "The city of Bastet, the cat goddess. A Greek traveller says that crowds came by boat with music and clapping, and drank more wine than in all the rest of the year.",
      "l": [
       "hathor-and-bastet",
       "egyptian-festivals"
@@ -221,7 +226,8 @@
      ],
      "p": [
       "bastet"
-     ]
+     ],
+     "plus": "histoire-feast-of-bubastis"
     },
     {
      "id": "byblos",
@@ -232,7 +238,7 @@
      ],
      "k": "hall",
      "n": 1,
-     "t": "A port in Lebanon that sold cedar wood to Egypt. Plutarch says the chest of Osiris came ashore here. Wenamun came for timber, and waited a very long time.",
+     "t": "A port in Lebanon that sold cedar wood to Egypt. The Greek writer Plutarch says that the chest holding Osiris came ashore here. Much later an Egyptian envoy, Wenamun, came for timber and waited a very long time.",
      "l": [
       "murder-of-osiris",
       "temples-and-priests"
@@ -243,7 +249,8 @@
      ],
      "p": [
       "wenamun"
-     ]
+     ],
+     "plus": "histoire-pillar-of-byblos"
     },
     {
      "id": "kadesh",
@@ -254,7 +261,7 @@
      ],
      "k": "bataille",
      "n": 2,
-     "t": "Ramesses II fought the Hittites here and was almost caught. On his temple walls he calls to Amun, and the god answers.",
+     "t": "King Ramesses II fought a people called the Hittites here and was almost caught. On his temple walls he calls to the god Amun for help, and Amun answers.",
      "l": [
       "amun-thebes"
      ],
@@ -263,7 +270,8 @@
      ],
      "p": [
       "ramesses"
-     ]
+     ],
+     "plus": "histoire-amun-at-kadesh"
     },
     {
      "id": "joppa",
@@ -277,7 +285,8 @@
      "t": "In an Egyptian tale, a general takes this town with soldiers hidden in baskets.",
      "h": [
       "taking-of-joppa"
-     ]
+     ],
+     "plus": "histoire-taking-of-joppa"
     },
     {
      "id": "serabit",
@@ -288,13 +297,14 @@
      ],
      "k": "temple",
      "n": 3,
-     "t": "Miners came to this Sinai plateau for turquoise. They built a temple there for Hathor, the Mistress of Turquoise.",
+     "t": "Miners came to this high ground in the Sinai desert for turquoise, a blue-green stone. They built a temple for Hathor, goddess of joy, and called her Lady of Turquoise.",
      "l": [
       "hathor-and-bastet"
      ],
      "p": [
       "hathor"
-     ]
+     ],
+     "plus": "lecon-hathor-and-bastet#1"
     },
     {
      "id": "siwa",
@@ -305,7 +315,7 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "An oasis far out in the desert, with a famous oracle of Amun. Alexander the Great crossed the sand to question it.",
+     "t": "An oasis far out in the desert, where the god Amun answered questions. Such a place is called an oracle. Alexander the Great, the young conqueror, crossed the sand to ask.",
      "l": [
       "amun-thebes"
      ],
@@ -314,7 +324,8 @@
      ],
      "p": [
       "amun"
-     ]
+     ],
+     "plus": "histoire-alexander-at-siwa"
     },
     {
      "id": "hermopolis",
@@ -325,7 +336,7 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "The city of Thoth. Its old name, Khemenu, means the Eight, for the eight gods of the dark water. Baboons were sacred here.",
+     "t": "The city of Thoth, god of writing. Its Egyptian name, Khemenu, means Eight, for eight gods who lived in the dark water before the sun. Baboons, Thoth's animal, were sacred here.",
      "l": [
       "thoth-hermopolis"
      ],
@@ -335,7 +346,8 @@
      "p": [
       "thoth",
       "ogdoad"
-     ]
+     ],
+     "plus": "lecon-thoth-hermopolis#1"
     },
     {
      "id": "amarna",
@@ -346,14 +358,15 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Akhenaten built this new capital for one god, the sun disk Aten. It was abandoned soon after his death.",
+     "t": "King Akhenaten built this new capital for a single god, the Aten, which is the disk of the sun. The city was abandoned soon after his death.",
      "l": [
       "akhenaten-and-aten"
      ],
      "p": [
       "akhenaten",
       "aten"
-     ]
+     ],
+     "plus": "lecon-akhenaten-and-aten#1"
     },
     {
      "id": "abydos",
@@ -385,7 +398,7 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "The temple of Hathor. Its columns carry her face, with the ears of a cow. Nut is painted across the ceilings.",
+     "t": "The great temple of Hathor, goddess of joy and love. Its columns carry her face, with the ears of a cow. The sky goddess Nut is painted across the ceilings.",
      "l": [
       "hathor-and-bastet"
      ],
@@ -395,7 +408,8 @@
      "p": [
       "hathor",
       "ihy"
-     ]
+     ],
+     "plus": "lecon-hathor-and-bastet#1"
     },
     {
      "id": "coptos",
@@ -406,7 +420,7 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "The town of Min, and the start of the desert road to the Red Sea. Plutarch says Isis cut her hair in mourning here.",
+     "t": "The town of Min, a god of fertility and desert roads, where the track to the Red Sea begins. Plutarch, a Greek writer, says that Isis cut her hair in mourning here.",
      "l": [
       "murder-of-osiris"
      ],
@@ -416,7 +430,8 @@
      "p": [
       "min",
       "naneferkaptah"
-     ]
+     ],
+     "plus": "histoire-setna-book-of-thoth"
     },
     {
      "id": "thebes",
@@ -427,7 +442,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The home of Amun. At Karnak each king added a gate, a hall or an obelisk to one of the largest temples ever built.",
+     "t": "The home of Amun, a god whose name means \"the hidden one\". At Karnak, king after king added a gate, a hall or a tall stone needle to one of the largest temples ever built.",
      "m": "thebes",
      "l": [
       "amun-thebes",
@@ -453,14 +468,15 @@
      ],
      "k": "tombe",
      "n": 2,
-     "t": "Kings of the New Kingdom were buried in this dry valley. The hours of the night are painted on their walls. The peak above belonged to the cobra Meretseger.",
+     "t": "In this dry valley, many of Egypt's later kings were buried, with the hours of the night painted on their walls. The peak above belonged to Meretseger, a cobra goddess.",
      "l": [
       "twelve-hours-duat",
       "anubis-mummies"
      ],
      "p": [
       "meretseger"
-     ]
+     ],
+     "plus": "lecon-twelve-hours-duat#1"
     },
     {
      "id": "deir-el-bahri",
@@ -471,7 +487,7 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "Terraces at the foot of a cliff. Reliefs show Amun as the father of Hatshepsut, and her ships returning from Punt.",
+     "t": "Terraces at the foot of a cliff, built for Hatshepsut, a woman who ruled as king. Its carvings show the god Amun as her father, and her ships returning from Punt, the land of incense.",
      "l": [
       "divine-pharaoh"
      ],
@@ -480,7 +496,8 @@
      ],
      "p": [
       "hatshepsut"
-     ]
+     ],
+     "plus": "histoire-divine-birth-hatshepsut"
     },
     {
      "id": "esna",
@@ -491,7 +508,7 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "The walls of this temple tell how Khnum shaped people on his wheel, and how Neith made the world with seven words.",
+     "t": "The walls of this temple tell how Khnum, a ram-headed god, shaped people on a potter's wheel, and how the goddess Neith made the world with seven words.",
      "l": [
       "khnum-elephantine",
       "neith-sais"
@@ -503,7 +520,8 @@
      "p": [
       "khnum",
       "neith"
-     ]
+     ],
+     "plus": "histoire-khnum-potters-wheel"
     },
     {
      "id": "edfu",
@@ -514,7 +532,7 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "The great temple of the falcon Horus. Its walls show him as a winged disk, hunting the hippopotamus of Set.",
+     "t": "The great temple of Horus, the falcon god. Its walls show him as a disk with wings, and as a hunter of the hippopotamus, which stands for his enemy Set.",
      "l": [
       "horus-and-set"
      ],
@@ -524,7 +542,8 @@
      ],
      "p": [
       "horus"
-     ]
+     ],
+     "plus": "histoire-winged-disk-of-edfu"
     },
     {
      "id": "elephantine",
@@ -535,7 +554,7 @@
      ],
      "k": "eau",
      "n": 1,
-     "t": "The island of Khnum at the first cataract. Egyptians said the flood rose from caves near here.",
+     "t": "An island by the first rapids of the Nile, home of Khnum, the ram-headed potter god. Egyptians said that the yearly flood rose from caves near here.",
      "l": [
       "khnum-elephantine",
       "nile-hapi-sobek"
@@ -548,7 +567,8 @@
       "satet",
       "anuket",
       "hapi"
-     ]
+     ],
+     "plus": "histoire-famine-stela"
     },
     {
      "id": "nubia",
@@ -559,7 +579,7 @@
      ],
      "k": "pierre",
      "n": 1,
-     "t": "Jebel Barkal, the Pure Mountain. A pillar of rock beside it looks like a rearing cobra. Egyptians believed Amun lived inside. The angry Eye of Ra also fled south to Nubia.",
+     "t": "The land south of Egypt. A hill here, Jebel Barkal, has a pillar of rock like a rearing cobra, and Egyptians believed the god Amun lived inside. The angry Eye of Ra, a goddess, also fled to Nubia.",
      "l": [
       "eye-of-ra",
       "amun-thebes"
@@ -570,7 +590,8 @@
      "p": [
       "tefnut",
       "onuris"
-     ]
+     ],
+     "plus": "histoire-distant-goddess"
     },
     {
      "id": "punt",
@@ -948,7 +969,8 @@
      "p": [
       "nut",
       "atum"
-     ]
+     ],
+     "plus": "lecon-nut-and-geb#3"
     },
     {
      "id": "day-boat",
@@ -959,7 +981,7 @@
      ],
      "k": "monde",
      "n": 2,
-     "t": "Ra crosses the sky in a boat, with Maat close to him. Gods sail with him and keep watch for Apophis.",
+     "t": "Ra, the sun god, crosses the sky in a boat, with Maat, goddess of order, close to him. Other gods sail along and watch for Apophis, the giant snake.",
      "l": [
       "ra-solar-boat",
       "eye-of-ra",
@@ -972,7 +994,8 @@
       "ra",
       "maat",
       "hu-and-sia"
-     ]
+     ],
+     "plus": "histoire-set-against-apophis"
     },
     {
      "id": "arms-of-shu",
@@ -983,14 +1006,15 @@
      ],
      "k": "monde",
      "n": 2,
-     "t": "Shu is the air. He lifted Nut away from Geb and still holds her up. Between them there is room to live.",
+     "t": "Shu is the air. He pushed the sky, Nut, away from the earth, Geb, and he still holds her up. In the gap there is room to live.",
      "l": [
       "shu-and-tefnut",
       "nut-and-geb"
      ],
      "p": [
       "shu"
-     ]
+     ],
+     "plus": "lecon-nut-and-geb#2"
     },
     {
      "id": "body-of-geb",
@@ -1007,7 +1031,8 @@
      ],
      "p": [
       "geb"
-     ]
+     ],
+     "plus": "lecon-nut-and-geb#1"
     },
     {
      "id": "western-horizon",
@@ -1056,7 +1081,8 @@
      "l": [
       "twelve-hours-duat",
       "field-of-reeds-life"
-     ]
+     ],
+     "plus": "lecon-twelve-hours-duat#2"
     },
     {
      "id": "osiris-waters",
@@ -1092,7 +1118,8 @@
      ],
      "p": [
       "sokar"
-     ]
+     ],
+     "plus": "lecon-twelve-hours-duat#2"
     },
     {
      "id": "cave-of-sokar",
@@ -1103,7 +1130,7 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "Fifth hour. The falcon Sokar waits in an oval of sand, in total darkness. A lake of fire lies around his cave.",
+     "t": "Fifth hour. Sokar, a falcon god of graveyards, waits in an oval of sand, in total darkness. A lake of fire lies around his cave.",
      "l": [
       "twelve-hours-duat"
      ],
@@ -1112,7 +1139,8 @@
      ],
      "p": [
       "sokar"
-     ]
+     ],
+     "plus": "histoire-cave-of-sokar"
     },
     {
      "id": "royal-tombs",
@@ -1127,7 +1155,8 @@
      "l": [
       "twelve-hours-duat",
       "divine-pharaoh"
-     ]
+     ],
+     "plus": "histoire-midnight-union"
     },
     {
      "id": "midnight-cave",
@@ -1150,7 +1179,8 @@
       "khepri",
       "ra",
       "mehen"
-     ]
+     ],
+     "plus": "histoire-midnight-union"
     },
     {
      "id": "apophis-sandbank",
@@ -1161,7 +1191,7 @@
      ],
      "k": "monstre",
      "n": 1,
-     "t": "Seventh hour. Apophis has swallowed the river to strand the boat. Isis moves it with her magic, while the serpent is tied and cut with knives.",
+     "t": "Seventh hour. Apophis, the giant snake, has swallowed the river to strand the boat. Isis moves it with her magic, while the serpent is tied up and cut with knives.",
      "l": [
       "apophis-the-enemy",
       "twelve-hours-duat"
@@ -1173,7 +1203,8 @@
       "apophis",
       "isis",
       "serqet"
-     ]
+     ],
+     "plus": "lecon-apophis-the-enemy#3"
     },
     {
      "id": "five-doors",
@@ -1212,7 +1243,7 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "Tenth hour. People who drowned in the Nile had no tomb. Horus calls them to the shore and gives them a place among the blessed.",
+     "t": "Tenth hour. People who drowned in the Nile had no tomb. The falcon god Horus calls them to the shore and gives them a place among the blessed dead.",
      "l": [
       "twelve-hours-duat"
      ],
@@ -1251,7 +1282,8 @@
      ],
      "p": [
       "khepri"
-     ]
+     ],
+     "plus": "lecon-twelve-hours-duat#4"
     },
     {
      "id": "eastern-horizon",
@@ -1273,7 +1305,8 @@
      "p": [
       "khepri",
       "nefertem"
-     ]
+     ],
+     "plus": "lecon-ra-solar-boat#1"
     },
     {
      "id": "seven-gates",
@@ -1305,7 +1338,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Osiris sits with green skin, the colour of new plants. Isis and Nephthys stand behind him. He never leaves this kingdom.",
+     "t": "Osiris sits with green skin, the colour of new plants. Behind him stand his two sisters, Isis, who is also his wife, and Nephthys. He never leaves this kingdom.",
      "l": [
       "osiris-king-of-the-dead"
      ],
@@ -1316,7 +1349,8 @@
       "osiris",
       "nephthys",
       "isis"
-     ]
+     ],
+     "plus": "histoire-letter-of-osiris"
     },
     {
      "id": "hall-of-two-truths",
@@ -1327,7 +1361,7 @@
      ],
      "k": "hall",
      "n": 1,
-     "t": "Your heart lies on one side of the scale, the feather of Maat on the other. Anubis checks the balance and Thoth writes down the result.",
+     "t": "Your heart lies on one side of the scale, the feather of truth on the other. Anubis, the jackal god, checks the balance, and Thoth, the scribe god, writes down the result.",
      "m": "hall-of-two-truths",
      "l": [
       "weighing-of-the-heart",
@@ -1357,7 +1391,8 @@
      ],
      "p": [
       "ammit"
-     ]
+     ],
+     "plus": "lecon-weighing-of-the-heart#4"
     },
     {
      "id": "lake-of-fire",
@@ -1417,7 +1452,8 @@
       "nun",
       "atum",
       "mehet-weret"
-     ]
+     ],
+     "plus": "lecon-first-mound#1"
     }
    ],
    "voyages": [

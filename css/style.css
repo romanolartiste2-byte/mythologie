@@ -255,7 +255,7 @@ h2.orn::after,.chapitre h2::after{content:"";flex:1;height:1px;background:linear
 .frise li{position:relative;padding:0 0 26px 26px}
 .frise li::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);box-shadow:0 0 10px rgba(217,174,79,.5)}
 .frise h3{margin:0 0 4px}
-.frise p{margin:0 0 4px}
+.frise p{margin:0 0 4px}.frise .plus-h{margin:10px 0 8px}.frise .plus-h p{margin:12px 0}
 
 /* ---------- Runes ---------- */
 .runes{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}

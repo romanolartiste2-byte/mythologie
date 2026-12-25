@@ -5,7 +5,7 @@
     "nom_norrois": "Ásgarðr",
     "niveau": "haut",
     "habitants": "The Aesir gods, the Valkyries, the einherjar",
-    "description": "**Asgard** is the home of the **Aesir**, high above **Midgard**. The way in is **Bifrost**, the rainbow bridge, watched day and night by **Heimdall**.\n\nEach god has a hall there: **Valhalla** for Odin, **Bilskirnir** for Thor, **Fensalir** for Frigg. Its walls were built by a giant who missed his deadline by a hair, thanks to Loki. This is the beating heart of the gods' world, and the place every giant would love to burn.",
+    "description": "Look up and you see a rainbow that ends at a fortress in the sky. That bridge is **Bifrost**, the way in, and **Heimdall**, the gods' watchman, guards it day and night. Behind a great wall live the **Aesir**, Odin's family of gods, high above the world of humans.\n\nEach god has a hall. Odin's is **Valhalla**, where half of those who die in battle feast. They are called the einherjar, and the Valkyries, Odin's warrior women, serve them drink.\n\nThe wall was built by a giant who missed his deadline by a hair, thanks to Loki. The wall is needed: every giant would love to burn this place.",
     "personnages": [
       "odin",
       "frigg",
@@ -47,7 +47,11 @@
         "type": "film",
         "note": "Asgard is a floating golden city; Surtur destroys it and its people flee into space. The sources place Asgard in the World Tree's cosmos and end it with the whole world's burning."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-valkyries-valhalla#3",
+      "2": "histoire-muraille-asgard"
+    }
   },
   {
     "id": "vanaheim",
@@ -55,7 +59,7 @@
     "nom_norrois": "Vanaheimr",
     "niveau": "haut",
     "habitants": "The Vanir",
-    "description": "**Vanaheim** is the land of the **Vanir**, a family of gods tied to fertility and wealth. The sources say very little about the place itself.\n\nWhat they do tell is the war between Aesir and Vanir, and the peace that followed: **Njord** and **Freyr** leave Vanaheim to live among the Aesir as hostages. **Freyja** ends up there too, and teaches the Aesir **seidr**, the Vanir's magic.",
+    "description": "Nobody can tell you what it looks like. **Vanaheim** is the home of the **Vanir**, a second family of gods, the ones you ask for good harvests and riches. The old texts hardly describe the place at all.\n\nWhat they do tell is a war between the Vanir and Odin's family, the Aesir, and the peace after it. Each side gave hostages. So **Njord**, god of wind and sea, and his son **Freyr** left home to live with the Aesir. **Freyja**, Njord's daughter, ended up with them too and taught them **seidr**, a Vanir magic.",
     "personnages": [
       "njord",
       "freyr",
@@ -73,7 +77,10 @@
         "type": "game",
         "note": "The seventh chapter has Askr ally with Vanaheimr, the 'realm of light', against Gullveig, who controls time. Gullveig is the woman the Aesir burned three times before the war with the Vanir."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-ases-vanes#5"
+    }
   },
   {
     "id": "alfheim",
@@ -81,7 +88,7 @@
     "nom_norrois": "Álfheimr",
     "niveau": "haut",
     "habitants": "The light elves",
-    "description": "**Alfheim** is the land of the light elves, who according to Snorri are fairer to look at than the sun.\n\nThe gods gave it to **Freyr** as a tooth-gift, the traditional present for a baby's first tooth: quite a gift for a toddler. Beyond that, the poems say very little, and no great story takes place there.",
+    "description": "If you could stand in **Alfheim**, the first thing to admire would be the people. The light elves live here, and Snorri, an Icelander who wrote down many myths around 1220, says they are fairer to look at than the sun.\n\nThe master of the place is not an elf. The gods gave it to **Freyr**, the god of rain and harvests, when he cut his first tooth. A whole world for one tooth: quite a gift for a baby. Beyond that, the poems say very little, and no great story happens there.",
     "personnages": [
       "freyr"
     ],
@@ -99,7 +106,10 @@
         "type": "game",
         "note": "The fourth chapter takes place in a realm of dreams torn by a conflict between the light elves (Ljosalfar) and dark elves (Dokkalfar), close to God of War's own war of the elves."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-geants-nains-elfes#3"
+    }
   },
   {
     "id": "midgard",
@@ -107,7 +117,7 @@
     "nom_norrois": "Miðgarðr",
     "niveau": "milieu",
     "habitants": "Humans",
-    "description": "**Midgard** is the world of humans, protected by a fence the gods made from **Ymir's** eyebrows. Around it lies the ocean, where the serpent **Jormungandr** lies coiled, biting his own tail.\n\nThe gods built it from the giant's body, and its first inhabitants are **Ask** and **Embla**. The rainbow bridge **Bifrost** links Midgard to **Asgard**.",
+    "description": "This one you know: fields, shores, people. **Midgard** is the world of humans. A fence runs round it, made by the gods from the eyelashes of **Ymir**, the first giant. The ground under your feet is Ymir too, because the gods built the world from his body.\n\nBeyond the shore lies the ocean. In it lies **Jormungandr**, a serpent so long that he circles everything and bites his own tail.\n\nThe first people here were **Ask** and **Embla**, a man and a woman. The rainbow bridge Bifrost links their world to Asgard, home of the gods.",
     "personnages": [
       "ask-embla",
       "jormungand",
@@ -138,7 +148,10 @@
         "type": "game",
         "note": "Players are einherjar who defend a seed of Yggdrasil in a Viking village, against Helthings, trolls and giants. The einherjar of the sources fight in Valhalla, not in Midgard."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-ask-embla"
+    }
   },
   {
     "id": "jotunheim",
@@ -146,7 +159,7 @@
     "nom_norrois": "Jötunheimr",
     "niveau": "milieu",
     "habitants": "The giants",
-    "description": "**Jotunheim** is the land of the giants, out beyond the ocean. The giants are the gods' enemies, but also their relatives: gods marry giantesses, and Odin himself has a giant mother.\n\nThey live in strongholds like **Utgard**. **Mimir's Well**, under one of **Yggdrasil's** roots, lies in their land. **Skadi** lives in its mountains, at **Thrymheim**.",
+    "description": "Cross the ocean and you reach **Jotunheim**, the land of the giants. Expect mountains, and strongholds such as **Utgard**, where even a god can be made to look silly. The giantess Skadi lives up in the heights, in a hall called **Thrymheim**.\n\nThe giants are the gods' enemies and also their relatives. Gods marry giantesses, and Odin's own mother is one.\n\nOne root of **Yggdrasil**, the giant tree that holds the worlds, reaches here. Under it lies the well of **Mimir**, a being full of old knowledge. Its water holds wisdom.",
     "personnages": [
       "ymir",
       "skadi",
@@ -190,7 +203,11 @@
         "type": "film",
         "note": "Jotunheim is a dark, icy world of Frost Giants ruled by King Laufey, a long way from the varied giants of the sources."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-thor-utgarda-loki",
+      "2": "histoire-oeil-odin"
+    }
   },
   {
     "id": "svartalfheim",
@@ -198,7 +215,7 @@
     "nom_norrois": "Svartálfaheimr",
     "niveau": "bas",
     "habitants": "The dwarves",
-    "description": "**Svartalfheim** is the world where the dwarves live, underground. According to Snorri, they first took shape in **Ymir's** flesh, like maggots, before the gods gave them understanding.\n\nThey are master smiths: they made **Mjolnir**, **Draupnir**, **Gungnir** and **Gleipnir**. In this app they live here, because Snorri mixes up the dark elves and the dwarves.",
+    "description": "Go underground and listen for hammers. **Svartalfheim** is where the dwarves live and work at their forges. According to Snorri, an Icelander writing around 1220, they started life as maggots in the flesh of **Ymir**, the first giant. Then the gods gave them understanding.\n\nThey became the best smiths anywhere. They made **Mjolnir**, Thor's hammer, **Draupnir**, a gold ring, **Gungnir**, Odin's spear, and **Gleipnir**, the ribbon that holds a monster wolf.\n\nSnorri also mixes up dwarves with the dark elves, so this app puts the dwarves here.",
     "personnages": [
       "brokk-eitri"
     ],
@@ -221,7 +238,10 @@
         "type": "game",
         "note": "Ragnar crosses an underground land of dwarves, an industrial realm forging weapons and armour for Loki's armies. The dwarves as master smiths fit the sources; serving Loki is the game's idea."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-tresors-nains"
+    }
   },
   {
     "id": "niflheim",
@@ -229,7 +249,7 @@
     "nom_norrois": "Niflheimr",
     "niveau": "bas",
     "habitants": "Cold, serpents, the dragon Nidhogg",
-    "description": "**Niflheim** is an ancient world of cold and mist in the north. It existed long before the earth. At its centre the spring **Hvergelmir** gives birth to eleven rivers, and the dragon **Nidhogg** gnaws at one of **Yggdrasil's** roots there.\n\nWhen the rime from Niflheim met the heat of **Muspelheim** in the void, the drops gave life to **Ymir**, ancestor of the frost giants. According to Snorri, one of the World Tree's roots reaches down to it.",
+    "description": "Bring a coat. **Niflheim** is a land of cold and mist in the north, far older than the earth. In its middle a spring called **Hvergelmir** pours out eleven rivers. Somewhere here the dragon **Nidhogg** chews at a root of Yggdrasil, the giant tree that holds the worlds.\n\nThose icy rivers started something. Their frost met the heat from the land of fire, across a huge empty gap. The frost dripped, and the drops came alive as **Ymir**, ancestor of the frost giants.",
     "personnages": [
       "nidhogg",
       "audhumla",
@@ -261,7 +281,10 @@
         "type": "game",
         "note": "The Valkyrie Maria tracks the wolf Fenrir down in Nifleheim (Niflheim). The sources do not link Fenrir to Niflheim: he is bound on an island until Ragnarok."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-creation#1"
+    }
   },
   {
     "id": "muspellheim",
@@ -269,7 +292,7 @@
     "nom_norrois": "Múspellsheimr",
     "niveau": "bas",
     "habitants": "The giant Surtr and the sons of Muspell",
-    "description": "**Muspelheim** is the world of fire, in the south. It is so hot that only those born there can stand it. **Surtr** guards its border with a flaming sword.\n\nAccording to Snorri, the gods took its flying sparks to make the stars. At the end of the world, Surtr and his warriors ride out, break **Bifrost** and burn everything.",
+    "description": "You cannot stand here. **Muspelheim**, the world of fire in the south, is so hot that only those born in it can bear it. At its border waits **Surtr**, a fire giant with a flaming sword.\n\nIts sparks had a use. According to Snorri, an Icelander writing around 1220, the gods caught them and made the stars.\n\nOne day Surtr will ride out with his people. They will break **Bifrost**, the rainbow bridge to the gods' home, and burn everything.",
     "personnages": [
       "surt"
     ],
@@ -287,7 +310,10 @@
         "type": "game",
         "note": "Surtr rules a kingdom of flame and invades the ice kingdom of Nifl: a game version of the fire world and its fire giant lord."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-ragnarok#2"
+    }
   },
   {
     "id": "hel",
@@ -295,7 +321,7 @@
     "nom_norrois": "Hel",
     "niveau": "bas",
     "habitants": "Those who die of sickness or old age",
-    "description": "**Hel** is both the realm of the dead and the name of its queen. **Odin** cast her down into **Niflheim**, and her kingdom lies there. Those who die of sickness or old age go to her.\n\nA bridge thatched with gold, **Gjallarbru**, leads towards her gates. The hound **Garm** howls, chained, before the cave **Gnipahellir**. Hel's hall is called **Eljudnir**, and it is there that **Baldr** is held after his death.",
+    "description": "Picture a bridge roofed with gold, **Gjallarbru**, and a chained hound, **Garm**, howling in front of a cave called **Gnipahellir**. You are near **Hel**, which is the name of the land of the dead and of its queen.\n\nOdin threw her down into Niflheim, the cold world of mist, and gave her this kingdom. People who die of sickness or old age come to her.\n\nHer hall is called **Eljudnir**. **Baldr**, Odin's much loved son, is kept there after his death.",
     "personnages": [
       "hel",
       "garm",
@@ -327,6 +353,9 @@
         "type": "game",
         "note": "The third chapter of the story is a war against Hel, the realm of the dead. Only the name and the idea of a death realm come from the myths."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-hermod-chez-hel"
+    }
   }
 ]

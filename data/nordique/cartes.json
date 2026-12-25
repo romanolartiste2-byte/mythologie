@@ -17,7 +17,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Home of the Aesir gods, ringed by a wall that a giant builder almost finished on time.",
+     "t": "Home of the Aesir, Odin's family of gods, ringed by a wall that a giant builder almost finished on time.",
      "m": "asgard",
      "l": [
       "ases-vanes"
@@ -35,7 +35,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Land of the Vanir. The sources say almost nothing about how it looks: this green, watery land is the painter's guess.",
+     "t": "Land of the Vanir, the family of gods of good harvests and riches. The sources say almost nothing about how it looks: this green, watery land is the painter's guess.",
      "m": "vanaheim",
      "l": [
       "ases-vanes"
@@ -55,7 +55,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Land of the light elves, given to Freyr when he cut his first tooth.",
+     "t": "Land of the light elves, given to Freyr, the god of harvests, when he cut his first tooth.",
      "m": "alfheim",
      "p": [
       "freyr"
@@ -73,7 +73,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The world of humans, fenced off by the gods with Ymir's eyebrows.",
+     "t": "The world of humans. The gods fenced it off with the eyelashes of Ymir, the first giant.",
      "m": "midgard",
      "l": [
       "creation"
@@ -103,7 +103,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Where the dwarves live and forge, underground. Snorri sends Loki here to take the gold of the dwarf Andvari.",
+     "t": "Where the dwarves live and forge, underground. According to Snorri, who wrote down many myths around 1220, Loki came here to take the gold of a dwarf called Andvari.",
      "m": "svartalfheim",
      "p": [
       "brokk-eitri"
@@ -136,7 +136,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The world of fire. Surt waits at its border with a burning sword.",
+     "t": "The world of fire. Surtr, a fire giant, waits at its border with a burning sword.",
      "m": "muspellheim",
      "p": [
       "surt"
@@ -172,14 +172,15 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Odin's hall, thatched with shields. The chosen dead fight all day here and feast all night, waiting for Ragnarok.",
+     "t": "Odin's hall, roofed with shields. The warriors he picks from the battlefield fight all day and feast all night, waiting for Ragnarok, the last battle.",
      "l": [
       "valkyries-valhalla"
      ],
      "p": [
       "odin",
       "valkyries"
-     ]
+     ],
+     "plus": "lecon-valkyries-valhalla#3"
     },
     {
      "id": "hlidskjalf",
@@ -190,13 +191,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Odin's high seat. Whoever sits here sees into every world. Freyr sat down once, saw Gerd, and lost his heart.",
+     "t": "Odin's high seat. Whoever sits here sees into every world. Freyr, god of harvests, sat down once, spotted a giantess called Gerd, and lost his heart.",
      "h": [
       "freyr-gerd"
      ],
      "p": [
       "odin"
-     ]
+     ],
+     "plus": "histoire-freyr-gerd"
     },
     {
      "id": "bilskirnir",
@@ -207,7 +209,7 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Thor's hall in Thrudheim. The poem Grimnismal gives it 540 rooms.",
+     "t": "Thor's hall, in his own land of Thrudheim. An old poem in which Odin speaks gives it 540 rooms. That is a lot of housework.",
      "p": [
       "thor",
       "sif"
@@ -225,13 +227,14 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Frigg's home, whose name seems to mean \"marsh halls\".",
+     "t": "The home of Frigg, Odin's wife. Its name seems to mean \"marsh halls\". Here she weeps after the death of her son Baldr.",
      "p": [
       "frigg"
      ],
      "l": [
       "frigg"
-     ]
+     ],
+     "plus": "lecon-frigg#4"
     },
     {
      "id": "glitnir",
@@ -242,7 +245,7 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Forseti's hall of justice, with gold pillars and a silver roof. Everyone who brings a quarrel here leaves reconciled.",
+     "t": "The hall of Forseti, a god of justice, with gold pillars and a silver roof. Everyone who brings him a quarrel goes home reconciled.",
      "p": [
       "forseti"
      ]
@@ -256,13 +259,14 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Freyja's field, where she takes half of those who die in battle. Her hall is Sessrumnir, \"with many seats\".",
+     "t": "The field of the goddess Freyja. She takes half of those who die in battle. Her hall here is Sessrumnir, a name that means \"with many seats\".",
      "p": [
       "freyja"
      ],
      "l": [
       "freyja"
-     ]
+     ],
+     "plus": "lecon-valkyries-valhalla#4"
     },
     {
      "id": "noatun",
@@ -273,14 +277,15 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "\"The harbour\": Njord's home by the water. His wife Skadi could not sleep there because of the gulls.",
+     "t": "The home by the water of Njord, god of wind and sea. His wife Skadi, a giantess from the mountains, could not sleep here because of the gulls.",
      "p": [
       "njord",
       "skadi"
      ],
      "h": [
       "njord-skadi-mariage"
-     ]
+     ],
+     "plus": "histoire-njord-skadi-mariage"
     },
     {
      "id": "himinbjorg",
@@ -291,13 +296,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Heimdall's post at the end of the rainbow bridge. He needs less sleep than a bird, and hears grass growing.",
+     "t": "The home of Heimdall, the gods' watchman, at the end of the rainbow bridge. He needs less sleep than a bird, and he can hear grass growing.",
      "p": [
       "heimdall"
      ],
      "l": [
       "heimdall"
-     ]
+     ],
+     "plus": "lecon-heimdall#1"
     },
     {
      "id": "bifrost",
@@ -308,13 +314,14 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "The rainbow bridge between Midgard and the gods. The red in it is burning fire, to keep giants out. It will break at Ragnarok.",
+     "t": "The rainbow bridge between the world of humans and the gods. Its red is burning fire, to keep giants out. It will break at Ragnarok, the last battle.",
      "p": [
       "heimdall"
      ],
      "l": [
       "heimdall"
-     ]
+     ],
+     "plus": "lecon-ragnarok#2"
     },
     {
      "id": "urd",
@@ -325,13 +332,14 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "The Norns sit here and decide each life. Every day they pour water and white mud over the tree so that it does not rot.",
+     "t": "The Norns, three women who decide each life, sit by this well. Every day they pour its water and white mud over the great tree so that it does not rot.",
      "p": [
       "nornes"
      ],
      "l": [
       "nornes-destin"
-     ]
+     ],
+     "plus": "lecon-nornes-destin#3"
     },
     {
      "id": "eagle",
@@ -342,13 +350,14 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "An eagle sits at the top of the ash, with the hawk Vedrfolnir perched between its eyes.",
+     "t": "An eagle sits at the top of the great ash tree. Between its eyes perches a hawk called Vedrfolnir. Yes, a bird sitting on a bird.",
      "h": [
       "ratatosk"
      ],
      "l": [
       "yggdrasil"
-     ]
+     ],
+     "plus": "histoire-ratatosk"
     },
     {
      "id": "ratatosk",
@@ -359,13 +368,14 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "The squirrel Ratatosk runs up and down the trunk, carrying insults between the eagle and the dragon.",
+     "t": "The squirrel Ratatoskr runs up and down the trunk, carrying insults between the eagle at the top and the dragon at the bottom.",
      "h": [
       "ratatosk"
      ],
      "p": [
       "ratatosk"
-     ]
+     ],
+     "plus": "histoire-ratatosk"
     },
     {
      "id": "stags",
@@ -376,10 +386,11 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "Dain, Dvalin, Duneyr and Durathror wander in the branches and eat the young shoots.",
+     "t": "Four stags, Dain, Dvalin, Duneyr and Durathror, wander in the branches of the great tree and eat its young shoots.",
      "l": [
       "yggdrasil"
-     ]
+     ],
+     "plus": "lecon-yggdrasil#4"
     },
     {
      "id": "yggdrasil",
@@ -390,13 +401,14 @@
      ],
      "k": "monde",
      "n": 2,
-     "t": "The great ash that holds the worlds. Odin hung for nine nights on a windy tree to win the runes: surely this one.",
+     "t": "The great ash that holds the worlds. Odin hung nine nights on a windy tree to win the runes, letters of magic power: many think it was this one.",
      "h": [
       "odin-runes"
      ],
      "l": [
       "yggdrasil"
-     ]
+     ],
+     "plus": "histoire-odin-runes"
     },
     {
      "id": "shore",
@@ -407,13 +419,14 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "Here Odin and his brothers found two pieces of wood and made Ask and Embla, the first humans.",
+     "t": "Here Odin and his two brothers found two pieces of wood and made them into Ask and Embla, the first man and woman.",
      "h": [
       "ask-embla"
      ],
      "p": [
       "ask-embla"
-     ]
+     ],
+     "plus": "histoire-ask-embla"
     },
     {
      "id": "jormungand",
@@ -424,7 +437,7 @@
      ],
      "k": "bete",
      "n": 2,
-     "t": "The World Serpent lies in the ocean around all lands and bites his own tail. Thor hooked him once.",
+     "t": "A serpent so long that it lies in the ocean around all lands and bites its own tail. Thor hooked it once, on a fishing trip.",
      "h": [
       "peche-thor"
      ],
@@ -433,7 +446,8 @@
      ],
      "l": [
       "enfants-loki"
-     ]
+     ],
+     "plus": "histoire-peche-thor"
     },
     {
      "id": "aegirsea",
@@ -444,14 +458,15 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "Aegir brews ale for the gods. Ran catches drowned sailors in her net.",
+     "t": "Two masters of the sea. Aegir, a giant, brews ale for the gods. Ran, a sea goddess, catches drowning sailors in her net.",
      "p": [
       "aegir",
       "ran"
      ],
      "h": [
       "lokasenna"
-     ]
+     ],
+     "plus": "histoire-lokasenna"
     },
     {
      "id": "utgard",
@@ -462,13 +477,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "The fortress of Utgarda-Loki, king of illusions, so tall you must bend your head back to see the top.",
+     "t": "The fortress of Utgarda-Loki, a giant and a master of illusions (not our Loki). It is so tall that you must bend your head back to see the top.",
      "h": [
       "thor-utgarda-loki"
      ],
      "p": [
       "utgarda-loki"
-     ]
+     ],
+     "plus": "histoire-thor-utgarda-loki"
     },
     {
      "id": "thrymheim",
@@ -479,14 +495,15 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Thjazi's mountain hall. Idunn was held here with her apples. Later it belonged to his daughter Skadi.",
+     "t": "The mountain hall of the giant Thjazi. He held the goddess Idunn here, with the apples that keep the gods young. Later it went to his daughter Skadi.",
      "h": [
       "pommes-idunn"
      ],
      "p": [
       "thjazi",
       "skadi"
-     ]
+     ],
+     "plus": "histoire-pommes-idunn"
     },
     {
      "id": "mimir",
@@ -497,13 +514,14 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "Wisdom lies in this water. Odin left an eye in it for a single drink.",
+     "t": "The water here holds wisdom, and its keeper is Mimir, a being full of old knowledge. Odin left an eye in it for a single drink.",
      "h": [
       "oeil-odin"
      ],
      "p": [
       "mimir"
-     ]
+     ],
+     "plus": "histoire-oeil-odin"
     },
     {
      "id": "jarnvid",
@@ -514,14 +532,15 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "An old giantess raises wolves in this forest, the kin of Fenrir. One of them will catch the moon.",
+     "t": "An old giantess raises wolves in this forest, relatives of Fenrir, the monster wolf. One of them will catch the moon.",
      "h": [
       "soleil-lune-loups"
      ],
      "p": [
       "skoll-hati",
       "angrboda"
-     ]
+     ],
+     "plus": "histoire-soleil-lune-loups"
     },
     {
      "id": "forges",
@@ -532,13 +551,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Brokk and Eitri made Mjolnir, Draupnir and the golden boar in a forge like this, while a fly kept biting Brokk.",
+     "t": "In a forge like this, two dwarf brothers, Brokk and Eitri, made Thor's hammer, a gold ring and a golden boar, while a fly kept biting Brokk.",
      "h": [
       "tresors-nains"
      ],
      "p": [
       "brokk-eitri"
-     ]
+     ],
+     "plus": "histoire-tresors-nains"
     },
     {
      "id": "hvergelmir",
@@ -549,7 +569,7 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "The roaring spring where all rivers begin. Snakes past counting live in it.",
+     "t": "The roaring spring where all rivers begin. It is full of more snakes than anyone can count. Do not paddle.",
      "p": [
       "nidhogg"
      ],
@@ -566,13 +586,14 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "Eleven icy rivers. Their frost met the heat of Muspelheim, and the drops became the giant Ymir.",
+     "t": "Eleven icy rivers. Their frost met the heat of the land of fire, and the drops became Ymir, the first giant.",
      "p": [
       "ymir"
      ],
      "l": [
       "creation"
-     ]
+     ],
+     "plus": "lecon-creation#1"
     },
     {
      "id": "ginnungagap",
@@ -583,14 +604,15 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "The gaping void between ice and fire, before there was sand or sea. Everything started here.",
+     "t": "The huge empty gap between ice and fire, before there was sand or sea. Everything started here.",
      "l": [
       "creation"
      ],
      "p": [
       "ymir",
       "audhumla"
-     ]
+     ],
+     "plus": "lecon-creation#1"
     },
     {
      "id": "nidhogg",
@@ -601,13 +623,14 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "The dragon Nidhogg gnaws the root from below, while the stags eat from above. The tree suffers more than men know.",
+     "t": "The dragon Nidhogg gnaws this root from below, while stags eat the tree from above. The tree suffers more than people know.",
      "p": [
       "nidhogg"
      ],
      "h": [
       "ratatosk"
-     ]
+     ],
+     "plus": "lecon-yggdrasil#4"
     },
     {
      "id": "surt",
@@ -618,13 +641,14 @@
      ],
      "k": "bataille",
      "n": 2,
-     "t": "Surt stands guard here with a flaming sword until the last day, when he burns the world.",
+     "t": "Surtr, a fire giant, stands guard here with a flaming sword until the last day, when he burns the world.",
      "p": [
       "surt"
      ],
      "l": [
       "ragnarok"
-     ]
+     ],
+     "plus": "lecon-ragnarok#4"
     },
     {
      "id": "gjallarbru",
@@ -635,10 +659,11 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "The gold-roofed bridge over the river Gjoll. The maiden Modgud guards it. She asked Hermod for his name and family.",
+     "t": "A bridge roofed with gold over the river Gjoll, on the road to the dead. A maiden, Modgud, guards it. She asked Hermod, a god riding to bring back his dead brother, for his name and family.",
      "h": [
       "hermod-chez-hel"
-     ]
+     ],
+     "plus": "histoire-hermod-chez-hel"
     },
     {
      "id": "eljudnir",
@@ -649,7 +674,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Hel's own hall. Her plate is called Hunger and her knife Famine. Baldr sits in the seat of honour.",
+     "t": "The hall of Hel, queen of the dead. Her dish is called Hunger and her knife Famine. Baldr, Odin's dead son, sits in the seat of honour.",
      "p": [
       "hel",
       "baldr",
@@ -657,7 +682,8 @@
      ],
      "l": [
       "mort-baldr"
-     ]
+     ],
+     "plus": "lecon-mort-baldr#4"
     },
     {
      "id": "gnipahellir",
@@ -668,7 +694,7 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "The cave where the hound Garm is chained. When he howls and breaks free, Ragnarok has begun.",
+     "t": "The cave where the hound Garm is chained. When he howls and breaks free, Ragnarok, the last battle, has begun.",
      "p": [
       "garm"
      ],
@@ -685,10 +711,11 @@
      ],
      "k": "tombe",
      "n": 3,
-     "t": "The \"corpse shore\": a hall woven of snakes, its doors facing north, where oath-breakers and murderers wade in venom.",
+     "t": "The \"shore of corpses\". Its hall is woven from snakes, with doors facing north. Oath-breakers and murderers wade in venom here.",
      "l": [
       "ragnarok"
-     ]
+     ],
+     "plus": "lecon-monde-apres#4"
     }
    ],
    "voyages": [
@@ -929,7 +956,7 @@
      ],
      "k": "livre",
      "n": 1,
-     "t": "The farm of Snorri Sturluson, who wrote the Prose Edda around 1220. Without him, we would have lost most of these myths. He was murdered in his cellar here in 1241.",
+     "t": "The farm of Snorri Sturluson, who wrote the Prose Edda, a book of the old myths, around 1220. Without him most of them would be lost. He was murdered in his cellar here in 1241.",
      "l": [
       "creation"
      ]
@@ -954,7 +981,7 @@
      ],
      "k": "livre",
      "n": 1,
-     "t": "In 1643, Bishop Brynjolf Sveinsson got hold of the Codex Regius, the small manuscript that saved the poems of the Poetic Edda.",
+     "t": "In 1643 Brynjolf Sveinsson, the bishop here, got hold of the Codex Regius. That small manuscript saved the old poems we call the Poetic Edda.",
      "l": [
       "odin"
      ]
@@ -968,7 +995,7 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "A huge lava cave, already named after the fire giant Surt in the Middle Ages.",
+     "t": "A huge cave made by lava. Already in the Middle Ages it was named after Surtr, the fire giant.",
      "p": [
       "surt"
      ]
@@ -982,7 +1009,7 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "A horseshoe-shaped canyon. Folklore says Sleipnir set one of his eight hooves down here.",
+     "t": "A canyon shaped like a horseshoe. Folklore says that Sleipnir, Odin's eight-legged horse, set down one of his hooves here.",
      "p": [
       "sleipnir"
      ]
@@ -996,7 +1023,7 @@
      ],
      "k": "livre",
      "n": 3,
-     "t": "People here still dance to long ballads about Sjurdur, who is Sigurd the dragon-slayer.",
+     "t": "People here still dance to long ballads about Sjurdur. You may know him as Sigurd, the hero who killed a dragon.",
      "p": [
       "sigurd"
      ],
@@ -1013,7 +1040,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "The longest Viking hall ever found, about 83 metres, once stood here. A hall like this helps to picture Valhalla.",
+     "t": "The longest Viking hall ever found, about 83 metres, once stood here. A hall like this helps you picture Valhalla, Odin's hall for fallen warriors.",
      "l": [
       "valkyries-valhalla"
      ]
@@ -1027,7 +1054,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Seat of the jarls of Hladir, among the last great patrons of the old gods."
+     "t": "The home of the jarls, or earls, of Hladir, the old name of Lade. They were among the last great supporters of the old gods."
     },
     {
      "id": "urnes",
@@ -1038,7 +1065,7 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "A stave church carved with a thin animal biting a snake. Some see Nidhogg at the root of Yggdrasil.",
+     "t": "A wooden church carved with a thin animal biting a snake. Some see in it Nidhogg, the dragon that gnaws the root of the world tree.",
      "p": [
       "nidhogg"
      ],
@@ -1055,7 +1082,7 @@
      ],
      "k": "pierre",
      "n": 2,
-     "t": "The carved doorway of its lost church shows Sigurd's story: the forge, the dragon, the roasted heart, Regin's death.",
+     "t": "The church is lost, but its carved doorway survives. It shows the story of the hero Sigurd: the forge, the dragon, the roasted heart, the death of the smith Regin.",
      "h": [
       "fafnirs-heart"
      ],
@@ -1063,7 +1090,8 @@
       "sigurd",
       "regin",
       "fafnir"
-     ]
+     ],
+     "plus": "histoire-fafnirs-heart"
     },
     {
      "id": "oseberg",
@@ -1085,12 +1113,13 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "Adam of Bremen wrote around 1075 that Thor, Odin and Freyr had their statues in a temple here. How much of it he got right is still debated.",
+     "t": "Around 1075 a writer, Adam of Bremen, said that a temple here held statues of Thor, Odin and Freyr, god of harvests. How much he got right is still debated.",
      "p": [
       "thor",
       "odin",
       "freyr"
-     ]
+     ],
+     "plus": "histoire-gold-on-fyris-plains"
     },
     {
      "id": "altuna",
@@ -1101,14 +1130,15 @@
      ],
      "k": "pierre",
      "n": 3,
-     "t": "A runestone shows Thor fishing for the World Serpent. His foot has gone right through the boat.",
+     "t": "A stone with runes, the old letters, shows Thor fishing for the World Serpent. His foot has gone right through the boat.",
      "h": [
       "peche-thor"
      ],
      "p": [
       "thor",
       "jormungand"
-     ]
+     ],
+     "plus": "histoire-peche-thor"
     },
     {
      "id": "ramsund",
@@ -1119,7 +1149,7 @@
      ],
      "k": "pierre",
      "n": 1,
-     "t": "Around 1030, someone cut Sigurd's story into a rock. You can see the dragon stabbed from below, the birds, and Regin without his head.",
+     "t": "Around 1030 someone cut the story of the hero Sigurd into this rock. You can see the dragon stabbed from below, the birds, and the smith Regin without his head.",
      "h": [
       "fafnirs-heart"
      ],
@@ -1127,7 +1157,8 @@
       "sigurd",
       "fafnir",
       "regin"
-     ]
+     ],
+     "plus": "histoire-fafnirs-heart"
     },
     {
      "id": "rok",
@@ -1138,7 +1169,7 @@
      ],
      "k": "pierre",
      "n": 2,
-     "t": "The longest known runic inscription on stone, from the early 800s. Scholars still argue about what it says."
+     "t": "The longest runic inscription known on stone, from the early 800s. Runes are the old northern letters. Scholars still argue about what it says."
     },
     {
      "id": "bolmso",
@@ -1149,7 +1180,7 @@
      ],
      "k": "bataille",
      "n": 3,
-     "t": "Probably the island Bolm of the saga, home of Arngrim's twelve berserker sons. Angantyr, the eldest, owns the cursed sword Tyrfing.",
+     "t": "Probably the island Bolm of an old saga, home of twelve brothers, all berserkers (wild warriors). The eldest, Angantyr, owns a cursed sword, Tyrfing.",
      "l": [
       "hervor-tyrfing"
      ],
@@ -1166,14 +1197,15 @@
      ],
      "k": "pierre",
      "n": 2,
-     "t": "Tall picture stones show ships, warriors and a rider on an eight-legged horse. One shows a smith's forge: probably Volund's.",
+     "t": "Tall stones carved with pictures show ships, warriors and a rider on an eight-legged horse. One shows a forge, probably that of Volund, a master smith.",
      "h": [
       "volund-escape"
      ],
      "p": [
       "volund",
       "sleipnir"
-     ]
+     ],
+     "plus": "histoire-volund-escape"
     },
     {
      "id": "laeso",
@@ -1201,14 +1233,15 @@
      ],
      "k": "tombe",
      "n": 1,
-     "t": "The saga calls it Samsey. Angantyr and his eleven brothers were buried here, and Hervor came at night to wake him.",
+     "t": "An old saga calls it Samsey. Angantyr and his eleven brothers, all warriors, were buried here. Angantyr's daughter Hervor came at night to wake him.",
      "h": [
       "waking-of-angantyr"
      ],
      "p": [
       "hervor",
       "angantyr"
-     ]
+     ],
+     "plus": "histoire-waking-of-angantyr"
     },
     {
      "id": "jelling",
@@ -1219,7 +1252,7 @@
      ],
      "k": "pierre",
      "n": 1,
-     "t": "Harald Bluetooth's great stone, about 965, says that he made the Danes Christian. Yes, the wireless Bluetooth is named after him."
+     "t": "A great stone set up by King Harald Bluetooth, about 965, says that he made the Danes Christian. Yes, the wireless Bluetooth is named after him."
     },
     {
      "id": "ribe",
@@ -1230,7 +1263,7 @@
      ],
      "k": "pierre",
      "n": 3,
-     "t": "A piece of human skull from the 700s bears a runic charm. It seems to name Odin.",
+     "t": "A piece of human skull from the 700s carries a charm in runes, the old letters. It seems to name Odin.",
      "p": [
       "odin"
      ]
@@ -1244,7 +1277,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Seat of the legendary Danish kings. Great halls really stood here, from the 500s on."
+     "t": "The home of the Danish kings of legend. Great halls really did stand here, from the 500s on."
     },
     {
      "id": "hedeby",
@@ -1266,7 +1299,7 @@
      ],
      "k": "livre",
      "n": 2,
-     "t": "A German manuscript of the 900s keeps two pagan spells. In one, Wodan heals the leg of Balder's horse.",
+     "t": "A German manuscript from the 900s keeps two pagan spells. In one, Wodan, the German Odin, heals the leg of the horse of Balder, known in the north as Baldr.",
      "p": [
       "odin",
       "baldr"
@@ -1281,7 +1314,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "In legend, the seat of the Burgundians on the Rhine. Romans and Huns crushed their real kingdom around 436. That memory became Gunnar, Gudrun and Atli.",
+     "t": "In legend, the seat of the Burgundians, on the Rhine. Romans and Huns crushed their real kingdom around 436. The memory lives on in Gunnar and Gudrun, a royal brother and sister, and Atli the Hun.",
      "h": [
       "gudrun-revenge"
      ],
@@ -1289,7 +1322,8 @@
       "gunnar",
       "gudrun",
       "atli"
-     ]
+     ],
+     "plus": "histoire-gudrun-revenge"
     },
     {
      "id": "gosforth",
@@ -1300,14 +1334,15 @@
      ],
      "k": "pierre",
      "n": 1,
-     "t": "A tall Christian cross from the 900s, carved with Ragnarok. Loki lies bound, and Sigyn holds the bowl over him.",
+     "t": "A tall Christian cross from the 900s, carved with scenes of Ragnarok, the last battle. Loki lies bound, and his wife Sigyn holds a bowl over him.",
      "l": [
       "chatiment-loki"
      ],
      "p": [
       "loki",
       "sigyn"
-     ]
+     ],
+     "plus": "lecon-chatiment-loki#4"
     },
     {
      "id": "man",
@@ -1318,7 +1353,7 @@
      ],
      "k": "pierre",
      "n": 2,
-     "t": "On one cross at Andreas, a wolf bites Odin's leg. On another, Sigurd roasts the dragon's heart.",
+     "t": "On one stone cross in the village of Andreas, a wolf bites Odin's leg. On another cross here, the hero Sigurd roasts a dragon's heart.",
      "l": [
       "ragnarok"
      ],
@@ -1326,7 +1361,8 @@
       "odin",
       "fenrir",
       "sigurd"
-     ]
+     ],
+     "plus": "lecon-ragnarok#3"
     },
     {
      "id": "lindisfarne",
@@ -1348,7 +1384,7 @@
      ],
      "k": "pierre",
      "n": 3,
-     "t": "Norsemen broke into this ancient tomb and covered it with runes, mostly boasts. One mentions a treasure."
+     "t": "Norsemen broke into this ancient tomb and covered its walls with runes, their letters. They are mostly boasts. One mentions a treasure."
     },
     {
      "id": "dublin",

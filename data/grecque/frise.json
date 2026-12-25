@@ -2,157 +2,235 @@
   {
     "id": "chaos",
     "titre": "In the Beginning, Chaos",
-    "texte": "First there is **Chaos**, a dark, yawning gap. Then come **Gaia**, the Earth, gloomy Tartarus and **Eros**, the power of love. Gaia gives birth to **Uranus**, the starry Sky.",
-    "lecon": "from-chaos"
+    "texte": "At the very start there is no sky and no ground, only **Chaos**, a dark gap that yawns. Then come **Gaia**, the Earth, the deep pit Tartarus, and **Eros**, the power of love. Now things can be born. Gaia makes **Uranus**, the starry Sky, all by herself.",
+    "lecon": "from-chaos",
+    "plus": {
+      "0": "lecon-from-chaos#1"
+    }
   },
   {
     "id": "uranus-sickle",
     "titre": "The Sickle of Kronos",
-    "texte": "Uranus hides his children, the **Titans**, inside the Earth. Gaia forges a sickle, and her son **Kronos** ambushes and maims his father. From the foam in the sea rises **Aphrodite**.",
-    "lecon": "from-chaos"
+    "texte": "Gaia, the Earth, and Uranus, the Sky, have children, the **Titans** first among them. Their father hates them and keeps them hidden inside the Earth. It hurts her, so she makes a sickle, a curved blade. Her son **Kronos** waits for his father and cuts off his genitals, which fall into the sea. From the sea foam rises **Aphrodite**, goddess of love.",
+    "lecon": "from-chaos",
+    "plus": {
+      "0": "lecon-from-chaos#3"
+    }
   },
   {
     "id": "kronos-stone",
     "titre": "The Swallowed Children",
-    "texte": "Kronos, warned that a son will overthrow him, swallows every child **Rhea** bears. Rhea hides the last one, **Zeus**, on **Crete**, and gives Kronos a stone in swaddling clothes instead.",
-    "lecon": "kronos"
+    "texte": "Kronos now rules, and he remembers how he got the job: by attacking his own father. His parents warn him that one of his own sons will overthrow him. So he swallows every baby that his wife **Rhea** has. She hides the last one, **Zeus**, on the island of Crete, and hands Kronos a stone wrapped in baby clothes.",
+    "lecon": "kronos",
+    "plus": {
+      "0": "lecon-kronos#2"
+    }
   },
   {
     "id": "titanomachy",
     "titre": "The War of the Titans",
-    "texte": "Grown up, Zeus makes Kronos throw up his brothers and sisters. After ten years of war, helped by the Cyclopes and their **thunderbolt**, the gods win and lock the Titans in **Tartarus**. **Atlas** must hold up the sky.",
-    "lecon": "titanomachy"
+    "texte": "Zeus grows up and makes his father throw up the swallowed brothers and sisters. That means war against the Titans, and it lasts ten years. One-eyed giants, the **Cyclopes**, give Zeus the **thunderbolt**, and the young gods win. The Titans are locked in Tartarus, a deep prison. One of them, **Atlas**, must hold up the sky.",
+    "lecon": "titanomachy",
+    "plus": {
+      "0": "lecon-titanomachy#3"
+    }
   },
   {
     "id": "typhon",
     "titre": "Typhon Challenges Zeus",
-    "texte": "Gaia sends one final monster against Zeus: **Typhon**, with a hundred snake heads. Zeus blasts him with thunderbolts and hurls him into Tartarus. The gods then ask him to be their king.",
-    "lecon": "titanomachy"
+    "texte": "The Titans in prison are children of Gaia, the Earth. So she has one last child, and it attacks Zeus: **Typhon**, a monster with a hundred snake heads. Zeus burns it with thunderbolts and throws it into Tartarus. After that the gods ask him to be their king.",
+    "lecon": "titanomachy",
+    "plus": {
+      "0": "histoire-typhon"
+    }
   },
   {
     "id": "lots",
     "titre": "The World Is Shared",
-    "texte": "The three brothers draw lots. **Zeus** gets the sky, **Poseidon** the sea, **Hades** the world below. Earth and **Olympus** belong to all.",
-    "lecon": "zeus-hera"
+    "texte": "With the enemies gone, someone has to run the world, and there are three brothers. So they draw lots, which means that chance decides. **Zeus** gets the sky, **Poseidon** the sea, and **Hades** the world of the dead below. The earth and Mount Olympus, home of the gods, belong to all.",
+    "lecon": "zeus-hera",
+    "plus": {
+      "0": "lecon-titanomachy#4"
+    }
   },
   {
     "id": "athena-born",
     "titre": "Athena Springs Out",
-    "texte": "Zeus swallows his pregnant wife **Metis** to avoid a dangerous son. Later, with an axe blow to his head, **Athena** springs out, fully armed. The new gods are born one by one, from **Apollo** and **Artemis** on Delos to **Dionysus**.",
-    "lecon": "athena"
+    "texte": "Zeus does not want to lose his throne to a son, as his father did. So he swallows his pregnant wife **Metis**. Later an axe splits his aching head, and out jumps the goddess **Athena**, fully armed. Other new gods follow, such as the twins **Apollo** and **Artemis**, and **Dionysus**, god of wine.",
+    "lecon": "athena",
+    "plus": {
+      "0": "histoire-birth-of-athena"
+    }
   },
   {
     "id": "prometheus",
     "titre": "Fire Stolen",
-    "texte": "**Prometheus** tricks Zeus over a sacrifice, then steals fire for mankind in a fennel stalk. Zeus chains him to a rock where an eagle eats his liver every day.",
-    "lecon": "prometheus-pandora"
+    "texte": "There are humans on earth too, and **Prometheus**, a Titan, is fond of them. He tricks Zeus over the sharing of a sacrificed ox, so Zeus takes fire away from humans. Prometheus steals it back in a hollow plant stalk. For that he is chained to a rock, where an eagle eats his liver every day.",
+    "lecon": "prometheus-pandora",
+    "plus": {
+      "0": "lecon-prometheus-pandora#2"
+    }
   },
   {
     "id": "pandora",
     "titre": "Pandora's Jar",
-    "texte": "Zeus's revenge on humans is **Pandora**, the first woman, shaped by Hephaestus. She opens a great jar and lets every evil out into the world. Only Hope stays inside.",
-    "lecon": "prometheus-pandora"
+    "texte": "Humans still have the fire, so Zeus wants to make them pay as well. **Hephaestus**, the smith god, shapes the first woman, **Pandora**. She comes with a great jar, and she opens it. Every evil flies out into the world. Only Hope stays inside.",
+    "lecon": "prometheus-pandora",
+    "plus": {
+      "0": "lecon-prometheus-pandora#4"
+    }
   },
   {
     "id": "persephone",
     "titre": "Persephone Taken",
-    "texte": "**Hades** carries **Persephone** off to the underworld. Her mother **Demeter** lets the crops die until Zeus gives in. Because she ate a pomegranate seed, Persephone spends a third of each year below.",
-    "lecon": "hades-persephone"
+    "texte": "**Hades**, king of the dead, has a kingdom but no queen. With the consent of Zeus he carries off the girl **Persephone**. Her mother **Demeter**, goddess of grain, lets nothing grow until Zeus agrees to give her daughter back. But the girl has eaten pomegranate seeds down there, so she spends a third of each year below.",
+    "lecon": "hades-persephone",
+    "plus": {
+      "0": "lecon-hades-persephone#2"
+    }
   },
   {
     "id": "cadmus",
     "titre": "Cadmus Founds Thebes",
-    "texte": "Cadmus follows a cow to the place where she lies down, kills the dragon of **Ares** and sows its teeth. Armed men spring up and fight each other. The survivors help him build **Thebes**, and the gods attend his wedding to **Harmonia**.",
-    "lecon": "cadmus"
+    "texte": "Zeus has carried off a princess, and her brother **Cadmus** is sent to find her. He fails. An oracle tells him to follow a cow and build where she lies down. There he kills a dragon and sows its teeth, and armed men grow up and fight each other. The last five help him found **Thebes**, and the gods come to his wedding.",
+    "lecon": "cadmus",
+    "plus": {
+      "0": "histoire-dragons-teeth"
+    }
   },
   {
     "id": "perseus",
     "titre": "Perseus and Medusa",
-    "texte": "**Perseus**, son of Zeus, beheads the Gorgon **Medusa** without ever looking at her. From her neck springs **Pegasus**. On the way home he saves **Andromeda** from a sea monster.",
-    "lecon": "perseus"
+    "texte": "In another city, a young man boasts at dinner that he can fetch the head of **Medusa**, whose look turns people to stone. This is **Perseus**, son of Zeus. He cuts it off without looking straight at her, and the winged horse **Pegasus** springs from her neck. On the way home he saves a princess, Andromeda, from a sea monster.",
+    "lecon": "perseus",
+    "plus": {
+      "0": "histoire-graeae-eye"
+    }
   },
   {
     "id": "bellerophon",
     "titre": "Bellerophon and the Chimera",
-    "texte": "**Bellerophon** tames **Pegasus** with Athena's golden bridle and kills the **Chimera** from the sky. Then he tries to ride up to the halls of Zeus, and the winged horse throws him.",
-    "lecon": "bellerophon-chimera"
+    "texte": "The winged horse is free, and nobody can catch it, until the goddess Athena gives the young **Bellerophon** a golden bridle. From Pegasus's back he kills the **Chimera**, a fire-breathing beast that is part lion, goat and snake. Success goes to his head. He tries to ride up to the gods, and the horse throws him off.",
+    "lecon": "bellerophon-chimera",
+    "plus": {
+      "0": "histoire-bellerophon"
+    }
   },
   {
     "id": "heracles",
     "titre": "The Twelve Labours",
-    "texte": "Driven mad by **Hera**, **Heracles** kills his own children. To atone, he performs twelve labours, from the Nemean Lion to **Cerberus**. At his death, he rises to Olympus as a god.",
-    "lecon": "heracles"
+    "texte": "Zeus has another son, **Heracles**, by a mortal woman. **Hera**, the wife of Zeus, hates him for it. When he is a grown man she drives him mad, and he kills his own children. To make up for it he has to do twelve huge jobs, from strangling a lion to fetching the dog of the dead. When he dies, he becomes a god.",
+    "lecon": "heracles",
+    "plus": {
+      "0": "lecon-heracles#2"
+    }
   },
   {
     "id": "gigantomachy",
     "titre": "The War with the Giants",
-    "texte": "The **Giants**, sons of Gaia, attack the gods from Phlegra. An oracle says that a mortal must help, so **Athena** fetches **Heracles**. The gods strike, his arrows finish the work, and Enceladus ends up under Sicily.",
-    "lecon": "gigantomachy"
+    "texte": "Gaia, the Earth, is angry about her Titans, so she sends more of her sons, the **Giants**, against the gods. An oracle says that gods alone cannot kill them. A mortal must help, and Athena fetches **Heracles**. The gods strike, and his arrows finish the job. One Giant, Enceladus, ends up under the island of Sicily.",
+    "lecon": "gigantomachy",
+    "plus": {
+      "0": "lecon-gigantomachy#3"
+    }
   },
   {
     "id": "argonauts",
     "titre": "The Golden Fleece",
-    "texte": "**Jason** sails the **Argo** with the greatest heroes to fetch the Golden Fleece. The witch **Medea** helps him win it, then flees with him.",
-    "lecon": "jason-argonauts"
+    "texte": "In the city of Iolcus, a king who stole the throne of **Jason**'s father wants to get rid of him. So he sends Jason for the Golden Fleece, the skin of a golden ram. Jason sails on a ship called the Argo with the best men in Greece. **Medea**, a witch whose father owns the Fleece, helps him win it and flees with him.",
+    "lecon": "jason-argonauts",
+    "plus": {
+      "0": "lecon-jason-argonauts#3"
+    }
   },
   {
     "id": "calydon",
     "titre": "The Boar of Calydon",
-    "texte": "**Artemis**, forgotten at harvest time, sends a giant boar to Calydon. **Atalanta** wounds it first and **Meleager** kills it. The quarrel over its skin costs him his life.",
-    "lecon": "atalanta-calydon"
+    "texte": "A king honours every god at harvest time but one, **Artemis**, goddess of wild animals. She sends a giant boar against his land, Calydon. The huntress **Atalanta** wounds it first, and the prince **Meleager** kills it. He gives her the skin, a family quarrel follows, and it costs him his life.",
+    "lecon": "atalanta-calydon",
+    "plus": {
+      "0": "lecon-atalanta-calydon#3"
+    }
   },
   {
     "id": "minotaur",
     "titre": "Theseus in the Labyrinth",
-    "texte": "**Theseus** sails to **Crete** and kills the **Minotaur** in the Labyrinth of Daedalus. **Ariadne**'s thread leads him out. He forgets to change his black sail, and his father throws himself into the sea.",
-    "lecon": "theseus"
+    "texte": "Athens has to send young people to Crete to feed the **Minotaur**, half man and half bull. The prince **Theseus** goes with them and kills it in its maze. The princess **Ariadne** gave him a thread to find the way out. But he forgets to swap his black sail for a white one, and his father thinks he is dead and jumps into the sea.",
+    "lecon": "theseus",
+    "plus": {
+      "0": "histoire-ariadne-naxos"
+    }
   },
   {
     "id": "seven-gates",
     "titre": "The Curse of Oedipus",
-    "texte": "**Oedipus** kills his father and marries his mother without knowing it. When the truth comes out, his sons **Eteocles** and **Polynices** fight for Thebes, and the Seven march against its seven gates. The brothers kill each other, and **Antigone** buries Polynices against the king's orders.",
-    "lecon": "seven-against-thebes"
+    "texte": "Back in Thebes, the city Cadmus founded, King **Oedipus** learns that he has killed his father and married his mother without knowing it. His two sons then fight for the throne. One of them brings an army led by seven chiefs, and the brothers kill each other. Their sister **Antigone** buries the attacker, though the new king forbids it.",
+    "lecon": "seven-against-thebes",
+    "plus": {
+      "0": "lecon-seven-against-thebes#4"
+    }
   },
   {
     "id": "apple",
     "titre": "The Golden Apple",
-    "texte": "At the wedding of Peleus and Thetis, Strife throws in a golden apple 'for the most beautiful'. **Paris** gives it to **Aphrodite**, who promises him **Helen**. He carries her off to **Troy**.",
-    "lecon": "trojan-war"
+    "texte": "Now the biggest war is on its way. At a wedding, the goddess of quarrels throws in a golden apple \"for the most beautiful\". A Trojan prince, **Paris**, has to judge. He picks **Aphrodite**, because she promises him **Helen**, the loveliest woman alive. Helen already has a husband. Paris carries her off to **Troy** anyway.",
+    "lecon": "trojan-war",
+    "plus": {
+      "0": "histoire-apple-of-discord"
+    }
   },
   {
     "id": "aulis",
     "titre": "A Thousand Ships",
-    "texte": "The Greek kings sail to get Helen back. At Aulis, **Agamemnon** sacrifices his daughter **Iphigenia** to get a wind. The siege of Troy lasts ten years.",
-    "lecon": "trojan-war"
+    "texte": "The Greek kings had sworn to defend Helen's husband, so they all have to go. The fleet waits at a bay called Aulis, and there is no wind. To get it, the commander **Agamemnon** sacrifices his own daughter **Iphigenia**. The ships sail, and the siege of Troy lasts ten years.",
+    "lecon": "trojan-war",
+    "plus": {
+      "0": "histoire-iphigenia"
+    }
   },
   {
     "id": "wrath",
     "titre": "The Wrath of Achilles",
-    "texte": "In the tenth year, **Achilles** quarrels with Agamemnon and stops fighting. When **Hector** kills his friend Patroclus, Achilles returns, kills Hector and drags his body. Old Priam comes to beg for it back.",
-    "lecon": "iliad"
+    "texte": "In the tenth year the Greek commander Agamemnon takes a woman who was the prize of **Achilles**, his best fighter. Achilles is furious and stops fighting. Then the Trojan **Hector** kills his dearest friend. Achilles comes back, kills Hector and drags the body around. Old King Priam, Hector's father, comes at night to beg for it.",
+    "lecon": "iliad",
+    "plus": {
+      "0": "lecon-iliad#4"
+    }
   },
   {
     "id": "horse",
     "titre": "The Wooden Horse",
-    "texte": "Achilles falls to **Paris**'s arrow, guided by Apollo. Then the Greeks leave a giant **wooden horse** on the beach and pretend to sail away. That night, **Odysseus** and the men inside open the gates, and Troy burns.",
-    "lecon": "fall-of-troy"
+    "texte": "Achilles does not live long after that. **Paris**, the man who took Helen, shoots him, and the god Apollo guides the arrow. Force has not opened Troy, so the Greeks try a trick. They leave a huge **wooden horse** and pretend to sail home. At night, the clever **Odysseus** and the men hidden inside let the army in, and the city burns.",
+    "lecon": "fall-of-troy",
+    "plus": {
+      "0": "histoire-wooden-horse"
+    }
   },
   {
     "id": "orestes",
     "titre": "Orestes and the Furies",
-    "texte": "The curse of the house of **Atreus** catches up with **Agamemnon**: he is killed in his bath by **Clytemnestra**. His son **Orestes** avenges him, is chased by the Furies, and is acquitted by **Athena** at the first trial in Athens.",
-    "lecon": "oresteia"
+    "texte": "The winners go home, and trouble waits there. **Clytemnestra** has not forgiven her husband Agamemnon for killing their daughter, and she kills him in his bath. Their son **Orestes** then kills her. The Furies, spirits who punish such crimes, hunt him down, until **Athena** holds the first court in Athens and he goes free.",
+    "lecon": "oresteia",
+    "plus": {
+      "0": "histoire-trial-of-orestes"
+    }
   },
   {
     "id": "voyage",
     "titre": "Ten Years at Sea",
-    "texte": "**Odysseus** sets out for home. He blinds the Cyclops **Polyphemus**, is held by **Circe**, visits the dead, sails past the Sirens and between **Scylla** and **Charybdis**. He loses every ship and every man.",
-    "lecon": "odyssey"
+    "texte": "**Odysseus** also starts for home, but he has a long road. He blinds a one-eyed giant, **Polyphemus**, son of the sea god, who now hates him. The witch **Circe** keeps him a year. He visits the dead, hears the deadly singers called Sirens, and passes a monster and a whirlpool. In the end he loses every ship and every man.",
+    "lecon": "odyssey",
+    "plus": {
+      "0": "lecon-odyssey#3"
+    }
   },
   {
     "id": "ithaca",
     "titre": "The Return to Ithaca",
-    "texte": "Twenty years after leaving, Odysseus lands on **Ithaca** disguised as a beggar. He strings his great bow, kills the suitors and is reunited with **Penelope**. The age of heroes draws to a close.",
-    "lecon": "odyssey"
+    "texte": "Twenty years after leaving, Odysseus reaches **Ithaca**, his island. His house is full of men who want his wife, so he comes dressed as a beggar. He strings his great bow, which none of them can bend, kills them all and gets **Penelope** back. The age of heroes is drawing to a close.",
+    "lecon": "odyssey",
+    "plus": {
+      "0": "lecon-odyssey#4"
+    }
   }
 ]

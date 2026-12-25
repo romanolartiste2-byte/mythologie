@@ -142,11 +142,11 @@ function fermerPan() { const c = CX; if (!c || c.q) return; if (c.duelT) { c.due
 function ouvrirLieu(id) {
   const c = CX, p = c.p, l = lieuDe(p, id); if (!l) return; const cle = p.id + ':' + id, neuf = !S.lieux[cle], m = l.m && byId(D.mondes, l.m);
   c.sel = l; const mk = c.m.find(x => x.l === l); c.m.forEach(x => x.b.classList.toggle('sel', x === mk));
-  const voys = p.voyages.filter(v => v.e.some(e => e.l === id)), k = imgLieu(l), tq = tqLieu(c, l);
-  panneau(`${tq}${k ? figure(k) : ''}<p class="meta">${KIND[l.k][1]} ${KIND[l.k][0]}${neuf ? ' · <b class="neuf-l">Discovered!</b>' : ''}</p><h2>${esc(l.nom)}</h2><p class="cx-t">${esc(l.t)}</p>
-    ${m ? `${fmt(m.description)}${m.habitants ? `<p><strong>Inhabitants:</strong> ${esc(m.habitants)}</p>` : ''}${m.lieux?.length ? `<p><strong>Places:</strong> ${m.lieux.map(esc).join(', ')}</p>` : ''}` : ''}
+  const voys = p.voyages.filter(v => v.e.some(e => e.l === id)), k = imgLieu(l), tq = tqLieu(c, l), hs = (l.h || []).filter(x => 'histoire-' + x !== l.plus).map(H).filter(Boolean);
+  panneau(`${tq}${k ? figure(k) : ''}<p class="meta">${KIND[l.k][1]} ${KIND[l.k][0]}${neuf ? ' · <b class="neuf-l">Discovered!</b>' : ''}</p><h2>${esc(l.nom)}</h2><p class="cx-t">${esc(l.t)}</p>${detail(l.plus)}
+    ${m ? `${avecPlus(m.description, m.plus)}${m.habitants ? `<p><strong>Inhabitants:</strong> ${esc(m.habitants)}</p>` : ''}${m.lieux?.length ? `<p><strong>Places:</strong> ${m.lieux.map(esc).join(', ')}</p>` : ''}` : ''}
     ${voys.length && !c.v ? `<div class="cx-liens"><h3>Journeys through here</h3>${voys.map(v => `<button class="cx-j" data-voy="${v.id}" style="--c:${v.c}"><i></i>${esc(v.nom)}</button>`).join('')}</div>` : ''}
-    ${l.h?.length ? `<h3>Stories</h3>${l.h.map(H).filter(Boolean).map(carteH).join('')}` : ''}
+    ${hs.length ? `<h3>Stories</h3>${hs.map(carteH).join('')}` : ''}
     ${l.l?.length ? `<h3>Lessons</h3><div class="chips">${l.l.map(L).filter(Boolean).map(x => `<a class="chip simple" href="#lecon-${esc(x.id)}">${esc(x.titre)}</a>`).join('')}</div>` : ''}
     ${[...new Set([...(l.p || []), ...(m?.personnages || [])])].length ? `<h3>Who you meet here</h3><div class="chips">${[...new Set([...(l.p || []), ...(m?.personnages || [])])].map(chipP).join('')}</div>` : ''}
     ${m ? fiction(m) + plusLoin('monde:' + m.id) : ''}

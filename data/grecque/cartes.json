@@ -17,7 +17,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The golden hall of Zeus. Hephaestus built each god a house around it. No wind, no rain, no snow ever touches it.",
+     "t": "The golden hall of Zeus, with a house for each god around it, built by the smith god Hephaestus. No wind, no rain, no snow ever touches it.",
      "m": "olympus",
      "l": [
       "zeus-hera"
@@ -32,7 +32,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "The lame god works here, helped by golden servants he made himself. Achilles' shield came from his anvil.",
+     "t": "Hephaestus, the lame smith god, works here, helped by golden servant girls that he made himself. The famous shield of the warrior Achilles is his work.",
      "p": [
       "hephaestus"
      ],
@@ -41,7 +41,8 @@
      ],
      "l": [
       "aphrodite-ares-hephaestus"
-     ]
+     ],
+     "plus": "lecon-aphrodite-ares-hephaestus#3"
     },
     {
      "id": "gates",
@@ -52,7 +53,7 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "The Seasons open and close these gates for the gods, rolling the clouds back.",
+     "t": "Here the doors are made of cloud. The goddesses called the Seasons roll them back to let the gods pass, then close them again.",
      "p": [
       "zeus",
       "hera"
@@ -67,7 +68,7 @@
      ],
      "k": "temple",
      "n": 3,
-     "t": "The nine daughters of Memory sing here near the peak, and even Zeus relaxes.",
+     "t": "The nine daughters of Memory, called the Muses, sing and dance here near the peak. Even Zeus relaxes.",
      "p": [
       "muses",
       "mnemosyne"
@@ -97,7 +98,7 @@
      ],
      "k": "monde",
      "n": 2,
-     "t": "Athena's city, won with an olive tree.",
+     "t": "The city that Athena, goddess of wisdom, won by planting an olive tree.",
      "m": "athens",
      "l": [
       "athena"
@@ -112,7 +113,7 @@
      ],
      "k": "monde",
      "n": 2,
-     "t": "Island of Minos and the Labyrinth.",
+     "t": "The island of King Minos, and of the Labyrinth, the maze with a monster inside.",
      "m": "crete",
      "l": [
       "theseus"
@@ -127,7 +128,7 @@
      ],
      "k": "monde",
      "n": 2,
-     "t": "Ten years of war for one woman and one golden apple.",
+     "t": "Ten years of war, all for one woman and one golden apple.",
      "m": "troy",
      "l": [
       "trojan-war"
@@ -142,7 +143,7 @@
      ],
      "k": "monde",
      "n": 2,
-     "t": "The small rocky home Odysseus wants to see again.",
+     "t": "The small rocky island that Odysseus, far from home, wants to see again.",
      "m": "ithaca",
      "l": [
       "odyssey"
@@ -157,11 +158,12 @@
      ],
      "k": "portail",
      "n": 3,
-     "t": "A cave at the tip of the Peloponnese. Orpheus and Heracles both went down to the dead from here.",
+     "t": "A cave at the southern tip of Greece. Orpheus the singer and Heracles the strong man both went down to the dead from here.",
      "h": [
       "orpheus-eurydice",
       "cerberus"
-     ]
+     ],
+     "plus": "histoire-orpheus-eurydice"
     },
     {
      "id": "atlas",
@@ -172,13 +174,14 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "At the western edge, the Titan carries the sky on his shoulders. The Hesperides guard their golden apples close by.",
+     "t": "At the western edge of the world, Atlas the Titan carries the sky on his shoulders. Close by, the daughters of evening guard their golden apples.",
      "p": [
       "atlas"
      ],
      "h": [
       "atlas-apples"
-     ]
+     ],
+     "plus": "histoire-atlas-apples"
     },
     {
      "id": "helios",
@@ -189,13 +192,14 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "Every morning Helios drives up from the Ocean in the east. Phaethon should never have borrowed the horses.",
+     "t": "Every morning Helios, the Sun, drives his chariot up from the ocean in the east. His son Phaethon should never have borrowed the horses.",
      "p": [
       "helios"
      ],
      "h": [
       "phaethon"
-     ]
+     ],
+     "plus": "histoire-phaethon"
     },
     {
      "id": "ocean",
@@ -206,7 +210,7 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "For the oldest poets the earth is a flat disc, and this river runs all around it.",
+     "t": "For the oldest poets the earth is a flat disc, and this river runs all the way around it.",
      "p": [
       "oceanus"
      ]
@@ -220,10 +224,11 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "The river of the gods' most solemn oath. A god who breaks it lies breathless for a year, then stays banished for nine more.",
+     "t": "The gods swear their most solemn oaths by this river. A god who breaks one lies without breath for a year, then stays banished for nine more.",
      "l": [
       "hades-persephone"
-     ]
+     ],
+     "plus": "lecon-titanomachy#2"
     },
     {
      "id": "acheron",
@@ -234,10 +239,11 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "The river of pain. Charon ferries the dead across, if they were buried with a coin.",
+     "t": "The river of pain. An old ferryman, Charon, takes the dead across, if they were buried with a coin to pay him.",
      "l": [
       "hades-persephone"
-     ]
+     ],
+     "plus": "lecon-greek-underworld#3"
     },
     {
      "id": "cocytus",
@@ -248,7 +254,7 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "The river of wailing, a branch of the Styx."
+     "t": "The river of wailing. It branches off from the Styx, the river of the gods' oaths."
     },
     {
      "id": "phlegethon",
@@ -259,7 +265,7 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "The river of fire. It pours down toward Tartarus."
+     "t": "The river of fire. It pours down toward Tartarus, the deepest pit of all."
     },
     {
      "id": "lethe",
@@ -270,7 +276,7 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "Whoever drinks here forgets. Souls drink from it before they are born again, in Plato and Virgil."
+     "t": "Whoever drinks here forgets. In Plato, a Greek thinker, and Virgil, a Roman poet, souls drink from it before they are born again."
     },
     {
      "id": "gate",
@@ -281,13 +287,14 @@
      ],
      "k": "bete",
      "n": 2,
-     "t": "The hound with three heads wags his tail at those who come in, and eats those who try to leave.",
+     "t": "The dog Cerberus has three heads. He wags his tail at those who come in, and eats those who try to leave.",
      "p": [
       "cerberus"
      ],
      "h": [
       "cerberus"
-     ]
+     ],
+     "plus": "histoire-cerberus"
     },
     {
      "id": "judges",
@@ -298,7 +305,8 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "Minos, Rhadamanthys and Aeacus judge the dead where the road splits. This court is mostly Plato's version."
+     "t": "Where the road splits, three judges decide about the dead. One is Minos, once king of Crete. This court comes mostly from Plato, a Greek thinker.",
+     "plus": "lecon-greek-underworld#4"
     },
     {
      "id": "hades",
@@ -309,7 +317,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The king of the dead rules here with Persephone, who spends part of each year beside him.",
+     "t": "Hades, king of the dead, rules here. His queen Persephone spends part of each year beside him.",
      "m": "underworld",
      "l": [
       "hades-persephone"
@@ -328,10 +336,11 @@
      ],
      "k": "tombe",
      "n": 2,
-     "t": "Most of the dead drift here as shadows, among pale flowers. Achilles told Odysseus he would rather be a poor man's servant, alive.",
+     "t": "Most of the dead drift here like shadows, among pale flowers. The ghost of the hero Achilles said he would rather be alive and a poor man's servant.",
      "p": [
       "achilles"
-     ]
+     ],
+     "plus": "lecon-greek-underworld#1"
     },
     {
      "id": "elysium",
@@ -342,7 +351,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Endless spring for a chosen few. In Homer it lies at the edge of the earth. Later poets moved it down here.",
+     "t": "Endless spring for a chosen few. In Homer, the early poet, it lies at the edge of the earth. Later poets moved it down here.",
      "m": "elysium"
     },
     {
@@ -354,14 +363,15 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "Almost at the top, he looked back. Eurydice faded, for the second time.",
+     "t": "Orpheus and his dead wife Eurydice were almost at the top when he looked back to check on her. She faded away, for the second time.",
      "h": [
       "orpheus-eurydice"
      ],
      "p": [
       "orpheus",
       "eurydice"
-     ]
+     ],
+     "plus": "histoire-orpheus-eurydice"
     },
     {
      "id": "tartarus",
@@ -372,7 +382,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "As far below Hades as the sky is above the earth. A bronze anvil would fall nine days from the earth and land on the tenth.",
+     "t": "It lies as far below the world of the dead as the sky is above the earth. A bronze anvil would fall nine days from the earth and land on the tenth.",
      "m": "tartarus"
     },
     {
@@ -384,14 +394,15 @@
      ],
      "k": "tombe",
      "n": 2,
-     "t": "Kronos and his brothers are shut in here behind bronze gates, guarded by the hundred-handed giants.",
+     "t": "Kronos, the father of Zeus, and his fellow Titans are shut in here behind bronze gates. Giants with a hundred arms stand guard.",
      "p": [
       "kronos",
       "typhon"
      ],
      "l": [
       "titanomachy"
-     ]
+     ],
+     "plus": "lecon-titanomachy#4"
     },
     {
      "id": "sisyphus",
@@ -402,13 +413,14 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "He pushes the rock to the top. It rolls back. He walks down and starts again.",
+     "t": "Sisyphus, a king who tricked the gods, pushes a rock to the top. It rolls back. He walks down and starts again.",
      "h": [
       "sisyphus"
      ],
      "p": [
       "sisyphus"
-     ]
+     ],
+     "plus": "histoire-sisyphus"
     },
     {
      "id": "tantalus",
@@ -419,10 +431,11 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "The water sinks when he bends to drink, and the branches rise when he reaches for the fruit.",
+     "t": "Tantalus offended the gods, and here he pays. The water sinks when he bends to drink, and the branches rise when he reaches for the fruit.",
      "h": [
       "tantalus"
-     ]
+     ],
+     "plus": "histoire-tantalus"
     }
    ],
    "voyages": [
@@ -614,7 +627,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The highest mountain in Greece, 2,917 metres. Its peak is so often in cloud that it is easy to imagine someone living there.",
+     "t": "The highest mountain in Greece, 2,917 metres. Its peak is so often in cloud that it is easy to imagine someone living up there.",
      "m": "olympus"
     },
     {
@@ -626,7 +639,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Apollo killed the serpent Python here and took over the oracle. For about a thousand years, cities asked it for advice before a war or a new colony.",
+     "t": "Here Apollo, god of prophecy, killed the serpent Python and set up his oracle. For about a thousand years, cities asked it for advice before a war or before founding a colony.",
      "m": "delphi",
      "h": [
       "apollo-python"
@@ -641,7 +654,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Athena and Poseidon both wanted the city. He offered a salt spring, she offered the olive tree.",
+     "t": "Athena, goddess of wisdom, and Poseidon, god of the sea, both wanted this city. He offered a salt spring, she offered the olive tree.",
      "m": "athens",
      "l": [
       "athena"
@@ -656,7 +669,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "The palace of Minos, with so many rooms that it may have inspired the Labyrinth.",
+     "t": "This palace of King Minos has so many rooms that it may have inspired the story of the Labyrinth, the maze of the Minotaur, a monster with a bull's head.",
      "m": "crete",
      "l": [
       "theseus"
@@ -675,7 +688,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "A real city, destroyed several times. Heinrich Schliemann dug it up in the 1870s, and wrecked a good part of it.",
+     "t": "A real city, destroyed several times. A German, Heinrich Schliemann, dug it up in the 1870s, and wrecked a good part of it in the process.",
      "m": "troy",
      "l": [
       "iliad"
@@ -690,7 +703,7 @@
      ],
      "k": "monde",
      "n": 1,
-     "t": "Odysseus's kingdom, where Penelope waited for twenty years.",
+     "t": "The kingdom of Odysseus, where his wife Penelope waited for him for twenty years.",
      "m": "ithaca",
      "l": [
       "odyssey"
@@ -705,7 +718,7 @@
      ],
      "k": "hall",
      "n": 1,
-     "t": "Cadmus built it with men who grew from dragon's teeth. Oedipus ruled it. It never had much luck.",
+     "t": "Cadmus, a prince from abroad, built it with men who grew from a dragon's teeth. Later King Oedipus ruled here. The city never had much luck.",
      "l": [
       "cadmus",
       "oedipus",
@@ -713,7 +726,8 @@
      ],
      "h": [
       "dragons-teeth"
-     ]
+     ],
+     "plus": "histoire-dragons-teeth"
     },
     {
      "id": "mycenae",
@@ -724,7 +738,7 @@
      ],
      "k": "hall",
      "n": 1,
-     "t": "Agamemnon's city, behind walls so big that people said the Cyclopes built them. Also the scene of a terrible family dinner.",
+     "t": "King Agamemnon's city, behind walls so big that people said one-eyed giants built them. Here King Atreus cooked his brother's sons and served them to him.",
      "l": [
       "house-of-atreus"
      ],
@@ -735,7 +749,8 @@
       "agamemnon",
       "clytemnestra",
       "atreus"
-     ]
+     ],
+     "plus": "histoire-thyestes-feast"
     },
     {
      "id": "argos",
@@ -746,13 +761,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Danae was locked up here in a bronze room. Zeus came in anyway, as golden rain. Their son was Perseus.",
+     "t": "A king locked his daughter Danae in a bronze room here, so that she would have no son. Zeus came in anyway, as golden rain. The son was the hero Perseus.",
      "l": [
       "perseus"
      ],
      "p": [
       "perseus"
-     ]
+     ],
+     "plus": "lecon-perseus#1"
     },
     {
      "id": "tiryns",
@@ -763,13 +779,14 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Heracles lived here while he did his labours for Eurystheus.",
+     "t": "Heracles lived here while he did his twelve great jobs for King Eurystheus.",
      "l": [
       "heracles"
      ],
      "p": [
       "heracles"
-     ]
+     ],
+     "plus": "lecon-heracles#2"
     },
     {
      "id": "sparta",
@@ -780,14 +797,15 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "The home of Menelaus and Helen, until Paris came to visit.",
+     "t": "Home of King Menelaus and his wife Helen, until a guest came to visit: Paris, a prince of Troy. He left with her.",
      "p": [
       "helen",
       "paris"
      ],
      "l": [
       "trojan-war"
-     ]
+     ],
+     "plus": "lecon-trojan-war#3"
     },
     {
      "id": "corinth",
@@ -798,7 +816,7 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Sisyphus founded it. Bellerophon was born here. Medea took her revenge here.",
+     "t": "Sisyphus, the great trickster, founded this city. The hero Bellerophon was born here. The witch Medea took a terrible revenge here on her husband Jason.",
      "p": [
       "sisyphus",
       "medea",
@@ -806,7 +824,8 @@
      ],
      "h": [
       "sisyphus"
-     ]
+     ],
+     "plus": "histoire-sisyphus"
     },
     {
      "id": "olympia",
@@ -817,14 +836,15 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "Pelops won a bride and a kingdom here in a chariot race. The Olympic Games were held in Zeus's honour, traditionally from 776 BC.",
+     "t": "A young man, Pelops, won a bride and a kingdom here in a chariot race. The Olympic Games were held here to honour Zeus, traditionally from 776 BC.",
      "h": [
       "pelops-chariot"
      ],
      "p": [
       "pelops",
       "zeus"
-     ]
+     ],
+     "plus": "histoire-pelops-chariot"
     },
     {
      "id": "pylos",
@@ -835,13 +855,14 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Old Nestor's palace. Baby Hermes hid Apollo's stolen cattle near here.",
+     "t": "The palace of old King Nestor. Near here the god Hermes, still a baby, hid the cattle he had stolen from his brother Apollo.",
      "h": [
       "baby-hermes"
      ],
      "p": [
       "hermes"
-     ]
+     ],
+     "plus": "histoire-baby-hermes"
     },
     {
      "id": "nemea",
@@ -852,13 +873,14 @@
      ],
      "k": "bete",
      "n": 2,
-     "t": "First labour: a lion whose skin no blade can cut. Heracles strangles it, and wears it from then on.",
+     "t": "The first job of Heracles: a lion whose skin no blade can cut. He strangles it, and wears the skin from then on.",
      "l": [
       "heracles"
      ],
      "p": [
       "heracles"
-     ]
+     ],
+     "plus": "lecon-heracles#3"
     },
     {
      "id": "lerna",
@@ -869,13 +891,14 @@
      ],
      "k": "bete",
      "n": 2,
-     "t": "A swamp with a many-headed Hydra. Cut one head, two grow back.",
+     "t": "A swamp, home of the Hydra, a water snake with many heads. Cut off one head, and two grow back.",
      "h": [
       "hydra"
      ],
      "p": [
       "hydra"
-     ]
+     ],
+     "plus": "histoire-hydra"
     },
     {
      "id": "stymphalos",
@@ -886,10 +909,11 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "Heracles scared the lake's deadly birds into the air with a bronze rattle, then shot them down.",
+     "t": "Deadly birds lived on this lake. Heracles scared them into the air with a bronze rattle, then shot them down.",
      "l": [
       "heracles"
-     ]
+     ],
+     "plus": "lecon-heracles#3"
     },
     {
      "id": "erymanthos",
@@ -900,10 +924,11 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "Heracles brought back a giant boar alive. King Eurystheus hid in a big jar.",
+     "t": "Heracles caught a giant boar here and brought it back alive. King Eurystheus, who had ordered it, hid in a big jar.",
      "l": [
       "heracles"
-     ]
+     ],
+     "plus": "lecon-heracles#3"
     },
     {
      "id": "elis",
@@ -914,10 +939,11 @@
      ],
      "k": "bete",
      "n": 3,
-     "t": "A mountain of dung in the stables of Augeas. Heracles washed them out in a day by turning two rivers.",
+     "t": "King Augeas had stables with a mountain of dung in them. Heracles washed them out in one day by turning two rivers through them.",
      "l": [
       "heracles"
-     ]
+     ],
+     "plus": "lecon-heracles#3"
     },
     {
      "id": "eleusis",
@@ -928,14 +954,15 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "Demeter waited here for her daughter. The secret rites held in her honour were so well kept that we still do not know what happened.",
+     "t": "Demeter, goddess of grain, waited here for her lost daughter. Secret rites were held in her honour, so well kept that we still do not know what happened in them.",
      "l": [
       "hades-persephone"
      ],
      "p": [
       "demeter",
       "persephone"
-     ]
+     ],
+     "plus": "lecon-eleusis-mysteries#1"
     },
     {
      "id": "troezen",
@@ -946,13 +973,14 @@
      ],
      "k": "hall",
      "n": 3,
-     "t": "Theseus grew up here. He lifted a rock, found his father's sword and sandals, and took the dangerous road to Athens.",
+     "t": "The hero Theseus grew up here. He lifted a rock, found the sword and sandals his father had hidden there, and took the dangerous road to Athens.",
      "l": [
       "theseus"
      ],
      "p": [
       "theseus"
-     ]
+     ],
+     "plus": "lecon-theseus#1"
     },
     {
      "id": "isthmus",
@@ -963,13 +991,14 @@
      ],
      "k": "bataille",
      "n": 3,
-     "t": "Bandits lived along it: one tore travellers apart with bent pine trees, another kicked them off a cliff. Theseus treated them the same way.",
+     "t": "Murderers lived along this road. One tore travellers apart with bent pine trees, another kicked them off a cliff. The young hero Theseus treated them the same way.",
      "l": [
       "theseus"
      ],
      "p": [
       "theseus"
-     ]
+     ],
+     "plus": "lecon-theseus#2"
     },
     {
      "id": "sounion",
@@ -980,10 +1009,11 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "A popular tradition says old Aegeus watched for his son from here, saw a black sail, and jumped. Pausanias says it was from the Acropolis. The sea is still called Aegean.",
+     "t": "Here, people often say, old King Aegeus saw a black sail, thought his son was dead, and jumped. Pausanias, an ancient traveller, puts the jump at Athens. The sea is still called Aegean, after him.",
      "l": [
       "theseus"
-     ]
+     ],
+     "plus": "lecon-theseus#4"
     },
     {
      "id": "cithaeron",
@@ -994,13 +1024,14 @@
      ],
      "k": "bete",
      "n": 2,
-     "t": "Baby Oedipus was meant to die on this mountain.",
+     "t": "Baby Oedipus was left on this mountain to die, because of a warning that he would kill his father.",
      "l": [
       "oedipus"
      ],
      "p": [
       "oedipus"
-     ]
+     ],
+     "plus": "lecon-oedipus#1"
     },
     {
      "id": "helicon",
@@ -1011,11 +1042,12 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "The Muses taught Hesiod to sing here. Pegasus struck the rock, and a spring came out.",
+     "t": "The Muses, goddesses of the arts, taught the poet Hesiod to sing here. The winged horse Pegasus struck a rock here, and a spring came out.",
      "p": [
       "muses",
       "pegasus"
-     ]
+     ],
+     "plus": "lecon-greek-sources#2"
     },
     {
      "id": "aulis",
@@ -1026,13 +1058,14 @@
      ],
      "k": "bataille",
      "n": 2,
-     "t": "A thousand ships, and no wind. Agamemnon was told to sacrifice his own daughter.",
+     "t": "A thousand ships, and no wind. King Agamemnon was told that he must sacrifice his own daughter to get a wind.",
      "h": [
       "iphigenia"
      ],
      "p": [
       "agamemnon"
-     ]
+     ],
+     "plus": "histoire-iphigenia"
     },
     {
      "id": "iolcus",
@@ -1043,13 +1076,14 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "King Pelias saw a man with one sandal, and was afraid. The Argo was built for Jason's voyage.",
+     "t": "King Pelias was afraid when he saw a man with one sandal, because he had been warned about him. It was Jason, who later sailed the ship Argo to fetch a golden ram's skin.",
      "l": [
       "jason-argonauts"
      ],
      "p": [
       "jason"
-     ]
+     ],
+     "plus": "lecon-jason-argonauts#1"
     },
     {
      "id": "dodona",
@@ -1060,10 +1094,11 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "Zeus's old oracle. The priests listened to the leaves of a sacred oak.",
+     "t": "An old oracle of Zeus, a place to ask him questions. The priests listened to the leaves of a sacred oak.",
      "p": [
       "zeus"
-     ]
+     ],
+     "plus": "lecon-oracle-delphi#4"
     },
     {
      "id": "taenarum",
@@ -1074,11 +1109,12 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "One of the doors to the Underworld. Heracles went down here to fetch Cerberus.",
+     "t": "One of the doors to the world of the dead. Heracles went down here to fetch Cerberus, the dog that guards it.",
      "h": [
       "cerberus",
       "orpheus-eurydice"
-     ]
+     ],
+     "plus": "histoire-cerberus"
     },
     {
      "id": "naxos",
@@ -1089,14 +1125,15 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "Theseus left Ariadne asleep on the beach. Dionysus found her.",
+     "t": "Theseus sailed off and left the princess Ariadne asleep on the beach, after all her help. Then Dionysus, god of wine, found her.",
      "h": [
       "ariadne-naxos"
      ],
      "p": [
       "ariadne",
       "dionysus"
-     ]
+     ],
+     "plus": "histoire-ariadne-naxos"
     },
     {
      "id": "delos",
@@ -1107,7 +1144,7 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "A floating island, the only place that dared to let Leto give birth. Apollo and Artemis were born here.",
+     "t": "A tiny floating island, the only place that dared to take in Leto when she was about to give birth. Her twins, Apollo and Artemis, were born here.",
      "p": [
       "leto",
       "apollo",
@@ -1115,7 +1152,8 @@
      ],
      "l": [
       "apollo-artemis"
-     ]
+     ],
+     "plus": "lecon-apollo-artemis#1"
     },
     {
      "id": "seriphos",
@@ -1126,7 +1164,7 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "The sea carried Danae and baby Perseus here, shut in a chest.",
+     "t": "The sea carried a mother, Danae, and her baby Perseus to this island, shut in a wooden chest.",
      "l": [
       "perseus"
      ],
@@ -1135,7 +1173,8 @@
      ],
      "p": [
       "perseus"
-     ]
+     ],
+     "plus": "lecon-perseus#2"
     },
     {
      "id": "lemnos",
@@ -1146,13 +1185,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Hephaestus landed here when Zeus threw him off Olympus. He fell for a whole day.",
+     "t": "Hephaestus, the smith god, landed here when Zeus threw him off Olympus, the home of the gods. He fell for a whole day.",
      "p": [
       "hephaestus"
      ],
      "l": [
       "aphrodite-ares-hephaestus"
-     ]
+     ],
+     "plus": "lecon-aphrodite-ares-hephaestus#3"
     },
     {
      "id": "samothrace",
@@ -1163,7 +1203,7 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "From its summit, Poseidon watched the war at Troy.",
+     "t": "From the highest peak of this island, Poseidon, god of the sea, watched the war at Troy.",
      "p": [
       "poseidon"
      ]
@@ -1180,7 +1220,8 @@
      "t": "King Diomedes fed his horses on human flesh. Heracles fed them Diomedes.",
      "l": [
       "heracles"
-     ]
+     ],
+     "plus": "lecon-heracles#3"
     },
     {
      "id": "hellespont",
@@ -1191,7 +1232,7 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "Helle fell here from the back of the ram with the golden fleece, and gave the strait its name.",
+     "t": "A girl called Helle was flying on the back of a golden ram when she fell into this strait. It got her name.",
      "l": [
       "jason-argonauts"
      ]
@@ -1205,14 +1246,15 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "Icarus fell into the sea near this island.",
+     "t": "The boy Icarus flew too high on wings of wax, and fell into the sea near this island.",
      "h": [
       "icarus"
      ],
      "p": [
       "icarus",
       "daedalus"
-     ]
+     ],
+     "plus": "histoire-icarus"
     },
     {
      "id": "rhodes",
@@ -1223,7 +1265,7 @@
      ],
      "k": "temple",
      "n": 2,
-     "t": "The island of the Sun. Its bronze Colossus was a statue of Helios.",
+     "t": "The island of the Sun. Its huge bronze statue, the Colossus, showed Helios, the sun god.",
      "p": [
       "helios"
      ]
@@ -1237,13 +1279,14 @@
      ],
      "k": "temple",
      "n": 1,
-     "t": "Aphrodite came ashore near here, born from the sea foam.",
+     "t": "Aphrodite, goddess of love, was born from the sea foam and came ashore near here.",
      "p": [
       "aphrodite"
      ],
      "l": [
       "aphrodite-ares-hephaestus"
-     ]
+     ],
+     "plus": "lecon-from-chaos#4"
     },
     {
      "id": "sipylus",
@@ -1254,11 +1297,12 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "A rock that looks like a weeping woman: Niobe, who boasted about her children.",
+     "t": "A rock here looks like a weeping woman. It is Niobe, a queen who boasted about her children and lost them all.",
      "h": [
       "niobe",
       "tantalus"
-     ]
+     ],
+     "plus": "histoire-niobe"
     },
     {
      "id": "lydia",
@@ -1269,13 +1313,14 @@
      ],
      "k": "monstre",
      "n": 3,
-     "t": "Arachne's father, a dyer, came from here. She lived in little Hypaepa, not far away, and wove so well that she dared to challenge Athena.",
+     "t": "A dyer came from here, the father of a girl called Arachne. She lived in little Hypaepa, not far away, and wove so well that she dared to challenge the goddess Athena.",
      "h": [
       "arachne"
      ],
      "p": [
       "athena"
-     ]
+     ],
+     "plus": "histoire-arachne"
     },
     {
      "id": "pactolus",
@@ -1286,10 +1331,11 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "Midas washed off his golden touch in it. The river really did carry gold dust.",
+     "t": "King Midas turned everything he touched into gold, and washed the gift off in this river. The river really did carry gold dust.",
      "h": [
       "midas"
-     ]
+     ],
+     "plus": "histoire-midas"
     },
     {
      "id": "lycia",
@@ -1300,14 +1346,15 @@
      ],
      "k": "bete",
      "n": 2,
-     "t": "Bellerophon flew over the Chimera here on Pegasus. On one hillside, natural flames still burn.",
+     "t": "Here the hero Bellerophon, riding the winged horse Pegasus, flew over the Chimera, a fire-breathing monster. On one hillside, natural flames still burn.",
      "h": [
       "bellerophon"
      ],
      "p": [
       "bellerophon",
       "pegasus"
-     ]
+     ],
+     "plus": "histoire-bellerophon"
     },
     {
      "id": "joppa",
@@ -1318,14 +1365,15 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "Andromeda was chained to a rock for a sea monster. Perseus happened to be flying past. Many ancient writers put the rock here.",
+     "t": "A princess, Andromeda, was chained to a rock for a sea monster. The hero Perseus happened to be flying past. Many ancient writers put the rock here.",
      "l": [
       "perseus"
      ],
      "p": [
       "andromeda",
       "perseus"
-     ]
+     ],
+     "plus": "lecon-perseus#4"
     },
     {
      "id": "tyre",
@@ -1336,13 +1384,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Zeus became a white bull and carried off Princess Europa. Her brother Cadmus left to look for her, and never came home.",
+     "t": "Zeus, as a white bull, carried off the princess Europa. Her brother Cadmus left to look for her, and never came home.",
      "l": [
       "cadmus"
      ],
      "p": [
       "cadmus"
-     ]
+     ],
+     "plus": "lecon-cadmus#1"
     },
     {
      "id": "bosporus",
@@ -1353,13 +1402,14 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "Two rocks that smashed together on every ship. The Argonauts sent a dove first, then rowed for their lives.",
+     "t": "Two rocks here smashed together on every ship. The Argonauts, Jason's crew, sent a dove through first, then rowed for their lives.",
      "l": [
       "jason-argonauts"
      ],
      "p": [
       "jason"
-     ]
+     ],
+     "plus": "lecon-jason-argonauts#3"
     },
     {
      "id": "colchis",
@@ -1370,14 +1420,15 @@
      ],
      "k": "hall",
      "n": 1,
-     "t": "The land of the Golden Fleece, guarded by a dragon that never slept. Medea, the king's daughter, was a witch.",
+     "t": "The home of the Golden Fleece, the skin of a golden ram, guarded by a dragon that never slept. Medea, the king's daughter, was a witch.",
      "l": [
       "jason-argonauts"
      ],
      "p": [
       "medea",
       "jason"
-     ]
+     ],
+     "plus": "lecon-jason-argonauts#3"
     },
     {
      "id": "caucasus",
@@ -1388,13 +1439,14 @@
      ],
      "k": "monstre",
      "n": 1,
-     "t": "Prometheus was chained here, and an eagle ate his liver every day, for giving us fire.",
+     "t": "Prometheus was chained here for giving us fire, and every day an eagle came to eat his liver.",
      "l": [
       "prometheus-pandora"
      ],
      "p": [
       "prometheus"
-     ]
+     ],
+     "plus": "lecon-prometheus-pandora#3"
     },
     {
      "id": "themiscyra",
@@ -1405,10 +1457,11 @@
      ],
      "k": "bataille",
      "n": 2,
-     "t": "The city of the Amazons. Heracles came for the belt of Queen Hippolyta.",
+     "t": "The city of the Amazons, a people of women warriors. Heracles came to take the belt of their queen, Hippolyta.",
      "l": [
       "heracles"
-     ]
+     ],
+     "plus": "lecon-heracles#3"
     },
     {
      "id": "etna",
@@ -1419,13 +1472,14 @@
      ],
      "k": "monstre",
      "n": 1,
-     "t": "Zeus threw the monster Typhon down and dropped this volcano on him. He is still breathing fire.",
+     "t": "Zeus threw down the monster Typhon and dropped this volcano on him. He is still breathing fire.",
      "h": [
       "typhon"
      ],
      "p": [
       "typhon"
-     ]
+     ],
+     "plus": "histoire-typhon"
     },
     {
      "id": "cyclopes",
@@ -1436,13 +1490,14 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "Tradition puts Polyphemus's cave in Sicily. The rocks he threw at Odysseus are still shown at Aci Trezza.",
+     "t": "Tradition puts the cave of Polyphemus, a one-eyed giant, in Sicily. At Aci Trezza people still show the rocks he threw at Odysseus.",
      "h": [
       "polyphemus"
      ],
      "p": [
       "polyphemus"
-     ]
+     ],
+     "plus": "histoire-polyphemus"
     },
     {
      "id": "scylla",
@@ -1453,13 +1508,14 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "A six-headed monster on one side, a whirlpool on the other. Since antiquity, people have placed them in the Strait of Messina.",
+     "t": "Scylla, a monster with six heads, waits on one side, and Charybdis, a whirlpool, on the other. Since ancient times people have placed them in the Strait of Messina.",
      "p": [
       "scylla-charybdis"
      ],
      "l": [
       "odyssey"
-     ]
+     ],
+     "plus": "lecon-odyssey#3"
     },
     {
      "id": "aeolus",
@@ -1470,10 +1526,11 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "The keeper of the winds gave Odysseus a bag with every bad wind tied up inside.",
+     "t": "Aeolus, keeper of the winds, gave Odysseus a bag with all the bad winds tied up inside.",
      "l": [
       "odyssey"
-     ]
+     ],
+     "plus": "lecon-odyssey#3"
     },
     {
      "id": "sirens",
@@ -1484,10 +1541,11 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "Tradition puts them on small islands off the Italian coast. No one who stopped to listen ever left.",
+     "t": "The Sirens were singers, and no one who stopped to listen ever left. Tradition puts them on small islands off the Italian coast.",
      "h": [
       "sirens"
-     ]
+     ],
+     "plus": "histoire-sirens"
     },
     {
      "id": "circe",
@@ -1498,13 +1556,14 @@
      ],
      "k": "monstre",
      "n": 2,
-     "t": "Mount Circeo still has her name. She turned Odysseus's men into pigs.",
+     "t": "The witch Circe turned the men of Odysseus into pigs. A headland in Italy, Mount Circeo, still carries her name.",
      "h": [
       "circe"
      ],
      "p": [
       "circe"
-     ]
+     ],
+     "plus": "histoire-circe"
     },
     {
      "id": "avernus",
@@ -1515,7 +1574,7 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "A dark lake in a crater. For the Romans, a door to the Underworld: Aeneas goes down here.",
+     "t": "A dark lake in a crater. For the Romans it was a door to the world of the dead. Aeneas, a prince who escaped from Troy, goes down here.",
      "l": [
       "hades-persephone"
      ]
@@ -1529,13 +1588,14 @@
      ],
      "k": "eau",
      "n": 3,
-     "t": "Phaethon fell burning from the sky into this river, usually said to be the Po.",
+     "t": "Phaethon lost control of the Sun's chariot and fell burning into this river. It is usually said to be the Po, in Italy.",
      "h": [
       "phaethon"
      ],
      "p": [
       "helios"
-     ]
+     ],
+     "plus": "histoire-phaethon"
     },
     {
      "id": "lotus",
@@ -1546,10 +1606,11 @@
      ],
      "k": "monstre",
      "n": 3,
-     "t": "Eat the lotus, and you forget that you ever wanted to go home. Often placed on Djerba.",
+     "t": "Eat the fruit of the lotus, and you forget that you ever wanted to go home. People often place this land on Djerba, an island off Africa.",
      "l": [
       "odyssey"
-     ]
+     ],
+     "plus": "lecon-odyssey#2"
     },
     {
      "id": "calypso",
@@ -1560,13 +1621,14 @@
      ],
      "k": "eau",
      "n": 2,
-     "t": "The nymph kept Odysseus for seven years and offered to make him immortal. He still wanted Ithaca. Gozo claims the cave.",
+     "t": "The nymph Calypso kept Odysseus for seven years and offered to make him immortal. He still wanted Ithaca. The island of Gozo claims her cave.",
      "l": [
       "odyssey"
      ],
      "p": [
       "odysseus"
-     ]
+     ],
+     "plus": "lecon-odyssey#1"
     },
     {
      "id": "phaeacia",
@@ -1577,13 +1639,14 @@
      ],
      "k": "hall",
      "n": 2,
-     "t": "Princess Nausicaa found Odysseus naked on the beach. Corfu has claimed the story since antiquity.",
+     "t": "The princess Nausicaa found Odysseus naked on the beach of this land of sailors. The island of Corfu has claimed the story since ancient times.",
      "l": [
       "odyssey"
      ],
      "p": [
       "odysseus"
-     ]
+     ],
+     "plus": "histoire-nausicaa"
     },
     {
      "id": "west",
@@ -1594,14 +1657,15 @@
      ],
      "k": "portail",
      "n": 2,
-     "t": "Beyond the edge of the map: the garden of the Hesperides, Atlas under the sky, Geryon's red cattle, and the Gorgons.",
+     "t": "Beyond the edge of the map lie a garden of golden apples, the Titan Atlas holding up the sky, the red cattle of a giant called Geryon, and the Gorgons, whose look turns you to stone.",
      "h": [
       "atlas-apples"
      ],
      "p": [
       "atlas",
       "medusa"
-     ]
+     ],
+     "plus": "histoire-atlas-apples"
     }
    ],
    "voyages": [

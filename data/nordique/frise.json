@@ -2,139 +2,208 @@
   {
     "id": "vide",
     "titre": "The Great Void",
-    "texte": "In the beginning, nothing lives. **Ginnungagap**, a yawning void, stretches between Niflheim, the world of ice, and Muspelheim, the world of fire. Where the heat meets the frost, the melting drops quicken into life.",
-    "lecon": "creation"
+    "texte": "At first nothing lives. There is only **Ginnungagap**, a huge empty gap, with a land of ice on one side and a land of fire on the other. Frost creeps in from one, warmth from the other. Where they meet, the ice drips, and the drops come alive.",
+    "lecon": "creation",
+    "plus": {
+      "0": "lecon-creation#1"
+    }
   },
   {
     "id": "ymir-audhumla",
     "titre": "Ymir and the Cow",
-    "texte": "From those drops comes the giant **Ymir**. The cow **Audhumla** feeds him with her milk while she licks the salty blocks of ice. After three days of licking, out comes **Buri**, ancestor of the gods. Ymir, meanwhile, fathers the race of giants.",
-    "lecon": "creation"
+    "texte": "The drops become **Ymir**, the first giant. A cow appears too, **Audhumla**, and she feeds him her milk. She herself licks salty blocks of ice. After three days of licking, a man appears: **Buri**, grandfather of the first gods. Meanwhile Ymir has children of his own, the race of giants.",
+    "lecon": "creation",
+    "plus": {
+      "0": "lecon-creation#2"
+    }
   },
   {
     "id": "fils-borr",
     "titre": "The Sons of Borr",
-    "texte": "**Borr**, son of Buri, marries the giantess **Bestla**. They have three sons: **Odin, Vili and Ve**. These three brothers will turn on the giants and remake the order of the world for good.",
-    "lecon": "creation"
+    "texte": "So there are now two lines in the world. Buri's son **Borr** marries **Bestla**, a giantess, and they have three sons: **Odin**, **Vili** and **Ve**. These first gods are half giant. That will not stop them turning on the giants and changing everything.",
+    "lecon": "creation",
+    "plus": {
+      "0": "lecon-creation#2"
+    }
   },
   {
     "id": "mort-ymir",
     "titre": "The Death of Ymir",
-    "texte": "Odin, Vili and Ve kill Ymir. His blood drowns almost every giant, except Bergelmir and his wife. Out of the giant's body the brothers build the world: flesh into earth, blood into sea, bones into mountains.",
-    "lecon": "creation"
+    "texte": "The three brothers kill **Ymir**, the old giant. His blood floods out and drowns almost all the giants. Only **Bergelmir** and his wife escape. With the huge body the brothers build a world: the flesh becomes earth, the blood becomes sea, the bones become mountains.",
+    "lecon": "creation",
+    "plus": {
+      "0": "lecon-creation#3"
+    }
   },
   {
     "id": "ask-embla",
     "titre": "Ask and Embla",
-    "texte": "On a seashore, the three sons of Borr find two tree trunks. They give them breath and life, mind and movement, faces, speech, hearing and sight. Meet **Ask and Embla**, the first humans.",
-    "lecon": "creation"
+    "texte": "The new world is green and empty. Walking on a beach, the three brothers find two tree trunks. They give them breath and life, a mind and movement, a face, speech, hearing and sight. The trunks stand up as **Ask** and **Embla**, the first man and woman.",
+    "lecon": "creation",
+    "plus": {
+      "0": "histoire-ask-embla"
+    }
   },
   {
     "id": "yggdrasil",
     "titre": "Yggdrasil and the Norns",
-    "texte": "At the center of everything grows the ash **Yggdrasil**, binding the worlds together. Beneath it, at the Well of Urd, the three **Norns** water the tree and shape everyone's fate. And down at its root, **Nidhogg** keeps gnawing.",
-    "lecon": "yggdrasil"
+    "texte": "Gods and humans now have a world, and something holds it all together: **Yggdrasil**, a gigantic ash tree. At a spring under it live the **Norns**, three women who decide each person's fate. They water the tree so it will not rot, while the dragon **Nidhogg** gnaws at its roots.",
+    "lecon": "yggdrasil",
+    "plus": {
+      "0": "lecon-yggdrasil#2"
+    }
   },
   {
     "id": "guerre-vanes",
     "titre": "The War of the Aesir and Vanir",
-    "texte": "The Aesir burn **Gullveig** three times, and war breaks out. Then comes the truce, sealed with hostages: Njord and Freyr go to the Aesir, Hoenir and Mimir to the Vanir. The Vanir end up cutting off Mimir's head.",
-    "lecon": "ases-vanes"
+    "texte": "The gods are not one family. Odin's side, the **Aesir**, burn a woman called **Gullveig** three times, and war breaks out with the other side, the **Vanir**. Nobody can win, so they swap hostages. The Vanir feel cheated by theirs and cut off the head of one, wise **Mimir**.",
+    "lecon": "ases-vanes",
+    "plus": {
+      "0": "lecon-ases-vanes#4"
+    }
   },
   {
     "id": "sagesse-odin",
     "titre": "Odin's Quest for Wisdom",
-    "texte": "Odin gives an eye to **Mimir's well**, then hangs nine nights on the tree, wounded by a spear, and seizes the **runes**. Knowledge cost him dearly, but now he knows more than anyone.",
-    "lecon": "odin"
+    "texte": "War or no war, Odin is hungry to understand. He gives one eye for a drink from the well of **Mimir**, keeper of old knowledge. Do not ask how this fits with the cut-off head: the old texts never say. Then he hangs nine nights on a tree, wounded by a spear, until he can seize the **runes**, letters with magic power.",
+    "lecon": "odin",
+    "plus": {
+      "0": "histoire-odin-runes"
+    }
   },
   {
     "id": "muraille",
     "titre": "The Wall and Sleipnir",
-    "texte": "A giant builds Asgard's wall with his stallion **Svadilfari**, and asks for Freyja, the Sun and the Moon as his fee. Loki turns himself into a mare and lures the horse away. Loki later gives birth to **Sleipnir**.",
-    "lecon": "loki"
+    "texte": "Asgard needs a strong wall. A giant offers to build one, and asks as his fee for the goddess **Freyja**, the Sun and the Moon. His stallion does the heavy work, so Loki turns into a mare and lures it away. Later Loki gives birth to **Sleipnir**, an eight-legged horse.",
+    "lecon": "loki",
+    "plus": {
+      "0": "histoire-muraille-asgard"
+    }
   },
   {
     "id": "tresors",
     "titre": "The Treasures of the Dwarves",
-    "texte": "Loki bets his head against the dwarves **Brokk and Eitri**. They forge the hammer **Mjolnir**, the ring **Draupnir** and the boar **Gullinbursti**. From the sons of Ivaldi, the gods also receive Gungnir, Sif's golden hair and the ship Skidbladnir.",
-    "lecon": "geants-nains-elfes"
+    "texte": "Loki is soon in trouble again: he cuts off the golden hair of **Sif**, Thor's wife. Forced to make up for it, Loki has dwarf smiths forge new hair and other marvels. Loki then bets his head that two more dwarves cannot do as well. They make **Mjolnir**, Thor's hammer.",
+    "lecon": "geants-nains-elfes",
+    "plus": {
+      "0": "histoire-tresors-nains"
+    }
   },
   {
     "id": "enfants-loki",
     "titre": "Loki's Children",
-    "texte": "Loki and the giantess **Angrboda** have three children: the wolf **Fenrir**, the serpent **Jormungandr** and **Hel**. The gods fear the prophecy. Odin throws the serpent into the sea and sends Hel to rule over the dead.",
-    "lecon": "enfants-loki"
+    "texte": "Loki also has three children with a giantess: the wolf **Fenrir**, the serpent **Jormungandr** and a daughter, **Hel**. Prophecies warn the gods about them. So Odin throws the serpent into the sea, sends Hel to rule the dead, and keeps the wolf close by.",
+    "lecon": "enfants-loki",
+    "plus": {
+      "0": "lecon-enfants-loki#1"
+    }
   },
   {
     "id": "fenrir-lie",
     "titre": "Fenrir Bound",
-    "texte": "The gods want to tie up Fenrir with the ribbon **Gleipnir**. The wolf agrees only if one of them puts a hand in his jaws. **Tyr** does. The trap snaps shut: Fenrir is bound, and Tyr loses his hand.",
-    "lecon": "tyr"
+    "texte": "The wolf **Fenrir** grows and grows, and the gods get scared. They ask him to try on a silky ribbon, secretly unbreakable. He agrees only if one of them puts a hand in his jaws. **Tyr**, the bravest, does it. Fenrir is bound, and Tyr loses the hand.",
+    "lecon": "tyr",
+    "plus": {
+      "0": "histoire-fenrir-enchaine"
+    }
   },
   {
     "id": "paix-frodi",
     "titre": "The Peace of Frodi",
-    "texte": "In Denmark **Frodi**, a descendant of Odin, rules in perfect peace. His magic mill **Grotti** grinds him gold, turned by two enslaved giants, **Fenja and Menja**. He gives them no rest, so they grind an army instead. In Snorri's telling the mill then goes down at sea, and the sea turns salt.",
-    "lecon": "frodi-grotti"
+    "texte": "Now look down at the humans. In Denmark King **Frodi**, a descendant of Odin, rules in perfect peace. Two enslaved giant women turn his magic mill, which grinds him gold. He never lets them rest, so they grind an army that kills him. In Snorri's telling, the winner takes the mill to sea, where it sinks and salts the water.",
+    "lecon": "frodi-grotti",
+    "plus": {
+      "0": "histoire-why-the-sea-is-salt"
+    }
   },
   {
     "id": "epee-arbre",
     "titre": "The Sword in the Tree",
-    "texte": "At the wedding of **Signy** and King Siggeir, a one-eyed stranger drives a sword into the tree **Barnstokkr**. Only **Sigmund**, son of Volsung, can pull it out. The feud that follows begins the saga of the Volsungs, a human family descended from Odin.",
-    "lecon": "volsungs"
+    "texte": "Odin also has a human family, the **Volsungs**. At the wedding of **Signy**, daughter of King Volsung, a one-eyed stranger, surely Odin, drives a sword into the tree inside the hall. Only her twin brother **Sigmund** can pull it out. The bridegroom wants it, and a deadly feud begins.",
+    "lecon": "volsungs",
+    "plus": {
+      "0": "histoire-sword-in-barnstokkr"
+    }
   },
   {
     "id": "helgi-sigrun",
     "titre": "Helgi and Sigrun",
-    "texte": "**Helgi**, a son of Sigmund, is loved by the valkyrie **Sigrun**. He wins her in battle, but her brother kills him with a spear lent by Odin. One evening he rides back from Valhalla to his burial mound, to see her one last time.",
-    "lecon": "helgi-sigrun"
+    "texte": "The feud ends, and Sigmund's family goes on. His son **Helgi** is loved by **Sigrun**, a valkyrie, one of Odin's warrior women. He wins her in battle but kills her father, so her brother kills him with a spear lent by Odin. One evening the dead Helgi rides back to see her.",
+    "lecon": "helgi-sigrun",
+    "plus": {
+      "0": "histoire-helgis-ride"
+    }
   },
   {
     "id": "sigurd-tue-fafnir",
     "titre": "Sigurd Kills the Dragon",
-    "texte": "**Sigurd**, son of Sigmund, kills the dragon **Fafnir** with the sword **Gram**, from a pit dug in the dragon's path. He tastes the heart, understands the birds, kills the smith **Regin** and takes the cursed gold. Then he rides to wake the valkyrie **Brynhild**.",
-    "lecon": "sigurd-fafnir"
+    "texte": "Sigmund's last son, **Sigurd**, grows up with a smith, **Regin**, who wants a dragon's gold and sends him to kill its owner. From a pit Sigurd stabs the dragon **Fafnir**. Then he tastes its heart, which lets him understand the birds. They warn him that Regin means to kill him, so he strikes first. He takes the cursed gold.",
+    "lecon": "sigurd-fafnir",
+    "plus": {
+      "0": "histoire-fafnirs-heart"
+    }
   },
   {
     "id": "fin-gjukings",
     "titre": "The Fall of the Gjukings",
-    "texte": "A drink of forgetting, a ride through fire and a quarrel at the river lead to the death of **Sigurd** and **Brynhild**. Years later, **Gudrun** takes revenge for her brothers on **Atli**, king of the Huns, and burns his hall.",
-    "lecon": "brynhild"
+    "texte": "The curse gets to work. Sigurd is given a drink that makes him forget **Brynhild**, the woman he promised to marry, and weds **Gudrun**. Then he tricks Brynhild into marrying Gudrun's brother. Once the truth is out, Brynhild has Sigurd killed and dies too. Gudrun's next husband, **Atli**, king of the Huns, kills her brothers for gold. She burns his hall.",
+    "lecon": "brynhild",
+    "plus": {
+      "0": "histoire-gudrun-revenge"
+    }
   },
   {
     "id": "ragnar-aslaug",
     "titre": "The Daughter of Sigurd",
-    "texte": "**Aslaug**, daughter of Sigurd and Brynhild, grows up in hiding on a farm in Norway. She marries **Ragnar Lodbrok**, who will die in a pit of snakes in England. Their sons lead viking armies: with them, legend begins to touch history.",
-    "lecon": "ragnar-aslaug"
+    "texte": "Sigurd and Brynhild left a little girl, **Aslaug**. She grows up hiding who she is, on a poor farm in Norway, until **Ragnar Lodbrok**, a Danish hero, marries her. He will die in a pit of snakes in England. Their sons lead Viking armies, and here legend starts to touch history.",
+    "lecon": "ragnar-aslaug",
+    "plus": {
+      "0": "lecon-ragnar-aslaug#3"
+    }
   },
   {
     "id": "mort-baldr",
     "titre": "The Death of Baldr",
-    "texte": "**Baldr** dreams of death. Frigg makes all things swear not to harm him, all except the mistletoe. Loki guides blind **Hod**, who throws the sprig. Baldr dies. Hermod rides to Hel, but the giantess Thokk refuses to weep. Vali avenges Baldr by killing Hod.",
-    "lecon": "mort-baldr"
+    "texte": "Back among the gods, fate comes closer. **Baldr**, Odin's son, dreams of death, so his mother makes everything swear not to hurt him. She skips the mistletoe. Loki puts it in the hand of blind **Hod**, and Baldr dies. Hel, queen of the dead, will free him if everything in the world weeps, but one giantess refuses.",
+    "lecon": "mort-baldr",
+    "plus": {
+      "0": "lecon-mort-baldr#3"
+    }
   },
   {
     "id": "chatiment",
     "titre": "The Punishment of Loki",
-    "texte": "The gods want revenge: for Baldr, says Snorri, or for Loki's insults in Aegir's hall, says a poem. He hides as a salmon, but they catch him. The gods bind him with the guts of his son Narfi, and a serpent drips venom onto his face.",
-    "lecon": "chatiment-loki"
+    "texte": "This time the gods want Loki to pay: for Baldr, says Snorri, or for insulting them all at a feast, says a poem. Loki hides as a salmon, but they catch him. They tie him down with the guts of his own son, under a snake that drips venom on his face.",
+    "lecon": "chatiment-loki",
+    "plus": {
+      "0": "lecon-chatiment-loki#4"
+    }
   },
   {
     "id": "fimbulvetr",
     "titre": "Fimbulwinter, the Endless Winter",
-    "texte": "Three winters follow one another with no summer between. The wolves swallow sun and moon, the stars fall, the earth shakes. Every bond breaks: Fenrir and Loki run free. **Heimdall** blows the Gjallarhorn.",
-    "lecon": "ragnarok"
+    "texte": "Then comes what was foretold. Three winters follow with no summer between. Wolves swallow the sun and the moon, the stars fall, the earth shakes. Every bond breaks, so Loki and the wolf Fenrir are free. **Heimdall**, the gods' watchman, blows his horn.",
+    "lecon": "ragnarok",
+    "plus": {
+      "0": "lecon-ragnarok#1"
+    }
   },
   {
     "id": "ragnarok",
     "titre": "Ragnarok",
-    "texte": "**Surtr** and the sons of Muspell break Bifrost. Fenrir kills Odin, and Vidar avenges him. Thor kills Jormungandr, then dies of its venom. Freyr falls to Surtr. Tyr and Garm kill each other, and so do Loki and Heimdall. Surtr burns the world.",
-    "lecon": "ragnarok"
+    "texte": "This is **Ragnarok**, the last battle. **Surtr**, the fire giant, rides over the rainbow bridge with his army, and it breaks. Fenrir kills Odin, and Odin's son **Vidar** avenges him. Thor kills the great serpent and dies of its venom. Loki and Heimdall kill each other. Then Surtr sets the world on fire.",
+    "lecon": "ragnarok",
+    "plus": {
+      "0": "lecon-ragnarok#3"
+    }
   },
   {
     "id": "renouveau",
     "titre": "A New World",
-    "texte": "The earth rises again from the sea, green and fertile. A new sun, daughter of the old one, takes to the sky. Vidar, Vali, Modi and Magni survive. Baldr and Hod return from Hel. **Lif and Lifthrasir** repopulate the world.",
-    "lecon": "monde-apres"
+    "texte": "And yet it is not the end. The earth rises from the sea, green again. The sun's daughter takes her mother's road. Some young gods have survived, and **Baldr** and Hod come back from the dead. Two humans who hid in a wood, **Lif** and **Lifthrasir**, start the human family again.",
+    "lecon": "monde-apres",
+    "plus": {
+      "0": "lecon-monde-apres#2"
+    }
   }
 ]
