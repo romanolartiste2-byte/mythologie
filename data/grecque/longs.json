@@ -1283,15 +1283,15 @@
     "explication": "Echion is the man who dies leaping from the horse in Apollodorus."
    },
    {
-    "q": "In the summary of the lost Sack of Ilium, whom do the two serpents destroy?",
+    "q": "According to Sinon, why did the Greeks build the horse so big?",
     "choix": [
-     "Laocoon alone at his own altar",
-     "Laocoon and one of his two sons",
-     "Both sons, while Laocoon lives on",
-     "Laocoon, both sons and Cassandra"
+     "So that it could hold all the treasure of their camp",
+     "So that Athena could see it from the top of Olympus",
+     "So that their whole army could hide inside its belly",
+     "So that the Trojans could not bring it into the city"
     ],
-    "bonne": 1,
-    "explication": "Apollodorus names the sons; Virgil has the father die with both boys."
+    "bonne": 3,
+    "explication": "Sinon added that if the horse ever came inside the walls, Troy would one day rule over Greece."
    },
    {
     "q": "What inscription does Apollodorus say the Greeks carved on the horse?",
@@ -1930,15 +1930,15 @@
   "src": "Sophocles, Antigone (Storr translation); Apollodorus, Library 3.7.1; Pausanias 9.25.2; Aeschylus, Seven Against Thebes 1005-1078; Herodotus 3.119 and the reception history.",
   "q": [
    {
-    "q": "In Sophocles, what does Antigone say she would not have done against the city?",
+    "q": "How does Antigone answer when Creon says that an enemy is never a friend, even when dead?",
     "choix": [
-     "Buried a husband or a child in defiance of it",
-     "Taken her own life before the king could act",
-     "Asked her sister to share in a forbidden rite",
-     "Poured three libations over an enemy of Thebes"
+     "She will now honour only the brother who defended Thebes",
+     "She obeys the king in everything except this one matter",
+     "She was born to join in loving, not to join in hating",
+     "She thinks the dead no longer care who once loved them"
     ],
-    "bonne": 0,
-    "explication": "A husband or child might be replaced; with both parents dead a brother cannot."
+    "bonne": 2,
+    "explication": "Creon replies that she can go down and love them there, for no woman will rule him."
    },
    {
     "q": "What does Creon do first after giving way to Teiresias?",
@@ -2006,15 +2006,15 @@
     "explication": "Ovid says seven autumns passed; in the eighth he saw them again and struck them."
    },
    {
-    "q": "In the account credited to Pherecydes, what does Athena give Tiresias besides an ear for birds?",
+    "q": "Why does Athena say that the young Tiresias had to lose his sight?",
     "choix": [
-     "A bowl of nectar that stretches his life across generations",
-     "A staff of cornel wood that lets him walk like a sighted man",
-     "A golden bridle that lets him master any animal he meets",
-     "A boy guide who reads the signs of the altar fire for him"
+     "An old law of Kronos punishes seeing an unwilling god",
+     "A stern order of Zeus forbids hunting on Mount Helicon",
+     "An angry vow of Juno condemns him for judging her wrongly",
+     "A rash oath of his mother had offered his eyes to the gods"
     ],
-    "bonne": 1,
-    "explication": "She could not restore his eyes, so she cleansed his ears and gave him the cornel staff."
+    "bonne": 0,
+    "explication": "Athena says it gives her no pleasure to take a child's eyes, and she makes him a seer."
    },
    {
     "q": "According to Pausanias, how does Tiresias die?",
@@ -2243,15 +2243,15 @@
   "src": "Ovid, Metamorphoses 1.438-567; Pausanias 8.20.1-4 and 10.7.8; Parthenius, Love Romances 15.",
   "q": [
    {
-    "q": "In Ovid, what crowned the first winners of the Pythian Games, before the laurel existed?",
+    "q": "What does Apollo feel when he puts his hand on the trunk of the new tree?",
     "choix": [
-     "A crown of dry parsley",
-     "A garland of oak leaves",
-     "A band of ivy and vine",
-     "A wreath of wild olive"
+     "The cold water of her father's river rising inside it",
+     "The heart of Daphne still beating under the new bark",
+     "The sharp thorns that force him to draw his hand back",
+     "The lead of Cupid's arrow lodged deep inside the wood"
     ],
     "bonne": 1,
-    "explication": "Ovid says the laurel did not yet exist, so victors in the new games wore oak."
+    "explication": "He kisses the wood, and even the wood shrinks back from his kisses."
    },
    {
     "q": "In Pausanias' Arcadian and Elean account, how is Leucippus discovered?",
@@ -2743,15 +2743,15 @@
   "src": "Homer, Iliad 10.219-579; Rhesus attributed to Euripides, the ancient scholion on Iliad 10 and the oracle of the horses.",
   "q": [
    {
-    "q": "Through whose hands had the boar's tusk helmet passed before Meriones received it from Molus?",
+    "q": "Why does Diomedes want a companion for the night raid?",
     "choix": [
-     "Autolycus stole it and Amphidamas gave it to Molus",
-     "Amyntor forged it and Nestor gave it to Autolycus",
-     "Laertes bought it and Eumedes gave it to Amphidamas",
-     "Tydeus won it at Thebes and gave it to Thrasymedes"
+     "Because he does not know the way to the Trojan camp",
+     "Because Nestor forbids any man to leave the camp alone",
+     "Because he needs help to carry off the golden armour",
+     "Because of two men, one sees sooner what is best"
     ],
-    "bonne": 0,
-    "explication": "Autolycus stole it from Amyntor's house; it went to Amphidamas, then Molus, then Meriones."
+    "bonne": 3,
+    "explication": "He picks Odysseus, saying that with him they would come back even out of a burning fire."
    },
    {
     "q": "According to Dolon, where is Hector holding council that night?",
@@ -2952,15 +2952,15 @@
     "explication": "He takes the choice on himself, saying he feared the king's anger."
    },
    {
-    "q": "How was Queen Arete related to King Alcinous before their marriage?",
+    "q": "What does Nausicaa tell Odysseus to do when he reaches her father's house?",
     "choix": [
-     "She was the daughter of his sister Periboea",
-     "She was the daughter of his brother Rhexenor",
-     "She was the daughter of the sea captain Dymas",
-     "She was his half-sister, a child of Nausithous"
+     "Go straight to the king and kneel before his chair",
+     "Go past her father and clasp her mother's knees",
+     "Wait at the door until one of her brothers sees him",
+     "Sit down by the hearth and stay silent until asked"
     ],
     "bonne": 1,
-    "explication": "Odyssey 7 makes her the only child of Rhexenor, whom Apollo struck down."
+    "explication": "If her mother likes him, there is hope that he will see his people again."
    }
   ],
   "t": 10
