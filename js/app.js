@@ -114,7 +114,7 @@ function verifRunes() {
   const nouvelles = runesEtat().filter(r => r.ok && !S.runesVues.includes(r.nom));
   if (!nouvelles.length) return;
   nouvelles.forEach(r => S.runesVues.push(r.nom)); save();
-  nouvelles.forEach(r => notif(`${T('recompense') === 'letter' ? 'Letter' : 'Rune'} unlocked: ${esc(r.rune)} ${esc(r.nom)}`, esc(r.sens || '')));
+  nouvelles.forEach(r => notif(`${{ nordique: 'Rune', grecque: 'Letter', egyptienne: 'Hieroglyph' }[MYTHO]} unlocked: ${esc(r.rune)} ${esc(r.nom)}`, esc(r.sens || '')));
 }
 
 /* ---------- Le Système : niveaux, stats, quêtes du jour (profil commun à toutes les mythologies) ---------- */
@@ -502,7 +502,7 @@ function vHistoire(id) {
   return `<article class="lecture">${banniere('histoire:' + h.id, `<a class="retour" href="#histoires">← Stories</a>
     <p class="meta">Story · ${esc(g ? g.t : h.temps || 2)} min read</p>
     <h1>${esc(h.titre)}</h1><p class="accroche">${esc(h.accroche)}</p>`)}
-    ${choixRecit(h.id)}${h.personnages?.length ? `<details class="encadre qq"><summary><b>Who is who</b> <small>${h.personnages.map(P).filter(Boolean).slice(0, 9).map(p => esc(p.nom)).join(', ')}</small></summary>${quiEstQui(h)}</details>` : ''}<div class="recit">${g ? g.s.map(([t, x]) => `<h2>${esc(t)}</h2>${fmt(x)}`).join('') : fmt(h.texte)}</div><p class="fin" aria-hidden="true">ᛟ</p>
+    ${choixRecit(h.id)}${h.personnages?.length ? `<details class="encadre qq"><summary><b>Who is who</b> <small>${h.personnages.map(P).filter(Boolean).slice(0, 9).map(p => esc(p.nom)).join(', ')}</small></summary>${quiEstQui(h)}</details>` : ''}<div class="recit">${g ? g.s.map(([t, x]) => `<h2>${esc(t)}</h2>${fmt(x)}`).join('') : fmt(h.texte)}</div><p class="fin" aria-hidden="true">${MYTHO === 'nordique' ? 'ᛟ' : MOI().sigle}</p>
     ${videos('histoire:' + h.id)}
     ${h.le_savais_tu ? `<div class="encadre"><h3>Did you know?</h3>${fmt(h.le_savais_tu)}</div>` : ''}
     ${h.personnages?.length ? `<div class="chips">${h.personnages.map(chipP).join('')}</div>` : ''}
