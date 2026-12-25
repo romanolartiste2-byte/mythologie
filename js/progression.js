@@ -532,7 +532,11 @@ function sonSynth(type, r = 0) { // secours quand un fichier son manque
 }
 
 /* ---------- Montée de niveau animée ---------- */
+let NIVT; // la montée de niveau attend la fin d'une victoire ou d'une ouverture de paquet
 function animNiveau(L) {
+  clearTimeout(NIVT); NIVT = setTimeout(() => document.querySelector('.triomphe,.ouverture') ? animNiveau(L) : montreNiveau(L), document.querySelector('.triomphe,.ouverture') ? 400 : 60);
+}
+function montreNiveau(L) {
   const glyphes = MOI().glyphes;
   document.querySelectorAll('.lvup').forEach(x => x.remove());
   const d = document.createElement('div'); d.className = 'lvup'; d.setAttribute('role', 'status');
@@ -748,7 +752,7 @@ function combatX() {
     }
     if (msg) msg.innerHTML = `<p class="${k === q.bonne ? 'ok' : 'ko'}">${txt}</p>${k === q.bonne || !q.explication ? '' : `<p class="meta">${inl(q.explication)}</p>`}`;
     save();
-    setTimeout(() => {
+    apresRep(k === q.bonne, msg, 900, () => {
       if (e.hp <= 0) {
         const g = { fight: 8, elite: 20, boss: 50 }[C.type]; r.gain += g; r.combat = null; r.etape++; if (C.type !== 'fight') r.offre = tireObjets();
         r.equipe.forEach(x => { if (x.hp > 0) { const st = S.tcg.c[x.id], av = nivC(x.id); if (!st) return; st.xp = (st.xp || 0) + { fight: 1, elite: 3, boss: 8 }[C.type]; if (nivC(x.id) > av) notif('Card level up', `${esc(CARTE(x.id).nom)} reaches level ${nivC(x.id)}: +3% HP and attack in expeditions`); if (ob('soin')) x.hp = Math.min(x.max, x.hp + 3 * ob('soin')); } });
@@ -756,7 +760,7 @@ function combatX() {
         gainXP(C.type === 'boss' ? 40 : C.type === 'elite' ? 20 : 10, 'Expedition'); toast(`${esc(ce.nom)} is defeated · +${g} ${jMon()}`); if (C.type === 'boss') triomphe({ nom: ce.nom, sous: 'Expedition · Guardian of the act', img: artCarte(ce), butin: [[40, 'XP'], [g, MON().nom || 'coins']] }); else son('victoire');
       } else if (!vivants(r).length) { r.combat = null; finBoss(); son('defaite'); }
       save(); route();
-    }, k === q.bonne ? 900 : 1700);
+    });
   }
 }
 function finX(r) {

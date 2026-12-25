@@ -388,7 +388,9 @@ function combat(b, t, modif) {
         if (pw?.type === 'regen' && C.fautes >= 2) { const h = Math.round(hpMax * 0.15 * fort); C.hp = Math.min(hpMax, C.hp + h); C.fautes = 0; txt += ` · ${esc(b.nom)} regrows +${h} HP`; }
         msg.innerHTML = `<p class="aie">${k === null ? 'Too slow!' : 'Wrong!'} ${txt} · ${inl(q.explication || '')}</p>`; zone.querySelector('.arene').classList.add('secousse'); zone.querySelector('.boss-img').classList.add('attaque');
       }
-      setTimeout(() => { if (parti()) return; zone.dataset.lock = '0'; if (C.hp <= 0) return fin(true); if (C.coeurs <= 0) return fin(false); tour(); }, k === q.bonne ? 900 : 2600);
+      const t0 = Date.now();
+      apresRep(k === q.bonne, msg, 900, () => { if (parti()) return; if (k !== q.bonne) C.debut += Date.now() - t0; zone.dataset.lock = '0'; // lire l'explication ne compte pas dans le temps
+        if (C.hp <= 0) return fin(true); if (C.coeurs <= 0) return fin(false); tour(); });
     }
   };
   const fin = gagne => {

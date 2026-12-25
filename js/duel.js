@@ -48,7 +48,7 @@ function deckIA(n) {
 }
 function vDuel() {
   if (DU && !DU.fini) return '<div id="du"></div>';
-  const m = mesCartes(); if (m.length < 8) return `<a class="retour" href="#jeux">← Games</a><h1>Card duel</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 8 different cards to build a deck. You have ${m.length}.</p><a class="btn" href="#boutique">Open packs</a></section>`;
+  const m = mesCartes(), nbG = nbGratuits() + (S.tcg.bonusPack || 0); if (m.length < 8) return `<a class="retour" href="#jeux">← Games</a><h1>Card duel</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 8 different cards to build a deck. You have ${m.length}.</p>${nbG ? `<p>${nbG} free pack${nbG > 1 ? 's are' : ' is'} waiting for you, with 5 cards in each.</p>` : ''}<a class="btn" href="#${nbG ? 'cartes' : 'boutique'}">Open packs</a></section>`;
   let d = (S.duel.deck || []).filter(id => S.tcg.c[id] && CARTE(id)); if (!S.duel.deck) d = deckAuto(); S.duel.deck = d;
   const cout = d.reduce((a, id) => a + DM.BASE[CARTE(id).rarete][0], 0) / (d.length || 1);
   return `<a class="retour" href="#jeux">← Games</a><h1>Card duel</h1><p>Bring your opponent from 20 health to 0. A card attacks what stands in front of it, or the opponent directly if the lane is empty. At the start of each turn, a right answer gives you +1 energy and an extra card.</p>
@@ -59,13 +59,15 @@ function vDuel() {
 function carteD(k, attr = '', cls = '') { const c = CARTE(k.id); return `<button class="du-c r-${c.rarete} ${cls}" ${attr} title="${esc(c.nom)} · ${DCAP[k.cap]?.join(': ') || ''}"><span class="du-i">${artCarte(c)}</span><span class="du-k">${k.cout}</span><b>${esc(c.nom)}</b><small>${DCAP[k.cap]?.[0] || ''}</small><span class="du-s"><i>⚔ ${k.atk}</i><i>❤ ${k.pv}</i></span></button>`; }
 function duelGo(n) { DU = { e: DM.creer(S.duel.deck.map(id => DM.carte(CARTE(id), S.tcg.c[id].star)), deckIA(n).map(c => DM.carte(c, 1 + n))), n, sel: null, occ: true, log: 'Your opponent is ready.', fini: false }; route(); }
 function dessineD(extra = '') {
-  const el = document.getElementById('du'); if (!el) return; const { e, sel, occ } = DU, [m, a] = e.j;
+  const el = document.getElementById('du'); if (!el) return; const { e, sel, occ } = DU, [m, a] = e.j, choisie = sel !== null && m.main[sel];
+  const dit = c => { const k = DCAP[c.cap]; return `<b>${esc(CARTE(c.id).nom)}</b>${k ? ` · ${k[0]}: ${k[1]}` : ''}.`; }, vue = DU.vue && e.j[DU.vue[0]].lignes[DU.vue[1]];
+  el.classList.toggle('quest', !!extra);
   const pv = (j, n) => `<div class="du-pv"><b>${n}</b><span class="hp"><i style="width:${Math.max(0, j.pv) * 5}%"></i></span><b>${Math.max(0, j.pv)}</b></div>`;
-  el.innerHTML = `${pv(a, NIVD[DU.n][0])}<div class="du-l">${a.lignes.map(c => `<div class="du-case">${c ? carteD(c, 'disabled') : ''}</div>`).join('')}</div><p class="du-log" aria-live="polite">${DU.log}</p>
-    <div class="du-l">${m.lignes.map((c, l) => c ? `<div class="du-case">${carteD(c, 'disabled', c.neuf ? 'neuf' : '')}</div>` : `<button class="du-case ${sel !== null && !occ ? 'libre' : ''}" data-dl="${l}" ${sel === null || occ ? 'disabled' : ''} aria-label="Lane ${l + 1}">${sel !== null && !occ ? 'Play here' : ''}</button>`).join('')}</div>${pv(m, 'You')}
-    ${extra || `<div class="du-barre"><span class="du-e">⚡ ${m.mana}</span><button class="btn" id="duFin" ${occ ? 'disabled' : ''}>Attack and end turn</button><button class="lien-btn" id="duStop">Give up</button></div>
-    ${sel !== null && m.main[sel] ? `<p class="meta">${esc(CARTE(m.main[sel].id).nom)} · ${DCAP[m.main[sel].cap]?.join(': ') || ''}. Now pick a lane.</p>` : `<p class="meta">${m.main.some(c => DM.jouable(m, c)) ? 'Pick a card, then a lane. A new card attacks from your next turn.' : 'Nothing left to play this turn.'}</p>`}
-    <div class="du-main">${m.main.map((c, i) => carteD(c, `data-dm="${i}" ${occ || !DM.jouable(m, c) ? 'disabled' : ''}`, sel === i ? 'choisi' : '')).join('')}</div>`}`;
+  el.innerHTML = `${pv(a, NIVD[DU.n][0])}<div class="du-l">${a.lignes.map((c, l) => `<div class="du-case">${c ? carteD(c, `data-dv="1${l}"`) : ''}</div>`).join('')}</div><p class="du-log" aria-live="polite">${DU.log}</p>
+    <div class="du-l">${m.lignes.map((c, l) => c ? `<div class="du-case">${carteD(c, `data-dv="0${l}"`, c.neuf ? 'neuf' : '')}</div>` : `<button class="du-case ${choisie && !occ && choisie.cout <= m.mana ? 'libre' : ''}" data-dl="${l}" ${!choisie || occ || choisie.cout > m.mana ? 'disabled' : ''} aria-label="Lane ${l + 1}">${choisie && !occ && choisie.cout <= m.mana ? 'Play here' : ''}</button>`).join('')}</div>${pv(m, 'You')}
+    ${extra || `<div class="du-barre"><span class="du-e" aria-label="${m.mana} energy">⚡ ${m.mana}</span><button class="btn" id="duFin" ${occ ? 'disabled' : ''}>Attack and end turn</button><button class="lien-btn" id="duStop">Give up</button></div>
+    ${choisie ? `<p class="meta">${dit(choisie)} ${choisie.cout > m.mana ? `It costs ${choisie.cout} energy and you have ${m.mana}: keep it for later.` : m.lignes.some(x => !x) ? 'Now pick a lane.' : 'Your three lanes are full.'}</p>` : vue ? `<p class="meta">${dit(vue)}</p>` : `<p class="meta">${m.main.some(c => DM.jouable(m, c)) ? 'Pick a card, then a lane. A new card attacks from your next turn.' : 'Nothing left to play this turn.'}</p>`}
+    <div class="du-main">${m.main.map((c, i) => carteD(c, `data-dm="${i}" ${occ ? 'disabled' : ''}`, (sel === i ? 'choisi' : '') + (DM.jouable(m, c) ? '' : ' cher'))).join('')}</div>`}`;
 }
 function questionD() {
   DU.occ = true; const q = shuffle(poolQ())[0], ord = shuffle(q.choix.map((_, j) => j)); let f = false;
@@ -73,7 +75,8 @@ function questionD() {
   const z = document.querySelector('.du-q'); if (!z) return;
   z.onclick = ev => { const b = ev.target.closest('.choix button'); if (!b || f) return; f = true; const ok = +b.dataset.k === q.bonne; noteRep(q, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } son(ok ? 'hit' : 'faux');
     z.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); }); if (!ok) b.classList.add('faux');
-    const d = DU; setTimeout(() => { if (d !== DU) return; DM.debut(DU.e, 0, ok); DU.occ = false; DU.sel = null; DU.log = ok ? 'Right! +1 energy and an extra card.' : 'No bonus this turn.'; dessineD(); }, ok ? 700 : 1800); };
+    if (!ok) z.insertAdjacentHTML('beforeend', `<p class="expl">${inl(q.explication || '')}</p>`);
+    const d = DU; apresRep(ok, z, 700, () => { if (d !== DU) return; DM.debut(DU.e, 0, ok); DU.occ = false; DU.sel = null; DU.log = ok ? 'Right! +1 energy and an extra card.' : 'No bonus this turn.'; dessineD(); }); };
 }
 function finD(g) {
   const s = S.duel, [nom, or] = NIVD[DU.n]; DU.fini = true; let gain = 0; if (s.jour !== jourN()) { s.jour = jourN(); s.n = 0; }
@@ -84,7 +87,7 @@ function finD(g) {
 async function finTourD() {
   const d = DU, pause = ms => new Promise(r => setTimeout(r, ms)), ok = () => d === DU && !d.fini, nom = c => esc(CARTE(c.id).nom);
   const recit = v => v.filter(Boolean).map(x => x.f ? `${nom(x.c)} fights ${nom(x.f)}` : `${nom(x.c)} hits for ${x.c.atk}`).join('. ') || 'No card could attack';
-  d.occ = d.tourIA = true; d.sel = null; d.log = `${recit(DM.fin(d.e, 0))}.`; son('hit'); dessineD(); await pause(1200); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0);
+  d.occ = d.tourIA = true; d.sel = d.vue = null; d.log = `${recit(DM.fin(d.e, 0))}.`; son('hit'); dessineD(); await pause(1200); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0);
   DM.debut(d.e, 1, Math.random() < NIVD[d.n][2]);
   for (let c; (c = DM.ia(d.e, 1, d.n));) { d.log = `Your opponent plays ${nom(c.c)}.`; dessineD(); await pause(900); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0); }
   d.log = `Your opponent: ${recit(DM.fin(d.e, 1))}.`; son('hit'); dessineD(); await pause(1300); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0);
@@ -94,13 +97,14 @@ if (typeof module === 'undefined') {
   VUES_PLUS.duel = vDuel;
   APRES_PLUS.duel = () => { if (!DU || DU.fini) return; if (DU.tourIA) return dessineD(); if (!DU.pret) { DU.pret = true; questionD(); } else if (DU.occ && DU.enQ !== false) { dessineD(); if (DU.occ) questionD(); } else dessineD(); };
   app.addEventListener('click', e => {
-    const t = e.target, g = t.closest('[data-duel]'), k = t.closest('[data-dk]'), m = t.closest('[data-dm]'), l = t.closest('[data-dl]');
+    const t = e.target, g = t.closest('[data-duel]'), k = t.closest('[data-dk]'), m = t.closest('[data-dm]'), l = t.closest('[data-dl]'), v = t.closest('[data-dv]');
     if (g) return duelGo(+g.dataset.duel);
     if (k) { const d = S.duel.deck, i = d.indexOf(k.dataset.dk); if (i >= 0) d.splice(i, 1); else if (d.length < 10) d.push(k.dataset.dk); else return toast('Your deck is full: remove a card first.'); save(); const y = scrollY; route(); return scrollTo(0, y); }
     if (t.id === 'deckA') { S.duel.deck = deckAuto(); save(); return route(); }
     if (t.id === 'duRe') { DU = null; return route(); }
     if (!DU || DU.fini || DU.occ) return;
-    if (m) { DU.sel = DU.sel === +m.dataset.dm ? null : +m.dataset.dm; return dessineD(); }
+    if (v) { DU.sel = null; DU.vue = [...v.dataset.dv].map(Number); return dessineD(); }
+    if (m) { DU.vue = null; DU.sel = DU.sel === +m.dataset.dm ? null : +m.dataset.dm; return dessineD(); }
     if (l && DU.sel !== null) { const c = DU.e.j[0].main[DU.sel]; if (DM.pose(DU.e, 0, DU.sel, +l.dataset.dl)) { DU.sel = null; DU.log = `You play ${esc(CARTE(c.id).nom)}.`; son('carte', 1); if (DM.gagnant(DU.e) === 0) return finD(true); } return dessineD(); }
     if (t.id === 'duFin') return finTourD();
     if (t.id === 'duStop' && confirm('Give up this duel?')) return finD(false);

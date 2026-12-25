@@ -70,6 +70,12 @@ function poolQ() {
   if (p.length < 12) p = D.lecons.slice(0, 5).flatMap(l => l.quiz || []);
   return [...p, ...D.histoires.filter(h => S.histoires[h.id]).flatMap(h => h.quiz || [])];
 }
+// Après une réponse : juste, on enchaîne ; fausse, l'explication reste jusqu'à ce que le joueur touche Continue
+function apresRep(ok, z, ms, f) {
+  if (ok) return setTimeout(f, ms);
+  const b = document.createElement('button'); b.className = 'btn suite-b'; b.textContent = 'Continue'; b.onclick = e => { e.stopPropagation(); b.disabled = true; f(); scrollTo(0, 0); };
+  z.append(b); b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
 const choixHTML = (ch, ord) => `<div class="choix">${ord.map(j => `<button data-k="${j}">${esc(ch[j])}</button>`).join('')}</div>`;
 
 /* ---------- Révision intelligente ---------- */
@@ -205,7 +211,7 @@ function survie() {
       if (clos || !el.isConnected) return; clos = true; clearTimeout(timer); const ok = k === q.bonne; noteRep(q, ok); el.querySelector('.chrono i').style.animationPlayState = 'paused';
       el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add('bon'); });
       if (ok) { n++; J.total.bonnes++; evt('bonnes'); son('hit'); } else { vies--; b?.classList.add('faux'); son('faux'); el.querySelector('#survM').innerHTML = `<p class="expl">${k === null ? 'Too slow. ' : ''}${inl(q.explication || '')}</p>`; }
-      setTimeout(() => vies ? tour() : fin(), ok ? 500 : 2200);
+      apresRep(ok, el.querySelector('#survM'), 500, () => el.isConnected && (vies ? tour() : fin()));
     };
     el.onclick = e => { const b = e.target.closest('.choix button'); if (b) rep(+b.dataset.k, b); };
     timer = setTimeout(() => rep(null), t * 1000);
