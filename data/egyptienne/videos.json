@@ -796,5 +796,115 @@
    "chaine": "LibriVox Audiobooks",
    "langue": "en"
   }
+ ],
+ "histoire:distant-goddess": [
+  {
+   "id": "Y-cQgf511eE",
+   "titre": "The Altered State of Religion: Sekhmet and Ritual Revelries in the Reign of Amenhotep III",
+   "chaine": "ARCENational",
+   "langue": "en"
+  }
+ ],
+ "histoire:tears-of-ra": [
+  {
+   "id": "jpZnMDPA4UE",
+   "titre": "Exploring Ancient Literature: Egypt: The gods",
+   "chaine": "Channel 514",
+   "langue": "en"
+  }
+ ],
+ "histoire:famine-stela": [
+  {
+   "id": "jpZnMDPA4UE",
+   "titre": "Exploring Ancient Literature: Egypt: The gods",
+   "chaine": "Channel 514",
+   "langue": "en"
+  }
+ ],
+ "histoire:winged-disk-of-edfu": [
+  {
+   "id": "iVM9BdUp2iY",
+   "titre": "Alex Loktionov: The Temple of Horus at Edfu",
+   "chaine": "Christ's College Egyptology Channel",
+   "langue": "en"
+  }
+ ],
+ "histoire:khnum-potters-wheel": [
+  {
+   "id": "0TVH-IRsItA",
+   "titre": "Colors Restored to Egyptian Temple!",
+   "chaine": "World of Antiquity",
+   "langue": "en"
+  }
+ ],
+ "histoire:neith-seven-words": [
+  {
+   "id": "-38xbjUHoWY",
+   "titre": "Uncovering Stars in an Egyptian Temple: The New Sky over Esna",
+   "chaine": "Harvard Museum of the Ancient Near East",
+   "langue": "en"
+  }
+ ],
+ "histoire:cat-of-heliopolis": [
+  {
+   "id": "IzzUCy3Ap70",
+   "titre": "Revealing The Mythology of Cat Worship in Ancient Egypt, With Salima Ikram",
+   "chaine": "Curtis Ryan Woodside",
+   "langue": "en"
+  }
+ ],
+ "histoire:astarte-and-the-sea": [
+  {
+   "id": "S8Q9uyFASF0",
+   "titre": "Who is Baal - How a Storm Deity Fought Sea, Death and Yahweh only to become a Demon",
+   "chaine": "ESOTERICA",
+   "langue": "en"
+  }
+ ],
+ "histoire:menes-crocodile": [
+  {
+   "id": "-Ort9st-CaI",
+   "titre": "Sobek: The Egyptian Crocodile God Explained",
+   "chaine": "ReligionForBreakfast",
+   "langue": "en"
+  }
+ ],
+ "histoire:ferryman-of-the-dead": [
+  {
+   "id": "a7_q-yAtKcU",
+   "titre": "45: The Book of Two Ways",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  },
+  {
+   "id": "4njhZa6E5OY",
+   "titre": "Ancient Egyptian Pyramid Texts - The Keys to Eternity Before The Book of the Dead",
+   "chaine": "ESOTERICA",
+   "langue": "en"
+  }
+ ],
+ "histoire:weary-man-and-his-ba": [
+  {
+   "id": "XVBjgBKyUFk",
+   "titre": "50: Queen Sobekneferu and The Debate Between a Man & His Ba",
+   "chaine": "The History of Egypt Podcast",
+   "langue": "en"
+  }
+ ],
+ "histoire:si-osire-descent": [
+  {
+   "id": "hTVg1dM47tQ",
+   "titre": "Exploring Ancient Literature: Setna I, Setna II",
+   "chaine": "Channel 514",
+   "langue": "en"
+  }
+ ],
+ "histoire:sealed-letter": [
+  {
+   "id": "hTVg1dM47tQ",
+   "titre": "Exploring Ancient Literature: Setna I, Setna II",
+   "chaine": "Channel 514",
+   "langue": "en"
+  }
  ]
 }
