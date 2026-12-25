@@ -12,7 +12,7 @@ const LISTE = path.join(__dirname, 'noms-relus.json'), relu = fs.existsSync(LIST
     await p.waitForFunction("typeof D!='undefined' && D.histoires?.length && NOMS.size > 100 && D.glossaire?.length"); await p.waitForTimeout(800);
     const r = await p.evaluate(async m => {
       const lg = await (await fetch('data/' + m + '/longs.json')).json(), long = v => typeof v === 'string' ? v : (v.s || []).map(x => typeof x === 'string' ? x : Array.isArray(x) ? x.slice(1).join('\n') : x.texte || '').join('\n'), O = {};
-      const src = [...D.lecons.map(l => ['lecon-' + l.id, [l.avant, ...l.sections.map(s => s.texte)].join('\n')]), ...D.histoires.map(h => ['histoire-' + h.id, h.texte + '\n' + long(lg[h.id] || '')])];
+      const src = [...D.lecons.map(l => ['lecon-' + l.id, [l.avant, ...l.sections.map(s => s.texte)].join('\n')]), ...D.personnages.map(q => ['perso-' + q.id, q.resume]), ...D.histoires.map(h => ['histoire-' + h.id, h.texte + '\n' + long(lg[h.id] || '')])];
       const bas = new Set(src.flatMap(x => x[1].match(/\b\p{Ll}{3,}\b/gu) || [])), re = /\p{Lu}[\p{L}'’-]*(?: (?:of |the |and )?(?:el-)?\p{Lu}[\p{L}'’-]*)*/gu;
       for (const [id, t0] of src) for (const x of t0.replace(/\*/g, '').matchAll(re)) {
         const w = x[0].split(' '), reste = [...w];

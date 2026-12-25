@@ -9,7 +9,7 @@
     ],
     "groupe": "Aesir",
     "role": "God of wisdom, war, poetry and the dead",
-    "resume": "**Odin** rules the **Aesir**, and almost everything he owns was paid for in blood or pain. Son of **Borr** and the giantess **Bestla**, he kills the primordial giant **Ymir** with his brothers Vili and Ve and builds the world out of the corpse.\n\nHe pledges an eye at **Mimir's** well for a drink of wisdom, and hangs nine nights on the windswept tree to seize the runes. Half of those who fall in battle come to him in **Valhalla**. For all that hard-won knowledge, he cannot dodge his end: at **Ragnarok**, the wolf **Fenrir** kills him.",
+    "resume": "**Odin** gave away one of his own eyes to become wiser. He left it as a pledge at **Mimir's** well, the well of wisdom, in exchange for one drink. He also hung nine nights on a windy tree, wounded by a spear, to learn the runes, the Norse letters of power.\n\nHe is the son of **Borr** and the giantess **Bestla**. With his brothers Vili and Ve he killed **Ymir**, the first giant, and built the world out of the body. Now he rules the **Aesir**, the main family of gods, as god of war, poetry, wisdom and the dead. Half of those who fall in battle join him in **Valhalla**, his hall. Two ravens bring him the news of the world.\n\nAll that knowledge will not save him. At **Ragnarok**, the last battle, the wolf **Fenrir** kills him.",
     "attributs": [
       "Gungnir, his spear",
       "Sleipnir, an eight-legged horse",
@@ -66,7 +66,12 @@
         "type": "game",
         "note": "Odin creates the Valkyrie Maria and sends her to gather souls in Midgard before Ragnarok. (spoiler) Fenrir claims Odin really wants the souls to escape his own doom; in the myths Odin knows he will die at Ragnarok and gathers the einherjar to fight beside him, not to flee."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-oeil-odin",
+      "1": "lecon-valkyries-valhalla#4",
+      "2": "lecon-ragnarok#3"
+    }
   },
   {
     "id": "frigg",
@@ -74,7 +79,7 @@
     "autres_noms": [],
     "groupe": "Aesir",
     "role": "Queen of the Aesir, Odin's wife",
-    "resume": "**Frigg** is **Odin's** wife and **Baldr's** mother, and she lives in the hall of **Fensalir**. According to Snorri, she knows the fate of every being, yet she never says a word about it. Her attendants are **Fulla**, **Hlin** and **Gna**.\n\nWhen Baldr dreams of his own death, she makes fire, water, iron, stone, beasts and diseases swear never to harm him. She skips one small shoot of **mistletoe**, judging it too young to matter. That single oversight is all Loki needs. Frigg is her own goddess, quite distinct from **Freyja**.",
+    "resume": "**Frigg** knows what will happen to every living being, and she never tells anyone. That is the claim of Snorri, the man who wrote down many Norse myths.\n\nShe is **Odin's** wife and queen of the Aesir, the main gods. Her hall is **Fensalir**, and her maids are **Fulla**, **Hlin** and **Gna**. She is clever too: she once won a bet against her own husband. She is her own goddess, not the same as **Freyja**, goddess of love.\n\nWhen her son **Baldr** dreamed of his own death, Frigg acted. She made fire, water, iron, stone, beasts and diseases swear not to harm him. She skipped one little shoot of **mistletoe**, because it seemed too young to matter. **Loki**, the trickster, needed nothing more to get Baldr killed.",
     "attributs": [
       "Fensalir, her hall",
       "Fulla, Hlin and Gna, her attendants",
@@ -116,7 +121,11 @@
         "type": "film",
         "note": "Frigga (Rene Russo) is Odin's queen and the mother of Thor, as well as Loki's adoptive mother. In the myths Thor's mother is Jord, the Earth; Frigg's son is Baldr."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-pari-frigg-odin",
+      "2": "lecon-mort-baldr#2"
+    }
   },
   {
     "id": "thor",
@@ -127,7 +136,7 @@
     ],
     "groupe": "Aesir",
     "role": "God of thunder, protector of gods and humans",
-    "resume": "**Thor** is the son of **Odin** and **Jord**, the Earth itself, and the strongest of the gods. His hammer **Mjolnir**, forged by dwarves, is the giants' worst nightmare. He rides a chariot pulled by two goats, which he can eat for dinner and bring back to life the next morning.\n\nHis résumé reads like an action film: he hooks **Jormungandr** on a fishing line, duels the stone-hearted giant **Hrungnir** and is humiliated at **Utgarda-Loki's** court. At **Ragnarok** he finally kills the serpent, takes nine steps, and drops dead from its venom.",
+    "resume": "A giant steals **Thor's** hammer and will only give it back in exchange for a goddess as his bride. So Thor, the strongest of the gods, puts on a veil and a necklace and goes to the giant dressed as that bride. It was not his idea.\n\nThor is the son of **Odin** and **Jord**, who is the Earth itself. He brings the thunder and protects gods and humans against the giants. His hammer **Mjolnir**, made by dwarves, always comes back to his hand. His chariot is pulled by two goats. He can eat them for dinner and bring them back to life in the morning. His wife is **Sif**.\n\nHis old enemy is **Jormungandr**, the serpent that circles the world. He once hooked it while fishing, and at **Ragnarok**, the last battle, he kills it, walks nine steps and falls dead from its poison. He also fought a famous duel with the giant **Hrungnir**, and was made to look small by **Utgarda-Loki**, a giant king.",
     "attributs": [
       "Mjolnir, his hammer",
       "A chariot drawn by the goats Tanngnjostr and Tanngrisnir",
@@ -176,7 +185,12 @@
         "type": "film",
         "note": "Chris Hemsworth's Thor is the son of Odin and Frigga, and Loki's adoptive brother. In the myths Thor's mother is Jord, the Earth, and Loki is Odin's blood-brother, not his adopted son."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-thor-mariee",
+      "1": "histoire-chevres-thor",
+      "2": "histoire-peche-thor"
+    }
   },
   {
     "id": "sif",
@@ -186,7 +200,7 @@
     ],
     "groupe": "Aesir",
     "role": "Goddess, Thor's wife, famous for her golden hair",
-    "resume": "**Sif** is **Thor's** wife and the owner of the most famous hair in Norse myth. One day **Loki**, out of pure spite, shaves it all off. Thor threatens to break every bone in his body.\n\nTo save his skin, Loki goes to the **sons of Ivaldi**, dwarf smiths who forge her new hair from real gold that grows like the living thing. According to Snorri, Sif is also the mother of the archer **Ullr**, whose father is not Thor.",
+    "resume": "**Sif** had the most famous hair in the north. Then **Loki**, the trickster, cut it all off, out of pure mischief.\n\nShe is **Thor's** wife, and the thunder god did not laugh. He got hold of Loki and was about to break every bone in his body. Loki quickly promised new hair. He went to the **sons of Ivaldi**, dwarves who are master smiths, and they made it out of real gold. It grows like any other hair.\n\nAccording to Snorri, who wrote down many of these myths, Sif also has a son, the archer **Ullr**. Thor is not the father.",
     "attributs": [
       "Golden hair forged by dwarves"
     ],
@@ -220,7 +234,10 @@
         "type": "film",
         "note": "Jaimie Alexander's Sif is a dark-haired warrior and Thor's comrade in arms, not his wife: a near reversal of the golden-haired wife of the sources."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-tresors-nains"
+    }
   },
   {
     "id": "loki",
@@ -231,7 +248,7 @@
     ],
     "groupe": "Giant",
     "role": "Trickster, sometimes the gods' friend, sometimes their worst enemy",
-    "resume": "**Loki** is the son of the giant **Farbauti** and of **Laufey**, and **Odin's** blood-brother. He lives among the gods, gets them out of trouble with his tricks, and gets them into even worse trouble with the same tricks.\n\nWith his wife **Sigyn** he has two sons; with the giantess **Angrboda** he fathers **Fenrir**, **Jormungandr** and **Hel**. Turned into a mare, he even gives birth to **Sleipnir**. Then he engineers the death of **Baldr**. The gods bind him, but at **Ragnarok** he breaks free and joins their enemies.",
+    "resume": "**Loki** often saves the gods from trouble with a clever trick. Usually it is trouble that he caused himself.\n\nHe is the son of the giant **Farbauti** and of **Laufey**, and the blood-brother of **Odin**. He can take the shape of animals. As a mare, a female horse, he even gave birth to **Sleipnir**, the horse with eight legs. With his wife **Sigyn** he has two ordinary sons. With the giantess **Angrboda** he has three children who are anything but ordinary: the wolf **Fenrir**, the serpent **Jormungandr** and **Hel**, who rules the dead.\n\nThen he goes too far and guides a blind god's hand to kill **Baldr**, Odin's much loved son. The gods tie him up. At **Ragnarok**, the last battle, he breaks free and fights on the other side.",
     "attributs": [
       "A shapeshifter: mare, fly, salmon, falcon",
       "Lips sewn shut by Brokk"
@@ -281,7 +298,11 @@
         "type": "game",
         "note": "An amnesiac boy called Loki guides Bayonetta, hunted by a mysterious Prophet named Loptr. In the myths, Loptr is simply another name of Loki: a clue for players who know them."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-muraille-asgard",
+      "2": "lecon-mort-baldr#3"
+    }
   },
   {
     "id": "sigyn",
@@ -289,7 +310,7 @@
     "autres_noms": [],
     "groupe": "Aesir",
     "role": "Loki's faithful wife",
-    "resume": "**Sigyn** is **Loki's** wife and the mother of their two sons, **Narfi** and **Vali** (not to be confused with Odin's son Vali). After the death of **Baldr**, the gods take a horrible revenge: they bind Loki with the entrails of his own son Narfi, and hang a snake over his face to drip venom on him.\n\nSigyn stays. Through it all, she holds a bowl up to catch the venom. When the bowl is full she has to go and empty it, and the poison falls on Loki's face: he writhes so violently that the whole earth shakes. That, say the sources, is what earthquakes are.",
+    "resume": "**Loki** is tied to rocks, and a snake above him drips poison on his face. His wife **Sigyn** stands next to him, holding a bowl to catch the drops. She does not leave him.\n\nThe gods punished Loki for the death of **Baldr**, and they did it cruelly. They changed one of Sigyn's two sons, **Vali**, into a wolf, and he tore apart his brother **Narfi**. Loki is bound with Narfi's insides. This Vali is not Odin's son of the same name.\n\nBut bowls fill up. When Sigyn goes to empty hers, the poison hits Loki's face, and he twists so hard that the whole earth shakes. Now you know what an earthquake is.",
     "attributs": [
       "A bowl to catch the venom"
     ],
@@ -316,7 +337,10 @@
         "type": "book",
         "note": "The chapter 'The Last Days of Loki' ends on the faithful Sigyn holding her bowl over her bound husband, exactly as in Snorri."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-chatiment-loki#4"
+    }
   },
   {
     "id": "baldr",
@@ -327,7 +351,7 @@
     ],
     "groupe": "Aesir",
     "role": "God of light and beauty, son of Odin and Frigg",
-    "resume": "**Baldr**, son of **Odin** and **Frigg**, is so beautiful that light seems to shine from him, and so fair-minded that everyone loves him. He marries **Nanna**. Then he starts dreaming of his own death.\n\nFrigg makes all things swear not to harm him, and the gods turn it into a game, hurling spears and stones at him for fun. **Loki** discovers that the mistletoe never swore, and puts a dart of it in the hand of blind **Hod**. Baldr falls dead and goes down to **Hel**. Only after **Ragnarok** does he come back.",
+    "resume": "**Baldr** starts to dream that he is going to die. For most people that means a bad night. For the best loved of the gods, it starts a panic.\n\nHe is the son of **Odin** and **Frigg**, so beautiful that light seems to shine from him, and so fair that everyone loves him. His wife is **Nanna**. His mother makes all things swear not to hurt him, and the gods turn it into a game: they throw spears and stones at him for fun.\n\nBut one plant never swore. **Loki**, the trickster, makes a dart of mistletoe and puts it in the hand of **Hod**, Baldr's blind brother. Baldr falls dead and goes down to **Hel**, the land of the dead. He comes back only after **Ragnarok**, the last battle.",
     "attributs": [
       "Mistletoe, which proves fatal to him",
       "The ship Hringhorni, used for his pyre"
@@ -372,7 +396,11 @@
         "type": "game",
         "note": "Baldr is a Norse minor god of the mythic age. His 'Ragnarok' god power turns all your workers into warriors at once, a playful link to the god who comes back after the end of the world."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-mort-baldr#2",
+      "2": "lecon-mort-baldr#3"
+    }
   },
   {
     "id": "nanna",
@@ -380,7 +408,7 @@
     "autres_noms": [],
     "groupe": "Aesir",
     "role": "Baldr's wife",
-    "resume": "**Nanna**, daughter of **Nep**, is **Baldr's** wife and the mother of **Forseti**. When Baldr's body is carried onto his funeral ship, her heart simply gives out: she bursts with grief and dies on the spot.\n\nShe is laid beside him on the pyre aboard **Hringhorni**. Later, when **Hermod** rides down to **Hel**, he finds her there at Baldr's side. Before he leaves, she gives him gifts to take back: a linen robe for **Frigg** and a gold ring for **Fulla**.",
+    "resume": "**Nanna** died of grief at her husband's funeral.\n\nShe is the daughter of **Nep**, the wife of **Baldr**, the best loved of the gods, and the mother of **Forseti**, the judge. When Baldr is killed, the gods carry his body to his ship, **Hringhorni**. At that sight Nanna's heart gives out. She dies on the spot and is laid beside him on the funeral fire.\n\nThat is not quite the last we hear of her. **Hermod**, a son of Odin, rides down to **Hel**, the land of the dead, and finds her there next to Baldr. Before he leaves, she gives him presents to take home: a linen robe for **Frigg**, Baldr's mother, and a gold ring for **Fulla**, Frigg's maid.",
     "attributs": [
       "Gifts sent back to Frigg and Fulla"
     ],
@@ -403,7 +431,10 @@
       "Snorri's Edda, Gylfaginning (Forseti; the death of Baldr)",
       "Snorri's Edda, Gylfaginning ch. 49"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "lecon-mort-baldr#3"
+    }
   },
   {
     "id": "hod",
@@ -414,7 +445,7 @@
     ],
     "groupe": "Aesir",
     "role": "The blind god, Baldr's unwitting killer",
-    "resume": "**Hod** is a son of **Odin**: very strong, and completely blind. While the gods amuse themselves by throwing things at the invulnerable **Baldr**, Hod stands at the edge of the circle, since he has nothing to throw and cannot see where to aim.\n\n**Loki** helpfully offers to guide his arm and hands him a shoot of mistletoe. Baldr drops dead. **Vali**, born for this one purpose, avenges Baldr by killing Hod. The story does end with a reconciliation of sorts: after **Ragnarok**, Hod returns from Hel side by side with Baldr.",
+    "resume": "**Hod** killed his own brother without meaning to. He is blind, and somebody else aimed for him.\n\nHe is a son of **Odin**, and very strong. The gods are having fun throwing things at his brother **Baldr**, because nothing can hurt him. Hod stands at the edge with nothing to throw. Then **Loki**, the trickster, is suddenly very helpful. He hands Hod a shoot of mistletoe and offers to guide his arm. Hod throws, and Baldr drops dead.\n\nHod did not know, but someone must pay. **Vali**, another son of Odin, is born for that job and kills him. Much later, after **Ragnarok**, the last battle, Hod comes back from the land of the dead side by side with Baldr.",
     "attributs": [
       "A sprig of mistletoe, thrown without knowing"
     ],
@@ -432,7 +463,11 @@
       "Snorri's Edda, Gylfaginning ch. 28, 49",
       "Poetic Edda, Voluspa st. 32-33"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "lecon-mort-baldr#3",
+      "2": "lecon-monde-apres#2"
+    }
   },
   {
     "id": "tyr",
@@ -442,7 +477,7 @@
     ],
     "groupe": "Aesir",
     "role": "God of war and courage",
-    "resume": "**Tyr** is the bravest of the gods, and according to Snorri a son of **Odin**. He is the only one who dares to feed the wolf **Fenrir**. When the gods try to bind the beast with the magic ribbon **Gleipnir**, Fenrir smells a trap and demands a pledge: one of them must put a hand in his mouth.\n\nTyr places his right hand between the jaws. The wolf cannot break free, and bites. From then on Tyr has one hand, and Snorri adds that nobody thinks of him as a peacemaker. At **Ragnarok** he and the hound **Garm** kill each other.",
+    "resume": "**Tyr** lost a hand because he helped to trick a wolf. He put it in the wolf's mouth, knowing what was coming.\n\nHe is the god of war and courage, and according to Snorri, who wrote down many of these myths, a son of **Odin**. The wolf **Fenrir** was growing up among the gods, and only Tyr dared to bring him his food. The gods decided to tie him up with **Gleipnir**, a magic ribbon, soft as silk. Fenrir smelled a trick. He would let them tie him only if a god put a hand between his jaws as a guarantee.\n\nTyr gave his right hand. The ribbon held, everyone laughed, and Tyr lost the hand. Snorri adds, dryly, that nobody calls him a peacemaker. At **Ragnarok**, the last battle, Tyr and the hound **Garm** kill each other.",
     "attributs": [
       "A single hand",
       "His pledge in Fenrir's jaws"
@@ -483,7 +518,10 @@
         "type": "game",
         "note": "Tyr is one of the playable Norse gods of this online battle arena, a rare starring role for the one-handed god."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-fenrir-enchaine"
+    }
   },
   {
     "id": "heimdall",
@@ -494,7 +532,7 @@
     ],
     "groupe": "Aesir",
     "role": "Watchman of the gods, guardian of Bifrost",
-    "resume": "**Heimdall** guards **Bifrost**, the rainbow bridge, and is the perfect sentry. Born of nine mothers, he needs less sleep than a bird, sees a hundred leagues by day or night, and hears the grass growing in the fields and the wool growing on sheep.\n\nHe owns the horn **Gjallarhorn**, which he will blow at the start of **Ragnarok**. He wins back the necklace **Brisingamen** from **Loki** in a fight in which both take the shape of seals. The prose of the *Rigsthula* identifies him with **Rig**, father of the three classes of humans. At the end, he and Loki kill each other.",
+    "resume": "**Heimdall** can hear the grass growing, and the wool growing on a sheep. He also needs less sleep than a bird and sees a hundred leagues, by night as well as by day.\n\nSo he is the watchman of the gods. He guards **Bifrost**, the rainbow bridge, and keeps the horn **Gjallarhorn**, which he will blow when **Ragnarok**, the last battle, begins. He had nine mothers, all sisters.\n\nWhen **Loki** stole **Brisingamen**, the famous necklace of the goddess Freyja, Heimdall won it back. The two of them fought in the shape of seals. The introduction of an old poem, the Rigsthula, says that he is also **Rig**, father of the three classes of humans. At the end of the world he and Loki kill each other.",
     "attributs": [
       "Gjallarhorn, a horn",
       "Gulltoppr, a golden-maned horse",
@@ -538,7 +576,11 @@
         "type": "game",
         "note": "Heimdall is one of the Norse minor gods of the classical age."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-heimdall#4",
+      "2": "histoire-brisingamen"
+    }
   },
   {
     "id": "bragi",
@@ -546,7 +588,7 @@
     "autres_noms": [],
     "groupe": "Aesir",
     "role": "God of poetry",
-    "resume": "**Bragi** is the god of poetry and eloquence, and the patron of every skald who ever stood up in a hall to recite. Snorri praises him for his wisdom and, above all, for his way with words.\n\nHe is married to **Idunn**, keeper of the apples of youth. In the *Lokasenna*, when **Loki** gatecrashes a feast and starts insulting everyone, Bragi tries to calm things down by offering him gifts. Loki thanks him by calling him the biggest coward in the hall.",
+    "resume": "**Loki** walks uninvited into a feast of the gods, looking for trouble. **Bragi** tells him there is no seat for him. Later, when the insults start, he offers Loki gifts to calm him down. Loki thanks him by calling him the biggest coward in the hall.\n\nBragi is usually good with words. He is the god of poetry, the patron of every skald, the court poet who stands up in a hall to recite. Snorri, who wrote down many Norse myths, praises his wisdom and above all his way of speaking.\n\nHe is a son of Odin, and his wife is **Idunn**, who keeps the apples that stop the gods from growing old.",
     "attributs": [
       "A gift for words"
     ],
@@ -574,7 +616,10 @@
         "type": "game",
         "note": "Bragi is a Norse minor god of the heroic age, linked to boosting infantry: an odd choice for a poet, but a fun nod."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-lokasenna"
+    }
   },
   {
     "id": "idunn",
@@ -584,7 +629,7 @@
     ],
     "groupe": "Aesir",
     "role": "Keeper of the gods' apples of youth",
-    "resume": "**Idunn** keeps the apples that keep the gods young: without her, Asgard is a retirement home. She is married to **Bragi**. One day **Loki** is caught by the giant **Thjazi**, who will only let him go if he delivers Idunn and her apples.\n\nLoki lures her out of **Asgard** into a forest, and Thjazi, in eagle shape, snatches her away. The gods start going grey and wrinkled. Furious, they force Loki to fix it: he borrows **Freyja's** falcon cloak, turns Idunn into a nut and flies her home. Thjazi gives chase and dies, scorched, at the walls of Asgard.",
+    "resume": "**Loki** once handed **Idunn** over to a giant to save his own skin. Without her, the gods started going grey.\n\nIdunn keeps the apples of youth. When the gods feel old, they take a bite. She is the wife of **Bragi**, the god of poetry. The giant **Thjazi** had caught Loki and would only free him in exchange for her. So Loki led her into a forest outside **Asgard**, the home of the gods, with a story about some fine apples. Thjazi swooped down in the shape of an eagle and carried her off.\n\nThe wrinkled gods were furious and ordered Loki to fix it. He borrowed **Freyja's** falcon cloak, turned Idunn into a nut and flew her home. The eagle chased them and died, burned, at the walls of Asgard.",
     "attributs": [
       "Apples of youth",
       "An ash-wood box"
@@ -622,7 +667,10 @@
         "type": "book",
         "note": "'The Apples of Immortality' retells the kidnapping by Thjazi and the falcon rescue faithfully, Loki's bad faith included."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-pommes-idunn"
+    }
   },
   {
     "id": "vidar",
@@ -632,7 +680,7 @@
     ],
     "groupe": "Aesir",
     "role": "The silent god, Odin's avenger",
-    "resume": "**Vidar** is a son of **Odin** and the giantess **Grid**. They call him the silent god, and he is almost as strong as **Thor**. He lives in **Landvidi**, a land of tall grass and brushwood.\n\nHe is saving himself for one fight. At **Ragnarok**, once **Fenrir** has swallowed Odin, Vidar plants one foot in the wolf's lower jaw. On that foot he wears a famously thick shoe, made from all the scraps of leather ever trimmed from shoes. He grabs the upper jaw and tears the wolf's mouth apart, though the Voluspa has him drive a sword into its heart instead. He is one of the gods who survive.",
+    "resume": "**Vidar** owns a very thick shoe, and he will use it in one fight, against a giant wolf. The shoe is made from all the scraps of leather that people have ever cut off their own shoes.\n\nHe is a son of **Odin** and the giantess **Grid**. They call him the silent god. He is almost as strong as **Thor**, and he lives in **Landvidi**, a land of tall grass and bushes.\n\nHis moment comes at **Ragnarok**, the last battle, when the wolf **Fenrir** swallows Odin. Vidar puts his shoe on the lower jaw, grabs the upper one and tears the mouth apart. An old poem, the Voluspa, says that he drives a sword into its heart instead. Either way his father is avenged, and Vidar is one of the gods who survive.",
     "attributs": [
       "A thick shoe made of leather scraps",
       "Landvidi, his home"
@@ -658,7 +706,10 @@
         "type": "book",
         "note": "The 'Ragnarok' chapter describes Vidar's famous shoe and his revenge on Fenrir, as in Snorri."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-ragnarok#3"
+    }
   },
   {
     "id": "vali",
@@ -668,7 +719,7 @@
     ],
     "groupe": "Aesir",
     "role": "Avenger god, son of Odin and Rind",
-    "resume": "**Vali** is a son of **Odin** and the giantess **Rind**, and he exists for one reason: to avenge **Baldr**. He will neither wash his hands nor comb his hair until he has brought Baldr's killer to the pyre.\n\nHe does not wait long. When he is just one night old, he kills **Hod**. Snorri adds that he is bold in battle and an excellent shot. He survives **Ragnarok**. Not to be confused with the other Vali, son of Loki and Sigyn.",
+    "resume": "**Vali** was only one night old when he took revenge for a killing. He did not wash his hands or comb his hair until the job was done. Luckily that did not take long.\n\nHe is a son of **Odin** and the giantess **Rind**, born for one reason, to avenge **Baldr**, the much loved god who was killed by his own blind brother. That brother, **Hod**, is the one Vali kills. Only then can he think about a comb.\n\nSnorri, who wrote down many Norse myths, adds that he is bold in battle and an excellent shot. He survives **Ragnarok**, the last battle. Do not mix him up with the other Vali, the son of **Loki** and Sigyn.",
     "attributs": [
       "A bow (Snorri calls him a fine shot)"
     ],
@@ -688,7 +739,10 @@
       "Poetic Edda, Voluspa st. 32-33",
       "Poetic Edda, Baldrs draumar st. 11"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "lecon-mort-baldr#4"
+    }
   },
   {
     "id": "forseti",
@@ -696,7 +750,7 @@
     "autres_noms": [],
     "groupe": "Aesir",
     "role": "God of justice and reconciliation",
-    "resume": "**Forseti** is the son of **Baldr** and **Nanna**. He sits in **Glitnir**, a hall with pillars of gold and a roof of silver.\n\nAccording to Snorri, everyone who comes to him with a dispute leaves reconciled. He is the best judge among gods and humans alike: a rare figure in a mythology full of feuds.",
+    "resume": "People who bring a quarrel to **Forseti** go home friends again. According to Snorri, who wrote down many Norse myths, this works for everyone who comes to him.\n\nHe is the god of justice, the son of **Baldr**, the best loved of the gods, and of **Nanna**. He sits in **Glitnir**, a hall with pillars of gold and a roof of silver.\n\nHe is called the best judge among gods and humans. In a world where so many stories are about revenge, that is a rare job to be good at.",
     "attributs": [
       "Glitnir, his hall of gold and silver"
     ],
@@ -731,7 +785,7 @@
     ],
     "groupe": "Aesir",
     "role": "Archer god, master of hunting and skiing",
-    "resume": "**Ullr** is the archer of the gods, son of **Sif** and stepson of **Thor**. According to Snorri, nobody shoots a bow or skis better than he does.\n\nHe is handsome and has a true warrior's looks, and he is the god to call on before a duel. His father is never named in the sources this app follows.",
+    "resume": "Do you have a duel tomorrow? Then **Ullr** is the god to call on. He has the looks of a true warrior, and he is handsome as well.\n\nHe is the archer of the gods, a master of hunting and of skis. According to Snorri, who wrote down many Norse myths, nobody shoots a bow or crosses the snow better than he does.\n\nHis mother is **Sif**, famous for her golden hair. Her husband, the thunder god **Thor**, is his stepfather. As for his real father, Snorri never gives a name.",
     "attributs": [
       "A bow",
       "Skis"
@@ -767,7 +821,7 @@
     ],
     "groupe": "Aesir",
     "role": "Messenger of the gods, a fearless rider",
-    "resume": "**Hermod**, nicknamed the Bold, is a son of **Odin**. After **Baldr's** death, Frigg asks who will ride to **Hel** to beg for his return, and Hermod volunteers. Odin lends him **Sleipnir**.\n\nHe rides nine nights through valleys so dark he can see nothing, crosses the golden bridge **Gjallarbru**, and jumps Sleipnir clean over Hel's gate. Hel agrees to release Baldr if everything in the world weeps for him. Everything does, except a giantess named **Thokk**, who refuses.",
+    "resume": "**Hermod** rode to the land of the dead to ask for his dead brother back. When **Frigg**, Baldr's mother, asked for a volunteer, he was the one who stepped up.\n\nCalled the Bold, he is a son of **Odin**, and it is **Baldr's** death that sends him on this road. Odin lends him **Sleipnir**, his horse with eight legs. For nine nights Hermod rides through valleys so dark that he sees nothing. He crosses **Gjallarbru**, a bridge covered with gold, and jumps the horse clean over the gate of **Hel**, queen of the dead.\n\nShe agrees to let Baldr go, if everything in the world weeps for him. Everything does, except one giantess named **Thokk**. So Hermod's brother stays where he is.",
     "attributs": [
       "Sleipnir, lent by Odin"
     ],
@@ -791,7 +845,10 @@
         "type": "book",
         "note": "In 'The Death of Balder', Hermod's ride to Hel on Sleipnir is told faithfully, gate jump included."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-hermod-chez-hel"
+    }
   },
   {
     "id": "njord",
@@ -801,7 +858,7 @@
     ],
     "groupe": "Vanir",
     "role": "God of the sea, wind and wealth",
-    "resume": "**Njord** is one of the **Vanir**, and he lives at **Noatun**, by the sea. After the war between Aesir and Vanir, he goes to live with the Aesir as a hostage. He is the father of **Freyr** and **Freyja**.\n\nHe marries the giantess **Skadi**, who picked him by his feet alone, hoping they belonged to **Baldr**. The marriage is a disaster: nine nights in her mountains and he cannot stand the howling wolves; nine nights by his sea and she cannot stand the screeching gulls.",
+    "resume": "A giantess chose **Njord** as her husband by looking only at his feet. She was **Skadi**, and she hoped that the best feet belonged to handsome Baldr. The feet she picked were Njord's.\n\nNjord is one of the **Vanir**, the second family of gods. He rules the wind and the sea and makes people rich. After the Vanir made peace with the Aesir, the other family, Njord went to live with the Aesir as a hostage. He is the father of **Freyr** and **Freyja**.\n\nThe marriage did not work. After nine nights in her mountains he could not stand the howling wolves. After nine nights at **Noatun**, his home by the sea, she could not stand the screaming gulls. She went back to her snow, and he stayed with his boats.",
     "attributs": [
       "Noatun, his home by the sea",
       "Very handsome feet"
@@ -833,7 +890,12 @@
         "type": "game",
         "note": "Njord is a Norse minor god of the heroic age."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-skadi-pieds",
+      "1": "histoire-tete-mimir",
+      "2": "histoire-njord-skadi-mariage"
+    }
   },
   {
     "id": "freyr",
@@ -843,7 +905,7 @@
     ],
     "groupe": "Vanir",
     "role": "God of fertility, peace and rain",
-    "resume": "**Freyr**, son of **Njord** and brother of **Freyja**, is one of the best-loved gods. He rules rain, sunshine and harvests. He owns the ship **Skidbladnir**, which folds up to fit in a pocket, and the golden boar **Gullinbursti**.\n\nOne day he sits in Odin's high seat, spots the giantess **Gerd**, and falls helplessly in love. To win her, he sends his servant **Skirnir** and gives him his sword. He will miss it: at **Ragnarok**, swordless, he is killed by **Surtr**.",
+    "resume": "**Freyr** gave away his sword to get the woman he loved. He will need that sword badly one day.\n\nHe is the son of **Njord**, god of the sea, and the brother of **Freyja**. He sends rain, sunshine and good harvests, and he is one of the best loved gods. He owns **Skidbladnir**, a ship that folds up to fit in a pocket, and **Gullinbursti**, a boar with golden bristles.\n\nIt started when he sat on Odin's high seat, which looks out over all the worlds, and saw a giant's daughter, **Gerd**. He fell so much in love that he could not speak, sleep or drink. His servant **Skirnir** went to win her for him, and took the sword. It worked. But at **Ragnarok**, the last battle, Freyr has no sword, and the fire giant **Surtr** kills him.",
     "attributs": [
       "Skidbladnir, a ship",
       "Gullinbursti, a golden boar",
@@ -882,7 +944,10 @@
         "type": "book",
         "note": "The hero, Magnus, is a teenage son of Frey (Freyr), which ties him to the god's lost sword."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-freyr-gerd"
+    }
   },
   {
     "id": "freyja",
@@ -892,7 +957,7 @@
     ],
     "groupe": "Vanir",
     "role": "Goddess of love, magic and the battle-slain",
-    "resume": "**Freyja** is one of the **Vanir**, daughter of **Njord** and sister of **Freyr**, and the most renowned of the goddesses. Her husband **Od** wanders far away, and she weeps tears of red gold for him.\n\nShe rides a chariot pulled by two cats, owns the necklace **Brisingamen** and a falcon-feather cloak, and taught the Aesir **seidr**, a powerful magic. She also takes half of the battle-slain to her hall in **Folkvang**. When the giant **Thrym** demands her as a bride, she gets so angry that her necklace bursts.",
+    "resume": "When **Freyja** cries, her tears are red gold. She cries for her husband **Od**, who has gone far away. That is why poets called gold \"Freyja's tears\".\n\nShe is the daughter of **Njord**, the sister of **Freyr** and one of the **Vanir**, the second family of gods, and she is the most famous of the goddesses. She is in charge of love, and she knows **seidr**, a powerful magic that she taught to the Aesir. Half of those killed in battle go to her hall in **Folkvang**.\n\nShe owns a cloak of falcon feathers, the necklace **Brisingamen** and a chariot pulled by two cats. When the giant **Thrym** asked for her as his bride, she was so angry that the necklace burst.",
     "attributs": [
       "Brisingamen, a necklace",
       "A chariot pulled by two cats",
@@ -936,7 +1001,12 @@
         "type": "game",
         "note": "'Freya's Speed' is one of the god powers Thora can use: a small nod rather than a portrait of the goddess."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-larmes-freyja",
+      "1": "lecon-valkyries-valhalla#4",
+      "2": "histoire-thor-mariee"
+    }
   },
   {
     "id": "skadi",
@@ -947,7 +1017,7 @@
     ],
     "groupe": "Giant",
     "role": "Giantess of mountains, hunting and skiing",
-    "resume": "**Skadi** is the daughter of the giant **Thjazi**. When the gods kill her father, she marches on **Asgard** in full armour to demand compensation. The gods offer her a husband, but she must choose him by looking only at the feet. She picks the handsomest pair, hoping for **Baldr**, and gets **Njord**.\n\nThey also owe her a laugh, which **Loki** provides by tying a goat to a very sensitive part of his body. She lives in **Thrymheim**, in the mountains, hunting with her bow on skis. It is she who hangs the venomous snake above the bound Loki.",
+    "resume": "**Skadi** marched up to the gods in full armour because they had killed her father, the giant **Thjazi**. She wanted payment, and she got a husband.\n\nThe gods let her choose one at **Asgard**, their home, by looking at feet only. She picked the finest pair, hoping for **Baldr**, and got **Njord**, god of the sea. They also had to make her laugh. **Loki**, the trickster, managed it by tying a goat to a very tender part of his body.\n\nThe marriage failed, because Skadi needs mountains. She went home to **Thrymheim**, where she travels on skis and hunts with her bow. She has not forgotten everything: when the gods tie up Loki, it is she who hangs the poisonous snake above his face.",
     "attributs": [
       "A bow",
       "Skis",
@@ -986,7 +1056,11 @@
         "type": "game",
         "note": "Skathi (Skadi) is one of the five gods, with Odin, Thor, Tyr and Loki, who give gifts to the player in exchange for blood offerings."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-skadi-pieds",
+      "2": "histoire-njord-skadi-mariage"
+    }
   },
   {
     "id": "gerd",
@@ -996,7 +1070,7 @@
     ],
     "groupe": "Giant",
     "role": "Giantess, Freyr's wife",
-    "resume": "**Gerd** is a giantess so dazzling that when she raises her arms to open a door, the light from her skin floods the sky and sea. **Freyr** glimpses her from **Hlidskjalf** and falls sick with love.\n\nHis servant **Skirnir** goes to woo her for him, first with treasures, then with threats and curses. She finally agrees to meet Freyr nine nights later in the grove of **Barri**, and becomes his wife.",
+    "resume": "**Gerd** is so beautiful that when she lifts her arms to open a door, their light fills the sky and the sea. A god saw it from far away and fell sick with love.\n\nShe is a giantess. The god is **Freyr**, who was looking out from **Hlidskjalf**, Odin's high seat. He sends his servant **Skirnir** to win her for him.\n\nGerd is not easy to win. Skirnir offers golden apples and a magic ring, and she says her father's house has gold enough. Then he stops being polite and turns to threats and curses. At last she agrees to meet Freyr nine nights later, in a grove called **Barri**, and she becomes his wife.",
     "attributs": [
       "Skin whose light fills the sky and sea"
     ],
@@ -1023,7 +1097,10 @@
         "type": "book",
         "note": "'The Story of Gerd and Frey' tells Skirnir's mission as a gentle love story, without the uncomfortable threats of the Skirnismal."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-freyr-gerd"
+    }
   },
   {
     "id": "hel",
@@ -1031,7 +1108,7 @@
     "autres_noms": [],
     "groupe": "Other",
     "role": "Ruler of the dead, daughter of Loki and Angrboda",
-    "resume": "**Hel** is the daughter of **Loki** and the giantess **Angrboda**. **Odin** throws her into **Niflheim** and gives her rule over a realm that bears her name. Everyone who dies of sickness or old age ends up with her.\n\nShe is half living flesh, half the blue-black of a corpse, which makes her instantly recognisable. Her hall is called **Eljudnir**. When the gods beg her to release **Baldr**, she sets a condition: everything in the world must weep for him.",
+    "resume": "Half of **Hel's** face and body looks alive. The other half is blue-black, like a corpse. Nobody has trouble recognising her.\n\nShe is the daughter of **Loki** and the giantess **Angrboda**, and the sister of a wolf and a huge serpent. **Odin** threw her down into **Niflheim**, the land of mist and ice, and gave her a realm to rule. It bears her name. Those who die of sickness or old age come to her, and her hall is called **Eljudnir**.\n\nOne guest is famous. When the gods beg her to give back **Baldr**, she agrees on one condition: everything in the world must weep for him. One giantess refuses, and Hel keeps him.",
     "attributs": [
       "Eljudnir, her hall",
       "A body half alive, half blue-black"
@@ -1071,7 +1148,11 @@
         "type": "game",
         "note": "Ragnar crosses the land of the dead, ruled by Loki's daughter Hel, where dishonoured souls are handed to Loki to become his army. In the sources Hel receives those who die of illness or old age."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-enfants-loki#4",
+      "2": "histoire-hermod-chez-hel"
+    }
   },
   {
     "id": "fenrir",
@@ -1081,7 +1162,7 @@
     ],
     "groupe": "Creature",
     "role": "Monstrous wolf, son of Loki and Angrboda",
-    "resume": "**Fenrir** is a wolf, son of **Loki** and **Angrboda**, raised among the gods, and he grows alarmingly fast. The gods decide to chain him. He snaps two iron chains like twigs.\n\nSo the dwarves make **Gleipnir**, a ribbon as soft as silk, woven from impossible things: a cat's footsteps, a woman's beard, a mountain's roots and more. Suspicious, Fenrir agrees to be bound only if a god puts a hand in his mouth. **Tyr** does, and loses it. At **Ragnarok** Fenrir breaks free, swallows **Odin**, and is killed by **Vidar**.",
+    "resume": "**Fenrir** is a wolf that grew so fast that the gods became afraid of him. He arrived in **Asgard**, their home, as a cub.\n\nHe is the son of **Loki** and the giantess **Angrboda**. The gods tried to chain him, as if it were a game. He broke two iron chains like twigs. So the dwarves made **Gleipnir**, a ribbon soft as silk, out of impossible things such as a cat's footsteps and a woman's beard.\n\nFenrir did not trust it. He would be tied only if a god put a hand in his mouth. **Tyr**, the god of courage, did, and lost his hand. The ribbon will hold until **Ragnarok**, the last battle. Then Fenrir breaks free, swallows **Odin** and is killed by Odin's son **Vidar**.",
     "attributs": [
       "Gleipnir, his bond",
       "Jaws stretching from earth to sky"
@@ -1121,7 +1202,10 @@
         "type": "game",
         "note": "In this strategy game, the warlike Clan of the Wolf is named after Fenrir: a fitting badge for an aggressive clan."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-fenrir-enchaine"
+    }
   },
   {
     "id": "jormungand",
@@ -1132,7 +1216,7 @@
     ],
     "groupe": "Creature",
     "role": "Giant serpent that encircles the world",
-    "resume": "**Jormungandr**, the Midgard Serpent, is a son of **Loki** and **Angrboda**. Odin throws him into the ocean, where he grows so long that he circles all the lands and bites his own tail.\n\n**Thor** goes fishing with the giant **Hymir**, baits his hook with an ox head, and hooks the serpent. Just as Thor is about to strike, terrified Hymir cuts the line and the serpent sinks back. They settle it at **Ragnarok**: the serpent rises from the sea, Thor kills it, and dies of its venom nine steps later.",
+    "resume": "**Jormungandr** is a serpent so long that he goes all the way around the world, far out in the ocean, and bites his own tail.\n\nHe is the son of **Loki** and the giantess **Angrboda**, so the wolf Fenrir is his brother. **Odin** threw him into the sea, where he grew into the Midgard Serpent. Midgard is the world of humans.\n\nHis great enemy is **Thor**, who once went fishing for him with the giant **Hymir**, using an ox head as bait. The serpent bit. Thor was about to strike when the terrified giant cut the line. They meet again at **Ragnarok**, the last battle. Thor kills the serpent, walks nine steps and dies of its poison.",
     "attributs": [
       "A body that encircles Midgard",
       "Venom"
@@ -1162,7 +1246,10 @@
         "type": "game",
         "note": "Jormungandr is a playable Norse god, an enormous serpent."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-peche-thor"
+    }
   },
   {
     "id": "sleipnir",
@@ -1170,7 +1257,7 @@
     "autres_noms": [],
     "groupe": "Creature",
     "role": "Odin's eight-legged horse",
-    "resume": "**Sleipnir** is **Odin's** horse, the best of all horses, with eight legs. His origin is one of the strangest stories in the myths. A giant builder is about to finish Asgard's wall on time, with the help of his stallion **Svadilfari**, and claim Freyja, the sun and the moon as payment.\n\n**Loki**, turned into a mare, lures the stallion away, and the work stops. Months later, Loki gives birth to a grey foal with eight legs. Odin rides him everywhere, and **Hermod** borrows him for the ride to Hel to fetch **Baldr**.",
+    "resume": "Odin's horse has eight legs, and **Loki** gave birth to it. Loki is a male god, so this needs explaining.\n\nA giant was building the wall of Asgard, and his price was the goddess Freyja, the sun and the moon. He was about to finish in time, thanks to his stallion **Svadilfari**. So Loki turned himself into a mare, a female horse, and led the stallion away. The work stopped. Some months later, Loki gave birth to a grey foal: **Sleipnir**.\n\nHe is the best of all horses, and **Odin** rides him. **Hermod** borrowed him to ride to **Hel**, the land of the dead, to ask for **Baldr** back. Sleipnir jumped clean over the gate.",
     "attributs": [
       "Eight legs"
     ],
@@ -1200,7 +1287,11 @@
         "type": "game",
         "note": "The Clan of the Horse is named Svadilfari, after the builder's stallion who, in Snorri, fathered Sleipnir with Loki in the form of a mare."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-muraille-asgard",
+      "2": "histoire-hermod-chez-hel"
+    }
   },
   {
     "id": "huginn-muninn",
@@ -1210,7 +1301,7 @@
     ],
     "groupe": "Creature",
     "role": "Odin's two ravens",
-    "resume": "**Huginn** (Thought) and **Muninn** (Memory) are **Odin's** ravens. They perch on his shoulders, and every morning they fly out over the whole world, coming back by breakfast to whisper in his ear everything they have seen and heard.\n\nIn the *Grimnismal*, Odin admits to a nagging fear: he worries that Huginn may not come back, but he worries more about Muninn.",
+    "resume": "Every morning two ravens fly off from Odin's shoulders. By breakfast they are back, whispering the news of the world in his ear.\n\nThey are **Huginn**, whose name means Thought, and **Muninn**, whose name means Memory. They belong to **Odin**. They fly over the whole world and tell him everything they have seen and heard, which is one reason why he knows so much.\n\nYou would think he could relax. He cannot. In an old poem, the Grimnismal, Odin admits that every day he is afraid Huginn may not come back. Then he adds that he worries even more about Muninn.",
     "attributs": [
       "Black feathers",
       "A daily flight around the world"
@@ -1251,7 +1342,10 @@
         "type": "game",
         "note": "The Clan of the Raven, a clan of traders and raiders, is named after Huginn and Muninn, Odin's ravens of 'thought' and 'memory'."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-corbeaux-odin"
+    }
   },
   {
     "id": "ymir",
@@ -1261,7 +1355,7 @@
     ],
     "groupe": "Giant",
     "role": "The first giant, whose body became the world",
-    "resume": "**Ymir** is the very first giant. He is born from melting drops of rime in **Ginnungagap**, the yawning void between the fire of **Muspelheim** and the ice of **Niflheim**. The cow **Audhumla** feeds him with her milk.\n\n**Odin**, **Vili** and **Ve** kill him, and his blood drowns almost all the giants. Then the three brothers get to work: his flesh becomes the earth, his blood the sea, his bones the mountains, his skull the sky and his brains the clouds. The world is, quite literally, a dead giant.",
+    "resume": "The world is made out of a dead giant's body. His name was **Ymir**.\n\nHe was the very first giant, born from drops of melting frost in **Ginnungagap**, the great emptiness between **Muspelheim**, the land of fire, and **Niflheim**, the land of ice. A cow called **Audhumla** fed him with her milk, and all later giants came from him.\n\nThen three brothers, **Odin**, **Vili** and **Ve**, killed him. So much blood poured out that nearly all the giants drowned. With the body the brothers built the world. His flesh became the earth, his blood the sea, his bones the mountains, his skull the sky and his brains the clouds.",
     "attributs": [
       "His body becomes the earth",
       "His blood becomes the sea"
@@ -1292,7 +1386,11 @@
         "type": "game",
         "note": "In this science-fiction retelling, the 'Children of Ymir' are killer machines that nearly wiped out humanity. The name of the first frost giant becomes the label of the gods' great enemy."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-creation#2",
+      "2": "lecon-creation#3"
+    }
   },
   {
     "id": "audhumla",
@@ -1302,7 +1400,7 @@
     ],
     "groupe": "Creature",
     "role": "The primeval cow who fed Ymir",
-    "resume": "**Audhumla** is a cow born, like Ymir, from the melting rime. Four rivers of milk flow from her udders, and they feed the giant **Ymir**.\n\nShe feeds herself by licking salty, frost-covered blocks of stone. On the first day, hair appears; on the second, a head; on the third, a whole man: **Buri**, Odin's grandfather. The ancestor of the gods was literally licked into existence.",
+    "resume": "A cow freed the first of the gods from a block of ice by licking it.\n\nHer name is **Audhumla**, and she came from the melting frost at the start of the world. Four rivers of milk run from her udders, and they feed **Ymir**, the first giant.\n\nShe needs to eat too, so she licks the salty, frosty stones. On the first day some hair appears. On the second day there is a head. On the third day a whole man stands there. He is **Buri**, the grandfather of **Odin**.",
     "attributs": [
       "Four rivers of milk",
       "A tongue that licks the ice"
@@ -1321,7 +1419,10 @@
     "sources": [
       "Snorri's Edda, Gylfaginning ch. 6"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "lecon-creation#2"
+    }
   },
   {
     "id": "buri",
@@ -1329,7 +1430,7 @@
     "autres_noms": [],
     "groupe": "Aesir",
     "role": "First ancestor of the gods, freed from the ice",
-    "resume": "**Buri** is the first of the gods. The cow **Audhumla** brings him out by licking salty ice for three days. According to Snorri, he is tall, handsome and strong.\n\nHe has a son, **Borr**, who marries the giantess **Bestla**. Their children are **Odin**, **Vili** and **Ve**.",
+    "resume": "**Buri** came out of a block of salty ice, a bit at a time, while a cow licked it. It took three days.\n\nThe cow is **Audhumla**: hair appeared on the first day, the head on the second, the whole man on the third. Buri is the first of the gods, and according to Snorri, who wrote down many Norse myths, he is tall, handsome and strong.\n\nHe has a son, **Borr**, who marries the giantess **Bestla**. Their three boys are **Odin**, **Vili** and **Ve**, so Buri is the grandfather of the chief of the gods.",
     "attributs": [
       "Born from the ice"
     ],
@@ -1349,7 +1450,10 @@
     "sources": [
       "Snorri's Edda, Gylfaginning ch. 6"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "lecon-creation#2"
+    }
   },
   {
     "id": "borr",
@@ -1359,7 +1463,7 @@
     ],
     "groupe": "Aesir",
     "role": "Father of Odin, Vili and Ve",
-    "resume": "**Borr** is the son of **Buri**. He marries the giantess **Bestla**, daughter of **Bolthorn**, and they have three sons: **Odin**, **Vili** and **Ve**.\n\nThose three kill the giant **Ymir** and build the earth from his body, then rule heaven and earth. Borr himself barely appears in the stories: his whole legacy is his sons.",
+    "resume": "**Borr** is known for one thing: his three sons.\n\nHe is the son of **Buri**, the first god, who came out of the ice. He marries **Bestla**, a giantess and the daughter of **Bolthorn**. Their boys are **Odin**, **Vili** and **Ve**.\n\nThose three kill the giant **Ymir**, build the earth from his body and rule heaven and earth. Their father barely appears in the stories at all.",
     "attributs": [
       "Father of three divine brothers"
     ],
@@ -1381,7 +1485,10 @@
     "sources": [
       "Snorri's Edda, Gylfaginning ch. 6"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "lecon-creation#2"
+    }
   },
   {
     "id": "bestla",
@@ -1389,7 +1496,7 @@
     "autres_noms": [],
     "groupe": "Giant",
     "role": "Giantess, mother of Odin, Vili and Ve",
-    "resume": "**Bestla** is a giantess, daughter of **Bolthorn**. She marries **Borr**, son of **Buri**, and becomes the mother of **Odin**, **Vili** and **Ve**.\n\nNo stories are told about her. But her mere existence says a lot: the gods have giant blood in their veins, and the two peoples are much closer than the gods like to admit.",
+    "resume": "The gods spend a lot of time fighting giants. It is a little awkward, then, that Odin's mother is one.\n\n**Bestla** is a giantess, the daughter of **Bolthorn**. She marries **Borr**, son of the first god **Buri**, and has three sons, **Odin**, **Vili** and **Ve**.\n\nNo story is told about her. Still, because of her, the chief of the gods is half a giant.",
     "attributs": [
       "Giant ancestry"
     ],
@@ -1411,7 +1518,10 @@
     "sources": [
       "Snorri's Edda, Gylfaginning ch. 6"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "lecon-creation#2"
+    }
   },
   {
     "id": "surt",
@@ -1421,7 +1531,7 @@
     ],
     "groupe": "Giant",
     "role": "Fire giant, guardian of Muspelheim",
-    "resume": "**Surtr** is the fire giant who guards the border of **Muspelheim**, the realm of fire, holding a flaming sword. He has been waiting since the beginning of the world.\n\nAt **Ragnarok** he rides out at the head of the sons of Muspell, and **Bifrost** breaks under them. He kills **Freyr**, who has no sword left, then flings fire over the whole world and burns it.",
+    "resume": "**Surtr** is a fire giant, and at the end of the world he will burn everything. He has been waiting with a flaming sword since the beginning.\n\nHe guards the border of **Muspelheim**, the land of fire. His day is **Ragnarok**, the last battle. He rides out at the head of the sons of Muspell, his people, and the rainbow bridge **Bifrost** breaks under them. His sword shines brighter than the sun.\n\nHe fights **Freyr**, the god of good harvests, who has given his own sword away, and kills him. Then Surtr throws fire over the whole world and burns it.",
     "attributs": [
       "A flaming sword",
       "A realm of fire in the south"
@@ -1462,7 +1572,11 @@
         "type": "game",
         "note": "Surtr is one of the playable Norse figures of this online battle arena, next to Ymir, Fenrir and Jormungandr."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-ragnarok#2",
+      "2": "lecon-ragnarok#3"
+    }
   },
   {
     "id": "mimir",
@@ -1472,7 +1586,7 @@
     ],
     "groupe": "Other",
     "role": "Keeper of the well of wisdom",
-    "resume": "**Mimir** guards the well of wisdom under one of the roots of **Yggdrasil**. **Odin** pledges one of his eyes there for a single drink.\n\nAfter the war between Aesir and Vanir, Mimir is sent to the Vanir as a hostage, and they cut off his head. Odin preserves it with herbs and spells, and from then on the head talks to him and tells him secrets, according to the *Ynglinga saga*.",
+    "resume": "Odin takes advice from a head that has been cut off. There is no body attached.\n\nIt belonged to **Mimir**, the wisest of men. After the war between the two families of gods, the Aesir sent him to the Vanir as a hostage, along with handsome Hoenir. The Vanir found that Hoenir could decide nothing without Mimir. They felt cheated, cut off Mimir's head and sent it back. **Odin** preserved it with herbs and spells, and the head talks to him and tells him secrets, according to the Ynglinga saga.\n\nMimir is also the keeper of the well of wisdom, under one of the roots of **Yggdrasil**, the great tree that holds the worlds. There Odin left an eye in exchange for a single drink.",
     "attributs": [
       "The well of wisdom",
       "A preserved head that speaks"
@@ -1504,7 +1618,11 @@
         "type": "game",
         "note": "'Mimir's Wells' refill Thora's god powers: a nod to the well of wisdom where Odin left his eye."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-tete-mimir",
+      "2": "histoire-oeil-odin"
+    }
   },
   {
     "id": "thjazi",
@@ -1514,7 +1632,7 @@
     ],
     "groupe": "Giant",
     "role": "Giant who takes the shape of an eagle",
-    "resume": "**Thjazi** is a giant and the father of **Skadi**. In eagle shape, he catches **Loki** and forces him to deliver **Idunn** and her apples. Without them, the gods begin to age.\n\nThe gods make Loki bring Idunn back. Thjazi chases them in eagle form, flies into the fire the gods have lit on the walls of **Asgard**, and is killed. As part of the compensation to Skadi, Odin, according to Snorri, throws his eyes into the sky, where they become two stars.",
+    "resume": "**Thjazi** is a giant who turns himself into an eagle. In that shape he once stopped the gods' dinner from cooking until they agreed to share it.\n\nHe took so much that **Loki**, the trickster, hit him with a pole. The pole stuck to the bird, Loki stuck to the pole, and off they went. To be set free, Loki promised him **Idunn** and her apples. Without them the gods started to grow old.\n\nThe gods made Loki bring Idunn back. Thjazi chased them, flew into the fire lit on the walls of **Asgard** and died. His daughter **Skadi** came to ask for payment. Snorri, who tells this story, says Odin threw Thjazi's eyes into the sky, where they are two stars.",
     "attributs": [
       "An eagle shape",
       "His eyes, turned into stars"
@@ -1541,7 +1659,11 @@
         "type": "book",
         "note": "'The Apples of Immortality' follows Thjazi from his eagle ambush to his fiery end at Asgard's walls."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-pommes-idunn",
+      "2": "histoire-skadi-pieds"
+    }
   },
   {
     "id": "thrym",
@@ -1551,7 +1673,7 @@
     ],
     "groupe": "Giant",
     "role": "Giant who steals Thor's hammer",
-    "resume": "**Thrym** is a giant who steals **Mjolnir** and buries it eight leagues underground. His ransom: **Freyja** as his bride. Freyja refuses so violently that her necklace bursts.\n\nSo **Thor** goes to the wedding in a veil, with **Loki** as his bridesmaid. At the feast the 'bride' eats an ox and eight salmon, and Loki explains that she has fasted for eight days out of longing. When Thrym lays the hammer in her lap to bless the marriage, Thor grabs it and kills the whole wedding party.",
+    "resume": "**Thrym**, a king of the giants, stole the hammer of Thor while the god slept. He buried **Mjolnir** eight leagues under the ground and asked for one thing in return: the goddess **Freyja** as his wife.\n\nFreyja refuses so fiercely that her necklace bursts. So **Thor** goes instead, dressed as a bride under a veil, with **Loki** dressed as his maid.\n\nAt the feast the bride eats an ox and eight salmon, and her eyes burn like fire. Loki explains that she was so in love that she had not eaten for eight days. Thrym is satisfied. He lays the hammer in the bride's lap to bless the marriage. Thor picks it up and kills the whole wedding party.",
     "attributs": [
       "Mjolnir, buried underground"
     ],
@@ -1575,7 +1697,10 @@
         "type": "book",
         "note": "'Freya's Unusual Wedding' plays the Thrymskvida for laughs, as the poem itself does."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-thor-mariee"
+    }
   },
   {
     "id": "utgarda-loki",
@@ -1585,7 +1710,7 @@
     ],
     "groupe": "Giant",
     "role": "Cunning giant king who fools Thor",
-    "resume": "**Utgarda-Loki** is a giant king who welcomes **Thor**, **Loki** and their companions to his fortress of Utgard, then sets them a series of rigged contests. Loki loses an eating race, young Thjalfi a footrace, and Thor fails to drain a drinking horn, lift a cat, or win a wrestling match against an old woman.\n\nAs they leave, the king owns up: it was all illusion. Loki competed against fire, Thjalfi against thought, the horn was connected to the sea, the cat was **Jormungandr** and the old woman was old age itself. He was also the giant **Skrymir** they met on the road.",
+    "resume": "**Utgarda-Loki** used magic to make Thor lose a wrestling match against an old woman. He was very polite about it.\n\nHe is a giant king, and he sets his guests some contests in his fortress of Utgard. **Loki** loses an eating contest. **Thjalfi**, Thor's young servant, loses a race. **Thor** cannot empty a drinking horn or lift a cat.\n\nAs they leave, the king admits that he cheated. The one who outate Loki was fire, and the one who outran Thjalfi was thought. The horn was joined to the sea, the cat was **Jormungandr**, the serpent around the world, and the old woman was Old Age. He was also **Skrymir**, the huge stranger they had met on the road.",
     "attributs": [
       "Illusions"
     ],
@@ -1609,7 +1734,10 @@
         "type": "book",
         "note": "'Thor's Journey to the Land of the Giants' retells the trip to Utgard and the reveal of the illusions faithfully."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-thor-utgarda-loki"
+    }
   },
   {
     "id": "aegir",
@@ -1619,7 +1747,7 @@
     ],
     "groupe": "Giant",
     "role": "Lord of the sea, host of the gods' feasts",
-    "resume": "**Aegir** personifies the sea, and he is married to **Ran**. He is famous as a host: the gods come to drink in his hall, and the *Lokasenna* takes place at one of his feasts.\n\nHe and Ran have nine daughters, who are the waves. To brew enough ale for all the gods he needs a gigantic cauldron, which **Thor** and **Tyr** fetch from the giant **Hymir**, according to the poem *Hymiskvida*.",
+    "resume": "The gods asked **Aegir** to brew ale for them all, and he had no pot big enough. So **Thor** and **Tyr** had to fetch a cauldron from the giant **Hymir**, according to an old poem, the Hymiskvida.\n\nAegir is a giant and lord of the sea. He is married to **Ran**, and Snorri, who wrote down many myths, gives them nine daughters: the waves.\n\nHe is a great host. In his hall the ale serves itself and nobody may fight. That rule did not stop **Loki**, who came to one feast, killed a servant and insulted nearly everyone. On his way out he wished that fire would burn all Aegir owned.",
     "attributs": [
       "A giant cauldron",
       "Feasts for the gods"
@@ -1647,7 +1775,11 @@
         "type": "book",
         "note": "Aegir's feast and the search for a big enough cauldron are behind 'Hymir and Thor's Fishing Expedition' and 'The Last Days of Loki'."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-kettle-a-mile-deep",
+      "2": "histoire-lokasenna"
+    }
   },
   {
     "id": "ran",
@@ -1655,7 +1787,7 @@
     "autres_noms": [],
     "groupe": "Giant",
     "role": "Sea goddess who takes the drowned",
-    "resume": "**Ran** is **Aegir's** wife. She owns a net in which she catches people who fall into the sea, and the drowned end up with her.\n\nSnorri gives her and Aegir nine daughters, the waves. In the sagas, to drown is to 'go to Ran': not a comforting thought for a Viking crew in a storm.",
+    "resume": "**Ran** catches drowning people in a net and keeps them. If you fall overboard, she is waiting.\n\nShe is **Aegir's** wife. He is lord of the sea, and Snorri, who wrote down many myths, gives them nine daughters, the waves. In the sagas, the old Norse stories, drowning is called going to Ran.\n\nSome later sagas speak of her hall under the water. In one of them, a sailor caught in a storm cuts up a gold ring and shares it among his crew, so that nobody will arrive there with empty pockets.",
     "attributs": [
       "A net for catching the drowned"
     ],
@@ -1675,7 +1807,10 @@
     "sources": [
       "Snorri's Edda, Skaldskaparmal (Aegir and Ran)"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "histoire-ship-that-understood"
+    }
   },
   {
     "id": "nornes",
@@ -1685,7 +1820,7 @@
     ],
     "groupe": "Norn",
     "role": "The three goddesses of fate",
-    "resume": "The three **Norns**, **Urd**, **Verdandi** and **Skuld**, live by **Urd's Well**, under **Yggdrasil**. Their names are usually read as something like 'what was', 'what is becoming' and 'what shall be'.\n\nEvery day they draw water from the well and pour it, with white clay, over the World Tree so that its branches do not rot. They also set the length of human lives and decide each person's fate.",
+    "resume": "Three women decide how long you will live and what will happen to you. They are the **Norns**, and their names are **Urd**, **Verdandi** and **Skuld**.\n\nThe names are usually read as something like \"what was\", \"what is becoming\" and \"what shall be\". The three live by **Urd's Well**, a spring under **Yggdrasil**, the great tree that holds the worlds.\n\nThey also have a chore. Every day they draw water from the well, mix it with white clay and pour it over the tree, so that its branches do not rot. The tree needs it. A dragon gnaws at its roots and stags eat its leaves.",
     "attributs": [
       "Urd's Well",
       "White clay to heal the tree"
@@ -1716,7 +1851,11 @@
         "type": "game",
         "note": "The Valkyrie Lenneth and her sisters Hrist and Silmeria are called the three goddesses of fate and share one body. The game blends Valkyries with the Norns; the sources keep them apart, with Urd, Verdandi and Skuld at the Well of Urd."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-yggdrasil#2",
+      "2": "lecon-nornes-destin#3"
+    }
   },
   {
     "id": "valkyries",
@@ -1726,7 +1865,7 @@
     ],
     "groupe": "Other",
     "role": "Warrior women who choose the battle-slain",
-    "resume": "The **Valkyries** are warrior women sent by **Odin** to the battlefield. They choose who dies and lead the chosen to **Valhalla**.\n\nThere they serve mead and food to the dead warriors, the **einherjar**. Their names sound like a battle cry: Gunnr, Rota, Skogul, Hildr and many others. The youngest Norn, **Skuld**, also rides with them.",
+    "resume": "In the middle of a battle, someone is deciding which men will die. They ride with helmet, shield and spear, and they are called the **Valkyries**.\n\nThey are warrior women who work for **Odin**. He sends them to the fighting to choose the dead and lead them to **Valhalla**, his great hall. Their names sound like a battle cry: Gunnr, Rota, Skogul, Hildr and many others. **Skuld**, the youngest of the three Norns who decide fate, rides with them too.\n\nIn Valhalla the work changes. There the choosers of the dead pour mead and bring food to the **einherjar**, the warriors they picked.",
     "attributs": [
       "A horse",
       "A spear and a helmet"
@@ -1767,7 +1906,11 @@
         "type": "game",
         "note": "In the Norse part of the campaign the heroes are helped by the Valkyrie Reginleif, a name taken from the list of Valkyries in the Eddas."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-valkyries-valhalla#1",
+      "2": "lecon-valkyries-valhalla#3"
+    }
   },
   {
     "id": "nidhogg",
@@ -1777,7 +1920,7 @@
     ],
     "groupe": "Creature",
     "role": "Dragon that gnaws at Yggdrasil's root",
-    "resume": "**Nidhogg** is a dragon who lives in the spring **Hvergelmir**, at the foot of **Yggdrasil**, along with more snakes than anyone can count. He gnaws at the World Tree's root and sucks the corpses of the dead.\n\nHe keeps up a long-distance shouting match with the eagle at the top of the tree, thanks to the squirrel **Ratatoskr**, who carries the insults. The *Voluspa* shows him flying over the land after **Ragnarok**, corpses in his wings.",
+    "resume": "A dragon lies under the world tree and chews at its root. He never stops. His name is **Nidhogg**.\n\nHe lives in the cold, in the spring **Hvergelmir** at the foot of **Yggdrasil**, the tree that holds the worlds, with more snakes around him than anyone can count. He also sucks the bodies of the dead.\n\nHe has an enemy, an eagle at the very top of the tree. They are too far apart to shout, so a squirrel, **Ratatoskr**, runs up and down with their insults. An old poem, the Voluspa, shows Nidhogg again after **Ragnarok**, the last battle, flying over the land with corpses in his wings.",
     "attributs": [
       "Teeth that gnaw at a root"
     ],
@@ -1802,7 +1945,11 @@
         "type": "game",
         "note": "The Clan of the Dragon is named after Nidhogg, the dragon gnawing at Yggdrasil's roots, and is built around sacrificing units for power: a dark clan for a dark creature."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-yggdrasil#4",
+      "2": "histoire-ratatosk"
+    }
   },
   {
     "id": "ratatosk",
@@ -1812,7 +1959,7 @@
     ],
     "groupe": "Creature",
     "role": "Messenger squirrel of Yggdrasil",
-    "resume": "**Ratatoskr** is a squirrel who runs up and down **Yggdrasil** all day. His job: carrying insults between the eagle at the top of the tree and the dragon **Nidhogg** at the bottom.\n\nHe stirs up trouble by repeating what each one says about the other, and in a tree that size, that is a full-time job. A tiny character, but a reminder that everything in the World Tree is connected, even the gossip.",
+    "resume": "What do you do if you want to insult someone who is very far away? You need **Ratatoskr**.\n\nHe is a squirrel, and he lives on **Yggdrasil**, the huge tree that holds the worlds. An eagle sits at the top. The dragon **Nidhogg** gnaws at the bottom. They cannot reach each other, so the squirrel runs down with the eagle's words, then all the way up with the dragon's answer. None of it is kind, and it keeps the quarrel going.\n\nNobody has written down a single word of what they say. Ratatoskr is still running.",
     "attributs": [
       "A bushy tail",
       "Insults to deliver"
@@ -1848,7 +1995,10 @@
         "type": "game",
         "note": "The Clan of the Squirrel is named after Ratatoskr and is devoted to gathering food and cooking meals: a peaceful job for the gossiping squirrel of Yggdrasil."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-ratatosk"
+    }
   },
   {
     "id": "kvasir",
@@ -1856,7 +2006,7 @@
     "autres_noms": [],
     "groupe": "Other",
     "role": "A being of great wisdom, born from the Aesir-Vanir truce",
-    "resume": "**Kvasir** is born when the Aesir and the Vanir make peace: to seal the truce, both sides spit into a vat, and the gods shape a man from it. That is Snorri's Edda; the Ynglinga saga instead makes him one of the Vanir, sent over as a hostage. He is so wise that no question can stump him.\n\nTwo dwarves, **Fjalar** and **Galar**, murder him and mix his blood with honey. The result is the **mead of poetry**: anyone who drinks it becomes a poet or a scholar. The dwarves tell the gods that Kvasir choked on his own intelligence.",
+    "resume": "**Kvasir** was made out of spit. Two families of gods, the Aesir and the Vanir, had been at war. To seal the peace they all spat into one vat, and from that they shaped a man.\n\nThat is how Snorri, who wrote down many Norse myths, tells it. His Ynglinga saga says instead that Kvasir was one of the Vanir, sent over as a hostage. Either way he is so wise that no question can stump him.\n\nTwo dwarves, **Fjalar** and **Galar**, kill him and mix his blood with honey. This makes the **mead of poetry**: whoever drinks it becomes a poet or a scholar. The dwarves tell the gods that Kvasir choked on his own cleverness.",
     "attributs": [
       "Blood that became mead"
     ],
@@ -1885,7 +2035,11 @@
         "type": "game",
         "note": "In the Jotunheim dream, Odin (as Havi) steals a precious magical mead from the giant Suttungr, guarded by Gunnlod, and (spoiler) must fight Suttungr to escape. This follows Odin's theft of the mead made from Kvasir's blood, though the game puts Loki at Suttungr's side."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-ases-vanes#5",
+      "2": "histoire-hydromel-poesie"
+    }
   },
   {
     "id": "brokk-eitri",
@@ -1895,7 +2049,7 @@
     ],
     "groupe": "Dwarf",
     "role": "The dwarf smiths who forged Mjolnir",
-    "resume": "**Brokk** and **Eitri** (also called **Sindri**) are dwarf smiths. **Loki** bets his own head that they cannot outdo the treasures made by the sons of Ivaldi. They forge the golden boar **Gullinbursti**, the ring **Draupnir** and the hammer **Mjolnir**.\n\nLoki, turned into a fly, stings Brokk on the eyelid to ruin the work, which is why Mjolnir's handle came out a little short. The gods still declare the dwarves the winners. Brokk cannot take Loki's head, since the neck was not part of the bet, so he sews his lips shut instead.",
+    "resume": "The hammer of Thor has a short handle, and there is a reason. While it was being made, **Loki** turned into a fly and stung one of the smiths on the eyelid.\n\nThe smiths are two dwarf brothers, **Brokk** and **Eitri**, also called **Sindri**. Loki, the trickster of the gods, had bet his own head that they could not beat the treasures of other dwarves. Eitri worked the forge while Brokk blew the bellows. They made the golden boar **Gullinbursti**, the ring **Draupnir** and the hammer **Mjolnir**.\n\nThe gods said the brothers had won. Loki answered that his neck was not part of the bet, so Brokk could not cut off his head. Brokk sewed his lips shut instead.",
     "attributs": [
       "A forge",
       "Mjolnir, Draupnir, Gullinbursti"
@@ -1935,7 +2089,10 @@
         "type": "book",
         "note": "'The Treasures of the Gods' retells the bet, the fly and the sewn lips almost exactly as Snorri does."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-tresors-nains"
+    }
   },
   {
     "id": "angrboda",
@@ -1945,7 +2102,7 @@
     ],
     "groupe": "Giant",
     "role": "Giantess, mother of Fenrir, Jormungandr and Hel",
-    "resume": "**Angrboda** is a giantess from **Jotunheim**. With **Loki**, she has three monstrous children: the wolf **Fenrir**, the serpent **Jormungandr** and **Hel**. Her name is usually translated 'she who brings grief', which proves accurate.\n\nThe gods learn from prophecies that these children will bring them great harm. So they take them away and deal with each one.",
+    "resume": "**Angrboda** has three children, and none of them looks like a nice baby: a wolf, a serpent and a daughter who is half like a corpse.\n\nShe is a giantess from **Jotunheim**, the land of the giants. The father is **Loki**, the trickster who lives among the gods. The children are the wolf **Fenrir**, the serpent **Jormungandr** and **Hel**. Their mother's name is usually translated \"she who brings grief\".\n\nThe gods learn from prophecies, words about the future, that the three will do them great harm. So they take the children away. The serpent goes into the sea, Hel is sent to rule the dead and the wolf is kept under their eyes.",
     "attributs": [
       "Three monstrous children"
     ],
@@ -1980,7 +2137,10 @@
         "type": "game",
         "note": "In the Jotunheim dream, Odin (as Havi) must win the favour of Angrboda in the Iron Wood to learn about the mead of the giants. Placing her in the Iron Wood fits the sources' giantess of Jarnvid."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-fenrir-enchaine"
+    }
   },
   {
     "id": "farbauti",
@@ -1988,7 +2148,7 @@
     "autres_noms": [],
     "groupe": "Giant",
     "role": "Giant, Loki's father",
-    "resume": "**Farbauti** is a giant and **Loki's** father. His name is usually read as 'cruel striker'. His wife is **Laufey**.\n\nSnorri calls Loki 'son of Farbauti', and that is about all we know of him. He exists almost entirely as a name attached to his famous son.",
+    "resume": "**Farbauti** is known for one thing: he is **Loki's** father.\n\nHe is a giant, married to **Laufey**, and their son is the cunning trickster who lives among the gods and causes them so much trouble. The name Farbauti is usually read as \"cruel striker\".\n\nSnorri, who wrote down many Norse myths, calls Loki \"son of Farbauti\", and that is about all we know of him.",
     "attributs": [
       "A name meaning 'cruel striker'"
     ],
@@ -2016,7 +2176,10 @@
         "type": "game",
         "note": "(spoiler) The giants' name for Kratos is Farbauti, which makes him the father of Atreus/Loki, just as Farbauti is Loki's father in the sources."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-loki#1"
+    }
   },
   {
     "id": "laufey",
@@ -2026,7 +2189,7 @@
     ],
     "groupe": "Giant",
     "role": "Loki's mother",
-    "resume": "**Laufey** is **Loki's** mother, and her husband is the giant **Farbauti**. The poets often call Loki 'son of Laufey'. Her other name is **Nal**.\n\nWe know almost nothing else about her, except that she brought into the world the most troublesome guest the gods ever had.",
+    "resume": "The poets often call Loki \"son of **Laufey**\". It is unusual to be named after your mother, and it is nearly all the fame she gets.\n\nShe is **Loki's** mother. He is the trickster who helps the gods and then ruins their day. Her husband is the giant **Farbauti**. She also has another name, **Nal**.\n\nWe know almost nothing else about her, except that she brought into the world the most troublesome guest the gods ever had.",
     "attributs": [
       "Another name: Nal"
     ],
@@ -2059,7 +2222,10 @@
         "type": "film",
         "note": "Laufey (Colm Feore) is the male king of the Frost Giants and Loki's biological father. The sources make Laufey Loki's mother."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-loki#1"
+    }
   },
   {
     "id": "magni",
@@ -2067,7 +2233,7 @@
     "autres_noms": [],
     "groupe": "Aesir",
     "role": "Thor's son, mighty from birth",
-    "resume": "**Magni** is the son of **Thor** and the giantess **Jarnsaxa**. After Thor kills the giant **Hrungnir**, the giant's huge leg lies across Thor's neck, and no god can shift it. Magni, just three nights old, lifts it off with ease.\n\nThor rewards him with the horse **Gullfaxi**. Magni survives **Ragnarok** with his brother **Modi**, and the two inherit **Mjolnir**.",
+    "resume": "A giant's leg is lying across Thor's neck, and no god can move it. Then **Magni** walks up and lifts it off. He is three nights old.\n\nHe is the son of **Thor** and the giantess **Jarnsaxa**. The leg belonged to **Hrungnir**, a giant with a head and a heart of stone, whom Thor had just killed in a duel. Thor rewards the baby with the giant's horse, **Gullfaxi**.\n\nMagni is still there after **Ragnarok**, the last battle, when his father is dead. He and his brother **Modi** inherit **Mjolnir**, the hammer.",
     "attributs": [
       "Prodigious strength",
       "The horse Gullfaxi"
@@ -2093,7 +2259,11 @@
         "type": "game",
         "note": "Magni, a sword-wielding son of Thor, serves Baldur and is killed by Kratos. In the myths Magni survives Ragnarok and inherits Mjolnir."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-thor-hrungnir",
+      "2": "lecon-monde-apres#2"
+    }
   },
   {
     "id": "modi",
@@ -2103,7 +2273,7 @@
     ],
     "groupe": "Aesir",
     "role": "Thor's son, whose name means 'wrath' or 'courage'",
-    "resume": "**Modi** is a son of **Thor**. His name means something like 'wrath' or 'courage'.\n\nHe survives **Ragnarok** with his brother **Magni**. Together they inherit **Mjolnir**, their father's hammer, and live on in the renewed world.",
+    "resume": "**Modi** inherits the most famous hammer in the north, but only after the end of the world.\n\nHe is a son of **Thor**, the thunder god, and his name means something like \"wrath\" or \"courage\". At **Ragnarok**, the last battle, Thor kills the giant serpent and then dies of its poison.\n\nModi and his brother **Magni** survive. They get **Mjolnir**, their father's hammer, and live on in the new world.",
     "attributs": [
       "Mjolnir, inherited"
     ],
@@ -2128,7 +2298,10 @@
         "type": "game",
         "note": "Modi, Thor's mace-wielding son, fights Kratos alongside Magni and is (spoiler) killed by Atreus. In the myths he survives Ragnarok and inherits Mjolnir."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-monde-apres#2"
+    }
   },
   {
     "id": "garm",
@@ -2138,7 +2311,7 @@
     ],
     "groupe": "Creature",
     "role": "Monstrous hound bound at Gnipahellir",
-    "resume": "**Garm** is a monstrous hound who howls before the cave **Gnipahellir**. He is chained, but at **Ragnarok** the chain snaps.\n\nThen he fights **Tyr**, and the two kill each other. Snorri calls him the worst of monsters, and a hound with a blood-soaked chest bays at Odin on his way to the underworld in *Baldrs draumar*.",
+    "resume": "In front of a cave called **Gnipahellir** there is a dog on a chain, howling. This is **Garm**, and you should hope the chain is good.\n\nSnorri, who wrote down many myths, calls him the worst of monsters. In an old poem, Baldrs draumar, a hound with a bloody chest barks at Odin as he rides down to the land of the dead. Many readers take it to be Garm.\n\nThe chain snaps at **Ragnarok**, the last battle. Garm meets **Tyr**, the god of courage, and they kill each other.",
     "attributs": [
       "A terrible howl",
       "A blood-stained chest"
@@ -2169,7 +2342,11 @@
         "type": "game",
         "note": "Senua must defeat the beast Garm at the gates of Helheim, a good match for the hound of the sources who guards the way to Hel."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-road-to-hel#2",
+      "2": "lecon-ragnarok#3"
+    }
   },
   {
     "id": "ask-embla",
@@ -2179,7 +2356,7 @@
     ],
     "groupe": "Human",
     "role": "The first man and the first woman",
-    "resume": "**Ask** and **Embla** are the first humans. In Snorri's telling (the Voluspa names Odin, Hoenir and Lodur), the three sons of **Borr** find them on the seashore as two lifeless tree trunks, with no fate of their own.\n\nThe first brother gives them breath and life; the second, mind and movement; the third, a face, speech, hearing and sight. They are given **Midgard** to live in, and every human descends from them.",
+    "resume": "The first man and woman started as two trees lying on a beach. Three gods picked them up and made them alive.\n\nTheir names are **Ask**, which means \"ash tree\", and **Embla**, which nobody is quite sure about. According to Snorri, who wrote down many myths, the three gods are the sons of **Borr**, Odin and his brothers. An old poem, the Voluspa, names Odin, Hoenir and Lodur.\n\nThe first gave them breath and life. The second gave them a mind and movement. The third gave them a face, speech, hearing and sight. Then they got clothes and a home, **Midgard**, the world of humans. Every human being comes from those two.",
     "attributs": [
       "Two tree trunks found on the shore"
     ],
@@ -2203,7 +2380,10 @@
         "type": "game",
         "note": "The whole game is a war between two kingdoms named Askr and Embla, after the first man and woman. The names are borrowed; the story has nothing to do with the creation myth."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-ask-embla"
+    }
   },
   {
     "id": "skoll-hati",
@@ -2213,7 +2393,7 @@
     ],
     "groupe": "Creature",
     "role": "The two wolves that chase the sun and moon",
-    "resume": "**Skoll** and **Hati** are two wolves. Skoll chases **Sol**, the sun, and Hati chases **Mani**, the moon, both hoping to devour them. That is why the sun and moon race across the sky.\n\nAt **Ragnarok** the wolves finally catch them and swallow sun and moon. The stars vanish from the sky, the earth shakes, and the great battle can begin.",
+    "resume": "The sun moves fast because a wolf is chasing her. The moon has the same problem.\n\nThe wolves are called **Skoll** and **Hati**. Skoll runs after **Sol**, the sun, who is a woman in these stories. Hati is after **Mani**, the moon. Both wolves want to swallow what they chase. So every single day is a hunt, and so far the lights have escaped.\n\nAt **Ragnarok**, the last battle, the wolves finally catch up. They swallow the sun and the moon, the stars vanish and the earth shakes. The great fight can begin.",
     "attributs": [
       "An endless chase across the sky"
     ],
@@ -2232,7 +2412,11 @@
       "Snorri's Edda, Gylfaginning ch. 11-12, 51",
       "Poetic Edda, Grimnismal st. 39"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "histoire-soleil-lune-loups",
+      "2": "lecon-ragnarok#1"
+    }
   },
   {
     "id": "sigmund",
@@ -2242,7 +2426,7 @@
     ],
     "groupe": "Human",
     "role": "Volsung hero who alone could draw Odin's sword",
-    "resume": "**Sigmund** is the son of King **Volsung** and the twin brother of **Signy**. At his sister's wedding he is the only man who can pull the sword that a one-eyed stranger drove into the tree Barnstokkr. He survives the ambush of King Siggeir and a she-wolf, and with his son Sinfjotli he takes revenge by burning Siggeir's hall.\n\nIn old age he falls in battle against King Lyngvi, when **Odin**'s spear shatters his sword. His wife Hjordis keeps the pieces for their unborn son, **Sigurd**, who will have them reforged as Gram.",
+    "resume": "A one-eyed stranger drives a sword into a tree in the middle of a wedding. Every man tries to pull it out. Only **Sigmund** can.\n\nHe is the son of King **Volsung** and the twin brother of **Signy**, the bride. Her husband, King Siggeir, later ambushes the family. Sigmund is left in the forest, chained to a log, with a she-wolf coming at him. He escapes, and with his son **Sinfjotli** he burns Siggeir's hall.\n\nIn old age he fights King Lyngvi. **Odin** steps in, and the sword breaks on his spear. Sigmund falls. His wife Hjordis saves the pieces for their unborn son, **Sigurd**, who will have them made into a new sword, Gram.",
     "attributs": [
       "The sword from the tree Barnstokkr",
       "A wolfskin, worn with Sinfjotli"
@@ -2271,7 +2455,12 @@
         "type": "music",
         "note": "Siegmund is the hero of the second Ring opera. He pulls a sword out of a tree at Sieglinde's wedding, and Wotan shatters it in his last fight, as Odin does here. Wagner makes him Wotan's own son and Sieglinde his twin, his lover and the wife of his enemy Hunding."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-sword-in-barnstokkr",
+      "1": "lecon-volsungs#3",
+      "2": "lecon-volsungs#4"
+    }
   },
   {
     "id": "signy",
@@ -2281,7 +2470,7 @@
     ],
     "groupe": "Human",
     "role": "Volsung princess who plots revenge for her family",
-    "resume": "**Signy** is the twin sister of **Sigmund**. Her father marries her off to King Siggeir, whom she cannot stand. When Siggeir betrays and kills her family, she saves Sigmund by sending honey to the forest.\n\nShe will do anything to bring Siggeir down, even something shocking: she bears a son by Sigmund to raise a pure Volsung avenger. When the hall is burned, she walks into the flames to die with her husband. She is one of the fiercest women in the sagas.",
+    "resume": "**Signy** is made to marry a king she cannot stand, and she spends years getting her revenge on him.\n\nShe is the daughter of King Volsung and the twin of **Sigmund**. Her husband, Siggeir, betrays her family and has them killed. Signy saves Sigmund with honey: a servant smears it on his face and in his mouth, and when a she-wolf licks it, he bites out her tongue and gets free.\n\nTo raise an avenger who is Volsung on both sides, she does something shocking: she has a son with her own brother. When at last her brother and her son set Siggeir's hall on fire, she walks into the flames and dies with the husband she hated.",
     "attributs": [
       "Honey used to free Sigmund",
       "A will that never bends"
@@ -2306,7 +2495,11 @@
         "type": "music",
         "note": "Sieglinde is a close echo: she is forced to marry Hunding, meets her twin Siegmund and draws strength from him. (spoiler) She is the mother of Siegfried. In the saga Sigurd's mother is Hjordis, not Signy, and Signy's husband is Siggeir."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-volsungs#3",
+      "2": "lecon-volsungs#4"
+    }
   },
   {
     "id": "sigurd",
@@ -2317,7 +2510,7 @@
     ],
     "groupe": "Human",
     "role": "Dragon-slayer, the greatest hero of the North",
-    "resume": "**Sigurd** is the posthumous son of **Sigmund**, raised by the smith **Regin**. With the sword **Gram**, reforged from his father's shards, he kills the dragon **Fafnir** from a pit, tastes the heart and understands the birds. He takes the cursed gold and the ring Andvaranaut.\n\nOn a mountain he wakes the valkyrie **Brynhild** and they promise to marry, but a drink makes him forget her. He marries **Gudrun**, wins Brynhild for Gunnar in disguise, and dies by Guttorm's sword when the trick comes out.",
+    "resume": "**Sigurd** is cooking a dragon's heart. He burns his finger, puts it in his mouth and suddenly understands what the birds are saying. They say that the man sleeping nearby plans to betray him.\n\nHe is the son of **Sigmund**, born after his father's death, and the smith **Regin** raised him. With **Gram**, the sword made from his father's broken one, he killed the dragon **Fafnir** and took its cursed gold, with a cursed ring called Andvaranaut.\n\nHe promises to marry **Brynhild**, a valkyrie, but a magic drink makes him forget her, and he marries **Gudrun**. Then he takes the shape of her brother Gunnar, rides through fire and wins Brynhild for him. When the trick comes out, he is killed by Guttorm, Gudrun's younger brother.",
     "attributs": [
       "The sword Gram",
       "The horse Grani",
@@ -2361,7 +2554,11 @@
         "type": "book",
         "note": "Two long poems in the verse of the Eddas, based on the Old Norse sources and published after Tolkien's death. They tell Sigurd's and Gudrun's parts of the saga."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-fafnirs-heart",
+      "2": "histoire-ring-of-fire"
+    }
   },
   {
     "id": "regin",
@@ -2371,7 +2568,7 @@
     ],
     "groupe": "Dwarf",
     "role": "Smith who raised Sigurd and plotted to use him",
-    "resume": "**Regin** is a smith with a grudge. His brother **Otr** was killed by the gods, and the gold paid for it ended up with his brother **Fafnir**, who killed their father and turned into a dragon. Regin cannot kill Fafnir himself.\n\nSo he fosters **Sigurd**, tells him the story and forges the sword **Gram**. After Sigurd kills the dragon, Regin drinks the blood and asks for the heart, but the birds warn the hero. Sigurd cuts off his head.",
+    "resume": "**Regin** wants a dragon dead, and the dragon is his own brother. He cannot do it himself, so he raises a boy who can.\n\nRegin is a very skilled smith. The gods once killed his brother **Otr** by accident and paid for the death in gold. His other brother, **Fafnir**, killed their father for that gold, drove Regin away and became a dragon on top of it.\n\nSo Regin fosters **Sigurd** and forges him the sword **Gram**. When the dragon is dead, Regin drinks its blood and asks Sigurd to roast its heart. The birds warn Sigurd that Regin means to betray him. Sigurd cuts off his head.",
     "attributs": [
       "A smith's hammer and anvil",
       "The reforged sword Gram"
@@ -2402,7 +2599,11 @@
         "type": "music",
         "note": "Mime, the dwarf who raises Siegfried and wants the dragon's gold for himself, is Wagner's version of Regin. He is Alberich's brother, not the dragon's."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-rancon-otr",
+      "2": "histoire-fafnirs-heart"
+    }
   },
   {
     "id": "fafnir",
@@ -2413,7 +2614,7 @@
     ],
     "groupe": "Creature",
     "role": "Dragon who guards the cursed gold on Gnita Heath",
-    "resume": "**Fafnir** is the son of Hreidmar, a man skilled in magic. When the gods paid Hreidmar a ransom for his son **Otr**, Fafnir killed his father for the gold and the cursed ring. He took the gold to Gnita Heath and lay down on it, and greed turned him into a dragon.\n\n**Sigurd** kills him from a pit beneath the path. Dying, Fafnir warns that the gold brings death, and he speaks of the Norns and the end of the world. His heart gives Sigurd the knowledge of birds.",
+    "resume": "**Fafnir** was not born a dragon. He started as a man with a father, two brothers and a great love of gold.\n\nHis father was **Hreidmar**, a man skilled in magic. When the gods killed his brother **Otr**, they paid his father for him with a heap of gold and a cursed ring. Fafnir killed his father to get it all. He carried it to Gnita Heath, lay down on it, and greed turned him into a dragon.\n\n**Sigurd** waits for him in a pit under his path and drives a sword into his heart. Dying, Fafnir warns that the gold brings death, and talks about the Norns, who decide fate, and the end of the world. Whoever tastes his heart understands birds.",
     "attributs": [
       "A dragon's body and venom",
       "The helmet of terror",
@@ -2456,7 +2657,11 @@
         "type": "game",
         "note": "Fafnir is one of the many mythological beings the player can recruit, a long-running tradition of the Megami Tensei series. It only borrows the name."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-rancon-otr",
+      "2": "lecon-sigurd-fafnir#3"
+    }
   },
   {
     "id": "brynhild",
@@ -2468,7 +2673,7 @@
     ],
     "groupe": "Other",
     "role": "Valkyrie punished by Odin, tragic heroine of the saga",
-    "resume": "**Brynhild** is a valkyrie who lets the wrong king win a battle. **Odin** pricks her with the sleep-thorn and rings her mountain with fire, and decrees that she must marry. She swears to marry only a man who fears nothing, and **Sigurd** is the man who wakes her.\n\nShe teaches him runes and they promise to marry. When Sigurd, forgetful, wins her for **Gunnar** by riding through the flames in disguise, she is bound to the wrong husband. The truth shatters her: she has Sigurd killed, and dies on his pyre.",
+    "resume": "**Brynhild** will only marry a man who is afraid of nothing. She lives behind a ring of fire, so the test is easy to set up.\n\nShe was a valkyrie, one of the warrior women who choose the dead. She let the wrong king win a battle, so **Odin** put her into a magic sleep with a sleep-thorn and said she must marry. **Sigurd** woke her. She taught him runes, and they promised to marry each other.\n\nThen Sigurd forgot her. He rode through the flames looking, by magic, like **Gunnar**, the brother of his new wife, and won her for him. So she married the wrong man without knowing what had happened. When she found out, she had Sigurd killed, and then she stabbed herself and asked to be burned beside him.",
     "attributs": [
       "A valkyrie's armor",
       "The sleep-thorn",
@@ -2505,7 +2710,11 @@
         "type": "comic",
         "note": "The valkyrie Brunhilde persuades the gods to hold a tournament that could save humanity, and leads the human side. The name and the valkyrie are the only things shared with the sagas."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-brynhild#1",
+      "2": "histoire-ring-of-fire"
+    }
   },
   {
     "id": "gudrun",
@@ -2516,7 +2725,7 @@
     ],
     "groupe": "Human",
     "role": "Sigurd's widow and Atli's avenger",
-    "resume": "**Gudrun** is the daughter of King Gjuki and Grimhild. She marries **Sigurd** after her mother's potion makes him forget Brynhild. She is the one who, in a rage at the river, shows Brynhild the ring and reveals the trick that leads to Sigurd's death.\n\nHer family then forces her to marry **Atli**, who kills her brothers for the gold. Gudrun takes a terrible revenge: she kills her own sons by Atli and then Atli himself, and burns his hall. Her story goes on, but this is its darkest chapter.",
+    "resume": "**Gudrun's** husband is killed by her own family, and it starts with a quarrel she has with another woman while washing her hair in a river.\n\nShe is the daughter of King Gjuki and Grimhild. She marries **Sigurd** after her mother's magic drink makes him forget Brynhild, the woman he had promised to marry. It was Sigurd who later won Brynhild for Gudrun's brother Gunnar, by taking the brother's shape. In her rage at the river, Gudrun shows Brynhild the ring that proves it. Brynhild has Sigurd killed.\n\nHer family then forces her to marry **Atli**, king of the Huns, who kills her brothers to get their gold. Her revenge is terrible. She kills her own sons by Atli, then Atli himself, and burns his hall. Her story goes on, but this is its darkest chapter.",
     "attributs": [
       "Fafnir's heart, which she once tasted",
       "The ring Andvaranaut"
@@ -2550,7 +2759,11 @@
         "type": "music",
         "note": "Her counterpart is Gutrune, Gunther's sister, who marries Siegfried after he drinks a potion that makes him forget Brunnhilde. She is a much smaller part than the saga's Gudrun, who ends up the avenger of her family."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-brynhild#4",
+      "2": "histoire-gudrun-revenge"
+    }
   },
   {
     "id": "gunnar",
@@ -2561,7 +2774,7 @@
     ],
     "groupe": "Human",
     "role": "King of the Gjukings, Brynhild's husband by trickery",
-    "resume": "**Gunnar** is a son of King Gjuki, brother of **Gudrun** and sworn brother of **Sigurd**. He cannot ride through Brynhild's fire, so Sigurd does it in his shape and wins her for him.\n\nBrynhild's fury and his own jealousy lead him to have Sigurd killed. Later **Atli** invites him to a feast, tries to force the gold's hiding place out of him and throws him into a pit of snakes, where Gunnar plays a harp (with his toes, in some versions) until a last snake bites him.",
+    "resume": "**Gunnar** won his wife by cheating. The man who came to ask for her hand looked exactly like him, but it was somebody else.\n\nHere is what happened. Gunnar is a son of King Gjuki, brother of **Gudrun** and sworn brother of the hero **Sigurd**. He wants to marry **Brynhild**, a warrior woman who will only take the man who rides through the ring of fire around her hall. Gunnar tries and cannot do it. So Sigurd changes shape by magic, rides through the flames looking like Gunnar, and wins her for him.\n\nIt works, until she finds out. Brynhild is furious, Gunnar is jealous, and he has Sigurd killed. Later King **Atli** invites him to a feast and wants to know where the gold is hidden. Gunnar says nothing. He is thrown into a pit of snakes, and there he plays the harp, with his toes in some versions, until the last snake bites him.",
     "attributs": [
       "A harp, played with his toes",
       "The gold of the Rhine"
@@ -2589,7 +2802,11 @@
         "type": "music",
         "note": "Gunther, king of the Gibichungs, plays the same part: he wins Brunnhilde by trickery, with Siegfried in disguise, and goes along with Siegfried's murder. Wagner makes the killer his half-brother Hagen, not his younger brother."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-ring-of-fire",
+      "2": "histoire-gudrun-revenge"
+    }
   },
   {
     "id": "atli",
@@ -2600,7 +2817,7 @@
     ],
     "groupe": "Human",
     "role": "King of the Huns, Gudrun's second husband and Brynhild's brother",
-    "resume": "**Atli** is a rich and greedy king of the Huns and, according to the Volsunga saga, the brother of **Brynhild**. He marries **Gudrun** and then lures her brothers to his hall to get Fafnir's gold.\n\nHe has Gunnar thrown into a snake pit and Hogni's heart cut out. Gudrun's revenge is horrible: she kills Atli's sons, serves him their hearts and stabs him in his bed. Atli is usually thought to be based on the historical Attila.",
+    "resume": "**Atli** invited his wife's two brothers, Gunnar and Hogni, to a feast. He wanted their gold, and he was ready to kill them for it.\n\nHe is a rich and greedy king of the Huns. The Volsunga saga also makes him the brother of **Brynhild**. His wife is **Gudrun**, Sigurd's widow. The gold is the cursed treasure that came from the dragon Fafnir. When the guests arrive, Atli has Hogni's heart cut out and has Gunnar thrown into a pit of snakes. He never gets the gold.\n\nGudrun makes him pay. She kills his sons, serves him their hearts and then stabs him in his bed. Atli is usually thought to be based on **Attila**, the real king of the Huns.",
     "attributs": [
       "The hoard he wants",
       "A hall that goes up in flames"
@@ -2622,7 +2839,10 @@
       "Poetic Edda, Atlakvida, Atlamal",
       "Volsunga saga, ch. 31-39"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "histoire-gudrun-revenge"
+    }
   },
   {
     "id": "volund",
@@ -2634,7 +2854,7 @@
     ],
     "groupe": "Other",
     "role": "Master smith, prince of the elves",
-    "resume": "**Volund** is a smith so gifted that the poem calls him a prince of the elves. He lives in the Wolf Dales with two brothers and a swan-maiden wife, who flies away. When he stays behind, forging rings, King **Nidud** has him captured and hamstrung, and puts him on an island to work as his private jeweller.\n\nVolund kills Nidud's two sons, makes gifts of their skulls, eyes and teeth, and leaves the princess Bodvild carrying his child. Then he rises into the air and flies away, laughing. The poem never says how.",
+    "resume": "A king had **Volund** captured and had the sinews of his knees cut, so that the best smith alive could never walk away. Then he put him on a small island to make jewels.\n\nVolund is so gifted that an old poem calls him a prince of the elves. He lived in the Wolf Dales with his two brothers, and he had a wife, a swan maiden, half woman and half bird, until one day she flew away. He stayed behind, making rings and waiting for her. That is where King **Nidud's** men found him.\n\nHis revenge is horrible. He kills the king's two sons and turns their skulls, eyes and teeth into presents for the family. He leaves the princess Bodvild expecting his child. Then he rises into the air and flies away, laughing. The poem never says how.",
     "attributs": [
       "A smith's hammer",
       "Rings of red gold",
@@ -2671,7 +2891,11 @@
         "type": "book",
         "note": "In this fantasy duology, Weland the smith is the maker of the sword Eterne, which is central to the plot. The novels borrow the name and the idea of a legendary smith, not the Edda poem."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-volund#1",
+      "2": "histoire-volund-escape"
+    }
   },
   {
     "id": "hervor",
@@ -2682,7 +2906,7 @@
     ],
     "groupe": "Human",
     "role": "Shield-maiden who claimed the cursed sword Tyrfing",
-    "resume": "**Hervor** is the daughter of **Angantyr**, born after he died. She refuses to sew and learns to ride and fight instead. Dressed as a man under the name Hervard, she becomes a viking leader.\n\nWhen she learns who her father was, she sails to the haunted island of Samsey, calls up his ghost at sunset and demands his sword **Tyrfing**. He warns her of the curse. She takes it anyway, and later marries and has a son, Heidrek.",
+    "resume": "At night, on an island where the graves are burning, a young woman shouts at her dead father to wake up. She wants his sword. She is **Hervor**.\n\nHer father, **Angantyr**, died before she was born. She would not sew. She learned to ride and fight, dressed as a man, took the name Hervard and became a viking leader.\n\nWhen she found out who her father was, she sailed to the island of Samsey. His ghost warned her that the sword **Tyrfing** carries a curse that will harm her family. She took it anyway. Later she married and had a son, Heidrek.",
     "attributs": [
       "The sword Tyrfing",
       "A man's armor and name",
@@ -2709,7 +2933,11 @@
         "type": "music",
         "note": "A Swedish opera that adapts the Hervor section of the saga, with Hervor as its lead character."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-waking-of-angantyr",
+      "2": "lecon-hervor-tyrfing#4"
+    }
   },
   {
     "id": "angantyr",
@@ -2719,7 +2947,7 @@
     ],
     "groupe": "Human",
     "role": "Berserker whose ghost gave up the sword Tyrfing",
-    "resume": "**Angantyr** is the eldest of the twelve sons of the berserker **Arngrim**, who inherits the cursed sword **Tyrfing**. When Ingeborg chooses the hero Hjalmar over him, he challenges Hjalmar to a duel. All twelve brothers fall on the island of Samsey, and Hjalmar dies too.\n\nHe is buried in a burning mound with the sword. Years later his daughter **Hervor** wakes him and demands Tyrfing. He warns her that the sword is cursed, then gives it up, and tells her she will bear a son who will carry it.",
+    "resume": "**Angantyr** is dead and buried when his daughter comes to shout at him. She wants the sword that lies with him.\n\nHe was the eldest of the twelve sons of **Arngrim**, a berserker, a warrior famous for his rage, and he got the cursed sword **Tyrfing** from him. A woman called Ingeborg chose the hero Hjalmar over him, so Angantyr challenged Hjalmar to a duel on the island of Samsey. All twelve brothers died there, and Hjalmar did too.\n\nAngantyr lies in a mound where fires burn. Years later, **Hervor** wakes him. He warns her about the curse, then gives up the sword. He also tells her that she will have a son who will carry it.",
     "attributs": [
       "Tyrfing, buried with him",
       "A burning grave mound"
@@ -2741,7 +2969,11 @@
       "Hervarar saga ok Heidreks, ch. 2-5",
       "Hervararkvida (The Waking of Angantyr)"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "lecon-hervor-tyrfing#2",
+      "2": "histoire-waking-of-angantyr"
+    }
   },
   {
     "id": "frodi",
@@ -2752,7 +2984,7 @@
     ],
     "groupe": "Human",
     "role": "King of Denmark in the golden age of peace",
-    "resume": "**Frodi** is a legendary king of Denmark from the Skjoldung family, a great-grandson of Odin in Snorri's account. In his days nobody robs or kills, and a gold ring can lie on the open road.\n\nHe owns the magic mill **Grotti** and puts two slaves to work at it, **Fenja and Menja**, without letting them rest. They are giants, and they grind out the army that kills him.",
+    "resume": "In King **Frodi's** days, you could drop a gold ring on an open road and find it still there. Nobody stole, and nobody killed.\n\nHe is a legendary king of Denmark, of the Skjoldung family, and Snorri, who wrote down many myths, makes him a great-grandson of Odin. He owns a magic mill called **Grotti**, which grinds out whatever you ask for. The stones are too heavy for his people, so he buys two slaves, **Fenja and Menja**.\n\nHe never asks who they are. They are giants, and he will not let them rest. So one night, while he sleeps, they grind out an army, led by a sea king called Mysing, and Frodi is killed.",
     "attributs": [
       "The magic mill Grotti",
       "The Peace of Frodi"
@@ -2772,7 +3004,11 @@
       "Grottasongr",
       "Snorri's Edda, Skaldskaparmal"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "0": "lecon-frodi-grotti#1",
+      "2": "histoire-why-the-sea-is-salt"
+    }
   },
   {
     "id": "fenja-menja",
@@ -2783,7 +3019,7 @@
     ],
     "groupe": "Giant",
     "role": "Two enslaved giants who turn the magic mill",
-    "resume": "**Fenja and Menja** are two giant women, kin of Hrungnir and Thjazi. King **Frodi** buys them in Sweden as slaves and sets them to turn the mill Grotti, which grinds out anything it is asked for.\n\nHe lets them sleep no longer than a song. So they sing, and their song, the poem **Grottasongr**, grinds an army against him. In Snorri's version the sea-king Mysing then takes them, and they grind salt until his ship sinks.",
+    "resume": "Two women turn a millstone day and night, and their owner will not let them sleep longer than it takes to sing a song. So they sing one.\n\nTheir names are **Fenja and Menja**. They are giants, relatives of **Hrungnir** and **Thjazi**, two giants who gave the gods trouble. King **Frodi** bought them in Sweden as slaves and set them to work at **Grotti**, a magic mill that grinds out anything it is asked for.\n\nFirst they grind gold and peace for him. Then their song, an old poem called **Grottasongr**, grinds an army against him. Snorri, who wrote down many myths, adds that a sea king, **Mysing**, carries them off. He has them grind salt until his ship sinks.",
     "attributs": [
       "The mill Grotti",
       "The Song of Grotti"
@@ -2809,7 +3045,10 @@
         "type": "book",
         "note": "Rydberg's poem uses the mill of the two giants as a picture of modern factories. It keeps the exhausted workers and changes the king into the power of money."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-why-the-sea-is-salt"
+    }
   },
   {
     "id": "gefjon",
@@ -2820,7 +3059,7 @@
     ],
     "groupe": "Aesir",
     "role": "Goddess who ploughed the island of Zealand out of Sweden",
-    "resume": "**Gefjon** is a goddess of the Aesir. King **Gylfi** of Sweden offers her as much land as four oxen can plough in a day and a night. She turns her four sons, whose father is a giant, into oxen, and tears loose a whole piece of his kingdom.\n\nShe drags it into the sea, where it becomes **Zealand**, the largest island of Denmark. In Ynglinga saga she then marries Skjold, son of Odin, and lives at Lejre. Snorri also says that women who die unmarried go to her.",
+    "resume": "**Gefjon** cut a large piece off Sweden with a plough and dragged it into the sea. It is still there.\n\nShe is a goddess of the Aesir. King **Gylfi** of Sweden offered her as much land as four oxen could plough in a day and a night. He took her for a simple woman on the road. She had four sons with a giant, and she turned them into oxen. They ploughed so deep that the land came loose. It became **Zealand**, the largest island of Denmark.\n\nThe Ynglinga saga says that she then married Skjold, a son of Odin, and lived at Lejre. Snorri, who wrote down many myths, adds that women who die unmarried go to her.",
     "attributs": [
       "A plough",
       "Four oxen who are her sons"
@@ -2841,7 +3080,10 @@
       "Ynglinga saga, ch. 5",
       "Poetic Edda, Lokasenna"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "histoire-gefjon-ploughs-zealand"
+    }
   },
   {
     "id": "helgi",
@@ -2851,7 +3093,7 @@
     ],
     "groupe": "Human",
     "role": "Hero loved by the valkyrie Sigrun",
-    "resume": "**Helgi** is a son of **Sigmund** and so a half-brother of Sigurd. The Norns shape his fate on the night he is born. At fifteen he kills King Hunding, and the valkyrie **Sigrun** chooses him.\n\nHe wins her in a battle where her father dies. Her brother Dag takes revenge with a spear lent by **Odin**. Helgi goes to Valhalla, but he comes back to his burial mound for one last night with her.",
+    "resume": "**Helgi** died, went to Valhalla, Odin's hall for fallen warriors, and then came back for one more night with his wife.\n\nHe is a son of **Sigmund**, so he is a half-brother of Sigurd the dragon slayer. The Norns, who decide fate, shape his life on the night he is born. At fifteen he kills King Hunding. Then **Sigrun**, a valkyrie, a warrior woman who rides through the air, chooses him. Later she saves his ships in a storm.\n\nTo win her as his wife he fights a battle in which her father dies. Her brother Dag wants revenge, and **Odin** lends him a spear. Dag kills Helgi with it.\n\nThat is how Helgi ends up in his burial mound, where Sigrun comes to him.",
     "attributs": [
       "A fleet of warships",
       "A burial mound with an open door"
@@ -2873,7 +3115,11 @@
       "Poetic Edda, Helgakvida Hundingsbana I and II",
       "Volsunga saga, ch. 8-9"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "lecon-helgi-sigrun#3",
+      "3": "histoire-helgis-ride"
+    }
   },
   {
     "id": "sigrun",
@@ -2883,7 +3129,7 @@
     ],
     "groupe": "Other",
     "role": "Valkyrie who chose Helgi and cursed his killer",
-    "resume": "**Sigrun** is a king's daughter and a valkyrie who rides through the air. Her father promises her to Hodbrodd, whom she despises, so she goes to find **Helgi** and asks him to fight for her. She protects his ships in the storm.\n\nThe victory costs her a father and brothers. When her last brother, Dag, kills Helgi, she curses him. After one night with her dead husband in his mound, she dies of grief.",
+    "resume": "**Sigrun's** husband is dead, and she goes into his grave mound to spend the night beside him.\n\nShe is a king's daughter and a valkyrie, a warrior woman who rides through the air. Her father promised her to Hodbrodd, a man she despised. So she went to find **Helgi** and asked him to fight for her. When a storm hit his fleet, she protected his ships.\n\nHelgi won, but her father and brothers died in the battle, all but one. That last brother, Dag, later killed Helgi, and she cursed him. Helgi came back from the dead for a single night. After it, Sigrun died of grief.",
     "attributs": [
       "A horse that rides the air",
       "A helmet and mail-coat"
@@ -2915,7 +3161,11 @@
         "type": "book",
         "note": "Miss Gard, bodyguard and warrior, is the valkyrie Sigrun under a modern name. Her love story with Helgi does not appear as the Edda tells it."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-helgi-sigrun#2",
+      "2": "histoire-helgis-ride"
+    }
   },
   {
     "id": "starkad",
@@ -2926,7 +3176,7 @@
     ],
     "groupe": "Human",
     "role": "Warrior with three lifetimes and three shameful deeds",
-    "resume": "**Starkad** is a great warrior and poet whose fate is decided by two gods. **Odin** gives him three lifetimes, victory and poetry. **Thor**, who hates his family, adds a shameful deed in each life, terrible wounds and the hatred of ordinary people.\n\nHis first shameful deed is the death of his friend King **Vikar**, hanged in a sacrifice that was meant to be pretend. Saxo Grammaticus tells of his later life, including the gold he takes to kill another lord.",
+    "resume": "Two gods take turns deciding one man's life. **Odin** gives him something good, and **Thor** spoils it at once.\n\nThe man is **Starkad**, a great warrior and poet. Thor hates his family, because Starkad's grandmother once preferred a giant to Thor. Odin gives Starkad three lifetimes, victory and poetry. Thor adds a shameful deed in each life, terrible wounds and the hatred of ordinary people.\n\nThe first shameful deed comes when Starkad hangs his own friend, King **Vikar**, in a sacrifice that was meant to be only pretend.\n\nSaxo Grammaticus, an old Danish writer, tells the rest of his life. There Starkad takes gold to kill another lord.",
     "attributs": [
       "A reed that turns into a spear",
       "Poems he cannot remember"
@@ -2952,7 +3202,10 @@
         "type": "book",
         "note": "Starkad appears briefly as a warlord who does not grow old, met by another immortal. The long life remains, and the gods who gave it are gone."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-judgement-of-starkad"
+    }
   },
   {
     "id": "hrolf-kraki",
@@ -2964,7 +3217,7 @@
     ],
     "groupe": "Human",
     "role": "Generous king of Lejre and lord of twelve champions",
-    "resume": "**Hrolf** is a king of Denmark of the Skjoldung family, famous for his generosity. His nickname, **Kraki**, means a thin pole: a poor boy called Vogg gave it to him and got a gold ring in return.\n\nHe escapes from King Adils of Sweden by sowing gold behind him on the plains of Fyris. Later he refuses the gifts of a farmer who is Odin in disguise, and loses his luck. He dies at Lejre, attacked by his half-sister **Skuld**.",
+    "resume": "A poor boy told a king that he looked like a skinny pole. The king, **Hrolf**, thanked him for the nickname, **Kraki**, and gave him a gold ring.\n\nHrolf is a king of Denmark, of the Skjoldung family, and famous for giving things away. When King Adils of Sweden chased him across the plains of Fyris, he threw gold on the road behind him. The Swedes stopped to pick it up, and he got away.\n\nLater a farmer offered him weapons, and he refused. The farmer was Odin in disguise, and Hrolf lost his luck. He died at Lejre, his home, when his half-sister **Skuld** attacked him. His champions fell with him.",
     "attributs": [
       "The sword Skofnung",
       "Twelve champions",
@@ -2996,7 +3249,12 @@
         "type": "book",
         "note": "A fantasy novel that retells the Icelandic saga from beginning to end, with Hrolf at its centre."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-hrolf-kraki#1",
+      "1": "histoire-gold-on-fyris-plains",
+      "2": "lecon-hrolf-kraki#4"
+    }
   },
   {
     "id": "bodvar-bjarki",
@@ -3007,7 +3265,7 @@
     ],
     "groupe": "Human",
     "role": "Champion of King Hrolf who fights as a bear",
-    "resume": "**Bodvar Bjarki** is the son of **Bjorn**, a prince turned into a bear, and of Bera. His two brothers are part elk and part hound. He is the strongest champion of **Hrolf Kraki** and makes a hero of the frightened boy Hott.\n\nIn the last battle at Lejre, a huge bear fights beside the king while Bodvar sits motionless in the hall. When Hjalti wakes him, the bear disappears. He goes out and dies next to his king.",
+    "resume": "A huge bear fights for the king, while **Bodvar Bjarki** sits perfectly still indoors. The bear is his spirit.\n\nHis father, **Bjorn**, was a prince who had been turned into a bear, and his mother was Bera. One of his brothers is part elk and the other has the feet of a hound. Bodvar looks normal. He is the strongest champion of **Hrolf Kraki**, king of Denmark, and he turns a frightened boy called Hott into a brave man. When a big bone is thrown at them at dinner, he catches it and throws it back.\n\nIn the last battle at Lejre, his friend Hjalti finds him sitting there and wakes him. The bear vanishes. Bodvar goes out to fight as a man and dies next to his king.",
     "attributs": [
       "The shape of a great bear",
       "A sword that sticks in its sheath"
@@ -3033,7 +3291,11 @@
         "type": "book",
         "note": "Beorn, the man who becomes a bear, is often compared to Bodvar Bjarki. He lives alone in a wooden hall and serves no king."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-hott-and-the-beast",
+      "2": "lecon-hrolf-kraki#4"
+    }
   },
   {
     "id": "hjalti",
@@ -3044,7 +3306,7 @@
     ],
     "groupe": "Human",
     "role": "Bullied boy who became one of Hrolf's champions",
-    "resume": "**Hjalti** was first called **Hott**. He lived in a corner of Hrolf's hall behind a wall of bones, because the king's men threw them at him. **Bodvar Bjarki** pulled him out, killed the winged beast of Yule and made him drink its blood.\n\nThe king gave him a sword with a golden hilt and a new name: **Hjalti** means hilt. In the last battle he is the one who wakes Bodvar, and without meaning to, he sends the great bear away.",
+    "resume": "**Hjalti** started life behind a wall of bones. The king's men liked to throw them at him, so he built a wall out of them.\n\nHe was called **Hott** then, a terrified boy in a corner of King Hrolf's hall. **Bodvar Bjarki**, the king's strongest champion, pulled him out. Later Bodvar killed a winged beast that came at Yule, the winter feast, and made the boy drink its blood.\n\nHott got brave. The king gave him a sword with a golden hilt and a new name: Hjalti means hilt. In the last battle, a great bear is fighting for the king. It is Bodvar's spirit. Hjalti shouts at Bodvar to get up, and without meaning to, sends the bear away.",
     "attributs": [
       "A sword with a golden hilt",
       "A wall of bones"
@@ -3063,7 +3325,11 @@
     "sources": [
       "Hrolfs saga kraka"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "histoire-hott-and-the-beast",
+      "2": "lecon-hrolf-kraki#4"
+    }
   },
   {
     "id": "skuld-of-lejre",
@@ -3073,7 +3339,7 @@
     ],
     "groupe": "Other",
     "role": "Sorceress, daughter of an elf-woman, who brought down King Hrolf",
-    "resume": "**Skuld** is the half-sister of **Hrolf Kraki**. In the saga her mother is an elf-woman, and she is a powerful sorceress. She has the same name as one of the three Norns, but she is somebody else.\n\nShe cannot bear to see her husband **Hjorvard** pay tribute to her brother. She hides an army with her magic, attacks Lejre at Yule, and raises her dead warriors again during the fight. She takes the throne and rules badly, until an army from Sweden comes to avenge Hrolf.",
+    "resume": "**Skuld** attacks her own brother's hall with an army. When her warriors are killed, she makes them stand up again.\n\nShe is the half-sister of King **Hrolf Kraki**. In the saga her mother is an elf-woman, and Skuld is a powerful sorceress. She has the same name as one of the three Norns, who decide fate, but she is somebody else.\n\nShe cannot bear to see her husband **Hjorvard** pay money to her brother, as to a master. So she hides an army with magic and strikes Lejre at Yule, the winter feast. Hrolf dies. Skuld takes the throne and rules badly, until an army from Sweden comes to avenge him.",
     "attributs": [
       "Seidr magic",
       "Weapons hidden in the wagons"
@@ -3093,7 +3359,10 @@
       "Hrolfs saga kraka",
       "Saxo Grammaticus, Gesta Danorum, book 2"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "lecon-hrolf-kraki#4"
+    }
   },
   {
     "id": "ragnar",
@@ -3104,7 +3373,7 @@
     ],
     "groupe": "Human",
     "role": "Viking king who died in a pit of snakes",
-    "resume": "**Ragnar** wins his first wife, **Thora**, by killing the snake that surrounds her house. His clothes, boiled in pitch, protect him from its venom and give him his nickname: Lodbrok means shaggy trousers. His second wife is **Aslaug**, daughter of Sigurd.\n\nHe sails to England with two ships, and King Ella has him thrown into a pit of snakes. His sons avenge him. The sons are partly historical, but most historians think Ragnar himself is a legend.",
+    "resume": "**Ragnar** is famous for his trousers. He had them made shaggy and boiled in tar, so that a giant snake's poison could not hurt him.\n\nThat is why he is called Lodbrok, \"shaggy trousers\". The snake lay around the house of **Thora**. He kills it, leaving his spearhead in it, and wins her as his first wife.\n\nAfter her death he marries **Aslaug**, the daughter of Sigurd, who killed the dragon.\n\nLate in life he sails to attack England with only two ships. King Ella catches him and throws him into a pit of snakes, where he dies. A later poem has him say that he will die laughing. His sons avenge him. The sons are partly historical, but most historians think Ragnar himself is a legend.",
     "attributs": [
       "Shaggy trousers boiled in pitch",
       "A spear without its head"
@@ -3139,7 +3408,12 @@
         "type": "film",
         "note": "Ernest Borgnine plays Ragnar, who jumps into a pit of wolves with a sword in his hand. The film replaces the snakes and gives him other sons."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-ragnar-aslaug#1",
+      "2": "histoire-neither-dressed-nor-undressed",
+      "3": "lecon-ragnar-aslaug#4"
+    }
   },
   {
     "id": "thora",
@@ -3150,7 +3424,7 @@
     ],
     "groupe": "Human",
     "role": "Jarl's daughter whose pet snake grew too big",
-    "resume": "**Thora** is the daughter of a jarl in Gautland. Her father gives her a little snake, and she lays it on a bed of gold. Snake and gold grow together, until the beast lies all around her house and nobody dares to come near.\n\nHer father promises her to the man who kills it. **Ragnar** does, in his shaggy clothes, and is recognized by his spearhead. They have two sons, Eirik and Agnar. She dies of an illness, still young.",
+    "resume": "**Thora's** father gave her a little snake. It grew until it lay all the way around her house and nobody dared to come near.\n\nShe is the daughter of a jarl, a kind of earl, in Gautland. She put the pet on a bed of gold, and snake and gold grew together. Her father promised her to whoever could kill it.\n\n**Ragnar**, a prince of Denmark, did it, dressed in his strange shaggy clothes. He left the head of his spear in the snake, and that is how he proved it was him.\n\nThey married and had two sons, Eirik and Agnar. Thora fell ill and died while she was still young.",
     "attributs": [
       "A snake lying on gold",
       "A dress embroidered with gold"
@@ -3172,7 +3446,10 @@
       "Ragnars saga lodbrokar",
       "Saxo Grammaticus, Gesta Danorum, book 9"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "lecon-ragnar-aslaug#1"
+    }
   },
   {
     "id": "aslaug",
@@ -3184,7 +3461,7 @@
     ],
     "groupe": "Human",
     "role": "Daughter of Sigurd and Brynhild, raised as a farm girl",
-    "resume": "**Aslaug** is the daughter of **Sigurd** and **Brynhild**. Her foster-father hides her in a harp, but he is murdered on a farm in Norway, and the killers raise her under the name **Kraka**, crow. She solves the riddle of King **Ragnar** and marries him.\n\nWhen he wants to leave her for a princess, she reveals who she is. Their son is born with the mark of a snake in his eye, as she had said. After the death of two of Ragnar's sons she leads an army herself.",
+    "resume": "**Aslaug** travelled north as a little girl hidden inside a harp.\n\nShe is the daughter of **Sigurd**, who killed the dragon, and of **Brynhild**. Her foster father built the harp to hide her. He was murdered on a farm in Norway, and the killers raised her as their own, under the name **Kraka**, crow.\n\nWhen she was grown, King **Ragnar** set her a riddle: come neither dressed nor undressed. She arrived wrapped in a fishing net, and he married her.\n\nWhen he wanted to leave her for a princess, she told him who she really was. As proof, she said that her baby would have the mark of a snake in his eye, and he did. After two of Ragnar's sons died, she led an army herself.",
     "attributs": [
       "A harp big enough to hide in",
       "A fishing net",
@@ -3218,7 +3495,12 @@
         "type": "book",
         "note": "A long poem from The Earthly Paradise about the girl's childhood and her meeting with Ragnar. It softens the end of the legend."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-ragnar-aslaug#2",
+      "2": "histoire-neither-dressed-nor-undressed",
+      "3": "lecon-ragnar-aslaug#3"
+    }
   },
   {
     "id": "grettir",
@@ -3228,7 +3510,7 @@
     ],
     "groupe": "Human",
     "role": "Icelandic outlaw who fought the walking dead",
-    "resume": "**Grettir** is the strongest man in Iceland and one of the most difficult. In Norway he breaks into the grave of **Kar the Old** and wins a fine short sword. At Thorhall's farm he wrestles the dead shepherd **Glam** and beats him, but Glam curses him as he falls.\n\nAfter that he has no luck. He is an outlaw for some nineteen years, longer than any other, and afraid of the dark. He dies on the island of **Drangey** with his young brother Illugi.",
+    "resume": "**Grettir** is the strongest man in Iceland, and he is afraid of the dark. It started one winter night.\n\nHe is one of the most difficult men too. In Norway he broke into the grave of **Kar the Old**, fought the dead man inside and came out with treasure and a fine short sword.\n\nLater, at Thorhall's farm, he wrestled **Glam**, a dead shepherd who would not stay dead. Grettir won. But as Glam fell, he opened his eyes in the moonlight and cursed him.\n\nAfter that Grettir had no luck. He lived as an outlaw for some nineteen years, longer than any other. He died on the island of **Drangey** with his young brother Illugi.",
     "attributs": [
       "The short sword from Kar's grave",
       "Fear of the dark"
@@ -3253,7 +3535,11 @@
         "type": "book",
         "note": "The ghost of Grettir talks with two men from a Europe close to war and tells them to go home and fight for what they believe in."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-barrow-of-kar",
+      "2": "lecon-grettir-glam#3"
+    }
   },
   {
     "id": "glam",
@@ -3263,7 +3549,7 @@
     ],
     "groupe": "Creature",
     "role": "Dead shepherd who walks at night",
-    "resume": "**Glam** is a big Swedish shepherd with wolf-grey hair and staring eyes, hired to guard sheep in a haunted valley. He refuses to fast at Christmas, goes out into the snow and is killed by whatever haunts the place.\n\nHe does not stay in his grave. He breaks roofs, animals and men, until **Grettir** wrestles him down. In the moonlight he opens his eyes and curses the winner. The saga calls him a troll rather than a **draugr**, the word most people use for him today.",
+    "resume": "**Glam** is a dead shepherd who walks at night. He climbs on roofs until the beams crack.\n\nAlive, he was a big Swede with wolf-grey hair and staring eyes, hired to guard sheep in a haunted valley. He refused to fast at Christmas, went out into the snow and was killed by whatever haunted the place.\n\nHe did not stay in his grave. He broke roofs, animals and men, until **Grettir**, the strongest man in Iceland, wrestled him down. In the moonlight Glam opened his eyes and cursed the winner. The saga calls him a troll, although most people today call him a **draugr**, a walking dead man.",
     "attributs": [
       "Staring grey eyes",
       "A body too heavy for oxen to move"
@@ -3288,6 +3574,10 @@
         "type": "game",
         "note": "The draugr of the Nord tombs belong to the same family of walking dead. The game gives them weapons and ranks, while Glam only needs his weight and his eyes."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-grettir-glam#1",
+      "2": "lecon-grettir-glam#3"
+    }
   }
 ]

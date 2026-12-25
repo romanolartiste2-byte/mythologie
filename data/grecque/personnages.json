@@ -5,7 +5,7 @@
     "autres_noms": [],
     "groupe": "Primordial",
     "role": "The first thing that ever was: a vast, dark gap",
-    "resume": "In Hesiod's version, before gods, before light, before anything, there is **Chaos**. The word does not mean a mess: it means a yawning gap, an empty space where nothing has shape yet.\n\nOut of Chaos come **Erebus**, the darkness below, and **Nyx**, the Night. Right after it, with no parents at all, appear **Gaia**, Tartarus and **Eros**. Chaos never fights, never loves, never speaks. It is simply the starting line of the whole story.",
+    "resume": "Start by taking everything away. No earth, no sky, no gods, no light. What is left is **Chaos**.\n\nThe word does not mean a mess. In the old poem of **Hesiod**, a Greek poet writing around 700 BC, it means a yawning gap, an empty space where nothing has a shape yet. Nothing comes before it.\n\nOut of Chaos come two dark children, **Erebus**, the gloom under the world, and **Nyx**, the Night. Right after Chaos, with no parents at all, appear **Gaia**, the Earth, then **Tartarus**, a misty pit deep below, and **Eros**, the power of desire.\n\nChaos itself never fights, never loves and never says a word. Much later, when Zeus throws his thunderbolts in anger, the heat reaches all the way down to that old empty gap.",
     "attributs": [
       "An endless gap",
       "Darkness",
@@ -36,7 +36,10 @@
         "type": "book",
         "note": "Stephen Fry opens his retelling with Chaos and the first beings born from it. He follows Hesiod's order, with a lot of jokes of his own."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-from-chaos#1"
+    }
   },
   {
     "id": "gaia",
@@ -47,7 +50,7 @@
     ],
     "groupe": "Primordial",
     "role": "The Earth, mother of the Titans",
-    "resume": "**Gaia** is the Earth itself, broad-breasted and solid, the seat of everything that lives. Alone, she gives birth to **Uranus**, the starry Sky, then takes him as her partner. Their children are the twelve **Titans**, the one-eyed Cyclopes and the hundred-handed giants.\n\nWhen Uranus locks those children inside her, Gaia hands her son **Kronos** a sickle. Later she helps **Rhea** hide baby **Zeus**, and she gives the advice that wins the war of the Titans. Gaia always backs the child who rises against a cruel father, until she turns on Zeus too.",
+    "resume": "**Gaia** has a problem: her husband keeps pushing their children back inside her. She is the Earth itself, so there is room, but she groans with the pain.\n\nShe was there before any god of Olympus. All by herself she gave birth to **Uranus**, the starry Sky, and then took him as her partner. Their children are the twelve **Titans**, the one-eyed Cyclopes and three monsters with a hundred arms each.\n\nTo stop her husband, she hands a sickle to her youngest son, **Kronos**, and hides him to wait for night. Later she helps her daughter **Rhea** hide baby **Zeus** in a cave, and she gives the advice that wins the war against the Titans.\n\nGaia backs the child who rises against a cruel father. Then she turns on Zeus too, and her last child is **Typhon**, a monster with a hundred snake heads.",
     "attributs": [
       "The earth itself",
       "The adamant sickle she forged",
@@ -92,7 +95,12 @@
         "type": "game",
         "note": "Gaia narrates the story and helps Kratos against Zeus, as she once helped the gods against Kronos. (spoiler) In God of War III she turns on him, an invention of the series."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-from-chaos#2",
+      "2": "lecon-from-chaos#3",
+      "3": "histoire-typhon"
+    }
   },
   {
     "id": "uranus",
@@ -103,7 +111,7 @@
     ],
     "groupe": "Primordial",
     "role": "The starry Sky, first king of the world",
-    "resume": "**Uranus** is the Sky, born from **Gaia** so that he could cover her on every side. Together they have the **Titans**, the Cyclopes and the Hundred-Handers. But Uranus hates his children and pushes them back inside the Earth as soon as they are born.\n\nGaia groans under the weight and plots revenge. One night, as Uranus comes to lie with her, his son **Kronos** ambushes him with a sickle and castrates him. From the blood come the **Erinyes**, and from the foam around what fell into the sea rises **Aphrodite**. Uranus loses his throne, and the gods learn that sons can overthrow fathers.",
+    "resume": "**Uranus** is the starry Sky itself and the first king of the world. As a father he is terrible.\n\nHis own mother **Gaia**, the Earth, gave birth to him so that he could cover her on every side. Then they have children together: the **Titans**, the one-eyed Cyclopes and the Hundred-Handers, who have a hundred arms each. Uranus hates them all from the first day. As soon as one is born, he pushes it back inside the Earth.\n\nOne night he comes down to lie with Gaia. His youngest son **Kronos** is waiting with a sickle, cuts off his father's genitals and throws them behind him.\n\nFrom the blood come the **Erinyes**, spirits of revenge. From the white foam around what fell into the sea rises **Aphrodite**, goddess of love. Uranus has lost his throne.",
     "attributs": [
       "The starry sky",
       "Father of the Titans"
@@ -141,7 +149,11 @@
         "type": "game",
         "note": "He appears as Oranos, one of the three major gods of the Atlanteans, with sky-themed powers. The game skips his cruelty and the sickle entirely."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-from-chaos#2",
+      "2": "lecon-from-chaos#3"
+    }
   },
   {
     "id": "kronos",
@@ -151,7 +163,7 @@
     ],
     "groupe": "Titan",
     "role": "King of the Titans, who swallowed his children",
-    "resume": "**Kronos** is the youngest and boldest of the **Titans**. He is the one who takes Gaia's sickle and overthrows his father **Uranus**. Then he rules the world with his sister-wife **Rhea**.\n\nBut a prophecy says one of his children will do to him what he did to his father. So Kronos swallows every baby Rhea gives birth to: Hestia, Demeter, Hera, Hades and Poseidon. Rhea saves the last one, **Zeus**, by handing Kronos a stone wrapped in baby clothes. Zeus grows up, frees his siblings, beats his father in a ten-year war and locks him in **Tartarus**. Zeus never kills him.",
+    "resume": "**Kronos** swallows his own children. Whole, one after another, as soon as they are born.\n\nHe has a reason. He is the youngest and boldest of the **Titans**, the children of Earth and Sky, and he took power by attacking his father **Uranus** with a sickle. Now he is king, with his sister **Rhea** as his wife. And he has been told that one of his sons will bring him down the same way.\n\nSo down they go: Hestia, Demeter, Hera, Hades and Poseidon. The sixth is **Zeus**. This time Rhea hands her husband a stone wrapped in baby clothes, and he gulps it down.\n\nZeus grows up, makes him throw up the others, stone first, and beats him after ten years of war. Kronos ends up locked in **Tartarus**, the deep pit under the world. Zeus never kills him.",
     "attributs": [
       "The sickle",
       "The swaddled stone"
@@ -202,7 +214,12 @@
         "type": "book",
         "note": "Kronos is the great enemy of Rick Riordan's series, rebuilding his body to rise from Tartarus. The swallowed children and the stone are there, but the war moves to modern America."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-kronos#1",
+      "2": "lecon-kronos#2",
+      "3": "lecon-kronos#3"
+    }
   },
   {
     "id": "rhea",
@@ -212,7 +229,7 @@
     ],
     "groupe": "Titan",
     "role": "Titan queen, mother of the first Olympians",
-    "resume": "**Rhea** is a Titan, daughter of Gaia and Uranus, and the wife of her brother **Kronos**. Each time she gives birth, Kronos grabs the baby and swallows it. Five children vanish this way: **Hestia**, **Demeter**, **Hera**, **Hades** and **Poseidon**.\n\nPregnant with her sixth child, Rhea asks her parents for help. She gives birth in secret on **Crete**, hides the baby, and hands Kronos a stone wrapped in swaddling clothes. He gulps it down without looking. That trick saves **Zeus**, and with him the whole future of the gods.",
+    "resume": "Five babies, and **Rhea** has not been able to keep one. Her husband **Kronos**, who is also her brother, swallows each child as soon as it is born: **Hestia**, **Demeter**, **Hera**, **Hades** and **Poseidon**.\n\nRhea is a Titan, daughter of **Gaia**, the Earth, and Uranus, the Sky. Before her sixth child is born, she goes to her parents for a plan.\n\nThey send her to the island of **Crete**. She gives birth there at night, and Gaia hides the baby in a deep cave on a wooded mountain. Then Rhea wraps a stone in baby clothes and hands it to Kronos.\n\nHe swallows it without looking. The baby in the cave is **Zeus**, and one day he will make his father give the others back.",
     "attributs": [
       "The swaddled stone",
       "Crete, where she hid Zeus"
@@ -251,7 +268,11 @@
         "type": "book",
         "note": "Stephen Fry turns the swaddled stone into a comic scene, with Rhea fooling a greedy, paranoid Kronos."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-kronos#1",
+      "2": "lecon-kronos#2"
+    }
   },
   {
     "id": "oceanus",
@@ -261,7 +282,7 @@
     ],
     "groupe": "Titan",
     "role": "The great river that circles the world",
-    "resume": "**Oceanus** is the eldest of the Titans. He is not a sea but a huge freshwater river that flows all around the flat disc of the world. The sun rises from his waters and sinks back into them.\n\nWith his sister Tethys he fathers three thousand river gods and three thousand ocean nymphs, among them **Metis**, Zeus's first wife. Unlike his brothers, Oceanus stays out of the Titans' war, and Zeus leaves him alone at the edge of the world.",
+    "resume": "Watch the sun go down. In the old Greek picture of the world, it is sinking into **Oceanus**, and in the morning it rises out of him again.\n\nHe is not a sea. He is a huge river of fresh water that never stops flowing, in a circle around the flat disc of the world. He is also the eldest of the **Titans**, the first children of Earth and Sky.\n\nWith his sister Tethys he is the father of three thousand river gods and three thousand ocean nymphs, young goddesses of the water. One of these daughters is **Metis**, the first wife of Zeus.\n\nHis brothers go to war against Zeus and lose. Oceanus stays out of it, and Zeus leaves him alone, flowing at the edge of the world.",
     "attributs": [
       "The river that rings the earth",
       "Father of the rivers"
@@ -289,7 +310,10 @@
         "type": "game",
         "note": "Oceanus is one of the Atlantean minor gods the player can worship, a nod to the oldest of the Titans."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-from-chaos#2"
+    }
   },
   {
     "id": "themis",
@@ -297,7 +321,7 @@
     "autres_noms": [],
     "groupe": "Titan",
     "role": "Titan of divine law and order",
-    "resume": "**Themis** is a Titan, daughter of Gaia and Uranus, and the goddess of what is right: the old laws, customs and proper order of the world. In Homer she calls the gods to assembly and presides over their feasts.\n\nShe becomes **Zeus's** second wife after Metis. Hesiod says she bears him the Seasons and the **Moirai**, the Fates who hand out each person's share of good and bad. The blindfolded lady with scales on courthouses today owes something to her, and more to the Roman Justitia.",
+    "resume": "When the gods have to meet, **Themis** is the one who calls them. She also presides over their feasts. Somebody has to see that things are done properly.\n\nThat is her whole field: what is right, the old laws and customs, the proper order of the world. She is a Titan, daughter of **Gaia**, the Earth, and Uranus, the Sky.\n\nZeus fights the Titans, but not all of them are his enemies. Themis becomes **Zeus's** second wife, after Metis. Hesiod, an early Greek poet, says that she gives him the Seasons and the **Moirai**, the Fates who hand out each person's share of good and bad.\n\nYou may think of the blindfolded lady with scales on courthouses. She owes something to Themis, and more to Justitia, a Roman goddess.",
     "attributs": [
       "Order and justice",
       "The assembly of the gods"
@@ -321,7 +345,10 @@
       "Hesiod, Theogony 135, 901-906",
       "Homer, Iliad 15.87-95, 20.4-6"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "lecon-titanomachy#4"
+    }
   },
   {
     "id": "mnemosyne",
@@ -331,7 +358,7 @@
     ],
     "groupe": "Titan",
     "role": "Titan of memory, mother of the Muses",
-    "resume": "**Mnemosyne** is Memory, a Titan born of Gaia and Uranus. In a world without writing, memory is what keeps stories alive, so she is a big deal for poets.\n\n**Zeus** lies with her for nine nights in a row, and a year later she gives birth to the nine **Muses**. That is why Greek poets start by calling on the Muses: inspiration is the daughter of Memory.",
+    "resume": "Imagine a world without writing. A story that nobody remembers is gone for good. So the Greek poets had a lot of respect for **Mnemosyne**, whose name means Memory.\n\nShe is a Titan, one of the daughters of **Gaia**, the Earth, and Uranus, the Sky. The new king of the gods, **Zeus**, overthrows the Titans, but he does not throw out everything old. He lies with Mnemosyne for nine nights in a row.\n\nA year later she gives birth to nine daughters, the **Muses**, goddesses of the arts.\n\nThat is why a Greek poet begins by calling on the Muses for help. Inspiration, you see, is the daughter of Memory.",
     "attributs": [
       "Memory",
       "Nine nights with Zeus"
@@ -354,7 +381,10 @@
     "sources": [
       "Hesiod, Theogony 53-62, 135, 915-917"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "1": "lecon-titanomachy#4"
+    }
   },
   {
     "id": "atlas",
@@ -362,7 +392,7 @@
     "autres_noms": [],
     "groupe": "Titan",
     "role": "The Titan who holds up the sky",
-    "resume": "**Atlas** is the son of the Titan Iapetus and brother of **Prometheus** and **Epimetheus**. Hesiod calls him strong-willed. After the gods win the war of the Titans, Zeus gives him a punishment fitted to his strength.\n\nAt the far western edge of the world, near the garden of the **Hesperides**, Atlas must hold up the wide sky on his head and arms, forever. He holds the sky, not the Earth: the globe on his shoulders is a later image. Heracles will one day take the weight for a while, and try to outsmart him.",
+    "resume": "**Atlas** has to hold up the sky, and he is never allowed to stop. He stands at the far western edge of the world, with the whole weight on his head and arms.\n\nHe is the son of the Titan Iapetus, and brother of clever **Prometheus** and slow **Epimetheus**. The poet Hesiod calls him strong-willed. When the Titans, the older gods, lose their war, Zeus gives him a punishment to match his strength. It is meant to last forever.\n\nHe holds the sky, not the Earth. The globe on his shoulders is a later image.\n\nOne day the hero **Heracles** needs golden apples from the nearby garden of the **Hesperides**, daughters of evening. Atlas goes to get them while Heracles holds the sky. Back with the apples, he does not want the sky again, but Heracles tricks him into taking it back.",
     "attributs": [
       "The sky on his shoulders",
       "The far west, near the Hesperides"
@@ -398,7 +428,11 @@
         "type": "book",
         "note": "(spoiler) In Rick Riordan's novel Atlas tricks others into holding the sky, the same trick that runs between him and Heracles in the myth."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-titanomachy#4",
+      "3": "histoire-atlas-apples"
+    }
   },
   {
     "id": "prometheus",
@@ -408,7 +442,7 @@
     ],
     "groupe": "Titan",
     "role": "Titan who stole fire for mankind",
-    "resume": "**Prometheus**, whose name means Forethought, is the cleverest of the Titans and humanity's best friend. At Mecone he tricks **Zeus** into choosing the bones and fat of the sacrifice, leaving the meat to humans. Zeus takes revenge by hiding fire.\n\nPrometheus steals it back, hidden in a hollow fennel stalk. This time the punishment is brutal: he is chained to a rock in the Caucasus, and every day an eagle eats his liver, which grows back every night. Only **Heracles**, generations later, shoots the eagle and sets him free.",
+    "resume": "Every day an eagle comes to eat his liver. Every night the liver grows back. That is what **Prometheus** gets for being fond of humans.\n\nHis name means Forethought. He is the cleverest of the **Titans**, the older gods. At a place called Mecone, he shares out an ox between gods and humans and dresses up the bare bones in shining fat. **Zeus** takes that pile, so people keep the meat. Hesiod says Zeus saw through the trick and took the bones all the same, already angry.\n\nZeus hides fire. Prometheus steals it back inside a hollow fennel stalk and gives it to humans. For this he is chained to a rock in the Caucasus mountains.\n\nMany generations later, the hero **Heracles** shoots the eagle and sets him free. Zeus lets it happen, because it adds to his son's glory.",
     "attributs": [
       "The fennel stalk with the stolen fire",
       "The chains and the eagle"
@@ -450,7 +484,12 @@
         "type": "book",
         "note": "Madeline Miller opens with young Circe bringing nectar to the chained Prometheus, a quiet act of pity invented for the novel."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-prometheus-pandora#1",
+      "2": "lecon-prometheus-pandora#2",
+      "3": "lecon-prometheus-pandora#3"
+    }
   },
   {
     "id": "epimetheus",
@@ -460,7 +499,7 @@
     ],
     "groupe": "Titan",
     "role": "Prometheus's slow-witted brother",
-    "resume": "**Epimetheus** means Afterthought, and he lives up to his name. He is the brother of **Prometheus** and **Atlas**, but none of their brains or strength went to him.\n\nPrometheus warns him never to accept a gift from Zeus. Then Zeus sends him **Pandora**, the first woman, dressed and adorned by the gods. Epimetheus takes her in, and only understands his mistake when it is far too late. Hesiod calls him the first source of trouble for hard-working men.",
+    "resume": "**Epimetheus** was given one simple warning by his brother: never accept a present from Zeus. Then Zeus sent him a woman as a present, and he took her in.\n\nHis name means Afterthought, and he lives up to it. He is the brother of **Prometheus**, who thinks before he acts, and of **Atlas**, who is immensely strong. Epimetheus got neither the brains nor the strength.\n\nThe woman is **Pandora**, the first woman, shaped, dressed and adorned by the gods. Zeus sends her as a punishment for humans. Epimetheus welcomes her and marries her.\n\nHe understands his mistake afterwards, when it is far too late. Hesiod, an early Greek poet, calls him the first source of trouble for hard-working men.",
     "attributs": [
       "The gift he should have refused"
     ],
@@ -487,7 +526,10 @@
         "type": "book",
         "note": "Stephen Fry plays Epimetheus as the kind, muddled brother who cannot say no to a lovely gift. Faithful to Hesiod, with extra comedy."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-prometheus-pandora#4"
+    }
   },
   {
     "id": "metis",
@@ -497,7 +539,7 @@
     ],
     "groupe": "Titan",
     "role": "Goddess of cunning wisdom, Zeus's first wife",
-    "resume": "**Metis** is an ocean nymph, daughter of **Oceanus**, and her name means cunning intelligence. Apollodorus says she helps **Zeus** by giving Kronos the drug that makes him vomit up his children.\n\nShe becomes Zeus's first wife. But Gaia and Uranus warn him that Metis will bear a son strong enough to overthrow him. So Zeus swallows Metis while she is pregnant, keeping her wisdom inside him. The child she carries is **Athena**, who later springs out of Zeus's head, fully armed.",
+    "resume": "**Metis** was swallowed by her own husband. Whole, and while she was pregnant.\n\nShe is an ocean nymph, a young goddess of the water, and daughter of **Oceanus**, the great river around the world. Her name means cunning intelligence, and nobody is wiser. When **Zeus** wants to free his brothers and sisters, it is she, says a Greek handbook of myths, who gives their father Kronos the drug that makes him vomit them up.\n\nThen she becomes the first wife of Zeus. Earth and Sky come with a warning: Metis will have a daughter as wise as herself, and after her a son who will rule gods and men. So Zeus talks to her softly and gulps her down.\n\nShe stays inside him, says the poet Hesiod, telling him what is good and bad. The daughter is **Athena**, who later springs out of his head.",
     "attributs": [
       "Cunning and good advice",
       "The drug that freed the swallowed gods"
@@ -527,7 +569,10 @@
         "type": "book",
         "note": "Stephen Fry tells how Zeus swallows Metis and how Athena is born from his aching head, keeping Hesiod's beats with plenty of humour."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-birth-of-athena"
+    }
   },
   {
     "id": "leto",
@@ -535,7 +580,7 @@
     "autres_noms": [],
     "groupe": "Titan",
     "role": "Mother of Apollo and Artemis",
-    "resume": "**Leto** is the daughter of the Titans Coeus and Phoebe, famous for her gentleness. She falls pregnant by **Zeus** with twins.\n\nNo land dares to welcome her, afraid of the child she carries. At last the small floating island of **Delos** agrees, and there, holding a palm tree, Leto gives birth to **Apollo** and **Artemis**. Her children defend her fiercely ever after, as **Niobe** learns when she mocks her.",
+    "resume": "No land wants her. **Leto** is pregnant with twins, she goes from place to place, and every country sends her on.\n\nThe reason is **Hera**, the wife of Zeus. The father of the twins is **Zeus**, and Hera has seen to it that nobody dares to take Leto in. Leto is the daughter of two Titans, Coeus and Phoebe, and famous for her gentleness.\n\nAt last the small floating island of **Delos** agrees. There, holding on to a palm tree, after nine days and nine nights, she gives birth to **Apollo** and **Artemis**.\n\nHer children never forget to defend her. When Queen **Niobe** boasts that she has fourteen children and Leto only two, the twins shoot her children dead with their arrows. Gentle mother, very dangerous family.",
     "attributs": [
       "The palm tree of Delos",
       "Her twin children"
@@ -566,7 +611,11 @@
         "type": "game",
         "note": "Leto is one of the Atlantean minor gods the player can worship. Her wandering and the birth on Delos are not told."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-apollo-artemis#1",
+      "3": "histoire-niobe"
+    }
   },
   {
     "id": "helios",
@@ -576,7 +625,7 @@
     ],
     "groupe": "Titan",
     "role": "The Sun, who sees everything",
-    "resume": "**Helios** is the Sun, son of the Titans Hyperion and Theia. Every day he drives his chariot of fire across the sky, from east to west, and he sees everything that happens below.\n\nThat makes him the perfect witness. He tells **Demeter** who took her daughter, and he tells **Hephaestus** about his wife's affair. His sacred cattle graze on the island of Thrinacia, and **Odysseus's** men pay with their lives for eating them. He is also the father of the witch **Circe**.",
+    "resume": "Do you have a secret? Do not tell **Helios**. In fact, you do not need to tell him: he has already seen it.\n\nHe is the Sun, son of the Titans Hyperion and Theia. Every day he drives his chariot of fire across the sky from east to west, looking down on everything. So he makes the perfect witness. When **Demeter** is searching for her stolen daughter, he tells her who took the girl. When Aphrodite cheats on her husband, the smith god **Hephaestus**, he tells the husband.\n\nHe also keeps sacred cattle on the island of Thrinacia. **Odysseus's** men, sailing home with their Greek king, eat some and pay with their lives. His daughter is the witch **Circe**.",
     "attributs": [
       "The fiery chariot",
       "The cattle of Thrinacia",
@@ -616,7 +665,10 @@
         "type": "game",
         "note": "Helios is one of the Atlantean minor gods the player can worship, but his chariot and cattle play no part."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-hephaestus-net"
+    }
   },
   {
     "id": "zeus",
@@ -627,7 +679,7 @@
     ],
     "groupe": "Olympian",
     "role": "King of the gods, lord of the sky and thunder",
-    "resume": "**Zeus** is the youngest child of **Kronos** and **Rhea**, hidden on **Crete** so his father could not swallow him. Grown up, he makes Kronos throw up his brothers and sisters, frees the Cyclopes, who forge him the **thunderbolt**, and wins the ten-year war against the **Titans**.\n\nWhen the brothers draw lots, Zeus gets the sky; Poseidon gets the sea and Hades the world below. From **Olympus** he keeps order among gods and men, punishes oath-breakers and protects guests. He is also a famous serial seducer, and many of the great heroes are his sons, which drives his wife **Hera** wild.",
+    "resume": "When **Zeus** was born, his father **Kronos** was swallowing every child of the family. His mother **Rhea** hid the baby in a cave on **Crete** and gave her husband a stone to swallow instead.\n\nGrown up, Zeus makes his father throw up his brothers and sisters. He frees the Cyclopes, one-eyed giants, who forge him the **thunderbolt**. Then he wins a ten-year war against the **Titans**, the older gods.\n\nThree brothers draw lots: Poseidon gets the sea, Hades the dead, Zeus the sky. From **Olympus** he keeps order, punishes people who break oaths and protects guests.\n\nHe is also a tireless seducer. Many great heroes are his sons, and this drives his wife **Hera** wild.",
     "attributs": [
       "The thunderbolt",
       "The eagle",
@@ -692,7 +744,12 @@
         "type": "film",
         "note": "Disney makes Zeus a jolly, loving father and Hera Hercules's mother. In the myths, Heracles is the son of a mortal woman, and Hera hates him."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-kronos#2",
+      "1": "lecon-titanomachy#2",
+      "2": "lecon-titanomachy#4"
+    }
   },
   {
     "id": "hera",
@@ -700,7 +757,7 @@
     "autres_noms": [],
     "groupe": "Olympian",
     "role": "Queen of the gods, goddess of marriage",
-    "resume": "**Hera** is a daughter of **Kronos** and **Rhea**, swallowed at birth and freed by **Zeus**, whom she later marries. She is queen of **Olympus** and the protector of marriage and of wives.\n\nWhich is a problem, because her husband cheats constantly. Hera rarely strikes Zeus himself; she goes after his lovers and their children. She tricks **Semele** into a deadly wish and hounds **Heracles** all his life. She bears Zeus **Ares**, and in Hesiod she has **Hephaestus** on her own, while other poems say she throws him off Olympus because he is lame.",
+    "resume": "The goddess who protects marriage has a marriage that is a disaster. Meet **Hera**.\n\nShe is a daughter of **Kronos** and **Rhea**. Her father swallowed her at birth, and her brother **Zeus** got her out again. Later she marries him and becomes queen of **Olympus**, looking after wives.\n\nHer husband cheats all the time. Hera rarely strikes him directly. She goes after the women he loves and their children. She tricks **Semele**, a mortal girl, into a deadly wish. She hounds the hero **Heracles**, a son of Zeus, all his life. Once Zeus turns a girl he loves, Io, into a cow to hide her. Hera politely asks him for the cow as a present.\n\nWith Zeus she has **Ares**, god of war. The smith god **Hephaestus** is her son too: in the poet Hesiod she has him on her own. Other poems say she throws him off Olympus because he is lame.",
     "attributs": [
       "The peacock",
       "The diadem",
@@ -748,7 +805,11 @@
         "type": "film",
         "note": "Disney makes Hera the loving mother of Hercules, the exact opposite of the myths."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-io-argus",
+      "3": "lecon-zeus-hera#2"
+    }
   },
   {
     "id": "poseidon",
@@ -758,7 +819,7 @@
     ],
     "groupe": "Olympian",
     "role": "God of the sea, earthquakes and horses",
-    "resume": "**Poseidon** is a son of **Kronos** and **Rhea**. When the brothers draw lots, he wins the grey sea. With his **trident** he raises storms, shakes the earth and makes springs gush from rock. He also gave horses to mankind.\n\nHe is touchy and holds grudges. When **Odysseus** blinds his son **Polyphemus**, Poseidon chases him across the sea for ten years. He loses Athens to **Athena** in a contest of gifts, and in Hesiod he lies with **Medusa**, who later gives birth to **Pegasus**.",
+    "resume": "Do not make him angry. **Poseidon** raises storms, shakes the ground and never forgets an insult.\n\nHe is a son of **Kronos** and **Rhea**, swallowed at birth by his father and freed by his brother Zeus. When the brothers draw lots, he wins the grey sea. With his **trident**, a spear with three points, he also makes springs burst out of rock. He gave horses to people.\n\nJust look at **Odysseus**, a Greek king who blinds the one-eyed giant **Polyphemus**, Poseidon's son. The god hounds him across the sea for ten years.\n\nHe does not always win. **Athena**, goddess of wisdom, beats him in a contest of gifts for the city of Athens. And the poet Hesiod says that he lies with the snake-haired **Medusa**, who later gives birth to **Pegasus**, the winged horse.",
     "attributs": [
       "The trident",
       "Horses",
@@ -807,7 +868,12 @@
         "type": "book",
         "note": "Poseidon is Percy's father. Rick Riordan keeps his moodiness and his link to horses, in modern America."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-titanomachy#4",
+      "2": "histoire-polyphemus",
+      "3": "lecon-poseidon#3"
+    }
   },
   {
     "id": "demeter",
@@ -815,7 +881,7 @@
     "autres_noms": [],
     "groupe": "Olympian",
     "role": "Goddess of grain and the harvest",
-    "resume": "**Demeter** is a daughter of **Kronos** and **Rhea**, and the goddess of grain: without her, nothing grows. With **Zeus** she has a daughter, **Persephone**.\n\nWhen **Hades** carries Persephone off, Demeter searches the whole earth with torches for nine days. Then she stops the crops from growing, and humans start to starve, until the gods give in. Because Persephone has eaten in the underworld, she must spend a third of each year below. In the Homeric Hymn, Demeter also teaches her secret rites at **Eleusis**.",
+    "resume": "When **Demeter** is unhappy, nothing grows. That is not a figure of speech. She looks after the grain, and she can simply stop the harvest.\n\nShe is a daughter of **Kronos** and **Rhea**, and with her brother **Zeus** she has a daughter, **Persephone**. One day **Hades**, king of the dead, carries the girl off. Demeter searches for nine days with a burning torch in each hand, without eating or washing.\n\nThen she lets the crops fail, and people starve until the gods give in. But Persephone has eaten pomegranate seeds down below, so she must spend a third of each year there.\n\nAn old hymn also says that Demeter taught people her secret rites at **Eleusis**, a town near Athens.",
     "attributs": [
       "Ears of wheat",
       "Torches",
@@ -851,7 +917,12 @@
         "type": "comic",
         "note": "Rachel Smythe's webcomic makes Demeter an overprotective mother who has kept Persephone in the mortal world. Very modern, but true to her fierce love."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-hades-persephone#3",
+      "2": "lecon-hades-persephone#4",
+      "3": "lecon-eleusis-mysteries#1"
+    }
   },
   {
     "id": "athena",
@@ -862,7 +933,7 @@
     ],
     "groupe": "Olympian",
     "role": "Goddess of wisdom, crafts and strategy",
-    "resume": "**Athena** has no birth like anyone else. **Zeus** swallows her mother **Metis** while she is pregnant; months later, with an axe blow to his head, Athena springs out fully armed, giving a war cry. She is the goddess of clever strategy, of weaving and crafts, and of **Athens**, which she wins from Poseidon with the gift of the olive tree.\n\nShe is the patron of clever heroes. She lends her shield to **Perseus**, inspires the wooden horse and looks after **Odysseus** all the way home. Woe to those who challenge her skill, like **Arachne**.",
+    "resume": "Most babies do not arrive with a spear. **Athena** jumps out of her father's split skull, grown up, in golden armour, giving a war cry that makes Olympus shake.\n\nHer father is **Zeus**. He swallowed her mother **Metis** while she was pregnant, and months later an axe blow let the daughter out. She is goddess of clever strategy, of weaving and crafts, and of **Athens**, which she wins from Poseidon by growing an olive tree. The owl is her bird.\n\nShe likes clever heroes. She lends her shield to **Perseus**, who kills the monster Medusa, inspires the wooden horse that takes Troy, and watches over **Odysseus** all the way home.\n\nDo not challenge her skill. A girl called **Arachne** did, at the loom.",
     "attributs": [
       "The owl",
       "The olive tree",
@@ -906,7 +977,12 @@
         "type": "music",
         "note": "Athena is Odysseus's mentor, and their bond is the heart of the story. Their falling out is the musical's own invention."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-birth-of-athena",
+      "1": "lecon-poseidon#3",
+      "3": "histoire-arachne"
+    }
   },
   {
     "id": "apollo",
@@ -916,7 +992,7 @@
     ],
     "groupe": "Olympian",
     "role": "God of prophecy, music, archery and healing",
-    "resume": "**Apollo** is the son of **Zeus** and **Leto**, born on **Delos** with his twin **Artemis**. Still very young, he kills the monstrous serpent **Python** at **Delphi** and founds his oracle there, where his priestess, the Pythia, speaks his prophecies.\n\nHe is the god of the lyre, of archery, of healing and of plague: his arrows can cure or kill. He is dazzling but dangerous: in the Iliad, his plague arrows start the whole quarrel, and, as the Iliad already foretells, he helps **Paris** to kill **Achilles**.",
+    "resume": "His arrows can cure you or kill you. **Apollo** is the god of healing, and also of plague. Beautiful, brilliant, and not someone to annoy.\n\nHe is the son of **Zeus** and **Leto**, a gentle Titan, and was born on the island of **Delos** with his twin sister **Artemis**. While still very young, he shoots the monstrous snake **Python** at **Delphi** and sets up his oracle there. His priestess, the Pythia, speaks his answers to people who come with questions.\n\nHe is also the god of archery and of the lyre, a small harp that his little brother Hermes gave him to make up for some stolen cows.\n\nAt Troy he fires plague arrows into the Greek camp, and he helps **Paris**, a Trojan prince, to kill **Achilles**, the greatest Greek fighter.",
     "attributs": [
       "The silver bow",
       "The lyre",
@@ -960,7 +1036,12 @@
         "type": "game",
         "note": "Apollo is a playable god who fights with his lyre and his songs."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-apollo-python",
+      "2": "histoire-baby-hermes",
+      "3": "lecon-iliad#1"
+    }
   },
   {
     "id": "artemis",
@@ -968,7 +1049,7 @@
     "autres_noms": [],
     "groupe": "Olympian",
     "role": "Goddess of the hunt and wild places",
-    "resume": "**Artemis** is the twin sister of **Apollo**, daughter of **Zeus** and **Leto**. She chooses never to marry, and roams the mountains with her bow, followed by nymphs and hunting dogs. She protects wild animals and young girls, and helps women in childbirth.\n\nShe can also be ruthless. She demands the sacrifice of **Iphigenia** before the Greek fleet can sail to Troy, and with Apollo she shoots down the children of **Niobe**, who had mocked their mother.",
+    "resume": "A whole army sits in a bay, and the wind will not turn. All because King Agamemnon, leader of that army, shot a deer and said that **Artemis** herself could not have done better.\n\nShe is the goddess of the hunt and of wild places, daughter of **Zeus** and **Leto**, and twin sister of **Apollo**. She chooses never to marry. She roams the mountains with her bow, her hunting dogs and her band of nymphs, young goddesses of nature. She protects wild animals and young girls, and helps women giving birth.\n\nShe can also be ruthless. To let that fleet sail to Troy, she demands the life of **Iphigenia**, the king's daughter. And when Queen **Niobe** mocks Leto, Artemis and Apollo shoot down her children.",
     "attributs": [
       "The bow",
       "The deer",
@@ -1006,7 +1087,11 @@
         "type": "game",
         "note": "Kratos wins the Blade of Artemis, a huge sword given by the goddess; the weapon is the game's invention."
       }
-    ]
+    ],
+    "plus": {
+      "0": "histoire-iphigenia",
+      "2": "histoire-niobe"
+    }
   },
   {
     "id": "ares",
@@ -1014,7 +1099,7 @@
     "autres_noms": [],
     "groupe": "Olympian",
     "role": "God of war's violence and bloodshed",
-    "resume": "**Ares** is the son of **Zeus** and **Hera**, the god of war at its most brutal: slaughter, rage, blood. Even his father tells him, in the Iliad, that he is the most hateful of the gods.\n\nOn the battlefield he is often beaten, by **Athena**'s strategy or even by a mortal hero she guides. His affair with **Aphrodite** ends in humiliation when **Hephaestus** traps the lovers in an invisible net. With Aphrodite he fathers Fear and Terror, who drive his chariot.",
+    "resume": "Even his own father cannot stand him. In the Iliad, the great poem about Troy, **Zeus** tells **Ares** that he is the most hateful of all the gods.\n\nAres is the son of Zeus and **Hera**. He is the god of war at its ugliest: blood, rage, noise, slaughter. His sons Fear and Terror drive his chariot. And for all that, he is often beaten, by **Athena**, who fights with a plan, or even by a mortal hero whom she guides.\n\nIn love he does no better. He is the lover of **Aphrodite**, goddess of love. Her husband, the smith **Hephaestus**, catches the two of them in an invisible net and calls all the gods to come and look.",
     "attributs": [
       "Spear and helmet",
       "The vulture and the dog",
@@ -1056,7 +1141,11 @@
         "type": "game",
         "note": "Typhon turns Ares into a rooster, a comic jab at the proud war god."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-aphrodite-ares-hephaestus#2",
+      "2": "histoire-hephaestus-net"
+    }
   },
   {
     "id": "aphrodite",
@@ -1067,7 +1156,7 @@
     ],
     "groupe": "Olympian",
     "role": "Goddess of love, desire and beauty",
-    "resume": "In Hesiod, **Aphrodite** is born of the sea: when Kronos throws his father's severed parts into the waves, a white foam forms, and from it rises the goddess. She comes ashore at Cythera, then at Cyprus.\n\nShe rules desire, and even Zeus falls under her spell. Only Athena, Artemis and Hestia resist her. She is married to the lame smith **Hephaestus**, but loves **Ares**, and the affair ends in the famous net. She also starts the Trojan War: she promises **Paris** the most beautiful woman alive, **Helen**, in exchange for the golden apple.",
+    "resume": "No mother carried her. When Kronos cut off his father's genitals and threw them into the sea, white foam gathered around them, and out of it rose **Aphrodite**. That is how the poet Hesiod tells it. She stepped ashore at Cythera, then at Cyprus.\n\nShe rules desire, and even Zeus falls under her spell. Only three goddesses resist her: Athena, Artemis and Hestia.\n\nHer husband is **Hephaestus**, the lame smith of the gods. Her lover is **Ares**, the god of war, until the husband traps them both in a net.\n\nShe also starts the Trojan War. She and two other goddesses want the same golden apple, and **Paris**, a prince of Troy, must choose. Aphrodite promises him the most beautiful woman alive, **Helen**, who already has a husband. Paris gives her the apple.",
     "attributs": [
       "The dove",
       "The myrtle",
@@ -1110,7 +1199,12 @@
         "type": "game",
         "note": "Kratos meets Aphrodite in her chambers on Olympus; the game keeps her marriage to a neglected Hephaestus."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-aphrodite-ares-hephaestus#1",
+      "2": "histoire-hephaestus-net",
+      "3": "histoire-apple-of-discord"
+    }
   },
   {
     "id": "hephaestus",
@@ -1120,7 +1214,7 @@
     ],
     "groupe": "Olympian",
     "role": "God of fire, the forge and craftsmen",
-    "resume": "**Hephaestus** is the smith of the gods. Hesiod says **Hera** bore him on her own; he is born lame, and Hera, disgusted, throws him from **Olympus** into the sea, where sea goddesses take him in. The Iliad also tells of another fall, when **Zeus** hurls him down to Lemnos. He grows into a genius craftsman.\n\nHe builds the gods' palaces, golden robot servants and the armour of **Achilles**. On Zeus's orders he shapes **Pandora** out of earth and water. Married to **Aphrodite**, he catches her with **Ares** in an invisible net and calls all the gods to come and look.",
+    "resume": "**Hephaestus** was thrown away by his own mother. **Hera** took one look at her lame baby and flung him from **Olympus** into the sea, where sea goddesses took him in.\n\nHe grows up to be the smith of the gods and a genius. The poet Hesiod says Hera had him alone, angry with her husband, while Homer makes him the son of both. Another story in the Iliad has **Zeus** hurling him down to the island of Lemnos.\n\nHe builds the palaces of the gods, golden robot servants and the armour of **Achilles**, the greatest Greek fighter. When Zeus orders it, he shapes the first woman, **Pandora**, out of earth and water.\n\nHis wife is **Aphrodite**, goddess of love. When she takes up with **Ares**, god of war, he forges a net nobody can see and traps them both in it.",
     "attributs": [
       "Hammer and tongs",
       "The forge",
@@ -1162,7 +1256,11 @@
         "type": "game",
         "note": "(spoiler) A huge, lame smith married to an Aphrodite who ignores him; Kratos ends up killing him."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-aphrodite-ares-hephaestus#3",
+      "3": "histoire-hephaestus-net"
+    }
   },
   {
     "id": "hermes",
@@ -1172,7 +1270,7 @@
     ],
     "groupe": "Olympian",
     "role": "Messenger god, guide of souls, trickster",
-    "resume": "**Hermes** is the son of **Zeus** and the nymph Maia. On the very day he is born, he invents the lyre from a tortoise shell and steals **Apollo**'s cattle, walking them backwards to fool the trackers. He wins his brother over by giving him the lyre.\n\nHe becomes the messenger of the gods, with winged sandals and a herald's staff. He is the god of travellers, merchants and thieves, and he leads the souls of the dead down to the underworld. He helps heroes too: he gives **Odysseus** the herb that protects him from **Circe**.",
+    "resume": "On the first day of his life, baby **Hermes** climbs out of the cradle, invents an instrument and steals a herd of cows. Then he goes back to bed and looks innocent.\n\nHe is the son of **Zeus** and the nymph Maia. The instrument is the lyre, made from a tortoise shell. The cows belong to his big brother **Apollo**, and he drives them backwards to confuse the tracks. Zeus laughs, and Hermes makes peace by giving Apollo the lyre.\n\nHe becomes the messenger of the gods, with winged sandals and a herald's staff. Travellers, merchants and thieves are his people. He also leads the souls of the dead down below.\n\nAnd he helps heroes: he gives **Odysseus** the herb that protects him from the witch **Circe**.",
     "attributs": [
       "Winged sandals",
       "The herald's staff (caduceus)",
@@ -1210,7 +1308,12 @@
         "type": "game",
         "note": "Kratos chases a mocking Hermes across rooftops and kills him for his boots. Far from the charming trickster of the hymn."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-baby-hermes",
+      "2": "lecon-hermes-dionysus#2",
+      "3": "histoire-circe"
+    }
   },
   {
     "id": "dionysus",
@@ -1221,7 +1324,7 @@
     ],
     "groupe": "Olympian",
     "role": "God of wine, ecstasy and theatre",
-    "resume": "**Dionysus** is the son of **Zeus** and a mortal princess, **Semele**. Tricked by **Hera**, Semele asks to see Zeus in his true glory and is burned to ash. Zeus saves the unborn child and sews him into his own thigh until he is ready to be born.\n\nGrown up, Dionysus travels the world spreading wine and his wild rites, followed by frenzied women, the maenads. Those who deny he is a god pay terribly. He finds **Ariadne** abandoned on **Naxos** and marries her. Theatre was born at his festivals in Athens.",
+    "resume": "**Dionysus** was born twice: once from his dying mother, and again from his father's body.\n\nHis mother **Semele** was a mortal princess, loved by **Zeus**. The jealous **Hera** tricked her into asking to see her lover in all his glory, and the sight burned her to ash. Zeus saved the unborn child, sewed him into his own thigh and carried him until he was ready.\n\nThe child grows up to be the god of wine, wild joy and madness. He travels the world bringing the vine, followed by frenzied women called maenads, and by panthers. People who deny that he is a god pay terribly.\n\nOn the island of **Naxos** he finds **Ariadne**, a princess left behind by Theseus, the hero she had helped, and marries her. In Athens, theatre is born at his festivals.",
     "attributs": [
       "The vine and wine",
       "The thyrsus, a staff topped with a pine cone",
@@ -1262,7 +1365,12 @@
         "type": "game",
         "note": "Dionysus is one of the Greek minor gods the player can choose in the heroic age."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-hermes-dionysus#3",
+      "2": "lecon-hermes-dionysus#4",
+      "3": "histoire-ariadne-naxos"
+    }
   },
   {
     "id": "hades",
@@ -1274,7 +1382,7 @@
     ],
     "groupe": "God",
     "role": "King of the underworld and the dead",
-    "resume": "**Hades** is a son of **Kronos** and **Rhea**. When the three brothers draw lots, he gets the world below, the misty kingdom of the dead, which ends up named after him. His **helmet** makes him invisible.\n\nHe is not a devil and not evil: he is stern, fair and immovable, and he keeps the dead from leaving. His great love story is the abduction of **Persephone**, done with Zeus's agreement, which makes her queen of the underworld. Few mortals ever move him; **Orpheus** is one of them.",
+    "resume": "**Hades** is king of the dead, and the land of the dead is called by his name. When the Greeks said that someone had gone to Hades, they meant that the person had died.\n\nHe is a son of **Kronos** and **Rhea**, swallowed by his father at birth and later freed. He and his two brothers then draw lots for the world, and he gets the misty land below. He owns a **helmet** that makes him invisible.\n\nHe is not a devil. He is stern and fair, and his rule is that nobody leaves. With the consent of Zeus, he carries off **Persephone**, daughter of the grain goddess Demeter, and makes her his queen.\n\nFew people ever change his mind. **Orpheus**, a marvellous musician who comes to ask for his dead wife, is one. So the king of the dead can listen.",
     "attributs": [
       "The helmet of invisibility",
       "Cerberus",
@@ -1319,7 +1427,11 @@
         "type": "comic",
         "note": "A shy, lonely Hades falls for Persephone in a modern Olympus. A romance far from the abduction of the Hymn."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-hades-persephone#2",
+      "3": "histoire-orpheus-eurydice"
+    }
   },
   {
     "id": "hestia",
@@ -1327,7 +1439,7 @@
     "autres_noms": [],
     "groupe": "God",
     "role": "Goddess of the hearth and the home fire",
-    "resume": "**Hestia** is the firstborn child of **Kronos** and **Rhea**, so she is the first swallowed and the last thrown up. She is the goddess of the hearth, the fire at the heart of every home and every city.\n\nBoth **Poseidon** and **Apollo** want to marry her, but she swears to stay a maiden forever, and Zeus grants it. She has almost no adventures, yet she is honoured first at every sacrifice. In the canon of this app, she is a major goddess but not one of the twelve Olympians.",
+    "resume": "**Hestia** was swallowed by her father before all her brothers and sisters, and she came back out after all of them.\n\nShe is the eldest child of **Kronos** and **Rhea**, and the goddess of the hearth, the fire at the heart of every home and every city. Both **Poseidon**, god of the sea, and **Apollo**, her nephew, want to marry her. She swears to stay unmarried forever, and Zeus agrees. Even Aphrodite, goddess of love, has no power over her.\n\nShe has almost no adventures. Nobody fights a war for her. But at every sacrifice, the first share goes to her.\n\nShe is a major goddess, but the lists of the twelve ruling gods of Olympus do not always include her.",
     "attributs": [
       "The hearth and its fire"
     ],
@@ -1357,7 +1469,10 @@
         "type": "book",
         "note": "(spoiler) In Rick Riordan's novel, Hestia appears as a little girl tending a fire and tells Percy that home and hope matter more than power."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-kronos#1"
+    }
   },
   {
     "id": "persephone",
@@ -1368,7 +1483,7 @@
     ],
     "groupe": "God",
     "role": "Queen of the underworld, daughter of Demeter",
-    "resume": "**Persephone** is the daughter of **Zeus** and **Demeter**. One day, picking flowers in a meadow, she reaches for a dazzling narcissus; the earth opens, and **Hades** carries her off in his chariot, with Zeus's agreement.\n\nDemeter's grief starves the world until Zeus orders her return. But Persephone has eaten **pomegranate seeds** below, so she must spend a third of every year in the underworld. When she comes up, spring returns. Below, she is a feared and respected queen who rules the dead beside her husband.",
+    "resume": "**Persephone** was picking flowers in a meadow. She reached for a narcissus, brighter than all the others, and the earth opened. Out came **Hades**, king of the dead, in his chariot, and took her down with him.\n\nShe is the daughter of **Zeus** and of **Demeter**, who makes the grain grow. Zeus had agreed to it. Nobody had told her mother. Demeter mourned, nothing grew any more, and people starved, until Zeus had to send for the girl.\n\nBut she had eaten **pomegranate seeds** down there. So she spends a third of every year below, and when she comes up, spring comes too. Do not think of her as a prisoner only. Among the dead she is the queen, feared and honoured, and she rules beside her husband.",
     "attributs": [
       "The pomegranate",
       "Flowers",
@@ -1417,7 +1532,7 @@
     ],
     "groupe": "God",
     "role": "Primordial power of love and desire",
-    "resume": "In Hesiod, **Eros** is one of the very first beings, born right after **Chaos**, with Gaia. He is the most beautiful of the gods, and the force that makes everything come together and have children. Without him, the world would stay empty.\n\nHe goes with **Aphrodite** when she is born from the sea. Later poets make him her son, a mischievous winged boy with a bow whose arrows make people fall in love. The Romans called that boy Cupid.",
+    "resume": "**Eros** is desire itself, the power that makes beings come together and have children. Without him, the world would stay empty.\n\nIn the old poem of Hesiod, he is one of the very first beings, born right after **Chaos**, the great gap, at the same time as Gaia, the Earth. He is the most beautiful of the gods, and he can make even the wise lose their heads. When **Aphrodite**, goddess of love, rises from the sea, he walks beside her.\n\nLater poets tell it differently. There he is her son, a naughty boy with wings and a bow, and whoever his arrow hits falls in love. The Romans called that boy Cupid.\n\nLaugh at his little bow if you like. Apollo did, and regretted it.",
     "attributs": [
       "Wings",
       "The bow and arrows (in later poets)"
@@ -1444,7 +1559,11 @@
         "type": "comic",
         "note": "Eros is a stylish, kind-hearted young god who helps his friends with their love lives, a far cry from Hesiod's primordial force."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-from-chaos#1",
+      "3": "histoire-daphne"
+    }
   },
   {
     "id": "hecate",
@@ -1454,7 +1573,7 @@
     ],
     "groupe": "God",
     "role": "Goddess of crossroads, magic and the night",
-    "resume": "**Hecate** is a daughter of the Titans Perses and Asteria. Hesiod sings her praises: Zeus honours her above all, and gives her a share of the earth, the sea and the sky.\n\nIn the Hymn to Demeter, she hears **Persephone** scream and joins **Demeter**'s search, torch in hand. She then becomes Persephone's companion. Later Greeks make her the goddess of crossroads, ghosts and witchcraft, the patron of sorceresses like **Medea**.",
+    "resume": "A girl screams as the king of the dead carries her off. Only two hear it, and one of them is **Hecate**, sitting in her cave.\n\nShe is the daughter of the Titans Perses and Asteria. The poet Hesiod praises her highly: Zeus honours her above all and gives her a share of the earth, the sea and the sky.\n\nThe girl is **Persephone**. Hecate takes a torch and joins the search of her mother, **Demeter**, goddess of grain. Afterwards she stays at Persephone's side as her companion.\n\nLater Greeks give her the places where three roads meet, along with ghosts, the night and witchcraft. Sorceresses such as **Medea** have her for their patron.",
     "attributs": [
       "Torches",
       "Crossroads",
@@ -1487,7 +1606,10 @@
         "type": "game",
         "note": "Hekate is one of the Atlantean minor gods the player can worship."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-hades-persephone#2"
+    }
   },
   {
     "id": "muses",
@@ -1497,7 +1619,7 @@
     ],
     "groupe": "God",
     "role": "The nine goddesses of poetry, music and knowledge",
-    "resume": "The **Muses** are nine sisters, daughters of **Zeus** and **Mnemosyne**, Memory. They sing and dance on Mount Helicon and on **Olympus**, and they inspire poets, musicians and scholars.\n\nHesiod says they came to him while he was tending sheep and gave him the gift of song. Homer opens both the Iliad and the Odyssey by calling on a Muse. Their leader, **Calliope**, is the Muse of epic poetry, and in many stories the mother of **Orpheus**.",
+    "resume": "Before a Greek poet tells you anything, he asks for help. Homer begins both of his great poems by calling on a **Muse**.\n\nThe Muses are nine sisters, daughters of **Zeus** and **Mnemosyne**, whose name means Memory. They sing and dance on Mount Helicon and on **Olympus**, and they inspire poets, musicians and scholars.\n\nHesiod, another early poet, says they came to him while he was looking after sheep and gave him the gift of song.\n\nTheir leader is **Calliope**, Muse of the long poems about heroes. In many stories she is also the mother of **Orpheus**, the musician who could make trees lean in to listen.",
     "attributs": [
       "Mount Helicon",
       "The lyre",
@@ -1536,7 +1658,7 @@
     ],
     "groupe": "God",
     "role": "The three goddesses of destiny",
-    "resume": "The **Moirai** are three sisters who hand out each mortal's share of life. **Clotho** spins the thread, **Lachesis** measures it, and **Atropos**, the one who cannot be turned, cuts it.\n\nIn Hesiod's main account they are daughters of **Zeus** and **Themis**, the goddess of order. Even the gods treat fate with respect: in Homer, Zeus himself hesitates to save his son Sarpedon against what is fated.",
+    "resume": "The Greeks saw your life as a thread. **Clotho** spins it, **Lachesis** measures it, and **Atropos** cuts it. You cannot argue with Atropos: her name means the one who will not be turned.\n\nThese three sisters are the **Moirai**, the Fates. They hand out each person's share of life. In the main account of the poet Hesiod, they are daughters of **Zeus** and **Themis**, goddess of right order.\n\nEven the gods are careful with them. In the Iliad, the great poem about Troy, Zeus watches his own son Sarpedon about to die and hesitates to save him, because it would go against what is fated. If the king of the gods thinks twice, so should you.",
     "attributs": [
       "The spindle",
       "The thread of life",
@@ -1584,7 +1706,7 @@
     ],
     "groupe": "God",
     "role": "Avengers of blood crimes",
-    "resume": "The **Erinyes** are among the oldest powers in the world. Hesiod says they spring from the drops of blood that fall on **Gaia** when **Kronos** maims **Uranus**. So they are born from a crime against a parent, and that is exactly what they punish.\n\nThey hunt down those who kill their own kin or break sacred oaths, driving them mad. Later poets give them names, **Alecto**, **Megaera** and **Tisiphone**, and snakes in their hair. In Aeschylus they pursue Orestes for killing his mother.",
+    "resume": "Kill someone of your own family, and the **Erinyes** will come for you. They are among the oldest powers in the world. When **Kronos** wounds his father **Uranus**, the Sky, drops of blood fall on **Gaia**, the Earth, and the Erinyes grow from them.\n\nSo they are born from a crime against a parent, and that is just what they punish. They hunt those who kill their own kin or break a sacred oath, and drive them mad. Later poets name them **Alecto**, **Megaera** and **Tisiphone** and give them snakes for hair. The Romans call them the Furies.\n\nIn a play by Aeschylus, they chase Orestes, who has killed his mother.\n\nThey almost never weep. Once, hearing the musician Orpheus beg for his dead wife, they did.",
     "attributs": [
       "Whips and torches",
       "Snakes in their hair",
@@ -1617,7 +1739,12 @@
         "type": "game",
         "note": "The Furies are the main villains, torturing Kratos for breaking his oath to Ares, which fits their old role as avengers of broken oaths."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-from-chaos#4",
+      "2": "histoire-trial-of-orestes",
+      "3": "histoire-orpheus-eurydice"
+    }
   },
   {
     "id": "typhon",
@@ -1627,7 +1754,7 @@
     ],
     "groupe": "Monster",
     "role": "The greatest monster, Zeus's last enemy",
-    "resume": "After the Titans are beaten, **Gaia** has one more child with Tartarus: **Typhon**. He is enormous, with a hundred snake heads that flash fire from their eyes and make every sound imaginable, from a bull's roar to a puppy's whine.\n\nHe nearly becomes master of the world. **Zeus** fights him alone, sets the earth and sea boiling, blasts all his heads with thunderbolts and hurls him into **Tartarus**. With Echidna, Typhon fathers many monsters, including **Cerberus** and the **Hydra**.",
+    "resume": "**Typhon** is a monster with a hundred snake heads growing from his shoulders, with fire in every eye. The heads can talk so that the gods understand them, bellow like a bull, roar like a lion or yelp like puppies.\n\nHe is the last child of **Gaia**, the Earth, with Tartarus, the deep pit below the world. She has him after her children the Titans are beaten, and he is the greatest monster of all.\n\nHe nearly becomes master of the world. **Zeus** fights him alone. Earth and sea boil, every head is struck by thunderbolts, and Typhon is thrown down into **Tartarus**.\n\nHe leaves a family behind. With Echidna, a monster like himself, he has children such as **Cerberus**, the dog of the dead, and the **Hydra**.",
     "attributs": [
       "A hundred snake heads",
       "Fire and storm winds"
@@ -1671,7 +1798,10 @@
         "type": "game",
         "note": "Typhon, freed by the Telkines, is the final boss of the original game, a huge horned Titan. The game invents his release."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-typhon"
+    }
   },
   {
     "id": "python",
@@ -1681,7 +1811,7 @@
     ],
     "groupe": "Monster",
     "role": "Monstrous serpent killed by Apollo at Delphi",
-    "resume": "Near a spring at **Delphi** lives a huge, fierce she-serpent who brings death to every creature she meets. The Homeric Hymn calls her a bloated dragon; later Greeks call her **Python**.\n\nThe young **Apollo** shoots her with his arrows. She dies writhing, and her body rots in the sun, which, says the Hymn, is where the place got its old name, Pytho (from the Greek for 'to rot'). On that spot Apollo founds his famous oracle.",
+    "resume": "Stay away from that spring. A huge she-serpent lives beside it, at **Delphi**, and she kills every creature she meets.\n\nAn old hymn to Apollo calls her a bloated dragon. Later Greeks give her the name **Python**.\n\nThen the young **Apollo** arrives. He is a son of Zeus and the god of the bow and of prophecy. He is looking for a place for his oracle, where people can come to hear what the gods have decided. He shoots her. She twists, hisses and dies.\n\nHer body rots in the sun. The hymn says that this is why the place got its old name, Pytho, from the Greek word for \"rot\". And on that very spot, Apollo founds his famous oracle.",
     "attributs": [
       "Coils and poison",
       "The spring at Delphi"
@@ -1706,7 +1836,10 @@
         "type": "book",
         "note": "(spoiler) Python has taken back Delphi, and the rematch with a mortal Apollo is the final battle. In the Hymn the serpent stays dead."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-apollo-python"
+    }
   },
   {
     "id": "cerberus",
@@ -1716,7 +1849,7 @@
     ],
     "groupe": "Monster",
     "role": "The watchdog of the underworld",
-    "resume": "**Cerberus** is the son of **Typhon** and Echidna. Hesiod gives him fifty heads; most later writers settle on three, often with snakes along his back. He guards the gates of **Hades**' kingdom.\n\nHis trick is cruel: he wags his tail at those who come in, but devours anyone who tries to get out. Only a few heroes beat him. **Orpheus** charms him with music, and **Heracles**, for his twelfth labour, wrestles him with bare hands and drags him up to the daylight.",
+    "resume": "**Cerberus**, the dog that guards the dead, wags his tail when you arrive. Try to leave, and he eats you.\n\nHe watches the gates of **Hades**, the land of the dead. He is a son of **Typhon** and Echidna, two monsters. The poet Hesiod gives him fifty heads. Most later writers say three, often with snakes growing along his back.\n\nVery few get the better of him. **Orpheus**, the great musician, charms him with a song.\n\nThen there is **Heracles**, the strong hero. For the twelfth of his hard tasks he has to bring the dog up to the living. King Hades allows it, if he uses no weapon. So Heracles throws his arms around the beast and drags him into daylight.",
     "attributs": [
       "Three heads (fifty in Hesiod)",
       "Snakes on his back",
@@ -1753,7 +1886,10 @@
         "type": "game",
         "note": "In the Torment of Hades episode, Cerberus is a boss the hero must defeat in the underworld. The game ties him to its own story of Atlantis, not to Heracles's labour."
       }
-    ]
+    ],
+    "plus": {
+      "3": "histoire-cerberus"
+    }
   },
   {
     "id": "medusa",
@@ -1763,7 +1899,7 @@
     ],
     "groupe": "Monster",
     "role": "The mortal Gorgon whose gaze turns to stone",
-    "resume": "**Medusa** is one of the three **Gorgons**, daughters of the sea gods Phorcys and Ceto, who live at the far edge of the world. Her sisters are immortal; she alone can die. Anyone who looks at a Gorgon's face is turned to stone.\n\nIn Hesiod, **Poseidon** lies with her in a soft meadow. **Perseus**, helped by Hermes and Athena, cuts off her head while she sleeps, watching her in his polished shield. From her neck spring the winged horse **Pegasus** and the warrior Chrysaor. Even severed, her head keeps its power, and ends up on Athena's aegis.",
+    "resume": "Anyone who looks at the face of **Medusa** turns to stone.\n\nShe is one of three sisters, the **Gorgons**, daughters of the sea gods Phorcys and Ceto, who live at the far edge of the world. Her two sisters cannot die. She can.\n\nThe poet Hesiod says that **Poseidon**, god of the sea, lies with her in a soft meadow. Later the hero **Perseus** finds her asleep. Watching only her reflection in his polished shield, he cuts off her head. From her neck spring two children: the winged horse **Pegasus** and the warrior Chrysaor.\n\nEven cut off, the head keeps its power. It ends up on the fearsome shield called the aegis, carried by the goddess Athena.",
     "attributs": [
       "Snakes for hair",
       "The stone-turning gaze",
@@ -1809,7 +1945,10 @@
         "type": "game",
         "note": "Dusa, a friendly floating Gorgon head, works as a maid in the House of Hades, a gentle joke on the severed head."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-graeae-eye"
+    }
   },
   {
     "id": "pegasus",
@@ -1817,7 +1956,7 @@
     "autres_noms": [],
     "groupe": "Monster",
     "role": "The winged horse born from Medusa",
-    "resume": "**Pegasus** springs from the neck of **Medusa** when **Perseus** beheads her, the foal of **Poseidon**. Hesiod says he flies off at once, leaves the earth and goes to live in Zeus's halls, carrying his thunder and lightning.\n\nBefore that, he lets one hero ride him: **Bellerophon**, who tames him with a golden bridle given by Athena and kills the **Chimera** from the sky. When Bellerophon tries to fly up to **Olympus**, Pegasus throws him off and goes on alone.",
+    "resume": "**Pegasus** is a horse with wings, and his birth is violent. When the hero **Perseus** cuts off the head of **Medusa**, a monster whose look turns people to stone, the horse leaps out of her neck.\n\nHis father is **Poseidon**, god of the sea and of horses. The poet Hesiod says he flies off at once to the halls of Zeus, where he carries the thunder and lightning.\n\nBefore that, he lets one hero ride him. **Bellerophon** tries and fails to catch him, until Athena gives him a golden bridle. Together they kill the **Chimera**, a fire-breathing monster, from the air.\n\nLater Bellerophon grows too proud and tries to fly up to **Olympus**. Pegasus throws him off and goes on alone.",
     "attributs": [
       "Wings",
       "The golden bridle",
@@ -1854,7 +1993,11 @@
         "type": "film",
         "note": "Perseus tames Pegasus and rides him to save Andromeda, taking Bellerophon's role."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-perseus#3",
+      "2": "histoire-bellerophon"
+    }
   },
   {
     "id": "minotaur",
@@ -1864,7 +2007,7 @@
     ],
     "groupe": "Monster",
     "role": "Bull-headed man in the Labyrinth of Crete",
-    "resume": "King **Minos** of **Crete** fails to sacrifice a magnificent bull that Poseidon sent him. As punishment, his wife Pasiphae falls in love with the bull, and from their union is born the **Minotaur**: a man with a bull's head, whose real name is **Asterion**.\n\nMinos has **Daedalus** build the **Labyrinth** to hide him. Athens must send seven young men and seven young women to be devoured. **Theseus** goes in among them, kills the Minotaur and finds his way out thanks to **Ariadne**'s thread.",
+    "resume": "The **Minotaur** has the body of a man and the head of a bull, and he eats people. His family hides him in a house so full of passages that nobody can find the way out.\n\nHis real name is **Asterion**, and he is born on **Crete**. King **Minos** failed to sacrifice a splendid bull that Poseidon had sent him. As punishment, Pasiphae, his wife, fell in love with the animal.\n\nMinos has the clever builder **Daedalus** make the **Labyrinth** to hide her son. Every so often Athens must send seven young men and seven young women there, to be eaten.\n\nThen **Theseus**, a prince of Athens, goes in with them. He kills the Minotaur with his bare fists and finds his way back with a thread from **Ariadne**, the king's daughter.",
     "attributs": [
       "Bull's head",
       "The Labyrinth"
@@ -1900,7 +2043,11 @@
         "type": "book",
         "note": "The Minotaur attacks Percy outside Camp Half-Blood, and Percy beats it with one of its own horns."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-theseus#3",
+      "3": "histoire-ariadne-naxos"
+    }
   },
   {
     "id": "hydra",
@@ -1910,7 +2057,7 @@
     ],
     "groupe": "Monster",
     "role": "Many-headed water serpent whose heads grow back",
-    "resume": "The **Hydra** is the daughter of **Typhon** and Echidna, raised by **Hera** to destroy **Heracles**. She lives in the marshes of Lerna. Apollodorus gives her nine heads, and the middle one is immortal.\n\nEvery time Heracles cuts off a head, two grow back. His nephew **Iolaus** finds the answer: burn each stump with a torch. Heracles buries the immortal head under a huge rock and dips his arrows in her venom, which makes them deadly.",
+    "resume": "Cut off one head of the **Hydra** and two grow back.\n\nShe is a water snake in the swamp of Lerna, daughter of the monsters **Typhon** and Echidna. **Hera**, the jealous wife of Zeus, brought her up for one purpose: to destroy **Heracles**, the hero she hates. Apollodorus, who wrote a handbook of myths, gives her nine heads, and the middle one cannot die.\n\nHeracles smashes heads with his club, and they only multiply. A giant crab comes to help her and bites his foot. So he calls for help too. His nephew **Iolaus** burns each neck with fire before anything can grow back.\n\nHeracles buries the last head under a heavy rock and dips his arrows in her venom. They are deadly from then on.",
     "attributs": [
       "Nine heads, one immortal",
       "Deadly venom",
@@ -1952,7 +2099,10 @@
         "type": "film",
         "note": "A Hydra guards the Golden Fleece, a role the myths give to a sleepless dragon."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-hydra"
+    }
   },
   {
     "id": "scylla-charybdis",
@@ -1960,7 +2110,7 @@
     "autres_noms": [],
     "groupe": "Monster",
     "role": "The two monsters of the narrow strait",
-    "resume": "On one side of a narrow strait, high in a cliff cave, lives **Scylla**: twelve dangling feet, six long necks, six heads with three rows of teeth. She snatches sailors from passing ships. On the other side, under a fig tree, **Charybdis** swallows the sea three times a day and spits it out again.\n\n**Circe** warns **Odysseus**: better lose six men to Scylla than the whole ship to Charybdis. He steers close to Scylla and watches six of his men taken. Later, alone on a raft, he survives Charybdis by clinging to the fig tree.",
+    "resume": "A ship has to sail through a narrow strait. On one side waits a monster with six heads, on the other a whirlpool that can swallow the whole ship.\n\nThe monster, **Scylla**, lives in a cave high in a cliff. She has twelve dangling feet and six long necks, and each head has three rows of teeth. She snatches sailors off passing ships. Across the water, under a fig tree, the whirlpool **Charybdis** sucks down the sea three times a day and spits it out again.\n\nThe witch **Circe** warns **Odysseus**, a Greek king sailing home: better to lose six men to Scylla than everyone to Charybdis. He steers close to Scylla, and six men are taken.\n\nLater, alone on a raft, he meets Charybdis after all. He hangs on to the fig tree and survives.",
     "attributs": [
       "Six heads and three rows of teeth",
       "The whirlpool",
@@ -2001,7 +2151,10 @@
         "type": "book",
         "note": "Percy must sail between Scylla and Charybdis, as in Homer, in a modern setting."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-odyssey#3"
+    }
   },
   {
     "id": "polyphemus",
@@ -2011,7 +2164,7 @@
     ],
     "groupe": "Monster",
     "role": "Man-eating Cyclops, son of Poseidon",
-    "resume": "**Polyphemus** is a giant one-eyed shepherd, son of **Poseidon**, who lives in a cave on the island of the Cyclopes. When **Odysseus** and his men step into his cave, he traps them with a huge boulder and eats two of them for dinner.\n\nOdysseus gets him drunk and says his name is **Nobody**. Then the Greeks blind him with a burning stake. When Polyphemus screams that Nobody is hurting him, his neighbours go home. The Greeks escape under his sheep, but Odysseus shouts out his real name, and Poseidon's curse follows him for ten years.",
+    "resume": "A giant comes home with his sheep, finds strangers among his cheeses and eats two of them for supper. This is **Polyphemus**, a one-eyed Cyclops and a son of **Poseidon**, god of the sea.\n\nHe shuts his cave with a boulder, so his guests cannot run. Their leader **Odysseus**, a Greek king sailing home, gets him drunk and says that his name is **Nobody**. Then the Greeks blind him with a burning stake.\n\nPolyphemus screams that Nobody is hurting him. His neighbours go home.\n\nThe Greeks slip out under the sheep. But at sea, Odysseus cannot resist shouting his real name. Now Polyphemus knows exactly whom to complain about to his father, and Poseidon chases the man for ten years.",
     "attributs": [
       "One eye",
       "His flock of sheep",
@@ -2053,7 +2206,11 @@
         "type": "film",
         "note": "The Cyclops becomes Big Dan Teague, a one-eyed Bible salesman."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-polyphemus",
+      "3": "lecon-poseidon#4"
+    }
   },
   {
     "id": "sphinx",
@@ -2063,7 +2220,7 @@
     ],
     "groupe": "Monster",
     "role": "Riddling monster of Thebes",
-    "resume": "The **Sphinx** has the face of a woman, the body of a lion and the wings of a bird. Hera sends her to **Thebes**, where she sits on a rock and asks every passer-by a riddle. Anyone who gets it wrong is eaten.\n\nThe riddle: what walks on four legs, then two, then three? **Oedipus** answers: man, who crawls as a baby, walks upright, then leans on a stick in old age. Beaten, the Sphinx throws herself off her rock, and Thebes makes Oedipus its king.",
+    "resume": "What walks on four legs, then on two, then on three? Think carefully. A monster is asking, and if you answer wrong she eats you.\n\nShe is the **Sphinx**, with the face of a woman, the body of a lion and the wings of a bird. **Hera**, queen of the gods, has sent her to the city of **Thebes**, where she sits on a rock and questions every passer-by. The city is in terror.\n\nThen a young stranger arrives, **Oedipus**. The answer, he says, is man: he crawls as a baby, walks upright when grown and leans on a stick when old.\n\nBeaten, the Sphinx throws herself off her rock. Thebes is so grateful that it makes Oedipus king.",
     "attributs": [
       "Woman's face, lion's body, bird's wings",
       "The riddle"
@@ -2095,7 +2252,10 @@
         "type": "book",
         "note": "Rick Riordan's Sphinx swaps the classic riddle for a mindless multiple-choice quiz, to Annabeth's fury."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-oedipus-sphinx"
+    }
   },
   {
     "id": "perseus",
@@ -2103,7 +2263,7 @@
     "autres_noms": [],
     "groupe": "Hero",
     "role": "Slayer of Medusa, rescuer of Andromeda",
-    "resume": "**Perseus** is the son of **Zeus**, who visits the imprisoned princess Danae as a shower of gold. Her father Acrisios, warned that a grandson will kill him, throws mother and baby into the sea in a chest. They wash up on Seriphos, where King Polydectes sends Perseus to bring back **Medusa**'s head.\n\nWith Hermes' and Athena's help he tricks the **Graeae**, gets winged sandals, a cap of invisibility and a bag, and beheads Medusa. On the way home he saves **Andromeda** from a sea monster and marries her. Years later, throwing a discus at games, he accidentally kills Acrisios: the prophecy comes true.",
+    "resume": "\"I would even bring you the head of the Gorgon!\" A young man should be careful what he says at a king's dinner. A Gorgon is a monster whose look turns people to stone.\n\nThe young man is **Perseus**, son of **Zeus**, who reached the locked-up princess Danae as a shower of gold. Her father Acrisios had been told that a grandson would kill him, so he threw mother and baby into the sea in a chest. They washed ashore on Seriphos, where King Polydectes now wants to marry Danae and wants her son out of the way.\n\nWith help from Athena and Hermes, Perseus forces directions out of three old women, the **Graeae**, and beheads the Gorgon **Medusa**.\n\nOn the way home he saves **Andromeda** from a sea monster and marries her. Years later, at some games, he throws a discus. It kills an old man: Acrisios.",
     "attributs": [
       "Medusa's head",
       "Winged sandals",
@@ -2148,7 +2308,12 @@
         "type": "book",
         "note": "Stephen Fry opens his book of heroes with Perseus, close to Apollodorus."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-perseus#1",
+      "2": "histoire-graeae-eye",
+      "3": "lecon-perseus#4"
+    }
   },
   {
     "id": "heracles",
@@ -2159,7 +2324,7 @@
     ],
     "groupe": "Hero",
     "role": "The strongest of heroes, who became a god",
-    "resume": "**Heracles**, known to the Romans as Hercules, is the son of **Zeus** and the mortal Alcmene. **Hera** hates him from birth and sends two snakes to his cradle; the baby strangles them. Later she drives him mad, and he kills his own children.\n\nTo atone, he serves King Eurystheus for twelve **labours**, from the Nemean Lion to **Cerberus**. He dies when his wife puts the poisoned robe of the centaur Nessus on him. On his pyre on Mount Oeta, his mortal part burns away: he rises to **Olympus**, makes peace with Hera and marries her daughter Hebe.",
+    "resume": "Two snakes crawl into a baby's cradle. The baby strangles them. That is **Heracles**, Hercules to the Romans, the strongest of all heroes.\n\nHe is the son of **Zeus** and a mortal woman, Alcmene. **Hera**, the wife of Zeus, hates him from birth. She sent the snakes, and later she drives him mad, so that he kills his own children.\n\nTo make up for it he serves King Eurystheus and does twelve **labours**, from killing the Nemean Lion to dragging up **Cerberus**, the dog of the dead.\n\nHis death comes through his wife, who, thinking it is a love charm, gives him a robe poisoned by the blood of **Nessus**, a centaur, half man and half horse. His mortal part burns on a pyre on Mount Oeta. The rest rises to **Olympus**, makes peace with Hera and marries her daughter Hebe.",
     "attributs": [
       "The lion skin",
       "The club",
@@ -2201,7 +2366,12 @@
         "type": "film",
         "note": "Disney keeps his strength and a Hydra fight, but makes Hera his loving mother and drops the madness."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-heracles#1",
+      "2": "histoire-cerberus",
+      "3": "lecon-heracles#4"
+    }
   },
   {
     "id": "theseus",
@@ -2209,7 +2379,7 @@
     "autres_noms": [],
     "groupe": "Hero",
     "role": "Hero of Athens, slayer of the Minotaur",
-    "resume": "**Theseus** is the son of Aegeus, king of **Athens**, though some said his real father was Poseidon. Raised far away, he travels to Athens by the dangerous road and clears it of bandits, one after another.\n\nHe volunteers to sail to **Crete** among the young people sent to the **Minotaur**. Princess **Ariadne** falls for him and gives him a ball of thread: he kills the monster and follows the thread out of the **Labyrinth**. But he abandons Ariadne on **Naxos** and forgets to change his black sail for a white one. Seeing the black sail, Aegeus throws himself into the sea.",
+    "resume": "**Theseus** kills the monster of Crete and saves his companions. Then, sailing home, he forgets to change the colour of a sail, and his father dies of it.\n\nHe is the son of Aegeus, king of **Athens**, though some say his real father is Poseidon, god of the sea. Raised far away, he comes to Athens by the dangerous road and kills each bandit the same way that bandit killed travellers.\n\nThen he sails to **Crete** among the young people who are to feed the **Minotaur**, a man with a bull's head. Princess **Ariadne** gives him a ball of thread, and he follows it back out of the **Labyrinth**. He leaves her behind on the island of **Naxos**.\n\nHe had promised to raise a white sail if he was alive. He forgets, and the ship still carries its black one. Aegeus sees it and throws himself into the sea.",
     "attributs": [
       "The thread of Ariadne",
       "The black sail",
@@ -2249,7 +2419,12 @@
         "type": "game",
         "note": "You can hunt the Minotaur in a labyrinth on Crete as Theseus once did, though Theseus himself does not appear."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-theseus#2",
+      "2": "histoire-ariadne-naxos",
+      "3": "lecon-theseus#4"
+    }
   },
   {
     "id": "jason",
@@ -2257,7 +2432,7 @@
     "autres_noms": [],
     "groupe": "Hero",
     "role": "Leader of the Argonauts, seeker of the Golden Fleece",
-    "resume": "**Jason** is the rightful heir of Iolcus, whose throne was stolen by his uncle **Pelias**. When Jason turns up wearing only one sandal, Pelias recognizes the man an oracle warned him about and sends him off to fetch the **Golden Fleece** from far-away Colchis.\n\nJason gathers the greatest heroes on the ship **Argo**. In Colchis, the princess **Medea** falls in love with him; with her magic he yokes fire-breathing bulls, beats the warriors sprung from dragon's teeth, and takes the Fleece while the dragon sleeps. Years later in Corinth, he leaves Medea for a princess, and her revenge destroys him.",
+    "resume": "**Jason** arrives at a feast wearing only one sandal. The other is stuck in the mud of a river he has just crossed, carrying an old woman. She was the goddess Hera in disguise.\n\nHe is the true heir to the throne of Iolcus, stolen by his uncle **Pelias**. An oracle has warned Pelias about a man with one sandal. So he sends Jason to fetch the **Golden Fleece**, the skin of a golden ram, from far-off Colchis.\n\nJason sails on the **Argo** with the best heroes of Greece. In Colchis the princess **Medea** falls in love with him. Her magic gets him past fire-breathing bulls, warriors grown from dragon's teeth and a sleepless dragon.\n\nYears later, in Corinth, he leaves her for another princess. Her revenge destroys him.",
     "attributs": [
       "The Argo",
       "The Golden Fleece",
@@ -2297,7 +2472,12 @@
         "type": "film",
         "note": "Ray Harryhausen's classic, with Talos, the Harpies and the skeleton warriors. It stops at a happy escape, leaving out Medea's revenge."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-jason-argonauts#1",
+      "2": "lecon-jason-argonauts#3",
+      "3": "lecon-jason-argonauts#4"
+    }
   },
   {
     "id": "bellerophon",
@@ -2305,7 +2485,7 @@
     "autres_noms": [],
     "groupe": "Hero",
     "role": "Rider of Pegasus, slayer of the Chimera",
-    "resume": "**Bellerophon** is a hero of Corinth. Falsely accused by a queen, he is sent to Lycia with a sealed letter asking the king to kill him. The king does not dare, and instead sends him against the **Chimera**, a fire-breathing lion with a goat's head and a snake's tail.\n\nWith a golden bridle from **Athena**, Bellerophon tames **Pegasus** and kills the Chimera from the air. He beats every challenge the king throws at him. But in his pride he tries to fly to **Olympus**: Pegasus throws him, and he ends his life wandering alone.",
+    "resume": "**Bellerophon** is carrying a sealed letter to a king. He does not know that the letter asks the king to kill him.\n\nHe is a hero from Corinth. A queen falls in love with him, he says no, and she accuses him falsely. Her husband sends him to the king of Lycia with that letter. The king reads it only after nine days of feasting with his guest. He does not dare to kill him, so he sends him against the **Chimera**, a fire-breathing lion with a goat in the middle and a snake behind.\n\nWith a golden bridle from **Athena**, Bellerophon tames the winged horse **Pegasus** and kills the monster from the sky.\n\nThen pride gets him. He tries to fly up to **Olympus**, home of the gods. Pegasus throws him off, and he ends his life wandering alone.",
     "attributs": [
       "Pegasus",
       "The golden bridle",
@@ -2338,7 +2518,10 @@
         "type": "book",
         "note": "Stephen Fry tells his rise and fall in a lively style, following the ancient sources."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-bellerophon"
+    }
   },
   {
     "id": "achilles",
@@ -2348,7 +2531,7 @@
     ],
     "groupe": "Hero",
     "role": "The greatest warrior of the Trojan War",
-    "resume": "**Achilles** is the son of the mortal king Peleus and the sea goddess Thetis. He leads the Myrmidons to **Troy** and is the best fighter on either side. He knows his choice: a short life with eternal glory, or a long life forgotten.\n\nIn the Iliad, **Agamemnon** takes his prize, and Achilles refuses to fight. Only the death of his friend **Patroclus**, killed by **Hector**, brings him back. He kills Hector and drags his body, before giving it back to old Priam. After the Iliad, **Paris**'s arrow, guided by Apollo, kills him. The heel story is a late version, never in Homer.",
+    "resume": "A short life and fame that lasts forever, or a long life and nobody remembers you. **Achilles** knows that this is his choice. He is the son of a mortal king, Peleus, and the sea goddess Thetis. He leads his men, the Myrmidons, to **Troy** and is the best fighter on either side.\n\nWhen **Agamemnon**, the Greek commander, takes away the woman given to him as a prize, Achilles goes to his tent and stops fighting.\n\nOnly the death of his dear friend **Patroclus**, killed by the Trojan prince **Hector**, brings him back. He kills Hector and drags the body, then gives it back to Priam, the old father.\n\nAn arrow from **Paris**, another Trojan prince, guided by Apollo, ends his life. The story of the heel is late, and never in Homer.",
     "attributs": [
       "Armour made by Hephaestus",
       "The spear from Mount Pelion",
@@ -2391,7 +2574,12 @@
         "type": "game",
         "note": "Achilles is one of the four heroes corrupted by Typhon whom Fenyx must free."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-iliad#1",
+      "2": "lecon-iliad#4",
+      "3": "lecon-fall-of-troy#1"
+    }
   },
   {
     "id": "hector",
@@ -2399,7 +2587,7 @@
     "autres_noms": [],
     "groupe": "Hero",
     "role": "Prince and defender of Troy",
-    "resume": "**Hector** is the eldest son of King Priam and the great defender of **Troy**. He fights for his city, his family and his honour, and Homer gives him one of the most human scenes of the Iliad: saying goodbye to his wife Andromache and laughing when his baby son is frightened by his helmet's crest.\n\nHe kills **Patroclus**, and that seals his fate. **Achilles** chases him three times around the walls and kills him. The Iliad ends with Hector's funeral, after Priam drives into the Greek camp at night to beg for his son's body.",
+    "resume": "**Hector** comes home in his armour, and his baby son screams at the crest on his helmet. The father laughs. It is one of the most human moments in the Iliad, Homer's poem about Troy.\n\nHe is the eldest son of Priam, king of **Troy**, and the great defender of the city. He fights for his home, his family and his honour. The day his son screams is the day he says goodbye to his wife Andromache.\n\nLater he kills **Patroclus**, the dearest friend of **Achilles**, the best Greek warrior. That seals his fate. Achilles chases him three times around the walls and kills him.\n\nAt night old Priam drives into the enemy camp to beg for his son's body. The Iliad ends with Hector's funeral.",
     "attributs": [
       "The shining helmet",
       "The walls of Troy"
@@ -2434,7 +2622,11 @@
         "type": "music",
         "note": "(spoiler) The first song turns on what to do with Hector's baby son, a key moment the ancient sources give to other Greeks."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-iliad#3",
+      "3": "lecon-iliad#4"
+    }
   },
   {
     "id": "odysseus",
@@ -2445,7 +2637,7 @@
     ],
     "groupe": "Hero",
     "role": "The cunning king of Ithaca",
-    "resume": "**Odysseus**, Ulysses to the Romans, is king of the small island of **Ithaca**, husband of **Penelope**, and the cleverest of the Greeks. At **Troy** he leads the men hidden in the **wooden horse**, which wins the war.\n\nHis trip home takes ten more years. He blinds the Cyclops **Polyphemus** and angers Poseidon, outwits **Circe**, visits the dead, hears the Sirens tied to his mast and loses every ship and every man. Back in Ithaca at last, disguised as a beggar, he strings his great bow and kills the suitors who have been eating his house bare.",
+    "resume": "**Odysseus** spends ten years at war, and then ten more trying to get home.\n\nHe is Ulysses to the Romans, king of the small island of **Ithaca**, husband of **Penelope**, and the cleverest of the Greeks. At **Troy** it is he who leads the men hidden in the **wooden horse**, which wins the war.\n\nOn the way back he blinds the one-eyed giant **Polyphemus** and makes an enemy of the giant's father, Poseidon, god of the sea. He outwits the witch **Circe**, visits the dead, hears the deadly song of the Sirens while tied to his mast, and loses every ship and every man.\n\nHe reaches home dressed as a beggar. Then he strings his great bow and kills the men who have been courting his wife and eating up everything he owns.",
     "attributs": [
       "The great bow",
       "The wooden horse",
@@ -2491,7 +2683,12 @@
         "type": "game",
         "note": "Odysseus is one of the four heroes corrupted by Typhon; his cunning is the nod to Homer."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-fall-of-troy#3",
+      "2": "histoire-polyphemus",
+      "3": "lecon-odyssey#4"
+    }
   },
   {
     "id": "orpheus",
@@ -2499,7 +2696,7 @@
     "autres_noms": [],
     "groupe": "Hero",
     "role": "The musician who went down to the underworld",
-    "resume": "**Orpheus** is the greatest singer who ever lived: when he plays his lyre, animals follow him, trees lean closer, rocks move. He sails with the **Argonauts** and drowns out the Sirens' song with his own.\n\nWhen his wife **Eurydice** dies from a snakebite, he goes down to the underworld. His music charms **Cerberus**, the dead and even **Hades** and **Persephone**, who let her go, on one condition: he must not look back until they are out. Just before the light, he turns around, and loses her forever.",
+    "resume": "**Orpheus** can make rocks move by singing. Animals follow him, and trees lean in to listen. He is the greatest singer who ever lived.\n\nHe sails with the **Argonauts**, the heroes of the ship Argo, and drowns out the deadly song of the Sirens with his own.\n\nThen his bride **Eurydice** is bitten by a snake and dies. He does what no living man should do and goes down to get her. His music charms **Cerberus**, the watchdog, stops the dead in their tracks and moves **Hades** and **Persephone**, their king and queen.\n\nThey let her go, on one condition: he must not look back until they are out. Just before the light, he turns round. He loses her forever.",
     "attributs": [
       "The lyre",
       "His voice"
@@ -2538,7 +2735,10 @@
         "type": "film",
         "note": "Marcel Camus moves the myth to the carnival of Rio de Janeiro, with Orfeu as a tram driver and guitarist."
       }
-    ]
+    ],
+    "plus": {
+      "3": "histoire-orpheus-eurydice"
+    }
   },
   {
     "id": "pandora",
@@ -2548,7 +2748,7 @@
     ],
     "groupe": "Mortal",
     "role": "The first woman, who opened the jar",
-    "resume": "**Pandora** is Zeus's revenge for the stolen fire. On his orders, **Hephaestus** shapes her from earth and water, **Athena** teaches her weaving, **Aphrodite** gives her charm and **Hermes** a lying tongue. Her name means 'all-gifts'.\n\nShe is sent to **Epimetheus**, who forgets his brother's warning and takes her in. Pandora lifts the lid of a great **jar** (not a box), and all the evils fly out into the world: sickness, toil, sorrow. She slams the lid down just in time to keep one thing inside: **Hope**.",
+    "resume": "**Pandora** lifted the lid of a great jar, and sickness, hard work and sorrow flew out into the world. They are still out there. She shut it just in time to keep **Hope** inside.\n\nShe is the first woman, made as a punishment after Prometheus stole fire for humans. On the orders of Zeus, the smith god **Hephaestus** shaped her from earth and water. **Athena** taught her to weave, **Aphrodite** gave her charm and **Hermes** gave her a lying tongue. Her name means \"all-gifts\".\n\nZeus sent her to **Epimetheus**, who had been warned by his brother never to accept a present from Zeus. He took her in.\n\nAnd \"Pandora's box\"? A mistake made many centuries later. It was a jar.",
     "attributs": [
       "The jar (pithos)",
       "Hope, left inside"
@@ -2581,7 +2781,10 @@
         "type": "game",
         "note": "Pandora is the Goddess of Calamity, a boss who traps the hero in her labyrinth. The first woman becomes a goddess and a villain."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-prometheus-pandora#4"
+    }
   },
   {
     "id": "semele",
@@ -2589,7 +2792,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "Mortal mother of Dionysus",
-    "resume": "**Semele** is a princess of **Thebes**, daughter of King Cadmus. **Zeus** falls in love with her, and she becomes pregnant.\n\nJealous, **Hera** disguises herself and plants a doubt: is her lover really Zeus? Semele makes Zeus swear to grant her a wish, then asks him to appear in all his glory. Bound by his oath, Zeus comes with his thunderbolts, and she burns to death. Zeus saves the baby, **Dionysus**, who later brings his mother up from the underworld to live among the gods.",
+    "resume": "**Semele** asked to see her lover as he really was. He was **Zeus**, king of the gods, and the sight killed her.\n\nShe is a princess of **Thebes**, daughter of King Cadmus and Harmonia, and she is expecting a child by Zeus. His wife **Hera** is jealous. She disguises herself and plants a doubt in the girl's mind: is this man really Zeus?\n\nSo Semele makes him swear to grant her a wish, then asks him to appear in all his glory. He has sworn. He comes with thunder and lightning, and she burns to death.\n\nZeus saves the unborn baby. That is **Dionysus**, god of wine. Grown up, he goes down to the dead and brings his mother up to live among the gods.",
     "attributs": [
       "Thunder and fire"
     ],
@@ -2612,7 +2815,10 @@
       "Hesiod, Theogony 940-942",
       "Apollodorus, Library 3.4.3, 3.5.3"
     ],
-    "fiction": []
+    "fiction": [],
+    "plus": {
+      "2": "lecon-hermes-dionysus#3"
+    }
   },
   {
     "id": "andromeda",
@@ -2620,7 +2826,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "Princess rescued by Perseus",
-    "resume": "**Andromeda** is the daughter of the king and queen of Ethiopia. Her mother, Cassiopeia, boasts that she is more beautiful than the sea nymphs. Poseidon answers with a flood and a sea monster.\n\nAn oracle says only Andromeda's death will stop it, so she is chained to a rock by the sea. **Perseus**, flying home with Medusa's head, sees her, kills the monster and marries her. She and her family were later placed among the stars as constellations.",
+    "resume": "A girl is chained to a rock by the sea, waiting for a monster to eat her. She has done nothing wrong. Her mother talked too much.\n\nThe girl is **Andromeda**, daughter of the king and queen of Ethiopia. Her mother, **Cassiopeia**, boasted that she was more beautiful than the sea nymphs, young goddesses of the water. **Poseidon**, god of the sea, sent a flood and a monster, and an oracle said that only the death of Andromeda would stop them.\n\nThen **Perseus** flies past, carrying the head of the monster Medusa. He sees the girl, kills the beast and marries her.\n\nLater she and her family were placed among the stars, as constellations.",
     "attributs": [
       "The chains on the rock",
       "The constellation that bears her name"
@@ -2652,7 +2858,10 @@
         "type": "film",
         "note": "The remake keeps Andromeda's sacrifice but drops the love story: Perseus does not marry her."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-perseus#4"
+    }
   },
   {
     "id": "ariadne",
@@ -2660,7 +2869,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "Cretan princess who gave Theseus the thread",
-    "resume": "**Ariadne** is the daughter of King **Minos** of **Crete**. When **Theseus** arrives to face the **Minotaur**, her half-brother, she falls in love with him and gives him a ball of thread so he can find his way out of the **Labyrinth**.\n\nShe sails away with him, but on the island of **Naxos**, Theseus abandons her while she sleeps. Apollodorus says instead that Dionysus carries her off. That is not the end of her story: the god **Dionysus** finds her there and makes her his wife. Hesiod says Zeus made her immortal for him.",
+    "resume": "**Ariadne** wakes up on a beach and reaches out her hand. Nobody is there. Far out on the sea, the man she saved is sailing away.\n\nShe is the daughter of King **Minos** of **Crete**. The hero **Theseus** had come to face the **Minotaur**, her half-brother, a man with a bull's head. She fell in love and gave him a ball of thread, so that he could find his way out of the maze, the **Labyrinth**. He promised to marry her. Then he left her asleep on the island of **Naxos**.\n\nApollodorus, who wrote a handbook of myths, tells it differently: **Dionysus**, god of wine, carried her off. Either way, he makes her his wife. The poet Hesiod says that Zeus made her immortal for him.",
     "attributs": [
       "The ball of thread",
       "Her crown, set among the stars"
@@ -2694,7 +2903,11 @@
         "type": "film",
         "note": "Christopher Nolan names his young maze designer Ariadne, borrowing only the name and the idea of the maze."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-ariadne-naxos",
+      "2": "lecon-theseus#4"
+    }
   },
   {
     "id": "daedalus",
@@ -2702,7 +2915,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "Genius inventor, builder of the Labyrinth",
-    "resume": "**Daedalus** is the greatest craftsman among mortals, an Athenian exiled to **Crete** after killing his nephew out of jealousy. There he serves King **Minos** and builds the **Labyrinth** to hold the **Minotaur**.\n\nMinos then keeps him prisoner on Crete. So Daedalus builds wings of feathers and wax for himself and his son **Icarus**, and warns him to fly neither too high nor too low. Icarus does not listen. Daedalus reaches safety alone and buries his son.",
+    "resume": "**Daedalus** built a maze so clever that he almost got lost in it himself. Later he was locked up in it.\n\nHe is the finest craftsman among humans, an Athenian who had to leave home after killing his nephew out of jealousy. On **Crete** he builds the **Labyrinth** for King **Minos**, to hold the **Minotaur**, a man with a bull's head.\n\nMinos then keeps him prisoner. The harbours are watched, but the sky is open. So Daedalus makes wings of feathers and wax for himself and his son **Icarus**, and warns the boy to fly neither too high nor too low.\n\nIcarus does not listen. His father reaches safety alone, and buries his son.",
     "attributs": [
       "The wings of feathers and wax",
       "The Labyrinth"
@@ -2741,7 +2954,10 @@
         "type": "book",
         "note": "Madeline Miller has Circe meet Daedalus on Crete during the Minotaur's birth, a quiet friendship of her own invention."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-icarus"
+    }
   },
   {
     "id": "icarus",
@@ -2749,7 +2965,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "The boy who flew too close to the sun",
-    "resume": "**Icarus** is the son of **Daedalus**, prisoner with him on **Crete**. His father builds them wings of feathers held together with wax and gives him one rule: not too low, or the sea spray will soak the feathers; not too high, or the sun will melt the wax.\n\nOnce in the air, Icarus is drunk with flying and climbs toward the sky. The wax melts, the feathers come loose, and he falls into the sea, which still bears his name: the Icarian Sea.",
+    "resume": "**Icarus** had wings made of feathers and wax. He flew too near the sun, the wax melted, and he fell into the sea.\n\nHe is the son of **Daedalus**, a brilliant inventor, and is shut up with him on **Crete** by King Minos. His father builds the wings so that they can escape. While the work goes on, the boy plays with the feathers and pokes the soft wax with his thumb.\n\nThe rule is simple. Not too low, or the spray will soak the feathers. Not too high, or the sun will melt the wax.\n\nOnce in the air, Icarus is so happy to be flying that he climbs and climbs, until the wax melts and he falls. That part of the sea still bears his name: the Icarian Sea.",
     "attributs": [
       "Wings of feathers and wax"
     ],
@@ -2784,7 +3000,10 @@
         "type": "game",
         "note": "The hero Pit can only fly for five minutes before his wings burn up, a clever echo of Icarus."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-icarus"
+    }
   },
   {
     "id": "medea",
@@ -2792,7 +3011,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "Sorceress of Colchis, wife of Jason",
-    "resume": "**Medea** is a princess of Colchis, granddaughter of the Sun god **Helios** and a priestess of **Hecate**. When **Jason** comes for the **Golden Fleece**, she falls madly in love with him and uses her magic to help him through every trial.\n\nShe flees with him and sacrifices everything for him. Years later in Corinth, Jason leaves her to marry a princess. Medea takes a terrible revenge: she kills the bride with a poisoned robe, then her own children, and escapes in a chariot sent by the Sun.",
+    "resume": "**Medea** can put a dragon to sleep by singing. Do not break a promise to her.\n\nShe is a princess of Colchis, granddaughter of the Sun god **Helios** and priestess of **Hecate**, goddess of magic. When **Jason** arrives to take the **Golden Fleece**, the skin of a golden ram, she falls madly in love. Her magic gets him through every trial.\n\nShe leaves her home with him and gives up everything. Years later, in Corinth, he leaves her to marry a princess. Medea kills the bride with a poisoned robe, then kills her own children, and escapes in a chariot sent by the Sun.",
     "attributs": [
       "Magic herbs and potions",
       "The chariot of the Sun"
@@ -2831,7 +3050,11 @@
         "type": "film",
         "note": "Medea is a priestess of Hecate who helps Jason, and her terrible revenge is left out."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-jason-argonauts#3",
+      "2": "lecon-jason-argonauts#4"
+    }
   },
   {
     "id": "eurydice",
@@ -2839,7 +3062,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "Wife of Orpheus, lost twice",
-    "resume": "**Eurydice** is the wife of **Orpheus**. Soon after their wedding, she is bitten by a snake and dies.\n\nOrpheus goes down to the underworld to bring her back, and wins her release from **Hades** and **Persephone**. She follows him up the dark path, silent, still limping from her wound. Just before they reach the light, Orpheus turns to look at her, and she slips back among the dead, with one last faint 'farewell'.",
+    "resume": "**Eurydice** dies twice. The first time, a snake bites her on the ankle, soon after her wedding.\n\nHer husband is **Orpheus**, the greatest of singers. He goes down among the dead and sings so well that **Hades** and **Persephone**, their king and queen, agree to let her go. There is one condition: he must not look back until they are out.\n\nShe follows him up the dark path, silent, still limping. Just before the light, he turns to look at her. She slips back among the dead, with one faint \"farewell\".",
     "attributs": [
       "The snakebite"
     ],
@@ -2871,7 +3094,10 @@
         "type": "music",
         "note": "Eurydice is a hungry, practical young woman who goes down to Hadestown on her own to survive, a modern twist on her death."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-orpheus-eurydice"
+    }
   },
   {
     "id": "oedipus",
@@ -2879,7 +3105,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "King of Thebes who fulfilled the worst prophecy",
-    "resume": "An oracle warns King Laius of **Thebes** that his son will kill him. So the baby **Oedipus** is left on a mountain to die, but he is saved and raised as a prince of Corinth. As a young man, he hears that he will kill his father and marry his mother, and he flees Corinth.\n\nAt a crossroads he kills an old man in a quarrel: Laius. At Thebes he answers the **Sphinx**'s riddle, becomes king and marries the widowed queen, Jocasta, his own mother. When the truth comes out, Jocasta hangs herself and Oedipus blinds himself.",
+    "resume": "**Oedipus** kills his father and marries his mother, and he does not know it. He had left home to avoid exactly that.\n\nHis father, King Laius of **Thebes**, was told that his son would kill him, so the baby was left on a mountain. He was saved and raised as a prince of Corinth. When an oracle tells him his fate, he flees from the people he believes are his parents.\n\nAt a place where three roads meet, an old man strikes him, and Oedipus kills him. It is Laius. Then he solves the riddle of the **Sphinx**, a monster that is eating the Thebans, and gets the throne and the widowed queen, **Jocasta**.\n\nYears later he hunts for the old king's killer and finds out that it is him. Jocasta hangs herself. Oedipus blinds himself.",
     "attributs": [
       "The swollen feet",
       "The answer to the Sphinx's riddle"
@@ -2917,7 +3143,12 @@
         "type": "game",
         "note": "Oedipus himself is absent, but you can face the Sphinx and her riddles, the challenge he once solved."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-oedipus#1",
+      "2": "histoire-oedipus-sphinx",
+      "3": "lecon-oedipus#3"
+    }
   },
   {
     "id": "paris",
@@ -2927,7 +3158,7 @@
     ],
     "groupe": "Mortal",
     "role": "Trojan prince whose choice started the war",
-    "resume": "**Paris** is a son of King Priam of **Troy**. At the wedding of Peleus and Thetis, the goddess of strife throws in a golden apple 'for the most beautiful'. Zeus makes Paris judge between **Hera**, **Athena** and **Aphrodite**.\n\nAphrodite promises him the most beautiful woman in the world, and wins. That woman is **Helen**, the wife of Menelaus of Sparta. Paris carries her off to Troy, and the Greeks sail to get her back. After ten years, it is Paris's arrow, guided by Apollo, that kills **Achilles**.",
+    "resume": "Three goddesses stand in front of a young shepherd and ask him who is the most beautiful. Each one offers him a bribe. There is no safe answer.\n\nThe shepherd is **Paris**, really a son of King Priam of **Troy**. The quarrel is over a golden apple \"for the most beautiful\", thrown among the guests at a wedding by the goddess of strife. **Hera**, **Athena** and **Aphrodite** all want it. Aphrodite promises him the loveliest woman in the world, and wins.\n\nThat woman is **Helen**, wife of Menelaus, king of Sparta. Paris visits as a guest and sails home with her. The Greeks come to get her back.\n\nAfter ten years of war, an arrow from Paris, guided by Apollo, kills **Achilles**, the best Greek fighter.",
     "attributs": [
       "The golden apple",
       "The bow"
@@ -2960,7 +3191,12 @@
         "type": "game",
         "note": "Paris is a playable Trojan leader, an archer as in the myths."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-apple-of-discord",
+      "2": "lecon-trojan-war#3",
+      "3": "lecon-fall-of-troy#1"
+    }
   },
   {
     "id": "helen",
@@ -2971,7 +3207,7 @@
     ],
     "groupe": "Mortal",
     "role": "The most beautiful woman in the world",
-    "resume": "**Helen** is the daughter of **Zeus** and Leda, and the most beautiful woman alive. So many kings want to marry her that they all swear to defend whoever wins her. She marries Menelaus of Sparta.\n\nWhen **Paris** carries her off to **Troy**, that old oath forces all the Greek kings to go to war. In the Iliad she watches the battle from the walls, full of regret. After the city falls, she goes home with Menelaus; in the Odyssey, Telemachus finds them living peacefully in Sparta.",
+    "resume": "So many kings want to marry **Helen** that they all swear an oath: whoever wins her, the others will defend him. It seemed a good way to keep the peace.\n\nShe is the daughter of **Zeus** and Leda, and the most beautiful woman alive. She marries Menelaus, king of Sparta.\n\nThen **Paris**, a prince of Troy, comes as a guest and carries her off to **Troy**. Remember the oath? Now all the Greek kings have to go to war, and a great fleet sails to bring her back.\n\nIn the Iliad, the poem about that war, she watches the fighting from the walls, full of regret. When the city falls, she goes home with her husband. Later, in the Odyssey, a visitor finds the couple living peacefully in Sparta.",
     "attributs": [
       "Her beauty",
       "The suitors' oath"
@@ -3005,7 +3241,10 @@
         "type": "book",
         "note": "Stephen Fry tells the oath of the suitors and Helen's flight, close to the ancient sources."
       }
-    ]
+    ],
+    "plus": {
+      "2": "lecon-trojan-war#3"
+    }
   },
   {
     "id": "agamemnon",
@@ -3013,7 +3252,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "King of Mycenae, leader of the Greeks at Troy",
-    "resume": "**Agamemnon** is king of Mycenae and brother of Menelaus, Helen's husband. He commands the Greek army against **Troy**. When the winds stop his fleet at Aulis, he sacrifices his own daughter **Iphigenia** to **Artemis**.\n\nIn the Iliad, his arrogance nearly costs the Greeks the war: he takes Achilles' prize and **Achilles** stops fighting. After the victory he comes home to Mycenae, where he is murdered: in Aeschylus by his wife Clytemnestra, who never forgave him for their daughter, in the Odyssey by her lover Aegisthus with her help.",
+    "resume": "The fleet is ready for war, and there is no wind. The price of a wind is his daughter. **Agamemnon** pays it.\n\nHe is king of Mycenae, son of Atreus and brother of Menelaus, whose wife Helen has been carried off to **Troy**. He commands the whole Greek army. He has offended the goddess **Artemis**, and to satisfy her he sacrifices **Iphigenia**.\n\nAt Troy his pride nearly loses the war. He takes away the prize of **Achilles**, his best fighter, and Achilles stops fighting.\n\nHe wins in the end and sails home, where he is murdered. In a play by Aeschylus, his wife Clytemnestra kills him, to avenge their daughter. In the Odyssey, her lover Aegisthus kills him, with her help.",
     "attributs": [
       "The royal sceptre",
       "Mycenae, rich in gold"
@@ -3056,7 +3295,12 @@
         "type": "game",
         "note": "Agamemnon appears in the campaign at the siege of Troy, beside the game's own hero Arkantos."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-iphigenia",
+      "2": "lecon-iliad#1",
+      "3": "lecon-house-of-atreus#4"
+    }
   },
   {
     "id": "penelope",
@@ -3064,7 +3308,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "The faithful and cunning queen of Ithaca",
-    "resume": "**Penelope** is the wife of **Odysseus** and queen of **Ithaca**. For twenty years she waits for him, while over a hundred suitors move into her palace, eat her food and press her to remarry.\n\nShe is as clever as her husband. She promises to choose once she has finished weaving a shroud, then unpicks her work every night, for three years. When Odysseus returns disguised as a beggar, she sets the test of his bow, and checks the stranger with a secret only the two of them share: their bed is carved from a living olive tree.",
+    "resume": "By day **Penelope** weaves. By night she secretly undoes what she has woven. She keeps this up for three years.\n\nShe is queen of **Ithaca** and wife of **Odysseus**, who has been away for twenty years. More than a hundred men have moved into her palace, eating her food and pushing her to marry one of them. She says she will choose when she has finished a cloth to wrap the dead.\n\nShe is as clever as her husband. Odysseus comes home disguised as a ragged beggar. Even after the stranger has strung his great bow, she still tests him. She orders their bed moved. Only Odysseus knows that it cannot be, because he built it round a living olive tree.",
     "attributs": [
       "The loom",
       "The bow of Odysseus",
@@ -3102,7 +3346,11 @@
         "type": "film",
         "note": "Penny, Everett's wife, is about to remarry when he gets home, a playful nod to the suitors."
       }
-    ]
+    ],
+    "plus": {
+      "1": "lecon-odyssey#1",
+      "2": "lecon-odyssey#4"
+    }
   },
   {
     "id": "sisyphus",
@@ -3110,7 +3358,7 @@
     "autres_noms": [],
     "groupe": "Mortal",
     "role": "The trickster king condemned to roll a boulder",
-    "resume": "**Sisyphus**, king of Corinth, is the craftiest of mortals. He tells on Zeus when the god carries off a river's daughter, and later tricks his way out of death itself.\n\nHis punishment in the underworld is famous. Homer sees him pushing a huge boulder up a hill; every time he nears the top, it rolls back down, and he starts again, forever. His name still means a task that never ends.",
+    "resume": "**Sisyphus** tied up Death with strong chains. For a while, nobody anywhere could die.\n\nHe is king of Corinth and the craftiest of humans. His trouble starts when Zeus carries off a girl, and Sisyphus tells her father, a river god, who did it. In return he gets a spring for his city. Zeus sends Death to fetch him, and that is when Sisyphus ties Death up. Later Sisyphus even talks his way back up from the underworld, and grows old at home.\n\nIn the end everybody comes down, and this time the gods are ready. Homer, the poet of the Odyssey, shows him pushing a huge boulder up a hill. Every time he nears the top, it rolls back down. He starts again, forever.",
     "attributs": [
       "The boulder",
       "The hill"
@@ -3141,7 +3389,10 @@
         "type": "book",
         "note": "Albert Camus turns the endless stone into a picture of human life: one must imagine Sisyphus happy."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-sisyphus"
+    }
   },
   {
     "id": "circe",
@@ -3149,7 +3400,7 @@
     "autres_noms": [],
     "groupe": "Other",
     "role": "The witch of Aeaea who turns men into animals",
-    "resume": "**Circe** is a goddess and witch, daughter of the Sun god **Helios**. She lives on the island of **Aeaea**, in a stone house surrounded by tame lions and wolves.\n\nWhen **Odysseus**'s men arrive, she gives them a drugged drink and turns them into pigs. **Hermes** gives Odysseus the herb **moly**, so her magic fails on him. Circe gives the men back their shape, keeps Odysseus for a year as her lover, then gives him precise advice for the dangers ahead: the underworld, the Sirens, Scylla and Charybdis.",
+    "resume": "Lions and wolves lie around the stone house of **Circe**, and they wag their tails like dogs. Inside, she is singing. Do not go in.\n\nShe is a goddess and witch, daughter of the Sun god **Helios**, and she lives on the island of **Aeaea**. When the men of **Odysseus**, a Greek king sailing home, arrive, she gives them a drugged drink and turns them into pigs.\n\nThe god **Hermes** gives Odysseus a herb called **moly**, so her magic fails on him. She turns his men back, and he stays a year as her lover.\n\nThen she tells him exactly how to face what lies ahead: the land of the dead, the deadly singing Sirens, and the monsters Scylla and Charybdis.",
     "attributs": [
       "The magic wand",
       "Potions and herbs",
@@ -3188,7 +3439,11 @@
         "type": "music",
         "note": "The Circe Saga keeps Homer's outline, with a fiercer Circe defending her island, but here Odysseus refuses her bed."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-circe",
+      "3": "lecon-odyssey#3"
+    }
   },
   {
     "autres_noms": [],
@@ -3212,7 +3467,7 @@
     "nom": "Cadmus",
     "groupe": "Hero",
     "role": "Prince of Phoenicia who founded Thebes",
-    "resume": "**Cadmus** is the brother of **Europa**. When Zeus carries her off, their father sends him to find her. On the advice of the oracle at Delphi, he gives up and follows a cow to the place where he founds the city of Thebes.\n\nHe kills the dragon of **Ares**, sows its teeth and watches armed men grow out of the soil. After serving Ares for a great year, he marries **Harmonia** at a wedding attended by the gods. In old age, he and his wife are turned into snakes and sent to Elysium.",
+    "resume": "**Cadmus** built a city where a cow lay down. He was not looking for either of them. He was looking for his sister.\n\nZeus had carried off **Europa**, and their father sent Cadmus to find her. The oracle at Delphi told him to give up, follow the cow and found a city. That city is Thebes.\n\nFirst he has to kill a dragon sacred to **Ares**, god of war. Athena tells him to sow its teeth, and armed men grow out of the soil.\n\nHe serves Ares for eight years to pay for the dragon, then marries the god's daughter **Harmonia**, with the gods as guests. In old age the couple are turned into snakes and sent to Elysium, the land of the happy dead.",
     "attributs": [
       "The cow that led him",
       "The dragon's teeth",
@@ -3227,7 +3482,12 @@
     "sources": [
       "Apollodorus, Library 3.1.1, 3.4.1-2",
       "Hesiod, Theogony 937, 975-978"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-cadmus#1",
+      "2": "histoire-dragons-teeth",
+      "3": "lecon-cadmus#4"
+    }
   },
   {
     "autres_noms": [],
@@ -3245,7 +3505,7 @@
     "nom": "Harmonia",
     "groupe": "Mortal",
     "role": "Daughter of Ares and Aphrodite, wife of Cadmus",
-    "resume": "**Harmonia** is the daughter of the war god **Ares** and the love goddess **Aphrodite**, so her name means 'agreement' between two opposites. She lives among mortals as the wife of **Cadmus**, which is why she is listed among the mortals of Thebes.\n\nAt her wedding, the gods came to the feast and the Muses sang. Her wedding gift was a cursed necklace, made by Hephaestus, which would ruin every woman who wore it and every family that owned it. She and Cadmus finish as snakes in the Elysian Fields.",
+    "resume": "The parents of **Harmonia** are opposites: her mother looks after love, her father after war. Her name means \"agreement\".\n\nHer mother is **Aphrodite**, goddess of love, and her father is **Ares**, god of war. She lives among humans as the wife of **Cadmus**, founder of Thebes. The gods themselves came to the wedding feast, and the Muses, goddesses of the arts, sang.\n\nOne wedding present was a necklace made by Hephaestus, the smith god. It was cursed. It would ruin every woman who wore it and every family that owned it.\n\nIn old age Harmonia and her husband are turned into snakes and end up in the Elysian Fields, the land of the happy dead.",
     "attributs": [
       "The cursed necklace",
       "A robe woven for the wedding",
@@ -3260,7 +3520,11 @@
     "sources": [
       "Hesiod, Theogony 937, 975-978",
       "Apollodorus, Library 3.4.2, 3.5.4"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-cadmus#3",
+      "3": "lecon-cadmus#4"
+    }
   },
   {
     "autres_noms": [],
@@ -3281,7 +3545,7 @@
     "nom": "Jocasta",
     "groupe": "Mortal",
     "role": "Queen of Thebes, wife of Laius and then of her own son",
-    "resume": "**Jocasta** is the wife of King Laius and the sister of **Creon**. After an oracle says that her son will kill his father, she lets the baby be taken away to die.\n\nYears later she marries the stranger who saved Thebes from the Sphinx. He is her son **Oedipus**. When the truth emerges, she hangs herself in the palace, and her golden pins become the instruments of his blindness.",
+    "resume": "**Jocasta** marries the young man who saved her city. She does not know that he is her own son.\n\nShe is queen of **Thebes**, wife of King Laius and sister of **Creon**. An oracle says that her son will kill his father, so she lets the baby be taken away to die.\n\nThe baby lives. Years later Laius is killed on the road, and a stranger rids Thebes of the Sphinx, a monster that was eating its people. His reward is the throne and the queen. He is **Oedipus**, and they have four children.\n\nWhen the truth comes out, she hangs herself in the palace. Oedipus takes the golden pins from her dress and blinds himself with them.",
     "attributs": [
       "The golden pins",
       "A rope"
@@ -3296,7 +3560,12 @@
       "Sophocles, Oedipus the King",
       "Apollodorus, Library 3.5.7-9",
       "Homer, Odyssey 11.271-280"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-oedipus#1",
+      "2": "histoire-oedipus-sphinx",
+      "3": "lecon-oedipus#3"
+    }
   },
   {
     "autres_noms": [],
@@ -3321,7 +3590,7 @@
     "nom": "Antigone",
     "groupe": "Mortal",
     "role": "Daughter of Oedipus who buried her brother against the king's orders",
-    "resume": "**Antigone** is the daughter of **Oedipus** and **Jocasta**. She guides her blind father across Greece in his exile and stays with him until his strange death at Colonus.\n\nBack in Thebes, **Creon** forbids the burial of her brother **Polynices**. She buries him anyway, saying that the laws of the gods are stronger than the decrees of a king. Creon has her shut in a tomb, where she takes her own life.",
+    "resume": "The king has said it clearly: whoever buries this man will die. The man is her brother. **Antigone** buries him.\n\nShe is the daughter of **Oedipus** and **Jocasta**. When her father is blind and driven out, she guides him across Greece and stays until his strange death at Colonus, near Athens.\n\nBack in Thebes, her uncle **Creon** rules. He forbids the burial of her brother **Polynices**, who attacked the city. She scatters dust over the body, twice. The laws of the gods, she tells the king, are stronger than his orders.\n\nCreon has her shut in a tomb, and there she takes her own life.",
     "attributs": [
       "A handful of dust",
       "Her father's staff",
@@ -3337,7 +3606,10 @@
       "Sophocles, Antigone",
       "Sophocles, Oedipus at Colonus",
       "Apollodorus, Library 3.5.8"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-antigone"
+    }
   },
   {
     "autres_noms": [],
@@ -3357,7 +3629,7 @@
     "nom": "Tiresias",
     "groupe": "Mortal",
     "role": "Blind seer of Thebes, who had lived as both man and woman",
-    "resume": "**Tiresias** is the great seer of Thebes. According to Hesiod, he was turned into a woman for striking two snakes, and later became a man again. When Zeus and Hera argued about it, Hera struck him blind, and Zeus gave him prophecy in return.\n\nHe appears in the story of **Oedipus**, in **Antigone**, and even after death in the **Odyssey**, where his ghost tells Odysseus how to get home.",
+    "resume": "Zeus and Hera are arguing about who gets more pleasure from love, men or women. Only one person can answer, because he has been both.\n\n**Tiresias** hit two snakes with his stick and became a woman, and later became a man again. He says that women get far more. That is not what Hera wanted to hear, and she strikes him blind. No god can undo that, so Zeus gives him the gift of knowing the future.\n\nHe becomes the great seer of Thebes. It is Tiresias who tells King **Oedipus** that the killer he is hunting is himself.\n\nHe also warns King Creon in the play **Antigone**. Even death does not stop him: in the **Odyssey**, his ghost tells Odysseus how to get home.",
     "attributs": [
       "A staff",
       "Blind eyes",
@@ -3373,7 +3645,11 @@
       "Apollodorus, Library 3.6.7",
       "Homer, Odyssey 11.90-151",
       "Sophocles, Oedipus the King, Antigone"
-    ]
+    ],
+    "plus": {
+      "1": "histoire-tiresias",
+      "2": "lecon-oedipus#3"
+    }
   },
   {
     "autres_noms": [],
@@ -3387,7 +3663,7 @@
     "nom": "Polynices",
     "groupe": "Mortal",
     "role": "Son of Oedipus who led the Argives against Thebes",
-    "resume": "**Polynices** is the elder son of **Oedipus**. After his father's fall, he agrees to share the throne of Thebes with his brother **Eteocles**, one year each. When Eteocles refuses to hand over the crown, Polynices goes to Argos and gathers an army.\n\nHe bribes Eriphyle with the cursed necklace of **Harmonia**, so that her husband joins the war, and marches on Thebes with the Seven. At the seventh gate he and his brother kill each other. **Creon** forbids his burial, and **Antigone** defies the ban.",
+    "resume": "**Polynices** wants his turn on the throne. To get it, he leads an army against his own city.\n\nHe is the elder son of **Oedipus**. After his father's fall, he and his brother **Eteocles** agree to rule Thebes one year each. Eteocles goes first and then will not give up the crown. Polynices leaves for the city of Argos.\n\nHe bribes a woman called Eriphyle with the cursed necklace of **Harmonia**, so that her husband will join the war. Seven champions march on Thebes. At the seventh gate the two brothers kill each other.\n\nThe new king, **Creon**, forbids anyone to bury **Polynices**. His sister **Antigone** does it anyway.",
     "attributs": [
       "The necklace of Harmonia",
       "A shield with a lion",
@@ -3403,7 +3679,12 @@
       "Aeschylus, Seven against Thebes",
       "Apollodorus, Library 3.6.1-8",
       "Sophocles, Antigone"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-seven-against-thebes#1",
+      "2": "lecon-seven-against-thebes#4",
+      "3": "histoire-antigone"
+    }
   },
   {
     "autres_noms": [],
@@ -3417,7 +3698,7 @@
     "nom": "Eteocles",
     "groupe": "Mortal",
     "role": "King of Thebes who died defending the city",
-    "resume": "**Eteocles** is the younger son of **Oedipus**. He and his brother **Polynices** agree to rule Thebes one year each, but Eteocles takes the first year and refuses to give up the throne.\n\nWhen the Seven march against Thebes, he assigns a defender to each of the seven gates and takes the seventh himself. There he faces his own brother, and they kill each other, as their father's curse foretold.",
+    "resume": "**Eteocles** had a deal with his brother: one year on the throne each. He took the first year and kept the second.\n\nHe is the younger son of **Oedipus**, and king of Thebes. His brother **Polynices**, shut out, comes back with an army led by seven champions.\n\nThe city has seven gates. Eteocles chooses a defender for each of them and takes the seventh himself. Waiting there is his own brother.\n\nThey kill each other, just as their father's curse had said. Eteocles gets an honoured grave, because he died for the city. His brother's body is left to the dogs.",
     "attributs": [
       "The seven gates",
       "A spear",
@@ -3432,7 +3713,12 @@
     "sources": [
       "Aeschylus, Seven against Thebes",
       "Apollodorus, Library 3.6.1-8"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-seven-against-thebes#1",
+      "2": "lecon-seven-against-thebes#3",
+      "3": "lecon-seven-against-thebes#4"
+    }
   },
   {
     "autres_noms": [],
@@ -3452,7 +3738,7 @@
     "nom": "Creon",
     "groupe": "Mortal",
     "role": "Brother of Jocasta and king of Thebes after the war",
-    "resume": "**Creon** is the brother of **Jocasta**. He rules Thebes as regent when Laius dies and again after the deaths of Eteocles and Polynices. In **Oedipus the King**, he is accused of plotting against his brother-in-law and proves he is innocent.\n\nAs king, he orders that **Polynices** must not be buried. When **Antigone** disobeys, he locks her in a tomb. The seer **Tiresias** warns him too late, and he loses his son, his niece and his wife.",
+    "resume": "**Creon** forbids a burial. It costs him his niece, his son and his wife.\n\nHe is the brother of Queen **Jocasta**. He looks after Thebes when King Laius dies, and takes power again when the two sons of Oedipus kill each other. Earlier, in the play **Oedipus the King**, he is accused of plotting against **Oedipus** and shows that he is innocent.\n\nAs king, he orders that **Polynices**, who attacked the city, must lie unburied. His niece **Antigone** disobeys, and he locks her in a tomb.\n\nThe blind seer **Tiresias**, who knows the will of the gods, warns him. By then it is too late.",
     "attributs": [
       "The royal decree",
       "A stubborn pride"
@@ -3467,7 +3753,10 @@
       "Sophocles, Antigone",
       "Sophocles, Oedipus the King",
       "Apollodorus, Library 3.5.8, 3.7.1"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-antigone"
+    }
   },
   {
     "autres_noms": [],
@@ -3483,7 +3772,7 @@
     "nom": "Pelops",
     "groupe": "Mortal",
     "role": "Son of Tantalus who won his bride in a chariot race",
-    "resume": "**Pelops** is the son of **Tantalus**. In Pindar's version, Poseidon loves him and takes him to Olympus, and he has a shoulder of ivory. Later he asks Poseidon for help in a deadly chariot race against King Oenomaus.\n\nHe wins the race, the king's daughter Hippodamia and the kingdom, and gives the Peloponnese its name. But he betrays his helper Myrtilus, who curses him with his last breath. That curse follows the house of Atreus for generations.",
+    "resume": "**Pelops** wants to marry a princess. Her father makes every suitor race him in chariots, and kills the losers. Their heads are nailed to his wall.\n\nHe is the son of King **Tantalus**. The poet Pindar says that Poseidon, god of the sea, loved him and took him to Olympus, and that he had a shoulder of ivory. Poseidon gives him a golden chariot and winged horses.\n\nPelops beats King Oenomaus and wins the daughter, Hippodamia, and the kingdom. Some say he also had help: the king's driver, Myrtilus, sabotaged the wheels.\n\nThen Pelops throws Myrtilus into the sea. The drowning man curses him, and the curse follows his family for generations. Pelops also gave his name to the Peloponnese, the south of Greece.",
     "attributs": [
       "The ivory shoulder",
       "A golden chariot with winged horses"
@@ -3497,7 +3786,11 @@
     "sources": [
       "Pindar, Olympian 1",
       "Apollodorus, Epitome 2.3-8"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-pelops-chariot",
+      "3": "lecon-house-of-atreus#2"
+    }
   },
   {
     "autres_noms": [],
@@ -3519,7 +3812,7 @@
     "nom": "Atreus",
     "groupe": "Mortal",
     "role": "King of Mycenae, who fed Thyestes his own sons",
-    "resume": "**Atreus** is the son of **Pelops**. With his brother Thyestes, he flees to Mycenae after killing their half-brother. There they fight for the throne: Thyestes wins it with the golden lamb, and Atreus wins it back when the sun turns around in the sky.\n\nTo avenge himself on his brother, Atreus kills Thyestes' sons and serves them at a banquet. He is the father of **Agamemnon** and Menelaus, and the center of the family curse.",
+    "resume": "\"Let us forget everything,\" **Atreus** tells his brother, and invites him to dinner. The meat on the table is the brother's own sons.\n\nAtreus is the son of **Pelops**. He and his brother Thyestes kill their half-brother, flee to Mycenae and fight over the throne. A lamb with golden wool is born in the flock of Atreus, but his wife secretly gives it to Thyestes, who becomes king. Then the sun turns round in the sky, a sign from Zeus, and Atreus wins the crown back.\n\nThe dinner is his revenge, because Thyestes seduced his wife and got the lamb from her.\n\nHe is also the father of **Agamemnon** and Menelaus, the two kings who lead the war on Troy. The family curse does not stop with him.",
     "attributs": [
       "The golden lamb",
       "The banquet table"
@@ -3533,7 +3826,11 @@
     "sources": [
       "Apollodorus, Epitome 2.10-14",
       "Aeschylus, Agamemnon"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-house-of-atreus#3",
+      "2": "histoire-thyestes-feast"
+    }
   },
   {
     "autres_noms": [],
@@ -3558,7 +3855,7 @@
     "nom": "Clytemnestra",
     "groupe": "Mortal",
     "role": "Queen of Mycenae who killed her husband Agamemnon",
-    "resume": "**Clytemnestra** is the wife of **Agamemnon**, king of Mycenae. When he sacrifices their daughter **Iphigenia** at Aulis to get the fleet to Troy, she never forgives him.\n\nShe rules for ten years with her lover Aegisthus. When Agamemnon comes home, she welcomes him with a purple carpet and kills him in his bath. Years later, her own son **Orestes** kills her, and the Furies hunt him for it.",
+    "resume": "**Clytemnestra** spreads a purple carpet to welcome her husband home from war. Then she kills him in his bath.\n\nShe is the wife of **Agamemnon**, king of Mycenae. To get a wind for his fleet, he sacrificed their daughter **Iphigenia**. She never forgave him.\n\nShe had ten years to think, ruling with her lover Aegisthus while the king was at Troy. When he comes back, she throws a robe over him like a net and stabs him.\n\nYears later her own son **Orestes** kills her to avenge his father. The Furies, who punish crimes within the family, hunt him for it.",
     "attributs": [
       "The purple carpet",
       "The robe like a net",
@@ -3574,7 +3871,12 @@
       "Aeschylus, Agamemnon",
       "Aeschylus, Libation Bearers",
       "Apollodorus, Epitome 6.23"
-    ]
+    ],
+    "plus": {
+      "1": "histoire-iphigenia",
+      "2": "lecon-house-of-atreus#4",
+      "3": "lecon-oresteia#2"
+    }
   },
   {
     "autres_noms": [],
@@ -3599,7 +3901,7 @@
     "nom": "Orestes",
     "groupe": "Mortal",
     "role": "Son of Agamemnon who avenged his father by killing his mother",
-    "resume": "**Orestes** is the son of **Agamemnon** and **Clytemnestra**. He is sent away as a child, and returns years later with Pylades, on Apollo's orders, to avenge his father.\n\nHe kills Aegisthus and his own mother. The **Furies** pursue him until the goddess **Athena** founds a court in Athens, where he is acquitted by a tied vote.",
+    "resume": "A god orders **Orestes** to avenge his murdered father. The murderer is his own mother. He obeys, and kills her.\n\nHe is the son of **Agamemnon** and **Clytemnestra**. She murdered her husband while the boy was growing up far away. Years later he returns with his friend Pylades, on the orders of **Apollo**, who threatens him with terrible punishments if he refuses. He kills her lover Aegisthus, and then her.\n\nNow the **Furies** come for him. They are old goddesses who punish crimes inside the family, and they never get tired. They chase him all the way to Athens.\n\nThere the goddess **Athena** sets up the first court. The votes are equal. A tie sets him free, and he goes home.",
     "attributs": [
       "The lock of hair",
       "Apollo's oracle",
@@ -3615,7 +3917,11 @@
       "Aeschylus, Libation Bearers",
       "Aeschylus, Eumenides",
       "Apollodorus, Epitome 6.24-28"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-oresteia#2",
+      "3": "histoire-trial-of-orestes"
+    }
   },
   {
     "autres_noms": [],
@@ -3635,7 +3941,7 @@
     "nom": "Electra",
     "groupe": "Mortal",
     "role": "Daughter of Agamemnon who waited for her brother's return",
-    "resume": "**Electra** is the daughter of **Agamemnon** and **Clytemnestra**. After her father is killed, she is kept in the palace like a servant, and mourns him every day.\n\nWhen her brother **Orestes** comes home, she recognises him at their father's tomb. She helps him plan the revenge on Aegisthus and Clytemnestra.",
+    "resume": "**Electra** lives in her own father's house and is treated like a servant. Her mother has killed him, and she mourns him every single day.\n\nShe is the daughter of King **Agamemnon** and **Clytemnestra**. Her brother **Orestes** was sent away as a child. For years she waits for him to come back.\n\nOne day, at her father's tomb, she finds a lock of hair. She recognises it, and then her brother. The two swear to avenge their father, and she helps him plan the deaths of Clytemnestra and of her mother's lover, Aegisthus.\n\nShe has carried the anger for years. He brings the order from the god Apollo.",
     "attributs": [
       "Offerings at the tomb",
       "A lock of hair"
@@ -3650,7 +3956,10 @@
       "Aeschylus, Libation Bearers",
       "Sophocles, Electra",
       "Apollodorus, Epitome 6.28"
-    ]
+    ],
+    "plus": {
+      "2": "lecon-oresteia#1"
+    }
   },
   {
     "autres_noms": [],
@@ -3670,7 +3979,7 @@
     "nom": "Enceladus",
     "groupe": "Monster",
     "role": "The Giant buried under Sicily",
-    "resume": "**Enceladus** is one of the **Giants**, sons of **Gaia**, who attack the gods from Phlegra. When the battle turns, he runs. **Athena** throws the island of **Sicily** on top of him.\n\nLater poets put him under Mount Etna, the volcano. Virgil says the mountain breathes his flames, and that all Sicily shakes when he turns over. Other authors, like Pindar, put **Typhon** there instead.",
+    "resume": "**Enceladus** tried to run away from a battle, and **Athena** threw an island on top of him. The island was **Sicily**.\n\nHe is one of the **Giants**, sons of **Gaia**, the Earth, who attack the gods at a place called Phlegra. When the fight turns against them, he flees. He does not get far.\n\nLater poets put him under Mount Etna, the volcano of Sicily. The Roman poet Virgil says that the mountain breathes out his flames, and that the whole island shakes when he turns over.\n\nNot everyone agrees about who is down there. Pindar, a Greek poet, puts the monster **Typhon** under Etna instead.",
     "attributs": [
       "The spear of the Giants",
       "The weight of Sicily"
@@ -3684,7 +3993,10 @@
     "sources": [
       "Apollodorus, Library 1.6.2",
       "Virgil, Aeneid 3.578-582"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-gigantomachy#3"
+    }
   },
   {
     "autres_noms": [],
@@ -3704,7 +4016,7 @@
     "nom": "Alcyoneus",
     "groupe": "Monster",
     "role": "The Giant who could not die at home",
-    "resume": "**Alcyoneus** is one of the two strongest **Giants**. As long as he fights on the land where he was born, he cannot die.\n\n**Heracles** hits him with an arrow, and he recovers as soon as he touches the ground. **Athena** explains the trick, and Heracles drags him across the border. Do not confuse him with **Alcyone**, the kingfisher queen.",
+    "resume": "**Alcyoneus** is a Giant who cannot be killed in his own country. So a hero drags him out of it.\n\nHe is one of the sons of **Gaia**, the Earth, and one of the two strongest of them. As long as he fights on the land where he was born, he cannot die.\n\nDuring the war of the Giants against the gods, the hero **Heracles** shoots him with an arrow. He falls, touches the ground and begins to recover. **Athena** sees why and explains. So Heracles drags him over the border of his homeland, and there he dies.\n\nDo not confuse him with **Alcyone**, the queen who became a kingfisher.",
     "attributs": [
       "Immortal on his native soil"
     ],
@@ -3717,7 +4029,11 @@
     "sources": [
       "Apollodorus, Library 1.6.1",
       "Pindar, Nemean 4.25-30"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-gigantomachy#1",
+      "2": "lecon-gigantomachy#3"
+    }
   },
   {
     "autres_noms": [],
@@ -3737,7 +4053,7 @@
     "nom": "Porphyrion",
     "groupe": "Monster",
     "role": "One of the mightiest of the Giants",
-    "resume": "**Porphyrion** stands with Alcyoneus at the head of the **Giants**. Pindar even calls him their king.\n\nIn the middle of the battle he attacks **Heracles** and **Hera** together. **Zeus** strikes him with a thunderbolt, and Heracles kills him with an arrow. In Pindar's version it is **Apollo**'s bow that brings him down.",
+    "resume": "In the middle of a war, **Porphyrion** rushes at a hero and a goddess at the same moment. It is the last thing he does.\n\nHe is one of the two mightiest **Giants**, the sons of **Gaia**, the Earth, who fight the gods. The other is Alcyoneus. The poet Pindar even calls Porphyrion their king.\n\nHis targets are **Heracles**, the strongest of heroes, and **Hera**, queen of the gods. **Zeus** strikes him with a thunderbolt, and Heracles finishes him with an arrow. That is how the war goes: a god strikes, the mortal completes the job.\n\nIn Pindar's version, it is the bow of **Apollo** that brings him down.",
     "attributs": [
       "Burning oak trees",
       "The title of king"
@@ -3751,7 +4067,11 @@
     "sources": [
       "Apollodorus, Library 1.6.1-2",
       "Pindar, Pythian 8.12-18"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-gigantomachy#1",
+      "2": "lecon-gigantomachy#3"
+    }
   },
   {
     "autres_noms": [],
@@ -3783,7 +4103,7 @@
     "nom": "Atalanta",
     "groupe": "Hero",
     "role": "Huntress of Arcadia, first to wound the Calydonian boar",
-    "resume": "Left in the wild as a baby because her father wanted a son, **Atalanta** is fed by a bear and raised by hunters. She out-wrestles Peleus and shoots two centaurs who attack her.\n\nIn **Calydon**, her arrow draws the first blood from the boar, and **Meleager** gives her the skin. Later she will marry only a man who can beat her in a race. **Hippomenes** does it with three golden apples from **Aphrodite**. The couple forgets to thank the goddess and ends up as lions.",
+    "resume": "Her father wanted a son. So he left the baby girl in the wild to die, and a she-bear came to feed her.\n\n**Atalanta**, raised by hunters, grows up to out-wrestle the hero Peleus and to shoot two centaurs, half man and half horse, who attack her.\n\nWhen a monstrous boar ravages **Calydon**, she joins the hunt. Her arrow draws the first blood, and Prince **Meleager** gives her the skin.\n\nLater she agrees to marry only a man who can beat her in a race. Losers die. **Hippomenes** wins with three golden apples from **Aphrodite**, goddess of love. The couple forgets to thank her, and ends up as lions.",
     "attributs": [
       "The bow",
       "The boar's skin",
@@ -3798,7 +4118,12 @@
     "sources": [
       "Apollodorus, Library 1.8.2-3, 3.9.2",
       "Ovid, Metamorphoses 8.260-546, 10.560-707"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-atalanta-calydon#1",
+      "2": "lecon-atalanta-calydon#3",
+      "3": "histoire-atalanta-race"
+    }
   },
   {
     "autres_noms": [],
@@ -3812,7 +4137,7 @@
     "nom": "Meleager",
     "groupe": "Hero",
     "role": "Prince of Calydon, killer of the boar",
-    "resume": "**Meleager** is the son of King Oeneus of Calydon and **Althaea**. He leads the hunt, kills the **Calydonian boar** and gives the skin to **Atalanta**. When his uncles take it from her, he kills them.\n\nWhen he was a baby, the **Moirai** tied his life to a log in the fireplace. His mother saved it, and years later she burns it in anger. In the underworld, the poet Bacchylides makes him meet **Heracles**, who cries for him, and hears about his sister **Deianira**.",
+    "resume": "The life of **Meleager** is tied to a piece of wood. As long as it does not burn, he will not die. The Fates, or **Moirai**, the goddesses who decide each life, said so when he was a baby.\n\nHe is the son of King Oeneus of Calydon and Queen **Althaea**. When a monstrous boar ravages the land, he leads the hunt, kills the **Calydonian boar** and gives the skin to **Atalanta**, the huntress he loves. His uncles take it from her, and he kills them.\n\nHis mother, who had saved the wood for years, throws it into the fire in anger, and he dies.\n\nAmong the dead, says the poet Bacchylides, he meets the hero **Heracles**, who weeps at his story and learns from him about his sister **Deianira**, whom Heracles will later marry.",
     "attributs": [
       "The boar spear",
       "The log of fate"
@@ -3827,7 +4152,11 @@
       "Homer, Iliad 9.529-599",
       "Apollodorus, Library 1.8.2-3",
       "Bacchylides, Ode 5"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-atalanta-calydon#3",
+      "2": "lecon-atalanta-calydon#4"
+    }
   },
   {
     "autres_noms": [],
@@ -3843,7 +4172,7 @@
     "nom": "Althaea",
     "groupe": "Mortal",
     "role": "Queen of Calydon who burnt the log",
-    "resume": "**Althaea** is the queen of Calydon and the mother of **Meleager**. Seven days after his birth, the **Moirai** say that he will live until the log on the fire is burnt. She puts out the fire and hides the log in a chest.\n\nYears later, Meleager kills her brothers in the quarrel over the boar's skin. She throws the log into the flames, and regrets it too late. In Homer there is no log: she beats the earth and curses him.",
+    "resume": "Her brothers are dead, and the man who killed them is her own son. **Althaea** still has the piece of wood that keeps him alive.\n\nShe is queen of Calydon and mother of **Meleager**. Seven days after his birth, the Fates, or **Moirai**, say that he will live until the log on the fire is burnt. She snatches it out and hides it in a chest.\n\nYears later, Meleager kills her brothers in a quarrel over the skin of a boar. She throws the log into the flames, and her son dies. She regrets it too late.\n\nHomer tells it without any log. There she beats the earth and curses her son.",
     "attributs": [
       "The chest",
       "The half-burnt log"
@@ -3858,7 +4187,10 @@
       "Apollodorus, Library 1.8.2-3",
       "Homer, Iliad 9.565-572",
       "Ovid, Metamorphoses 8.445-525"
-    ]
+    ],
+    "plus": {
+      "2": "lecon-atalanta-calydon#4"
+    }
   },
   {
     "autres_noms": [],
@@ -3878,7 +4210,7 @@
     "nom": "The Calydonian Boar",
     "groupe": "Monster",
     "role": "The beast sent by Artemis",
-    "resume": "King Oeneus forgets **Artemis** in his harvest offering, so she sends a huge **boar** to Calydon. It ruins the fields and kills cattle and people.\n\nThe best heroes of Greece hunt it together. It kills two of them before **Atalanta** hits it in the back, Amphiaraus in the eye and **Meleager** in the side. Its skin causes more deaths than its tusks. Do not confuse it with the Erymanthian boar, which Heracles catches alive.",
+    "resume": "One king forgot one offering. The whole country paid for it.\n\nAfter the harvest, King Oeneus of Calydon leaves out **Artemis**, goddess of the hunt. She sends a huge **boar**. It ruins the fields and kills cattle and people.\n\nThe best heroes of Greece gather to hunt it. It kills two of them. Then **Atalanta**, a huntress, hits it in the back, a hero called Amphiaraus hits it in the eye, and Prince **Meleager** stabs it in the side and kills it.\n\nEven dead it does harm. The quarrel over its skin kills more people than its tusks did. Do not mix it up with the Erymanthian boar, which Heracles catches alive.",
     "attributs": [
       "The tusks",
       "The skin everybody wanted"
@@ -3892,7 +4224,11 @@
     "sources": [
       "Homer, Iliad 9.533-546",
       "Apollodorus, Library 1.8.2"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-atalanta-calydon#2",
+      "2": "lecon-atalanta-calydon#3"
+    }
   },
   {
     "autres_noms": [
@@ -3924,7 +4260,7 @@
     "nom": "The Chimera",
     "groupe": "Monster",
     "role": "Fire-breathing beast: lion, goat and snake",
-    "resume": "The **Chimera** is a lion in front, a goat in the middle and a snake behind, and she breathes fire. Hesiod gives her three heads. Apollodorus names her parents, **Typhon** and Echidna, so **Cerberus** and the **Hydra** are her siblings.\n\nShe burns the land of **Lycia** until King **Iobates** sends **Bellerophon** against her. He attacks from the sky on **Pegasus** and shoots her down. Today a 'chimera' is an impossible dream, or, in biology, a living being made of cells from two different ones.",
+    "resume": "The **Chimera** is a lion in front, a goat in the middle and a snake behind, and she breathes fire. The poet Hesiod gives her three heads.\n\nShe comes from a family of monsters. According to Apollodorus, who wrote a handbook of myths, her parents are **Typhon** and Echidna, so **Cerberus**, the dog of the dead, and the **Hydra** are her brother and sister.\n\nShe burns the land of **Lycia** until King **Iobates** sends the hero **Bellerophon** against her. He attacks from the sky on the winged horse **Pegasus** and shoots her down.\n\nToday a \"chimera\" is an impossible dream, or, in biology, a living being made of cells from two different ones.",
     "attributs": [
       "The lion's head",
       "The goat's head",
@@ -3941,7 +4277,11 @@
       "Homer, Iliad 6.179-183, 16.328-329",
       "Hesiod, Theogony 319-325",
       "Apollodorus, Library 2.3.1"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-bellerophon-chimera#3",
+      "2": "histoire-bellerophon"
+    }
   },
   {
     "autres_noms": [],
@@ -3955,7 +4295,7 @@
     "nom": "Iobates",
     "groupe": "Mortal",
     "role": "King of Lycia who tested Bellerophon",
-    "resume": "**Iobates** is the king of **Lycia** and the father-in-law of Proetus. Homer does not name him. He feasts **Bellerophon** for nine days, and only on the tenth does he read the tablet: kill this man.\n\nHe does not want to kill a guest, so he sends him against the **Chimera**, the Solymi and the Amazons, and then into an ambush. When Bellerophon survives everything, Iobates gives him his daughter and shares his royal honours with him.",
+    "resume": "**Iobates** feasts his guest for nine days before he reads the letter the young man has brought. It says: kill him.\n\nHe is king of **Lycia** and father-in-law of King Proetus, who wrote the letter. Homer does not even give his name. The guest is **Bellerophon**, a hero falsely accused by Proetus's wife.\n\nIobates does not want to kill a man who has eaten at his table. So he lets danger do it. He sends him against the fire-breathing **Chimera**, then against fierce warriors called the Solymi, then the Amazons, women fighters, and finally into an ambush.\n\nBellerophon survives all of it. The king gives up and gives him his daughter, with a share of his royal honours.",
     "attributs": [
       "The folded tablet",
       "Nine days of feasting"
@@ -3969,7 +4309,11 @@
     "sources": [
       "Homer, Iliad 6.171-195",
       "Apollodorus, Library 2.3.1-2"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-bellerophon",
+      "3": "lecon-bellerophon-chimera#3"
+    }
   },
   {
     "autres_noms": [
@@ -3998,7 +4342,7 @@
     "nom": "Asclepius",
     "groupe": "God",
     "role": "The healer who raised the dead, god of medicine",
-    "resume": "**Asclepius** is the son of **Apollo** and **Coronis**. Apollo saves him from his mother's funeral fire, and the centaur **Chiron** teaches him medicine. **Athena** gives him the blood of the Gorgon.\n\nHe begins to bring back the dead, and **Zeus** strikes him with a thunderbolt. In Homer he is an excellent mortal doctor. Later the Greeks worship him as a god, and the sick come to sleep in his sanctuary at **Epidaurus**.",
+    "resume": "**Asclepius** is such a good doctor that he starts bringing back the dead. That is where the trouble begins.\n\nHe is the son of **Apollo** and **Coronis**. His father saves him from her funeral fire while he is still unborn, and the wise centaur **Chiron** teaches him medicine. **Athena** gives him the blood of the Gorgon, a monster.\n\n**Zeus** asks himself what would separate humans from gods if they could escape death. He strikes the healer with a thunderbolt.\n\nHomer knows him only as an excellent mortal doctor. Later the Greeks worship him as a god, and the sick come to sleep in his sanctuary at **Epidaurus**.",
     "attributs": [
       "A staff with one snake",
       "The blood of the Gorgon"
@@ -4013,7 +4357,12 @@
       "Pindar, Pythian 3",
       "Apollodorus, Library 3.10.3-4",
       "Homer, Iliad 4.193-219"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-asclepius#1",
+      "2": "lecon-asclepius#2",
+      "3": "lecon-asclepius#4"
+    }
   },
   {
     "autres_noms": [],
@@ -4031,7 +4380,7 @@
     "nom": "Coronis",
     "groupe": "Mortal",
     "role": "Princess of Thessaly, mother of Asclepius",
-    "resume": "**Coronis** is a princess of Thessaly. She is expecting **Apollo**'s child when she falls in love with a mortal, Ischys. **Artemis** kills her with her arrows, and Apollo saves the baby, **Asclepius**, from the funeral fire.\n\nA raven is said to have brought the god the news. Ravens were white then, and Apollo turned them black. At Epidaurus, people told it differently: Coronis gave birth there in secret, and a goat fed the child.",
+    "resume": "**Coronis** is loved by a god, is expecting his child, and falls in love with someone else. The god finds out.\n\nShe is a princess of Thessaly, in the north of Greece. The god is **Apollo**, and the other man is a mortal called Ischys. Some say a raven brought the news. Ravens were white then, and Apollo turned them black.\n\nHis sister **Artemis** kills Coronis with her arrows. When her body is already on the funeral fire, Apollo steps into the flames and saves the unborn baby, **Asclepius**, the future god of medicine.\n\nAt Epidaurus, people told it differently: Coronis gave birth there in secret, and a goat fed the child.",
     "attributs": [
       "The raven"
     ],
@@ -4045,7 +4394,10 @@
       "Pindar, Pythian 3.8-46",
       "Apollodorus, Library 3.10.3",
       "Pausanias, Description of Greece 2.26"
-    ]
+    ],
+    "plus": {
+      "2": "lecon-asclepius#1"
+    }
   },
   {
     "autres_noms": [],
@@ -4070,7 +4422,7 @@
     "nom": "Chiron",
     "groupe": "Other",
     "role": "The wise centaur, teacher of heroes",
-    "resume": "Most centaurs are wild and drink too much. **Chiron** is wise and gentle. He is a son of **Kronos**, who had taken the shape of a horse, and he lives in a cave on Mount **Pelion**.\n\nHe teaches healing, music and hunting to **Asclepius**, **Jason** and **Achilles**. **Heracles** wounds him by accident with an arrow poisoned by the Hydra. The wound cannot heal and Chiron cannot die, until he gives up his immortality.",
+    "resume": "Most centaurs, half man and half horse, are wild and drink too much. **Chiron** is wise and gentle.\n\nHe is a son of the Titan **Kronos**, who had taken the shape of a horse, and he lives in a cave on Mount **Pelion**. He teaches healing, music and hunting to great pupils: **Jason**, **Achilles** and **Asclepius**, the future god of medicine, whom he shows how to heal with herbs, songs and the knife.\n\nHis end is cruel. **Heracles** wounds him by accident with an arrow dipped in the poison of the Hydra, a many-headed snake. The wound will not heal, and Chiron cannot die. He suffers until he gives up his immortality.",
     "attributs": [
       "Healing herbs",
       "The cave on Mount Pelion"
@@ -4085,7 +4437,10 @@
       "Pindar, Pythian 3 and 4",
       "Homer, Iliad 11.830-832",
       "Apollodorus, Library 1.2.4, 2.5.4, 3.10.3"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-asclepius#1"
+    }
   },
   {
     "autres_noms": [],
@@ -4099,7 +4454,7 @@
     "nom": "Hygieia",
     "groupe": "God",
     "role": "Goddess of health, daughter of Asclepius",
-    "resume": "**Hygieia** is the daughter of **Asclepius**, and her name simply means 'Health'. Her father cures the sick. She keeps people well.\n\nShe has few stories of her own, but many statues: a calm young woman who lets a snake drink from a bowl. Her sister Panacea is the cure for everything. The word 'hygiene' comes from her, and the Hippocratic Oath names both sisters.",
+    "resume": "Her father cures people who are sick. **Hygieia** keeps them from falling sick in the first place. Her name simply means \"Health\".\n\nShe is the daughter of **Asclepius**, the god of medicine. Her sister Panacea is the cure for everything.\n\nShe has few stories of her own, but many statues: a calm young woman who lets a snake drink from a bowl.\n\nYou use her name more often than you think. The word \"hygiene\" comes from her. The Hippocratic Oath, the old promise made by doctors, names both sisters.",
     "attributs": [
       "A bowl",
       "A snake"
@@ -4113,7 +4468,10 @@
     "sources": [
       "Hippocratic Oath",
       "Pausanias, Description of Greece 1.23.4"
-    ]
+    ],
+    "plus": {
+      "3": "lecon-asclepius#4"
+    }
   },
   {
     "autres_noms": [],
@@ -4140,7 +4498,7 @@
     "nom": "Psyche",
     "groupe": "Mortal",
     "role": "The mortal who married Love and became a goddess",
-    "resume": "**Psyche** is the heroine of a tale in a **Latin novel** by **Apuleius**, from the 2nd century AD. She is so beautiful that **Aphrodite** becomes jealous. **Eros** falls in love with her and marries her in the dark, on one condition: she must not see him.\n\nShe lights a lamp and loses him. To win him back she sorts seeds, gathers golden wool, gets water from the Styx and goes down to **Persephone**. **Zeus** makes her immortal. Her name means 'soul', and artists give her butterfly wings.",
+    "resume": "**Psyche** has a husband who only comes to her in the dark. She must never see him. One night she lights a lamp.\n\nShe is so beautiful that **Aphrodite**, goddess of love, becomes jealous. The husband is **Eros**, god of desire and son of Aphrodite. A drop of hot oil wakes him, and Psyche loses him.\n\nTo win him back, she has to sort a mountain of seeds, gather golden wool, fetch water from the Styx, a river of the dead, and go down to **Persephone**, queen of that place. In the end **Zeus** makes her immortal.\n\nHer story comes from a **Latin novel** by **Apuleius**, written in the 2nd century AD. Her name means \"soul\", and artists give her butterfly wings.",
     "attributs": [
       "The oil lamp",
       "Butterfly wings",
@@ -4154,7 +4512,12 @@
     "lecon": "eros-psyche",
     "sources": [
       "Apuleius, Metamorphoses (The Golden Ass) 4.28-6.24"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-eros-psyche#3",
+      "2": "lecon-eros-psyche#4",
+      "3": "lecon-eros-psyche#1"
+    }
   },
   {
     "autres_noms": [],
@@ -4174,7 +4537,7 @@
     "nom": "Daphne",
     "groupe": "Other",
     "role": "The nymph who became a laurel",
-    "resume": "**Daphne** is a nymph, daughter of the river god Peneus. She loves hunting and wants to stay unmarried. **Eros** hits her with a lead arrow that chases love away, and **Apollo** with a golden one that creates it.\n\nApollo runs after her. When she has no strength left, she asks her father for help and turns into a **laurel** tree. Apollo makes its leaves his crown. Her name is the Greek word for laurel.",
+    "resume": "**Daphne** is running from a god. When her strength is gone, she turns into a tree.\n\nShe is a nymph, a young nature goddess, and daughter of the river god Peneus. She loves hunting and wants to stay unmarried. But **Apollo** has teased little **Eros** about his bow. Eros shoots Apollo with a golden arrow that creates love, and Daphne with a lead one that chases it away.\n\nApollo runs after her, shouting that there is nothing to fear. She does not listen. She asks her father for help and becomes a **laurel**, which is what her name means in Greek. Apollo makes its leaves his crown.",
     "attributs": [
       "Laurel leaves",
       "The lead arrow"
@@ -4187,7 +4550,10 @@
     "lecon": "eros-psyche",
     "sources": [
       "Ovid, Metamorphoses 1.452-567"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-daphne"
+    }
   },
   {
     "autres_noms": [],
@@ -4207,7 +4573,7 @@
     "nom": "Pygmalion",
     "groupe": "Mortal",
     "role": "The sculptor who loved his statue",
-    "resume": "**Pygmalion** is a sculptor on **Cyprus**. He carves an ivory woman so perfect that he falls in love with her, talks to her and brings her presents.\n\nAt the festival of **Aphrodite** he asks for a wife 'like my ivory girl'. The goddess understands, and the statue comes to life under his hands. In Ovid she has no name. 'Galatea' was added much later.",
+    "resume": "**Pygmalion** brings shells and flowers to a statue, puts pearls in its ears and kisses it. He carved it himself, out of ivory.\n\nHe lives on **Cyprus** and has decided to stay alone. Then he carves a woman so perfect that he falls in love with her.\n\nAt the festival of **Aphrodite**, goddess of love, he does not quite dare to ask for the statue. He asks for a wife \"like my ivory girl\". The goddess understands. He goes home and kisses her, and she is warm. The statue has come to life.\n\nThe Roman poet Ovid gives her no name. \"Galatea\" was added much later.",
     "attributs": [
       "The ivory statue",
       "The sculptor's tools"
@@ -4220,7 +4586,10 @@
     "lecon": "eros-psyche",
     "sources": [
       "Ovid, Metamorphoses 10.243-297"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-pygmalion"
+    }
   },
   {
     "autres_noms": [],
@@ -4240,7 +4609,7 @@
     "nom": "Baucis and Philemon",
     "groupe": "Mortal",
     "role": "The old couple who welcomed the gods",
-    "resume": "**Baucis** and **Philemon** are an old, poor couple in Phrygia. When **Zeus** and **Hermes** come disguised as travellers, a thousand houses stay shut. Theirs opens.\n\nThe gods flood the valley, turn the hut into a temple and offer them a wish. They ask to die in the same hour. At the end of their lives they become two trees, an oak and a linden, side by side.",
+    "resume": "Two strangers knock at a thousand doors, and every door stays shut. Then an old woman in a tiny straw-roofed house says: come in.\n\n**Baucis** and **Philemon** are an old, poor couple in Phrygia. They share all they have. Then they notice that the wine jug never gets empty, and in a fright they try to catch their only goose to serve it. Their guests are **Zeus** and his son **Hermes**, in disguise.\n\nThe gods flood the valley, turn the hut into a temple and offer the couple a wish. They ask to die in the same hour. At the end of their lives they become two trees, an oak and a linden, side by side.",
     "attributs": [
       "The wine bowl that stays full",
       "The goose",
@@ -4254,7 +4623,10 @@
     "lecon": "eros-psyche",
     "sources": [
       "Ovid, Metamorphoses 8.611-724"
-    ]
+    ],
+    "plus": {
+      "1": "histoire-baucis-philemon"
+    }
   },
   {
     "autres_noms": [],
@@ -4276,7 +4648,7 @@
     "nom": "Alcestis",
     "groupe": "Mortal",
     "role": "The queen who died for her husband",
-    "resume": "**Alcestis** is a daughter of King Pelias. **Admetus** wins her with a chariot pulled by a lion and a boar, thanks to **Apollo**.\n\nWhen the Fates let Admetus live if someone dies for him, only Alcestis accepts. **Heracles** wrestles Death at her tomb and brings her back. In Apollodorus, some say **Persephone** sent her home. Plato says the gods themselves admired her.",
+    "resume": "A king can escape death if someone else goes in his place. His old parents refuse. His friends refuse. His wife says yes.\n\nShe is **Alcestis**, daughter of King Pelias. The king is **Admetus**. He won her by arriving with a chariot pulled by a lion and a boar, with help from the god **Apollo**. It is the Fates, goddesses who decide each life, who allow the exchange.\n\nShe says goodbye to every room of the house, and dies. Then **Heracles** drops in, wrestles Death at her tomb and brings her back.\n\nApollodorus, who wrote a handbook of myths, notes another version: **Persephone**, queen of the dead, sent her home. The philosopher Plato says the gods themselves admired her.",
     "attributs": [
       "The veil",
       "Three days of silence"
@@ -4291,7 +4663,10 @@
       "Euripides, Alcestis",
       "Apollodorus, Library 1.9.15",
       "Plato, Symposium 179b-d"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-alcestis"
+    }
   },
   {
     "autres_noms": [],
@@ -4307,7 +4682,7 @@
     "nom": "Admetus",
     "groupe": "Mortal",
     "role": "King of Pherae, the mortal who employed Apollo",
-    "resume": "**Admetus** is the king of Pherae, in Thessaly. He sails on the Argo and joins the hunt for the Calydonian boar. For one year, **Apollo** is his servant, and the king treats him well.\n\nIn return the god saves him from an early death, but someone else must die in his place. His wife **Alcestis** does it. Admetus opens his door to **Heracles** even on that terrible day, and his guest pays him back in a big way.",
+    "resume": "**Admetus** once had a god looking after his cows. That turned out to be very useful.\n\nHe is king of Pherae, in Thessaly, and he has sailed on the ship Argo and joined the hunt for the Calydonian boar. **Apollo** has to serve him for a year, as a punishment, and Admetus treats him well.\n\nIn return the god arranges that he can escape an early death, if someone else dies in his place. His wife **Alcestis** does it.\n\nThat very day **Heracles** knocks at the door. Admetus hides his grief and lets him in, because one does not send a guest away. When the hero learns the truth, he pays his host back by bringing his wife back from Death.",
     "attributs": [
       "The chariot of the lion and the boar",
       "An open door"
@@ -4321,7 +4696,11 @@
     "sources": [
       "Euripides, Alcestis",
       "Apollodorus, Library 1.8.2, 1.9.14-16, 3.10.4"
-    ]
+    ],
+    "plus": {
+      "1": "lecon-asclepius#3",
+      "3": "histoire-alcestis"
+    }
   },
   {
     "autres_noms": [
@@ -4339,7 +4718,7 @@
     "nom": "Hippomenes",
     "groupe": "Mortal",
     "role": "The runner with three golden apples",
-    "resume": "**Hippomenes** watches young men lose the race against **Atalanta**, and their lives with it. He calls them fools, until he sees her run.\n\n**Aphrodite** gives him three **golden apples**, and he throws them one by one to slow Atalanta down. He wins, but he forgets to thank the goddess, and the couple is turned into lions. In Apollodorus the winner is called Melanion.",
+    "resume": "\"How can anybody be so stupid?\" says **Hippomenes**. Young men are racing a girl to win her as a wife, and the losers die.\n\nThen he sees **Atalanta** run, and he wants to race her too. He knows he is not fast enough. **Aphrodite**, goddess of love, slips him three **golden apples**. He throws them one by one, Atalanta slows down to get them, and he wins.\n\nHe forgets one thing: to thank the goddess. The couple is turned into lions.\n\nApollodorus, who wrote a handbook of myths, calls the winner Melanion.",
     "attributs": [
       "Three golden apples"
     ],
@@ -4352,7 +4731,10 @@
     "sources": [
       "Ovid, Metamorphoses 10.560-707",
       "Apollodorus, Library 3.9.2"
-    ]
+    ],
+    "plus": {
+      "1": "histoire-atalanta-race"
+    }
   },
   {
     "autres_noms": [],
@@ -4366,7 +4748,7 @@
     "nom": "Melampus",
     "groupe": "Mortal",
     "role": "The seer who understood animals",
-    "resume": "**Melampus** saves two young snakes, and they clean his ears while he sleeps. When he wakes up, he **understands the language of animals**.\n\nIn prison he hears woodworms say that the roof is about to fall. A vulture tells him how to cure a prince, and he wins the cattle his brother needs. Later he heals the daughters of King Proetus and asks for two thirds of the kingdom, for himself and his brother.",
+    "resume": "**Melampus** is sitting in prison when he hears two worms talking in the roof. The beam is almost eaten through. He asks for another cell, quickly, and soon the roof falls in.\n\nHow did he know? He **understands the language of animals**. He once brought up two young snakes, and one night they cleaned his ears with their tongues.\n\nHe is in prison for trying to steal cattle that his brother Bias needs to win a bride. The owner, King Phylacus, has a son who cannot have children. A vulture tells Melampus how to cure him, and the cattle are his reward.\n\nLater he heals the daughters of King Proetus and asks for two thirds of the kingdom, for himself and his brother.",
     "attributs": [
       "The two snakes",
       "The rusty knife"
@@ -4380,7 +4762,10 @@
     "sources": [
       "Apollodorus, Library 1.9.11-12, 2.2.2",
       "Homer, Odyssey 15.225-242"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-melampus"
+    }
   },
   {
     "autres_noms": [],
@@ -4396,7 +4781,7 @@
     "nom": "Ceyx",
     "groupe": "Mortal",
     "role": "King of Trachis, lost at sea",
-    "resume": "**Ceyx** is the king of Trachis and the son of the Morning Star. In Ovid he sails to consult an oracle, against the wishes of his wife **Alcyone**, and a storm sinks his ship. He dies with her name on his lips.\n\nThe gods change them both into kingfishers. In Apollodorus he becomes a gannet instead, and they are not so innocent: they called each other Zeus and Hera, and they were punished for it.",
+    "resume": "His wife begs him not to go to sea. She knows the winds. **Ceyx** goes anyway.\n\nHe is king of Trachis and son of the Morning Star, and he wants to consult an oracle, a place where a god answers questions. His wife is **Alcyone**. A storm breaks up his ship, and he drowns with her name on his lips.\n\nIn the poem of the Roman poet Ovid, the gods then turn husband and wife into kingfishers.\n\nApollodorus, who wrote a handbook of myths, is less kind. He makes Ceyx a gannet, another sea bird, and says the pair were punished for calling each other Zeus and Hera.",
     "attributs": [
       "The broken ship"
     ],
@@ -4409,7 +4794,10 @@
     "sources": [
       "Ovid, Metamorphoses 11.410-748",
       "Apollodorus, Library 1.7.4"
-    ]
+    ],
+    "plus": {
+      "1": "histoire-ceyx-alcyone"
+    }
   },
   {
     "autres_noms": [],
@@ -4431,7 +4819,7 @@
     "nom": "Alcyone",
     "groupe": "Mortal",
     "role": "The queen of the halcyon days",
-    "resume": "**Alcyone** is the daughter of **Aeolus**, lord of the winds, and the wife of **Ceyx**. She begs him not to sail, and prays to **Hera** for him long after he has drowned. **Morpheus** comes to tell her the truth in a dream.\n\nShe finds his body on the beach, jumps, and flies: she has become a **kingfisher**, and so does he. In the calm winter days when she sits on her nest, no wind blows. These are the 'halcyon days'.",
+    "resume": "**Alcyone** prays every day for her husband to come home. He has already drowned.\n\nShe is the daughter of **Aeolus**, lord of the winds, and wife of King **Ceyx**. Knowing what the winds can do, she begged him not to sail. The goddess **Hera** cannot bear these prayers for a dead man, and has **Morpheus**, a son of Sleep, visit her in a dream looking like Ceyx.\n\nThen she finds his body on the beach, jumps, and flies. She has become a **kingfisher**, and so does he.\n\nIn the calm winter days when she sits on her nest, no wind blows. Those are the \"halcyon days\".",
     "attributs": [
       "Kingfisher feathers",
       "The calm winter sea"
@@ -4445,7 +4833,10 @@
     "sources": [
       "Ovid, Metamorphoses 11.410-748",
       "Apollodorus, Library 1.7.4"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-ceyx-alcyone"
+    }
   },
   {
     "autres_noms": [],
@@ -4459,7 +4850,7 @@
     "nom": "Aristaeus",
     "groupe": "God",
     "role": "The beekeeper god, son of Apollo",
-    "resume": "**Aristaeus** is the son of **Apollo** and the nymph Cyrene. He is a god of the countryside, linked to bees, olives, cheese and flocks.\n\nIn Virgil, he chases **Eurydice** along a river, and she is killed by a snake. His bees die in return. He has to tie up **Proteus**, the shape-changing god of the sea, to learn why, and a sacrifice gives him new bees.",
+    "resume": "All his bees are dead, and **Aristaeus** does not know why. The answer is a woman who died because of him.\n\nHe is the son of **Apollo** and the nymph Cyrene, and a god of the countryside who looks after bees, olives, cheese and flocks. The Roman poet Virgil says that one day he chased **Eurydice**, the bride of the musician Orpheus, along a river. Running from him, she stepped on a snake and died.\n\nTo find out why his bees died, he has to tie up **Proteus**, an old sea god who keeps changing shape, and hold on while he turns into fire, tiger and river. A sacrifice then gives him new bees.",
     "attributs": [
       "Beehives",
       "Olives and cheese"
@@ -4473,6 +4864,9 @@
     "sources": [
       "Virgil, Georgics 4.281-558",
       "Pindar, Pythian 9.59-65"
-    ]
+    ],
+    "plus": {
+      "2": "histoire-aristaeus-bees"
+    }
   }
 ]

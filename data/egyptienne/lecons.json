@@ -1478,7 +1478,7 @@
    },
    {
     "titre": "The potter at work",
-    "texte": "The Nile leaves soft clay behind, and Khnum was a potter. He shaped each child on his **wheel**, together with its **ka**, its life force. Then he placed the child in the mother's body. **Heqet**, the frog goddess, often stands near the wheel and gives life to the new figure.\n\nThe walls of his temple at **Esna** carry a great hymn, a song of praise. It goes through the work piece by piece: he builds the bones, sets the skin over the body, makes the hair grow and gives breath to the lungs. He made foreign peoples too, with their own languages.\n\nThe scribes of Esna liked to play. One hymn there is written almost entirely with little signs of rams, the animal of Khnum, and another with signs of crocodiles. Only a trained priest could read them. The writing was an offering and a riddle at once."
+    "texte": "The Nile leaves soft clay behind, and Khnum was a potter. He shaped each child on his **wheel**, together with its **ka**, its life force. Then he placed the child in the mother's body. **Heket**, the frog goddess, often stands near the wheel and gives life to the new figure.\n\nThe walls of his temple at **Esna** carry a great hymn, a song of praise. It goes through the work piece by piece: he builds the bones, sets the skin over the body, makes the hair grow and gives breath to the lungs. He made foreign peoples too, with their own languages.\n\nThe scribes of Esna liked to play. One hymn there is written almost entirely with little signs of rams, the animal of Khnum, and another with signs of crocodiles. Only a trained priest could read them. The writing was an offering and a riddle at once."
    },
    {
     "titre": "Seven years of hunger",
@@ -3164,11 +3164,11 @@
    },
    {
     "titre": "A crocodile and a fish",
-    "texte": "In one tale a priest learns that his wife has a lover. He makes a small **crocodile of wax**. Thrown into the lake, it becomes real, seizes the man and holds him under for seven days. The king sees it and judges the guilty. The end is not gentle.\n\nThe next is lighter. King Sneferu is bored, so twenty young women row him on the palace lake. One drops her little turquoise fish, a piece of jewellery. The king offers a new one, and she says no: she **wants her own**. The rowing stops.\n\nThe priest **Djadjaemankh** says a spell and **folds the lake in half**, laying one side of the water on the other. There is the fish, on the bottom. Then he puts the water back, and the king spends the rest of the day feasting."
+    "texte": "In one tale a priest learns that his wife has a lover. He makes a small **crocodile of wax**. Thrown into the lake, it becomes real, seizes the man and holds him under for seven days. The king sees it and judges the guilty. The end is not gentle.\n\nThe next is lighter. King Sneferu is bored, so twenty young women row him on the palace lake. One drops her little turquoise fish, a piece of jewellery. The king offers a new one, and she says no: she **wants her own**. The rowing stops.\n\nThe priest **Djadjaemonkh** says a spell and **folds the lake in half**, laying one side of the water on the other. There is the fish, on the bottom. Then he puts the water back, and the king spends the rest of the day feasting."
    },
    {
     "titre": "The old man and the goose",
-    "texte": "Prince **Hordedef**, one of the sons, then offers a living wonder. **Djedi** is **110 years old**. Every day he eats five hundred loaves and a shoulder of beef, and drinks a hundred jugs of beer. He can put a cut-off head back on.\n\nKhufu wants to try this on a prisoner. Djedi **refuses**: such a thing must not be done to people. He uses a goose instead, then another bird and an ox, and all of them live again.\n\nIt is a striking moment. An old man of no rank tells the most powerful king in the world that there is a limit. And the king, to his credit, does not insist."
+    "texte": "Prince **Hardedef**, one of the sons, then offers a living wonder. **Djedi** is **110 years old**. Every day he eats five hundred loaves and a shoulder of beef, and drinks a hundred jugs of beer. He can put a cut-off head back on.\n\nKhufu wants to try this on a prisoner. Djedi **refuses**: such a thing must not be done to people. He uses a goose instead, then another bird and an ox, and all of them live again.\n\nIt is a striking moment. An old man of no rank tells the most powerful king in the world that there is a limit. And the king, to his credit, does not insist."
    },
    {
     "titre": "Three future kings",
@@ -3226,7 +3226,7 @@
     "s": 2
    },
    {
-    "q": "How does Djadjaemankh find the lost pendant?",
+    "q": "How does Djadjaemonkh find the lost pendant?",
     "choix": [
      "He folds the lake in half",
      "He drains the lake with a pump",
@@ -3242,7 +3242,7 @@
     "choix": [
      "Eat at the king's table",
      "Test his magic on a prisoner",
-     "Speak to Hordedef",
+     "Speak to Hardedef",
      "Cut the head off a goose"
     ],
     "bonne": 1,

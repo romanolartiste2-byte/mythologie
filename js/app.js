@@ -530,6 +530,13 @@ function famille(p) {
   return { parents: f(pr), conjoints: f(cj), enfants: f(en) };
 }
 const node = (x, moi) => `<a class="node ${moi ? 'moi' : ''}" href="#perso-${esc(x.id)}">${avatar(x.id)}<b>${esc(x.nom)}</b><small>${esc(x.groupe)}</small></a>`;
+// Sous un passage de la fiche, « p.plus » ouvre sur place l'histoire (ou la section de leçon) qui le raconte en détail.
+function detail(v) {
+  const m = v?.match(/^(histoire|lecon)-([^#]+)(?:#(\d+))?$/), h = m?.[1] === 'histoire' && H(m[2]), l = m?.[1] === 'lecon' && L(m[2]), s = l && l.sections[m[3] - 1];
+  if (!h && !s) return '';
+  return `<details class="plus-h"><summary><small>${h ? 'The story in detail' : 'More about this'}</small><b>${esc(h ? h.titre : s.titre)}</b></summary><div>${fmt(h ? h.texte : s.texte)}<a class="btn sec" href="#${h ? 'histoire-' + esc(h.id) : 'lecon-' + esc(l.id)}">${h ? 'Open the full story' : 'Open the lesson'}</a></div></details>`;
+}
+const resumeP = p => p.resume.split(/\n\s*\n/).map((x, i) => fmt(x) + detail(p.plus?.[i])).join('');
 function vPerso(id) {
   const p = P(id); if (!p) return v404();
   const f = famille(p);
@@ -543,7 +550,7 @@ function vPerso(id) {
   <div class="fiche"><div>${figure('perso:' + p.id) || ph(p.id)}</div><div>
     <div class="av-tete">${avatarVif(p.id, 'grand')}<div><p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}</div></div>
     ${p.autres_noms?.length ? `<p class="meta">Also known as: ${p.autres_noms.map(esc).join(', ')}</p>` : ''}
-    <p><strong>${esc(p.role)}</strong></p>${fmt(p.resume)}
+    <p><strong>${esc(p.role)}</strong></p>${resumeP(p)}
     ${p.attributs?.length ? `<h3>Attributes</h3><ul>${p.attributs.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
     ${fiction(p)}
     ${surCarte('p', p.id)}${plusLoin('perso:' + p.id)}

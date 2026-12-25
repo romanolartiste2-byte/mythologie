@@ -41,7 +41,7 @@ function vFicheC(cle) {
   const n3 = Math.min(3, st.n + (st.s || 0)), vit = slotVit(m + ':' + id);
   return `${retour}<div class="fc"><div>${flipHTML(c)}${eues.length > 1 ? `<div class="fc-nav"><a class="btn sec" href="#fiche-${esc(m + ':' + av.id)}" aria-label="Previous card">←</a><span class="meta">${k + 1} / ${eues.length}</span><a class="btn sec" href="#fiche-${esc(m + ':' + ap.id)}" aria-label="Next card">→</a></div>` : ''}</div>
   <div><p class="sur">${MYTHOS[m]} · ${GTYPE[c.type] || c.groupe} · ${RNOM[c.rarete]} · #${c.n} · ${'★'.repeat(st.star)}${'☆'.repeat(5 - st.star)}${st.holo ? ' · Holo' : ''}</p><h1>${esc(c.nom)}</h1>
-    <p class="fc-t">${esc(c.texte || '')}</p>${legendeCarte(c)}${p ? `<h2>The real story</h2>${fmt(p.resume)}` : ''}
+    <p class="fc-t">${esc(c.texte || '')}</p>${legendeCarte(c)}${p ? `<h2>The real story</h2>${ici ? resumeP(p) : fmt(p.resume)}` : ''}
     <p class="sources">Source: ${esc(p?.sources?.length ? p.sources.join(' ; ') : c.source || 'see the lessons')}</p>
     ${fam ? `<h2>Family</h2><div class="fc-fam">${fam}</div>` : ''}
     ${hs.length || ls.length ? `<h2>Where to meet ${PERSONNES.has(c.type) ? 'them' : 'it'}</h2><div class="chips">${ls.map(l => lien('lecon-' + l.id, 'Lesson: ' + l.titre)).join('')}${hs.map(h => lien('histoire-' + h.id, h.titre)).join('')}</div>` : ''}

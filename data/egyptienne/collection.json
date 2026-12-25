@@ -3362,21 +3362,21 @@
   },
   {
    "id": "senusret-i",
-   "nom": "King Senusret I",
+   "nom": "King Senwosret I",
    "rarete": "common",
    "type": "hero",
    "texte": "The obelisk he raised for his jubilee is still standing on the site of Heliopolis. It is the oldest large obelisk in place in Egypt.",
-   "source": "Obelisk of Senusret I, Matariya",
+   "source": "Obelisk of Senwosret I, Matariya",
    "icone": "stone-tower",
    "bonus": "xp"
   },
   {
    "id": "senusret-iii",
-   "nom": "King Senusret III",
+   "nom": "King Senwosret III",
    "rarete": "common",
    "type": "hero",
    "texte": "His statues break the rules of royal beauty: tired eyes, deep lines, large ears. In Nubia, later kings worshipped him as a god.",
-   "source": "Statues of Senusret III; temple of Semna",
+   "source": "Statues of Senwosret III; temple of Semna",
    "icone": "semi-closed-eye",
    "bonus": "dmg"
   },
@@ -3682,11 +3682,11 @@
   },
   {
    "id": "hardjedef",
-   "nom": "Prince Hardjedef",
+   "nom": "Prince Hardedef",
    "rarete": "uncommon",
    "type": "hero",
    "texte": "Build your house for your son, says the advice under this prince's name, and make your tomb excellent, for the house of death is meant for life.",
-   "source": "Instruction of Hardjedef",
+   "source": "Instruction of Hardedef",
    "icone": "house",
    "bonus": "xp"
   },
@@ -4032,7 +4032,7 @@
   },
   {
    "id": "djadjaemankh",
-   "nom": "Djadjaemankh",
+   "nom": "Djadjaemonkh",
    "rarete": "uncommon",
    "type": "hero",
    "texte": "A rower lost her fish-shaped pendant and wanted that very one. So he folded the lake like a cloth, half on half, and picked it up.",
@@ -4535,7 +4535,7 @@
    "nom": "The White Chapel",
    "rarete": "uncommon",
    "type": "place",
-   "texte": "This small chapel of Senusret I was taken apart and used as filling in a later gate. Archaeologists found its blocks and rebuilt it.",
+   "texte": "This small chapel of Senwosret I was taken apart and used as filling in a later gate. Archaeologists found its blocks and rebuilt it.",
    "source": "White Chapel, Open Air Museum, Karnak",
    "icone": "stone-wall",
    "bonus": "monnaie"
@@ -9485,12 +9485,12 @@
   ],
   "senusret-i": [
    "v4-senusret-one",
-   "Seated statue of Senusret I",
+   "Seated statue of Senwosret I",
    "e"
   ],
   "senusret-iii": [
    "v3-nemes-sphinx",
-   "Senusret III as a sphinx, lined face",
+   "Senwosret III as a sphinx, lined face",
    "e"
   ],
   "amenemhat-iii": [
@@ -9971,7 +9971,7 @@
   ],
   "white-chapel": [
    "v5-senusret-block",
-   "A carved block naming Senusret I, the chapel's builder"
+   "A carved block naming Senwosret I, the chapel's builder"
   ],
   "botanical-garden": [
    "i-thutmose-iii-relief",
