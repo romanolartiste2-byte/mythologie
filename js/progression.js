@@ -770,11 +770,12 @@ function finX(r) {
   return `<h1>Expedition ${gagne ? 'complete' : 'over'}</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · ${gagne ? 'VICTORY' : 'DEFEAT'}</p>
     <p>${gagne ? (acte >= ACTES ? 'Your party cleared all three acts.' : `Your party comes home after act ${acte}.`) : `Your party fell in act ${acte}, step ${Math.min(ETAPES, r.etape + 1)}. You keep half of the coins.`}</p>
     <p class="big">+${reel} ${jMon()}${pack ? ' · +1 free pack' : ''}</p>${r.plein ? '' : '<p class="meta">Reduced rewards: you already did 2 expeditions today.</p>'}
-    <p><a class="btn" href="#expedition">Again</a> ${pack ? '<a class="btn sec" href="#boutique">Open the pack</a>' : ''}</p></section>`;
+    <p><button class="btn" id="xpRe">Again</button> ${pack ? '<a class="btn sec" href="#boutique">Open the pack</a>' : ''}</p></section>`;
 }
 app.addEventListener('click', e => {
   const p = e.target.closest('[data-xpick]'); if (p) { const id = p.dataset.xpick, c = S.exped.choix, i = c.indexOf(id); if (i >= 0) c.splice(i, 1); else { if (c.length >= 3) c.shift(); c.push(id); } save(); return route(); }
   if (e.target.id === 'xpGo') return partirX();
+  if (e.target.id === 'xpRe') return route(); // l'adresse ne change pas : un simple lien ne rechargerait rien
   const n = e.target.closest('[data-xnode]'); if (n) return noeudX(n.dataset.xnode);
   const a = e.target.closest('[data-xactif]'); if (a && !runX()?.combat) { runX().actif = +a.dataset.xactif; save(); return route(); }
   const o = e.target.closest('[data-xobj]'), v = e.target.closest('[data-xev]'), z = e.target.closest('[data-xq]'), R = runX();

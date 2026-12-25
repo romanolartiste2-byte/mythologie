@@ -144,7 +144,7 @@ function indexR() {
   Object.assign(RQ, { m: MYTHO, n: CARTES.length }); return RQ.i = I;
 }
 function trouveR(q) {
-  const mots = platS(q).split(/[^a-z0-9]+/).filter(Boolean); if (!mots.length) return null;
+  const mots = platS(q.replace(/['’]s\b/gi, '')).split(/[^a-z0-9]+/).filter(Boolean); if (!mots.length) return null;
   const debut = (s, m) => s.startsWith(m) || s.includes(' ' + m), r = [];
   for (const x of indexR()) {
     let n = 0;

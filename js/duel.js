@@ -84,15 +84,15 @@ function finD(g) {
 async function finTourD() {
   const d = DU, pause = ms => new Promise(r => setTimeout(r, ms)), ok = () => d === DU && !d.fini, nom = c => esc(CARTE(c.id).nom);
   const recit = v => v.filter(Boolean).map(x => x.f ? `${nom(x.c)} fights ${nom(x.f)}` : `${nom(x.c)} hits for ${x.c.atk}`).join('. ') || 'No card could attack';
-  d.occ = true; d.sel = null; d.log = `${recit(DM.fin(d.e, 0))}.`; son('hit'); dessineD(); await pause(1200); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0);
+  d.occ = d.tourIA = true; d.sel = null; d.log = `${recit(DM.fin(d.e, 0))}.`; son('hit'); dessineD(); await pause(1200); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0);
   DM.debut(d.e, 1, Math.random() < NIVD[d.n][2]);
   for (let c; (c = DM.ia(d.e, 1, d.n));) { d.log = `Your opponent plays ${nom(c.c)}.`; dessineD(); await pause(900); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0); }
   d.log = `Your opponent: ${recit(DM.fin(d.e, 1))}.`; son('hit'); dessineD(); await pause(1300); if (!ok()) return; if (DM.gagnant(d.e) !== null) return finD(DM.gagnant(d.e) === 0);
-  questionD();
+  d.tourIA = false; questionD();
 }
 if (typeof module === 'undefined') {
   VUES_PLUS.duel = vDuel;
-  APRES_PLUS.duel = () => { if (!DU || DU.fini) return; if (!DU.pret) { DU.pret = true; questionD(); } else if (DU.occ && DU.enQ !== false) { dessineD(); if (DU.occ) questionD(); } else dessineD(); };
+  APRES_PLUS.duel = () => { if (!DU || DU.fini) return; if (DU.tourIA) return dessineD(); if (!DU.pret) { DU.pret = true; questionD(); } else if (DU.occ && DU.enQ !== false) { dessineD(); if (DU.occ) questionD(); } else dessineD(); };
   app.addEventListener('click', e => {
     const t = e.target, g = t.closest('[data-duel]'), k = t.closest('[data-dk]'), m = t.closest('[data-dm]'), l = t.closest('[data-dl]');
     if (g) return duelGo(+g.dataset.duel);

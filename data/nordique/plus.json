@@ -462,8 +462,8 @@
   "ordre": {
     "oeil-odin": [
       "Odin comes to Mimir's well and asks for one drink.",
-      "The well demands one of Odin's eyes as a pledge.",
-      "Odin leaves his eye as payment for the water.",
+      "Odin cannot drink until he leaves a pledge.",
+      "Odin leaves his eye as the pledge.",
       "Odin drinks the water from Mimir's well.",
       "Every morning, Mimir drinks mead from Odin's pledge."
     ],
@@ -646,7 +646,7 @@
       "Regin asks Sigurd to roast the dragon's heart.",
       "Sigurd tastes the hot juice and understands the birds.",
       "Sigurd cuts off the head of the treacherous Regin.",
-      "Sigurd loads the gold onto Grani and rides south."
+      "Sigurd loads the gold onto Grani and rides away."
     ],
     "ring-of-fire": [
       "Gunnar tries to ride through the flames, but his horse refuses.",
