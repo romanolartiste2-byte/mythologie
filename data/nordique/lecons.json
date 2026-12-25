@@ -65,7 +65,7 @@
           "The goat Heidrun"
         ],
         "bonne": 0,
-        "explication": "The cow Audhumla gives Ymir four rivers of milk.",
+        "explication": "Four rivers of milk run from her. She lives by licking the salty ice, and that is how she sets free Buri, the grandfather of the gods.",
         "s": 2
       },
       {
@@ -77,7 +77,7 @@
           "Buri, Ymir and Surtr"
         ],
         "bonne": 1,
-        "explication": "According to Snorri, Odin, Vili and Ve are the three sons of Borr and Bestla.",
+        "explication": "Bestla is a giantess, so the first gods are half giant. These three will kill Ymir and make the world from his body.",
         "s": 2
       },
       {
@@ -173,7 +173,7 @@
           "A birch"
         ],
         "bonne": 1,
-        "explication": "Yggdrasil is a giant ash tree.",
+        "explication": "Its branches reach over the whole sky, and nine worlds depend on it.",
         "s": 1
       },
       {
@@ -185,7 +185,7 @@
           "Ask, Embla and Lif"
         ],
         "bonne": 0,
-        "explication": "Urd, Verdandi and Skuld live by the Well of Urd.",
+        "explication": "They live at a well under the tree, and they decide how long each person will live.",
         "s": 2
       },
       {
@@ -197,7 +197,7 @@
           "His hand"
         ],
         "bonne": 2,
-        "explication": "Odin leaves his eye as a pledge in Mimir's well.",
+        "explication": "He wanted wisdom so much that he paid for a single drink with it. That is why he has only one eye.",
         "s": 3
       },
       {
@@ -314,7 +314,7 @@
           "Nine times"
         ],
         "bonne": 2,
-        "explication": "The Voluspa says she is burned three times and reborn three times.",
+        "explication": "Each time she comes back to life. This cruelty to her is part of what starts the first war between the two families of gods.",
         "s": 4
       },
       {
@@ -430,7 +430,7 @@
           "Skoll"
         ],
         "bonne": 2,
-        "explication": "Huginn and Muninn are Odin's two ravens.",
+        "explication": "His name means Thought. The other raven is Muninn, Memory. Every day they fly out and tell Odin what they have seen.",
         "s": 2
       },
       {
@@ -442,7 +442,7 @@
           "Forty"
         ],
         "bonne": 0,
-        "explication": "The Havamal speaks of nine full nights.",
+        "explication": "He was wounded by his own spear, and he got no food and no drink. At the end he saw the runes and picked them up.",
         "s": 3
       },
       {
@@ -454,7 +454,7 @@
           "His horse"
         ],
         "bonne": 1,
-        "explication": "He leaves his eye as a pledge at the well.",
+        "explication": "The well holds wisdom, and its guardian Mimir gives nothing for free. The eye still lies there.",
         "s": 3
       },
       {
@@ -544,7 +544,7 @@
           "Noatun"
         ],
         "bonne": 0,
-        "explication": "Frigg lives in Fensalir.",
+        "explication": "The name probably means something like \"halls of the marsh\". She weeps there when her son Baldr is dead.",
         "s": 1
       },
       {
@@ -556,7 +556,7 @@
           "Heimdall"
         ],
         "bonne": 2,
-        "explication": "Baldr is the son of Frigg and Odin.",
+        "explication": "Odin is his father. Frigg asks almost everything in the world to promise never to hurt him, but she leaves out one small plant.",
         "s": 1
       },
       {
@@ -568,7 +568,7 @@
           "Fulla"
         ],
         "bonne": 3,
-        "explication": "It is Fulla, according to Snorri.",
+        "explication": "She also looks after the shoes of the goddess. Frigg trusts her so much that she sends her out with secret messages.",
         "s": 2
       },
       {
@@ -580,7 +580,7 @@
           "She turns Odin into a wolf"
         ],
         "bonne": 1,
-        "explication": "Frigg sends Fulla to warn Geirrod that a sorcerer is coming.",
+        "explication": "Fulla tells him to beware of a sorcerer whom no dog will attack. It is Odin in disguise, and the king has him tortured.",
         "s": 3
       }
     ],
@@ -677,7 +677,7 @@
           "Geri and Freki"
         ],
         "bonne": 1,
-        "explication": "Tanngnjost and Tanngrisnir pull his chariot.",
+        "explication": "He can cook them for supper and bring them back to life next morning, if nobody has broken their bones.",
         "s": 1
       },
       {
@@ -814,7 +814,7 @@
           "Skadi"
         ],
         "bonne": 1,
-        "explication": "Sigyn is Loki's wife and the mother of Narfi and Vali.",
+        "explication": "When he is tied up under the snake, she stays with him and catches the poison in a bowl.",
         "s": 1
       },
       {
@@ -826,7 +826,7 @@
           "Sleipnir, Gullinbursti and Draupnir"
         ],
         "bonne": 0,
-        "explication": "The wolf, the serpent and Hel are the children of Angrboda and Loki.",
+        "explication": "A wolf, a giant snake and the ruler of the dead. Angrboda is a giantess, and the gods were afraid of all three children.",
         "s": 2
       },
       {
@@ -838,7 +838,7 @@
           "A seal"
         ],
         "bonne": 2,
-        "explication": "Loki, in the shape of a mare, gives birth to Sleipnir.",
+        "explication": "He had to lead away the horse of the giant who was building the wall. Sleipnir, his foal, has eight legs and belongs to Odin.",
         "s": 2
       },
       {
@@ -850,7 +850,7 @@
           "Blood-brothers"
         ],
         "bonne": 3,
-        "explication": "Loki reminds Odin that they once mixed their blood.",
+        "explication": "In this poem Loki insults all the gods at a feast. He reminds Odin that they once mixed their blood, so that he may have a drink.",
         "s": 1
       }
     ],
@@ -942,7 +942,7 @@
           "Dwarves"
         ],
         "bonne": 1,
-        "explication": "Freyja is one of the Vanir, the daughter of Njord.",
+        "explication": "This is the family of the harvest, riches and love. She came to live with the other family, the Aesir, after the war between them.",
         "s": 0
       },
       {
@@ -954,7 +954,7 @@
           "Himinbjorg"
         ],
         "bonne": 0,
-        "explication": "Freyja's hall is called Sessrumnir.",
+        "explication": "It stands in Folkvang, the field where she receives half of the warriors who fall in battle.",
         "s": 1
       },
       {
@@ -966,7 +966,7 @@
           "Two ravens"
         ],
         "bonne": 2,
-        "explication": "Two cats pull her chariot.",
+        "explication": "Thor has two goats, Freyr has a boar, and the goddess of love has these. Nobody tells us their names.",
         "s": 1
       },
       {
@@ -978,7 +978,7 @@
           "Red gold"
         ],
         "bonne": 3,
-        "explication": "Her tears turn into red gold.",
+        "explication": "She weeps for her husband Od, who is away on long journeys. Poets used \"Freyja's tears\" as another name for gold.",
         "s": 2
       }
     ],
@@ -1070,7 +1070,7 @@
           "Muspelheim"
         ],
         "bonne": 1,
-        "explication": "Njord lives in Noatun, by the sea.",
+        "explication": "The name means something like \"place of ships\". Njord is the god of the sea and the wind, and he likes to hear the waves.",
         "s": 1
       },
       {
@@ -1082,7 +1082,7 @@
           "Tyr"
         ],
         "bonne": 0,
-        "explication": "Freyr sends his servant Skirnir and gives him his sword.",
+        "explication": "Skirnir is his servant. He asks for a high price for this dangerous ride: the sword of Freyr.",
         "s": 4
       },
       {
@@ -1094,7 +1094,7 @@
           "Twelve"
         ],
         "bonne": 2,
-        "explication": "They spend nine nights in the mountains, then nine by the sea.",
+        "explication": "Then they spend nine by the sea. He hates the howling of the wolves, she hates the screaming of the gulls, and so they live apart.",
         "s": 2
       },
       {
@@ -1106,7 +1106,7 @@
           "He gave it to Skirnir"
         ],
         "bonne": 3,
-        "explication": "He gave his sword to Skirnir to win Gerd.",
+        "explication": "Skirnir asked for it before he went to win the giantess Gerd for him. So Freyr falls against the fire giant Surtr.",
         "s": 4
       }
     ],
@@ -1200,7 +1200,7 @@
           "Njord"
         ],
         "bonne": 2,
-        "explication": "In Snorri's Edda, Tyr is Odin's son.",
+        "explication": "Snorri says so in his book. An older poem gives him another father, the giant Hymir, so the stories do not agree.",
         "s": 1
       },
       {
@@ -1224,7 +1224,7 @@
           "The hound Garm"
         ],
         "bonne": 3,
-        "explication": "Tyr and the hound Garm kill each other.",
+        "explication": "Tyr has only one hand, because the wolf Fenrir bit off the other. He fights all the same, and neither of the two survives.",
         "s": 4
       }
     ],
@@ -1301,7 +1301,7 @@
           "The wall of Midgard"
         ],
         "bonne": 1,
-        "explication": "Heimdall watches over the Bifrost, Asgard's bridge.",
+        "explication": "It is the rainbow bridge to the home of the gods. He watches day and night, so that no giant can cross it.",
         "s": 1
       },
       {
@@ -1313,7 +1313,7 @@
           "Twelve"
         ],
         "bonne": 2,
-        "explication": "He is the son of nine mothers.",
+        "explication": "They were nine sisters. Nobody explains how this is possible, and some think they were the waves of the sea.",
         "s": 1
       },
       {
@@ -1325,7 +1325,7 @@
           "Hlidskjalf"
         ],
         "bonne": 0,
-        "explication": "He blows the Gjallarhorn at Ragnarok.",
+        "explication": "It can be heard in all the worlds. He blows it when the last battle, Ragnarok, begins.",
         "s": 2
       },
       {
@@ -1337,7 +1337,7 @@
           "Thralls, free farmers and nobles"
         ],
         "bonne": 3,
-        "explication": "The thralls, free farmers and nobles descend from Rig.",
+        "explication": "Rig is the name Heimdall uses on this journey. He visits three houses, a poor one, a good one and a rich one.",
         "s": 3
       }
     ],
@@ -1570,7 +1570,7 @@
           "Golden hair cut from Sif"
         ],
         "bonne": 0,
-        "explication": "Gleipnir is made of six things that do not exist, such as a woman's beard.",
+        "explication": "One is the sound of a cat's step, another is a woman's beard. The dwarves used them all up, so you will never find them now.",
         "s": 2
       },
       {
@@ -1678,7 +1678,7 @@
           "Daughters of giants"
         ],
         "bonne": 2,
-        "explication": "The word means \"choosers of the slain\".",
+        "explication": "These women ride over the battlefield for Odin, and they choose who will die and go to his hall.",
         "s": 1
       },
       {
@@ -1690,7 +1690,7 @@
           "1000"
         ],
         "bonne": 0,
-        "explication": "Grimnismal gives Valhalla 540 doors.",
+        "explication": "Eight hundred warriors can walk out of each door at the same time, on the day of the last battle.",
         "s": 2
       },
       {
@@ -1837,7 +1837,7 @@
           "Idunn"
         ],
         "bonne": 1,
-        "explication": "The Lokasenna says Frigg knows all fates but keeps silent.",
+        "explication": "Freyja says it in a poem, to warn Loki when he insults her. Frigg knew what would happen to her own son too.",
         "s": 4
       }
     ],
@@ -1916,7 +1916,7 @@
           "Water"
         ],
         "bonne": 1,
-        "explication": "The mistletoe seemed too young to ask for an oath.",
+        "explication": "It seemed too young and too small to be dangerous. Loki heard that, and made a weapon out of it.",
         "s": 2
       },
       {
@@ -1940,7 +1940,7 @@
           "Grani"
         ],
         "bonne": 2,
-        "explication": "Odin lends him Sleipnir, his eight-legged horse.",
+        "explication": "Odin lends him his own horse, the one with eight legs. It can even jump over the gate of the dead.",
         "s": 4
       },
       {
@@ -2033,7 +2033,7 @@
           "A fly"
         ],
         "bonne": 2,
-        "explication": "Loki turns into a salmon to hide in the waterfall.",
+        "explication": "He has made the gods angry and runs away. Then he burns a fishing net, and its ashes show the gods how to catch him.",
         "s": 2
       },
       {
@@ -2045,7 +2045,7 @@
           "Roots of Yggdrasil"
         ],
         "bonne": 0,
-        "explication": "The gods use Narfi's entrails, which turn to iron.",
+        "explication": "They turn as hard as iron. Then Skadi hangs a snake over his face, and its poison drips on him.",
         "s": 4
       },
       {
@@ -2153,7 +2153,7 @@
           "A hundred"
         ],
         "bonne": 2,
-        "explication": "The Fimbulwinter is three winters with no summer.",
+        "explication": "There is no summer between them. This long winter is called the Fimbulwinter, the \"mighty winter\".",
         "s": 1
       },
       {
@@ -2177,7 +2177,7 @@
           "He goes on to fight Surtr"
         ],
         "bonne": 1,
-        "explication": "The serpent's venom kills him after nine steps.",
+        "explication": "He has killed his old enemy, the serpent that lies around the world. He takes nine steps, and falls down dead.",
         "s": 3
       },
       {
@@ -2189,7 +2189,7 @@
           "Heimdall"
         ],
         "bonne": 3,
-        "explication": "Heimdall, guardian of Bifrost, blows Gjallarhorn.",
+        "explication": "He guards the bridge of the gods, so he is the first to see the enemy coming.",
         "s": 2
       }
     ],
@@ -2278,7 +2278,7 @@
           "In the wood of Hoddmimir"
         ],
         "bonne": 3,
-        "explication": "They hide in the wood of Hoddmimir and live on dew.",
+        "explication": "A man and a woman live there on dew while the world burns. All the people of the new world come from them.",
         "s": 3
       },
       {
@@ -2290,7 +2290,7 @@
           "Tyr and Garm"
         ],
         "bonne": 0,
-        "explication": "Baldr and Hod return from Hel and sit with the survivors.",
+        "explication": "One of them killed the other by mistake, with the mistletoe. Now they sit side by side in the grass and talk.",
         "s": 2
       },
       {
@@ -2302,7 +2302,7 @@
           "Lif and Lifthrasir"
         ],
         "bonne": 2,
-        "explication": "Thor's sons, Modi and Magni, inherit Mjolnir.",
+        "explication": "They are the sons of Thor. Their father is dead, but his hammer goes on.",
         "s": 2
       },
       {
@@ -2514,7 +2514,7 @@
           "Dig it behind the dragon's cave"
         ],
         "bonne": 0,
-        "explication": "Odin tells Sigurd to dig more than one pit so he is not drowned in the dragon's blood.",
+        "explication": "The old man is Odin in disguise. In a single pit Sigurd would have drowned in the blood of the dragon.",
         "s": 3
       },
       {
@@ -2636,7 +2636,7 @@
           "He wakes her with a kiss"
         ],
         "bonne": 1,
-        "explication": "Sigurd slits the armour with Gram, and Brynhild wakes up.",
+        "explication": "The armour sat as tight as if it had grown on her. Odin had put her to sleep as a punishment.",
         "s": 1
       },
       {
@@ -2737,7 +2737,7 @@
           "He offers him his daughter"
         ],
         "bonne": 2,
-        "explication": "Nidud has Volund's hamstrings cut and maroons him on Savarstad, an island.",
+        "explication": "These are the cords behind the knees, so he cannot run away. The king leaves him on an island, to make jewels for him alone.",
         "s": 2
       },
       {
@@ -2749,7 +2749,7 @@
           "A royal crown"
         ],
         "bonne": 1,
-        "explication": "He sets the skulls in silver and sends them to the king as cups.",
+        "explication": "He sends them to their father, who does not know what he is drinking from. It is the smith's terrible revenge.",
         "s": 3
       },
       {
@@ -2773,7 +2773,7 @@
           "He sails home in a ship of gold"
         ],
         "bonne": 1,
-        "explication": "He rises into the air, tells the king what he has done, and the poem lets him escape.",
+        "explication": "First he tells the king everything he has done. The poem lets him go free, and leaves the king alone with his grief.",
         "s": 4
       }
     ],
@@ -2869,7 +2869,7 @@
           "Hervard"
         ],
         "bonne": 3,
-        "explication": "She dresses as a man and goes by the name Hervard.",
+        "explication": "It is a man's name, close to her own. She leads a crew of vikings, and then goes to fetch her dead father's sword.",
         "s": 3
       },
       {
@@ -3680,7 +3680,7 @@
           "A war song"
         ],
         "bonne": 2,
-        "explication": "Blot is the Norse word for sacrifice.",
+        "explication": "People gave animals to the gods and then ate the meat together. So a sacrifice was a feast too.",
         "s": 1
       },
       {
@@ -3704,7 +3704,7 @@
           "As the sign of Thor's hammer"
         ],
         "bonne": 3,
-        "explication": "He said that the king was blessing the cup in Thor's name.",
+        "explication": "The king was a Christian and the farmers were not. The sign looks like a hammer, so the earl saved him from their anger.",
         "s": 2
       },
       {
@@ -3805,7 +3805,7 @@
           "It was allowed only in summer"
         ],
         "bonne": 1,
-        "explication": "So it was taught to priestesses.",
+        "explication": "This magic, called seidr, was taught to priestesses instead. Odin practised it all the same, and Loki mocks him for it.",
         "s": 1
       },
       {
@@ -3817,7 +3817,7 @@
           "A king"
         ],
         "bonne": 2,
-        "explication": "She tells Odin of the past and the future.",
+        "explication": "She remembers the beginning of the world, and she sees its end. Odin himself has asked her to speak.",
         "s": 2
       },
       {
@@ -3829,7 +3829,7 @@
           "A bowl of blood"
         ],
         "bonne": 0,
-        "explication": "The knob was decorated with brass and stones.",
+        "explication": "A staff was the sign of a seeress. The knob was decorated with brass and set with stones.",
         "s": 3
       },
       {
@@ -3923,7 +3923,7 @@
           "Beside the river Volga"
         ],
         "bonne": 3,
-        "explication": "He was travelling as an envoy from Baghdad.",
+        "explication": "He came from Baghdad, and he wrote down what he saw. The Rus were traders from the north, and they burned their chief in his ship.",
         "s": 3
       },
       {
@@ -3947,7 +3947,7 @@
           "Draupnir"
         ],
         "bonne": 2,
-        "explication": "It is called the largest of all ships.",
+        "explication": "It was the largest of all ships. The gods laid Baldr on it and set it on fire.",
         "s": 4
       },
       {
@@ -4032,7 +4032,7 @@
           "Gerd"
         ],
         "bonne": 2,
-        "explication": "She asks Hermod for his name and family.",
+        "explication": "She is a young woman, and she notices that Hermod is alive. The bridge makes more noise under him than under five troops of the dead.",
         "s": 1
       },
       {
@@ -4044,7 +4044,7 @@
           "Frigg"
         ],
         "bonne": 0,
-        "explication": "They go to her field, Folkvang.",
+        "explication": "She even chooses first, and they go to her field, Folkvang. The other half goes to Odin in Valhalla.",
         "s": 3
       },
       {

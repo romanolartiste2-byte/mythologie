@@ -658,12 +658,12 @@ function vExpedition() {
   if (r?.combat && !vivants(r).length) { r.combat = null; save(); } // appli fermée juste après la chute
   if (r?.combat) return `<div id="xp-zone"></div>`;
   if (r) return vCheminX(r);
-  if (mes.length < 3) return `<h1>Expedition</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 3 cards of living beings (gods, heroes, giants, creatures…). Open packs in the <a href="#boutique">card shop</a>.</p></section>`;
+  if (mes.length < 3) return `<h1>Expedition</h1><section class="syswin"><p class="sys-h">◆ SYSTEM · LOCKED</p><p>You need at least 3 cards of living beings (gods, heroes, giants, creatures…). You have ${mes.length}.</p><a class="btn" href="#${nbGratuits() + (S.tcg.bonusPack || 0) ? 'cartes' : 'boutique'}">Open packs</a></section>`;
   const deck = S.tcg.equipe.filter(id => mes.includes(id)), choix = S.exped.choix?.filter(id => mes.includes(id)) || deck;
   S.exped.choix = choix.slice(0, 3);
   const plein = S.exped.jour !== jourN() || S.exped.n < 2;
   const tri = mes.map(CARTE).sort((a, b) => RARETES.indexOf(b.rarete) - RARETES.indexOf(a.rarete) || (S.tcg.c[b.id].star - S.tcg.c[a.id].star));
-  return `<h1>Expedition</h1><p>Take 3 cards on a journey of 1 to 3 acts. Answer right and your active card strikes; answer wrong and the enemy strikes back. After each boss, go home with everything, or go deeper and risk half of it.</p>
+  return `<h1>Expedition</h1><p>Take 3 cards on a journey of 1 to 3 acts. Answer right and your active card strikes; answer wrong and the enemy strikes back. HP is the damage a card can take, ATK is how hard it hits. After each boss, go home with everything, or go deeper and risk half of it.</p>
     <section class="syswin"><p class="sys-h">◆ SYSTEM · EXPEDITION</p><p>Best: ${S.exped.best > ETAPES ? `act ${Math.ceil(S.exped.best / ETAPES)}, step ${(S.exped.best - 1) % ETAPES + 1}` : `step ${S.exped.best}`} · Victories ${S.exped.wins}${S.prestige ? ` · New Game+ ${S.prestige}: stronger enemies, bigger rewards` : ''}</p>
     <p class="meta">${plein ? `Full rewards today: ${S.exped.jour === jourN() ? 2 - S.exped.n : 2} expedition(s) left. The first boss win of the day also gives a free pack.` : 'Full rewards are used up for today: you still earn 25% of the coins.'}</p></section>
     <h2>Your party <small class="meta">${S.exped.choix.length}/3</small></h2>
@@ -790,7 +790,7 @@ app.addEventListener('click', e => {
     else { const op = c[1].split('|'), n = op.length > 1 && Math.random() < .5 ? 1 : 0; effetX(R, op[n]); R.event.txt = Array.isArray(c[2]) ? c[2][n] : c[2]; }
     save(); return route();
   }
-  if (z && R?.event?.q !== undefined) { const q = toutesQ()[R.event.q], ok = +z.dataset.xq === q.bonne; noteRep(q, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } effetX(R, ok ? 'objet' : 'pv-20'); R.event.txt = ok ? 'Correct. Your knowledge earns you a gift.' : `Wrong: the answer was “${q.choix[q.bonne]}”.`; delete R.event.q; son(ok ? 'hit' : 'faux'); save(); return route(); }
+  if (z && R?.event?.q !== undefined) { const q = toutesQ()[R.event.q], ok = +z.dataset.xq === q.bonne; noteRep(q, ok); if (ok) { J.total.bonnes++; evt('bonnes'); } effetX(R, ok ? 'objet' : 'pv-20'); R.event.txt = ok ? 'Correct. Your knowledge earns you a gift.' : `Wrong: the answer was “${q.choix[q.bonne]}”. ${(q.explication || '').replace(/\*/g, '')} Your cards lose 20% of their HP.`; delete R.event.q; son(ok ? 'hit' : 'faux'); save(); return route(); }
   if (e.target.id === 'xpSuite' && R) { R.event = null; save(); return route(); }
   if (e.target.id === 'xpHome' && R) { R.rentre = true; save(); return route(); }
   if (e.target.id === 'xpPlus' && R) { R.acte = (R.acte || 1) + 1; R.etape = 0; R.pris = []; R.carte = carteX(); R.equipe.forEach(f => { f.hp = f.hp > 0 ? Math.min(f.max, f.hp + Math.round(f.max * .5)) : Math.round(f.max * .4); }); save(); return route(); }
