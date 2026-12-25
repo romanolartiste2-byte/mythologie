@@ -6818,6 +6818,9 @@
   "perso:wenamun": "q-wenamun-viceroy-boat",
   "perso:queen-aso": "q-queen-aso-nubians",
   "perso:bata": "q-bata-herding",
-  "perso:doomed-prince": "q-doomed-prince-hunt"
+  "perso:doomed-prince": "q-doomed-prince-hunt",
+  "histoire:man-who-could-not-breathe": "p-meretseger-ostracon",
+  "histoire:gazelle-and-the-stone": "v2-gazelle",
+  "histoire:jackal-who-goes-first": "l-journey-abydos"
  }
 }

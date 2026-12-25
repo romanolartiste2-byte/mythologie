@@ -1547,7 +1547,10 @@
    "Min festival at Medinet Habu",
    "Wadi Hammamat inscriptions"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "2": "histoire-gazelle-and-the-stone"
+  }
  },
  {
   "id": "montu",
@@ -1720,7 +1723,10 @@
    "Narmer Palette",
    "Pyramid Texts"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "2": "histoire-jackal-who-goes-first"
+  }
  },
  {
   "id": "khentiamentiu",
@@ -2039,7 +2045,10 @@
    "Stela of Neferabu (Turin 50058)",
    "Stelae from Deir el-Medina"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "2": "histoire-man-who-could-not-breathe"
+  }
  },
  {
   "id": "ihy",
@@ -2301,7 +2310,10 @@
    "Pyramid Texts 506",
    "Narmer Palette"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "2": "lecon-hathor-and-bastet#1"
+  }
  },
  {
   "id": "tayt",

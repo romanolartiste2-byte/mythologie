@@ -2099,6 +2099,111 @@
     "bonne": 2,
     "explication": "The inscription found at Saqqara shows him honouring the bull like any pharaoh."
    }
+  ],
+  "man-who-could-not-breathe": [
+   {
+    "q": "Who is the Peak that Neferabu has offended?",
+    "choix": [
+     "A mountain that is also a goddess",
+     "A strict foreman in the village",
+     "A queen buried under a pyramid",
+     "A lioness kept in the temple"
+    ],
+    "bonne": 0,
+    "explication": "She is Meretseger, 'she who loves silence'. The workers lived and worked right below her."
+   },
+   {
+    "q": "How does the goddess show that she has forgiven him?",
+    "choix": [
+     "She sends him a golden snake",
+     "She comes to him as a cool breeze",
+     "She makes the desert bloom",
+     "She speaks to him in a dream"
+    ],
+    "bonne": 1,
+    "explication": "He could not breathe, so air was exactly what he needed."
+   },
+   {
+    "q": "What does Neferabu do when he is well again?",
+    "choix": [
+     "He leaves the village for ever",
+     "He becomes a priest of the king",
+     "He carves his story on a stone",
+     "He climbs to the top of the Peak"
+    ],
+    "bonne": 2,
+    "explication": "He wants the old and the young to know: she is dangerous, but she forgives."
+   }
+  ],
+  "gazelle-and-the-stone": [
+   {
+    "q": "How does the gazelle show the men the right stone?",
+    "choix": [
+     "She gives birth on it",
+     "She strikes it with her hoof",
+     "She licks salt from it",
+     "She hides behind it"
+    ],
+    "bonne": 0,
+    "explication": "A wild animal that walks up to an army was a sign for them. The god Min had to be behind it."
+   },
+   {
+    "q": "What is the second wonder in the desert?",
+    "choix": [
+     "A star falls into the valley",
+     "Rain falls and a full well is found",
+     "The stone moves by itself",
+     "Min's statue begins to speak"
+    ],
+    "bonne": 1,
+    "explication": "It hardly ever rains there. For ten thousand thirsty men, water was worth more than gold."
+   },
+   {
+    "q": "What do the men need the block of stone for?",
+    "choix": [
+     "A statue of the god Min",
+     "The lid of the king's coffin",
+     "The gate of a new temple",
+     "A bridge over the Nile"
+    ],
+    "bonne": 1,
+    "explication": "The king wanted a coffin that would last for ever. Nobody has found it to this day."
+   }
+  ],
+  "jackal-who-goes-first": [
+   {
+    "q": "Why does Wepwawet come out first in the procession?",
+    "choix": [
+     "He opens the way for Osiris",
+     "He is the oldest of the gods",
+     "He is looking for something to eat",
+     "He wants to become king himself"
+    ],
+    "bonne": 0,
+    "explication": "His name means 'opener of the ways'. He goes ahead and fights the enemies of his father."
+   },
+   {
+    "q": "What part does Ikhernofret play in the feast?",
+    "choix": [
+     "He plays the murderer Set",
+     "He drives back the enemies of Osiris",
+     "He sings the song of the widow",
+     "He guards the gate from outside"
+    ],
+    "bonne": 1,
+    "explication": "He was a treasurer in real life. In Abydos he fought for the god and dressed his statue."
+   },
+   {
+    "q": "What makes the people shout for joy at the end?",
+    "choix": [
+     "The king gives them gold",
+     "The enemies ask for peace",
+     "Osiris comes back in his boat",
+     "The Nile begins to rise"
+    ],
+    "bonne": 2,
+    "explication": "Every year Osiris died and came back. That gave people hope for their own death."
+   }
   ]
  },
  "l": {
