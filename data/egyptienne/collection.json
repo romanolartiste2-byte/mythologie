@@ -1345,7 +1345,7 @@
    "nom": "Hauron",
    "rarete": "rare",
    "type": "god",
-   "texte": "Settlers from Canaan recognised one of their gods in the Great Sphinx of Giza, and so the statue was also worshipped as the falcon Hauron.",
+   "texte": "This god came from Canaan. At Giza his name was given to the Great Sphinx, which already stood for the sun god of the horizon, and he could be shown as a falcon.",
    "source": "New Kingdom stelae at Giza; statue of Hauron and Ramesses II",
    "icone": "falcon-moon",
    "bonus": "dmg"
@@ -1515,7 +1515,7 @@
    "nom": "Petbe",
    "rarete": "uncommon",
    "type": "god",
-   "texte": "His name is usually read as \"the requiter\". Late Egyptians prayed to this god of payback to return every wrong to the person who had done it.",
+   "texte": "Late Egyptians called on this god of payback, even in magic written in Coptic. His name has been explained as \"the requiter\", but also as \"soul of the sky\".",
    "source": "Coptic Invocation of Petbe, Papyrus Carlsberg 52; cult of the Akhmim region",
    "icone": "gavel",
    "bonus": "dmg"
@@ -5776,7 +5776,7 @@
    "rarete": "legendary",
    "type": "object",
    "texte": "In some pyramids, signs showing people or animals were carved without a part of the body, probably so that they could not harm the dead king.",
-   "source": "Pyramids of Unas, Teti and Pepi I, Saqqara",
+   "source": "Pyramids of Teti and Pepi I, Saqqara",
    "icone": "stone-tablet",
    "bonus": "xp"
   },
