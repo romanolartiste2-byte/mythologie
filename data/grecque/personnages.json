@@ -1522,7 +1522,12 @@
         "type": "game",
         "note": "(spoiler) Persephone is the villain, plotting to destroy the world to escape her life in the underworld, an invention of the game."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-hades-persephone#2",
+      "1": "lecon-hades-persephone#3",
+      "2": "lecon-hades-persephone#4"
+    }
   },
   {
     "id": "eros",
@@ -1647,7 +1652,11 @@
         "type": "film",
         "note": "The Muses are five gospel singers who narrate the film. Fun and memorable, but there are nine in the myths, and they do not sing gospel."
       }
-    ]
+    ],
+    "plus": {
+      "0": "lecon-greek-sources#1",
+      "2": "lecon-greek-sources#2"
+    }
   },
   {
     "id": "moirai",
@@ -1695,7 +1704,10 @@
         "type": "game",
         "note": "The Fates never appear on screen, but the 'Fated List of Minor Prophecies' tracks what destiny expects from Zagreus."
       }
-    ]
+    ],
+    "plus": {
+      "1": "histoire-alcestis"
+    }
   },
   {
     "id": "erinyes",

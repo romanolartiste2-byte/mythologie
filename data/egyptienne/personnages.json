@@ -1475,7 +1475,11 @@
    "Esna temple hymns",
    "Instruction for King Merikare"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "0": "lecon-heka-magic#1",
+   "1": "lecon-heka-magic#2"
+  }
  },
  {
   "id": "hu-and-sia",
@@ -1784,7 +1788,10 @@
    "Demotic Myth of the Eye of the Sun (P. Leiden I 384)",
    "Contendings of Horus and Set (P. Chester Beatty I)"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "1": "histoire-distant-goddess"
+  }
  },
  {
   "id": "satet",
@@ -1964,7 +1971,10 @@
    "Instruction of Amenemope",
    "Hymns to the Aten"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "2": "histoire-doomed-prince"
+  }
  },
  {
   "id": "renenutet",
@@ -2092,7 +2102,10 @@
    "Stela of Somtutefnakht (Naples 1035)",
    "Tale of the Eloquent Peasant"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "2": "histoire-eloquent-peasant"
+  }
  },
  {
   "id": "banebdjedet",
@@ -2652,7 +2665,10 @@
    "Temple reliefs of Elkab and Deir el-Bahri",
    "Nebty names of the kings"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "1": "histoire-winged-disk-of-edfu"
+  }
  },
  {
   "id": "sons-of-horus",
@@ -2897,7 +2913,10 @@
    "Plutarch, On Isis and Osiris 33",
    "Diodorus Siculus 1.21 and 1.84"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "2": "lecon-sacred-animals#2"
+  }
  },
  {
   "id": "apophis",
@@ -3055,7 +3074,10 @@
    "Coffin Texts 84-88",
    "Book of the Dead 125"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "1": "histoire-forty-two-judges"
+  }
  },
  {
   "id": "shezmu",
@@ -3121,7 +3143,10 @@
   "sources": [
    "Magical Papyrus Harris (British Museum EA 10042)"
   ],
-  "fiction": []
+  "fiction": [],
+  "plus": {
+   "1": "lecon-heka-magic#3"
+  }
  },
  {
   "id": "neha-her",
