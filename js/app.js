@@ -682,11 +682,20 @@ function route() {
   const t = app.querySelector('h1'); document.title = (t && h !== 'accueil' ? t.textContent + ' · ' : '') + 'Mythbound';
 }
 
+/* Image pas encore gardée et pas d'internet : un cadre calme à la place de l'icône d'image cassée */
+let imgDit = false;
+document.addEventListener('error', e => {
+  if (e.target.tagName !== 'IMG') return; e.target.classList.add('sans-img');
+  if (!navigator.onLine && !imgDit) { imgDit = true; toast('Some pictures are not saved yet. When you are online again, tap your level at the top, then Offline mode, to keep them all.'); }
+}, true);
+document.addEventListener('load', e => { if (e.target.tagName === 'IMG') e.target.classList.remove('sans-img'); }, true);
+
 /* Clics globaux : vidéos et mondes */
 app.addEventListener('click', e => {
   const z = e.target.closest('.zoom[data-zoom]');
   if (z) { const d = document.getElementById('loupe'); d.querySelector('img').className = z.querySelector('img')?.className || ''; d.querySelector('img').src = z.dataset.zoom; d.querySelector('img').alt = z.dataset.alt; d.showModal(); return; }
   const b = e.target.closest('.play[data-yt]');
+  if (b && !navigator.onLine) { toast('You are offline: videos need the internet.'); return; }
   if (b) { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`; f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceWith(f); return; }
   const po = e.target.closest('[data-pop]'); if (po) { J.pop = po.dataset.pop === '1'; saveJ(); toast(J.pop ? 'Pop culture references on.' : 'Pop culture references off. Turn them back on in the Status window.'); route(); return; }
   const my = e.target.closest('button[data-mytho]'); if (my) { changerMytho(my.dataset.mytho); return; }

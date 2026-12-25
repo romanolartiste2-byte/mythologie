@@ -1,6 +1,6 @@
 // Hors ligne : l'appli et toutes les données sont gardées dès l'installation ;
 // les images sont gardées à la première vue, ou toutes d'un coup avec le bouton « Download for offline ».
-const C = 'mimir-v94';
+const C = 'mimir-v95';
 const IMG = 'mimir-img';   // gardé d'une version à l'autre : les images changent rarement
 const EXT = 'mimir-ext';   // polices Google
 const LISTE = 'data/hors-ligne.json';
@@ -36,16 +36,19 @@ async function image(req) {
   }
 }
 
+// Réseau très faible (métro, train) : après 3 s sans réponse, on sert la copie gardée,
+// puis on la sert tout de suite pendant une minute. Le réseau continue derrière et met la copie à jour.
+let lent = 0;
 async function reseauDabord(req) {
   const c = await caches.open(C);
+  const vu = (await c.match(req, { ignoreSearch: true })) || (req.mode === 'navigate' && await c.match('index.html'));
+  const net = fetch(req).then(r => { lent = 0; if (r.ok) c.put(req, r.clone()); return r; });
   try {
-    const r = await fetch(req);
-    if (r.ok) c.put(req, r.clone());
-    return r;
+    if (!vu) return await net;
+    let trop; const attente = new Promise(f => { trop = setTimeout(() => { lent = Date.now() + 6e4; f(vu); }, Date.now() < lent ? 0 : 3000); });
+    return await Promise.race([net, attente]).finally(() => clearTimeout(trop));
   } catch (e) {
-    const vu = await c.match(req, { ignoreSearch: true });
     if (vu) return vu;
-    if (req.mode === 'navigate') return (await c.match('index.html')) || Response.error();
     return Response.error();
   }
 }
@@ -54,9 +57,8 @@ async function police(req) {
   const c = await caches.open(EXT);
   const vu = await c.match(req);
   if (vu) return vu;
-  const r = await fetch(req);
-  if (r.ok || r.type === 'opaque') c.put(req, r.clone());
-  return r;
+  const net = fetch(req).then(r => { if (r.ok || r.type === 'opaque') c.put(req, r.clone()); return r; });
+  return Promise.race([net, new Promise(f => setTimeout(() => f(Response.error()), 3000))]); // une police ne doit jamais bloquer l'ouverture
 }
 
 self.addEventListener('fetch', e => {

@@ -1000,3 +1000,6 @@ html[data-mytho=nordique] :is(.ph,.rune-c b,.translit,.fin,.nd-b,.noeud,.ligne .
 .plus-h>div{padding:2px 16px 16px 14px;border-top:1px solid var(--line)}.plus-h .btn{margin-top:4px}
 
 @media(max-width:600px){.arene .boss-img.scene{width:min(100%,30vh)}}
+
+/* image absente hors ligne */
+img.sans-img{visibility:hidden}
