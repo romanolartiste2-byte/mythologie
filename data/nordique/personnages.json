@@ -775,7 +775,10 @@
         "type": "game",
         "note": "Forseti is one of the Norse minor gods of the classical age, a rare appearance for this little-known god."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-spring-of-silence"
+    }
   },
   {
     "id": "ull",
@@ -811,7 +814,10 @@
         "type": "game",
         "note": "Ullr is a playable Norse god, a hunter built around his bow, in line with Snorri's master archer."
       }
-    ]
+    ],
+    "plus": {
+      "2": "histoire-god-for-ten-years"
+    }
   },
   {
     "id": "hermod",

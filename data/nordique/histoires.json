@@ -1378,5 +1378,38 @@
       "icelands-guardians",
       "land-spirits"
     ]
+  },
+  {
+    "id": "god-for-ten-years",
+    "titre": "The God Who Had Odin's Job",
+    "accroche": "The gods throw Odin out. They need a new Odin, and quickly. They choose the archer.",
+    "temps": 2,
+    "texte": "The gods are ashamed of **Odin**.\n\nHe wanted a princess called **Rind**, and she had said no three times. The third time she pushed him so hard that he fell on his chin. So he dressed up as a woman, said he was a doctor, and got into her room when she was ill. There he forced himself on her.\n\nPeople heard about it. They stopped praying and started laughing. \"If this goes on,\" said the gods, \"nobody will believe in any of us.\"\n\nSo they threw him out. They took away his power, his honours and his home.\n\nBut who should sit in his place? They chose **Ullr**, the archer. They gave him the high seat. They even gave him the name. From now on he was to be called Odin too, so that nobody would notice too much of a change.\n\nAnd it worked. One year, two years, five years. For nearly **ten years** the world had another Odin.\n\nThen the gods began to feel sorry for the old one. He had been punished enough, said some. Never, said others, not after what he did. There was talk of money, too. They say that he paid some of the gods a great deal to change their minds.\n\nOne day he was back. He took his seat and his name, and Ullr had to run.\n\nHe fled to Sweden, over the sea. He did not need a ship. He had a **bone** with terrible spells cut into it, and it carried him over the waves as fast as men can row.\n\nIn Sweden he wanted to begin again and to become great once more. But some Danes found him there, and they killed him.\n\nAnd Odin shone brighter than ever, and every country was glad to have him back.",
+    "le_savais_tu": "People in the north really did travel on bones. They tied smooth animal bones under their shoes and slid over the ice. Some scholars think that Ullr's magic bone began as a memory of such skates.",
+    "personnages": [
+      "ull",
+      "odin"
+    ],
+    "lecon": "odin",
+    "source": "Saxo Grammaticus, Gesta Danorum, book 3 (a Danish history from around 1200)",
+    "cartes": [
+      "ydalir"
+    ]
+  },
+  {
+    "id": "spring-of-silence",
+    "titre": "The Spring Where Nobody Spoke",
+    "accroche": "On Forseti's island you may drink, but not say a word. Then a stranger comes who does not keep quiet.",
+    "temps": 2,
+    "texte": "There is an island in the North Sea, and it belongs to a god. The people on the coast call him **Fosite**. In the north they probably knew him as **Forseti**, the god who settles every quarrel.\n\nCows graze on the island, and nobody touches them. There is a spring, too. You may drink from it, but you must not say a word while you do.\n\nAround the year 700 a storm drives a ship onto the beach. On board is **Willibrord**, a Christian monk. He looks at the spring. Then he steps up to it and baptises three men in it, in a loud voice. And because his people are hungry, he has some of the cows killed.\n\nThe islanders stand there and wait. Now they will go mad, they think. Or they will drop dead.\n\nNothing happens.\n\nSo they run to their king, **Radbod**. He is furious. For three days he throws lots, three times a day, to find out who must die for this. The lot never falls on Willibrord. It falls on one of his companions, and that man is killed.\n\nLater another monk came. He pulled down the temples and built churches. But even then no pirate dared to steal anything on the island. Whoever did, they said, would soon be shipwrecked. It is still called the holy land today: **Heligoland**.\n\nOn the coast, people told another story with a spring in it. A king had put twelve judges out to sea in a boat without oars and without a rudder, because they could not tell him the law. They knelt down and prayed. When they looked up, there were **thirteen** of them.\n\nThe thirteenth had an axe on his shoulder, and he steered with it, against the wind and the current. On land he threw it down, and a spring broke out of the ground. They sat around it, and he taught them the law.\n\nNobody knew who he was. He looked a little like each of them. And when he had finished, there were only twelve again.",
+    "le_savais_tu": "The old text about the thirteenth man never says his name. Some scholars think of Forseti, because of the spring and the law. Others think of Jesus, who appeared to his disciples in the same way.",
+    "personnages": [
+      "forseti"
+    ],
+    "lecon": "odin",
+    "source": "Alcuin, Life of Willibrord ch. 10 (8th century); Adam of Bremen 4.3; Old Frisian law legend of the kings Charles and Radbod",
+    "cartes": [
+      "glitnir"
+    ]
   }
 ]

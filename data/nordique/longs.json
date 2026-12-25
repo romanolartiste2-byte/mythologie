@@ -3543,5 +3543,135 @@
    }
   ],
   "t": 4
+ },
+ "god-for-ten-years": {
+  "s": [
+   [
+    "Three times no",
+    "A seer had told **Odin** that only one woman could give him the son he needed, a son to avenge the dead **Baldr**. She was **Rind**, the daughter of a king in the east.\n\nSo Odin pulled his hat down over his face and went to serve that king as a soldier. He won a battle for him, all on his own, and the king was glad to have him. Then he wanted a kiss from the daughter. She slapped him.\n\nThe next year he came back as a smith. He made her a bracelet and rings, finer than all his other work. She slapped him again. She did not want an old man, and she could tell that there was something behind his presents.\n\nThe third time he came as a rider, and rode up and down in front of everybody like a young man. When he wanted to kiss her goodbye, she pushed him so hard that his chin hit the ground.\n\nThen he touched her with a piece of bark that had spells written on it, and she lost her mind."
+   ],
+   [
+    "The doctor",
+    "The fourth time he came as a woman. He called himself **Wecha**, and said that he understood medicine. The queen took him in, and in the evening he washed the feet of the princess.\n\nThen Rind fell ill. The doctor said that he knew a cure. But it was so bitter that nobody could bear it, he said. She would have to be tied down. Her father believed him, and tied his daughter to the bed himself.\n\nThere was no medicine. Odin raped her.\n\nShe had a son. Saxo, who tells all this, calls him **Bous**. In the Icelandic books his name is Vali, and he does what he was born for: he avenges Baldr."
+   ],
+   [
+    "A new Odin",
+    "The gods lived in a great city at that time. When they heard about it, they were afraid for themselves. People were already laughing. What had been holy yesterday was a joke today. If the first of the gods behaved like that, who would still honour the others?\n\nSo they did not only take the high seat away from Odin. They took his honours, and they sent him into exile. In his place they put **Ullr**. Saxo calls him Ollerus.\n\nHe was not meant to be a stand-in. He got everything, the signs of a king and the signs of a god. And so that it would not look like something new, he got the name as well. He was called **Odin**.\n\nSaxo smiles at this. As if it were as easy, he says, to make a god as to make a king."
+   ],
+   [
+    "The price of a god",
+    "For nearly ten years Ullr was the head of the gods. Then they began to pity the man outside. He had suffered long enough, they thought, and people had forgotten the worst.\n\nNot all of them agreed. He had played tricks like an actor, some said, and done a woman's work, and brought shame on them all. But others say that he paid. He flattered some and gave gold to others, until he had enough of them on his side.\n\nHow much did it cost? \"Ask those who know what a god is worth,\" says Saxo. He himself would not give much for one.\n\nThen Ullr was driven out, and went to **Sweden**. He tried to build up his fame again there, as if in a new world. The Danes killed him.\n\nPeople told one more thing about him. He was such a clever magician that he had cut spells into a **bone**, and crossed the sea on it instead of a ship. No water could stop him, and he was as fast as if he had been rowing."
+   ],
+   [
+    "What the story does not tell",
+    "Saxo never says why the choice fell on Ullr, or what he did in those ten years. He does not say what kind of bone it was, or why the Danes killed him. Rind gets no word of comfort from anyone, and nobody asks what became of her.\n\nThe Icelandic poems and Snorri know nothing of the exile with Ullr. In their stories Ullr is alive and well, and there is only one Odin."
+   ],
+   [
+    "Gods turned into people",
+    "**Saxo Grammaticus** was a Danish cleric who wrote a history of his country in Latin, around 1200. He was a Christian. For him the old gods were clever humans with magic tricks, who had made others believe that they were divine. So he likes to make them look foolish.\n\nBehind the mockery there may be something old. In two old poems people swear an oath on Ullr's **ring**, and somebody is promised the favour of \"Ull and all the gods\". Ull is only a shorter form of his name. Many places in Sweden and Norway carry his name. He may once have been a much greater god than the few lines in Snorri suggest. But that is a guess, for no story about it has survived."
+   ]
+  ],
+  "src": "Saxo Grammaticus, Gesta Danorum, book 3 (translation by Oliver Elton); Poetic Edda, Grimnismal 42 and Atlakvida (the oath on the ring of Ull).",
+  "q": [
+   {
+    "q": "Under what name does Odin enter the queen's household as a doctor?",
+    "choix": [
+     "Roster",
+     "Wecha",
+     "Bous",
+     "Ollerus"
+    ],
+    "bonne": 1,
+    "explication": "Roster was his name as a smith, the year before. Bous is the son who is born later, and Ollerus is Saxo's name for Ullr."
+   },
+   {
+    "q": "How does Odin get his place back, according to some people in Saxo's story?",
+    "choix": [
+     "He wins a duel against Ullr",
+     "He pays and flatters some of the gods",
+     "He gives up his second eye",
+     "He sends Rind's son to threaten them"
+    ],
+    "bonne": 1,
+    "explication": "Saxo makes fun of this: he wonders what the price of a god may be, and says he would not give much."
+   },
+   {
+    "q": "Why does Saxo tell the story in such a mocking way?",
+    "choix": [
+     "He was a Christian and saw the gods as clever humans",
+     "He was a Swede and wanted to insult the Danes",
+     "He was a poet who worshipped Thor instead",
+     "He was copying a comedy from Iceland"
+    ],
+    "bonne": 0,
+    "explication": "He was a Danish cleric who wrote around 1200. For him the gods were magicians who had fooled people."
+   }
+  ],
+  "t": 5
+ },
+ "spring-of-silence": {
+  "s": [
+   [
+    "The island of the god",
+    "Between the land of the **Frisians** and the land of the Danes lies an island. The Frisians lived on the coast of the North Sea, in what is now the Netherlands and Germany. They called the island Fositesland, after their god **Fosite**, who had his temples there.\n\nIt was so holy that nobody touched anything. Not the animals that grazed there, and nothing else either. A spring bubbled out of the ground, and whoever drew water from it did so without a word."
+   ],
+   [
+    "The man in the storm",
+    "**Willibrord** was a monk. He had come from England to turn the Frisians into Christians. He was on his way back by ship when a storm drove him to this island. He had to wait for some days until the sea was calm again.\n\nHe did not think much of the holy silence. He baptised three men in the spring, and spoke the words out loud. Then he had some of the animals killed, so that his people could eat.\n\nThe islanders watched. They thought that the strangers would go mad, or die on the spot. When nothing happened to them, they were amazed, and they told **Radbod**, the king of the Frisians.\n\nThe king was very angry. He wanted to avenge his gods. For three days he cast lots, three times each day, as his people used to do. That is how they asked the gods who was guilty. The lot never fell on Willibrord. Only one of his companions was chosen, and he had to die.\n\nThen Radbod let the others go. He feared **Pippin**, who protected the monk. Pippin ruled the **Franks**, the strong Christian people to the south."
+   ],
+   [
+    "The holy land",
+    "Around 785 another missionary came, **Liudger**. He destroyed the temples of Fosite and built churches in their place. And he baptised the islanders in that same spring, where once nobody had been allowed to speak.\n\nBut people did not forget that the island was holy. Three hundred years later the historian Adam of Bremen wrote about it. There is one hill on it, he says, and not a single tree. There is only one way in through the sharp rocks, and there the sweet water flows.\n\nAll sailors honoured the place, he says, and the pirates most of all. Whoever carried off even the smallest thing from there was soon shipwrecked, or killed. That is why the pirates gave a tenth of what they had stolen to the hermits who lived there.\n\nThe name means holy land: **Heligoland**."
+   ],
+   [
+    "Two kings and a glove",
+    "The Frisians also told how they came by their law.\n\nKing **Charles**, ruler of the Franks, and King **Radbod** both said that the country was theirs. To avoid a battle, they agreed on a contest: whoever could stand still the longest should have it. They stood there for a whole day and a night. Then Charles dropped his glove. Radbod picked it up for him, out of politeness.\n\n\"Ha! The land is mine!\" cried Charles. Radbod had moved. And he had served him, as a man serves his lord.\n\nSo Charles was the master now, and he told the Frisians to choose their law. They chose twelve speakers. The king asked them, and they begged for time. On the second day they begged again. On the third, the fourth and the fifth day they had an excuse. On the sixth day they had to admit that they did not know it.\n\n\"Then I give you three choices,\" said the king. \"I can kill you all. You can all become slaves. Or I give you a ship, strong enough for one ebb and one flood, but without oars, without a rudder and without ropes.\"\n\nThey took the ship."
+   ],
+   [
+    "The thirteenth",
+    "They drifted out until they could not see land any more, and their hearts were heavy. Then one of them said: \"I have heard that our Lord had twelve disciples, when he was on earth, and he himself was the **thirteenth**. He came to them through closed doors, and comforted them and taught them. Why do we not pray that he sends us a thirteenth too?\"\n\nThey all fell on their knees and prayed. When they stood up, a thirteenth man was sitting at the stern. He had an **axe** on his shoulder, and he steered with it, against the current and the wind.\n\nWhen they came to land, he threw the axe, and it tore up a piece of the grass. There a spring broke out. They sat down around it, and what the thirteenth taught them, they took as their law.\n\nNobody knew who he was. He looked so much like every one of them. When he had shown them the law, there were only twelve left.\n\nThat is why there shall be thirteen law speakers in the country, says the story. And if they do not agree, the seven shall win over the six."
+   ],
+   [
+    "Was it Forseti?",
+    "The first part comes from **Alcuin**, a scholar who worked for Charlemagne, the emperor of the Franks. He wrote the life of Willibrord before 800. He was a Christian and wanted to show that the old god was powerless. But he had no reason to invent a rule about silence.\n\nThe law legend was written down much later in the Middle Ages, in the old language of the Frisians. It names no heathen god, and it compares the stranger to Christ. Modern books often say that his axe was made of **gold** and that he was Forseti. The old text says neither.\n\nIt is not even certain that Fosite and Forseti are the same god. The German scholar Jacob Grimm thought so, because of the similar names, and many have followed him. All that the Icelandic books tell us about Forseti fits into a few lines: he is the son of Baldr and Nanna, he lives in the hall **Glitnir** with its pillars of gold, and everyone who brings him a quarrel goes home at peace."
+   ]
+  ],
+  "src": "Alcuin, Vita Willibrordi 10, and Altfrid, Vita Liudgeri (Latin text in Grimm, Teutonic Mythology, vol. 1); Adam of Bremen 4.3; 'Van da tweer koningen Kaerl ende Radbod' in Richthofen, Friesische Rechtsquellen, p. 439-440; Prose Edda, Gylfaginning 32.",
+  "q": [
+   {
+    "q": "How does King Charles win the standing contest against Radbod?",
+    "choix": [
+     "He leans on his sword during the night",
+     "He drops his glove and Radbod picks it up",
+     "He makes Radbod laugh with a joke",
+     "He pays a servant to push Radbod"
+    ],
+    "bonne": 1,
+    "explication": "Radbod is polite, so he moves first. Picking up the glove also makes him look like the servant of Charles."
+   },
+   {
+    "q": "Why did pirates give a tenth of their loot to the hermits of Heligoland?",
+    "choix": [
+     "The hermits had an army of Danish soldiers",
+     "They believed that stealing there brought shipwreck or death",
+     "The hermits sold them fresh bread and beer",
+     "King Radbod had ordered it in his law"
+    ],
+    "bonne": 1,
+    "explication": "Adam of Bremen says so, three hundred years after the temples were gone. The place still felt holy."
+   },
+   {
+    "q": "What do modern books often add that the old law legend does not say?",
+    "choix": [
+     "That there were twelve judges in the boat",
+     "That a spring broke out where the axe fell",
+     "That the axe was golden and the man was Forseti",
+     "That the ship had no oars and no rudder"
+    ],
+    "bonne": 2,
+    "explication": "The old text names no heathen god, and it only speaks of an axe. The rest is a modern idea."
+   }
+  ],
+  "t": 5
  }
 }
