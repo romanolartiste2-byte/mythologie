@@ -181,6 +181,15 @@ const QPOOL = [
   { id: 'echos', n: 1, txt: 'Play {n} round of Echoes' },
   { id: 'pack', n: 1, txt: 'Open {n} card pack' }
 ];
+// Le premier jour, pas de quête impossible : une porte ouverte ou une leçon finie sont nécessaires
+const queteOk = q => q.id === 'boss' ? Object.keys(J.gates).length > 0 || (D.jeu?.boss || []).some(b => bossOuvert(b)) : q.id === 'revue' ? Object.values(S.lecons).some(l => l.fini) : true;
+// Où aller pour faire la quête
+const LIEN_Q = { bonnes: 'revision', lecon: 'parcours', lecons: 'parcours', histoire: 'histoires', revue: 'revision', boss: 'jeux', gates: 'jeux', qsj: 'qui-suis-je', combo: 'tour', echos: 'echos', pack: 'cartes', packs: 'cartes' };
+function ligneQ(id, txt, p, n, ok) {
+  const suiv = D.lecons.find(l => !S.lecons[l.id]?.fini), m = id === 'deux' && AUTRES().find(x => !J.double?.m?.[x]);
+  const h = suiv && /^(bonnes|lecons?)$/.test(id) ? 'lecon-' + suiv.id : LIEN_Q[id], c = `<span>${txt}</span><b>${p}/${n}</b>`;
+  return `<li class="${ok ? 'ok' : ''}">${ok || !(h || m) ? c : m ? `<button data-vers="${m}" data-h="parcours">${c}</button>` : `<a href="#${esc(h)}">${c}</a>`}<i style="width:${p / n * 100}%"></i></li>`;
+}
 function quetes() {
   const j = jourN();
   if (J.daily?.jour === j) return J.daily;
@@ -190,7 +199,7 @@ function quetes() {
   if (ecart === 2 && J.streak > 0) { if (J.objets?.fil > 0) { J.objets.fil--; J.last = j - 1; setTimeout(() => notif(nomArtId('fil'), `It held: your ${J.streak}-day streak is safe.`), 1200); } else penalite = true; }
   else if (ecart != null && ecart > 2) J.streak = 0;
   let s = j * 9301 + 49297; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
-  const autres = QPOOL.slice(1).map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 3);
+  const autres = QPOOL.slice(1).filter(queteOk).map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 3);
   const lv = niveau().L, mult = lv >= 40 ? 2 : lv >= 20 ? 1.5 : 1;
   J.daily = { jour: j, bonus: false, penalite: penalite ? { fait: false, serie: J.streak } : null,
     q: [QPOOL[0], ...autres].map(q => ({ id: q.id, txt: q.txt, n: ['lecon', 'boss', 'histoire', 'deux', 'echos', 'pack'].includes(q.id) ? q.n : Math.round(q.n * mult), p: 0 })) };
@@ -213,7 +222,7 @@ function evt(id, k = 1) {
 function panneauQuetes() {
   const d = quetes();
   return `<section class="syswin" id="panQ"><p class="sys-h">◆ SYSTEM · DAILY QUESTS</p>
-  <ul class="qlist">${d.q.map(q => `<li class="${q.p >= q.n ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))}</span><b>${q.p}/${q.n}</b><i style="width:${q.p / q.n * 100}%"></i></li>`).join('')}</ul>
+  <ul class="qlist">${d.q.map(q => ligneQ(q.id, esc(q.txt.replace('{n}', q.n)), q.p, q.n, q.p >= q.n)).join('')}</ul>
   ${d.penalite ? `<p class="penal ${d.penalite.fait ? 'ok' : ''}">⚠ PENALTY QUEST: you missed a day. Clear a gate without losing a single heart to save your ${J.streak}-day streak.${d.penalite.fait ? ' · CLEARED' : ''}</p>` : ''}
   <p class="sys-pied">${d.bonus ? 'All clear. Come back tomorrow for new quests.' : 'Clear all four: +100 XP, +1 stat point, and your streak grows.'} · Streak 🔥 ${J.streak}</p>${lienQuetes()}</section>`;
 }
@@ -663,7 +672,7 @@ function route() {
       parcours: () => { if (Object.values(S.lecons).some(x => x.fini)) (app.querySelector('.nd.courant:not(.boss)') || app.querySelector('.nd.courant'))?.scrollIntoView({ block: 'center' }); }
     }[h] || (h.startsWith('fiche-') ? apresAutre : null);
   }
-  document.documentElement.dataset.vue = /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : '';
+  document.documentElement.dataset.vue = /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : /^lecon-/.test(h) ? 'lecon' : '';
   app.innerHTML = html;
   navActive(h);
   window.scrollTo(0, 0);

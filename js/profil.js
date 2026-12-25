@@ -26,7 +26,7 @@ function vSerie() {
     <p class="meta">${fil ? `<b>${esc(nomArtId('fil'))}: ${fil}.</b> It saves your streak if you miss one day.` : 'A lucky charm from the <a href="#boutique">shop</a> saves your streak if you miss one day.'}</p></section>`;
 }
 
-const vHebdo = () => `<section class="syswin"><p class="sys-h">◆ SYSTEM · WEEKLY MISSIONS</p><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return `<li class="${w.fait.includes(q.id) ? 'ok' : ''}"><span>${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${jMon()}</span><b>${p}/${q.n}</b><i style="width:${p / q.n * 100}%"></i></li>`; }).join('')}</ul></section>`;
+const vHebdo = () => `<section class="syswin"><p class="sys-h">◆ SYSTEM · WEEKLY MISSIONS</p><ul class="qlist">${SEMAINE.map(q => { const w = semaine(), p = Math.min(q.n, w.c[q.id] || 0); return ligneQ(q.id, `${esc(q.txt.replace('{n}', q.n))} · ${q.r} ${jMon()}`, p, q.n, w.fait.includes(q.id)); }).join('')}</ul></section>`;
 
 function vHeros() {
   const e = effets(), { L: lv } = niveau(), R = D.rangs[MYTHO] || [], ici = R.findLastIndex(k => lv >= k.niveau), rg = k => `<li class="${lv >= k.niveau ? 'ok' : ''} ${k === R[ici] ? 'ici' : ''}"><b>Lv.${k.niveau}</b> ${esc(k.nom)}<small>${esc(k.desc)}</small></li>`;

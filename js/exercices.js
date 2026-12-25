@@ -38,7 +38,8 @@ const EXO = {
     };
   },
   dit(el, d, fin) {
-    el.innerHTML = `<p class="q">Who says this?</p><blockquote class="dit">“${esc(citeP(d.t))}”</blockquote><div class="choix">${shuffle([d.qui, ...d.a]).map(n => `<button data-n="${esc(n)}">${esc(n)}</button>`).join('')}</div>`;
+    const qui = n => D.exos.qui?.[n] || D.personnages.find(p => p.nom === n)?.role; // chaque nom proposé est présenté
+    el.innerHTML = `<p class="q">Who says this?</p><blockquote class="dit">“${esc(citeP(d.t))}”</blockquote><div class="choix">${shuffle([d.qui, ...d.a]).map(n => `<button data-n="${esc(n)}">${esc(n)}${qui(n) ? `<small>${esc(qui(n))}</small>` : ''}</button>`).join('')}</div>`;
     el.onclick = e => {
       const b = e.target.closest('[data-n]'); if (!b) return; el.onclick = null; const ok = b.dataset.n === d.qui;
       el.querySelectorAll('.choix button').forEach(x => { x.disabled = true; if (x.dataset.n === d.qui) x.classList.add('bon'); }); if (!ok) b.classList.add('faux');
