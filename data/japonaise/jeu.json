@@ -5,7 +5,8 @@
  },
  "groupes": [
   "First god",
-  "Island maker"
+  "Island maker",
+  "Harvest god"
  ],
  "boss": [],
  "textes": {
@@ -38,6 +39,7 @@
  "carte": {},
  "familles": {
   "First god": "The gods who appear alone at the beginning, then hide.",
-  "Island maker": "The last pair of the Seven Generations, and the parents of Japan."
+  "Island maker": "The last pair of the Seven Generations, and the parents of Japan.",
+  "Harvest god": "Kami who make the rice grow. Japan lived on rice, so people prayed to them every year."
  }
 }

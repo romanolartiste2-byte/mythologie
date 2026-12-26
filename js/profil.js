@@ -67,7 +67,7 @@ app.addEventListener('click', e => {
   const o = e.target.closest('[data-ong]'); if (o) { onglet(o.dataset.ong); return; }
   const d = document.getElementById('portraitD'); if (!d) return;
   if (e.target.closest('[data-portrait]')) {
-    d.innerHTML = `<button class="cx-x" data-pt-x aria-label="Close">✕</button><h2>Choose your portrait</h2><p class="meta">Characters of ${MYTHOS[MYTHO]} mythology. Switch mythology to see the others.</p><div class="pf-gal">${D.personnages.map(p => `<button data-pt="${esc(p.id)}" class="${J.av === p.id ? 'on' : ''}" aria-pressed="${J.av === p.id}">${avatar(p.id)}<span>${esc(p.nom)}</span></button>`).join('')}</div>`; d.showModal(); return;
+    d.innerHTML = `<button class="cx-x" data-pt-x aria-label="Close">✕</button><h2>Choose your portrait</h2><p class="meta">Characters of ${MYTHOS[MYTHO]} mythology. Switch mythology to see the others.</p><div class="pf-gal">${D.personnages.filter(p => !sansPortrait(p.id)).map(p => `<button data-pt="${esc(p.id)}" class="${J.av === p.id ? 'on' : ''}" aria-pressed="${J.av === p.id}">${avatar(p.id)}<span>${esc(p.nom)}</span></button>`).join('')}</div>`; d.showModal(); return;
   }
   const p = e.target.closest('[data-pt]'); if (p) { J.av = p.dataset.pt; saveJ(); d.close(); document.querySelector('[data-portrait]').innerHTML = avatarVif(J.av); return; }
   if (e.target === d || e.target.closest('[data-pt-x]')) d.close();

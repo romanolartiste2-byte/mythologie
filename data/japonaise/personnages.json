@@ -157,5 +157,39 @@
   ],
   "fiction": [],
   "plus": {}
+ },
+ {
+  "id": "inari",
+  "nom": "Inari",
+  "autres_noms": [
+   "Inari Okami",
+   "稲荷"
+  ],
+  "groupe": "Harvest god",
+  "role": "The kami of rice and good harvests, and the protector of merchants",
+  "resume": "**Inari** is the kami of rice. A kami is a being whose power fills people with wonder. The name probably comes from words that mean \"rice growing\", and it is written with signs that mean \"carrying rice\".\n\nThe two oldest books of Japan, the Kojiki and the Nihon Shoki, do not use this name. Inari's story starts at a shrine. An old account tells of a rich man, **Hata no Irogu**, who used a rice cake as a target for his arrows. The cake turned into a white bird and flew to the top of a mountain. Rice grew where it landed. He built a shrine there, near Kyoto, the old capital. The shrine gives the year 711 as its beginning.\n\nRice was food, and it was also wealth. So merchants began to pray to Inari too, then blacksmiths, actors and fishermen. Today about one shrine in three in Japan is dedicated to Inari. Their gates, called **torii**, are often painted red.\n\nIs Inari a woman or a man? Both exist. Some pictures show a young goddess, others an old man carrying rice. This app shows the young goddess.\n\nThe white **foxes** are not Inari. They are the messengers. Their statues often hold a key, a scroll, a jewel or rice in the mouth.",
+  "attributs": [
+   "A sheaf of rice",
+   "The jewel that grants wishes",
+   "White foxes, the messengers",
+   "Red shrine gates (torii)"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Rice grew where a white bird landed.",
+   "White foxes carry my messages.",
+   "Farmers and merchants both pray to me."
+  ],
+  "lecon": null,
+  "sources": [
+   "Fragment of the Yamashiro Fudoki, an old description of the province around Kyoto (the rice cake and the bird)",
+   "K. A. Smyers, The Fox and the Jewel (1999)"
+  ],
+  "fiction": [],
+  "plus": {}
  }
 ]
