@@ -356,7 +356,9 @@
    "susanoo",
    "ukemochi"
   ],
-  "histoires": [],
+  "histoires": [
+   "moon-and-food"
+  ],
   "quiz": [
    {
     "q": "From which part of Izanagi is Amaterasu born?",
@@ -463,7 +465,9 @@
    "ishikoridome",
    "tajikarao"
   ],
-  "histoires": [],
+  "histoires": [
+   "oath-of-children"
+  ],
   "quiz": [
    {
     "q": "Why is Susanoo's first attack so serious?",
@@ -568,7 +572,9 @@
    "orochi",
    "amaterasu"
   ],
-  "histoires": [],
+  "histoires": [
+   "first-trees"
+  ],
   "quiz": [
    {
     "q": "How does Susanoo know that people live up the river?",
@@ -774,7 +780,9 @@
    "susanoo",
    "suseri"
   ],
-  "histoires": [],
+  "histoires": [
+   "princess-of-koshi"
+  ],
   "quiz": [
    {
     "q": "What does Susanoo call the young visitor?",
@@ -879,7 +887,11 @@
    "suseri",
    "kamimusubi"
   ],
-  "histoires": [],
+  "histoires": [
+   "red-thread-miwa",
+   "snake-comb-box",
+   "land-pulling"
+  ],
   "quiz": [
    {
     "q": "How does Suseri stop her husband from leaving?",
@@ -986,7 +998,9 @@
    "kotoshironushi",
    "ame-no-wakahiko"
   ],
-  "histoires": [],
+  "histoires": [
+   "friend-mistaken"
+  ],
   "quiz": [
    {
     "q": "What are the kunitsukami?",
@@ -1198,7 +1212,9 @@
    "hoori",
    "hoderi"
   ],
-  "histoires": [],
+  "histoires": [
+   "spring-and-autumn"
+  ],
   "quiz": [
    {
     "q": "Why does Ninigi send Iwanaga back?",
@@ -1513,7 +1529,17 @@
    "yamatohime",
    "ototachibana"
   ],
-  "histoires": [],
+  "histoires": [
+   "sahohime",
+   "silent-prince",
+   "tajimamori",
+   "first-sumo",
+   "jingu",
+   "red-jewel-wife",
+   "smoke-of-nintoku",
+   "akaiko",
+   "hidden-princes"
+  ],
   "quiz": [
    {
     "q": "Why does the emperor send his son away?",
@@ -1616,7 +1642,12 @@
    "izanagi",
    "inari"
   ],
-  "histoires": [],
+  "histoires": [
+   "one-word-god",
+   "feather-robe",
+   "takasago-pines",
+   "cherry-of-sixteenth"
+  ],
   "quiz": [
    {
     "q": "What does a torii mark?",
@@ -1720,7 +1751,10 @@
    "hata-no-irogu",
    "ukanomitama"
   ],
-  "histoires": [],
+  "histoires": [
+   "grateful-foxes",
+   "foxes-wedding"
+  ],
   "quiz": [
    {
     "q": "Why was the kami of rice also the kami of money?",
@@ -1932,7 +1966,9 @@
    "hiruko",
    "okuninushi"
   ],
-  "histoires": [],
+  "histoires": [
+   "benten-dragon"
+  ],
   "quiz": [
    {
     "q": "Which of the seven comes from Japan?",
@@ -2036,7 +2072,9 @@
    "hikoboshi",
    "toshigami"
   ],
-  "histoires": [],
+  "histoires": [
+   "somin-shorai"
+  ],
   "quiz": [
    {
     "q": "Why do families put pine and bamboo at the door?",
@@ -2452,7 +2490,9 @@
    "oni",
    "watanabe-no-tsuna"
   ],
-  "histoires": [],
+  "histoires": [
+   "goblins-and-lump"
+  ],
   "quiz": [
    {
     "q": "What did \"oni\" mean at first, according to an old dictionary?",
@@ -2558,7 +2598,14 @@
    "bakeneko",
    "inari"
   ],
-  "histoires": [],
+  "histoires": [
+   "kuzunoha",
+   "tea-kettle",
+   "click-clack",
+   "nabeshima-cat",
+   "mujina",
+   "boy-who-drew-cats"
+  ],
   "quiz": [
    {
     "q": "What happens to the money of a fox?",
@@ -2662,7 +2709,18 @@
    "okiku",
    "oiwa"
   ],
-  "histoires": [],
+  "histoires": [
+   "rokurokubi",
+   "jikininki",
+   "peony-lantern",
+   "o-tei",
+   "mandarin-ducks",
+   "mirror-and-bell",
+   "diplomacy",
+   "milk-cherry",
+   "dead-secret",
+   "futon-of-tottori"
+  ],
   "quiz": [
    {
     "q": "What keeps a yurei in the world?",
@@ -2765,7 +2823,13 @@
    "yuki-onna",
    "minokichi"
   ],
-  "histoires": [],
+  "histoires": [
+   "willow-wife",
+   "akinosuke",
+   "white-butterfly",
+   "dojoji-bell",
+   "long-sleeves"
+  ],
   "quiz": [
    {
     "q": "Who wrote down this version?",
@@ -3084,7 +3148,10 @@
    "abe-no-seimei",
    "tsuchigumo"
   ],
-  "histoires": [],
+  "histoires": [
+   "bag-of-rice",
+   "golden-boy"
+  ],
   "quiz": [
    {
     "q": "What is true about Raiko?",
@@ -3194,7 +3261,13 @@
    "sojobo",
    "yoritomo"
   ],
-  "histoires": [],
+  "histoires": [
+   "fan-target",
+   "shizuka",
+   "ghosts-at-sea",
+   "benkei-bell",
+   "forty-seven"
+  ],
   "quiz": [
    {
     "q": "What does \"hogan-biiki\" mean?",
@@ -3405,7 +3478,9 @@
    "urashima",
    "otohime"
   ],
-  "histoires": [],
+  "histoires": [
+   "jellyfish"
+  ],
   "quiz": [
    {
     "q": "How does Urashima win the thanks of the sea?",
@@ -3510,7 +3585,12 @@
    "oni",
    "izanagi"
   ],
-  "histoires": [],
+  "histoires": [
+   "tongue-cut-sparrow",
+   "blossom-old-man",
+   "ape-and-crab",
+   "one-inch-boy"
+  ],
   "quiz": [
    {
     "q": "How was the boy born in the oldest printed versions?",

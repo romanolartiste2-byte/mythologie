@@ -187,12 +187,6 @@
    "sens": "The mountain where the grandson of the sun came down. Two places claim to be the right one."
   },
   {
-   "mot": "Kumano",
-   "original": "熊野",
-   "pron": "koo-MAH-noh",
-   "sens": "A region of forests south of Osaka, with three great shrines and old roads for pilgrims."
-  },
-  {
    "mot": "Hayato",
    "original": "隼人",
    "pron": "hah-YAH-toh",
@@ -283,12 +277,6 @@
    "sens": "They ruled Japan for a long time by marrying their daughters to the emperors."
   },
   {
-   "mot": "Kyoto",
-   "original": "京都",
-   "pron": "KYOH-toh",
-   "sens": "The emperors lived there from 794 to 1868. Many stories of ghosts and demons happen in its streets."
-  },
-  {
    "mot": "Kitano",
    "original": "北野",
    "pron": "kee-TAH-noh",
@@ -301,22 +289,10 @@
    "sens": "Something that people could not explain, once it has a name and a shape: monsters, spirits, magic animals, even walls."
   },
   {
-   "mot": "Edo",
-   "original": "江戸",
-   "pron": "EH-doh",
-   "sens": "The city of the shoguns. The Edo age (1603-1868) was a long time of peace."
-  },
-  {
    "mot": "yamabushi",
    "original": "山伏",
    "pron": "yah-mah-BOO-shee",
    "sens": "They trained in the mountains to gain spiritual power, by walking, fasting and standing under waterfalls."
-  },
-  {
-   "mot": "noh",
-   "original": "能",
-   "pron": "NOH",
-   "sens": "A slow theatre with masks, music and dance, born in the 1300s. Many plays are about ghosts and gods."
   },
   {
    "mot": "hannya",
@@ -367,12 +343,6 @@
    "sens": "The chief of the warriors, who held the real power while the emperor kept the title."
   },
   {
-   "mot": "Lafcadio Hearn",
-   "original": "小泉八雲",
-   "pron": "HURN",
-   "sens": "Born in Greece to an Irish father and a Greek mother, he lived in Japan from 1890 and wrote down its old stories."
-  },
-  {
    "mot": "Horai",
    "original": "蓬莱",
    "pron": "HOH-rah-ee",
@@ -419,6 +389,336 @@
    "original": "壇ノ浦",
    "pron": "DAHN-noh-oo-rah",
    "sens": "The strait at the western end of the main island of Japan, where the Taira family was destroyed."
+  },
+  {
+   "mot": "Fudoki",
+   "original": "風土記",
+   "pron": "foo-DOH-kee",
+   "sens": "\"Records of wind and earth\", ordered by the court in 713. The one of Izumo (733) is almost complete."
+  },
+  {
+   "mot": "magatama",
+   "original": "勾玉",
+   "pron": "mah-gah-TAH-mah",
+   "sens": "A bead in the shape of a comma, made of jade or other stones, worn in old Japan."
+  },
+  {
+   "mot": "Koshi",
+   "original": "越",
+   "pron": "KOH-shee",
+   "sens": "A region by the Sea of Japan, far from the capital, known for its jade."
+  },
+  {
+   "mot": "Silla",
+   "original": "新羅",
+   "pron": "SHEEL-lah",
+   "sens": "It was across the sea from Japan, and it appears often in the old stories."
+  },
+  {
+   "mot": "Nara",
+   "original": "奈良",
+   "pron": "NAH-rah",
+   "sens": "Capital from 710 to 784. Many of the oldest stories take place around it."
+  },
+  {
+   "mot": "Harima",
+   "original": "播磨",
+   "pron": "hah-REE-mah",
+   "sens": "Two princes hid there among the cows. Himeji castle stands in it today."
+  },
+  {
+   "mot": "Osaka",
+   "original": "大阪",
+   "pron": "OH-sah-kah",
+   "sens": "Its old name is Naniwa. Boats from Korea and China arrived there."
+  },
+  {
+   "mot": "Mount Katsuragi",
+   "original": "葛城",
+   "pron": "kah-tsoo-RAH-gee",
+   "sens": "The home of the god Hitokotonushi."
+  },
+  {
+   "mot": "haniwa",
+   "original": "埴輪",
+   "pron": "hah-NEE-wah",
+   "sens": "Tubes, houses, horses, warriors and dancers of clay, set on tombs from the 200s to the 500s."
+  },
+  {
+   "mot": "Hachiman",
+   "original": "八幡",
+   "pron": "hah-chee-MAHN",
+   "sens": "The emperor Ojin, son of Jingu, honoured as a kami. He has thousands of shrines."
+  },
+  {
+   "mot": "noh",
+   "original": "能",
+   "pron": "noh",
+   "sens": "A slow theatre with masks, song and dance, perfected by Zeami around 1400."
+  },
+  {
+   "mot": "Zeami",
+   "original": "世阿弥",
+   "pron": "zeh-AH-mee",
+   "sens": "He lived from about 1363 to 1443."
+  },
+  {
+   "mot": "Enoshima",
+   "original": "江島",
+   "pron": "eh-noh-SHEE-mah",
+   "sens": "The legend says that it rose from the sea when Benzaiten came."
+  },
+  {
+   "mot": "Kamakura",
+   "original": "鎌倉",
+   "pron": "kah-mah-KOO-rah",
+   "sens": "The seat of the first shoguns, from the 1180s to 1333."
+  },
+  {
+   "mot": "Kyoto",
+   "original": "京都",
+   "pron": "KYOH-toh",
+   "sens": "The emperors lived there from 794 to 1868."
+  },
+  {
+   "mot": "Lafcadio Hearn",
+   "original": "小泉八雲",
+   "pron": "laf-KAH-dee-oh HERN",
+   "sens": "He was born in Greece in 1850 and died in Tokyo in 1904. His best known book is Kwaidan."
+  },
+  {
+   "mot": "Kwaidan",
+   "original": "怪談",
+   "pron": "kwai-DAHN",
+   "sens": "Published in 1904. The title means \"tales of strange things\"."
+  },
+  {
+   "mot": "Mitford",
+   "original": "",
+   "pron": "MIT-ferd",
+   "sens": "Algernon Bertram Mitford published Tales of Old Japan in 1871."
+  },
+  {
+   "mot": "noppera-bo",
+   "original": "",
+   "pron": "nohp-peh-RAH boh",
+   "sens": "\"The smooth one\". It only wants to frighten people."
+  },
+  {
+   "mot": "Zen",
+   "original": "禅",
+   "pron": "zen",
+   "sens": "It teaches sitting in silence and attention to each moment. It came to Japan from China around 1200."
+  },
+  {
+   "mot": "Fudo",
+   "original": "不動",
+   "pron": "foo-DOH",
+   "sens": "\"The immovable one\". He has a sword, a rope and flames behind him, and he fights evil."
+  },
+  {
+   "mot": "Kannon",
+   "original": "観音",
+   "pron": "KAHN-nohn",
+   "sens": "She hears the cries of the world and helps."
+  },
+  {
+   "mot": "futon",
+   "original": "布団",
+   "pron": "foo-TOHN",
+   "sens": "A mattress and a thick quilt that are laid on the floor at night and put away in the morning."
+  },
+  {
+   "mot": "Edo",
+   "original": "江戸",
+   "pron": "EH-doh",
+   "sens": "The city of the shoguns from 1603 to 1868."
+  },
+  {
+   "mot": "kabuki",
+   "original": "歌舞伎",
+   "pron": "kah-BOO-kee",
+   "sens": "Lively plays with bright make-up and fast changes of costume. It began around 1600."
+  },
+  {
+   "mot": "Kumano",
+   "original": "熊野",
+   "pron": "koo-MAH-noh",
+   "sens": "Pilgrims have walked there for more than a thousand years."
+  },
+  {
+   "mot": "furisode",
+   "original": "振袖",
+   "pron": "foo-ree-SOH-deh",
+   "sens": "The festive robe of young unmarried women."
+  },
+  {
+   "mot": "ronin",
+   "original": "浪人",
+   "pron": "ROH-neen",
+   "sens": "The word means \"man of the waves\"."
+  },
+  {
+   "mot": "seppuku",
+   "original": "切腹",
+   "pron": "sep-POO-koo",
+   "sens": "It was a punishment with honour, or a way to keep one's honour."
+  },
+  {
+   "mot": "Tale of the Heike",
+   "original": "平家物語",
+   "pron": "HAY-keh",
+   "sens": "It tells of the fall of the Taira family in the 1180s. Blind singers performed it with a lute."
+  },
+  {
+   "mot": "Otogizoshi",
+   "original": "御伽草子",
+   "pron": "oh-toh-gee-ZOH-shee",
+   "sens": "Short tales from the 1400s to the 1600s."
+  },
+  {
+   "mot": "Miidera",
+   "original": "三井寺",
+   "pron": "mee-ee-DEH-rah",
+   "sens": "It was the old rival of the monastery on Mount Hiei. It is famous for its bells."
+  },
+  {
+   "mot": "Sumiyoshi",
+   "original": "住吉",
+   "pron": "soo-mee-YOH-shee",
+   "sens": "Its three gods protect travellers at sea. Poets and childless couples also prayed there."
+  },
+  {
+   "mot": "Taira no Masakado",
+   "original": "平将門",
+   "pron": "tye-rah noh mah-sah-KAH-doh",
+   "sens": "A warrior of the east who called himself \"new emperor\" in 939. He was defeated in 940."
+  },
+  {
+   "mot": "Tokugawa",
+   "original": "徳川",
+   "pron": "toh-koo-GAH-wah",
+   "sens": "They ruled Japan from Edo from 1603 to 1868, a long time of peace."
+  },
+  {
+   "mot": "Hojo Masako",
+   "original": "北条政子",
+   "pron": "hoh-joh MAH-sah-koh",
+   "sens": "After his death she held the power for years. People called her the \"nun shogun\"."
+  },
+  {
+   "mot": "Omi",
+   "original": "近江",
+   "pron": "OH-mee",
+   "sens": "It lay just east of Kyoto, in today's Shiga."
+  },
+  {
+   "mot": "Mino",
+   "original": "美濃",
+   "pron": "MEE-noh",
+   "sens": "It lay in the south of today's Gifu. A village in the story of Miwa has the same name."
+  },
+  {
+   "mot": "Owari",
+   "original": "尾張",
+   "pron": "oh-WAH-ree",
+   "sens": "It lay around today's Nagoya."
+  },
+  {
+   "mot": "Shinano",
+   "original": "信濃",
+   "pron": "shee-NAH-noh",
+   "sens": "It is today's Nagano, in the middle of the main island."
+  },
+  {
+   "mot": "Tamba",
+   "original": "丹波",
+   "pron": "TAHM-bah",
+   "sens": "Hills and small towns, close to the capital."
+  },
+  {
+   "mot": "Echizen",
+   "original": "越前",
+   "pron": "eh-chee-ZEN",
+   "sens": "It lay in today's Fukui."
+  },
+  {
+   "mot": "Echigo",
+   "original": "越後",
+   "pron": "eh-CHEE-goh",
+   "sens": "It is today's Niigata, a land of deep snow."
+  },
+  {
+   "mot": "Mutsu",
+   "original": "陸奥",
+   "pron": "MOO-tsoo",
+   "sens": "It covered the whole north-east of the main island."
+  },
+  {
+   "mot": "Satsuma",
+   "original": "薩摩",
+   "pron": "SAH-tsoo-mah",
+   "sens": "It lay in the south of Kyushu, around today's Kagoshima."
+  },
+  {
+   "mot": "Izu",
+   "original": "伊豆",
+   "pron": "EE-zoo",
+   "sens": "People who had lost power were sent there as exiles."
+  },
+  {
+   "mot": "Kawachi",
+   "original": "河内",
+   "pron": "kah-WAH-chee",
+   "sens": "It lay between Osaka and the plain of Nara."
+  },
+  {
+   "mot": "Izumi",
+   "original": "和泉",
+   "pron": "EE-zoo-mee",
+   "sens": "It lay south of Osaka, on the coast."
+  },
+  {
+   "mot": "Yamashiro",
+   "original": "山城",
+   "pron": "yah-mah-SHEE-roh",
+   "sens": "The capital was built there in 794."
+  },
+  {
+   "mot": "Tajima",
+   "original": "但馬",
+   "pron": "TAH-jee-mah",
+   "sens": "It lay in the north of today's Hyogo."
+  },
+  {
+   "mot": "Iyo",
+   "original": "伊予",
+   "pron": "EE-yoh",
+   "sens": "It is today's Ehime, with the city of Matsuyama."
+  },
+  {
+   "mot": "Suruga",
+   "original": "駿河",
+   "pron": "soo-ROO-gah",
+   "sens": "It lay on the bay of the same name, in today's Shizuoka."
+  },
+  {
+   "mot": "Totomi",
+   "original": "遠江",
+   "pron": "toh-TOH-mee",
+   "sens": "It lay in the west of today's Shizuoka."
+  },
+  {
+   "mot": "Lotus Sutra",
+   "original": "法華経",
+   "pron": "LOH-tus SOO-trah",
+   "sens": "It teaches that every being can become a Buddha. \"Namu myoho renge kyo\" means \"I trust in the Lotus Sutra\"."
+  },
+  {
+   "mot": "Nichiren",
+   "original": "日蓮",
+   "pron": "NEE-chee-ren",
+   "sens": "He taught people to repeat the name of the Lotus Sutra as a prayer. His school still exists."
   }
  ]
 }

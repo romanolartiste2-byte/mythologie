@@ -1593,7 +1593,9 @@
   ],
   "pere": null,
   "mere": null,
-  "conjoints": [],
+  "conjoints": [
+   "five-headed-dragon"
+  ],
   "enfants": [],
   "monde": null,
   "indices": [
@@ -2533,7 +2535,7 @@
    "A red cloth with the sign for gold"
   ],
   "pere": null,
-  "mere": null,
+  "mere": "yama-uba",
   "conjoints": [],
   "enfants": [],
   "monde": null,
@@ -2560,7 +2562,7 @@
    "A star with five points"
   ],
   "pere": null,
-  "mere": null,
+  "mere": "kuzunoha-fox",
   "conjoints": [],
   "enfants": [],
   "monde": null,
@@ -2839,6 +2841,1356 @@
   "lecon": "momotaro",
   "sources": [
    "Momotaro (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "miwa-god",
+  "nom": "Omononushi",
+  "autres_noms": [
+   "The God of Miwa",
+   "Great Master of Things",
+   "大物主"
+  ],
+  "groupe": "Earthly god",
+  "role": "The god of Mount Miwa, who often has the shape of a snake",
+  "resume": "**Omononushi** lives on **Mount Miwa**, near Nara. The mountain is his shrine and his body. He came over the sea to help **Okuninushi** finish the land.\n\nHe visits women at night and leaves before dawn. One of them followed him with a thread, another found a small snake in her comb box. When people forgot him, he sent a sickness, and he took it back when his own descendant became his priest.",
+  "attributs": [
+   "A snake",
+   "A sacred mountain",
+   "Sake"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "ikutamayori",
+   "momoso"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "My home is a mountain without a building.",
+   "I can pass through a keyhole.",
+   "People bring me eggs."
+  ],
+  "lecon": "making-the-land",
+  "sources": [
+   "Kojiki, sections 28, 64 and 65",
+   "Nihon Shoki, book 5"
+  ]
+ },
+ {
+  "id": "ikutamayori",
+  "nom": "Ikutamayori",
+  "autres_noms": [
+   "活玉依毘売"
+  ],
+  "groupe": "Mortal",
+  "role": "The girl who followed her unknown lover with a thread",
+  "resume": "**Ikutamayori** was loved by a young man who came only at night. She pinned a thread to his robe. In the morning it went out through the keyhole and led to **Mount Miwa**.\n\nHer descendant **Otataneko** became the priest of the mountain and ended a great sickness.",
+  "attributs": [
+   "A needle and a thread"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "miwa-god"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I did not know the name of my lover.",
+   "Three rounds of thread were left on my reel.",
+   "My family comes from a mountain."
+  ],
+  "lecon": "making-the-land",
+  "sources": [
+   "Kojiki, section 65"
+  ]
+ },
+ {
+  "id": "momoso",
+  "nom": "Momoso",
+  "autres_noms": [
+   "Yamato-totohi-momoso-hime",
+   "百襲姫"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The princess and prophet who married the god of Miwa",
+  "resume": "**Momoso** was a princess through whom the gods spoke. She married **Omononushi** and asked to see him by day. He was a small snake in her comb box. She cried out, and she lost him.\n\nHer tomb, **Hashihaka**, near Nara, is one of the oldest giant tombs of Japan. Some scholars think that she may be **Himiko**, the queen described in Chinese books.",
+  "attributs": [
+   "A comb box",
+   "A chopstick"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "miwa-god"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "The gods speak through me.",
+   "I found my husband in a box.",
+   "Gods worked on my tomb at night."
+  ],
+  "lecon": "making-the-land",
+  "sources": [
+   "Nihon Shoki, book 5 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "omitsuno",
+  "nom": "Omitsuno",
+  "autres_noms": [
+   "Yatsukamizu-Omitsuno",
+   "淤美豆奴"
+  ],
+  "groupe": "Earthly god",
+  "role": "The god who made Izumo bigger with a spade and a rope",
+  "resume": "**Omitsuno** found his land of Izumo too narrow. He cut pieces from other lands across the sea, put a rope around them and pulled: \"Come, land! Come, land!\"\n\nTwo volcanoes are his stakes, and two long beaches are his ropes. The Kojiki places him among the ancestors of **Okuninushi**.",
+  "attributs": [
+   "A spade",
+   "A rope of three strands"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I sew countries together.",
+   "A mountain is my stake.",
+   "I say \"Oe!\" when the work is done."
+  ],
+  "lecon": "making-the-land",
+  "sources": [
+   "Izumo Fudoki (733)",
+   "Kojiki, section 20"
+  ]
+ },
+ {
+  "id": "sahohime",
+  "nom": "Sahohime",
+  "autres_noms": [
+   "The Princess of Saho",
+   "沙本毘売"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The empress between her husband and her brother",
+  "resume": "**Sahohime** was the wife of the emperor **Suinin**. Her brother gave her a knife to kill him. She could not do it, and her tears woke him.\n\nShe told the truth, then joined her brother in his fort, because she could not let him die alone. She sent her baby out to his father, and she stayed in the fire.",
+  "attributs": [
+   "A knife",
+   "Her own hair"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "homuchiwake"
+  ],
+  "monde": null,
+  "indices": [
+   "My tears became rain in a dream.",
+   "I left my hair in the hands of the soldiers.",
+   "I gave my son the name of the flames."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, sections 70 and 71"
+  ]
+ },
+ {
+  "id": "homuchiwake",
+  "nom": "Homuchiwake",
+  "autres_noms": [
+   "The Silent Prince",
+   "本牟智和気"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The son of Suinin who could not speak",
+  "resume": "**Homuchiwake** was born in a burning fort and lost his mother there. He grew up without a word, until a beard covered his chest.\n\nThe god of Izumo, **Okuninushi**, had taken his voice, because the emperors had forgotten to look after his shrine. After a journey to Izumo, the prince spoke.",
+  "attributs": [
+   "A double boat",
+   "A swan"
+  ],
+  "pere": null,
+  "mere": "sahohime",
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I was born in a fire.",
+   "A swan made me move my lips.",
+   "My first sentence was about a false mountain."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, sections 71 and 72"
+  ]
+ },
+ {
+  "id": "tajimamori",
+  "nom": "Tajimamori",
+  "autres_noms": [
+   "多遅摩毛理"
+  ],
+  "groupe": "Mortal",
+  "role": "The traveller who brought the golden fruit too late",
+  "resume": "**Tajimamori** was the descendant of a Korean prince. The emperor **Suinin** sent him to Tokoyo, the land where nothing grows old, to fetch a sweet-smelling fruit.\n\nHe came back after ten years, and the emperor was dead. He offered the fruit at the grave and died there of sorrow. Today he is the patron of those who make sweets.",
+  "attributs": [
+   "Branches with small oranges"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "My journey lasted ten years.",
+   "My present smells better than it tastes.",
+   "Pastry cooks pray to me."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, section 74",
+   "Nihon Shoki, book 6"
+  ]
+ },
+ {
+  "id": "nomi-no-sukune",
+  "nom": "Nomi no Sukune",
+  "autres_noms": [
+   "The First Wrestler",
+   "野見宿禰"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The man of Izumo who won the first sumo match and invented the clay figures",
+  "resume": "**Nomi no Sukune** came from Izumo to fight the strongest man of Yamato. He killed him with two kicks, and wrestlers honour him as their ancestor.\n\nLater he proposed to put figures of clay around the tombs, so that no living servant would be buried with his master. Archaeology does not confirm the tale, but it is a good one.",
+  "attributs": [
+   "Clay figures called haniwa"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I won with my feet.",
+   "I saved lives with clay.",
+   "Sumo champions visit my shrine."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Nihon Shoki, book 6 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "jingu",
+  "nom": "Jingu",
+  "autres_noms": [
+   "Okinaga-tarashi-hime",
+   "神功"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The legendary empress who crossed the sea to Korea",
+  "resume": "**Jingu** was the wife of the emperor **Chuai**. The gods spoke through her and promised a rich land in the west. Her husband did not believe them, and he died.\n\nShe crossed the sea with her ships on the backs of fish, and a stone kept her son from being born too soon. Historians see in her a legend. It was later used to excuse real wars against Korea.",
+  "attributs": [
+   "A stone at her waist",
+   "Ships carried by fish"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Gods speak with my voice.",
+   "Fish carried my ships.",
+   "I asked my son to wait."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, sections 96 to 100",
+   "Empress Jingu (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "ame-no-hiboko",
+  "nom": "Ame-no-Hiboko",
+  "autres_noms": [
+   "The Prince of Silla",
+   "天之日矛"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The Korean prince who followed his wife to Japan",
+  "resume": "**Ame-no-Hiboko** was the son of a king of **Silla**, in Korea. He took a red jewel from a poor man, and it became his wife. He treated her badly, and she left him.\n\nHe sailed after her, but a god of the sea did not let him pass. He settled in the province of Tajima. His eight treasures were kept at the shrine of Izushi.",
+  "attributs": [
+   "Eight treasures"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "akaru"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I came to Japan from Korea.",
+   "My wife was a stone.",
+   "I brought eight treasures."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, sections 114 and 115"
+  ]
+ },
+ {
+  "id": "akaru",
+  "nom": "Akaru",
+  "autres_noms": [
+   "Akaru-hime",
+   "阿加流比売"
+  ],
+  "groupe": "Earthly god",
+  "role": "The goddess who was born as a red jewel",
+  "resume": "**Akaru** was born from a ray of the sun, as a red jewel. In the house of a Korean prince she became a woman and his wife.\n\nWhen he insulted her, she took a boat to the land of her ancestors, Japan. She is honoured at the shrine of Himegoso, in **Osaka**.",
+  "attributs": [
+   "A red jewel",
+   "A small boat"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "ame-no-hiboko"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "My father was a ray of the sun.",
+   "I was a stone, then a wife, then a goddess.",
+   "I left in a small boat."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, section 114"
+  ]
+ },
+ {
+  "id": "nintoku",
+  "nom": "Nintoku",
+  "autres_noms": [
+   "The Wise Emperor",
+   "仁徳"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The emperor who took no taxes because he saw no smoke",
+  "resume": "**Nintoku** looked at his land from a hill and saw no smoke. He understood that the people had nothing to cook, and he took no taxes for years, while the rain fell into his own palace.\n\nThe largest tomb of Japan, in **Sakai**, near Osaka, carries his name. Nobody knows if he really lies there.",
+  "attributs": [
+   "A roof with holes",
+   "The smoke of the houses"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I looked for smoke.",
+   "It rained in my palace.",
+   "My tomb looks like a keyhole from the sky."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, section 121",
+   "Nihon Shoki, book 11"
+  ]
+ },
+ {
+  "id": "yuryaku",
+  "nom": "Yuryaku",
+  "autres_noms": [
+   "Oohatsuse",
+   "Great King Wakatakeru",
+   "雄略"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "A violent emperor of the 400s who loved songs",
+  "resume": "**Yuryaku** killed his rivals, his own brothers among them, and the Nihon Shoki calls him very wicked. But he was also a singer and a lover.\n\nHe forgot a girl who waited for him for eighty years, and he met a god who looked just like him. A sword of the year 471 seems to carry his name, so he probably really lived.",
+  "attributs": [
+   "A bow",
+   "A sword"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I killed my cousin at a hunt.",
+   "I forgot a girl at a river.",
+   "I almost shot at a god."
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, sections 148 to 162",
+   "Nihon Shoki, book 14"
+  ]
+ },
+ {
+  "id": "hitokotonushi",
+  "nom": "Hitokotonushi",
+  "autres_noms": [
+   "Master of One Word",
+   "Ichigon-san",
+   "一言主"
+  ],
+  "groupe": "Earthly god",
+  "role": "The god of Mount Katsuragi, who decides good and evil with one word",
+  "resume": "**Hitokotonushi** lives on **Mount Katsuragi**, between Nara and Osaka. He says yes or no with one word, and it is decided.\n\nHe showed himself to the emperor **Yuryaku** as his exact double. In later tales he became small and ugly, and a wizard tied him up. At his shrine, people say that he hears one wish from each visitor.",
+  "attributs": [
+   "Green clothes with red cords"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I speak only one word.",
+   "An emperor thought that I was his reflection.",
+   "You have one wish with me."
+  ],
+  "lecon": "shrine-gate",
+  "sources": [
+   "Kojiki, section 158",
+   "Nihon Shoki, book 14"
+  ]
+ },
+ {
+  "id": "oke-and-woke",
+  "nom": "Oke and Woke",
+  "autres_noms": [
+   "The Emperors Ninken and Kenzo",
+   "意祁・袁祁"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "Two brothers who kept cows and became emperors",
+  "resume": "**Oke** and **Woke** were small when their father was murdered. They hid their names and worked as herders in the land of Harima.\n\nAt a feast, the younger one sang who they were. Each wanted to give the throne to the other. Woke ruled first, as the emperor **Kenzo**, and Oke after him, as **Ninken**.",
+  "attributs": [
+   "A koto",
+   "A fire",
+   "A bell"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "We looked after horses and cows.",
+   "A song could have killed us.",
+   "Each of us said: \"You first!\""
+  ],
+  "lecon": "yamato-takeru",
+  "sources": [
+   "Kojiki, sections 149 and 163 to 169"
+  ]
+ },
+ {
+  "id": "celestial-maiden",
+  "nom": "The Maiden of Heaven",
+  "autres_noms": [
+   "Tennyo",
+   "天女"
+  ],
+  "groupe": "Being of the sky",
+  "role": "A maiden of the sky who dances in a robe of feathers",
+  "resume": "**Tennyo** are maidens of the sky. They make music, scatter flowers and fly with long scarves. They came to Japan with Buddhist pictures.\n\nOne of them lost her robe on the beach of Miho. A fisherman found it. He gave it back, and she danced for him.",
+  "attributs": [
+   "A robe of feathers",
+   "Flowers in her hair"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I cannot fly without my clothes.",
+   "Doubt does not belong to my world.",
+   "A fisherman asked me for a dance."
+  ],
+  "lecon": "shrine-gate",
+  "sources": [
+   "Hagoromo, a noh play"
+  ]
+ },
+ {
+  "id": "five-headed-dragon",
+  "nom": "The Five-Headed Dragon",
+  "autres_noms": [
+   "Gozuryu",
+   "五頭龍"
+  ],
+  "groupe": "Monster",
+  "role": "The dragon who gave up his cruelty for the love of a goddess",
+  "resume": "**The Five-Headed Dragon** lived in a lake near today's Kamakura. He sent floods and ate children, until **Benzaiten** came down on the new island of Enoshima.\n\nShe refused him because of his cruelty. He changed his ways and protected the people. When he died, he became a hill that looks towards her island.",
+  "attributs": [
+   "Five heads"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "benzaiten"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I have five heads and only one love.",
+   "I learned from the word \"no\".",
+   "Now children play on my back."
+  ],
+  "lecon": "seven-gods",
+  "sources": [
+   "Enoshima Engi, a temple book dated 1047"
+  ]
+ },
+ {
+  "id": "somin-shorai-man",
+  "nom": "Somin Shorai",
+  "autres_noms": [
+   "蘇民将来"
+  ],
+  "groupe": "Mortal",
+  "role": "The poor man who gave a god a place to sleep",
+  "resume": "**Somin Shorai** was poor, but he opened his door to a stranger and shared his millet. His rich brother had refused.\n\nThe stranger was a god, later called **Susanoo**. He saved Somin's daughter from a deadly sickness with a ring of reeds. People still write \"descendants of Somin Shorai\" over their doors.",
+  "attributs": [
+   "A seat of straw",
+   "A bowl of millet"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "My food was millet.",
+   "My guest did not tell me his name.",
+   "Many houses say that they belong to my family."
+  ],
+  "lecon": "festivals",
+  "sources": [
+   "Bingo Fudoki (700s)"
+  ]
+ },
+ {
+  "id": "hakuryo",
+  "nom": "Hakuryo",
+  "autres_noms": [
+   "白龍"
+  ],
+  "groupe": "Mortal",
+  "role": "The fisherman who found the feather robe",
+  "resume": "**Hakuryo** was a fisherman at the beach of Miho. On a pine tree he found a robe made of feathers and wanted to keep it.\n\nIt belonged to a **maiden of Heaven**, who could not fly home without it. He gave it back, and she danced for him.",
+  "attributs": [
+   "A feather robe",
+   "A pine tree"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I found a robe on a pine tree.",
+   "I did not trust her promise at first.",
+   "I am the only man who saw that dance."
+  ],
+  "lecon": "kaguya",
+  "sources": [
+   "Hagoromo, a noh play (1500s or earlier)"
+  ]
+ },
+ {
+  "id": "jo-and-uba",
+  "nom": "Jo and Uba",
+  "autres_noms": [
+   "The Old Couple of Takasago",
+   "尉と姥"
+  ],
+  "groupe": "Mortal",
+  "role": "The two pine trees who appear as an old couple",
+  "resume": "**Jo and Uba** are an old man and an old woman who sweep the needles under a pine tree. They are the spirits of two pines that stand far apart, at Takasago and at Sumiyoshi, and still belong together.\n\nThey stand for a long and happy marriage.",
+  "attributs": [
+   "A rake",
+   "A broom",
+   "A pine tree"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "We live far apart, and we are never parted.",
+   "We carry a rake and a broom.",
+   "People like to see us at weddings."
+  ],
+  "lecon": "festivals",
+  "sources": [
+   "Takasago, a noh play by Zeami (1400s)"
+  ]
+ },
+ {
+  "id": "kuzunoha-fox",
+  "nom": "Kuzunoha",
+  "autres_noms": [
+   "The Fox of Shinoda",
+   "葛の葉"
+  ],
+  "groupe": "Yokai",
+  "role": "The white fox who married a man and became the mother of a wizard",
+  "resume": "**Kuzunoha** was a white fox whom **Abe no Yasuna** saved from hunters. She took the shape of a woman, looked after him and married him.\n\nTheir son saw her tail, and she had to go back to the forest of **Shinoda**. She left a poem on the door. The boy became **Abe no Seimei**, the great wizard.",
+  "attributs": [
+   "A white tail",
+   "A poem on a paper door"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "abe-no-seimei"
+  ],
+  "monde": null,
+  "indices": [
+   "I wrote my farewell on a door.",
+   "Flowers made me forget myself.",
+   "My son understands animals."
+  ],
+  "lecon": "shape-shifters",
+  "sources": [
+   "Ashiya Doman Ouchi Kagami, a puppet play (1734)"
+  ]
+ },
+ {
+  "id": "bunbuku",
+  "nom": "The Bunbuku Kettle",
+  "autres_noms": [
+   "Bunbuku Chagama",
+   "分福"
+  ],
+  "groupe": "Yokai",
+  "role": "The tanuki who became a tea kettle and danced on a rope",
+  "resume": "**Bunbuku** is a tea kettle with the head, legs and tail of a **tanuki**. The priests of Morinji wanted to get rid of it. A poor tinker bought it, and it made him rich with its dances.\n\nHe brought it back to the temple, where an old kettle is still shown today.",
+  "attributs": [
+   "A tea kettle",
+   "A rope",
+   "A fan"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Do not put me on the fire.",
+   "I can walk on a rope.",
+   "I was sold for twenty copper coins."
+  ],
+  "lecon": "shape-shifters",
+  "sources": [
+   "Tales of Old Japan (A. B. Mitford, 1871)"
+  ]
+ },
+ {
+  "id": "ito-soda",
+  "nom": "Ito Soda",
+  "autres_noms": [
+   "伊藤惣太"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The soldier who stayed awake to save his lord from a cat",
+  "resume": "**Ito Soda** was a simple soldier of the Nabeshima family. His prince was wasting away, and a hundred guards fell asleep every night at ten.\n\nSoda kept himself awake with a knife in his leg. He saw that the lady O Toyo was a monster **cat**, and he drove her out.",
+  "attributs": [
+   "A small knife",
+   "A sheet of oiled paper"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I sat on paper to protect the mats.",
+   "Pain was my friend for one night.",
+   "My enemy could not bear my eyes."
+  ],
+  "lecon": "shape-shifters",
+  "sources": [
+   "Tales of Old Japan (A. B. Mitford, 1871)"
+  ]
+ },
+ {
+  "id": "mujina",
+  "nom": "Mujina",
+  "autres_noms": [
+   "狢"
+  ],
+  "groupe": "Yokai",
+  "role": "The badger who shows people a face without a face",
+  "resume": "**Mujina** is an old word for the badger, and in many places for the tanuki too. Like the fox, it can change its shape and loves to frighten people.\n\nIn the story of **Lafcadio Hearn** it sits by a moat in Tokyo as a weeping girl. When she turns around, she has no face at all.",
+  "attributs": [
+   "A smooth face like an egg"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I weep beside the water.",
+   "My face is like an egg.",
+   "I also sell noodles."
+  ],
+  "lecon": "shape-shifters",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "cat-boy",
+  "nom": "The Boy Who Drew Cats",
+  "autres_noms": [
+   "猫"
+  ],
+  "groupe": "Mortal",
+  "role": "The young artist whose painted cats came to life",
+  "resume": "**The boy** was too small for the fields and drew too much for the temple. His master sent him away with one piece of advice: avoid large places at night, keep to the small.\n\nIn a haunted temple he painted cats on the screens and slept in a cupboard. In the morning a giant rat lay dead.",
+  "attributs": [
+   "A brush",
+   "Cats everywhere"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I cannot stop drawing.",
+   "I slept in a cupboard.",
+   "My pictures have teeth."
+  ],
+  "lecon": "shape-shifters",
+  "sources": [
+   "The Boy Who Drew Cats (Lafcadio Hearn, 1898)"
+  ]
+ },
+ {
+  "id": "kwairyo",
+  "nom": "Kwairyo",
+  "autres_noms": [
+   "Isogai Heidazaemon Taketsura",
+   "回龍"
+  ],
+  "groupe": "Mortal",
+  "role": "The samurai priest who fought five flying heads",
+  "resume": "**Kwairyo** was a samurai of great strength. When his lord lost everything, he became a wandering priest and went where no one else dared to go.\n\nHe spent a night with **rokurokubi**, goblins whose heads fly off. He killed their leader and walked into town with the head hanging from his sleeve.",
+  "attributs": [
+   "A torn sleeve",
+   "A young tree"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I like to sleep on mountains.",
+   "I carry a strange souvenir on my sleeve.",
+   "A judge looked at a neck and saved me."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "jikininki",
+  "nom": "Jikininki",
+  "autres_noms": [
+   "Man-eating ghost",
+   "食人鬼"
+  ],
+  "groupe": "Ghost",
+  "role": "The ghost of a greedy priest who must eat the dead",
+  "resume": "**Jikininki** are ghosts who eat corpses. They hate it, and they are ashamed.\n\nThe one whom the priest Muso met had been a priest himself. He had thought only of the money and food that funerals brought him. After his death he had to live off the dead. A sincere prayer set him free.",
+  "attributs": [
+   "A ruined hut",
+   "A mossy gravestone"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I refused a guest.",
+   "The village leaves me my meal.",
+   "I am more ashamed than dangerous."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "muso",
+  "nom": "Muso",
+  "autres_noms": [
+   "Muso Soseki",
+   "Muso Kokushi",
+   "夢窓"
+  ],
+  "groupe": "Mortal",
+  "role": "A great Zen master who saw a monster and prayed for it",
+  "resume": "**Muso Soseki** (1275 to 1351) really lived. He was a master of Zen Buddhism, an adviser of rulers and a maker of gardens in Kyoto.\n\nIn a story told by **Lafcadio Hearn** he stays alone in a village with a dead man, and sees what eats the body.",
+  "attributs": [
+   "A garden",
+   "A prayer"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I stayed when everyone left.",
+   "I make gardens of silence.",
+   "My prayer was enough."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "otsuyu",
+  "nom": "O-Tsuyu",
+  "autres_noms": [
+   "The Lady of the Peony Lantern",
+   "お露"
+  ],
+  "groupe": "Ghost",
+  "role": "The dead girl who visits her lover every night",
+  "resume": "**O-Tsuyu** met Shinzaburo only once, and she died because he did not come back. In the summer of the dead she came to him, with her maid **O-Yone** and a lantern decorated with peonies.\n\nShe loved him, and her love killed him. She is one of the three most famous ghosts of Japan, with **Okiku** and **Oiwa**.",
+  "attributs": [
+   "A lantern with silk peonies",
+   "Wooden sandals"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "You can hear my sandals.",
+   "My maid carries a lantern with flowers.",
+   "A strip of paper keeps me out."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "In Ghostly Japan (Lafcadio Hearn, 1899)"
+  ]
+ },
+ {
+  "id": "o-tei-girl",
+  "nom": "O-Tei",
+  "autres_noms": [
+   "お貞"
+  ],
+  "groupe": "Ghost",
+  "role": "The girl who was born again to keep a promise",
+  "resume": "**O-Tei** was engaged to Nagao and died at fifteen. She promised to come back to him in this world.\n\nSeventeen years later he met a girl at the hot springs of Ikaho. She told him who she was, fainted, and never remembered it again. They married.",
+  "attributs": [
+   "A sealed letter"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I died, and I kept my word.",
+   "I spoke only once with my old voice.",
+   "My husband knows more about me than I do."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "o-sono",
+  "nom": "O-Sono",
+  "autres_noms": [
+   "お園"
+  ],
+  "groupe": "Ghost",
+  "role": "The ghost who looked at her chest of drawers",
+  "resume": "**O-Sono** died young and left a husband and a little son. Every night she stood in front of her chest of drawers.\n\nThe old priest **Daigen** found what troubled her: a love letter from her youth, under the lining of the lowest drawer. He burned it and told nobody.",
+  "attributs": [
+   "A chest of drawers",
+   "A letter"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I never said a word.",
+   "They emptied the drawers, but not all the way.",
+   "One man knows my secret."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "sonjo",
+  "nom": "Sonjo",
+  "autres_noms": [
+   "尊允"
+  ],
+  "groupe": "Mortal",
+  "role": "The hunter who shot one of two mandarin ducks",
+  "resume": "**Sonjo** was hungry and shot a male mandarin duck. That night its mate came to him in a dream as a weeping woman.\n\nThe next day she died before his eyes. He gave up hunting and became a priest.",
+  "attributs": [
+   "A bow",
+   "Two mandarin ducks"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I knew that I should not shoot.",
+   "A bird spoke to me in a dream.",
+   "I shaved my head."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "o-sode",
+  "nom": "O-Sode",
+  "autres_noms": [
+   "The Milk Nurse",
+   "お袖"
+  ],
+  "groupe": "Mortal",
+  "role": "The nurse who died in place of the girl she had raised",
+  "resume": "**O-Sode** gave her milk to O-Tsuyu, the daughter of a rich man. When the girl was dying at fifteen, the nurse prayed for twenty-one days and offered her own life.\n\nThe girl recovered, and O-Sode died. The cherry tree planted for her is called **Ubazakura**.",
+  "attributs": [
+   "A cherry tree"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I was a mother without the name.",
+   "I kept silent at the feast.",
+   "A tree flowers on the day of my death."
+  ],
+  "lecon": "yurei",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "aoyagi",
+  "nom": "Aoyagi",
+  "autres_noms": [
+   "Green Willow",
+   "青柳"
+  ],
+  "groupe": "Yokai",
+  "role": "The willow spirit who became the wife of a samurai",
+  "resume": "**Aoyagi** lived with her parents in a hut on a snowy hill. The young samurai **Tomotada** found shelter there, and they married.\n\nAfter five happy years somebody cut down her tree, and she vanished from her clothes. She and her parents had been three willows.",
+  "attributs": [
+   "A willow tree"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "My heart is the heart of a tree.",
+   "I answered a poem with a poem.",
+   "Only my clothes were left on the floor."
+  ],
+  "lecon": "snow-woman",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "akinosuke-man",
+  "nom": "Akinosuke",
+  "autres_noms": [
+   "Miyata Akinosuke",
+   "秋之助"
+  ],
+  "groupe": "Mortal",
+  "role": "The man who lived twenty-three years in a dream",
+  "resume": "**Akinosuke** fell asleep under a cedar tree. In his dream he married a princess and ruled an island for twenty-three years.\n\nWhen he woke, only a few minutes had passed. Under the tree he found a town of ants, and the grave of one of them.",
+  "attributs": [
+   "A yellow butterfly",
+   "A cedar tree"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "My kingdom lay under a root.",
+   "My friends were still drinking when I came back.",
+   "My wife was very small."
+  ],
+  "lecon": "snow-woman",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "kiyohime",
+  "nom": "Kiyohime",
+  "autres_noms": [
+   "清姫"
+  ],
+  "groupe": "Yokai",
+  "role": "The girl who became a serpent out of love and rage",
+  "resume": "**Kiyohime** loved the monk **Anchin**. He promised to come back, and it was a lie. She ran after him, crossed a river and became a serpent.\n\nHe hid under the bell of the temple **Dojoji**. She wound herself around it until it glowed. She is a great role of the noh and kabuki theatre.",
+  "attributs": [
+   "A temple bell",
+   "Flames"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I believed a promise.",
+   "I crossed a river without a boat.",
+   "Actors bow to a bell before they play me."
+  ],
+  "lecon": "snow-woman",
+  "sources": [
+   "Hokke Genki (about 1040)"
+  ]
+ },
+ {
+  "id": "takahama",
+  "nom": "Takahama",
+  "autres_noms": [
+   "高浜"
+  ],
+  "groupe": "Mortal",
+  "role": "The old man who cared for one grave for fifty years",
+  "resume": "**Takahama** lived alone beside a cemetery, and people thought that he was a little mad. As a young man he had been engaged to **Akiko**, who died before the wedding.\n\nHe looked after her grave every day. When he was dying, a white butterfly came to his pillow and would not leave.",
+  "attributs": [
+   "A white butterfly"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I never married, and I told no one why.",
+   "I had flowers to bring every morning.",
+   "Somebody came to fetch me."
+  ],
+  "lecon": "snow-woman",
+  "sources": [
+   "Kwaidan (Lafcadio Hearn, 1904)"
+  ]
+ },
+ {
+  "id": "sparrow",
+  "nom": "The Tongue-Cut Sparrow",
+  "autres_noms": [
+   "Shita-kiri Suzume",
+   "雀"
+  ],
+  "groupe": "Yokai",
+  "role": "The sparrow who offers two baskets",
+  "resume": "**The sparrow** lost its tongue because it had eaten an old woman's starch. Her husband looked for it, and he was received like a king in the house of the sparrows.\n\nIt lets its guests choose between a light basket and a heavy one. The light one holds treasure, and the heavy one holds monsters.",
+  "attributs": [
+   "Two wicker baskets"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I ate something that was meant for the washing.",
+   "My children dance for guests.",
+   "Do not take the heavy one."
+  ],
+  "lecon": "momotaro",
+  "sources": [
+   "Tales of Old Japan (A. B. Mitford, 1871)"
+  ]
+ },
+ {
+  "id": "blossom-man",
+  "nom": "The Blossom Old Man",
+  "autres_noms": [
+   "Hanasaka Jiisan",
+   "花咲爺"
+  ],
+  "groupe": "Mortal",
+  "role": "The old man who makes dead trees flower with ashes",
+  "resume": "**The old man** loved his dog, and the dog showed him gold. The jealous neighbour killed the dog and burned the mortar that was made from the tree on its grave.\n\nWith the ashes the old man brought dead cherry trees to flower, even before a prince.",
+  "attributs": [
+   "A basket of ashes",
+   "A white dog"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "My dog said: \"Dig here!\"",
+   "I lend things too easily.",
+   "I throw ashes, and flowers appear."
+  ],
+  "lecon": "momotaro",
+  "sources": [
+   "Tales of Old Japan (A. B. Mitford, 1871)"
+  ]
+ },
+ {
+  "id": "hidesato",
+  "nom": "Fujiwara no Hidesato",
+  "autres_noms": [
+   "Tawara Toda",
+   "My Lord Bag of Rice",
+   "藤原秀郷"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The warrior who killed a giant centipede with a wet arrow",
+  "resume": "**Hidesato** really lived. In 940 he defeated the rebel **Taira no Masakado**.\n\nThe legend says that he climbed over a dragon on a bridge without fear. The Dragon King asked him for help against a centipede as long as a mountain. As a reward he received a bag of rice that never became empty.",
+  "attributs": [
+   "Three arrows",
+   "A bag of rice that is never empty"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I climbed over a sleeping dragon.",
+   "My third arrow was wet.",
+   "My rice never runs out."
+  ],
+  "lecon": "raiko",
+  "sources": [
+   "Myths and Legends of Japan (F. Hadland Davis, 1912)",
+   "Fujiwara no Hidesato (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "issun-boshi",
+  "nom": "Issun-boshi",
+  "autres_noms": [
+   "One-Inch Boy",
+   "一寸法師"
+  ],
+  "groupe": "Mortal",
+  "role": "The boy as tall as a finger who beat an oni",
+  "resume": "**Issun-boshi** was three centimetres tall. He rowed to the capital in a rice bowl, with a needle for a sword.\n\nHe let an oni swallow him and won from the inside. The magic hammer that the oni left behind made him grow, and he married a minister's daughter.",
+  "attributs": [
+   "A bowl",
+   "A chopstick",
+   "A needle"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I sail in a bowl.",
+   "My sword came from a sewing box.",
+   "An oni found me hard to swallow."
+  ],
+  "lecon": "momotaro",
+  "sources": [
+   "Otogizoshi, story books of the 1400s to 1600s",
+   "Issun-boshi (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "yama-uba",
+  "nom": "Yama-uba",
+  "autres_noms": [
+   "The Old Woman of the Mountain",
+   "山姥"
+  ],
+  "groupe": "Yokai",
+  "role": "The wild woman of the mountains, sometimes a witch and sometimes a mother",
+  "resume": "**Yama-uba** lives alone in the mountains. In some tales she offers travellers a bed and eats them. In others she helps poor people with their weaving.\n\nShe is also said to be the mother of **Kintaro**. When the warriors took him to the capital, she stayed behind.",
+  "attributs": [
+   "Loose white hair",
+   "A mountain hut"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [
+   "kintaro"
+  ],
+  "monde": null,
+  "indices": [
+   "My house is far from any road.",
+   "Some say that I have two mouths.",
+   "I brought up a very strong boy."
+  ],
+  "lecon": "raiko",
+  "sources": [
+   "Tales of Old Japan (A. B. Mitford, 1871)",
+   "Yama-uba (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "nasu-no-yoichi",
+  "nom": "Nasu no Yoichi",
+  "autres_noms": [
+   "那須与一"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The archer who shot a fan from a boat",
+  "resume": "**Nasu no Yoichi** was a small man of about twenty in the army of **Yoshitsune**. At Yashima, in 1185, he shot down a fan on a moving boat, and both armies cheered.\n\nThe **Tale of the Heike** made him famous. No official chronicle of the time mentions him.",
+  "attributs": [
+   "A bow",
+   "A red fan with a golden sun"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I closed my eyes before the shot.",
+   "My target was dancing in the wind.",
+   "My enemies applauded me."
+  ],
+  "lecon": "yoshitsune",
+  "sources": [
+   "The Tale of the Heike (1200s), book 11"
+  ]
+ },
+ {
+  "id": "shizuka-gozen",
+  "nom": "Shizuka",
+  "autres_noms": [
+   "Shizuka Gozen",
+   "Lady Shizuka",
+   "静御前"
+  ],
+  "groupe": "Mortal",
+  "role": "The dancer who sang of her love before her enemy",
+  "resume": "**Shizuka** was a famous dancer and the great love of **Yoshitsune**. When he fled, she had to leave him in the snow of Yoshino, and she was taken prisoner.\n\nIn 1186 she danced before his brother **Yoritomo** and sang of her longing for the hunted man. She really lived, and an official chronicle describes the scene.",
+  "attributs": [
+   "A tall black hat",
+   "White sleeves"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I dance in a man's hat.",
+   "The snow of Yoshino parted us.",
+   "I sang the wrong song on purpose."
+  ],
+  "lecon": "yoshitsune",
+  "sources": [
+   "Azuma Kagami, the chronicle of the shoguns"
+  ]
+ },
+ {
+  "id": "tomomori",
+  "nom": "Taira no Tomomori",
+  "autres_noms": [
+   "平知盛"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The Taira general who drowned himself and came back as a ghost",
+  "resume": "**Tomomori** was the best general of the **Taira**. In 1185, at Dan-no-ura, he saw the end of his family. \"I have seen all that I had to see,\" he said, and he went down into the sea.\n\nIn the noh play Funa Benkei his ghost attacks the ship of **Yoshitsune**, and only Benkei's prayer drives him back.",
+  "attributs": [
+   "An anchor",
+   "A halberd"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I saw everything to the end.",
+   "The sea is my grave.",
+   "A string of beads was stronger than my blade."
+  ],
+  "lecon": "yoshitsune",
+  "sources": [
+   "The Tale of the Heike (1200s), book 11",
+   "Funa Benkei, a noh play by Kanze Nobumitsu"
+  ]
+ },
+ {
+  "id": "oishi",
+  "nom": "Oishi Kuranosuke",
+  "autres_noms": [
+   "Oishi Yoshio",
+   "大石内蔵助"
+  ],
+  "groupe": "Ruler or warrior",
+  "role": "The leader of the forty-seven ronin",
+  "resume": "**Oishi** (1659 to 1703) was the first councillor of lord **Asano**. When his master had to die because of the official Kira, he seemed to become a drunkard.\n\nIt was a disguise. In the winter of 1702 to 1703 he led forty-six men to Kira's house. They avenged their lord, and then they accepted their death. All of them really lived.",
+  "attributs": [
+   "A drum",
+   "Snow"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "I let a man kick me and said nothing.",
+   "My son was the youngest of us.",
+   "We were forty-seven in the snow."
+  ],
+  "lecon": "yoshitsune",
+  "sources": [
+   "Tales of Old Japan (A. B. Mitford, 1871)",
+   "Forty-seven ronin (Wikipedia, checked in 2026)"
   ]
  }
 ]
