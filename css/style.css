@@ -818,6 +818,7 @@ img.px{object-position:50% 50%!important}
 .px-ic{width:1.5em;height:1.5em;vertical-align:-.35em;image-rendering:pixelated}
 
 /* Avatars en pixel art */
+.kami-px{image-rendering:pixelated;display:block;width:100%;height:auto;border-radius:var(--r)}.carte>.kami-px{height:100%;object-fit:cover;object-position:50% 0;border-radius:0}
 .av-px{image-rendering:pixelated;object-fit:cover;background:var(--bg3)}
 .av-tete{display:flex;gap:18px;align-items:flex-end;margin-bottom:12px}.av-tete>div{min-width:0}.av-tete h1{overflow-wrap:anywhere}.av-tete .pron{flex-wrap:wrap;margin:0}
 .fiche .av-px.grand{width:112px;height:112px;flex:none;border-radius:var(--r2);border:2px solid var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.5)}

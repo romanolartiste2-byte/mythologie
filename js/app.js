@@ -87,6 +87,7 @@ function videos(key) {
 // Petit portrait en pixel art : un par personnage (img/avatars). Les tableaux restent sur les cartes et les profils.
 const sansPortrait = id => !!MOI().chantier && D.personnages.some(p => p.id === id) && !MOI().chantier.portraits.includes(id); // pas encore dessiné
 const avatar = (id, c = '') => sansPortrait(id) ? '' : `<img class="av-px ${c}" src="img/avatars/${esc(id)}.webp" width="168" height="168" alt="" loading="lazy" decoding="async">`;
+const grandPx = (id, leg = '') => MOI().chantier?.portraits.includes(id) && id !== MARCHAND().perso ? `${leg && '<figure>'}<img class="kami-px" src="img/kami/${esc(id)}.webp" width="640" height="640" alt="${leg && 'Pixel art portrait of ' + esc(P(id).nom)}" loading="lazy" decoding="async">${leg && `<figcaption>${leg}</figcaption></figure>`}` : ''; // grand portrait, tant qu'il n'y a pas d'image ancienne
 const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${avatar(p.id)}${esc(p.nom)}</a>` : ''; };
 const tuile = h => { if (h === 'boutique') return `<img class="px" src="${MARCHAND().img.replace('.webp', '-t.webp')}" alt="" loading="lazy" decoding="async">`; const m = D.medias.images[D.jeu.tuiles?.[h]]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
 const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? `<span class="badge">Read${S.hq?.[h.id] ? ` · ${S.hq[h.id]}/3` : ''}${S.hql?.[h.id] ? ` · full ${S.hql[h.id]}/3` : ''}</span>` : `<span class="badge" style="color:var(--mute)">${esc(recitLong(h.id)?.t || h.temps || 2)} min</span>`}</div></a>`;
@@ -533,7 +534,7 @@ function vPersonnages(g) {
   const gs = GROUPES_().filter(x => D.personnages.some(p => p.groupe === x));
   const liste = D.personnages.filter(p => !g || p.groupe === g);
   return `<h1>Gods and creatures</h1><div class="chips defile"><a class="chip simple ${g ? '' : 'on'}" href="#personnages">All</a>${gs.map(x => `<a class="chip simple ${g === x ? 'on' : ''}" href="#groupe-${encodeURIComponent(x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())}">${esc(nomGr(x))}</a>`).join('')}</div>${D.jeu.familles?.[g] ? `<p class="accroche">${esc(D.jeu.familles[g])}</p>` : ''}
-  <div class="grille dieux">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${thumb('perso:' + p.id)}<div>${avatar(p.id, 'coin')}<h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
+  <div class="grille dieux">${liste.map(p => `<a class="carte" href="#perso-${esc(p.id)}">${!media('perso:' + p.id) && grandPx(p.id) || thumb('perso:' + p.id)}<div>${!media('perso:' + p.id) && grandPx(p.id) ? '' : avatar(p.id, 'coin')}<h3>${esc(p.nom)}</h3><p>${esc(p.role)}</p></div></a>`).join('')}</div>`;
 }
 function famille(p) {
   const pr = new Set([p.pere, p.mere].filter(Boolean)), en = new Set(p.enfants || []), cj = new Set(p.conjoints || []);
@@ -560,7 +561,7 @@ function vPerso(id) {
     ${f.conjoints.length ? `<span class="lab">${f.conjoints.length > 1 ? 'Partners' : 'Partner'}: on the right</span>` : ''}
     ${f.enfants.length ? `<span class="fl">│</span><span class="lab">Children</span><div class="rang">${f.enfants.map(x => node(x)).join('')}</div>` : ''}</div>` : '';
   return `<a class="retour" href="#personnages">← Gods and creatures</a>
-  <div class="fiche"><div>${figure('perso:' + p.id) || ph(p.id)}</div><div>
+  <div class="fiche"><div>${figure('perso:' + p.id) || grandPx(p.id, 'Pixel art drawn for this app. An original design.') || ph(p.id)}</div><div>
     <div class="av-tete">${avatarVif(p.id, 'grand')}<div><p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}</div></div>
     ${p.autres_noms?.length ? `<p class="meta">Also known as: ${p.autres_noms.map(esc).join(', ')}</p>` : ''}
     <p><strong>${esc(p.role)}</strong></p>${resumeP(p)}
