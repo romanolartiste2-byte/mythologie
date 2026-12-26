@@ -104,7 +104,7 @@ function sync(debut) {
 async function syncDemarrage() {
   if (sessionStorage.getItem('mytho-sync-vu')) { sessionStorage.removeItem('mytho-sync-vu'); setTimeout(() => toast('Progress synced from your other device.'), 900); }
   if (location.hash.startsWith('#save=')) return false;
-  const r = await Promise.race([sync(true), new Promise(f => setTimeout(() => f(false), 2500))]); SY.ouvert = true; return r;
+  const r = await Promise.race([sync(true), new Promise(f => { NET.vite = f; if (NET.faible) f(false); }), new Promise(f => setTimeout(() => f(false), 2500))]); SY.ouvert = true; return r;
 }
 const syBouge = () => { const c = syLire(); if (!c?.t) return false; const x = syEtat(), sans = d => ({ ...d, 'mytho-joueur-v1': { ...d?.['mytho-joueur-v1'], temps: 0 } }); return !c.b || !egal(sans(x), sans(c.b)); };
 document.addEventListener('visibilitychange', () => { if (document.hidden ? syBouge() : true) sync(); });

@@ -1003,3 +1003,5 @@ html[data-mytho=nordique] :is(.ph,.rune-c b,.translit,.fin,.nd-b,.noeud,.ligne .
 
 /* image absente hors ligne */
 img.sans-img{visibility:hidden}
+
+#net{position:fixed;left:10px;bottom:calc(10px + var(--nav-h));z-index:29;padding:5px 11px;border-radius:999px;background:var(--bg3);border:1px solid var(--line);color:var(--mute);font-size:12px;font-weight:700;pointer-events:none}#net[hidden]{display:none}

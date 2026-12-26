@@ -690,6 +690,33 @@ document.addEventListener('error', e => {
 }, true);
 document.addEventListener('load', e => { if (e.target.tagName === 'IMG') e.target.classList.remove('sans-img'); }, true);
 
+/* Connexion faible : le service worker prévient, on passe sur la copie gardée et on réessaie toutes les 10 s.
+   Il faut deux bons essais de suite pour repasser en ligne, sinon l'appli changerait d'avis sans arrêt. */
+const NET = { faible: false, bons: 0, t: 0, el: null };
+function netFaible(v) {
+  if (NET.faible === v) return; NET.faible = v; NET.bons = 0; clearInterval(NET.t);
+  navigator.serviceWorker?.controller?.postMessage({ faible: v });
+  if (!NET.el) { NET.el = document.createElement('div'); NET.el.id = 'net'; NET.el.textContent = 'Offline mode'; document.body.append(NET.el); }
+  NET.el.hidden = !v; toast(v ? 'Weak connection: using the copy saved on your device.' : 'Connection is back.');
+  if (v) { NET.vite?.(false); NET.t = setInterval(netEssai, 10000); } else { document.querySelectorAll('img.sans-img').forEach(i => { i.src = i.src; }); if (typeof sync === 'function') sync(); }
+}
+async function netEssai() {
+  if (document.hidden && NET.faible) return;
+  const t0 = performance.now(), k = new AbortController(), fin = setTimeout(() => k.abort(), 1500); let ok = false;
+  try { await (await fetch('manifest.webmanifest?sonde=' + Date.now(), { cache: 'no-store', signal: k.signal })).text(); ok = performance.now() - t0 < 1200; } catch (e) {}
+  clearTimeout(fin);
+  if (!ok) { NET.bons = 0; netFaible(true); navigator.serviceWorker?.controller?.postMessage({ faible: true }); }
+  else if (NET.faible && ++NET.bons >= 2) netFaible(false);
+}
+if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data?.faible) netFaible(true); });
+  addEventListener('offline', () => netFaible(true));
+  addEventListener('online', netEssai);
+  navigator.connection?.addEventListener?.('change', netEssai);
+  setInterval(() => { if (!NET.faible && !document.hidden) netEssai(); }, 60000);
+  if (!navigator.onLine || /2g/.test(navigator.connection?.effectiveType || '')) netFaible(true); else netEssai();
+}
+
 /* Clics globaux : vidéos et mondes */
 app.addEventListener('click', e => {
   const z = e.target.closest('.zoom[data-zoom]');
