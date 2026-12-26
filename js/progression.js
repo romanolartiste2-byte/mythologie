@@ -116,12 +116,14 @@ function connexion() {
 const panneauLogin = () => `<section class="syswin login"><p class="sys-h">◆ SYSTEM · LOGIN CALENDAR</p><ol class="cal">${LOGIN.map((v, i) => `<li class="${i < J.login.n ? 'ok' : ''} ${i === J.login.n - 1 ? 'auj' : ''}"><b>Day ${i + 1}</b><span>${jMon()} ${v}${i === 6 ? ' + pack' : ''}</span></li>`).join('')}</ol><p class="sys-pied">Come back every day. Miss more than one day and the calendar starts over.</p></section>`;
 
 /* ---------- Cartes ---------- */
-const BONUS_GROUPE = { Aesir: 'dmg', Vanir: 'monnaie', Giant: 'temps', Creature: 'crit', Dwarf: 'astuce', Human: 'xp', Norn: 'temps', Other: 'xp', Olympian: 'dmg', God: 'monnaie', Titan: 'temps', Primordial: 'coeur', Monster: 'crit', Hero: 'crit', Mortal: 'xp' };
+const BONUS_GROUPE = { Aesir: 'dmg', Vanir: 'monnaie', Giant: 'temps', Creature: 'crit', Dwarf: 'astuce', Human: 'xp', Norn: 'temps', Other: 'xp', Olympian: 'dmg', God: 'monnaie', Titan: 'temps', Primordial: 'coeur', Monster: 'crit', Hero: 'crit', Mortal: 'xp',
+  'First god': 'coeur', 'Island maker': 'coeur', 'Harvest god': 'monnaie', 'Force of nature': 'temps', 'Spirit of the dead': 'crit', 'Noble child': 'dmg', 'Heavenly god': 'dmg', 'Earthly god': 'monnaie', 'Animal kami': 'astuce', 'Family of the sun': 'xp', 'Family of the sea': 'temps', 'Ruler or warrior': 'dmg', 'God of luck': 'monnaie', 'Being of the sky': 'temps', Yokai: 'crit', Ghost: 'crit' };
 let CARTES = [];
 const PERSONNES = new Set(['god', 'people', 'giant', 'creature', 'hero']);
 const CTYPES = { god: 'Gods', people: 'Peoples', giant: 'Giants', creature: 'Creatures', hero: 'Heroes', object: 'Objects', place: 'Places', spell: 'Magic', event: 'Events' };
 const GTYPE = { god: 'God', people: 'People', giant: 'Giant', creature: 'Creature', hero: 'Human', object: 'Object', place: 'Place', spell: 'Spell', event: 'Event' };
-const TYPE_G = { Aesir: 'god', Vanir: 'god', God: 'god', Olympian: 'god', Titan: 'god', Primordial: 'god', Norn: 'god', Giant: 'giant', Creature: 'creature', Monster: 'creature', Dwarf: 'people', Human: 'hero', Hero: 'hero', Mortal: 'hero', Cosmos: 'place' };
+const TYPE_G = { Aesir: 'god', Vanir: 'god', God: 'god', Olympian: 'god', Titan: 'god', Primordial: 'god', Norn: 'god', Giant: 'giant', Creature: 'creature', Monster: 'creature', Dwarf: 'people', Human: 'hero', Hero: 'hero', Mortal: 'hero', Cosmos: 'place',
+  'First god': 'god', 'Island maker': 'god', 'Harvest god': 'god', 'Force of nature': 'god', 'Spirit of the dead': 'creature', 'Noble child': 'god', 'Heavenly god': 'god', 'Earthly god': 'god', 'Animal kami': 'creature', 'Family of the sun': 'god', 'Family of the sea': 'god', 'Ruler or warrior': 'hero', 'God of luck': 'god', 'Being of the sky': 'god', Yokai: 'creature', Ghost: 'creature' };
 // Verso des cartes (le tableau reste toujours devant) : images personnelles gardées dans ce navigateur (IndexedDB), jamais publiées ni synchronisées.
 const PERSO_IMG = {}, cleImg = id => id.includes(':') ? id : MYTHO + ':' + id;
 const baseImg = () => new Promise((ok, ko) => { const r = indexedDB.open('mythbound-images', 1); r.onupgradeneeded = () => r.result.createObjectStore('img'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); });
@@ -151,21 +153,22 @@ function tourner(v) { const f = document.querySelector('#carteD .flip, .fc .flip
 document.addEventListener('click', e => { if (e.target.closest?.('#flipB') || e.target.closest?.('#carteD .flip, .fc .flip')) tourner(); });
 document.addEventListener('change', e => { const i = e.target.closest?.('[data-img-carte]'); if (i?.files[0]) choisirImg(i.dataset.imgCarte, i.files[0]); });
 document.addEventListener('click', e => { const b = e.target.closest?.('[data-img-retire]'); if (b) ecrireImg(cleImg(b.dataset.imgRetire), null).then(() => { majImg(b.dataset.imgRetire); toast('Picture removed from the back.'); }).catch(() => toast('The picture could not be removed.')); });
-const legendeCarte = c => { const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image); return m ? `<p class="meta">Picture: ${c.lien && !m.titre.includes(c.lien) && (!c.exact || m.ou) ? esc(c.lien) + '. ' : ''}${esc(m.titre)}${c.lien && !c.exact ? ' (closest work found, no free picture of the subject itself)' : ''}</p>` : ''; };
+const legendeCarte = c => { const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image); return m ? `<p class="meta">Picture: ${c.lien && !m.titre.includes(c.lien) && (!c.exact || m.ou) ? esc(c.lien) + '. ' : ''}${esc(m.titre)}${c.lien && !c.exact ? ' (closest work found, no free picture of the subject itself)' : ''}</p>` : c.px ? '<p class="meta">Picture: pixel art drawn for this app.</p>' : ''; };
 function artCarte(c) {
   const m = c.pic !== undefined ? c.pic : c.img ? D.medias.images[c.img] : media(c.image);
   if (m) return `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.pos || m.hauteur > m.largeur * 1.35 ? ` style="object-position:${esc(m.pos || '50% 6%')}"` : ''}>`;
+  if (c.px) return `<img class="px" src="img/${esc(c.px)}.webp" alt="" loading="lazy" decoding="async">`; // portrait dessiné pour l'appli, tant qu'il n'y a pas d'œuvre ancienne
   const b = c.emb ?? D.collection?.icones?.[c.icone]; if (!b) return ph(c.n);
   return `<span class="emb emb-${c.type}" style="--h:${c.n * 47 % 40 - 20}deg"><svg viewBox="0 0 512 512" aria-hidden="true"><g fill="url(#emb-or)">${b}</g></svg></span>`; // tracés de game-icons.net, vérifiés sans script
 }
 function fabriquerCartes(prog, K, P, m) {
   const out = [];
-  (prog.cartes || []).forEach(c => { const p = P(c.id); if (!p) return; out.push({ id: c.id, nom: p.nom, rarete: c.rarete, groupe: p.groupe, texte: p.role, image: 'perso:' + p.id, img: c.img, bonus: c.bonus || BONUS_GROUPE[p.groupe] || 'xp', perso: p.id }); });
-  (prog.cartes_extra || []).forEach(c => out.push({ id: c.id, nom: c.nom, rarete: c.rarete || 'mythic', groupe: 'Cosmos', texte: c.texte, image: c.image, bonus: c.bonus || 'coeur' }));
+  (prog.cartes || []).forEach(c => { const p = P(c.id); if (!p) return; out.push({ id: c.id, nom: p.nom, rarete: c.rarete, groupe: p.groupe, texte: p.role, image: 'perso:' + p.id, img: c.img, px: c.px, bonus: c.bonus || BONUS_GROUPE[p.groupe] || 'xp', perso: p.id }); });
+  (prog.cartes_extra || []).forEach(c => out.push({ id: c.id, nom: c.nom, rarete: c.rarete || 'mythic', groupe: 'Cosmos', texte: c.texte, image: c.image, icone: c.icone, bonus: c.bonus || 'coeur' }));
   // Cartes de la grande collection : un tableau quand il existe, sinon un emblème.
   const vus = new Map(out.map(c => [c.id, c]));
   Object.entries(K.persos || {}).forEach(([id, ic]) => { const c = vus.get(id); if (c) c.icone = ic; });
-  (K.cartes || []).forEach(c => { const d = vus.get(c.id); if (d) { d.icone = c.icone; d.source = c.source; d.type = c.type; } else out.push({ id: c.id, nom: c.nom, rarete: c.rarete, type: c.type, groupe: GTYPE[c.type], texte: c.texte, source: c.source, img: c.image, icone: c.icone, bonus: c.bonus }); });
+  (K.cartes || []).forEach(c => { const d = vus.get(c.id); if (d) { d.icone = c.icone; d.source = c.source; d.type = c.type; } else out.push({ id: c.id, nom: c.nom, rarete: c.rarete, type: c.type, groupe: GTYPE[c.type], texte: c.texte, source: c.source, img: c.image, icone: c.icone, px: c.px, bonus: c.bonus }); });
   // Sans tableau du sujet lui-même : l'œuvre la plus proche dans le même récit, annoncée comme telle sur la fiche.
   Object.entries(K.vues || {}).forEach(([id, v]) => { const c = vus.get(id) || out.find(x => x.id === id); if (c) { c.img = v[0]; c.lien = v[1]; c.exact = !!v[2]; } });
   return out.map((c, i) => ({ ...c, m, type: c.type || TYPE_G[c.groupe] || 'hero', n: i + 1 }));
