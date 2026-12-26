@@ -615,7 +615,7 @@ function qsjTour() {
 /* Révision : boîtes de Leitner */
 const INTERVALLES = [0, 1, 3, 7, 16, 35, 90]; // jours (la révision est dans plus.js)
 function vFrise() {
-  return `<a class="retour" href="#jeux">← Games</a><h1>The great timeline</h1><p>${esc(T('friseIntro'))}</p>
+  return `${MOI().chantier ? '' : '<a class="retour" href="#jeux">← Games</a>'}<h1>The great timeline</h1><p>${esc(T('friseIntro'))}</p>
   <ol class="frise">${D.frise.map(f => `<li><h3>${esc(f.titre)}</h3>${avecPlus(f.texte, f.plus)}${f.lecon && L(f.lecon) && !Object.values(f.plus || {}).some(v => v.startsWith('lecon-' + f.lecon + '#')) ? `<a href="#lecon-${esc(f.lecon)}">Lesson: ${esc(L(f.lecon).titre)}</a>` : ''}</li>`).join('')}</ol>`;
 }
 

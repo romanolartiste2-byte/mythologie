@@ -4,7 +4,7 @@ const nQ = l => l.nq ?? (l.quiz || []).length;                    // questions p
 const toutesQ = () => [...D.lecons, ...D.histoires].flatMap(x => x.quiz || []);
 const PAROLES = () => D.exos?.p || [];
 const citeP = t => (/^[a-z]/.test(t) ? '… ' : '') + t.replace(/[;,:]$/, '') + (/[.!?]$/.test(t) ? '' : ' …');   // phrase prise au milieu d'une autre
-const LIEUX = () => (D.cartes?.planches || []).flatMap(p => p.lieux.filter(l => l.k !== 'livre').map(l => ({ p, l })));
+const LIEUX = () => (D.cartes?.planches || []).flatMap(p => p.lieux.filter(l => l.k !== 'livre' && !l.flou).map(l => ({ p, l })));
 
 function prepExos() {
   const x = D.exos || {};
@@ -49,7 +49,7 @@ const EXO = {
   lieu(el, { p, l }, fin) {
     // Quatre autres lieux de la même carte, assez éloignés pour être touchés au doigt.
     const ecart = (a, b) => Math.hypot((a.xy[0] - b.xy[0]) / p.W * Math.min(1, p.W / p.H), (a.xy[1] - b.xy[1]) / p.H * Math.min(1, p.H / p.W)), pris = [l];
-    for (const min of [.17, .13]) for (const x of shuffle([...p.lieux])) if (pris.length < 5 && !pris.includes(x) && x.k !== 'livre' && pris.every(y => ecart(x, y) > min)) pris.push(x);
+    for (const min of [.17, .13]) for (const x of shuffle([...p.lieux])) if (pris.length < 5 && !pris.includes(x) && x.k !== 'livre' && !x.flou && pris.every(y => ecart(x, y) > min)) pris.push(x);
     el.innerHTML = `<p class="q">Where is ${esc(l.nom.replace(/^The /, 'the '))}?</p><p class="meta">${esc(p.nom)}. Tap the right mark.</p><div class="ex-carte" style="--r:${p.W / p.H};background-image:url('${esc(p.f.replace('.jpg', '-800.jpg'))}')">${shuffle(pris).map((x, i) => `<button data-l="${esc(x.id)}" style="left:${x.xy[0] / p.W * 100}%;top:${x.xy[1] / p.H * 100}%" aria-label="Mark ${i + 1}"><i>${i + 1}</i></button>`).join('')}</div>`;
     el.onclick = e => {
       const b = e.target.closest('[data-l]'); if (!b) return; el.onclick = null; const ok = b.dataset.l === l.id;

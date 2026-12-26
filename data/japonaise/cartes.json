@@ -1,1 +1,2143 @@
-{"planches": []}
+{
+ "planches": [
+  {
+   "id": "japan",
+   "nom": "The Eight Islands",
+   "sous": "Japan, from the first gods to the samurai",
+   "f": "img/cartes/japan.jpg",
+   "W": 3600,
+   "H": 3173,
+   "lieux": [
+    {
+     "id": "izumo",
+     "nom": "Izumo",
+     "xy": [
+      314,
+      434
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The great shrine of Okuninushi, the god who built the land and gave it up. He asked for one thing in return: a house as high as the sky. In 2000, archaeologists found the base of giant pillars here, each made of three trunks tied together. They date from the 1200s.",
+     "l": [
+      "giving-the-land",
+      "making-the-land"
+     ],
+     "h": [
+      "silent-prince",
+      "first-sumo",
+      "land-pulling"
+     ],
+     "p": [
+      "okuninushi",
+      "homuchiwake",
+      "nomi-no-sukune"
+     ],
+     "plus": "lecon-giving-the-land#4"
+    },
+    {
+     "id": "ise",
+     "nom": "Ise",
+     "xy": [
+      3386,
+      2868
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The shrine of Amaterasu, goddess of the sun, and the most sacred one in Japan. Her mirror is kept here, and no visitor sees it. Every twenty years the wooden buildings are built again, exactly the same, on the empty ground next to them.",
+     "l": [
+      "shrine-gate",
+      "rock-cave",
+      "yamato-takeru"
+     ],
+     "h": [
+      "somin-shorai"
+     ],
+     "p": [
+      "amaterasu",
+      "yamatohime"
+     ],
+     "plus": "lecon-shrine-gate#4"
+    },
+    {
+     "id": "kyoto",
+     "nom": "Kyoto",
+     "xy": [
+      2827,
+      2504
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "The capital of the emperors from 794 until the 1860s. The night parade of demons walks in its streets, an angry minister strikes its palace with lightning, and Benkei meets Yoshitsune on one of its bridges.",
+     "l": [
+      "night-parade",
+      "tenjin",
+      "yoshitsune",
+      "raiko",
+      "oni"
+     ],
+     "h": [
+      "willow-wife"
+     ],
+     "p": [
+      "tenjin",
+      "abe-no-seimei",
+      "raiko",
+      "watanabe-no-tsuna"
+     ],
+     "plus": "lecon-night-parade#1"
+    },
+    {
+     "id": "fuji",
+     "nom": "Mount Fuji",
+     "xy": [
+      2618,
+      1831
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The highest mountain of Japan, 3,776 metres, and a volcano. Its shrines honour Konohanasakuya, the princess of the blossoms. In the tale of Kaguya, the emperor has the medicine of eternal life burned on the top, and the smoke still rises.",
+     "l": [
+      "blossom-and-rock",
+      "kaguya"
+     ],
+     "h": [
+      "click-clack"
+     ],
+     "p": [
+      "konohanasakuya",
+      "kaguya"
+     ],
+     "plus": "lecon-kaguya#5"
+    },
+    {
+     "id": "takachiho",
+     "nom": "Takachiho",
+     "xy": [
+      881,
+      2604
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Here Ninigi, the grandson of the sun, comes down from Heaven with the mirror, the jewel and the sword. Two places on Kyushu, a mountain in the south and a valley in the north, both say that they are the right one. The map shows the valley.",
+     "l": [
+      "grandson",
+      "rock-cave"
+     ],
+     "p": [
+      "ninigi",
+      "sarutahiko",
+      "uzume"
+     ],
+     "plus": "lecon-grandson#4"
+    },
+    {
+     "id": "edo",
+     "nom": "Edo",
+     "xy": [
+      2911,
+      1706
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "The city of the shoguns, the warriors who ruled Japan from 1603 to 1868. Today it is Tokyo. Its people loved ghost stories, monster books and the theatre. The forty-seven ronin are buried here, at the temple of Sengaku.",
+     "l": [
+      "yokai",
+      "yurei"
+     ],
+     "h": [
+      "forty-seven",
+      "long-sleeves",
+      "mujina"
+     ],
+     "p": [
+      "toriyama-sekien",
+      "oiwa",
+      "oishi",
+      "mujina"
+     ],
+     "plus": "histoire-forty-seven"
+    },
+    {
+     "id": "dannoura",
+     "nom": "Dan-no-ura",
+     "xy": [
+      799,
+      2141
+     ],
+     "k": "bataille",
+     "n": 1,
+     "t": "In 1185 two families of warriors, the Taira and the Minamoto, fight their last battle in this narrow sea. The Taira lose. The grandmother of the emperor, a boy of about seven, jumps into the water with him in her arms.",
+     "l": [
+      "hoichi",
+      "yoshitsune"
+     ],
+     "h": [
+      "ghosts-at-sea"
+     ],
+     "p": [
+      "antoku",
+      "hoichi",
+      "tomomori",
+      "yoshitsune"
+     ],
+     "plus": "lecon-hoichi#2"
+    },
+    {
+     "id": "miwa",
+     "nom": "Mount Miwa",
+     "xy": [
+      3098,
+      2799
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The home of the god Omononushi, who can take the shape of a snake. The shrine at its foot has no main hall for a god, because the whole mountain is the holy place.",
+     "l": [
+      "making-the-land"
+     ],
+     "h": [
+      "red-thread-miwa",
+      "snake-comb-box",
+      "akaiko"
+     ],
+     "p": [
+      "miwa-god",
+      "ikutamayori",
+      "momoso"
+     ],
+     "plus": "histoire-red-thread-miwa"
+    },
+    {
+     "id": "kashihara",
+     "nom": "Kashihara",
+     "xy": [
+      2951,
+      2781
+     ],
+     "k": "hall",
+     "n": 2,
+     "t": "Here Jimmu, grandson of the sea and child of the sun, builds his palace and becomes the first emperor. The old books say 660 BC, but historians call it a legend. The great shrine that stands here today was built in 1890.",
+     "l": [
+      "jimmu"
+     ],
+     "p": [
+      "jimmu"
+     ],
+     "plus": "lecon-jimmu#4"
+    },
+    {
+     "id": "oe",
+     "nom": "Mount Oe",
+     "xy": [
+      2530,
+      2232
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "The iron palace of Shuten-doji, king of the oni. Raiko and his men come disguised as monks, with a sake that is poison for demons.",
+     "l": [
+      "raiko",
+      "oni"
+     ],
+     "h": [
+      "golden-boy"
+     ],
+     "p": [
+      "shuten-doji",
+      "raiko",
+      "watanabe-no-tsuna",
+      "kintaro"
+     ],
+     "plus": "lecon-raiko#3"
+    },
+    {
+     "id": "hiraizumi",
+     "nom": "Hiraizumi",
+     "xy": [
+      3179,
+      756
+     ],
+     "k": "bataille",
+     "n": 1,
+     "t": "The rich town of the lords of the north. Yoshitsune hides here, and here he is betrayed, in 1189. Benkei holds the bridge alone and dies standing, covered with arrows.",
+     "l": [
+      "yoshitsune"
+     ],
+     "p": [
+      "yoshitsune",
+      "benkei"
+     ],
+     "plus": "lecon-yoshitsune#5"
+    },
+    {
+     "id": "inaba",
+     "nom": "The beach of Inaba",
+     "xy": [
+      1250,
+      335
+     ],
+     "k": "bete",
+     "n": 1,
+     "t": "A white hare lies on the sand without his skin. Eighty brothers give him cruel advice. The last one, who carries their bags, tells him how to heal. He is Okuninushi.",
+     "l": [
+      "white-hare"
+     ],
+     "h": [
+      "futon-of-tottori"
+     ],
+     "p": [
+      "white-hare",
+      "okuninushi",
+      "yakami"
+     ],
+     "plus": "lecon-white-hare#3"
+    },
+    {
+     "id": "oki",
+     "nom": "The Oki Islands",
+     "xy": [
+      1329,
+      1588
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "The white hare lived here and wanted to cross the sea. He told the sharks to lie in a line, to count them, and ran over their backs.",
+     "l": [
+      "white-hare"
+     ],
+     "p": [
+      "white-hare"
+     ],
+     "plus": "lecon-white-hare#2"
+    },
+    {
+     "id": "munakata",
+     "nom": "Okinoshima",
+     "xy": [
+      601,
+      2175
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "A small sacred island. Its goddess is one of three sisters, born when Amaterasu broke the sword of Susanoo with her teeth. For centuries sailors left treasures here: about eighty thousand objects were found. Visitors may not land.",
+     "l": [
+      "three-children"
+     ],
+     "h": [
+      "oath-of-children"
+     ],
+     "p": [
+      "amaterasu",
+      "susanoo"
+     ],
+     "plus": "histoire-oath-of-children"
+    },
+    {
+     "id": "dazaifu",
+     "nom": "Dazaifu",
+     "xy": [
+      711,
+      2376
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Sugawara no Michizane, a great scholar, dies here in exile in 903. The story says that his plum tree flew from Kyoto to be with him. A tree at the shrine is said to be the same one.",
+     "l": [
+      "tenjin"
+     ],
+     "p": [
+      "tenjin"
+     ],
+     "plus": "lecon-tenjin#2"
+    },
+    {
+     "id": "saga",
+     "nom": "Saga",
+     "xy": [
+      565,
+      2503
+     ],
+     "k": "monstre",
+     "n": 2,
+     "t": "The castle of the lords of Nabeshima. In the story, a monster cat kills the lady whom the prince loves, takes her shape, and comes to him every night.",
+     "l": [
+      "shape-shifters"
+     ],
+     "h": [
+      "nabeshima-cat"
+     ],
+     "p": [
+      "ito-soda",
+      "bakeneko"
+     ],
+     "plus": "histoire-nabeshima-cat"
+    },
+    {
+     "id": "kasasa",
+     "nom": "Cape Kasasa",
+     "xy": [
+      572,
+      2942
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "On this shore Ninigi meets the princess of the blossoms. He marries her and sends her sister, the Rock, back home. That is why the emperors do not live for ever.",
+     "l": [
+      "blossom-and-rock"
+     ],
+     "p": [
+      "ninigi",
+      "konohanasakuya",
+      "iwanaga"
+     ],
+     "plus": "lecon-blossom-and-rock#1"
+    },
+    {
+     "id": "udo",
+     "nom": "Udo",
+     "xy": [
+      970,
+      2889
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "A red shrine in a cave above the waves. People say that Toyotama, the daughter of the sea god, came here to give birth. She asked her husband not to look, and he looked.",
+     "l": [
+      "lost-hook"
+     ],
+     "p": [
+      "hoori",
+      "toyotama",
+      "tamayori"
+     ],
+     "plus": "lecon-lost-hook#4"
+    },
+    {
+     "id": "iyo",
+     "nom": "Iyo",
+     "xy": [
+      1236,
+      2278
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "A province of Shikoku, with two strange cherry trees. One blooms in the middle of winter, on the day an old samurai gave it his life. The other carries the soul of a nurse.",
+     "h": [
+      "cherry-of-sixteenth",
+      "milk-cherry"
+     ],
+     "p": [
+      "o-sode"
+     ],
+     "plus": "histoire-cherry-of-sixteenth"
+    },
+    {
+     "id": "kibitsu",
+     "nom": "Kibitsu",
+     "xy": [
+      1451,
+      2020
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "A prince called Kibitsuhiko is said to have killed a demon here. The town of Okayama links him to Momotaro, the boy from the peach. Scholars do not agree with the idea.",
+     "l": [
+      "momotaro"
+     ],
+     "p": [
+      "momotaro"
+     ],
+     "plus": "lecon-momotaro#3"
+    },
+    {
+     "id": "yashima",
+     "nom": "Yashima",
+     "xy": [
+      1554,
+      2160
+     ],
+     "k": "bataille",
+     "n": 2,
+     "t": "February 1185. The Taira hang a fan on the mast of a boat and dare the enemy to hit it. A young archer rides into the waves and shoots one arrow.",
+     "l": [
+      "yoshitsune"
+     ],
+     "h": [
+      "fan-target"
+     ],
+     "p": [
+      "nasu-no-yoichi",
+      "yoshitsune"
+     ],
+     "plus": "histoire-fan-target"
+    },
+    {
+     "id": "himeji",
+     "nom": "Himeji",
+     "xy": [
+      1669,
+      1951
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "The white castle of the Heron. A well in its court carries the name of Okiku, the servant who counts plates every night and never reaches ten. Edo tells the same story about a well of its own.",
+     "l": [
+      "yurei"
+     ],
+     "p": [
+      "okiku"
+     ],
+     "plus": "lecon-yurei#3"
+    },
+    {
+     "id": "takasago",
+     "nom": "Takasago",
+     "xy": [
+      1769,
+      2078
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "Two old pines live as husband and wife, one here and one at Sumiyoshi. Their spirits are called Jo and Uba. People still sing their song at weddings.",
+     "h": [
+      "takasago-pines"
+     ],
+     "p": [
+      "jo-and-uba"
+     ],
+     "plus": "histoire-takasago-pines"
+    },
+    {
+     "id": "tango",
+     "nom": "The shore of Tango",
+     "xy": [
+      1800,
+      1704
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "The oldest texts say that Urashima was a fisherman of this land. He left with a woman who was also a turtle, for the island where nobody dies.",
+     "l": [
+      "urashima"
+     ],
+     "p": [
+      "urashima"
+     ],
+     "plus": "lecon-urashima#4"
+    },
+    {
+     "id": "kumano",
+     "nom": "Kumano",
+     "xy": [
+      1962,
+      2286
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "Deep forests at the edge of the sea. A bear appears and Jimmu's whole army falls asleep. A sword from Heaven wakes them, and a giant crow shows the way.",
+     "l": [
+      "jimmu"
+     ],
+     "p": [
+      "jimmu",
+      "yatagarasu",
+      "takemikazuchi"
+     ],
+     "plus": "lecon-jimmu#3"
+    },
+    {
+     "id": "nachi",
+     "nom": "Nachi",
+     "xy": [
+      2071,
+      2374
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "A waterfall of 133 metres. People pray to the water itself: the fall is the kami. A rope of straw is stretched across the top.",
+     "l": [
+      "shrine-gate"
+     ],
+     "plus": "lecon-shrine-gate#3"
+    },
+    {
+     "id": "dojoji",
+     "nom": "Dojoji",
+     "xy": [
+      1752,
+      2285
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "A young monk breaks his promise and hides under the bell of this temple. Kiyohime comes after him. On the way, anger has turned her into a great serpent.",
+     "h": [
+      "dojoji-bell"
+     ],
+     "p": [
+      "kiyohime"
+     ],
+     "plus": "histoire-dojoji-bell"
+    },
+    {
+     "id": "ataka",
+     "nom": "The gate of Ataka",
+     "xy": [
+      2053,
+      1524
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "Yoshitsune is on the run, dressed as a servant. To save him, Benkei reads a list from an empty scroll, then beats his own master. The scene comes from the theatre.",
+     "l": [
+      "yoshitsune"
+     ],
+     "p": [
+      "yoshitsune",
+      "benkei"
+     ],
+     "plus": "lecon-yoshitsune#4"
+    },
+    {
+     "id": "koshi",
+     "nom": "Koshi",
+     "xy": [
+      2414,
+      1332
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The far north of the old books. Okuninushi comes here at night to sing at the door of the wise princess Nunakawa. The rivers of this coast carry the green jade of the old jewels.",
+     "l": [
+      "making-the-land"
+     ],
+     "h": [
+      "princess-of-koshi"
+     ],
+     "p": [
+      "okuninushi",
+      "suseri"
+     ],
+     "plus": "histoire-princess-of-koshi"
+    },
+    {
+     "id": "suwa",
+     "nom": "Lake Suwa",
+     "xy": [
+      2466,
+      1646
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "Takeminakata loses his fight against the god of thunder and runs as far as this lake. He promises never to leave it. He is still the god of the place.",
+     "l": [
+      "giving-the-land"
+     ],
+     "p": [
+      "takeminakata",
+      "takemikazuchi"
+     ],
+     "plus": "lecon-giving-the-land#3"
+    },
+    {
+     "id": "ikaho",
+     "nom": "Ikaho",
+     "xy": [
+      2654,
+      1503
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "A village of hot springs. Here a man hears a servant girl speak with the voice of O-Tei, the bride he lost seventeen years before.",
+     "h": [
+      "o-tei"
+     ],
+     "p": [
+      "o-tei-girl"
+     ],
+     "plus": "histoire-o-tei"
+    },
+    {
+     "id": "morinji",
+     "nom": "Morinji",
+     "xy": [
+      2857,
+      1586
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "A temple with a famous tea kettle. In the tale it grows a tail and four paws when it is put on the fire: it is a tanuki.",
+     "l": [
+      "shape-shifters"
+     ],
+     "h": [
+      "tea-kettle"
+     ],
+     "p": [
+      "bunbuku",
+      "tanuki"
+     ],
+     "plus": "histoire-tea-kettle"
+    },
+    {
+     "id": "ashigara",
+     "nom": "Mount Ashigara",
+     "xy": [
+      2782,
+      1838
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "Kintaro, the golden boy, grows up here with his mother. He carries an axe and wrestles with the bears. Later he joins Raiko, the hunter of demons.",
+     "l": [
+      "raiko"
+     ],
+     "h": [
+      "golden-boy"
+     ],
+     "p": [
+      "kintaro",
+      "yama-uba",
+      "raiko"
+     ],
+     "plus": "histoire-golden-boy"
+    },
+    {
+     "id": "miho",
+     "nom": "The pines of Miho",
+     "xy": [
+      2531,
+      1997
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "A fisherman finds a robe of feathers on a branch. It belongs to a maiden of Heaven, who cannot fly home without it. She dances, and he gives it back.",
+     "h": [
+      "feather-robe"
+     ],
+     "p": [
+      "celestial-maiden",
+      "hakuryo"
+     ],
+     "plus": "histoire-feather-robe"
+    },
+    {
+     "id": "kamakura",
+     "nom": "Kamakura",
+     "xy": [
+      2883,
+      1881
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "The city of Yoritomo, who becomes shogun in 1192. He makes Shizuka dance for him. In front of everyone, she sings of her love for his enemy, Yoshitsune.",
+     "l": [
+      "yoshitsune"
+     ],
+     "h": [
+      "shizuka"
+     ],
+     "p": [
+      "yoritomo",
+      "shizuka-gozen"
+     ],
+     "plus": "histoire-shizuka"
+    },
+    {
+     "id": "enoshima",
+     "nom": "Enoshima",
+     "xy": [
+      2795,
+      1999
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "The island that Benzaiten, goddess of music and water, raised from the sea. A dragon with five heads fell in love with her, and became a hill.",
+     "l": [
+      "seven-gods"
+     ],
+     "h": [
+      "benten-dragon"
+     ],
+     "p": [
+      "benzaiten",
+      "five-headed-dragon"
+     ],
+     "plus": "histoire-benten-dragon"
+    },
+    {
+     "id": "nasu",
+     "nom": "The moor of Nasu",
+     "xy": [
+      2918,
+      1324
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "The fox Tamamo-no-Mae, who had bewitched an emperor, is hunted down here. Her spirit enters a rock that kills whoever touches it. The real rock split in two in 2022.",
+     "l": [
+      "shape-shifters"
+     ],
+     "p": [
+      "tamamo",
+      "kitsune"
+     ],
+     "plus": "lecon-shape-shifters#2"
+    },
+    {
+     "id": "navire",
+     "nom": "The treasure ship",
+     "xy": [
+      1930,
+      2748
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "On the night of the New Year, the Seven Gods of Luck are said to come over the sea in this boat. It has no fixed place on a map, so look for it where you like.",
+     "l": [
+      "seven-gods",
+      "festivals"
+     ],
+     "p": [
+      "ebisu",
+      "daikoku",
+      "benzaiten",
+      "bishamon",
+      "hotei",
+      "fukurokuju",
+      "jurojin"
+     ],
+     "plus": "lecon-seven-gods#4",
+     "flou": 1
+    },
+    {
+     "id": "silla",
+     "nom": "Silla",
+     "xy": [
+      381,
+      1693
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "A kingdom of Korea, across the sea. In the old books the empress Jingu sails here on a great wave. Historians do not believe in her war. A prince of Silla also comes to Japan, looking for his wife.",
+     "h": [
+      "jingu",
+      "red-jewel-wife"
+     ],
+     "p": [
+      "jingu",
+      "ame-no-hiboko",
+      "akaru"
+     ],
+     "plus": "histoire-jingu"
+    },
+    {
+     "id": "sanbe",
+     "nom": "Mount Sanbe",
+     "xy": [
+      281,
+      664
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Omitsuno found his land of Izumo too small. He pulled pieces of other countries over the sea with a rope. This mountain is the stake that holds one end.",
+     "h": [
+      "land-pulling"
+     ],
+     "p": [
+      "omitsuno"
+     ],
+     "plus": "histoire-land-pulling"
+    },
+    {
+     "id": "daisen",
+     "nom": "Mount Daisen",
+     "xy": [
+      887,
+      459
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "The second stake of Omitsuno, the god who pulled the land. The rope is the long tongue of sand that you see on the coast.",
+     "h": [
+      "land-pulling"
+     ],
+     "p": [
+      "omitsuno"
+     ],
+     "plus": "histoire-land-pulling"
+    },
+    {
+     "id": "suga",
+     "nom": "Suga",
+     "xy": [
+      523,
+      504
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "After the serpent, Susanoo builds a palace here for his wife Kushinada. Eight clouds rise, and he makes a poem about them. Tradition calls it the first poem of Japan.",
+     "l": [
+      "serpent"
+     ],
+     "p": [
+      "susanoo",
+      "kushinada"
+     ],
+     "plus": "lecon-serpent#4"
+    },
+    {
+     "id": "orochi",
+     "nom": "The river Hi",
+     "xy": [
+      668,
+      662
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "Chopsticks float down the river, so somebody lives upstream. It is an old couple in tears. A serpent with eight heads is coming to eat their last daughter.",
+     "l": [
+      "serpent"
+     ],
+     "p": [
+      "orochi",
+      "susanoo",
+      "kushinada"
+     ],
+     "plus": "lecon-serpent#2"
+    },
+    {
+     "id": "mihocape",
+     "nom": "Cape Miho",
+     "xy": [
+      719,
+      283
+     ],
+     "k": "eau",
+     "n": 2,
+     "t": "A tiny god, Sukunabikona, arrives here in a boat made from a seed pod. Later, Okuninushi's son Kotoshironushi is fishing at the same place when Heaven asks for the land.",
+     "l": [
+      "making-the-land",
+      "giving-the-land",
+      "seven-gods"
+     ],
+     "p": [
+      "sukunabikona",
+      "kotoshironushi",
+      "ebisu"
+     ],
+     "plus": "lecon-making-the-land#2"
+    },
+    {
+     "id": "yomi",
+     "nom": "The slope of Yomi",
+     "xy": [
+      651,
+      407
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "The Kojiki gives an address for the gate of the dead: this slope, in Izumo. Izanagi closed it with a rock so big that a thousand men could not move it.",
+     "m": "yomi",
+     "l": [
+      "yomi",
+      "trials"
+     ],
+     "p": [
+      "izanagi",
+      "izanami"
+     ],
+     "plus": "lecon-yomi#4"
+    },
+    {
+     "id": "ibuki",
+     "nom": "Mount Ibuki",
+     "xy": [
+      3231,
+      2244
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "Yamato Takeru climbs this mountain without his sword and laughs at a white boar. It is the god of the mountain, who sends a storm of ice.",
+     "l": [
+      "yamato-takeru"
+     ],
+     "p": [
+      "yamato-takeru"
+     ],
+     "plus": "lecon-yamato-takeru#4"
+    },
+    {
+     "id": "nobono",
+     "nom": "The moor of Nobo",
+     "xy": [
+      3266,
+      2575
+     ],
+     "k": "tombe",
+     "n": 2,
+     "t": "Yamato Takeru dies here, singing of his home. A great white bird rises from his tomb and flies towards the sea.",
+     "l": [
+      "yamato-takeru"
+     ],
+     "p": [
+      "yamato-takeru"
+     ],
+     "plus": "lecon-yamato-takeru#4"
+    },
+    {
+     "id": "kurama",
+     "nom": "Mount Kurama",
+     "xy": [
+      2823,
+      2375
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "The home of Sojobo, king of the tengu. The story says that he taught the young Yoshitsune to fight, at night, among the roots of the cedars.",
+     "l": [
+      "tengu",
+      "yoshitsune"
+     ],
+     "p": [
+      "sojobo",
+      "tengu",
+      "yoshitsune"
+     ],
+     "plus": "lecon-tengu#4"
+    },
+    {
+     "id": "hiei",
+     "nom": "Mount Hiei",
+     "xy": [
+      2967,
+      2449
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "A great Buddhist monastery, to the north-east of Kyoto, the side from which demons come. Benkei was a monk here. He stole the bell of a rival temple, and the bell wanted to go home.",
+     "l": [
+      "oni"
+     ],
+     "h": [
+      "benkei-bell"
+     ],
+     "p": [
+      "benkei"
+     ],
+     "plus": "histoire-benkei-bell"
+    },
+    {
+     "id": "fushimi",
+     "nom": "Fushimi Inari",
+     "xy": [
+      2884,
+      2641
+     ],
+     "k": "temple",
+     "n": 1,
+     "t": "The first shrine of Inari, kami of rice. Thousands of red gates climb the hill, each one given by a person or a company. White foxes keep watch.",
+     "l": [
+      "fox-messengers"
+     ],
+     "p": [
+      "inari",
+      "kitsune",
+      "hata-no-irogu",
+      "ukanomitama"
+     ],
+     "plus": "lecon-fox-messengers#2"
+    },
+    {
+     "id": "mikami",
+     "nom": "Lake Biwa and Mount Mikami",
+     "xy": [
+      3093,
+      2514
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "The largest lake of Japan. The people of the dragon king live under it, and a centipede as long as a mountain is eating them. Hidesato has three arrows.",
+     "h": [
+      "bag-of-rice"
+     ],
+     "p": [
+      "hidesato"
+     ],
+     "plus": "histoire-bag-of-rice"
+    },
+    {
+     "id": "sumiyoshi",
+     "nom": "Sumiyoshi",
+     "xy": [
+      2720,
+      2714
+     ],
+     "k": "temple",
+     "n": 2,
+     "t": "A shrine for sailors, near Osaka. One of the two old pines grew here. An old couple also prayed here for a child, and received Issun-boshi, who was as small as a finger.",
+     "h": [
+      "takasago-pines",
+      "one-inch-boy"
+     ],
+     "p": [
+      "jo-and-uba",
+      "issun-boshi"
+     ],
+     "plus": "histoire-one-inch-boy"
+    },
+    {
+     "id": "sakai",
+     "nom": "Sakai",
+     "xy": [
+      2697,
+      2865
+     ],
+     "k": "tombe",
+     "n": 1,
+     "t": "A hill in the shape of a keyhole, about 500 metres long, with water around it. This is the largest tomb of Japan. It carries the name of the emperor Nintoku, who looked for the smoke of his people's kitchens.",
+     "h": [
+      "smoke-of-nintoku"
+     ],
+     "p": [
+      "nintoku"
+     ],
+     "plus": "histoire-smoke-of-nintoku"
+    },
+    {
+     "id": "shinoda",
+     "nom": "The forest of Shinoda",
+     "xy": [
+      2761,
+      2978
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "Kuzunoha was a fox who married a man here. When her child saw her true shape, she wrote a poem on the paper door and left. The child became Abe no Seimei, the great diviner.",
+     "l": [
+      "shape-shifters"
+     ],
+     "h": [
+      "kuzunoha"
+     ],
+     "p": [
+      "kuzunoha-fox",
+      "abe-no-seimei",
+      "kitsune"
+     ],
+     "plus": "histoire-kuzunoha"
+    },
+    {
+     "id": "katsuragi",
+     "nom": "Mount Katsuragi",
+     "xy": [
+      2864,
+      2901
+     ],
+     "k": "temple",
+     "n": 3,
+     "t": "The emperor Yuryaku climbs this mountain and sees another emperor, with the same clothes and the same men. It is Hitokotonushi, the god of the single word.",
+     "h": [
+      "one-word-god"
+     ],
+     "p": [
+      "yuryaku",
+      "hitokotonushi"
+     ],
+     "plus": "histoire-one-word-god"
+    },
+    {
+     "id": "yoshino",
+     "nom": "Yoshino",
+     "xy": [
+      3060,
+      3003
+     ],
+     "k": "monde",
+     "n": 2,
+     "t": "Mountains famous for their cherry trees. Yoshitsune and Shizuka hide here in the snow, and here they say goodbye.",
+     "h": [
+      "shizuka"
+     ],
+     "p": [
+      "shizuka-gozen",
+      "yoshitsune"
+     ],
+     "plus": "histoire-shizuka"
+    },
+    {
+     "id": "awaji",
+     "nom": "Awaji",
+     "xy": [
+      2429,
+      2875
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "In the Kojiki this is the first island born to Izanagi and Izanami after the marriage that went right. Seven others follow, and together they are Japan.",
+     "l": [
+      "islands"
+     ],
+     "p": [
+      "izanagi",
+      "izanami",
+      "hiruko"
+     ],
+     "plus": "lecon-islands#4"
+    }
+   ],
+   "voyages": [
+    {
+     "id": "jimmu",
+     "nom": "Jimmu goes east",
+     "c": "#f2c14e",
+     "note": "From the Kojiki. Historians treat this journey as a legend. The sea road follows the Inland Sea.",
+     "e": [
+      {
+       "l": "takachiho",
+       "xy": [
+        881,
+        2604
+       ],
+       "t": "\"Where should we live to rule in peace?\" asks Jimmu. He leaves the land where his great-grandfather came down from Heaven."
+      },
+      {
+       "xy": [
+        1440,
+        2085
+       ],
+       "t": "The boats follow the Inland Sea for years. A god on a turtle comes to guide them.",
+       "via": [
+        [
+         1000,
+         2480
+        ],
+        [
+         1075,
+         2330
+        ],
+        [
+         1130,
+         2130
+        ],
+        [
+         1290,
+         2100
+        ]
+       ]
+      },
+      {
+       "xy": [
+        1850,
+        2090
+       ],
+       "t": "They land near today's Osaka and are beaten. An arrow hits Itsuse, the eldest brother. \"We fought facing the sun,\" he says.",
+       "via": [
+        [
+         1600,
+         2060
+        ],
+        [
+         1760,
+         2110
+        ]
+       ]
+      },
+      {
+       "l": "kumano",
+       "xy": [
+        1962,
+        2286
+       ],
+       "t": "They sail around the land. A bear puts the whole army to sleep, and a sword from Heaven wakes it.",
+       "via": [
+        [
+         1790,
+         2160
+        ],
+        [
+         1745,
+         2280
+        ],
+        [
+         1850,
+         2390
+        ],
+        [
+         2010,
+         2370
+        ]
+       ]
+      },
+      {
+       "l": "yoshino",
+       "xy": [
+        3060,
+        3003
+       ],
+       "t": "The crow Yatagarasu shows the way through the mountains."
+      },
+      {
+       "l": "kashihara",
+       "xy": [
+        2951,
+        2781
+       ],
+       "t": "After a last battle, Jimmu builds his palace. Tradition calls him the first emperor."
+      }
+     ]
+    },
+    {
+     "id": "yamato-takeru",
+     "nom": "The road of Yamato Takeru",
+     "c": "#8fd3f4",
+     "note": "From the Kojiki. The old books do not always give exact places, so the road is approximate.",
+     "e": [
+      {
+       "xy": [
+        760,
+        2700
+       ],
+       "t": "The prince is sent to the south of Kyushu, alone, against the Kumaso brothers. He enters their feast dressed as a girl."
+      },
+      {
+       "l": "ise",
+       "xy": [
+        3386,
+        2868
+       ],
+       "t": "His father sends him away again at once. At Ise his aunt gives him a sword and a small bag."
+      },
+      {
+       "xy": [
+        2560,
+        1905
+       ],
+       "t": "Enemies set fire to the grass around him. He cuts it with the sword, which becomes Kusanagi, \"the grass cutter\"."
+      },
+      {
+       "xy": [
+        2935,
+        1905
+       ],
+       "t": "A storm stops the ship. His wife, Ototachibana, gives herself to the sea in his place."
+      },
+      {
+       "l": "ibuki",
+       "xy": [
+        3231,
+        2244
+       ],
+       "t": "He leaves his sword behind and insults the god of the mountain."
+      },
+      {
+       "l": "nobono",
+       "xy": [
+        3266,
+        2575
+       ],
+       "t": "He dies far from home. A white bird flies up from the tomb."
+      }
+     ]
+    },
+    {
+     "id": "yoshitsune",
+     "nom": "The rise and fall of Yoshitsune",
+     "c": "#f08fa8",
+     "note": "Yoshitsune really lived (1159-1189). The tengu, the duel on the bridge and the gate are legends that grew around him.",
+     "e": [
+      {
+       "l": "kurama",
+       "xy": [
+        2823,
+        2375
+       ],
+       "t": "The boy learns to fight from the king of the tengu."
+      },
+      {
+       "l": "kyoto",
+       "xy": [
+        2827,
+        2504
+       ],
+       "t": "On a bridge of the capital he beats the giant Benkei, who becomes his friend for life."
+      },
+      {
+       "l": "yashima",
+       "xy": [
+        1554,
+        2160
+       ],
+       "t": "Now a general, he attacks the Taira by land and drives them to their boats."
+      },
+      {
+       "l": "dannoura",
+       "xy": [
+        799,
+        2141
+       ],
+       "t": "The last battle, in 1185. The Taira are destroyed.",
+       "via": [
+        [
+         1440,
+         2085
+        ],
+        [
+         1290,
+         2100
+        ],
+        [
+         1130,
+         2130
+        ],
+        [
+         960,
+         2140
+        ]
+       ]
+      },
+      {
+       "l": "yoshino",
+       "xy": [
+        3060,
+        3003
+       ],
+       "t": "His brother turns against him. He hides in the snow with Shizuka, then has to leave her."
+      },
+      {
+       "l": "ataka",
+       "xy": [
+        2053,
+        1524
+       ],
+       "t": "Benkei beats him at the gate, to save him."
+      },
+      {
+       "l": "hiraizumi",
+       "xy": [
+        3179,
+        756
+       ],
+       "t": "Betrayed, he dies here. People loved him too much to believe it.",
+       "via": [
+        [
+         2300,
+         1330
+        ],
+        [
+         2700,
+         1130
+        ],
+        [
+         2950,
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "okuninushi",
+     "nom": "Okuninushi, builder of the land",
+     "c": "#9ee0a0",
+     "note": "From the Kojiki. The Land of Roots is on the other map: here you see the slope that leads out of it.",
+     "e": [
+      {
+       "l": "inaba",
+       "xy": [
+        1250,
+        335
+       ],
+       "t": "He heals the white hare, who promises him the princess."
+      },
+      {
+       "l": "yomi",
+       "xy": [
+        651,
+        407
+       ],
+       "t": "His brothers have killed him twice. He escapes from the Land of Roots by this slope, with Suseri on his back."
+      },
+      {
+       "l": "mihocape",
+       "xy": [
+        719,
+        283
+       ],
+       "t": "A tiny god arrives on the waves and helps him to build the country."
+      },
+      {
+       "l": "koshi",
+       "xy": [
+        2414,
+        1332
+       ],
+       "t": "He sings at the door of princess Nunakawa, far in the north."
+      },
+      {
+       "l": "izumo",
+       "xy": [
+        314,
+        434
+       ],
+       "t": "Heaven wants the land. He gives it up, and asks for a great house."
+      }
+     ]
+    }
+   ],
+   "note": "Real relief. Two golden frames enlarge the land of Izumo and the region of the old capitals. The buildings are far too big, and some places are moved a little so that you can read them. For places known only from stories, the map shows the spot that tradition gives."
+  },
+  {
+   "id": "heavens",
+   "nom": "The Worlds of the Kami",
+   "sous": "From the moon to the Land of Roots",
+   "f": "img/cartes/heavens.jpg",
+   "W": 3000,
+   "H": 4700,
+   "lieux": [
+    {
+     "id": "grotte",
+     "nom": "The Cave of the Sun",
+     "xy": [
+      1500,
+      1635
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "Amaterasu has shut herself in a cave, and the world is dark. Eight million gods meet outside. Uzume dances on a tub, everyone laughs, the sun looks out, and strong Tajikarao pulls the rock away.",
+     "m": "takamagahara",
+     "l": [
+      "rock-cave"
+     ],
+     "p": [
+      "amaterasu",
+      "uzume",
+      "tajikarao",
+      "omoikane",
+      "ishikoridome"
+     ],
+     "plus": "lecon-rock-cave#4"
+    },
+    {
+     "id": "tissage",
+     "nom": "The Weaving Hall",
+     "xy": [
+      560,
+      1590
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "The house where Amaterasu's women weave the clothes of the gods. Susanoo breaks the roof and throws in a horse without its skin. This is what drives the sun into her cave.",
+     "m": "takamagahara",
+     "l": [
+      "rock-cave"
+     ],
+     "p": [
+      "amaterasu",
+      "susanoo"
+     ],
+     "plus": "lecon-rock-cave#1"
+    },
+    {
+     "id": "riviere",
+     "nom": "The Quiet River of Heaven",
+     "xy": [
+      2430,
+      1640
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "The gods hold their meetings on this bank. Here Amaterasu and Susanoo stand on the two sides and make children from a sword and from jewels, to know if he tells the truth.",
+     "m": "takamagahara",
+     "l": [
+      "three-children",
+      "rock-cave"
+     ],
+     "h": [
+      "oath-of-children"
+     ],
+     "p": [
+      "amaterasu",
+      "susanoo",
+      "oshihomimi",
+      "omoikane"
+     ],
+     "plus": "histoire-oath-of-children"
+    },
+    {
+     "id": "lune",
+     "nom": "The Capital of the Moon",
+     "xy": [
+      2270,
+      770
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The home of Kaguya, where nobody grows old and nobody is sad. The hare who pounds rice cakes on the moon comes from another tale. Tsukuyomi, the moon god of the old books, has his own story, and no palace is described for him.",
+     "m": "moon",
+     "l": [
+      "kaguya",
+      "three-children"
+     ],
+     "h": [
+      "moon-and-food"
+     ],
+     "p": [
+      "kaguya",
+      "tsukuyomi"
+     ],
+     "plus": "lecon-kaguya#4"
+    },
+    {
+     "id": "tanabata",
+     "nom": "The Bridge of Birds",
+     "xy": [
+      1000,
+      710
+     ],
+     "k": "eau",
+     "n": 1,
+     "t": "The Milky Way is a river. Orihime, who weaves, lives on one side, and Hikoboshi, who keeps cows, on the other. Once a year birds make a bridge for them. The story came from China.",
+     "l": [
+      "festivals"
+     ],
+     "p": [
+      "orihime",
+      "hikoboshi"
+     ],
+     "plus": "lecon-festivals#3"
+    },
+    {
+     "id": "pont_ciel",
+     "nom": "The Floating Bridge of Heaven",
+     "xy": [
+      770,
+      2150
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "Izanagi and Izanami stand here and stir the sea below with a spear covered in jewels. The salt that falls from its point becomes the first island. Some readers see the rainbow in this bridge. The old books do not say what it was.",
+     "l": [
+      "islands",
+      "grandson"
+     ],
+     "p": [
+      "izanagi",
+      "izanami"
+     ],
+     "plus": "lecon-islands#1"
+    },
+    {
+     "id": "descente",
+     "nom": "The Crossroads of Heaven",
+     "xy": [
+      2300,
+      2125
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "Ninigi comes down with the mirror, the jewel and the sword. A god with a very long nose lights up the crossroads. Only Uzume dares to ask him his name: Sarutahiko, the guide.",
+     "l": [
+      "grandson"
+     ],
+     "p": [
+      "ninigi",
+      "sarutahiko",
+      "uzume"
+     ],
+     "plus": "lecon-grandson#2"
+    },
+    {
+     "id": "onogoro",
+     "nom": "Onogoro",
+     "xy": [
+      790,
+      2715
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The first island, made of salt that hardened by itself. Izanagi and Izanami raise a pillar here, walk around it, and marry. The first time, it goes wrong.",
+     "l": [
+      "islands"
+     ],
+     "p": [
+      "izanagi",
+      "izanami",
+      "hiruko"
+     ],
+     "plus": "lecon-islands#2"
+    },
+    {
+     "id": "roseaux",
+     "nom": "The Land of Reed Plains",
+     "xy": [
+      1590,
+      2825
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "This is our world: Japan, as the gods called it from above. Okuninushi and his tiny friend made it a good place to live. Then the family of the sun came down to rule it.",
+     "m": "ashihara",
+     "l": [
+      "making-the-land",
+      "giving-the-land",
+      "grandson"
+     ],
+     "h": [
+      "first-trees"
+     ],
+     "p": [
+      "okuninushi",
+      "sukunabikona",
+      "ninigi"
+     ],
+     "plus": "lecon-giving-the-land#1"
+    },
+    {
+     "id": "tokoyo",
+     "nom": "Tokoyo",
+     "xy": [
+      285,
+      2545
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "A country beyond the sea where nothing gets old. Tiny Sukunabikona jumped there from a stalk of millet. Tajimamori spent ten years to bring back its golden fruit, and came home too late.",
+     "m": "tokoyo",
+     "l": [
+      "making-the-land"
+     ],
+     "h": [
+      "tajimamori"
+     ],
+     "p": [
+      "sukunabikona",
+      "tajimamori"
+     ],
+     "plus": "histoire-tajimamori"
+    },
+    {
+     "id": "onigashima",
+     "nom": "Onigashima",
+     "xy": [
+      2650,
+      2625
+     ],
+     "k": "monstre",
+     "n": 1,
+     "t": "The island of the oni. Momotaro lands here with a dog, a monkey and a pheasant, and comes home with a cart full of treasure.",
+     "l": [
+      "momotaro",
+      "oni"
+     ],
+     "p": [
+      "momotaro",
+      "oni"
+     ],
+     "plus": "lecon-momotaro#3"
+    },
+    {
+     "id": "ryugu",
+     "nom": "The Dragon Palace",
+     "xy": [
+      800,
+      4405
+     ],
+     "k": "hall",
+     "n": 1,
+     "t": "The palace under the sea. In the old books it belongs to Watatsumi, and Hoori finds a wife and a lost hook in it. In the tale of Urashima, three days here are three hundred years on land.",
+     "m": "ryugu",
+     "l": [
+      "lost-hook",
+      "urashima"
+     ],
+     "h": [
+      "jellyfish"
+     ],
+     "p": [
+      "watatsumi",
+      "toyotama",
+      "hoori",
+      "otohime",
+      "urashima"
+     ],
+     "plus": "lecon-lost-hook#2"
+    },
+    {
+     "id": "tortue",
+     "nom": "The Turtle of Urashima",
+     "xy": [
+      1290,
+      3405
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "\"You saved me. Climb on my back.\" In the oldest version he does not ride on her. They go by boat, and the turtle is the princess herself.",
+     "l": [
+      "urashima"
+     ],
+     "p": [
+      "urashima",
+      "otohime"
+     ],
+     "plus": "lecon-urashima#1"
+    },
+    {
+     "id": "meduse",
+     "nom": "The Jellyfish",
+     "xy": [
+      300,
+      3450
+     ],
+     "k": "bete",
+     "n": 2,
+     "t": "Once it had bones, like any fish. The king of the sea sent it to bring back a monkey, and it talked too much.",
+     "h": [
+      "jellyfish"
+     ],
+     "plus": "histoire-jellyfish"
+    },
+    {
+     "id": "boulder",
+     "nom": "The Rock at the Slope",
+     "xy": [
+      2640,
+      2910
+     ],
+     "k": "portail",
+     "n": 1,
+     "t": "Izanagi blocks the road with a rock. On one side Izanami says: \"Every day I will kill a thousand people.\" On the other he answers: \"Every day a thousand and five hundred will be born.\"",
+     "m": "yomi",
+     "l": [
+      "yomi"
+     ],
+     "p": [
+      "izanagi",
+      "izanami"
+     ],
+     "plus": "lecon-yomi#4"
+    },
+    {
+     "id": "yomi_bas",
+     "nom": "Yomi",
+     "xy": [
+      2290,
+      3715
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "The land of the dead. Izanagi breaks his promise and lights a tooth of his comb. He sees what Izanami has become, with eight gods of thunder on her body. The Ugly Women run after him.",
+     "m": "yomi",
+     "l": [
+      "yomi"
+     ],
+     "p": [
+      "izanagi",
+      "izanami",
+      "ugly-women-of-yomi"
+     ],
+     "plus": "lecon-yomi#2"
+    },
+    {
+     "id": "racines",
+     "nom": "The Land of Roots",
+     "xy": [
+      2290,
+      4490
+     ],
+     "k": "monde",
+     "n": 1,
+     "t": "Susanoo rules here in the end. Okuninushi sleeps in a room full of snakes, then one full of centipedes, and stands in a burning field. Suseri helps him, and they run away with the old god's sword, bow and harp.",
+     "m": "roots",
+     "l": [
+      "trials"
+     ],
+     "p": [
+      "susanoo",
+      "okuninushi",
+      "suseri"
+     ],
+     "plus": "lecon-trials#2"
+    }
+   ],
+   "voyages": [
+    {
+     "id": "couple",
+     "nom": "Izanagi and Izanami",
+     "c": "#f2c14e",
+     "note": "From the Kojiki.",
+     "e": [
+      {
+       "l": "pont_ciel",
+       "xy": [
+        770,
+        2150
+       ],
+       "t": "The couple stir the sea with a spear."
+      },
+      {
+       "l": "onogoro",
+       "xy": [
+        790,
+        2715
+       ],
+       "t": "They marry on the first island. Their children are the islands and the gods."
+      },
+      {
+       "l": "yomi_bas",
+       "xy": [
+        2290,
+        3715
+       ],
+       "t": "Izanami dies giving birth to fire. Izanagi follows her among the dead, and looks at her.",
+       "via": [
+        [
+         1230,
+         2560
+        ],
+        [
+         2150,
+         2820
+        ],
+        [
+         2700,
+         2900
+        ],
+        [
+         2790,
+         2990
+        ],
+        [
+         2640,
+         3180
+        ]
+       ]
+      },
+      {
+       "l": "boulder",
+       "xy": [
+        2640,
+        2910
+       ],
+       "t": "He runs up the slope and closes it for ever.",
+       "via": [
+        [
+         2560,
+         3250
+        ],
+        [
+         2740,
+         3090
+        ],
+        [
+         2790,
+         2990
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "susanoo",
+     "nom": "The fall of Susanoo",
+     "c": "#8fd3f4",
+     "note": "From the Kojiki. He was meant to rule the sea.",
+     "e": [
+      {
+       "l": "riviere",
+       "xy": [
+        2430,
+        1640
+       ],
+       "t": "He says that he comes in peace. They test his word at the river, and he believes that he has won."
+      },
+      {
+       "l": "tissage",
+       "xy": [
+        560,
+        1590
+       ],
+       "t": "He goes mad with joy and wrecks his sister's house."
+      },
+      {
+       "l": "grotte",
+       "xy": [
+        1500,
+        1635
+       ],
+       "t": "The sun hides. When she is back, the gods throw him out of Heaven."
+      },
+      {
+       "l": "roseaux",
+       "xy": [
+        1590,
+        2825
+       ],
+       "t": "On earth he kills the serpent and finds a sword in its tail.",
+       "via": [
+        [
+         1560,
+         2050
+        ]
+       ]
+      },
+      {
+       "l": "racines",
+       "xy": [
+        2290,
+        4490
+       ],
+       "t": "At last he goes to the Land of Roots, his mother's country, as he had always wanted.",
+       "via": [
+        [
+         2150,
+         2820
+        ],
+        [
+         2700,
+         2900
+        ],
+        [
+         2840,
+         3150
+        ],
+        [
+         2900,
+         3700
+        ],
+        [
+         2760,
+         4050
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "descent",
+     "nom": "From Heaven to the sea",
+     "c": "#f08fa8",
+     "note": "From the Kojiki. The road from the grandson of the sun to the grandfather of the first emperor.",
+     "e": [
+      {
+       "l": "grotte",
+       "xy": [
+        1500,
+        1635
+       ],
+       "t": "Amaterasu gives her grandson the mirror that brought her out of the cave."
+      },
+      {
+       "l": "descente",
+       "xy": [
+        2300,
+        2125
+       ],
+       "t": "A stranger with a long nose is waiting on the road."
+      },
+      {
+       "l": "roseaux",
+       "xy": [
+        1590,
+        2825
+       ],
+       "t": "Ninigi lands and marries the princess of the blossoms."
+      },
+      {
+       "l": "ryugu",
+       "xy": [
+        800,
+        4405
+       ],
+       "t": "His son Hoori goes down to the palace of the sea, to find a lost hook. He stays three years.",
+       "via": [
+        [
+         1290,
+         2850
+        ],
+        [
+         1180,
+         3300
+        ]
+       ]
+      },
+      {
+       "l": "roseaux",
+       "xy": [
+        1590,
+        2825
+       ],
+       "t": "He comes back with two jewels that command the tide.",
+       "via": [
+        [
+         1180,
+         3300
+        ],
+        [
+         1290,
+         2850
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "urashima",
+     "nom": "Three days, three hundred years",
+     "c": "#9ee0a0",
+     "note": "The version that children know today.",
+     "e": [
+      {
+       "l": "roseaux",
+       "xy": [
+        1590,
+        2825
+       ],
+       "t": "A fisherman saves a small turtle."
+      },
+      {
+       "l": "tortue",
+       "xy": [
+        1290,
+        3405
+       ],
+       "t": "The next day a great turtle comes to thank him.",
+       "via": [
+        [
+         1320,
+         2870
+        ]
+       ]
+      },
+      {
+       "l": "ryugu",
+       "xy": [
+        800,
+        4405
+       ],
+       "t": "Princess Otohime receives him. He thinks that he stays for three days."
+      },
+      {
+       "l": "roseaux",
+       "xy": [
+        1590,
+        2825
+       ],
+       "t": "Nobody knows him any more. He opens the box, and all his years come out.",
+       "via": [
+        [
+         1290,
+         3330
+        ],
+        [
+         1320,
+         2870
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "No old text gives a map of these worlds. The Kojiki speaks of a plain above, a land of reeds in the middle, a sea, and a dark land below. The Moon palace, the Bridge of Birds and Onigashima come from later tales. The layout is an artist's choice."
+  }
+ ]
+}

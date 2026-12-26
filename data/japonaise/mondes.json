@@ -1,1 +1,163 @@
-[]
+[
+ {
+  "id": "takamagahara",
+  "nom": "The High Plain of Heaven",
+  "nom_norrois": "Takamagahara",
+  "niveau": "haut",
+  "habitants": "Amaterasu and the gods of Heaven",
+  "description": "It is a country, not a palace on a cloud. There are rice fields, a river, a weaving house and a cave. **Amaterasu**, goddess of the sun, rules it, but she does not decide alone. When there is a problem, the gods meet on the bank of the river and talk.\n\nThe first gods of all appeared here, and hid at once.",
+  "personnages": [
+   "amaterasu",
+   "takamimusubi",
+   "omoikane",
+   "uzume",
+   "tajikarao",
+   "ishikoridome",
+   "minakanushi"
+  ],
+  "lieux": [
+   "The Quiet River of Heaven",
+   "The Weaving Hall",
+   "The Cave of the Sun"
+  ],
+  "fiction": [],
+  "plus": {
+   "1": "lecon-heaven-and-earth#2"
+  }
+ },
+ {
+  "id": "moon",
+  "nom": "The Capital of the Moon",
+  "nom_norrois": "Tsuki no Miyako",
+  "niveau": "haut",
+  "habitants": "The people of the Moon",
+  "description": "In the **Tale of the Bamboo Cutter**, written around 900, the moon is a city. Its people do not grow old and have no worries. They also have no memory of love: when **Kaguya** puts on the robe of feathers, she forgets the parents who raised her.\n\nThe older books know a moon god, **Tsukuyomi**, but they say nothing of a city.",
+  "personnages": [
+   "kaguya",
+   "tsukuyomi"
+  ],
+  "lieux": [
+   "The palace of Kaguya",
+   "The hare who pounds rice cakes"
+  ],
+  "fiction": [],
+  "plus": {
+   "0": "lecon-kaguya#4"
+  }
+ },
+ {
+  "id": "ashihara",
+  "nom": "The Central Land of Reed Plains",
+  "nom_norrois": "Ashihara no Nakatsukuni",
+  "niveau": "milieu",
+  "habitants": "Human beings, the gods of the land, and monsters",
+  "description": "This is the earth, between Heaven above and the dark land below. In the old books it is above all Japan. The name speaks of tall reeds, the kind of wet land where rice can grow.\n\nIts gods are called **the gods of the land**. **Okuninushi** is the greatest of them. One day Heaven sends messengers: the land must go to the family of the sun.",
+  "personnages": [
+   "okuninushi",
+   "sukunabikona",
+   "kushinada",
+   "oyamatsumi",
+   "ninigi",
+   "sarutahiko"
+  ],
+  "lieux": [
+   "Izumo",
+   "Takachiho",
+   "Mount Miwa"
+  ],
+  "fiction": [],
+  "plus": {
+   "1": "lecon-giving-the-land#1"
+  }
+ },
+ {
+  "id": "ryugu",
+  "nom": "The Palace under the Sea",
+  "nom_norrois": "Ryugu",
+  "niveau": "bas",
+  "habitants": "The god of the sea, his daughters, the fish and the dragons",
+  "description": "In the Kojiki it is the house of **Watatsumi**, god of the sea, and it shines like fish scales. Later tales call it **Ryugu**, the Palace of the Dragon, and give it a king of dragons, an idea that came from China and India.\n\nTwo men go there and marry a princess: **Hoori** and **Urashima**. Both want to go home in the end. Both receive a gift, and a warning.",
+  "personnages": [
+   "watatsumi",
+   "toyotama",
+   "tamayori",
+   "hoori",
+   "otohime",
+   "urashima"
+  ],
+  "lieux": [
+   "The well under the tree",
+   "The rooms of the four seasons"
+  ],
+  "fiction": [],
+  "plus": {
+   "1": "lecon-urashima#2"
+  }
+ },
+ {
+  "id": "tokoyo",
+  "nom": "Tokoyo, the Land That Does Not Change",
+  "nom_norrois": "Tokoyo no Kuni",
+  "niveau": "milieu",
+  "habitants": "Those who never grow old",
+  "description": "A country far beyond the sea. Nobody gets old there, and its trees always carry fruit. In later times people mixed it with **Horai**, the island of the immortals in Chinese stories.\n\nThe small god **Sukunabikona** went there. **Tajimamori** went too, to bring a golden fruit to his emperor. It took him ten years.",
+  "personnages": [
+   "sukunabikona",
+   "tajimamori"
+  ],
+  "lieux": [
+   "The orange tree",
+   "The mountain of Horai"
+  ],
+  "fiction": [],
+  "plus": {
+   "1": "histoire-tajimamori"
+  }
+ },
+ {
+  "id": "yomi",
+  "nom": "Yomi",
+  "nom_norrois": "Yomi no Kuni",
+  "niveau": "bas",
+  "habitants": "Izanami, the Ugly Women, the gods of thunder",
+  "description": "The land of the dead. It is dark and dirty, but nobody is judged or punished there. If you eat its food, you belong to it. That is why **Izanami** cannot simply come home.\n\nIts gate is a slope in Izumo, closed by a rock. Heavens and hells with judges came later, with Buddhism.",
+  "personnages": [
+   "izanami",
+   "izanagi",
+   "ugly-women-of-yomi",
+   "kagutsuchi"
+  ],
+  "lieux": [
+   "The slope of Yomi",
+   "The rock",
+   "The hall of Izanami"
+  ],
+  "fiction": [],
+  "plus": {
+   "0": "lecon-yomi#1",
+   "1": "lecon-yomi#4"
+  }
+ },
+ {
+  "id": "roots",
+  "nom": "The Land of Roots",
+  "nom_norrois": "Ne no Kuni",
+  "niveau": "bas",
+  "habitants": "Susanoo and his daughter Suseri",
+  "description": "**Susanoo** wept for this land when he was young, because it was his mother's. In the end he rules it. When **Okuninushi** arrives, he finds an old, dangerous father-in-law with centipedes in his hair.\n\nIs it the same place as Yomi? The Kojiki uses two names, but the way out is the same slope. Scholars still discuss it.",
+  "personnages": [
+   "susanoo",
+   "suseri",
+   "okuninushi"
+  ],
+  "lieux": [
+   "The room of snakes",
+   "The burning field",
+   "The hall of Susanoo"
+  ],
+  "fiction": [],
+  "plus": {
+   "0": "lecon-trials#2"
+  }
+ }
+]

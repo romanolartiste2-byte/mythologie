@@ -1,1 +1,243 @@
-[]
+[
+ {
+  "id": "first-gods",
+  "titre": "The gods who hide",
+  "texte": "Heaven and earth begin. Three gods appear on the High Plain of Heaven, alone, and hide at once. Below, the earth is young and floats like oil on water. The first of the three is **Minakanushi**, \"Lord of the Middle of Heaven\". No story is told about him.",
+  "lecon": "heaven-and-earth",
+  "plus": {
+   "0": "lecon-heaven-and-earth#2"
+  }
+ },
+ {
+  "id": "spear",
+  "titre": "A spear in the sea",
+  "texte": "**Izanagi** and **Izanami**, a brother and a sister, receive an order: make this land solid. They stir the sea with a spear. The drops of salt become the first island. They marry there, and their children are the eight islands of Japan.",
+  "lecon": "islands",
+  "plus": {
+   "0": "lecon-islands#1"
+  }
+ },
+ {
+  "id": "yomi",
+  "titre": "The rock between the living and the dead",
+  "texte": "Izanami dies when she gives birth to **Kagutsuchi**, the god of fire. Izanagi goes to look for her in **Yomi**, the land of the dead, and sees her body. He runs away and shuts the road with a rock. From now on people die every day, and more are born.",
+  "lecon": "yomi",
+  "plus": {
+   "0": "lecon-yomi#4"
+  }
+ },
+ {
+  "id": "three-children",
+  "titre": "Sun, moon and storm",
+  "texte": "Izanagi washes off the dirt of death. From his left eye comes **Amaterasu**, the sun. From his right eye comes **Tsukuyomi**, the moon. From his nose comes **Susanoo**, the storm, who does nothing but cry.",
+  "lecon": "three-children",
+  "plus": {
+   "0": "lecon-three-children#1"
+  }
+ },
+ {
+  "id": "moon-leaves",
+  "titre": "Why the sun and moon live apart",
+  "texte": "The moon god visits **Ukemochi**, a goddess of food, and kills her because he finds her food disgusting. His sister the sun never wants to see him again. Rice, beans and silk are born from the dead goddess. Only the Nihon Shoki tells it this way.",
+  "lecon": "three-children",
+  "plus": {
+   "0": "histoire-moon-and-food"
+  }
+ },
+ {
+  "id": "cave",
+  "titre": "The world goes dark",
+  "texte": "Susanoo destroys his sister's fields and her weaving house. Amaterasu shuts herself in a cave. The gods bring her out with a mirror, a dance and a great laugh. Susanoo is thrown out of Heaven.",
+  "lecon": "rock-cave",
+  "plus": {
+   "0": "lecon-rock-cave#3"
+  }
+ },
+ {
+  "id": "serpent",
+  "titre": "Eight heads, eight barrels",
+  "texte": "On earth, Susanoo meets an old couple whose last daughter will be eaten by **Orochi**, a serpent with eight heads. He makes the monster drunk and cuts it into pieces. In its tail he finds a sword, and gives it to his sister.",
+  "lecon": "serpent",
+  "plus": {
+   "0": "lecon-serpent#3"
+  }
+ },
+ {
+  "id": "hare",
+  "titre": "The kindest of eighty brothers",
+  "texte": "**Okuninushi** carries the bags of his brothers. He is the only one who helps a hare without skin. His brothers kill him twice, and he comes back twice. He then passes the tests of Susanoo and marries his daughter **Suseri**.",
+  "lecon": "white-hare",
+  "plus": {
+   "0": "lecon-trials#4"
+  }
+ },
+ {
+  "id": "building",
+  "titre": "Two gods build the country",
+  "texte": "Okuninushi and a god as small as a thumb, **Sukunabikona**, travel together and make the land good to live in. They find remedies for the sick. Then the little god jumps from a stalk of millet and disappears.",
+  "lecon": "making-the-land",
+  "plus": {
+   "0": "lecon-making-the-land#3"
+  }
+ },
+ {
+  "id": "giving",
+  "titre": "The land changes hands",
+  "texte": "Heaven says that the land belongs to the family of the sun. **Takemikazuchi**, god of thunder, sits on the point of his sword and asks for an answer. Okuninushi gives up the land. He receives the great shrine of Izumo.",
+  "lecon": "giving-the-land",
+  "plus": {
+   "0": "lecon-giving-the-land#2"
+  }
+ },
+ {
+  "id": "descent",
+  "titre": "The grandson of the sun",
+  "texte": "**Ninigi** comes down on Mount Takachiho with a mirror, a jewel and a sword. He marries the princess of the blossoms and refuses her sister, the Rock. So his family will be beautiful, and will die.",
+  "lecon": "grandson",
+  "plus": {
+   "0": "lecon-blossom-and-rock#2"
+  }
+ },
+ {
+  "id": "hook",
+  "titre": "A hook at the bottom of the sea",
+  "texte": "Two sons of Ninigi quarrel about a fish-hook. **Hoori**, the younger, goes to the palace under the sea and marries **Toyotama**, the daughter of the sea god. Their grandson will be the first emperor.",
+  "lecon": "lost-hook",
+  "plus": {
+   "0": "lecon-lost-hook#2"
+  }
+ },
+ {
+  "id": "jimmu",
+  "titre": "660 BC, says the legend: the first emperor",
+  "texte": "**Jimmu** leaves Kyushu, follows a giant crow through the mountains, and founds his palace in Yamato. The date was calculated centuries later. At that time, in reality, people in Japan lived in villages.",
+  "lecon": "jimmu",
+  "plus": {
+   "0": "lecon-jimmu#1"
+  }
+ },
+ {
+  "id": "yamato-takeru",
+  "titre": "The prince who could not go home",
+  "texte": "**Yamato Takeru** fights in the west and in the east for a father who is afraid of him. He dies on the road and becomes a white bird. Several real warriors may be hidden behind this one hero.",
+  "lecon": "yamato-takeru",
+  "plus": {
+   "0": "lecon-yamato-takeru#4"
+  }
+ },
+ {
+  "id": "tombs",
+  "titre": "Around 250 to 600: the great tombs",
+  "texte": "Now the ground itself speaks. Kings are buried under huge hills in the shape of a keyhole, with clay figures around them. The largest carries the name of the emperor **Nintoku**. The legend of the first sumo match explains why the figures are made of clay.",
+  "plus": {
+   "0": "histoire-smoke-of-nintoku"
+  }
+ },
+ {
+  "id": "buddhism",
+  "titre": "In the 500s: the Buddha arrives",
+  "texte": "Monks, books and statues come from Korea and China. Buddhism is a religion that began in India. It does not replace the kami. For more than a thousand years, people in Japan pray to both, often in the same place.",
+  "lecon": "seven-gods",
+  "plus": {
+   "0": "lecon-seven-gods#2"
+  }
+ },
+ {
+  "id": "books",
+  "titre": "712 and 720: the myths are written down",
+  "texte": "The court orders two books: the **Kojiki**, \"Record of Ancient Matters\", and the **Nihon Shoki**, \"Chronicles of Japan\". Everything you have read so far on this page comes from them. They also had a purpose: to show that the emperors come from the sun.",
+  "lecon": "heaven-and-earth",
+  "plus": {
+   "0": "lecon-grandson#3"
+  }
+ },
+ {
+  "id": "kaguya",
+  "titre": "Around 900: the oldest tale",
+  "texte": "Kyoto has been the capital since 794. Somebody writes the story of **Kaguya**, a tiny girl found in a bamboo. She refuses five lords and an emperor, and goes home to the moon.",
+  "lecon": "kaguya",
+  "plus": {
+   "0": "lecon-kaguya#1"
+  }
+ },
+ {
+  "id": "tenjin",
+  "titre": "930: lightning on the palace",
+  "texte": "The scholar **Michizane** has died in exile in 903. Then lightning strikes the palace and kills his enemies. The court is terrified, and makes him a god. This is **Tenjin**. Students still pray to him before exams.",
+  "lecon": "tenjin",
+  "plus": {
+   "0": "lecon-tenjin#3"
+  }
+ },
+ {
+  "id": "raiko",
+  "titre": "Around 1000: the hunter of demons",
+  "texte": "**Raiko** really lived, and died in 1021. Three hundred years later, storytellers send him to Mount Oe to cut off the head of **Shuten-doji**, king of the oni.",
+  "lecon": "raiko",
+  "plus": {
+   "0": "lecon-raiko#3"
+  }
+ },
+ {
+  "id": "dannoura",
+  "titre": "1185: the end of the Taira",
+  "texte": "Two families of warriors fight for Japan. At **Dan-no-ura** the Taira lose, and their child emperor drowns with them. Their ghosts will come to a blind singer, **Hoichi**, to hear their own story.",
+  "lecon": "hoichi",
+  "plus": {
+   "0": "lecon-hoichi#2"
+  }
+ },
+ {
+  "id": "yoshitsune",
+  "titre": "1189: the hero everybody loves",
+  "texte": "**Yoshitsune** won the war for his brother, and his brother has him hunted down. His friend **Benkei** dies standing. In 1192 the brother, **Yoritomo**, becomes shogun, the chief of the warriors. They will rule for almost seven hundred years.",
+  "lecon": "yoshitsune",
+  "plus": {
+   "0": "lecon-yoshitsune#5"
+  }
+ },
+ {
+  "id": "parade",
+  "titre": "The 1300s to the 1500s: monsters in pictures",
+  "texte": "Artists paint the **Night Parade of a Hundred Demons**. Old umbrellas, sandals and pots walk through the night, angry because someone threw them away.",
+  "lecon": "night-parade",
+  "plus": {
+   "0": "lecon-night-parade#2"
+  }
+ },
+ {
+  "id": "ronin",
+  "titre": "1703: the forty-seven",
+  "texte": "The lord **Asano** had to die because he drew his sword in the castle of the shogun. His samurai, now without a master, wait almost two years, then take revenge. This is history. The theatre turned it into a legend almost at once.",
+  "plus": {
+   "0": "histoire-forty-seven"
+  }
+ },
+ {
+  "id": "sekien",
+  "titre": "1776: a book of monsters",
+  "texte": "**Toriyama Sekien** draws the yokai one by one, each with its name. Before him, many had no fixed face. He also invents a few. The monsters of today's comics and games owe him a lot.",
+  "lecon": "yokai",
+  "plus": {
+   "0": "lecon-yokai#3"
+  }
+ },
+ {
+  "id": "hearn",
+  "titre": "1904: Kwaidan",
+  "texte": "**Lafcadio Hearn**, a writer born in Greece who became a Japanese citizen, publishes old ghost stories in English. The Snow Woman and Hoichi become known all over the world. Many stories in this app follow his versions.",
+  "lecon": "snow-woman",
+  "plus": {
+   "0": "lecon-snow-woman#1"
+  }
+ },
+ {
+  "id": "today",
+  "titre": "Today: still alive",
+  "texte": "These gods are not a closed book. People buy charms before an exam, throw beans at demons in February, and build the shrine of Ise again every twenty years. The next time is planned for 2033.",
+  "lecon": "shrine-gate",
+  "plus": {
+   "0": "lecon-shrine-gate#4"
+  }
+ }
+]
