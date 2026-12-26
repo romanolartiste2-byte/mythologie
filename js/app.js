@@ -34,7 +34,7 @@ const P = id => byId(D.personnages, id);
 const H = id => byId(D.histoires, id);
 const L = id => byId(D.lecons, id);
 const RUNE_PH = 'ᚱᚢᚦᚨᚠᚲᚷᚹᚺᚾᛁᛃ';
-const ph = seed => { const g = MOI().chantier && MOI().prons[seed] ? [...MOI().prons[seed].split('|')[1]][0] : D.runes.length ? D.runes.map(r => r.rune).join('') : MOI().glyphes || RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
+const ph = seed => { const g = MOI().chantier && MOI().prons[String(seed).split(':').pop()] ? [...MOI().prons[String(seed).split(':').pop()].split('|')[1]][0] : D.runes.length ? D.runes.map(r => r.rune).join('') : MOI().glyphes || RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
 const petit = m => m.petit || m.fichier;
