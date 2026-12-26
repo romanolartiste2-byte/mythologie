@@ -147,7 +147,7 @@
   ],
   "groupe": "Island maker",
   "role": "The goddess who gives birth to the islands of Japan",
-  "resume": "**Izanami** means \"the female who invites\". She comes last in the Seven Generations, together with **Izanagi**, and that is no small place: the story of the world really begins with these two.\n\nShe gives birth to the islands of Japan, then to the gods of the sea, the wind, the trees and the mountains.",
+  "resume": "**Izanami** means \"the female who invites\". She comes last in the Seven Generations, together with **Izanagi**, and that is no small place: the story of the world really begins with these two.\n\nShe gives birth to the islands of Japan, then to the gods of the sea, the wind, the trees and the mountains.\n\nThe birth of **Kagutsuchi**, the god of fire, burns her, and she dies. She goes down to **Yomi**, the land of the dead. Izanagi comes to bring her back, but he looks at her although she asked him not to, and he sees a dead body with eight gods of thunder on it. That is why her portrait has two halves: one is alive, the other belongs to Yomi.",
   "attributs": [
    "The islands of Japan",
    "The birth of the gods"
@@ -174,7 +174,9 @@
    "Kojiki, sections 2 to 9"
   ],
   "fiction": [],
-  "plus": {}
+  "plus": {
+   "2": "lecon-yomi#2"
+  }
  },
  {
   "id": "inari",
