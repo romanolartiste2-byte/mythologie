@@ -1,0 +1,52 @@
+{
+ "glossaire": [
+  {
+   "mot": "kami",
+   "original": "神",
+   "pron": "KAH-mee",
+   "sens": "Anything whose power fills people with wonder or fear: a goddess, a mountain, a wolf, a noble."
+  },
+  {
+   "mot": "Kojiki",
+   "original": "古事記",
+   "pron": "KOH-jee-kee",
+   "sens": "\"Record of Ancient Matters\", the oldest book of Japan (712)."
+  },
+  {
+   "mot": "Nihon Shoki",
+   "original": "日本書紀",
+   "pron": "nee-HOHN SHOH-kee",
+   "sens": "\"Chronicles of Japan\", finished in 720. It often gives several versions of one scene."
+  },
+  {
+   "mot": "Shinto",
+   "original": "神道",
+   "pron": "SHEEN-toh",
+   "sens": "\"The way of the kami\", a religion of Japan that is still alive today."
+  },
+  {
+   "mot": "Takamagahara",
+   "original": "高天原",
+   "pron": "tah-kah-mah-gah-HAH-rah",
+   "sens": "The Plain of High Heaven, the land of the gods."
+  },
+  {
+   "mot": "Izanagi",
+   "original": "伊邪那岐",
+   "pron": "ee-zah-NAH-gee",
+   "sens": "\"The male who invites\", who makes the islands with Izanami."
+  },
+  {
+   "mot": "Izanami",
+   "original": "伊邪那美",
+   "pron": "ee-zah-NAH-mee",
+   "sens": "\"The female who invites\", who gives birth to the islands of Japan."
+  },
+  {
+   "mot": "Seven Generations",
+   "original": "神世七代",
+   "pron": "KAH-mee-yoh nah-nah-yoh",
+   "sens": "The early gods of the Kojiki: two single gods, then five pairs."
+  }
+ ]
+}

@@ -114,7 +114,7 @@ function verifRunes() {
   const nouvelles = runesEtat().filter(r => r.ok && !S.runesVues.includes(r.nom));
   if (!nouvelles.length) return;
   nouvelles.forEach(r => S.runesVues.push(r.nom)); save();
-  nouvelles.forEach(r => notif(`${{ nordique: 'Rune', grecque: 'Letter', egyptienne: 'Hieroglyph' }[MYTHO]} unlocked: ${esc(r.rune)} ${esc(r.nom)}`, esc(r.sens || '')));
+  nouvelles.forEach(r => notif(`${{ nordique: 'Rune', grecque: 'Letter', egyptienne: 'Hieroglyph', japonaise: 'Kanji' }[MYTHO]} unlocked: ${esc(r.rune)} ${esc(r.nom)}`, esc(r.sens || '')));
 }
 
 /* ---------- Le Système : niveaux, stats, quêtes du jour (profil commun à toutes les mythologies) ---------- */
@@ -289,7 +289,7 @@ function carteLecon() {
     const xp = ok ? (premiere ? 60 : 20) : 10; gainXP(xp); if (ok) { evt('lecon'); evtSem('lecons'); gagnerMonnaie(premiere ? 15 : 4, true); } verifRunes();
     const next = D.lecons[D.lecons.indexOf(l) + 1];
     h = `<div class="fin-l ${ok ? 'gagne' : ''}"><p class="sys-h">◆ SYSTEM</p><h1>${ok ? 'Lesson cleared' : 'Not cleared yet'}</h1><p class="score">${LE.bons}/${LE.total}</p><p>+${xp} XP${ok ? '' : ` · You need ${Math.ceil(LE.total * 0.75)} correct answers to clear it.`}</p>
-      <div class="suite">${ok ? (next ? `<a class="btn" href="#lecon-${esc(next.id)}">Next: ${esc(next.titre)}</a>` : '<a class="btn" href="#parcours">Back to the map</a>') : `<button class="btn" id="jlRejouer">Try again</button>`}<a class="btn sec" href="#parcours">Map</a></div></div>
+      <div class="suite">${ok ? (next ? `<a class="btn" href="#lecon-${esc(next.id)}">Next: ${esc(next.titre)}</a>` : '<a class="btn" href="#parcours">Back to the path</a>') : `<button class="btn" id="jlRejouer">Try again</button>`}${ok && !next ? '' : '<a class="btn sec" href="#parcours">Path</a>'}</div></div>
       ${l.personnages?.length ? `<h3>Characters</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
       ${l.histoires?.length ? `<h2>Side stories</h2><div class="grille">${l.histoires.map(H).filter(Boolean).map(carteH).join('')}</div>` : ''}
       ${fiction(l)}${surCarte('l', l.id)}${plusLoin('lecon:' + l.id, 'Links and texts')}`;
@@ -429,7 +429,7 @@ function vParcours() {
   const chap = [...new Set(D.lecons.map(l => l.chapitre))];
   let ouvert = true, n = 0;
   const noeud = (cls, href, ico, titre, sous, k) => `<li class="nd ${cls}" style="--x:${Math.round(Math.sin(k * 0.9) * 34)}%"><a ${href ? `href="${href}"` : 'aria-disabled="true"'} class="nd-b">${ico}</a><div class="nd-t"><b>${titre}</b><small>${sous}</small></div></li>`;
-  return `<h1>The path</h1><p class="intro">Clear each lesson to open the next. A guardian waits at the end of every chapter.</p>` +
+  return `<h1>The path</h1><p class="intro">Clear each lesson to open the next. ${CHANTIER() ? `Under construction: ${D.lecons.length} of ${CHANTIER().total} lessons written.` : 'A guardian waits at the end of every chapter.'}</p>` +
     chap.map(c => {
       const ls = D.lecons.filter(l => l.chapitre === c), b = (D.jeu.boss || []).find(x => x.chapitre === c);
       const items = ls.map(l => {
@@ -650,6 +650,8 @@ function vSources() {
   <h2>Videos</h2><p>Educational YouTube videos, embedded with the official player. They belong to their creators. The label ${VULG} marks the videos that do not come from a scholar, a museum or a theatre: they are good introductions, but they may simplify.</p>
   <ul class="sources">${vids.map(v => `<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.titre)}</a> · ${esc(v.chaine)}${CHAINES_PRO.has(v.chaine) ? '' : ' ' + VULG}</li>`).join('')}</ul></article>`;
 }
+/* Mythologie en chantier : seules les pages déjà écrites s'ouvrent (réglage `chantier` de js/mythos/<id>.js) */
+const CHANTIER = () => MOI().chantier, vChantier = () => `<h1>Under construction</h1><p>This page is not ready for ${esc(MYTHOS[MYTHO])} mythology yet. It comes after the lessons. Your cards, games and maps are waiting in the other mythologies.</p><p><a class="btn" href="#parcours">Back to the path</a></p>`;
 const v404 = () => `<h1>Page not found</h1><p><a href="#accueil">Back to home</a></p>`;
 
 /* ---------- Routeur ---------- */
@@ -657,7 +659,8 @@ function route() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'accueil';
   const [, type, id] = h.match(/^(lecon|article|histoire|perso|groupe|gate)-(.+)$/) || [];
   let html, apres;
-  if (type === 'lecon') { html = vLeconJeu(id); apres = carteLecon; }
+  if (CHANTIER() && !CHANTIER().pages.test(h)) html = vChantier();
+  else if (type === 'lecon') { html = vLeconJeu(id); apres = carteLecon; }
   else if (type === 'gate') { html = vGate(id); }
   else if (type === 'article') { html = vLecon(id); apres = () => { const l = L(id), el = document.getElementById('quiz'); if (l?.quiz?.length && el) quiz(el, tirage(l), { fin: (b, ok) => { const st = S.lecons[id] || {}; st.score = Math.max(st.score || 0, b); if (ok) { const nouv = !st.fini; st.fini = true; gainXP(nouv ? 60 : 20); evt('lecon'); evtSem('lecons'); gagnerMonnaie(nouv ? 15 : 4, true); } S.lecons[id] = st; save(); verifRunes(); } }); }; }
   else if (type === 'histoire') { html = vHistoire(id); apres = () => { if (!H(id)) return; if (!S.histoires[id]) { S.histoires[id] = 1; save(); gainXP(30); gagnerMonnaie(8, true); verifRunes(); } evt('histoire'); quizRecit(id); }; }
@@ -674,7 +677,7 @@ function route() {
       parcours: () => { if (Object.values(S.lecons).some(x => x.fini)) (app.querySelector('.nd.courant:not(.boss)') || app.querySelector('.nd.courant'))?.scrollIntoView({ block: 'center' }); }
     }[h] || (h.startsWith('fiche-') ? apresAutre : null);
   }
-  document.documentElement.dataset.vue = /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : /^lecon-/.test(h) ? 'lecon' : '';
+  document.documentElement.dataset.vue = CHANTIER() && !CHANTIER().pages.test(h) ? '' : /^(carte($|-)|epopee-)/.test(h) ? 'atlas' : /^lecon-/.test(h) ? 'lecon' : '';
   app.innerHTML = html;
   navActive(h);
   window.scrollTo(0, 0);

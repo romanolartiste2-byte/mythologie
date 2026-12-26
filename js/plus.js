@@ -250,7 +250,7 @@ app.addEventListener('click', e => { const s = e.target.closest('[data-suite]');
 
 /* ---------- Glossaire ---------- */
 function vGlossaire() {
-  return `<a class="retour" href="#jeux">← Games</a><h1>Glossary</h1><p>${MOI().glossaire}</p><input type="search" id="gloQ" placeholder="Search a word or a meaning" aria-label="Search the glossary"><div id="gloL">${listeGlo('')}</div>`;
+  return `${MOI().chantier ? '' : '<a class="retour" href="#jeux">← Games</a>'}<h1>Glossary</h1><p>${MOI().glossaire}</p><input type="search" id="gloQ" placeholder="Search a word or a meaning" aria-label="Search the glossary"><div id="gloL">${listeGlo('')}</div>`;
 }
 function listeGlo(t) {
   const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), g = (PL().glossaire || []).filter(x => plat(x.mot + ' ' + x.original + ' ' + x.sens).includes(plat(t))).sort((a, b) => a.mot.localeCompare(b.mot));

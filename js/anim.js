@@ -4,7 +4,7 @@
 const vif = (id, fixe, c, l, h, alt = '') => `<img class="${c}" src="${fixe}" data-gl="${id}" width="${l}" height="${h}" alt="${alt}">`;
 /* Portraits : respiration et clignement en CSS (rien à calculer) */
 const SANS_CLIN = new Set(['hod', 'oedipus', 'tiresias', 'chaos', 'aten']); // aveugles, et Chaos n'a pas d'yeux
-const avatarVif = (id, c = '') => `<span class="av-px av-vif ${c}" style="--d:-${(id.length * 7 + id.charCodeAt(0)) % 40 / 10}s">${avatar(id)}${SANS_CLIN.has(id) ? '' : `<img class="clin" src="img/clins/${esc(id)}.webp" alt="" onerror="this.remove()">`}</span>`;
+const avatarVif = (id, c = '') => `<span class="av-px av-vif ${c}" style="--d:-${(id.length * 7 + id.charCodeAt(0)) % 40 / 10}s">${avatar(id)}${MOI().chantier || SANS_CLIN.has(id) ? '' : `<img class="clin" src="img/clins/${esc(id)}.webp" alt="" onerror="this.remove()">`}</span>`;
 
 /* Ambiances : couleurs, nombre, vitesse (largeurs de scène par seconde), balancement */
 const FX_AIR = {

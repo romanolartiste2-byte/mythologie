@@ -10,7 +10,7 @@
   b.onclick = e => {
     const m = e.target.closest('[data-bascule]')?.dataset.bascule; if (m) return m === MYTHO ? ouvre(false) : changerMytho(m, true);
     if (!e.target.closest('[data-mondes]')) return;
-    l.innerHTML = Object.keys(MYTHOS).map(k => { const n = nbLecons(k); return `<button data-bascule="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}"><i aria-hidden="true">${SIGLE[k]}</i><span>${MYTHOS[k]}</span><small>${n ? `${n} lesson${n > 1 ? 's' : ''} done` : 'New'}</small></button>`; }).join('');
+    l.innerHTML = Object.keys(MYTHOS).map(k => { const n = nbLecons(k); return `<button data-bascule="${k}" class="${k === MYTHO ? 'on' : ''}" aria-pressed="${k === MYTHO}"><i aria-hidden="true">${SIGLE[k]}</i><span>${MYTHOS[k]}</span><small>${n ? `${n} lesson${n > 1 ? 's' : ''} done` : 'New'}${REG[k].chantier ? ' · under construction' : ''}</small></button>`; }).join('');
     ouvre(l.hidden);
   };
   document.addEventListener('click', e => { if (!b.contains(e.target)) ouvre(false); }); addEventListener('keydown', e => { if (e.key === 'Escape' && !l.hidden) { ouvre(false); t.focus(); } });

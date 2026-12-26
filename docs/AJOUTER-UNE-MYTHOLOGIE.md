@@ -13,3 +13,5 @@ L'appli accepte autant de mythologies que l'on veut. Rien d'autre à toucher que
 Le niveau, la bourse, la série, la vitrine et les succès sont communs. Les bonus « deux mondes » demandent deux mythologies au choix, quel que soit leur nombre.
 
 **À ne pas oublier (images)** : `tuiles` dans `jeu.json` (une image par page de menu) et `vues` dans `collection.json` (`{carte: [image, légende, "e" si sujet exact]}`). Sans elles, le menu et les cartes n’ont que des icônes.
+
+**Mythologie en chantier** : le réglage `chantier: { total, pages }` dans `js/mythos/<id>.js` n'ouvre que les pages déjà écrites et affiche « Under construction ». Le retirer quand tout est prêt.
