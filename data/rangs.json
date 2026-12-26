@@ -364,5 +364,127 @@
       "nom": "Justified Beside Ra",
       "desc": "Maa-kheru, \"true of voice\". The scales balanced, and there is a seat for you in the boat of Ra."
     }
+  ],
+  "japonaise": [
+    {
+      "niveau": 1,
+      "nom": "Villager",
+      "desc": "Everyone starts here, with rice to plant and stories to hear."
+    },
+    {
+      "niveau": 5,
+      "nom": "Pilgrim",
+      "desc": "You walk the long road to the shrines."
+    },
+    {
+      "niveau": 10,
+      "nom": "Shrine Sweeper",
+      "desc": "You keep the path clean, so that the kami feel welcome."
+    },
+    {
+      "niveau": 15,
+      "nom": "Lantern Bearer",
+      "desc": "You light the way to the shrine at night."
+    },
+    {
+      "niveau": 20,
+      "nom": "Kataribe",
+      "desc": "A reciter who keeps the old stories by heart."
+    },
+    {
+      "niveau": 25,
+      "nom": "Archer",
+      "desc": "A steady hand and a quiet mind."
+    },
+    {
+      "niveau": 30,
+      "nom": "Kannushi",
+      "desc": "A priest who serves the kami of a shrine."
+    },
+    {
+      "niveau": 35,
+      "nom": "Ronin",
+      "desc": "A warrior without a lord, free and alone."
+    },
+    {
+      "niveau": 40,
+      "nom": "Samurai",
+      "desc": "A warrior who serves a lord."
+    },
+    {
+      "niveau": 50,
+      "nom": "Yamabushi",
+      "desc": "A hermit who looks for power in the mountains."
+    },
+    {
+      "niveau": 60,
+      "nom": "Swordsmith",
+      "desc": "A maker of blades, whose work is close to a rite."
+    },
+    {
+      "niveau": 70,
+      "nom": "Onmyoji",
+      "desc": "A court master of signs, stars and spirits."
+    },
+    {
+      "niveau": 80,
+      "nom": "Court Poet",
+      "desc": "Five lines from you can make a prince cry."
+    },
+    {
+      "niveau": 90,
+      "nom": "Hatamoto",
+      "desc": "A warrior who serves the shogun himself."
+    },
+    {
+      "niveau": 100,
+      "nom": "Governor",
+      "desc": "You rule a province in the name of the court."
+    },
+    {
+      "niveau": 125,
+      "nom": "Daimyo",
+      "desc": "A great lord with lands and warriors of his own."
+    },
+    {
+      "niveau": 150,
+      "nom": "Minister of the Left",
+      "desc": "One of the highest seats at the imperial court."
+    },
+    {
+      "niveau": 200,
+      "nom": "Regent",
+      "desc": "You govern in the name of the emperor."
+    },
+    {
+      "niveau": 250,
+      "nom": "Shogun",
+      "desc": "The commander of all the warriors of Japan."
+    },
+    {
+      "niveau": 300,
+      "nom": "Mirror Keeper",
+      "desc": "You guard the mirror that once brought back the sun."
+    },
+    {
+      "niveau": 350,
+      "nom": "Emperor",
+      "desc": "The court says that your family comes from the sun."
+    },
+    {
+      "niveau": 400,
+      "nom": "Kami",
+      "desc": "People build a shrine for you."
+    },
+    {
+      "niveau": 450,
+      "nom": "Kami of High Heaven",
+      "desc": "You have a seat in the council of the gods."
+    },
+    {
+      "niveau": 500,
+      "nom": "Beside Amaterasu",
+      "desc": "You sit next to the sun."
+    }
   ]
 }

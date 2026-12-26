@@ -1,0 +1,108 @@
+[
+ {
+  "id": "heaven-and-earth",
+  "chapitre": 1,
+  "titre": "When Heaven and Earth Began",
+  "accroche": "In the first pages of Japan's oldest book, gods appear one after another, and most of them never do anything at all.",
+  "duree": 6,
+  "avant": "Almost everything in this chapter comes from two old books. The **Kojiki**, \"Record of Ancient Matters\", was finished in the year 712. The **Nihon Shoki**, \"Chronicles of Japan\", followed in 720. Both were written for the imperial court, and both begin with the birth of the world.\n\nThey do not always agree. The Nihon Shoki even gives several versions of one scene, side by side. Here we follow the Kojiki, and we tell you when the other book says something different.\n\nOne more thing before we start. These gods are not only a memory. They belong to **Shinto**, a religion of Japan, and people still visit their shrines today.",
+  "sections": [
+   {
+    "titre": "What is a kami?",
+    "texte": "You will meet one word everywhere: **kami**. We often translate it as \"god\", but it covers much more.\n\nThe old meaning seems to be \"upper\", what is above. A kami can be a great goddess in the sky. It can also be a mountain, a wolf, or an ancestor. In one story of this chapter, three peaches save a god's life, and he thanks them with a divine name.\n\nSo a kami is a being or a thing with a power that fills people with wonder. It is not always kind, and it does not know everything. In these stories, kami cry, make mistakes, get jealous, and even die.\n\nThe Kojiki speaks of **eight million** kami. Nobody counted them. It is a way to say \"more than you can count\"."
+   },
+   {
+    "titre": "Three gods who hid",
+    "texte": "The book opens in a place called **Takamagahara**, the Plain of High Heaven. It is the land of the gods, far above ours. When Heaven and Earth begin, three kami appear there:\n- **Minakanushi**, whose name means \"lord of the centre of heaven\";\n- **Takamimusubi**, the high maker;\n- **Kamimusubi**, the divine maker.\n\nThey have no father and no mother. Each of them comes alone. Then the book says a strange thing: they \"hid their persons\". They are there, but nobody can see them.\n\nAnd that is the whole scene. No speech, no battle, no plan for the world. Minakanushi never comes back in the story, although this god's name means the centre of everything. The two makers do return later, to help other gods in trouble."
+   },
+   {
+    "titre": "A world like floating oil",
+    "texte": "What did the Earth look like at that time? It was not solid yet. The Kojiki says that it was young, like floating oil, and that it drifted like a **jellyfish**.\n\nFrom this soft thing, something pushed up. It looked like the shoot of a **reed**, the tall grass that grows in wet ground. Anyone who has seen a marsh in spring knows this picture: a green point coming out of the mud. From that shoot, two more kami were born. They hid too.\n\nThe Nihon Shoki begins in another way. At first, Heaven and Earth were not separated. They were one mass, like an egg. The clear, light part rose and became Heaven. The heavy part sank and became Earth. This idea came from China, whose books were read and admired at the Japanese court."
+   },
+   {
+    "titre": "Seven generations",
+    "texte": "More gods follow. The Kojiki calls them the **Seven Generations**. The first two are single gods, and they hide like the others. Then something changes: the gods begin to come in pairs, a brother and a sister, five pairs in all.\n\nMost of them are only names, but the names tell you something. One pair is called after wet mud. It is as if the world grew firmer with each name.\n\nThe last pair is the one to remember:\n- **Izanagi**, \"the male who invites\";\n- **Izanami**, \"the female who invites\".\n\nWith these two, the list ends and the story starts. The older gods look down at the soft, drifting Earth, and they give the young couple an order: make this land solid. They also give them a spear covered with jewels.\n\nWhat can you do with a spear and an ocean? That is the next lesson."
+   }
+  ],
+  "a_retenir": [
+   "A kami is a being or a thing whose power fills people with wonder, not only a god in the sky.",
+   "The Kojiki (712) and the Nihon Shoki (720) are the two oldest books that tell these myths.",
+   "The first three kami appear alone in the Plain of High Heaven, then hide.",
+   "Izanagi and Izanami are the last of the Seven Generations, and they must make the land solid."
+  ],
+  "personnages": [
+   "minakanushi",
+   "takamimusubi",
+   "kamimusubi",
+   "izanagi",
+   "izanami"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Which of these can be a kami?",
+    "choix": [
+     "Only the gods of the sky",
+     "Only dead emperors",
+     "A goddess, a mountain or a wolf",
+     "Only a priest of a shrine"
+    ],
+    "bonne": 2,
+    "explication": "The word covers anything with a power that fills people with wonder.",
+    "s": 1
+   },
+   {
+    "q": "What do the first three gods do after they appear?",
+    "choix": [
+     "They hide, and nobody sees them",
+     "They fight over the sky",
+     "They build the first shrine",
+     "They have eight children"
+    ],
+    "bonne": 0,
+    "explication": "The Kojiki says that they \"hid their persons\".",
+    "s": 2
+   },
+   {
+    "q": "What does the young Earth look like in the Kojiki?",
+    "choix": [
+     "A burning mountain",
+     "Floating oil, drifting like a jellyfish",
+     "A flat field of ice",
+     "A giant turtle asleep"
+    ],
+    "bonne": 1,
+    "explication": "It was still soft, and it had to be made solid.",
+    "s": 3
+   },
+   {
+    "q": "How does the Nihon Shoki describe the beginning?",
+    "choix": [
+     "A god cuts the sky with a sword",
+     "A bird drops a stone in the sea",
+     "The sun gives birth to the land",
+     "One mass like an egg, whose light part rises"
+    ],
+    "bonne": 3,
+    "explication": "The light part became Heaven and the heavy part became Earth, an idea that came from China.",
+    "s": 3
+   },
+   {
+    "q": "What order do Izanagi and Izanami receive?",
+    "choix": [
+     "Find the hidden gods",
+     "Make the drifting land solid",
+     "Guard the Plain of High Heaven",
+     "Bring back the sun"
+    ],
+    "bonne": 1,
+    "explication": "The older gods give them a jewelled spear for the work.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 1 to 3 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 1 (translated by W. G. Aston, 1896)"
+  ]
+ }
+]

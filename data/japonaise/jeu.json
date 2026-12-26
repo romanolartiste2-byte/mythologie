@@ -1,0 +1,43 @@
+{
+ "nom": "Japanese",
+ "chapitres": {
+  "1": "The Birth of the Islands"
+ },
+ "groupes": [
+  "First god",
+  "Island maker"
+ ],
+ "boss": [],
+ "textes": {
+  "sur": "Japanese mythology",
+  "h1": "Learn the myths of ancient Japan",
+  "lead": "Kami, storms and a sun that hides in a cave, drawn from the oldest books of Japan.",
+  "recompense": "kanji",
+  "recompenses": "kanji",
+  "Recompenses": "Kanji",
+  "histoiresIntro": "",
+  "carteNav": "",
+  "carteTitre": "",
+  "carteModule": "",
+  "carteModuleDesc": "",
+  "carteAria": "",
+  "cartePanneau": "",
+  "monde": "",
+  "friseIntro": "",
+  "pied": "Based on the Kojiki and the Nihon Shoki",
+  "runesTitre": "",
+  "runesIntro": "",
+  "ecrireTitre": "",
+  "ecrireIntro": "",
+  "runesNote": "",
+  "finalCond": "",
+  "gatesDesc": "",
+  "sources": "",
+  "modules": {}
+ },
+ "carte": {},
+ "familles": {
+  "First god": "The gods who appear alone at the beginning, then hide.",
+  "Island maker": "The last pair of the Seven Generations, and the parents of Japan."
+ }
+}

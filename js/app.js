@@ -34,7 +34,7 @@ const P = id => byId(D.personnages, id);
 const H = id => byId(D.histoires, id);
 const L = id => byId(D.lecons, id);
 const RUNE_PH = 'ᚱᚢᚦᚨᚠᚲᚷᚹᚺᚾᛁᛃ';
-const ph = seed => { const g = D.runes.length ? D.runes.map(r => r.rune).join('') : RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
+const ph = seed => { const g = D.runes.length ? D.runes.map(r => r.rune).join('') : MOI().glyphes || RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
 const petit = m => m.petit || m.fichier;
@@ -688,7 +688,11 @@ document.addEventListener('error', e => {
   if (e.target.tagName !== 'IMG') return; e.target.classList.add('sans-img');
   if (!navigator.onLine && !imgDit) { imgDit = true; toast('Some pictures are not saved yet. When you are online again, tap your level at the top, then Offline mode, to keep them all.'); }
 }, true);
-document.addEventListener('load', e => { if (e.target.tagName === 'IMG') e.target.classList.remove('sans-img'); }, true);
+/* Photos de musée sur fond blanc (data/blancs.json) : un peu assombries, pour ne pas éblouir le soir */
+let BLANCS = null;
+const tamise = i => BLANCS && i.classList.toggle('blanc', BLANCS.has((i.currentSrc || i.src).replace(/^.*\/img\//, '').replace(/(-800|-c)?\.\w+$/, '')));
+document.addEventListener('load', e => { if (e.target.tagName === 'IMG') { e.target.classList.remove('sans-img'); tamise(e.target); } }, true);
+fetch('data/blancs.json').then(r => r.json()).then(l => { BLANCS = new Set(l); document.querySelectorAll('img').forEach(tamise); }).catch(() => {});
 
 /* Connexion faible : le service worker prévient, on passe sur la copie gardée et on réessaie toutes les 10 s.
    Il faut deux bons essais de suite pour repasser en ligne, sinon l'appli changerait d'avis sans arrêt. */

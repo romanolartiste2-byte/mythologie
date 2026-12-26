@@ -1,6 +1,6 @@
 // Hors ligne : l'appli et toutes les données sont gardées dès l'installation ;
 // les images sont gardées à la première vue, ou toutes d'un coup avec le bouton « Download for offline ».
-const C = 'mimir-v96';
+const C = 'mimir-v97';
 const IMG = 'mimir-img';   // gardé d'une version à l'autre : les images changent rarement
 const EXT = 'mimir-ext';   // polices Google
 const LISTE = 'data/hors-ligne.json';

@@ -1,0 +1,2 @@
+/* Mythologie japonaise, en chantier : les réglages encore absents sont repris de l'Égypte. */
+mythologie('japonaise', { ...REG.egyptienne, nom: 'Japanese', sigle: '神', glyphes: '神天島日月海山火水風', prons: { minakanushi: 'mee-nah-kah-NOO-shee|天之御中主神', takamimusubi: 'tah-kah-mee-moo-SOO-bee|高御産巣日神', kamimusubi: 'kah-mee-moo-SOO-bee|神産巣日神', izanagi: 'ee-zah-NAH-gee|伊邪那岐', izanami: 'ee-zah-NAH-mee|伊邪那美' }, ennemis: [], recherche: [], chantier: true });

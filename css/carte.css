@@ -2,7 +2,7 @@
 .cache-lecteur{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 html[data-vue=atlas] main{max-width:none;padding:0}
 html[data-vue=atlas] .pied{display:none}
-.cx{--or:#d9ae4f;--papier:#121a22;--trait:rgba(217,174,79,.45);position:relative;height:calc(100dvh - 66px - var(--nav-h) - env(safe-area-inset-bottom));min-height:min(380px,calc(100dvh - 130px));overflow:hidden;overflow:clip;background:#0a0f16;isolation:isolate}
+.cx{--or:#d9ae4f;--papier:#121a22;--trait:rgba(var(--orgb),.45);position:relative;height:calc(100dvh - 66px - var(--nav-h) - env(safe-area-inset-bottom));min-height:min(380px,calc(100dvh - 130px));overflow:hidden;overflow:clip;background:#0a0f16;isolation:isolate}
 html[data-mytho=grecque] .cx{--or:#e2a765;--papier:#201710;--trait:rgba(226,167,101,.5);background:#1b130c}
 .cx-vp{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;outline:none}
 .cx-vp:focus-visible{box-shadow:inset 0 0 0 3px var(--or)}
@@ -68,7 +68,7 @@ html[data-mytho=grecque] .cx-cadre{border-image-source:url("data:image/svg+xml,%
 .cx-j i{flex:none;width:26px;height:0;border-top:4px dotted var(--c,var(--or))}.cx-j small{display:block;color:var(--mute);font-weight:400}.cx-j:hover{border-color:var(--c,var(--or))}
 .cx-leg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .cx-leg button{display:flex;align-items:center;gap:8px;min-height:46px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--ink);font:600 14px/1.2 var(--sans);text-align:left}
-.cx-leg button small{margin-left:auto;color:var(--mute)}.cx-leg i{font-style:normal;color:var(--gold2)}.cx-leg .on{border-color:var(--or);background:rgba(217,174,79,.16)}
+.cx-leg button small{margin-left:auto;color:var(--mute)}.cx-leg i{font-style:normal;color:var(--gold2)}.cx-leg .on{border-color:var(--or);background:rgba(var(--orgb),.16)}
 #cxQ{width:100%;min-height:46px;padding:8px 14px;border-radius:10px;border:1px solid var(--trait);background:rgba(0,0,0,.3);color:var(--ink);font:400 16px var(--sans)}
 .cx-res{list-style:none;padding:0;margin:12px 0}.cx-res button,.cx-res a{display:flex;gap:10px;align-items:center;width:100%;min-height:44px;padding:4px 8px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:600 15px var(--sans);text-align:left;text-decoration:none}.cx-res i{font-style:normal;color:var(--gold2);width:20px}.cx-res b{margin-left:auto;color:var(--ok)}.cx-res small{display:block;color:var(--mute);font-weight:400}
 /* Voyage */

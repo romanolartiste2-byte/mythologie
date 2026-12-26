@@ -1,0 +1,161 @@
+[
+ {
+  "id": "minakanushi",
+  "nom": "Minakanushi",
+  "autres_noms": [
+   "Ame-no-Minakanushi",
+   "天之御中主神"
+  ],
+  "groupe": "First god",
+  "role": "The lord of the centre of heaven, first god of the Kojiki",
+  "resume": "**Minakanushi** is the first name in the oldest book of Japan. The full name, Ame-no-Minakanushi, means \"lord of the august centre of heaven\".\n\nAfter such a title, you expect a great story. There is none. This kami appears alone in the Plain of High Heaven, hides, and is not heard of again in the Kojiki.",
+  "attributs": [
+   "The centre of heaven",
+   "The first name in the Kojiki"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "First on the list, and never seen again.",
+   "A great title with no story behind it.",
+   "The name means lord of the centre of heaven."
+  ],
+  "lecon": "heaven-and-earth",
+  "sources": [
+   "Kojiki, section 1"
+  ],
+  "fiction": [],
+  "plus": {}
+ },
+ {
+  "id": "takamimusubi",
+  "nom": "Takamimusubi",
+  "autres_noms": [
+   "High Producer",
+   "高御産巣日神"
+  ],
+  "groupe": "First god",
+  "role": "The high maker, a hidden god who later gives orders in heaven",
+  "resume": "**Takamimusubi** is the second of the three gods who appear when Heaven and Earth begin. The name speaks of **producing**, of making things come to life.\n\nHe hides like the other two, but not for good. Later in the Kojiki he stands beside the sun goddess **Amaterasu**, and together they decide who will rule the land below.",
+  "attributs": [
+   "The power of making",
+   "The council of the gods"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He hid at the beginning, and came back to give orders.",
+   "His name speaks of making things come to life.",
+   "The high maker, beside the sun goddess."
+  ],
+  "lecon": "heaven-and-earth",
+  "sources": [
+   "Kojiki, sections 1 and 30"
+  ],
+  "fiction": [],
+  "plus": {}
+ },
+ {
+  "id": "kamimusubi",
+  "nom": "Kamimusubi",
+  "autres_noms": [
+   "Divine Producer",
+   "神産巣日神"
+  ],
+  "groupe": "First god",
+  "role": "The divine maker, a hidden god who helps others in trouble",
+  "resume": "**Kamimusubi** is the third of the first three gods. The name is close to that of **Takamimusubi**, and it also speaks of producing, of making things live.\n\nThis kami hides at the beginning, then comes back to help. When silkworms, rice and beans grow from the body of a dead food goddess, it is Kamimusubi who has them gathered and used as seeds.",
+  "attributs": [
+   "The power of making",
+   "Seeds"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "Third to appear, and quick to hide.",
+   "This god had the first seeds gathered.",
+   "The divine maker."
+  ],
+  "lecon": "heaven-and-earth",
+  "sources": [
+   "Kojiki, sections 1 and 17"
+  ],
+  "fiction": [],
+  "plus": {}
+ },
+ {
+  "id": "izanagi",
+  "nom": "Izanagi",
+  "autres_noms": [
+   "The Male Who Invites",
+   "伊邪那岐"
+  ],
+  "groupe": "Island maker",
+  "role": "The god who makes the islands of Japan with Izanami",
+  "resume": "**Izanagi** means \"the male who invites\". With **Izanami** he forms the last pair of the Seven Generations, a list of early gods in the Kojiki.\n\nThe older gods hand the two of them a jewelled spear and a hard job: make the drifting Earth solid. Together they make the islands of Japan, then many other gods.",
+  "attributs": [
+   "The jewelled spear",
+   "The islands of Japan"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "izanami"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "He was given a spear and an ocean.",
+   "His name means the male who invites.",
+   "With Izanami, he makes the islands."
+  ],
+  "lecon": "heaven-and-earth",
+  "sources": [
+   "Kojiki, sections 2 to 12"
+  ],
+  "fiction": [],
+  "plus": {}
+ },
+ {
+  "id": "izanami",
+  "nom": "Izanami",
+  "autres_noms": [
+   "The Female Who Invites",
+   "伊邪那美"
+  ],
+  "groupe": "Island maker",
+  "role": "The goddess who gives birth to the islands of Japan",
+  "resume": "**Izanami** means \"the female who invites\". She comes last in the Seven Generations, together with **Izanagi**, and that is no small place: the story of the world really begins with these two.\n\nShe gives birth to the islands of Japan, then to the gods of the sea, the wind, the trees and the mountains.",
+  "attributs": [
+   "The islands of Japan",
+   "The birth of the gods"
+  ],
+  "pere": null,
+  "mere": null,
+  "conjoints": [
+   "izanagi"
+  ],
+  "enfants": [],
+  "monde": null,
+  "indices": [
+   "The islands are her children.",
+   "Her name means the female who invites.",
+   "With Izanagi, she ends the Seven Generations."
+  ],
+  "lecon": "heaven-and-earth",
+  "sources": [
+   "Kojiki, sections 2 to 9"
+  ],
+  "fiction": [],
+  "plus": {}
+ }
+]
