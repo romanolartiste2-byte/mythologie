@@ -135,10 +135,10 @@ def oku_fond():
     for _ in range(70):
         x,y=int(rg.integers(84,N)),int(rg.integers(40,150));s.px([x],[y],R['massette'][4+int(rg.integers(3))])
     return s
-def boucle2(s,cx,sx,y):
+def boucle2(s,cx,sx,y,p='hale'):
     """boucles basses, bien detachees du visage : l'oreille reste visible"""
     x=cx+sx*20.4;t=2.9-.5*(sx>0)
-    s.forme(capsule((cx+sx*13.4,36),(cx+sx*13.8,42),2.1,2.8),'hale',2.6,amb=2.5-.4*(sx>0));s.ligne([(cx+sx*14,37),(cx+sx*14.6,41)],R['hale'][2])
+    s.forme(capsule((cx+sx*13.4,36),(cx+sx*13.8,42),2.1,2.8),p,2.6,amb=2.5-.4*(sx>0));s.ligne([(cx+sx*14,37),(cx+sx*14.6,41)],R[p][2])
     s.meche((cx+sx*9,20),(cx+sx*19,20),(x,y-9),6,4,'jais',t)
     for y0,h in((y-6,6.6),(y+6.4,7.6)):
         s.forme([(x-4,y0),(x-3,y0-h*.62),(x,y0-h*.82),(x+3,y0-h*.62),(x+4,y0),(x+3,y0+h*.62),(x,y0+h*.82),(x-3,y0+h*.62)],'jais',4.4,amb=2.0-.3*(sx>0),force=4.2);s.meche((x-1.4,y0-h*.5),(x-2.2,y0),(x-1.4,y0+h*.5),1.4,1,'jais',3.8-.5*(sx>0),0)
