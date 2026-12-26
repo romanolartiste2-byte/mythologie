@@ -104,5 +104,3478 @@
    "Kojiki, sections 1 to 3 (translated by B. H. Chamberlain, 1882)",
    "Nihon Shoki, book 1 (translated by W. G. Aston, 1896)"
   ]
+ },
+ {
+  "id": "islands",
+  "chapitre": 1,
+  "titre": "The Spear and the Eight Islands",
+  "accroche": "A young couple stirs the sea with a spear, gets married, makes a mistake, and gives birth to a country.",
+  "duree": 6,
+  "avant": "In the last lesson, the older gods gave **Izanagi** and **Izanami** an order: make the soft, drifting Earth solid. They also gave them a spear covered with jewels.\n\nThese two are brother and sister, and they become husband and wife. The first gods of many mythologies are in the same case: nobody else exists yet.\n\nWhat they make is not \"the world\" in general. It is a real place that you can find on a map: the islands of **Japan**.",
+  "sections": [
+   {
+    "titre": "The spear in the sea",
+    "texte": "Izanagi and Izanami stand on the **Floating Bridge of Heaven**, a bridge that joins the sky to what is below. Under them there is only salt water. They push the spear down and stir. The sea makes a thick, curdling sound: **koworo, koworo**.\n\nThey lift the spear. Salt drips from its point, falls, and piles up. It becomes an island. Its name is **Onogoro**, which means \"the one that became solid by itself\".\n\nThe two gods come down and make it their home. They raise a tall **pillar** there, and build a large hall. For the first time, somebody lives on the Earth."
+   },
+   {
+    "titre": "The one who spoke first",
+    "texte": "They want to have children, and children here means land. So they decide on a small wedding. Izanagi will walk around the pillar from the left, Izanami from the right, and they will meet on the other side.\n\nThey meet, and Izanami speaks first: \"What a fine young man!\" Then Izanagi answers: \"What a fine young woman!\" He is not happy. He says that it was not right for the woman to speak first. But they go on.\n\nTheir first child is **Hiruko**, the leech child, a baby without strength in its body. They put him in a boat of reeds and let the water carry him away. The story is hard, and the book does not comment on it. Much later, people said that the child had survived, and that he had become **Ebisu**, the smiling god of fishermen."
+   },
+   {
+    "titre": "Asking for help",
+    "texte": "The couple goes back up to Heaven to ask what went wrong. Even the older gods do not know at once. They have to use **divination**: they look for a hidden answer in signs. The answer is the one Izanagi expected. The woman spoke first, so they must begin again.\n\nWhy such a rule? The Kojiki was written for a court ruled by men, and that court admired Chinese books, in which the husband leads. Many historians think that the scene shows these ideas.\n\nSo they walk around the pillar once more. This time Izanagi speaks first, and everything goes well."
+   },
+   {
+    "titre": "Eight islands and many gods",
+    "texte": "Izanami gives birth to **eight great islands**. The first is Awaji. Then come Shikoku, Oki, Kyushu, Iki, Tsushima, Sado, and the largest of all, Honshu. This is why an old name of Japan is \"the Land of the Eight Islands\". Hokkaido, the great island of the north, is not in the list: the court did not rule it.\n\nAfter the land come the gods who fill it:\n- **Watatsumi**, god of the sea;\n- **Oyamatsumi**, god of the mountains;\n- a god of the wind, a god of the trees, and many more.\n\nThen Izanami gives birth to **Kagutsuchi**, the god of **fire**. The flames burn her terribly. She lies down, sick, and even then new gods are born from her body. At last she dies.\n\nShe is the first in this story to die. Izanagi crawls around her, weeping. He cannot accept it, and that is where the next lesson begins."
+   }
+  ],
+  "a_retenir": [
+   "Izanagi and Izanami stir the sea with a jewelled spear, and the salt that drips from it makes the island of Onogoro.",
+   "Their first wedding goes wrong; the leech child Hiruko is sent away in a boat of reeds.",
+   "Izanami gives birth to the eight great islands of Japan, then to the gods of sea, wind, trees and mountains.",
+   "She dies from her burns after the birth of Kagutsuchi, the god of fire."
+  ],
+  "personnages": [
+   "izanagi",
+   "izanami",
+   "hiruko",
+   "watatsumi",
+   "oyamatsumi",
+   "kagutsuchi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "How is the island of Onogoro made?",
+    "choix": [
+     "A giant turtle comes up to breathe",
+     "Salt drips from the spear and piles up",
+     "A star falls into the water",
+     "The gods throw down a mountain"
+    ],
+    "bonne": 1,
+    "explication": "The name means \"the one that became solid by itself\".",
+    "s": 1
+   },
+   {
+    "q": "What happens to the first child, Hiruko?",
+    "choix": [
+     "He becomes the first emperor",
+     "He hides in a cave",
+     "He is sent away in a boat of reeds",
+     "He turns into a bird"
+    ],
+    "bonne": 2,
+    "explication": "Later tradition says that he lived and became Ebisu, god of fishermen.",
+    "s": 2
+   },
+   {
+    "q": "How do the older gods find out what went wrong?",
+    "choix": [
+     "They use divination",
+     "They ask the sea",
+     "They question Hiruko",
+     "They read an old book"
+    ],
+    "bonne": 0,
+    "explication": "They look for the answer in signs, because even they do not know at once.",
+    "s": 3
+   },
+   {
+    "q": "Which great island of today is missing from the list?",
+    "choix": [
+     "Honshu",
+     "Shikoku",
+     "Kyushu",
+     "Hokkaido"
+    ],
+    "bonne": 3,
+    "explication": "The court did not rule the far north when the Kojiki was written.",
+    "s": 4
+   },
+   {
+    "q": "How does Izanami die?",
+    "choix": [
+     "Bitten by a snake",
+     "Drowned in the salt sea",
+     "Burned at the birth of the god of fire",
+     "Struck by lightning"
+    ],
+    "bonne": 2,
+    "explication": "Kagutsuchi, the god of fire, burns her as he is born.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 3 to 7 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 1 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "yomi",
+  "chapitre": 1,
+  "titre": "Down to the Land of Yomi",
+  "accroche": "Izanagi goes to the land of the dead to bring back his wife. She asks for one thing: do not look at me.",
+  "duree": 6,
+  "avant": "Izanami is dead, and Izanagi is angry. He draws his long sword and cuts off the head of **Kagutsuchi**, the fire god who burned her. From the blood on the blade, new gods are born. One of them is **Takemikazuchi**, a god of thunder and swords. Remember him: he comes back in chapter 2.\n\nBut revenge does not bring anyone back. So Izanagi goes to look for his wife where she is now.\n\nThat place is called **Yomi**. It is the land of the dead, dark and dirty, under or beyond ours. It is not a hell where bad people are punished. Everybody can end there, even a goddess.",
+  "sections": [
+   {
+    "titre": "Do not look at me",
+    "texte": "Izanami comes to meet him at the door of a hall. He calls to her in the dark: \"The land we were making is not finished. Come back!\"\n\nShe is sorry that he did not come sooner. She has already **eaten the food of Yomi**, and whoever eats there belongs there. The same rule exists in Greece, with Persephone and her pomegranate seeds.\n\nStill, she wants to try. \"I will go in and talk with the gods of Yomi,\" she says. \"**Do not look at me.**\" Then she goes back inside."
+   },
+   {
+    "titre": "The broken promise",
+    "texte": "He waits. She does not come back. He waits longer, and he cannot bear it any more.\n\nIzanagi wears a comb in his hair. He breaks off the big tooth at its end, lights it like a small torch, and walks in. Then he sees her. Her body is rotting. **Maggots** crawl over it, and eight gods of thunder sit on her, from her head to her feet.\n\nHe runs. Behind him he hears her voice: \"You have put me to shame!\" She does not cry about death. She is angry because he looked, although she had asked him not to."
+   },
+   {
+    "titre": "The chase",
+    "texte": "She sends the **Ugly Women of Yomi** after him. He throws down the vine that ties his hair, and it turns into grapes. They stop to eat. He throws his comb, and it turns into bamboo shoots. They stop again.\n\nThen come the eight thunders, with 1,500 warriors. He reaches the slope at the edge of Yomi, finds a peach tree, takes **three peaches** and throws them. The whole army turns back. Izanagi thanks the peaches. He gives them a divine name and asks them to help human beings in trouble, as they helped him.\n\nIn China too, people believed that peaches drive away evil spirits."
+   },
+   {
+    "titre": "The rock between the living and the dead",
+    "texte": "Last of all comes Izanami herself. Izanagi pushes a huge **rock** across the pass. They stand on each side of it and say the words that end their marriage.\n\n\"Every day I will kill **a thousand** of your people,\" she says.\n\n\"Then every day I will build **one thousand five hundred** huts for births,\" he answers.\n\nThis is how the Kojiki explains why people die each day, and why there are still more and more of us. There is no anger against humans in it. We are only caught between two gods who loved each other.\n\nThe book even says where the pass was: in the land of **Izumo**, on the west coast. A place near the town of Matsue is still shown to visitors today."
+   }
+  ],
+  "a_retenir": [
+   "Izanami cannot leave Yomi, the land of the dead, because she has eaten its food.",
+   "Izanagi breaks his promise, lights a comb tooth and sees her rotting body.",
+   "Three peaches save him from the army of Yomi.",
+   "A great rock closes the pass: she will kill 1,000 people a day, he will see 1,500 born."
+  ],
+  "personnages": [
+   "izanagi",
+   "izanami",
+   "kagutsuchi",
+   "takemikazuchi",
+   "ugly-women-of-yomi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why can Izanami not simply leave Yomi?",
+    "choix": [
+     "She has lost her name",
+     "She is tied with a rope",
+     "She has forgotten Izanagi",
+     "She has eaten its food"
+    ],
+    "bonne": 3,
+    "explication": "Persephone, in Greece, is held by the same rule.",
+    "s": 1
+   },
+   {
+    "q": "What does Izanagi use as a torch?",
+    "choix": [
+     "A tooth of his comb",
+     "A burning arrow",
+     "A reed from the marsh",
+     "The jewelled spear"
+    ],
+    "bonne": 0,
+    "explication": "He breaks the big tooth at the end of his comb and lights it.",
+    "s": 2
+   },
+   {
+    "q": "Why is Izanami angry?",
+    "choix": [
+     "He came without a gift",
+     "He killed the god of fire",
+     "He looked at her, although she asked him not to",
+     "He ate the food of the dead"
+    ],
+    "bonne": 2,
+    "explication": "She says that he has put her to shame.",
+    "s": 2
+   },
+   {
+    "q": "What makes the army of Yomi turn back?",
+    "choix": [
+     "A wall of bamboo",
+     "Three peaches",
+     "A song",
+     "A flash of lightning"
+    ],
+    "bonne": 1,
+    "explication": "He thanks them with a divine name and asks them to help people too.",
+    "s": 3
+   },
+   {
+    "q": "What does Izanagi answer when she promises 1,000 deaths a day?",
+    "choix": [
+     "1,500 births a day",
+     "A war against Yomi",
+     "A new wife for each god",
+     "A shrine on every hill"
+    ],
+    "bonne": 0,
+    "explication": "This is why there are more and more people, although some die each day.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 8 and 9 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 1 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "three-children",
+  "chapitre": 1,
+  "titre": "Sun, Moon and Storm",
+  "accroche": "A god washes the dirt of death from his face, and the three most important kami of Japan are born.",
+  "duree": 6,
+  "avant": "Izanagi has come back from the land of the dead, and he feels dirty. In these stories, that is more than mud on the skin. Death leaves a stain called **kegare**, which can be translated as \"impurity\". It is not a sin: you can catch it without doing anything wrong.\n\nYou remove it with water. This washing is called **misogi**, and it is still a living custom. At the entrance of a Shinto shrine, visitors rinse their hands and their mouth.\n\nSo Izanagi walks to a river mouth in **Kyushu**, the great southern island, and takes off his clothes.",
+  "sections": [
+   {
+    "titre": "The bath",
+    "texte": "Each thing he throws down becomes a god: his staff, his belt, his robe, his bracelets. Then he goes into the water, where the current is neither too fast nor too slow. More gods are born from the dirt itself, and others to put the harm right.\n\nAt the very end, he washes his face:\n- from his **left eye** comes **Amaterasu**, \"she who shines in heaven\", goddess of the sun;\n- from his **right eye** comes **Tsukuyomi**, god of the moon;\n- from his **nose** comes **Susanoo**, a god of storms and violence.\n\n\"I have had child after child,\" he says with joy, \"and at last I have three **noble children**.\""
+   },
+   {
+    "titre": "Who rules what",
+    "texte": "He takes off his necklace, shakes it so that the jewels ring, and gives it to Amaterasu. She will rule the **Plain of High Heaven**. Tsukuyomi receives the **night**, and Susanoo receives the **sea**.\n\nTsukuyomi almost disappears from the Kojiki after this line. The Nihon Shoki tells one story about him. Amaterasu sends him to visit **Ukemochi**, a goddess of food. To feed him, she takes rice, fish and game out of her own mouth. He is disgusted, and he kills her.\n\nAmaterasu is furious. \"I will not see you face to face again,\" she says. This is why the sun and the moon live apart, one in the day and one in the night. From the body of Ukemochi came cattle, silkworms, rice and beans."
+   },
+   {
+    "titre": "The god who would not stop crying",
+    "texte": "Amaterasu and Tsukuyomi go to their places. Susanoo does not. He **weeps** and howls until his beard hangs down to his stomach. He weeps so hard that the green mountains dry up, and the rivers and seas too. Bad spirits swarm like flies.\n\n\"Why are you crying?\" asks Izanagi.\n\n\"I want to go to the land of my **mother**.\"\n\nHe was born from a nose, but for him, Izanami is his mother. Izanagi is very angry and sends him away. This is the last thing the old god does in the story. Afterwards he rests in his shrine at Taga."
+   },
+   {
+    "titre": "The test",
+    "texte": "Before he leaves, Susanoo goes up to say goodbye to his sister. The mountains shake under his steps. Amaterasu thinks that he is coming to steal her land. She ties up her hair like a man going to war, takes a bow and a thousand arrows, and stamps so hard that her feet sink into the ground.\n\n\"I have no bad thoughts,\" he says. To prove it, he offers an **oath** in which each of them will make children.\n\nShe breaks his sword in three, chews it, and blows out a mist: **three goddesses** appear. He does the same with her jewels, and **five gods** appear. She says that each child belongs to the owner of the object. So the five gods are hers. Remember this: the emperors of Japan claimed to descend from one of them.\n\n\"My sword gave gentle girls,\" says Susanoo. \"So my heart is pure. I have won!\" And he begins to celebrate, much too loudly."
+   }
+  ],
+  "a_retenir": [
+   "Izanagi washes away the stain of death, called kegare; Shinto shrines still have water for the hands and mouth.",
+   "Amaterasu (sun), Tsukuyomi (moon) and Susanoo (storm) are born from his eyes and nose.",
+   "In the Nihon Shoki, the sun and moon live apart because Tsukuyomi killed a goddess of food.",
+   "Susanoo and Amaterasu make children from a sword and jewels, and Susanoo says that he has won."
+  ],
+  "personnages": [
+   "izanagi",
+   "amaterasu",
+   "tsukuyomi",
+   "susanoo",
+   "ukemochi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "From which part of Izanagi is Amaterasu born?",
+    "choix": [
+     "His nose",
+     "His left eye",
+     "His right hand",
+     "His heart"
+    ],
+    "bonne": 1,
+    "explication": "The moon comes from the right eye, and Susanoo from the nose.",
+    "s": 1
+   },
+   {
+    "q": "Why do the sun and the moon live apart, in the Nihon Shoki?",
+    "choix": [
+     "Tsukuyomi stole the necklace",
+     "They lost a race in the sky",
+     "Tsukuyomi killed a goddess of food",
+     "Susanoo put a sea between them"
+    ],
+    "bonne": 2,
+    "explication": "Amaterasu says that she will not see him face to face again.",
+    "s": 2
+   },
+   {
+    "q": "Why does Susanoo weep?",
+    "choix": [
+     "He wants to go to his mother's land",
+     "He has lost his sword",
+     "He is afraid of the sea",
+     "He wants to be the sun"
+    ],
+    "bonne": 0,
+    "explication": "He means Izanami, who is in the land of the dead.",
+    "s": 3
+   },
+   {
+    "q": "How does Amaterasu get ready to meet her brother?",
+    "choix": [
+     "She cooks a feast",
+     "She hides in a cave",
+     "She asks her father for help",
+     "She arms herself like a warrior"
+    ],
+    "bonne": 3,
+    "explication": "She thinks that he is coming to take her land.",
+    "s": 4
+   },
+   {
+    "q": "What do the brother and sister use to make children?",
+    "choix": [
+     "Clay and river water",
+     "Two peaches",
+     "His sword and her jewels",
+     "Feathers and rice"
+    ],
+    "bonne": 2,
+    "explication": "Three goddesses come from the sword, and five gods from the jewels.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 10 to 14 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 1 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "rock-cave",
+  "chapitre": 1,
+  "titre": "The Sun Hides in a Cave",
+  "accroche": "The sun shuts herself in a cave, and the world goes dark. The gods get her out with a rooster, a mirror and a dance.",
+  "duree": 6,
+  "avant": "This is the most famous scene of Japanese mythology. It explains nothing complicated: the sun disappears, and she must come back.\n\nYou already know the two people who start it. **Amaterasu** is the goddess of the sun, and she rules the Plain of High Heaven. **Susanoo** is her brother, the god of storms. He has just told everyone that he won their contest, and he is drunk with his own victory.\n\nYou will also meet a group of gods who solve a problem together. Each of them does one thing well.",
+  "sections": [
+   {
+    "titre": "What Susanoo did",
+    "texte": "He breaks the low walls between the **rice fields** and fills in the ditches that bring water. In a country that lives on rice, this is a serious crime. Then he leaves his dirt in the hall where the first rice of the year is tasted.\n\nAmaterasu makes excuses for him. \"He must have been drunk,\" she says. \"Perhaps he thought that the land was wasted.\" He does not stop.\n\nOne day she sits in her **weaving hall**, where the clothes of the gods are made. Susanoo breaks a hole in the roof and throws in a horse that he has skinned. One of the weavers is so frightened that she hurts herself on her loom, and she dies."
+   },
+   {
+    "titre": "The night that did not end",
+    "texte": "Amaterasu is afraid, and she has had enough. She goes into the **Rock Cave of Heaven** and closes the door behind her.\n\nThe Plain of High Heaven is dark. The land below is dark too. Night follows night, and no day comes between. Evil spirits buzz everywhere, like flies in early summer.\n\nThe eight million gods meet in the dry bed of the river of Heaven. They cannot break the door, and they cannot command the sun. So they ask **Omoikane**, whose name means \"he who thinks of everything together\", to find a plan."
+   },
+   {
+    "titre": "The plan",
+    "texte": "He does not want to force her out. He wants to make her **curious**:\n- they bring **roosters**, the birds that call the morning, and make them crow;\n- the goddess **Ishikoridome** makes a great **mirror**;\n- another god makes a string of curved **jewels**;\n- they dig up a whole **sakaki**, an evergreen tree, and hang the mirror and the jewels on it.\n\nThen **Uzume** climbs on an upside-down tub. She stamps on it like a drum and dances until her clothes come loose. The whole sky shakes, because eight million gods are **laughing**."
+   },
+   {
+    "titre": "The door opens",
+    "texte": "Inside, Amaterasu does not understand. She opens the door a little. \"I thought that everything was dark,\" she says. \"Why is Uzume dancing, and why are the gods laughing?\"\n\n\"We are glad,\" answers Uzume, \"because there is a goddess here who is **greater than you**.\"\n\nThey hold up the mirror. Amaterasu sees a shining face, and she leans out to look better. It is her own. **Tajikarao**, the strongest of the gods, was hiding beside the door. He takes her hand and pulls her out. Another god stretches a **rope** behind her: \"You may not go back further than this.\"\n\nThe light returns. Ropes of rice straw still hang at Shinto shrines, to mark a sacred place. And the mirror is said to be kept at **Ise**, the great shrine of Amaterasu, where nobody may see it.\n\nWhat about Susanoo? The gods make him pay a heavy fine, cut his beard, pull out his nails, and throw him out of Heaven. He lands in Izumo, and chapter 2 begins there."
+   }
+  ],
+  "a_retenir": [
+   "Susanoo destroys rice fields and causes the death of a weaver, so Amaterasu shuts herself in the Rock Cave.",
+   "Without her, Heaven and Earth stay dark.",
+   "Omoikane makes the plan; Uzume dances, the gods laugh, and a mirror draws the sun out.",
+   "Susanoo is punished and thrown out of Heaven."
+  ],
+  "personnages": [
+   "amaterasu",
+   "susanoo",
+   "omoikane",
+   "uzume",
+   "ishikoridome",
+   "tajikarao"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why is Susanoo's first attack so serious?",
+    "choix": [
+     "He burns the shrine of Ise",
+     "He steals the moon",
+     "He breaks the Floating Bridge",
+     "Japan lives on rice, and he ruins the fields"
+    ],
+    "bonne": 3,
+    "explication": "He breaks the low walls and fills in the ditches that bring water.",
+    "s": 1
+   },
+   {
+    "q": "Who thinks of the plan to bring back the sun?",
+    "choix": [
+     "Omoikane",
+     "Tajikarao",
+     "Izanagi",
+     "Tsukuyomi"
+    ],
+    "bonne": 0,
+    "explication": "His name means \"he who thinks of everything together\".",
+    "s": 2
+   },
+   {
+    "q": "Why do the gods laugh?",
+    "choix": [
+     "Susanoo falls into the river",
+     "The rooster sings badly",
+     "Uzume dances on an upside-down tub",
+     "The mirror makes them ugly"
+    ],
+    "bonne": 2,
+    "explication": "Her dance is so wild that the whole sky shakes with laughter.",
+    "s": 3
+   },
+   {
+    "q": "What does Amaterasu see when she opens the door?",
+    "choix": [
+     "Her brother asking for pardon",
+     "Her own face in a mirror",
+     "A second sun in the sky",
+     "Her father, Izanagi"
+    ],
+    "bonne": 1,
+    "explication": "They told her that a greater goddess was there, so she leaned out to look.",
+    "s": 4
+   },
+   {
+    "q": "Who pulls her out?",
+    "choix": [
+     "Tajikarao, the strongest god",
+     "Uzume, the dancer",
+     "Susanoo, her brother",
+     "A rooster"
+    ],
+    "bonne": 0,
+    "explication": "He was hiding beside the door and took her hand.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 15 to 17 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 1 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "serpent",
+  "chapitre": 2,
+  "titre": "The Serpent with Eight Heads",
+  "accroche": "A god thrown out of Heaven meets an old couple in tears, and he asks for eight barrels of strong drink.",
+  "duree": 6,
+  "avant": "**Susanoo**, the god of storms, has been thrown out of Heaven. He ruined his sister's rice fields, and because of him the sun hid in a cave. He comes down with nothing, beside a river in **Izumo**.\n\nIzumo is a land on the west coast of Japan. This whole chapter takes place there. It has its own gods, and its stories are older than the power of the emperors.\n\nUntil now, Susanoo has behaved like a spoiled child. What he does next surprises everyone.",
+  "sections": [
+   {
+    "titre": "Chopsticks on the river",
+    "texte": "Susanoo sees **chopsticks** floating on the water. If there are chopsticks, there are people. So he walks up the river.\n\nHe finds an old man and an old woman, with a young girl between them. All three are crying. The old man is a kami of the land, a child of the mountain god **Oyamatsumi**. The girl is called **Kushinada**.\n\n\"We had eight daughters,\" he says. \"Every year the serpent comes and eats one. This one is the last, and it is nearly time.\""
+   },
+   {
+    "titre": "A monster as long as eight valleys",
+    "texte": "The serpent is called **Yamata no Orochi**, \"the great snake with eight forks\". The old man describes it:\n- its eyes are red like winter cherries;\n- it has one body, with **eight heads** and eight tails;\n- moss and trees grow on its back;\n- it is as long as eight valleys and eight hills;\n- its belly is always bloody.\n\nSusanoo asks for the girl's hand. \"I do not know your name,\" says the father. \"I am the brother of **Amaterasu**,\" he answers. The parents agree at once. Susanoo turns Kushinada into a **comb** and puts her in his hair. She will be safe there during the fight."
+   },
+   {
+    "titre": "Eight barrels of sake",
+    "texte": "He does not run at the monster. He prepares. The old couple must brew a very strong **sake**, the drink made from rice, refined eight times. They build a fence with eight gates, and behind each gate they put a barrel.\n\nThe serpent arrives. It puts one head in each barrel and drinks everything. Then all the heads drop, one after another, and it falls asleep.\n\nSusanoo draws his long sword and cuts it to pieces. The river runs red with blood."
+   },
+   {
+    "titre": "The sword in the tail",
+    "texte": "When he cuts one of the tails, the edge of his sword breaks. There is something hard inside. He opens the flesh and finds another sword, sharp and splendid.\n\nHe could keep it. He sends it to his sister Amaterasu instead. It is **Kusanagi**, \"the grass cutter\", and it became one of the **three treasures** of the emperors, with the mirror and the jewel of the Rock Cave. You will learn in chapter 3 how it got its name.\n\nThen Susanoo looks for a place to live with his wife. He stops at Suga. \"Here my heart feels fresh,\" he says. Clouds rise, and he makes a poem about the fence of clouds that will protect the two of them. Japan remembers it as its **first poem**.\n\nWhat is the serpent? Many people see a river in it, with its many branches. Every year it floods and destroys the rice fields. The girl's name helps this idea, because it speaks of rice fields too. It is a good guess, not something the book says."
+   }
+  ],
+  "a_retenir": [
+   "Susanoo comes down in Izumo and meets a couple whose daughters are eaten by Yamata no Orochi.",
+   "He makes its eight heads drunk with sake, then kills it in its sleep.",
+   "In a tail he finds the sword Kusanagi, one of the three treasures of the emperors.",
+   "He marries Kushinada, and his song at Suga is remembered as the first poem of Japan."
+  ],
+  "personnages": [
+   "susanoo",
+   "kushinada",
+   "orochi",
+   "amaterasu"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "How does Susanoo know that people live up the river?",
+    "choix": [
+     "He hears a drum",
+     "He sees chopsticks floating",
+     "He smells smoke",
+     "A bird tells him"
+    ],
+    "bonne": 1,
+    "explication": "He follows the river and finds the old couple and their daughter.",
+    "s": 1
+   },
+   {
+    "q": "What does he do with Kushinada before the fight?",
+    "choix": [
+     "He hides her in a cave",
+     "He sends her to Heaven",
+     "He turns her into a comb",
+     "He gives her his sword"
+    ],
+    "bonne": 2,
+    "explication": "He puts the comb in his hair, so she stays with him.",
+    "s": 2
+   },
+   {
+    "q": "How does Susanoo beat the serpent?",
+    "choix": [
+     "He makes it drunk with sake",
+     "He blinds it with a mirror",
+     "He burns the forest",
+     "He asks eight gods to help"
+    ],
+    "bonne": 0,
+    "explication": "Each head drinks from its own barrel, and it falls asleep.",
+    "s": 3
+   },
+   {
+    "q": "What is hidden in the tail?",
+    "choix": [
+     "The jewel of the tides",
+     "A golden mirror",
+     "Another serpent",
+     "The sword Kusanagi"
+    ],
+    "bonne": 3,
+    "explication": "It became one of the three treasures of the emperors.",
+    "s": 4
+   },
+   {
+    "q": "What do many people see in the serpent?",
+    "choix": [
+     "A chain of volcanoes",
+     "A foreign army",
+     "A river that floods the fields",
+     "The Milky Way"
+    ],
+    "bonne": 2,
+    "explication": "It is only an idea, but the many branches and the rice fields fit well.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 18 and 19 (translated by B. H. Chamberlain, 1882)"
+  ]
+ },
+ {
+  "id": "white-hare",
+  "chapitre": 2,
+  "titre": "The White Hare and the Kind God",
+  "accroche": "Eighty brothers give cruel advice to an injured hare. The last one, who carries their bags, tells it the truth.",
+  "duree": 6,
+  "avant": "The hero of this chapter is not Susanoo. It is one of his descendants, a god called **Okuninushi**, \"Master of the Great Land\". He will build the land of men and make it a good place to live.\n\nBut he does not start as a master. When we meet him, he carries the luggage of his brothers. He has several names, and at first the Kojiki calls him Onamuji. To keep things simple, we call him Okuninushi from the beginning.\n\nHis first great act is not a battle. He takes care of an animal.",
+  "sections": [
+   {
+    "titre": "The bag carrier",
+    "texte": "Okuninushi has **eighty brothers**. In old Japanese, eighty is often a way to say \"a great many\". All of them want to marry **Yakami**, a princess of the land of **Inaba**. They set off together, and they make him walk behind with the bags.\n\nOn a beach they find a **hare** without any fur, lying in pain. \"Wash yourself in the sea,\" they tell it, \"then lie down on a high hill, in the wind.\"\n\nThe hare believes them. The salt dries, the skin cracks, and the pain is much worse than before."
+   },
+   {
+    "titre": "The trick with the sharks",
+    "texte": "Okuninushi arrives last, because of the bags. \"Why are you crying?\" he asks. The hare tells him everything.\n\nIt lived on the island of **Oki** and wanted to cross to the mainland. So it said to the **wani**, the sea monsters: \"Let us see who has the bigger family, you or me. Lie down in a line, and I will count you.\" It jumped from back to back across the sea. Just before the shore, it laughed: \"I fooled you!\" The last wani caught it and tore off its fur.\n\nWhat is a wani? The word later meant \"crocodile\", but there are none in these seas. Most people today think of **sharks**."
+   },
+   {
+    "titre": "Good advice",
+    "texte": "\"Go to the mouth of the river,\" says Okuninushi. \"Wash in **fresh water**. Then take the soft yellow powder of the cattails and roll in it.\"\n\nThe hare does so, and its fur comes back. The powder of cattails was really used as a medicine in old China and Japan, to stop bleeding.\n\nThe hare tells him the future. \"Your brothers will not marry the princess. You carry the bag, but she will choose you.\" And she does.\n\nAt the great shrine of Izumo, you can see many small statues of hares today."
+   },
+   {
+    "titre": "Killed twice",
+    "texte": "The brothers are furious. They heat a huge rock until it is red, and roll it down a mountain. \"Catch the red boar!\" they shout. He catches it, and he burns to **death**.\n\nHis mother goes up to Heaven to beg for help. Two shell goddesses, **Cockle** and **Clam**, are sent. One scrapes her shell to make a powder, the other brings a liquid like mother's milk. Spread on his body, it brings him back to life.\n\nSo the brothers trap him inside a split tree, and he dies again. Again his mother finds him and brings him back. \"If you stay here,\" she says, \"they will destroy you in the end.\" There is only one place where they will not follow him: the land below, where his ancestor Susanoo now lives."
+   }
+  ],
+  "a_retenir": [
+   "Okuninushi walks behind his eighty brothers and carries their bags.",
+   "He heals the hare of Inaba with fresh water and the powder of cattails.",
+   "The princess Yakami chooses him, as the hare had said.",
+   "His jealous brothers kill him twice, and his mother brings him back to life each time."
+  ],
+  "personnages": [
+   "okuninushi",
+   "white-hare",
+   "yakami"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why does Okuninushi walk behind his brothers?",
+    "choix": [
+     "He is hurt",
+     "He is afraid of the sea",
+     "He is hunting",
+     "He carries their bags"
+    ],
+    "bonne": 3,
+    "explication": "This is why he meets the hare last, after the cruel brothers.",
+    "s": 1
+   },
+   {
+    "q": "How did the hare cross the sea?",
+    "choix": [
+     "On the backs of the wani",
+     "In a small boat",
+     "On a floating tree",
+     "On the wings of a bird"
+    ],
+    "bonne": 0,
+    "explication": "It pretended to count them, then laughed at them too soon.",
+    "s": 2
+   },
+   {
+    "q": "What heals the hare?",
+    "choix": [
+     "Salt water and wind",
+     "The song of a princess",
+     "Fresh water and the powder of cattails",
+     "A magic peach"
+    ],
+    "bonne": 2,
+    "explication": "The brothers had told it to use salt water, which made the pain worse.",
+    "s": 3
+   },
+   {
+    "q": "What does the hare tell Okuninushi?",
+    "choix": [
+     "He will die at sea",
+     "The princess will choose him",
+     "He will become a hare",
+     "His brothers will ask for pardon"
+    ],
+    "bonne": 1,
+    "explication": "It happens exactly so, and the brothers are furious.",
+    "s": 3
+   },
+   {
+    "q": "What is the \"red boar\" that the brothers send down?",
+    "choix": [
+     "A burning rock",
+     "A real boar",
+     "A god in disguise",
+     "A cart of fire"
+    ],
+    "bonne": 0,
+    "explication": "He catches it with his arms and burns to death.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 21 and 22 (translated by B. H. Chamberlain, 1882)"
+  ]
+ },
+ {
+  "id": "trials",
+  "chapitre": 2,
+  "titre": "The Trials of Susanoo",
+  "accroche": "His future father-in-law puts him to bed in a room full of snakes. Fortunately, the daughter has a scarf.",
+  "duree": 6,
+  "avant": "**Okuninushi** is running from his brothers, who have already killed him twice. He goes to the land where his ancestor lives.\n\nThis place has a long name: **Ne no Katasu**, \"the land of roots\". The entrance is the same slope as the entrance to Yomi, the land of the dead. But the Kojiki does not describe it as a dark place full of corpses. There is a house, a moor, and a family.\n\nThe master of the house is an old friend. **Susanoo** wept when he was young, because he wanted to go to his mother's land. Now he lives there.",
+  "sections": [
+   {
+    "titre": "Love at first sight",
+    "texte": "A young woman comes out of the house. Her name is **Suseri**, and she is Susanoo's daughter. She and Okuninushi look at each other, and they are married before her father knows anything.\n\n\"A very beautiful god is here,\" she tells him. Susanoo looks outside. \"That is the Ugly Man of the Reed Plains,\" he says.\n\nHe invites the visitor to stay for the night. The guest room is full of **snakes**."
+   },
+   {
+    "titre": "Three nights, three tests",
+    "texte": "Suseri gives her husband a **scarf**. \"If they want to bite you, wave it three times.\" He does, and he sleeps well.\n\nThe next night, the room is full of **centipedes and wasps**. She gives him another scarf, and he sleeps well again.\n\nThen Susanoo shoots an arrow into a wide moor and sends him to look for it. When Okuninushi is in the middle of the tall grass, the old god sets fire to it, all around. A **mouse** comes to him. \"Inside it is hollow,\" it says, \"outside it is narrow.\" He stamps on the ground, falls into a hole, and the fire passes over his head. The mouse even brings him the arrow."
+   },
+   {
+    "titre": "Centipedes in the hair",
+    "texte": "Suseri is already weeping and carrying the things for his funeral, when he comes back with the arrow in his hand.\n\nSusanoo takes him into a great hall and orders him to pick the lice out of his hair. But there are centipedes in it. Suseri gives him some **berries** and red clay. He chews them and spits. The old god thinks that he is biting the centipedes to death, one by one. He is touched. He likes this young man, and he falls asleep."
+   },
+   {
+    "titre": "The escape",
+    "texte": "Okuninushi ties Susanoo's hair to the beams of the house. He blocks the door with an enormous rock, puts Suseri on his back, and takes three things:\n- the **sword of life**;\n- the **bow and arrows of life**;\n- the **koto**, a long string instrument that can speak for the gods.\n\nThe koto touches a tree, and the whole earth rings. Susanoo wakes up and pulls down the house, but he must free his hair first. He runs to the border of his land and shouts after them. And here is the surprise: it is not a curse.\n\n\"Take my weapons and beat your brothers! Become the **Master of the Great Land**! Make my daughter your first wife, and build a palace with pillars as high as Heaven, you rascal!\"\n\nEvery test had one question behind it: is this man good enough for my daughter, and for the land?"
+   }
+  ],
+  "a_retenir": [
+   "Okuninushi flees to the land where Susanoo lives and marries his daughter Suseri.",
+   "Her scarves protect him from snakes, centipedes and wasps, and a mouse saves him from the fire.",
+   "He ties Susanoo's hair to the house and runs away with his wife, his weapons and his koto.",
+   "Susanoo ends by giving him his blessing: become the Master of the Great Land."
+  ],
+  "personnages": [
+   "okuninushi",
+   "susanoo",
+   "suseri"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What does Susanoo call the young visitor?",
+    "choix": [
+     "The Thief of the Koto",
+     "The Ugly Man of the Reed Plains",
+     "The Master of Snakes",
+     "The Son of the Sun"
+    ],
+    "bonne": 1,
+    "explication": "His daughter had just called him very beautiful.",
+    "s": 1
+   },
+   {
+    "q": "How does he survive the snakes?",
+    "choix": [
+     "He sings until morning",
+     "He puts them to sleep with sake",
+     "Suseri gives him a scarf to wave",
+     "He burns the room"
+    ],
+    "bonne": 2,
+    "explication": "A second scarf saves him from the centipedes and the wasps.",
+    "s": 2
+   },
+   {
+    "q": "Who saves him from the fire on the moor?",
+    "choix": [
+     "A mouse",
+     "The white hare",
+     "A river god",
+     "A crow"
+    ],
+    "bonne": 0,
+    "explication": "\"Inside it is hollow\": he falls into a hole, and the fire passes over him.",
+    "s": 2
+   },
+   {
+    "q": "Why can Susanoo not catch them at once?",
+    "choix": [
+     "He has lost his sword",
+     "He is afraid of the sea",
+     "He is turned to stone",
+     "His hair is tied to the beams"
+    ],
+    "bonne": 3,
+    "explication": "Okuninushi also put an enormous rock in front of the door.",
+    "s": 4
+   },
+   {
+    "q": "What does Susanoo shout at the end?",
+    "choix": [
+     "A curse on their children",
+     "A cry for his mother",
+     "Advice and a blessing",
+     "Nothing at all"
+    ],
+    "bonne": 2,
+    "explication": "He tells him to become the Master of the Great Land and to honour his daughter.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, section 23 (translated by B. H. Chamberlain, 1882)"
+  ]
+ },
+ {
+  "id": "making-the-land",
+  "chapitre": 2,
+  "titre": "The Small God in the Boat",
+  "accroche": "The master of the land is stuck. Then a god small enough to stand on a hand arrives on the waves.",
+  "duree": 6,
+  "avant": "**Okuninushi** has beaten his brothers. He has Susanoo's weapons, Susanoo's daughter, and the title of Master of the Great Land. Now he must do the work.\n\nWhat is the work? The islands exist, but people do not yet know how to live well on them. They need fields, houses, medicine, protection against insects and wild animals. The books call this \"**making the land**\".\n\nIt is too much for one god alone.",
+  "sections": [
+   {
+    "titre": "A jealous house",
+    "texte": "Okuninushi has many wives, in many regions. In a story told by a court, this also means many alliances. Yakami, the princess of the hare, comes to live with him, but she is so afraid of **Suseri** that she goes home. She leaves her child in the fork of a tree.\n\nSuseri is jealous, and she suffers. One day he puts one hand on the saddle, ready to leave. She fills a great cup and sings: \"You are a man, and you have a wife on every shore. I am a woman, and I have nobody but you.\" He stays. They drink together, with their arms around each other's necks.\n\nIt is one of the most human moments of the Kojiki."
+   },
+   {
+    "titre": "The stranger on the waves",
+    "texte": "One day he is standing at Cape **Miho**, by the sea. A tiny boat comes over the waves. It is made from the pod of a plant. The god in it wears the skins of little birds, or of moths: the old text is not clear.\n\n\"Who are you?\" asks Okuninushi. No answer. Nobody around him knows either. Then the **toad** speaks: \"Ask **Kuebiko**, he will know.\"\n\nKuebiko is the **scarecrow**. He cannot walk, but he stands all day in the fields and sees everything. \"That is **Sukunabikona**,\" he says, \"a child of the god Kamimusubi.\""
+   },
+   {
+    "titre": "Slipped between the fingers",
+    "texte": "You met **Kamimusubi** in the first lesson: he is one of the first three gods. They ask him, and he laughs, one imagines. \"Yes, he is my child. He slipped **between my fingers**. Become brothers, you two, and make the land together.\"\n\nSo the big god and the tiny god travel through the country. The Nihon Shoki says what they did. They found the way to **heal** sick people and animals. They also taught people how to keep birds, insects and wild beasts away from the fields. An old text adds that they brought **hot water** to people, and this is why several hot springs honour them."
+   },
+   {
+    "titre": "Alone again",
+    "texte": "One day Sukunabikona leaves for **Tokoyo**, a land far beyond the sea where nobody grows old. In one version he climbs on a stalk of millet, the stalk bends and springs back, and he is thrown all the way there.\n\nOkuninushi is sad. \"How can I make this land alone?\" Then a light comes over the sea. A god tells him: \"Worship me, and I will help you.\" His shrine is on mount **Miwa**, near Nara. The Nihon Shoki says that this god is Okuninushi's own spirit, the part of him that brings luck.\n\nAt Miwa, the mountain itself is sacred. The shrine has no main building for the god: people pray towards the mountain."
+   }
+  ],
+  "a_retenir": [
+   "Okuninushi \"makes the land\": he teaches people to live, to heal and to protect their fields.",
+   "Sukunabikona is a tiny god who arrives in a boat; the scarecrow Kuebiko knows his name.",
+   "He slipped between the fingers of his parent, Kamimusubi.",
+   "When he leaves, a god of mount Miwa helps Okuninushi to finish the work."
+  ],
+  "personnages": [
+   "okuninushi",
+   "sukunabikona",
+   "kuebiko",
+   "suseri",
+   "kamimusubi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "How does Suseri stop her husband from leaving?",
+    "choix": [
+     "She hides his horse",
+     "She calls her father",
+     "She locks the gate",
+     "She sings to him and offers a cup"
+    ],
+    "bonne": 3,
+    "explication": "She sings that he has many wives, but that she has only him.",
+    "s": 1
+   },
+   {
+    "q": "Who knows the name of the tiny god?",
+    "choix": [
+     "Kuebiko, the scarecrow",
+     "The toad",
+     "The god of the sea",
+     "Suseri"
+    ],
+    "bonne": 0,
+    "explication": "He cannot walk, but he knows everything that happens under the sky.",
+    "s": 2
+   },
+   {
+    "q": "How did Kamimusubi lose this child?",
+    "choix": [
+     "He was stolen by a bird",
+     "He was sold for rice",
+     "He slipped between his fingers",
+     "He ran after the moon"
+    ],
+    "bonne": 2,
+    "explication": "This is how small Sukunabikona is.",
+    "s": 3
+   },
+   {
+    "q": "What do the two gods teach people?",
+    "choix": [
+     "To make swords",
+     "To heal, and to protect their fields",
+     "To read the stars",
+     "To build ships"
+    ],
+    "bonne": 1,
+    "explication": "This is what the books call \"making the land\".",
+    "s": 3
+   },
+   {
+    "q": "What is special about the shrine of Miwa?",
+    "choix": [
+     "People pray to the mountain itself",
+     "It stands under the sea",
+     "It is built of iron",
+     "It is moved every year"
+    ],
+    "bonne": 0,
+    "explication": "The mountain is sacred, so there is no main building for the god.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 23 to 28 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 1 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "giving-the-land",
+  "chapitre": 2,
+  "titre": "The Day Okuninushi Gave Up the Land",
+  "accroche": "The land is finally rich and peaceful. Then two gods sit down on the points of their swords and ask for it.",
+  "duree": 6,
+  "avant": "Okuninushi has built the land. From above, **Amaterasu**, the goddess of the sun, looks at it. \"My son will rule this land,\" she says.\n\nThe old name of Japan here is **Ashihara no Nakatsukuni**, \"the Central Land of Reed Plains\". It lies in the middle, between the Plain of High Heaven above and the land of the dead below.\n\nThere are two families of gods in this story. Keep them in mind:\n- the **amatsukami**, the gods of Heaven, with Amaterasu;\n- the **kunitsukami**, the gods of the land, with Okuninushi.",
+  "sections": [
+   {
+    "titre": "Messengers who do not come back",
+    "texte": "The gods of Heaven send a first messenger. He becomes a friend of Okuninushi, and for **three years** he sends no news.\n\nThey send a second one, **Ame-no-Wakahiko**, with a bow and arrows. He marries Okuninushi's daughter, and he hopes to have the land for himself. Eight years go by.\n\nThey send a **pheasant** to ask him what he is doing. He shoots it. The arrow goes through the bird and flies up to Heaven. \"If he is a traitor, let it hit him,\" says the god Takamimusubi, and he throws it back through the same hole. It kills Ame-no-Wakahiko in his bed."
+   },
+   {
+    "titre": "Two gods on the points of their swords",
+    "texte": "This time Heaven sends **Takemikazuchi**, the god of thunder and swords. He was born from the blood of the god of fire. He lands on the beach of **Inasa**, in Izumo.\n\nHe draws his long sword and plants it in the sea, on the crest of a wave, with the point up. He sits down on the point, with his legs crossed. \"Amaterasu says that her child shall rule this land,\" he says. \"What do you think?\"\n\n\"Ask my son,\" answers Okuninushi. That son, **Kotoshironushi**, is out fishing. He says yes. Then he tips over his boat, claps his hands, and disappears into the water."
+   },
+   {
+    "titre": "A contest of strength",
+    "texte": "Another son arrives, **Takeminakata**. He carries on his fingertips a rock that a thousand men could not move. \"Who is whispering in our land? Let us test our strength!\"\n\nHe takes Takemikazuchi's arm. It turns into ice, then into a blade. He steps back in fear. Then Takemikazuchi takes his arm, crushes it like a young reed, and throws him away.\n\nTakeminakata runs to the lake of **Suwa**, far in the mountains. \"Do not kill me!\" he says. \"I will never leave this place.\" He is still the god of the shrine of Suwa. Some people say that this contest was the first match of **sumo**, the Japanese form of wrestling."
+   },
+   {
+    "titre": "The price",
+    "texte": "Okuninushi accepts. He has one condition: \"Build me a house as great as the palace of the heir of Heaven, with pillars deep in the rock and a roof as high as the sky. Then I will withdraw to the hidden world.\"\n\nThis house is **Izumo Taisha**, the great shrine of Izumo. Tradition says that it was once 48 metres high. Many people doubted it. Then in **2000**, workers found the base of giant pillars there: three huge trunks tied together to make one. They date from the 1200s.\n\nIn the tenth month of the old calendar, people say that the kami from all over Japan meet at Izumo. They discuss who will marry whom.\n\nWhat does the story hide? Many historians see the memory of a strong region, Izumo, that had to accept the rule of the kings of **Yamato**, near Nara. It lost its power, but it kept its honour and its shrine."
+   }
+  ],
+  "a_retenir": [
+   "The gods of Heaven (amatsukami) want the land that the gods of the land (kunitsukami) have made.",
+   "Two messengers betray Heaven; the second is killed by his own arrow.",
+   "Takemikazuchi crushes the arm of Takeminakata, who flees to Suwa.",
+   "Okuninushi gives up the land in exchange for the great shrine of Izumo."
+  ],
+  "personnages": [
+   "okuninushi",
+   "amaterasu",
+   "takemikazuchi",
+   "takeminakata",
+   "kotoshironushi",
+   "ame-no-wakahiko"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What are the kunitsukami?",
+    "choix": [
+     "The gods of Heaven",
+     "The gods of the land",
+     "The dead warriors",
+     "The priests of Ise"
+    ],
+    "bonne": 1,
+    "explication": "The gods of Heaven are the amatsukami.",
+    "s": 1
+   },
+   {
+    "q": "How does Ame-no-Wakahiko die?",
+    "choix": [
+     "He drowns in the sea",
+     "A pheasant blinds him",
+     "His own arrow is thrown back at him",
+     "Okuninushi poisons him"
+    ],
+    "bonne": 2,
+    "explication": "He had shot the pheasant, and the arrow flew all the way up to Heaven.",
+    "s": 1
+   },
+   {
+    "q": "Where does Takemikazuchi sit?",
+    "choix": [
+     "On the point of his sword",
+     "On the back of a bird",
+     "On a throne of clouds",
+     "On the roof of the shrine"
+    ],
+    "bonne": 0,
+    "explication": "The sword stands on the crest of a wave.",
+    "s": 2
+   },
+   {
+    "q": "What happens to Takeminakata?",
+    "choix": [
+     "He dies on the beach",
+     "He becomes a rock",
+     "He marries Amaterasu",
+     "He flees to Suwa and promises to stay there"
+    ],
+    "bonne": 3,
+    "explication": "He is still the god of the shrine of Suwa.",
+    "s": 3
+   },
+   {
+    "q": "What was found at Izumo in 2000?",
+    "choix": [
+     "A golden mirror",
+     "The sword Kusanagi",
+     "The base of giant pillars",
+     "A ship of stone"
+    ],
+    "bonne": 2,
+    "explication": "Three trunks were tied together to make each pillar.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 30 to 32 (translated by B. H. Chamberlain, 1882)"
+  ]
+ },
+ {
+  "id": "grandson",
+  "chapitre": 3,
+  "titre": "The Grandson of the Sun",
+  "accroche": "The sun sends her grandson to rule the Earth. On the road stands a stranger with a very long nose.",
+  "duree": 6,
+  "avant": "Okuninushi has given up the land. Now **Amaterasu**, the goddess of the sun, can send someone to rule it. This moment has a name: **Tenson Korin**, \"the descent of the grandson of Heaven\".\n\nWhy does it matter so much? Because this is the bridge between the gods and the **emperors**. The Kojiki was written for a ruling family, and it explains here why this family rules.\n\nSo in this chapter, watch how the heroes change. They begin as gods, and little by little they become people who grow old and die.",
+  "sections": [
+   {
+    "titre": "A baby arrives at the right time",
+    "texte": "Amaterasu had chosen her son **Oshihomimi**. He was one of the five gods born from her jewels, during the contest with Susanoo. He had already looked down once from the Floating Bridge and had come back: \"It is terribly noisy down there!\"\n\nNow he has another answer. \"While I was getting ready, a **child** was born to me. Send him.\"\n\nThe child is **Ninigi**. His full name is very long, and it speaks of ripe ears of rice. So he is the grandson of the sun, and he brings rice."
+   },
+   {
+    "titre": "The stranger at the crossroads",
+    "texte": "At the crossroads of Heaven stands a god who shines so brightly that he lights up the sky above and the land below. Nobody knows him. The Nihon Shoki says that his **nose** is seven hands long, and that his eyes shine like a mirror.\n\nWho will talk to him? Amaterasu chooses **Uzume**, the goddess who danced in front of the cave. \"You are only a woman,\" she says, \"but nobody can stare you down.\"\n\nThe stranger answers politely. \"I am **Sarutahiko**, a god of the land. I heard that the child of Heaven was coming, so I came to show the way.\""
+   },
+   {
+    "titre": "Three treasures",
+    "texte": "Ninigi does not come down with empty hands. Amaterasu gives him the **three treasures**:\n- the **mirror** that brought her out of the cave;\n- the curved **jewel** that hung beside it;\n- the **sword** that Susanoo found in the serpent.\n\n\"Look at this mirror as if you were looking at **me**,\" she says. Five gods from the scene of the cave go with him, and important families of the court said that they descended from them.\n\nWhen a new emperor takes the throne today, he still receives a sword and a jewel in closed boxes. He does not open them."
+   },
+   {
+    "titre": "The mountain of Takachiho",
+    "texte": "Ninigi leaves his seat in Heaven, pushes through the thick clouds, and lands on the peak of **Takachiho**. This is on **Kyushu**, the great southern island. Two places there still say that they are the right one.\n\n\"This is a very good place,\" he says. \"The morning sun shines straight on it, and the evening sun lights it up.\" He builds a palace with strong pillars.\n\nAnd Sarutahiko? He goes home, with Uzume at his side. One day he is fishing, a large shell closes on his hand, and he drowns. Uzume calls all the fish together: \"Will you serve the child of Heaven?\" They all say yes, except the **sea cucumber**. \"This mouth does not answer,\" she says, and she cuts it open with a knife. That is why it looks like that today."
+   }
+  ],
+  "a_retenir": [
+   "Ninigi, the grandson of Amaterasu, comes down to rule the Earth: the descent of the grandson of Heaven.",
+   "He carries the three treasures, the mirror, the jewel and the sword.",
+   "Uzume speaks to Sarutahiko, the god with the long nose, who shows the way.",
+   "He lands on the peak of Takachiho, on Kyushu; the emperors claimed to descend from him."
+  ],
+  "personnages": [
+   "ninigi",
+   "amaterasu",
+   "oshihomimi",
+   "uzume",
+   "sarutahiko"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why is Ninigi sent instead of his father?",
+    "choix": [
+     "His father died",
+     "He won a race",
+     "His father was thrown out of Heaven",
+     "He was born while his father was getting ready"
+    ],
+    "bonne": 3,
+    "explication": "\"While I was getting ready, a child was born to me. Send him.\"",
+    "s": 1
+   },
+   {
+    "q": "Who goes to speak to the stranger at the crossroads?",
+    "choix": [
+     "Uzume",
+     "Tajikarao",
+     "Ninigi",
+     "Susanoo"
+    ],
+    "bonne": 0,
+    "explication": "Amaterasu says that nobody can stare her down.",
+    "s": 2
+   },
+   {
+    "q": "What are the three treasures?",
+    "choix": [
+     "A cup, a bow and a crown",
+     "A bell, a fan and a scroll",
+     "A mirror, a jewel and a sword",
+     "A comb, a peach and a rope"
+    ],
+    "bonne": 2,
+    "explication": "The mirror and the jewel come from the cave, the sword from the serpent.",
+    "s": 3
+   },
+   {
+    "q": "Where does Ninigi land?",
+    "choix": [
+     "At the shrine of Ise",
+     "On the peak of Takachiho",
+     "On mount Fuji",
+     "On the island of Onogoro"
+    ],
+    "bonne": 1,
+    "explication": "It is on Kyushu, the great southern island.",
+    "s": 4
+   },
+   {
+    "q": "Why does the sea cucumber have a strange mouth?",
+    "choix": [
+     "Uzume cut it because it did not answer",
+     "It bit a sword",
+     "Sarutahiko stepped on it",
+     "It ate a hot stone"
+    ],
+    "bonne": 0,
+    "explication": "All the other fish had promised to serve the child of Heaven.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 33 to 36 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 2 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "blossom-and-rock",
+  "chapitre": 3,
+  "titre": "The Blossom and the Rock",
+  "accroche": "He is offered two sisters. He sends one of them back, and human life becomes short.",
+  "duree": 5,
+  "avant": "**Ninigi**, the grandson of the sun, now lives on the Earth. He is a god, and gods do not have to grow old.\n\nYet the Kojiki was written by people who knew very well that emperors die. If they descend from the sun, why do they not live forever?\n\nThe answer is a story about a marriage. The same idea is found in many countries of southeast Asia and the Pacific: long ago, someone made the wrong choice, and that is why we die.",
+  "sections": [
+   {
+    "titre": "Two sisters",
+    "texte": "At the cape of **Kasasa**, Ninigi meets a beautiful girl. \"Whose daughter are you?\" he asks.\n\n\"My father is **Oyamatsumi**, the god of the mountains. My name is **Konohanasakuya**.\" It means that she blooms like the flowers of the trees. He asks her to marry him. \"I cannot answer,\" she says. \"My father will.\"\n\nThe mountain god is delighted. He sends her with a hundred tables of gifts, and he sends her elder sister too. The sister is called **Iwanaga**, \"long as the rocks\". She is not beautiful, and Ninigi is afraid when he sees her. He sends her back home and keeps only the younger one."
+   },
+   {
+    "titre": "What the father meant",
+    "texte": "Oyamatsumi is deeply ashamed. He sends this message:\n\n\"I gave you both my daughters for a reason. With **Iwanaga**, your children would have lived like the rocks, in snow and wind, without moving. With **Konohanasakuya**, they would have flourished like the trees in blossom. You sent back the rock and kept the flower. So their lives will be **as short as the flowers**.\"\n\nThis is why, the Kojiki says, the emperors do not live long. The Nihon Shoki has a version in which the curse falls on all people."
+   },
+   {
+    "titre": "Born in the fire",
+    "texte": "After a single night, Konohanasakuya is pregnant. Ninigi does not believe her. \"After one night? It must be the child of some god of the land.\"\n\nShe is furious. She builds a large hall **without doors**, goes in, and closes it with clay. \"If the child is not yours, it will not live. If it is yours, nothing can hurt it.\" Then she sets **fire** to the hall.\n\nIn the flames she gives birth to three sons. Two of them are the heroes of the next lesson:\n- **Hoderi**, born when the fire was burning brightly;\n- **Hoori**, born when it was going down."
+   },
+   {
+    "titre": "The lady of mount Fuji",
+    "texte": "Today Konohanasakuya is the goddess of **mount Fuji**, the highest mountain of Japan, and a volcano. More than a thousand shrines called Sengen honour her.\n\nThe Kojiki does not make this link. It came later. But it is easy to understand: a goddess who does not fear fire seems right for a volcano that must be kept calm. People also pray to her for an easy birth.\n\nThe flower of her name is usually understood as the **cherry blossom**. It opens for a few days, everyone comes to look at it, and it falls. In Japan people love it not in spite of this, but because of it."
+   }
+  ],
+  "a_retenir": [
+   "The mountain god offers his two daughters to Ninigi: Konohanasakuya, the blossom, and Iwanaga, the rock.",
+   "Ninigi sends back the rock, and so the lives of his children are short.",
+   "Accused of lying, Konohanasakuya gives birth inside a burning hall to prove the truth.",
+   "She later became the goddess of mount Fuji."
+  ],
+  "personnages": [
+   "ninigi",
+   "konohanasakuya",
+   "iwanaga",
+   "oyamatsumi",
+   "hoori",
+   "hoderi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why does Ninigi send Iwanaga back?",
+    "choix": [
+     "She refuses to speak",
+     "He finds her ugly and is afraid",
+     "She is already married",
+     "She insults the sun"
+    ],
+    "bonne": 1,
+    "explication": "He keeps only the younger sister.",
+    "s": 1
+   },
+   {
+    "q": "What would Iwanaga have given to his children?",
+    "choix": [
+     "The gift of flying",
+     "Power over fire",
+     "A life as long as the rocks",
+     "A great army"
+    ],
+    "bonne": 2,
+    "explication": "Konohanasakuya gives them beauty that flourishes, but does not last.",
+    "s": 2
+   },
+   {
+    "q": "How does Konohanasakuya prove that she told the truth?",
+    "choix": [
+     "She gives birth in a burning hall",
+     "She walks on the sea",
+     "She calls the sun as a witness",
+     "She drinks poison"
+    ],
+    "bonne": 0,
+    "explication": "\"If it is yours, nothing can hurt it.\"",
+    "s": 3
+   },
+   {
+    "q": "Which mountain is hers today?",
+    "choix": [
+     "Mount Miwa",
+     "Takachiho",
+     "Mount Hiei",
+     "Mount Fuji"
+    ],
+    "bonne": 3,
+    "explication": "The link came later than the Kojiki.",
+    "s": 4
+   },
+   {
+    "q": "Which flower do people usually see in her name?",
+    "choix": [
+     "The lotus",
+     "The iris",
+     "The cherry blossom",
+     "The chrysanthemum"
+    ],
+    "bonne": 2,
+    "explication": "It is loved because it lasts only a few days.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 37 and 38 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 2 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "lost-hook",
+  "chapitre": 3,
+  "titre": "The Lost Fish-Hook",
+  "accroche": "He loses his brother's fish-hook, and he must go to the bottom of the sea to find it.",
+  "duree": 6,
+  "avant": "Two brothers were born in the fire: **Hoderi** and **Hoori**. Their names are close, so here is a way to remember them:\n- **Hoderi**, the elder, has the luck of the **sea**. He catches fish.\n- **Hoori**, the younger, has the luck of the **mountains**. He hunts animals.\n\n\"Luck\", here, is almost an object. The fish-hook holds the luck of the fisherman, and the bow holds the luck of the hunter. In Japanese this story is often called \"Umisachi and Yamasachi\", the luck of the sea and the luck of the mountain.",
+  "sections": [
+   {
+    "titre": "A bad idea",
+    "texte": "\"Let us exchange our luck,\" says Hoori. His brother refuses three times. In the end he agrees.\n\nHoori fishes all day and catches nothing. Worse, he loses the **hook** in the sea.\n\nHoderi wants it back. Hoori breaks his own long sword and makes five hundred hooks from it. His brother refuses them. He makes a thousand. \"I want **my** hook,\" says Hoderi."
+   },
+   {
+    "titre": "The palace under the sea",
+    "texte": "Hoori sits on the beach and weeps. An old god of the tides, **Shiotsuchi**, takes pity on him. He makes him a small basket boat, woven so tightly that no water can enter, and shows him a path in the sea.\n\nAt the end stands a palace that shines like **fish scales**. It belongs to **Watatsumi**, the god of the sea. Hoori climbs a tree above the well and waits. A servant comes to draw water and sees a light in it. He asks for a drink. He does not drink, but takes a jewel from his neck, puts it in his mouth, and spits it into the cup. It sticks so well that nobody can remove it.\n\n**Toyotama**, the daughter of the sea god, comes out to see who did this. They look at each other, and they are married. Hoori stays for **three years**."
+   },
+   {
+    "titre": "One sigh",
+    "texte": "One night he sighs. He has remembered why he came.\n\nWatatsumi calls all the fish. \"The **sea bream** has had something in its throat for a long time,\" they say. It is the hook.\n\nThe god of the sea gives it to him, with two **jewels**. One makes the tide rise, the other makes it fall. Then a sea monster carries Hoori home in a single day.\n\nHis brother becomes poor and attacks him. Hoori raises the first jewel, and the sea rises. Hoderi begins to drown and begs for his life. The second jewel sends the water away. \"From now on, I will guard you day and night,\" says the elder brother. The **Hayato**, a people from the south of Kyushu, were said to be his children. They danced at court, and the dance showed a man who is drowning."
+   },
+   {
+    "titre": "Do not look",
+    "texte": "Toyotama comes up from the sea. She is pregnant, and a child of Heaven must not be born in the water. On the beach they build a hut with a roof of cormorant feathers, but the child comes before it is finished.\n\n\"When we give birth, we take our true shape,\" she says. \"**Do not look at me.**\"\n\nYou already know this sentence. **Izanami** said it in the land of the dead, and Izanagi looked. Hoori looks too. He sees a great sea monster, a **wani**, twisting on the ground, and he runs away.\n\nShe is ashamed. She leaves the baby and closes the road between the sea and the land. Yet she still loves him. She sends her sister **Tamayori** to look after the child, with a poem. Later that child marries Tamayori, the aunt who raised him. Their son is the first emperor."
+   }
+  ],
+  "a_retenir": [
+   "Hoori, the hunter, loses the fish-hook of his brother Hoderi, the fisherman.",
+   "In the palace of Watatsumi he marries Toyotama and stays three years.",
+   "Two jewels that move the tides give him power over his brother.",
+   "He looks at Toyotama while she gives birth in her true shape, and she goes back to the sea."
+  ],
+  "personnages": [
+   "hoori",
+   "hoderi",
+   "watatsumi",
+   "toyotama",
+   "tamayori"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Which brother is the hunter?",
+    "choix": [
+     "Hoderi, the elder",
+     "Watatsumi",
+     "Ninigi",
+     "Hoori, the younger"
+    ],
+    "bonne": 3,
+    "explication": "Hoderi has the luck of the sea, and Hoori that of the mountains.",
+    "s": 1
+   },
+   {
+    "q": "What does Hoori offer in place of the lost hook?",
+    "choix": [
+     "Hooks made from his own sword",
+     "A boat full of fish",
+     "His bow and arrows",
+     "A jewel from his neck"
+    ],
+    "bonne": 0,
+    "explication": "He makes five hundred, then a thousand, but his brother wants the real one.",
+    "s": 1
+   },
+   {
+    "q": "Where is the lost hook?",
+    "choix": [
+     "In the well of the palace",
+     "Under the boat",
+     "In the throat of a sea bream",
+     "In the hair of the sea god"
+    ],
+    "bonne": 2,
+    "explication": "Watatsumi calls all the fish and asks them.",
+    "s": 3
+   },
+   {
+    "q": "What do the two jewels do?",
+    "choix": [
+     "They call the wind and the rain",
+     "They make the tide rise and fall",
+     "They open the gate of Heaven",
+     "They turn men into fish"
+    ],
+    "bonne": 1,
+    "explication": "With them Hoori nearly drowns his brother, then saves him.",
+    "s": 3
+   },
+   {
+    "q": "What does Hoori see when he looks?",
+    "choix": [
+     "A great sea monster",
+     "An empty hut",
+     "A shining goddess",
+     "His brother"
+    ],
+    "bonne": 0,
+    "explication": "Toyotama had taken her true shape, and she had asked him not to look.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 39 to 42 (translated by B. H. Chamberlain, 1882)"
+  ]
+ },
+ {
+  "id": "jimmu",
+  "chapitre": 3,
+  "titre": "Jimmu and the Three-Legged Crow",
+  "accroche": "Four brothers go east to find the best place to rule from. Only one of them becomes emperor.",
+  "duree": 5,
+  "avant": "The family of the sun has lived on **Kyushu**, in the south, for three generations. Now comes the man whom tradition calls the first emperor of Japan: **Jimmu**.\n\nDid he really exist? The old books say that he took the throne in **660 BC**. Historians do not believe it. At that time, people in Japan lived in villages, and there was no kingdom of that size. The date was calculated centuries later. There may have been a real war chief behind the story, but nobody can prove it.\n\nEven so, the date matters. The 11th of February is a national holiday in Japan, the day of the foundation of the country.",
+  "sections": [
+   {
+    "titre": "Going east",
+    "texte": "Jimmu is the youngest of four brothers. \"Where should we live to rule in peace?\" he asks. \"Let us go **east**.\"\n\nThey travel by sea, along the Inland Sea, and it takes years. A god of the land meets them, riding on a turtle, and guides their boats. At last they land near what is now Osaka.\n\nA powerful chief called **Nagasunehiko** is waiting with his army. **Itsuse**, the eldest brother, is hit by an arrow. He understands their mistake. \"We are children of the sun,\" he says, \"and we fought **facing the sun**. Let us go around, and fight with the sun behind us.\" He dies of his wound on the way."
+   },
+   {
+    "titre": "The sword through the roof",
+    "texte": "They sail around the land and arrive in the mountains of **Kumano**. A great bear appears and vanishes. Jimmu and his whole army fall down, asleep, as if they were poisoned.\n\nA man named **Takakuraji** comes with a sword. Jimmu wakes up at once: \"How long I have slept!\" The wild gods of the mountain fall, cut down, before anyone strikes.\n\nWhere did the sword come from? Takakuraji had a dream. In it, **Takemikazuchi**, the god of thunder, said: \"I do not need to go down myself. I will send my sword through the roof of your storehouse.\" In the morning it was there."
+   },
+   {
+    "titre": "The great crow",
+    "texte": "The mountains are full of dangers and nobody knows the paths. So Heaven sends a guide, **Yatagarasu**, a gigantic crow. They follow it through the forest.\n\nIn pictures it has **three legs**. The Kojiki does not say this. The idea comes from China, where a crow with three legs lives in the sun. It is a good image for the child of the sun goddess.\n\nYou may have seen this bird without knowing it: it is on the shirt of the Japanese **football** team."
+   },
+   {
+    "titre": "The golden bird",
+    "texte": "Jimmu still has to beat Nagasunehiko, and the battle is hard. The Nihon Shoki tells how it ends. A **golden kite**, a bird of prey, lands on the tip of his bow. It shines like lightning, and the enemy soldiers cannot see any more.\n\nHe builds his palace at **Kashihara**, near Nara, in the land of Yamato, and becomes the first emperor.\n\nFrom here on, the old books slowly change. There are still gods and wonders, but they now count reigns, wars, marriages and deaths. The land of the gods becomes a country with a history."
+   }
+  ],
+  "a_retenir": [
+   "Jimmu, a descendant of the sun, leaves Kyushu and goes east; tradition makes him the first emperor.",
+   "His brother Itsuse dies after they fight facing the sun.",
+   "The sword of Takemikazuchi and the crow Yatagarasu help him through the mountains of Kumano.",
+   "The date of 660 BC is a legend, not a historical fact."
+  ],
+  "personnages": [
+   "jimmu",
+   "itsuse",
+   "yatagarasu",
+   "takemikazuchi",
+   "nagasunehiko"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What do historians think of the date 660 BC?",
+    "choix": [
+     "It is proved by a tomb",
+     "It is a legend, calculated much later",
+     "It is the date of the Kojiki",
+     "It comes from Chinese witnesses"
+    ],
+    "bonne": 1,
+    "explication": "There was no kingdom of that size in Japan at that time.",
+    "s": 1
+   },
+   {
+    "q": "What mistake does Itsuse see?",
+    "choix": [
+     "They forgot their boats",
+     "They ate the food of the dead",
+     "They fought facing the sun",
+     "They killed a turtle"
+    ],
+    "bonne": 2,
+    "explication": "The children of the sun should have the sun behind them.",
+    "s": 1
+   },
+   {
+    "q": "How does the sword reach Takakuraji?",
+    "choix": [
+     "Through the roof of his storehouse",
+     "In the mouth of a bear",
+     "On the sea",
+     "In a basket of rice"
+    ],
+    "bonne": 0,
+    "explication": "Takemikazuchi told him so in a dream.",
+    "s": 2
+   },
+   {
+    "q": "Where does the idea of a crow with three legs come from?",
+    "choix": [
+     "Greece",
+     "The Kojiki",
+     "India",
+     "China"
+    ],
+    "bonne": 3,
+    "explication": "In China, a crow with three legs lives in the sun.",
+    "s": 3
+   },
+   {
+    "q": "What blinds the enemy soldiers?",
+    "choix": [
+     "A wall of fire",
+     "The mirror of Amaterasu",
+     "A golden bird on Jimmu's bow",
+     "A storm of sand"
+    ],
+    "bonne": 2,
+    "explication": "The Nihon Shoki says that it shone like lightning.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 44 to 50 (translated by B. H. Chamberlain, 1882)",
+   "Nihon Shoki, book 3 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "yamato-takeru",
+  "chapitre": 3,
+  "titre": "Yamato Takeru, the Prince Who Could Not Go Home",
+  "accroche": "His father sends him from one war to the next. He wins them all, and he understands that he is not meant to come back.",
+  "duree": 6,
+  "avant": "Many generations after Jimmu, an emperor called **Keiko** has a son who frightens him. The boy is called **Ousu**. The world knows him by the name an enemy gave him: **Yamato Takeru**, \"the brave one of Yamato\".\n\nHe is the great tragic hero of the old books. He is strong, clever and violent, and he wants his father to love him.\n\nWas he a real person? Most historians think that several warriors were turned into one hero. His story shows the time when the court of Yamato fought to control the rest of the country.",
+  "sections": [
+   {
+    "titre": "A terrible misunderstanding",
+    "texte": "His elder brother no longer comes to eat with the family. \"Go and teach him some manners,\" says the emperor to Ousu.\n\nFive days go by. \"Have you talked to him?\" \"I have.\" \"How?\" \"I waited for him in the morning, caught him, crushed him, tore off his arms and legs, wrapped them in a mat and threw them away.\"\n\nThe emperor is terrified of his own son. He sends him far away, to fight two rebel chiefs in the west, the **Kumaso** brothers."
+   },
+   {
+    "titre": "The girl at the feast",
+    "texte": "The prince is still young. His aunt, **Yamatohime**, the priestess of the shrine of **Ise**, has given him some of her clothes. The Kumaso are having a feast in their new house. He lets down his hair, dresses as a girl, and sits down among the women.\n\nThe two chiefs like this girl so much that they put her between them. When everyone is drunk, he takes a sword from his robe and kills the first. He catches the second on the stairs.\n\n\"Who are you?\" asks the dying man. \"We were the strongest in the west. Now I see that there is someone stronger in Yamato. Take my name: **Yamato Takeru**.\""
+   },
+   {
+    "titre": "The grass cutter",
+    "texte": "He comes home, and his father sends him away again at once, this time to the east, without an army. He goes to his aunt and weeps. \"I think that my father wants me to die.\"\n\nShe gives him the sword from the serpent's tail, and a small bag: \"Open it if you are in danger.\"\n\nA lord tricks him into a wide field and sets fire to the grass. He cuts the grass around him with the sword, opens the bag, and finds a **fire-striker**. He lights a second fire, which pushes the first one back. This is why the sword is called **Kusanagi**, \"the grass cutter\".\n\nLater a storm stops his ship. His wife, **Ototachibana**, sits down on mats laid on the waves and gives herself to the sea in his place. The water becomes calm. Seven days later, her **comb** comes back to the beach."
+   },
+   {
+    "titre": "The white bird",
+    "texte": "On the way home, he stays with a princess, **Miyazu**, and leaves the sword beside her bed. \"I will catch the god of mount **Ibuki** with my bare hands,\" he says.\n\nOn the mountain he meets a white boar, as big as a bull. \"This is only the messenger,\" he says out loud. \"I will kill it on the way back.\" He is wrong: it is the god himself. A storm of ice falls on him.\n\nHe comes down sick. His legs will not carry him. He thinks of his home and sings: \"**Yamato** is the most beautiful of lands, behind its green mountains, like a fence.\" He dies on the moor of Nobo, without seeing it again.\n\nHis wives and children come and build a tomb. Then a great **white bird** rises from it and flies towards the sea. They run after it, with their feet bleeding on the cut bamboo. It never comes down for long."
+   }
+  ],
+  "a_retenir": [
+   "Yamato Takeru kills his own brother, and his father, afraid of him, sends him from war to war.",
+   "Dressed as a girl, he kills the Kumaso chiefs, and one of them gives him his name.",
+   "The sword Kusanagi saves him from a fire in the grass.",
+   "Without it, he is struck by the god of mount Ibuki; he dies far from home and becomes a white bird."
+  ],
+  "personnages": [
+   "yamato-takeru",
+   "yamatohime",
+   "ototachibana"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why does the emperor send his son away?",
+    "choix": [
+     "He wants to give him land",
+     "His son asks for it",
+     "A priest demands it",
+     "He is afraid of his violence"
+    ],
+    "bonne": 3,
+    "explication": "The prince had just killed his own brother.",
+    "s": 1
+   },
+   {
+    "q": "How does he get close to the Kumaso chiefs?",
+    "choix": [
+     "Dressed as a girl",
+     "Hidden in a barrel",
+     "As a monk who asks for food",
+     "With an army at night"
+    ],
+    "bonne": 0,
+    "explication": "He wears the clothes of his aunt, the priestess of Ise.",
+    "s": 2
+   },
+   {
+    "q": "Why is the sword called \"the grass cutter\"?",
+    "choix": [
+     "It was found in a meadow",
+     "It is thin like a leaf",
+     "He cut burning grass with it to save his life",
+     "Farmers used it"
+    ],
+    "bonne": 2,
+    "explication": "He also lit a second fire to push back the first.",
+    "s": 3
+   },
+   {
+    "q": "What mistake does he make on mount Ibuki?",
+    "choix": [
+     "He sleeps under a tree",
+     "He takes the god for a messenger",
+     "He drinks from a spring",
+     "He kills a crow"
+    ],
+    "bonne": 1,
+    "explication": "The white boar was the god himself, and the sword was not with him.",
+    "s": 4
+   },
+   {
+    "q": "What comes out of his tomb?",
+    "choix": [
+     "A white bird",
+     "A golden sword",
+     "A snake",
+     "A cherry tree"
+    ],
+    "bonne": 0,
+    "explication": "His family runs after it, but it flies away.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kojiki, sections 79 to 90 (translated by B. H. Chamberlain, 1882)"
+  ]
+ },
+ {
+  "id": "shrine-gate",
+  "chapitre": 4,
+  "titre": "Through the Red Gate",
+  "accroche": "How do you know that you are entering the land of a kami? You walk under a gate that has no door.",
+  "duree": 5,
+  "avant": "The first three chapters told you what the old books say. This chapter leaves the books and goes outside, because the kami are not only characters. People in Japan still visit them.\n\nThe religion of the kami is called **Shinto**, \"the way of the kami\". It has no founder and no single holy book like the Bible. What it has is places, gestures and festivals.\n\nSo let us visit a **shrine**, the house of a kami. In Japan there are about a hundred thousand of them, from tiny ones by the road to huge ones in the forest.",
+  "sections": [
+   {
+    "titre": "The gate",
+    "texte": "It begins with a **torii**, two posts and two beams, often painted red. There is no door in it and no wall beside it. It marks a border: here ends the ordinary world, and here begins the place of the kami. Many people bow before they walk through.\n\nThe word is written with signs that mean \"bird\" and \"to be there\". Some people think of the roosters that sang in front of the cave of the sun. Nobody knows if this is the real origin.\n\nShrines are for kami. **Temples** are for Buddhism, the religion that came to Japan from India, through China and Korea. A torii usually means that you are at a shrine. But for more than a thousand years the two religions shared places, gods and visitors, and many families still use both."
+   },
+   {
+    "titre": "Water, rope and paper",
+    "texte": "Inside you will find things that you already know from the myths:\n- **water**, to rinse your hands and mouth, like Izanagi after the land of the dead;\n- a thick **rope** of rice straw, like the one stretched behind Amaterasu, so that she could not go back into the cave;\n- strips of white **paper** folded in zigzags, which hang from the rope;\n- sometimes a very old tree with a rope around it: a kami lives there.\n\nTwo stone animals guard the path, usually a pair of **komainu**, \"lion dogs\". One has its mouth open and the other has it closed."
+   },
+   {
+    "titre": "Where is the kami?",
+    "texte": "People stop in front of a hall. They throw a coin, bow twice, clap their hands twice, pray in silence, and bow once more. Some shrines have other habits: at **Izumo**, you clap four times.\n\nBehind that hall there is a smaller building, and it is closed. Inside is the **shintai**, \"the body of the kami\": a mirror, a sword, a stone. The kami is not that object, but it can stay in it. Nobody shows it to visitors.\n\nAnd in some places there is no building for the kami at all. At **Miwa** the body of the kami is the mountain, and at Nachi it is a waterfall."
+   },
+   {
+    "titre": "The shrine that is always new",
+    "texte": "The greatest shrine is **Ise**, the home of **Amaterasu**. It is made of plain cypress wood and has no nails in its walls. Every **twenty years**, workers build it again, exactly the same, on the piece of land next to it. Then they carry the goddess to her new house at night, and take the old one apart.\n\nThis has been done since the end of the 600s, with some long breaks in times of war. The building you see is young, yet its shape is more than a thousand years old. And each generation of carpenters learns the work from the one before."
+   }
+  ],
+  "a_retenir": [
+   "Shinto, \"the way of the kami\", has no founder; it lives in places, gestures and festivals.",
+   "A torii marks the border between the ordinary world and the place of a kami.",
+   "The water and the rope of the shrines recall the myths of Izanagi and Amaterasu.",
+   "The shrine of Ise is built again every twenty years, always the same."
+  ],
+  "personnages": [
+   "amaterasu",
+   "izanagi",
+   "inari"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What does a torii mark?",
+    "choix": [
+     "The tomb of an emperor",
+     "The entrance to the place of a kami",
+     "The road to the sea",
+     "The house of a samurai"
+    ],
+    "bonne": 1,
+    "explication": "It has no door: it is a border between two worlds.",
+    "s": 1
+   },
+   {
+    "q": "What is a temple, in Japan?",
+    "choix": [
+     "A place for the kami only",
+     "A school for warriors",
+     "A place of Buddhism",
+     "The palace of the emperor"
+    ],
+    "bonne": 2,
+    "explication": "Shrines are for kami, temples for Buddhism, although the two shared places for a long time.",
+    "s": 1
+   },
+   {
+    "q": "What does the straw rope recall?",
+    "choix": [
+     "The rope behind Amaterasu at the cave",
+     "The rope that tied the serpent",
+     "The net of a fisherman",
+     "The hair of Susanoo"
+    ],
+    "bonne": 0,
+    "explication": "It stopped her from going back inside.",
+    "s": 2
+   },
+   {
+    "q": "What is the shintai?",
+    "choix": [
+     "The dance of a priest",
+     "The money of the visitors",
+     "The song of the bell",
+     "An object in which the kami can stay"
+    ],
+    "bonne": 3,
+    "explication": "It can be a mirror, a sword or a stone, and nobody shows it.",
+    "s": 3
+   },
+   {
+    "q": "What happens at Ise every twenty years?",
+    "choix": [
+     "The emperor changes his name",
+     "The forest is cut down",
+     "The shrine is built again",
+     "The mirror is shown to everyone"
+    ],
+    "bonne": 2,
+    "explication": "It is rebuilt on the land next to it, exactly the same.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Shinto shrine; Torii; Ise Shrine (Wikipedia, checked in 2026)",
+   "Lafcadio Hearn, Glimpses of Unfamiliar Japan (1894)"
+  ]
+ },
+ {
+  "id": "fox-messengers",
+  "chapitre": 4,
+  "titre": "Inari and the White Foxes",
+  "accroche": "A man shoots an arrow at a rice cake, and the cake flies away. Thirteen centuries later, foxes still guard the place.",
+  "duree": 5,
+  "avant": "You have met **Inari** on the home page of this mythology. It is time to tell the whole story.\n\nInari is the kami of **rice**. That may sound small, but it was not. For centuries, people in Japan counted wealth in rice. A lord was rich if his land gave a lot of it, and samurai were paid with it. So the kami of rice was also the kami of money, trade and success.\n\nAbout one shrine in three in the country belongs to Inari.",
+  "sections": [
+   {
+    "titre": "The rice cake that flew",
+    "texte": "An old description of the province around Kyoto tells the story of **Hata no Irogu**, a very rich man. He had so much rice that he used a rice cake as a **target** for his arrows.\n\nThe cake turned into a **white bird** and flew to the top of a mountain. Where it landed, rice began to grow. Irogu understood that he had been wrong to play with food, and a shrine was built there.\n\nThis is **Fushimi Inari**, in the south of Kyoto. The shrine gives the year 711 as its beginning. The Hata were a real family. Their ancestors had come from the Korean peninsula, and they were famous for silk and for rice."
+   },
+   {
+    "titre": "A thousand red gates",
+    "texte": "Today people climb the mountain through **thousands of red gates**, set so close together that they make a tunnel.\n\nThey were not built all at once. Each gate is a gift. A person or a company gives one to thank Inari, or to ask for good business, and the name is painted on the back. So if you turn around on the path, you can read the names: shops, factories, families.\n\nWhy red? People say that the colour keeps evil away. It is also a very practical paint. It used to contain mercury, and it protected the wood."
+   },
+   {
+    "titre": "Why foxes?",
+    "texte": "Many visitors think that Inari is a fox. That is a mistake. The white **foxes** are the messengers. Their statues hold something in the mouth or under a paw:\n- a **key**, for the storehouse where the rice is kept;\n- a **jewel**, which gives what you wish;\n- a **scroll** or a bundle of rice.\n\nWhy a fox? Nobody is sure, but we can guess. Foxes come down to the fields when the rice is growing, and they eat the mice that eat the rice. Their fur has the colour of a ripe field.\n\nPeople leave them pieces of fried tofu, which foxes are said to love. That is why sushi rice in a pocket of fried tofu is called **inari-zushi**."
+   },
+   {
+    "titre": "Woman, man or both",
+    "texte": "Some pictures show Inari as a **young goddess**, others as an **old man** with a bag of rice. In many shrines, Inari is not one kami but a group of three or five. One of them is often **Ukanomitama**, a child of Susanoo whose name means \"the spirit of the rice in the storehouse\".\n\nNobody finds this strange. A kami is a power before it is a person, and a power can wear several faces.\n\nBuddhism has its own Inari too: a goddess who rides a white fox. As for wild foxes, they are another story. They can be dangerous, and you will meet them in the next chapter."
+   }
+  ],
+  "a_retenir": [
+   "Inari is the kami of rice, and so of wealth and trade.",
+   "The shrine of Fushimi began, people say, when a rice cake turned into a white bird.",
+   "The thousands of red gates are gifts from people and companies.",
+   "White foxes are the messengers of Inari, not Inari."
+  ],
+  "personnages": [
+   "inari",
+   "hata-no-irogu",
+   "ukanomitama"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why was the kami of rice also the kami of money?",
+    "choix": [
+     "Rice was made of gold",
+     "Merchants grew all the rice",
+     "Coins had the shape of rice",
+     "People counted wealth in rice"
+    ],
+    "bonne": 3,
+    "explication": "Lords and samurai measured what they owned in rice.",
+    "s": 1
+   },
+   {
+    "q": "What did Hata no Irogu use as a target?",
+    "choix": [
+     "A rice cake",
+     "A white fox",
+     "A red gate",
+     "A storehouse"
+    ],
+    "bonne": 0,
+    "explication": "It turned into a bird, and rice grew where it landed.",
+    "s": 1
+   },
+   {
+    "q": "Who gives the red gates of Fushimi?",
+    "choix": [
+     "The emperor alone",
+     "Travelling monks",
+     "People and companies",
+     "The foxes, people say"
+    ],
+    "bonne": 2,
+    "explication": "Each one is a gift, with the name of the giver on the back.",
+    "s": 2
+   },
+   {
+    "q": "What are the white foxes?",
+    "choix": [
+     "The children of Inari",
+     "The messengers of Inari",
+     "The enemies of Inari",
+     "Inari in disguise"
+    ],
+    "bonne": 1,
+    "explication": "It is a common mistake to think that Inari is a fox.",
+    "s": 3
+   },
+   {
+    "q": "How is Inari shown?",
+    "choix": [
+     "As a young goddess or as an old man",
+     "Always as a fox",
+     "Only as a warrior",
+     "Never in pictures"
+    ],
+    "bonne": 0,
+    "explication": "A kami is a power, and it can wear several faces.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Fragment of the Yamashiro Fudoki, an old description of the province around Kyoto",
+   "Karen Smyers, The Fox and the Jewel (1999), as cited by Wikipedia"
+  ]
+ },
+ {
+  "id": "tenjin",
+  "chapitre": 4,
+  "titre": "The Scholar Who Became Thunder",
+  "accroche": "He was an honest minister, and his enemies destroyed him. After his death, lightning fell on the palace.",
+  "duree": 6,
+  "avant": "Can a human being become a kami? Yes. This is the most famous case, and this time we know the man. He is not a legend. We have his poems, his jobs and his dates.\n\nHis name is **Sugawara no Michizane**. He was born in **845** and died in **903**. He lived in the capital, today's Kyoto, in the age called **Heian**, when the emperor's court loved poetry, letters and beautiful clothes.\n\nToday students all over Japan pray to him before their exams, under the name of **Tenjin**.",
+  "sections": [
+   {
+    "titre": "The best student of his time",
+    "texte": "Michizane comes from a family of teachers. He writes poems in Chinese, the language of learning, as a boy. He passes the hardest examinations and becomes a professor, then a governor, then a minister.\n\nThis is unusual. At court, the great jobs belong to one family, the **Fujiwara**. They marry their daughters to the emperors and rule in their name. But the emperor **Uda** trusts Michizane and raises him higher and higher.\n\nHe makes enemies without lifting a sword."
+   },
+   {
+    "titre": "The plum tree",
+    "texte": "In **901** a rival, **Fujiwara no Tokihira**, accuses him of plotting against the young emperor **Daigo**. It is probably false. Michizane is sent to **Dazaifu**, on Kyushu, at the other end of the country. The title sounds good, but it is an exile.\n\nBefore he leaves, he speaks to the **plum tree** in his garden:\n\n\"When the east wind blows, send me your perfume, plum blossom. Do not forget the spring because your master is gone.\"\n\nThe legend says that the tree could not bear it. It flew through the sky in one night and planted itself beside him. At Dazaifu, people still show the **flying plum tree**. He died there two years later, poor and far from home."
+   },
+   {
+    "titre": "Lightning on the palace",
+    "texte": "Then things begin to go wrong in the capital. Tokihira dies young, in 909. The crown prince dies in 923. People whisper that Michizane is angry.\n\nA spirit like that has a name: **onryo**, the ghost of a person who died with a great injustice in the heart. The more important the person, the more terrible the ghost.\n\nIn the summer of **930**, black clouds gather over the palace during a meeting. **Lightning** strikes the hall and kills several men of the court. The emperor Daigo falls ill and dies a few months later. These facts are in the records. The explanation is what people believed: Michizane had become the god of thunder."
+   },
+   {
+    "titre": "From anger to exams",
+    "texte": "What do you do with a ghost like that? You do not fight it. You say sorry, and you honour it. The court gave him back his titles, and a great shrine was built for him at **Kitano**, in Kyoto. He received the name **Tenjin**, \"god of heaven\".\n\nIt worked. Over the centuries the anger faded, and people remembered the scholar. Schools hung his picture on the wall. Today there are thousands of Tenjin shrines, full of plum trees, with statues of a lying **ox**. Students rub its head and write their wish on a small wooden board: please let me pass.\n\nThis is a very Japanese idea. A dangerous spirit is not destroyed. It is cared for, until it becomes a protector."
+   }
+  ],
+  "a_retenir": [
+   "Sugawara no Michizane (845-903) was a real scholar and minister, exiled by his rivals.",
+   "After his death, deaths at court and the lightning of 930 were seen as his revenge.",
+   "An angry spirit of this kind is called an onryo; people calm it by honouring it.",
+   "He is now Tenjin, the kami of learning, and students pray to him before exams."
+  ],
+  "personnages": [
+   "tenjin"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What is special about Tenjin?",
+    "choix": [
+     "He is older than Amaterasu",
+     "He was a real man before he was a kami",
+     "He is a fox",
+     "He never had a shrine"
+    ],
+    "bonne": 1,
+    "explication": "We have his poems, his jobs and his dates.",
+    "s": 1
+   },
+   {
+    "q": "What does he say goodbye to before his exile?",
+    "choix": [
+     "A white horse",
+     "The emperor's daughter",
+     "A plum tree",
+     "A river"
+    ],
+    "bonne": 2,
+    "explication": "Legend says that the tree flew to join him.",
+    "s": 2
+   },
+   {
+    "q": "What is an onryo?",
+    "choix": [
+     "The ghost of a person who died with a great injustice",
+     "A god of the sea",
+     "A priest of the court",
+     "A kind of thunder"
+    ],
+    "bonne": 0,
+    "explication": "The more important the person, the more terrible the ghost.",
+    "s": 3
+   },
+   {
+    "q": "What happened in 930?",
+    "choix": [
+     "The capital was moved",
+     "Michizane came home",
+     "The Fujiwara lost a war",
+     "Lightning struck the palace"
+    ],
+    "bonne": 3,
+    "explication": "Several men of the court were killed, and the emperor died a few months later.",
+    "s": 3
+   },
+   {
+    "q": "How did the court deal with the angry spirit?",
+    "choix": [
+     "It burned his books",
+     "It sent an army to Kyushu",
+     "It honoured him as a kami",
+     "It closed all the schools"
+    ],
+    "bonne": 2,
+    "explication": "A dangerous spirit is cared for until it protects people.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Tenjin; Sugawara no Michizane (Wikipedia, checked in 2026)",
+   "Lafcadio Hearn, Glimpses of Unfamiliar Japan (1894)"
+  ]
+ },
+ {
+  "id": "seven-gods",
+  "chapitre": 4,
+  "titre": "Seven Gods in a Boat",
+  "accroche": "On the second night of the year, people put a picture under their pillow: seven laughing gods in a treasure ship.",
+  "duree": 5,
+  "avant": "Look at the **Seven Gods of Luck** for a moment. In Japanese they are called **Shichifukujin**. They are fat, old, laughing, dressed in armour or playing music, and they all sit in the same boat.\n\nOnly one of them comes from Japan. The others come from **India** and **China**. They arrived with monks, books and merchants, and Japan made room for them.\n\nThe idea of a group of seven appears in the 1400s. So this is not an ancient myth. It is something later and more cheerful: the luck of ordinary people in towns.",
+  "sections": [
+   {
+    "titre": "The one from Japan",
+    "texte": "**Ebisu** carries a fishing rod and a big red sea bream. He is the god of fishermen and shopkeepers. He is always laughing.\n\nDo you remember the **leech child**, whom Izanagi and Izanami put in a boat of reeds? Many people say that he reached the shore, that someone cared for him, and that he became Ebisu. Others say that Ebisu is **Kotoshironushi**, the son of Okuninushi, who was fishing when Heaven asked for the land. He may well be both.\n\nOn the coast, people also called \"Ebisu\" anything strange that came from the sea: a dead whale, a floating log, a stone in the net. It brought luck."
+   },
+   {
+    "titre": "Three from India",
+    "texte": "- **Daikoku** stands on two bags of rice, with a small hammer that makes riches and a big sack. In India he was a dark and terrible god. In Japan his name sounded like that of **Okuninushi**, who also carries a sack, so the two were mixed, and he became kind and round.\n- **Bishamon** wears armour. He guards the north and protects warriors.\n- **Benzaiten**, or **Benten**, is the only woman. She was **Sarasvati**, an Indian goddess of a river. She plays the biwa, a kind of lute, and she gives music, words and money. Her shrines are almost always near water."
+   },
+   {
+    "titre": "Three from China",
+    "texte": "- **Hotei** is the fat one with the open robe and the big bag. He was probably a real monk who lived in China around the year 900 and gave sweets to children. Outside Asia, people often take him for the Buddha. He is not.\n- **Fukurokuju** has an extremely long forehead. His name joins happiness, wealth and long life.\n- **Jurojin** is an old man with a long white beard, a stick and a deer. He also gives long life.\n\nThe last two look so much alike that people mixed them up, and in some lists one of them is replaced."
+   },
+   {
+    "titre": "The treasure ship",
+    "texte": "At New Year, the seven sail to the land of people in the **takarabune**, the treasure ship. It is full of wonderful things: a hat that makes you invisible, a purse that is never empty, the key of the storehouse of the gods.\n\nChildren and adults put a picture of the ship under their **pillow**. The first dream of the year is important. The best one, according to a well-known saying, has mount Fuji in it, then a hawk, then an aubergine. Yes, an aubergine. Nobody is sure why.\n\nIn the first days of January, many people also walk from shrine to temple to greet all seven, and collect a stamp at each stop."
+   }
+  ],
+  "a_retenir": [
+   "The Seven Gods of Luck are one Japanese god and six from India and China.",
+   "Ebisu is the Japanese one, and many people see in him the leech child of the old myth.",
+   "Daikoku was mixed with Okuninushi, and Benzaiten was the Indian goddess Sarasvati.",
+   "At New Year they arrive in the treasure ship, and people sleep with its picture under the pillow."
+  ],
+  "personnages": [
+   "ebisu",
+   "daikoku",
+   "benzaiten",
+   "bishamon",
+   "hotei",
+   "fukurokuju",
+   "jurojin",
+   "hiruko",
+   "okuninushi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Which of the seven comes from Japan?",
+    "choix": [
+     "Hotei",
+     "Bishamon",
+     "Benzaiten",
+     "Ebisu"
+    ],
+    "bonne": 3,
+    "explication": "He is the god of fishermen, always with a sea bream.",
+    "s": 1
+   },
+   {
+    "q": "With whom was Daikoku mixed?",
+    "choix": [
+     "Okuninushi",
+     "Susanoo",
+     "Tenjin",
+     "Jimmu"
+    ],
+    "bonne": 0,
+    "explication": "Their names sound alike, and both carry a big sack.",
+    "s": 2
+   },
+   {
+    "q": "Who is the only woman of the group?",
+    "choix": [
+     "Amaterasu",
+     "Uzume",
+     "Benzaiten",
+     "Toyotama"
+    ],
+    "bonne": 2,
+    "explication": "She was once Sarasvati, an Indian goddess of a river.",
+    "s": 2
+   },
+   {
+    "q": "Who was Hotei?",
+    "choix": [
+     "The Buddha himself",
+     "Probably a real Chinese monk",
+     "A Japanese emperor",
+     "A god of thunder"
+    ],
+    "bonne": 1,
+    "explication": "Outside Asia he is often taken for the Buddha, by mistake.",
+    "s": 3
+   },
+   {
+    "q": "What do people put under their pillow at New Year?",
+    "choix": [
+     "A picture of the treasure ship",
+     "A coin from Ise",
+     "A dry sea bream",
+     "A letter to the emperor"
+    ],
+    "bonne": 0,
+    "explication": "It is meant to bring a good first dream.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Seven Lucky Gods; Ebisu (Wikipedia, checked in 2026)",
+   "F. Hadland Davis, Myths and Legends of Japan (1912)"
+  ]
+ },
+ {
+  "id": "festivals",
+  "chapitre": 4,
+  "titre": "A Year with the Kami",
+  "accroche": "Throw beans at demons, write a wish to two stars, dance with the dead: a Japanese year is full of stories.",
+  "duree": 6,
+  "avant": "In Japan, a myth is often something that you **do**. You throw it, eat it, dance it or write it on paper. A festival is called a **matsuri**, a word that also means \"to serve the kami\".\n\nEvery region has its own. Here are four moments that almost everyone knows, in the order of the year.\n\nOne detail before we start. Japan once used a calendar based on the moon. It changed in **1873**. So some festivals moved, and the same feast can fall in July in one town and in August in another.",
+  "sections": [
+   {
+    "titre": "New Year: the visitor",
+    "texte": "In the last days of December, families clean the whole house. They are waiting for a guest, **Toshigami**, the kami of the year. He brings life and good harvests.\n\nThey put pine and bamboo at the door so that he finds the way, and offer him two round **rice cakes**, one on top of the other. After his visit, the family breaks and eats them. In this way, everyone receives a little of the new year.\n\nThen millions of people go to a shrine. Many wait in the cold at midnight."
+   },
+   {
+    "titre": "Setsubun: demons out",
+    "texte": "On the 2nd or 3rd of February, the day before spring in the old calendar, a father or a teacher puts on the red mask of an **oni**, a demon with horns. The children throw roasted beans at him and shout: \"**Oni wa soto! Fuku wa uchi!**\" It means: demons out, luck in!\n\nThen you eat as many beans as your age, plus one for the coming year.\n\nThe custom comes from an old ceremony of the court, borrowed from China. Evil was believed to enter at the moments when the seasons change. At the door, some families hang the head of a **sardine** on a branch of holly: the smell and the thorns keep demons away."
+   },
+   {
+    "titre": "Tanabata: two stars",
+    "texte": "On the seventh day of the seventh month, look for two bright stars, **Vega** and **Altair**, on each side of the Milky Way. In Japan they are **Orihime** and **Hikoboshi**.\n\nOrihime wove cloth for her father, the king of Heaven. Hikoboshi looked after oxen. They married, and they were so happy that they forgot their work. The loom was silent, and the oxen ran everywhere. Her father put the river of Heaven, the Milky Way, between them.\n\nShe cried so much that he allowed one night a year. Magpies spread their wings and make a **bridge**. If it rains, the river is too wide, and they must wait for another year.\n\nThe story comes from China. Children write their **wishes** on strips of coloured paper and tie them to bamboo."
+   },
+   {
+    "titre": "Obon: the dead come home",
+    "texte": "In the middle of the summer, for three days, the spirits of the **family** come back. This is **Obon**, and it comes from Buddhism.\n\nPeople clean the graves and light a fire or a lantern at the door, so that the dead find the house. They put out food. In the evening everyone dances in a circle, slowly, to the sound of drums.\n\nOn the last night they light the way back. In some places they put **lanterns** on a river and watch them float down to the sea.\n\nThere is no fear in it. The dead of the family are guests. But what about those who have nobody to welcome them? They are in chapter 6."
+   }
+  ],
+  "a_retenir": [
+   "A matsuri is a festival in which people serve the kami and act out old stories.",
+   "At New Year, families welcome Toshigami with pine, bamboo and rice cakes.",
+   "At Setsubun they throw beans at demons; at Tanabata they write wishes to two stars separated by the Milky Way.",
+   "At Obon, the dead of the family come home for three days."
+  ],
+  "personnages": [
+   "orihime",
+   "hikoboshi",
+   "toshigami"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Why do families put pine and bamboo at the door?",
+    "choix": [
+     "To keep the snow out",
+     "So that the kami of the year finds the way",
+     "To honour the emperor",
+     "To feed the oxen"
+    ],
+    "bonne": 1,
+    "explication": "Toshigami brings life and good harvests.",
+    "s": 1
+   },
+   {
+    "q": "What do people shout at Setsubun?",
+    "choix": [
+     "Long live the emperor!",
+     "The sun is back!",
+     "Demons out, luck in!",
+     "Come home, my fathers!"
+    ],
+    "bonne": 2,
+    "explication": "They throw roasted beans at the same time.",
+    "s": 2
+   },
+   {
+    "q": "Why were Orihime and Hikoboshi separated?",
+    "choix": [
+     "They had stopped working",
+     "They had stolen a star",
+     "They came from enemy families",
+     "She had looked at the dead"
+    ],
+    "bonne": 0,
+    "explication": "The loom was silent, and the oxen ran everywhere.",
+    "s": 3
+   },
+   {
+    "q": "What happens if it rains at Tanabata?",
+    "choix": [
+     "They meet on the Earth",
+     "The oxen fly",
+     "The wishes burn",
+     "They cannot meet that year"
+    ],
+    "bonne": 3,
+    "explication": "The river of Heaven becomes too wide for the bridge of birds.",
+    "s": 3
+   },
+   {
+    "q": "Who comes home at Obon?",
+    "choix": [
+     "The Seven Gods of Luck",
+     "The soldiers of the emperor",
+     "The spirits of the family",
+     "The gods of the sea"
+    ],
+    "bonne": 2,
+    "explication": "People light their way with fires and lanterns.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Setsubun; Tanabata; Obon; Toshigami (Wikipedia, checked in 2026)",
+   "Lafcadio Hearn, Glimpses of Unfamiliar Japan (1894)",
+   "F. Hadland Davis, Myths and Legends of Japan (1912)"
+  ]
+ },
+ {
+  "id": "yokai",
+  "chapitre": 5,
+  "titre": "What Is a Yokai?",
+  "accroche": "A noise in the kitchen, a light on the river, a fear with no name. Japan gave each of them a face.",
+  "duree": 5,
+  "avant": "Until now, you have met gods. Now the light goes down. Between the gods and the humans lives a huge crowd that Japan calls the **yokai**.\n\nThe word is often translated as \"monster\" or \"demon\", but neither is quite right. The first sign of the word means \"strange and attractive\", and the second means \"mystery\". A yokai is **the strange thing itself**: what you cannot explain, once it has a shape and a name.\n\nSome eat people. Others only want to lick your bathroom clean.",
+  "sections": [
+   {
+    "titre": "How a yokai is born",
+    "texte": "You walk in the forest and hear a tree fall. You go and look, and no tree has fallen. What was it? In Japan, people said: it is **tengu-daoshi**, a trick of the tengu.\n\nYou feel that somebody is following you at night. That is **Betobeto-san**. Step aside and say: \"Please, go ahead.\" The footsteps stop.\n\nYou see how it works. First there is an **experience**, often a fear. Then comes a name, and last of all a picture. A yokai is not a character from a book who came into the world. It is a piece of the world that became a character."
+   },
+   {
+    "titre": "God, ghost or yokai?",
+    "texte": "There is no wall between these families, but here is a simple map:\n- a **kami** is honoured at a shrine;\n- a **yokai** is feared, or laughed at, and nobody honours it;\n- a **yurei** is the ghost of one dead person, with a name and a reason.\n\nThe borders move. **Yanagita Kunio**, a scholar who collected stories in villages in the early 1900s, thought that some yokai were old kami whom people had stopped honouring. Others go the opposite way: a dangerous water spirit receives a small shrine, and becomes a protector."
+   },
+   {
+    "titre": "The man who drew the night",
+    "texte": "In the **Edo** age, from 1603 to 1868, Japan was at peace. Cities grew, and people had time to enjoy fear. They played a game: a hundred candles in a room, a hundred frightening stories, and one candle put out after each story. When the last light died, something was supposed to come.\n\nIn **1776** the artist **Toriyama Sekien** published \"The Illustrated Night Parade of a Hundred Demons\". It is a book like those about birds or flowers: one yokai on each page, with its name. He took many of them from old stories, and he **invented** others for fun.\n\nMost of the yokai you see today in manga, films and games come from his pages."
+   },
+   {
+    "titre": "A few to know at once",
+    "texte": "- **Nurikabe**: an invisible wall that stops you on a road at night. Hit it low down, and it goes away.\n- **Zashiki-warashi**: a child who lives in an old house. If you see it, the house is lucky. If it leaves, the family is ruined.\n- **Akaname**: \"the filth licker\", who comes at night to dirty bathrooms.\n- **Nurarihyon**: an old man with a large head, who walks into your house, drinks your tea and behaves like the owner.\n\nIn the next lessons you will meet the most famous ones: the **kappa** of the rivers, the **tengu** of the mountains, the **oni**, and the animals that change their shape."
+   }
+  ],
+  "a_retenir": [
+   "A yokai is something strange that people could not explain, with a name and a shape.",
+   "A kami is honoured, a yokai is feared or laughed at, and a yurei is the ghost of one dead person.",
+   "Some yokai may be old kami whom people stopped honouring.",
+   "Toriyama Sekien drew them one by one in 1776, and he invented some himself."
+  ],
+  "personnages": [
+   "toriyama-sekien",
+   "zashiki-warashi",
+   "nurarihyon",
+   "nurikabe"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What usually comes first in the birth of a yokai?",
+    "choix": [
+     "A drawing",
+     "A shrine",
+     "A law of the emperor",
+     "A strange experience"
+    ],
+    "bonne": 3,
+    "explication": "Then come a name and, last of all, a picture.",
+    "s": 1
+   },
+   {
+    "q": "What is a yurei?",
+    "choix": [
+     "The ghost of one dead person",
+     "A god of a mountain",
+     "An animal that talks",
+     "A priest"
+    ],
+    "bonne": 0,
+    "explication": "It has a name, and a reason to come back.",
+    "s": 2
+   },
+   {
+    "q": "What did Toriyama Sekien do?",
+    "choix": [
+     "He killed a famous demon",
+     "He built a shrine for ghosts",
+     "He drew yokai in a book, one by one",
+     "He forbade scary stories"
+    ],
+    "bonne": 2,
+    "explication": "His first book of yokai came out in 1776.",
+    "s": 3
+   },
+   {
+    "q": "In the game of the hundred candles, what happens after each story?",
+    "choix": [
+     "One bean is eaten",
+     "One candle is put out",
+     "One door is opened",
+     "One bell is rung"
+    ],
+    "bonne": 1,
+    "explication": "When the last light died, something was supposed to come.",
+    "s": 3
+   },
+   {
+    "q": "What does it mean if a zashiki-warashi leaves the house?",
+    "choix": [
+     "The family will be ruined",
+     "The house is clean",
+     "Spring is coming",
+     "A child will be born"
+    ],
+    "bonne": 0,
+    "explication": "While the child stays, the house is lucky.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Yokai; Toriyama Sekien; Zashiki-warashi; Nurarihyon (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "kappa",
+  "chapitre": 5,
+  "titre": "The Kappa, Polite and Deadly",
+  "accroche": "It drowns horses and children, but it cannot resist a cucumber or refuse a bow.",
+  "duree": 5,
+  "avant": "Near some rivers in Japan there are signs for children: \"Danger, deep water!\" And next to the words there is a small green creature with a beak.\n\nThis is the **kappa**, \"the river child\". It is one of the most famous yokai, and it is a good example of how fear can change. It was once a killer. Today it sells sushi.\n\nIts name changes from village to village. People have counted more than eighty.",
+  "sections": [
+   {
+    "titre": "A body made for the river",
+    "texte": "It is as big as a child. Its skin is green and slippery, it has the shell of a turtle, webbed hands and a beak. In some regions it looks more like a **monkey**.\n\nThe important thing is on the top of its head: a hollow, like a **dish**, full of water. All its strength is there. If the water spills or dries up, the kappa becomes weak and may even die.\n\nIt smells of fish, and it loves two things: **cucumbers** and **sumo**, Japanese wrestling. This is why a sushi roll with cucumber is called a **kappa-maki**."
+   },
+   {
+    "titre": "What it does to people",
+    "texte": "The old stories are not funny. The kappa pulls **horses** and cows into the water. It catches swimmers from below and drowns them.\n\nPeople even said that it takes a small ball out of the body through the backside, the **shirikodama**. No such ball exists. But people had seen drowned bodies, and they looked for a reason for what they saw.\n\nFamilies threw cucumbers into the river with the names of their children on them. It was a way to say: eat this, and leave them alone."
+   },
+   {
+    "titre": "How to beat it",
+    "texte": "The kappa has one great weakness: it is extremely **polite**.\n\nIf you meet one, bow deeply. It must bow back. The water runs out of the dish on its head, and it cannot move any more. If you are kind and fill the dish again, it will be grateful to you forever.\n\nIn another story, a kappa tries to steal a horse. The horse is stronger. It runs home, and drags the kappa into the stable. The kappa loses an **arm**, and comes back at night to beg for it. In exchange, it teaches the family how to **set broken bones**. Several families of doctors told this story about their own medicine."
+   },
+   {
+    "titre": "The promise",
+    "texte": "Near **Matsue**, in the land of Izumo, a kappa caught a horse and was dragged into a field. The villagers wanted to kill it. \"No,\" said the owner. \"Let us make it promise never to hurt anyone here.\"\n\nThey wrote the promise on paper. The kappa could not write, so it dipped its hand in ink and pressed it on the document. It kept its word. When the writer **Lafcadio Hearn** lived there, around 1890, people showed him the little shrine of the kappa.\n\nA river gives water to the rice, and it drowns children. The kappa is both. You cannot kill a river, but you can try to reach an agreement with it."
+   }
+  ],
+  "a_retenir": [
+   "The kappa is a water yokai as big as a child, with a dish of water on its head.",
+   "In old stories it drowns horses and people; it loves cucumbers and sumo.",
+   "If you bow, it bows back, loses its water, and becomes weak.",
+   "It keeps its promises, and several stories say that it taught people medicine."
+  ],
+  "personnages": [
+   "kappa"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Where is the strength of the kappa?",
+    "choix": [
+     "In its shell",
+     "In the water on its head",
+     "In its beak",
+     "In its tail"
+    ],
+    "bonne": 1,
+    "explication": "If the water spills, it becomes weak.",
+    "s": 1
+   },
+   {
+    "q": "What does a kappa love to eat?",
+    "choix": [
+     "Peaches",
+     "Rice cakes",
+     "Cucumbers",
+     "Fried tofu"
+    ],
+    "bonne": 2,
+    "explication": "This is why a cucumber roll is called a kappa-maki.",
+    "s": 1
+   },
+   {
+    "q": "How can you beat it politely?",
+    "choix": [
+     "Bow, so that it bows back",
+     "Sing it a lullaby",
+     "Offer it tea",
+     "Tell it your name"
+    ],
+    "bonne": 0,
+    "explication": "The water runs out of the dish on its head.",
+    "s": 3
+   },
+   {
+    "q": "What does it teach a family to get its arm back?",
+    "choix": [
+     "How to breathe under water",
+     "How to make swords",
+     "How to find gold",
+     "How to set broken bones"
+    ],
+    "bonne": 3,
+    "explication": "Several families of doctors told this story.",
+    "s": 3
+   },
+   {
+    "q": "How does the kappa near Matsue sign its promise?",
+    "choix": [
+     "With its own blood",
+     "With a drawing of a fish",
+     "With its hand dipped in ink",
+     "With the name of the horse"
+    ],
+    "bonne": 2,
+    "explication": "It could not write.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Lafcadio Hearn, Glimpses of Unfamiliar Japan (1894)",
+   "Kappa (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "tengu",
+  "chapitre": 5,
+  "titre": "The Tengu of the Mountains",
+  "accroche": "They began as birds that stole monks. They ended as the teachers of the greatest swordsmen.",
+  "duree": 5,
+  "avant": "In old Japan, the mountain was another world. Hunters and woodcutters went there, and so did the **yamabushi**, men who lived in the mountains to gain spiritual power by walking, fasting and standing under icy waterfalls.\n\nIf you get lost there, or if a stone falls from nowhere, or if someone laughs behind the trees, it is a **tengu**.\n\nThe word is written with signs that mean \"**dog of heaven**\". Yet a tengu does not look like a dog at all. That is where the story starts.",
+  "sections": [
+   {
+    "titre": "A dog that is not a dog",
+    "texte": "In **637**, says the Nihon Shoki, a great star crossed the sky with a noise like thunder. \"It is not a falling star,\" said a monk who had studied in China. \"It is the **dog of heaven**. Its bark is like thunder.\"\n\nIn China this creature is a sign of war. In Japan the name stayed, but the animal changed. For a long time people imagined a kind of **kite**, a bird of prey, which could take the shape of a monk."
+   },
+   {
+    "titre": "Two kinds",
+    "texte": "There are two main kinds of tengu:\n- the **karasu-tengu**, the \"crow tengu\", with a beak, wings and claws;\n- the **daitengu**, the \"great tengu\", a tall man with a red face and an enormous **nose**. He carries a fan of feathers that raises storms, and he walks on wooden shoes with one single tooth.\n\nWhat happened to the beak? Little by little, artists turned it into a nose. The face also looks like that of **Sarutahiko**, the god with the long nose at the crossroads of Heaven.\n\nBoth kinds dress like the yamabushi. In the eyes of the villagers, those strange men of the mountains and the tengu were not very different."
+   },
+   {
+    "titre": "Enemies of the monks",
+    "texte": "In stories from around the year 1100, the tengu are the enemies of Buddhism. They carry monks through the air and leave them at the top of a tree. They create false visions of holy beings, and laugh when people kneel.\n\nThey love **proud** people above all. A monk who thinks that he is better than the others may become a tengu after his death. In Japanese, \"to become a tengu\" still means to be full of oneself.\n\nChildren disappeared too. When one came back days later, confused, people said that he had been **hidden by the tengu**. A boy called **Torakichi** became famous in Edo around 1820. He said that a tengu had taught him for years, and a well-known scholar, Hirata, wrote a book with his answers."
+   },
+   {
+    "titre": "The great teachers",
+    "texte": "Later, the tengu become something else: guardians of the forest, dangerous if you do not respect it, and masters of the **sword**.\n\nThe most famous one is **Sojobo**, the king of the tengu of mount **Kurama**, near Kyoto. He is as strong as a thousand others. One night he sees a boy who hits rocks with a wooden sword and weeps with anger. The boy's father was killed in a war. Sojobo decides to teach him, night after night.\n\nThe boy will become **Yoshitsune**, the most loved warrior of Japan. You will read his story in chapter 7."
+   }
+  ],
+  "a_retenir": [
+   "The tengu is a yokai of the mountains; its name, \"dog of heaven\", comes from China.",
+   "There are crow tengu with beaks, and great tengu with a red face and a long nose.",
+   "They punish proud monks, and \"to become a tengu\" still means to be too proud.",
+   "Sojobo, king of the tengu of mount Kurama, taught the sword to young Yoshitsune."
+  ],
+  "personnages": [
+   "tengu",
+   "sojobo",
+   "sarutahiko",
+   "yoshitsune"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What do the signs of the word \"tengu\" mean?",
+    "choix": [
+     "Man with a nose",
+     "Crow of the night",
+     "King of the trees",
+     "Dog of heaven"
+    ],
+    "bonne": 3,
+    "explication": "The name came from China, but the animal changed completely.",
+    "s": 1
+   },
+   {
+    "q": "What does the great tengu carry?",
+    "choix": [
+     "A fan of feathers",
+     "A bag of rice",
+     "A fishing rod",
+     "A mirror"
+    ],
+    "bonne": 0,
+    "explication": "With it he raises storms.",
+    "s": 2
+   },
+   {
+    "q": "What does \"to become a tengu\" mean today?",
+    "choix": [
+     "To learn to fly",
+     "To grow old",
+     "To be too proud",
+     "To get lost"
+    ],
+    "bonne": 2,
+    "explication": "Proud monks were said to become tengu after their death.",
+    "s": 3
+   },
+   {
+    "q": "What did people say when a lost child came back confused?",
+    "choix": [
+     "He was bitten by a kappa",
+     "He was hidden by the tengu",
+     "He had seen the sun",
+     "He was a ghost"
+    ],
+    "bonne": 1,
+    "explication": "The boy Torakichi became famous for such a story around 1820.",
+    "s": 3
+   },
+   {
+    "q": "Whom does Sojobo teach?",
+    "choix": [
+     "Yoshitsune",
+     "Jimmu",
+     "Tenjin",
+     "Susanoo"
+    ],
+    "bonne": 0,
+    "explication": "The boy trained at night on mount Kurama.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Tengu (Wikipedia, checked in 2026)",
+   "Nihon Shoki, book 23 (translated by W. G. Aston, 1896)",
+   "F. Hadland Davis, Myths and Legends of Japan (1912)"
+  ]
+ },
+ {
+  "id": "oni",
+  "chapitre": 5,
+  "titre": "Oni, the Demons with an Iron Club",
+  "accroche": "Horns, tiger skin, an iron club: everyone knows them. But the first oni had no face at all.",
+  "duree": 5,
+  "avant": "You have already thrown beans at an **oni** in chapter 4. Now look at one more closely.\n\nHe is taller than a house. His skin is red or blue. He has one horn or two, long teeth, claws, a loincloth made of **tiger skin**, and an iron club with spikes, the **kanabo**. When a Japanese person wants to say that someone strong has become even stronger, there is a saying for it: \"give an iron club to an oni\".\n\nEnglish books call him a demon or an ogre. He is a bit of both.",
+  "sections": [
+   {
+    "titre": "The hidden one",
+    "texte": "A dictionary from the 900s explains the word. \"Oni\" comes from **on**, \"to hide\". An oni was something that you **could not see**: an evil spirit, a disease, a disaster without a cause.\n\nThe sign used to write the word comes from China, where it means the ghost of a dead person. So at the beginning there is no horn and no club. There is only the feeling that something is there and wants to harm you.\n\nThat is why people threw beans: you cannot fight an enemy who hides, but you can chase him out of the house."
+   },
+   {
+    "titre": "Why horns and a tiger skin?",
+    "texte": "Here is a well-known explanation. In old China and Japan, each direction had an animal. The north-east was the direction of the **ox** and the **tiger**, and it was also the **gate of the demons**, the side from which evil came. So the oni received the horns of the ox and the skin of the tiger.\n\nIt is clever, but nobody can prove that artists thought this way.\n\nThe gate itself was taken seriously. The great monastery of mount **Hiei** stands to the north-east of Kyoto, and people said that it protected the capital on its weak side."
+   },
+   {
+    "titre": "A terrible appetite",
+    "texte": "In the tales of the Heian age, oni eat people **in one bite**. A young man runs away with a noble girl. A storm comes, and he hides her in an empty house and guards the door all night with his bow. In the morning she is gone. An oni had eaten her, and the thunder had covered her cry.\n\nOni also work in the **hells** of Buddhism, where they punish the dead. And a human being can turn into one. Jealousy and hatred are enough. The mask of the **hannya**, used in the old theatre called noh, shows a woman at that moment: two horns, golden eyes, and a mouth that is both angry and very sad."
+   },
+   {
+    "titre": "The arm at the gate",
+    "texte": "**Watanabe no Tsuna** is one of the bravest warriors of Kyoto. One night he meets an oni at a gate of the city. It seizes him by the hair, and he cuts off its **arm**.\n\nHe locks the arm in a chest and lets nobody in for seven days. On the last evening his old aunt knocks at the door. She has come from far away, and she cries, so he opens. \"Show me the arm,\" she says. The moment she sees it, her face changes. \"This is **my** arm!\" The oni takes it and flies away through the roof.\n\nYou will meet Tsuna again in chapter 7, on his way to the king of the oni. Even today, some families called Watanabe do not throw beans in February. The demons, they say, are still too afraid of the name."
+   }
+  ],
+  "a_retenir": [
+   "The oni has horns, a tiger skin and an iron club, but at first the word meant a hidden evil.",
+   "The north-east, direction of the ox and the tiger, was the gate of the demons.",
+   "Jealousy and hatred can turn a human being into an oni, as the hannya mask shows.",
+   "Watanabe no Tsuna cut off an oni's arm, and the oni came back in disguise to take it."
+  ],
+  "personnages": [
+   "oni",
+   "watanabe-no-tsuna"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What did \"oni\" mean at first, according to an old dictionary?",
+    "choix": [
+     "Something red",
+     "Something hidden",
+     "A strong man",
+     "A mountain"
+    ],
+    "bonne": 1,
+    "explication": "It was an evil that people could not see.",
+    "s": 1
+   },
+   {
+    "q": "Which two animals share the direction of the demons?",
+    "choix": [
+     "The fox and the crow",
+     "The snake and the horse",
+     "The ox and the tiger",
+     "The rat and the dragon"
+    ],
+    "bonne": 2,
+    "explication": "This is a well-known explanation of the horns and the tiger skin.",
+    "s": 2
+   },
+   {
+    "q": "What does the hannya mask show?",
+    "choix": [
+     "A woman turned into a demon by jealousy",
+     "A laughing god of luck",
+     "A hungry fox",
+     "An old warrior"
+    ],
+    "bonne": 0,
+    "explication": "Her mouth is angry and sad at the same time.",
+    "s": 3
+   },
+   {
+    "q": "How does the oni get its arm back?",
+    "choix": [
+     "It breaks the wall",
+     "It offers gold",
+     "It waits a hundred years",
+     "It takes the shape of Tsuna's aunt"
+    ],
+    "bonne": 3,
+    "explication": "Tsuna had to keep the door closed for seven days.",
+    "s": 4
+   },
+   {
+    "q": "Why do some families called Watanabe not throw beans?",
+    "choix": [
+     "They are friends of the oni",
+     "They cannot eat beans",
+     "The demons already fear their name",
+     "The emperor forbade it"
+    ],
+    "bonne": 2,
+    "explication": "It comes from the legend of Watanabe no Tsuna.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Oni; Watanabe no Tsuna; Setsubun (Wikipedia, checked in 2026)",
+   "The Tales of Ise, section 6 (the girl eaten in one bite)"
+  ]
+ },
+ {
+  "id": "shape-shifters",
+  "chapitre": 5,
+  "titre": "Foxes, Tanuki and Cats That Change Shape",
+  "accroche": "Your wife has a tail, your kettle has fur, and your cat is dancing with a napkin on its head.",
+  "duree": 6,
+  "avant": "In Japan, an animal that lives long enough may learn to change its shape. The verb is **bakeru**, \"to transform\". Three animals are the masters of it: the **fox**, the **tanuki** and the **cat**.\n\nEach has its own character. The fox tempts you, the tanuki makes fun of you, and the cat remembers what you did to it.\n\nThere is a proverb about the first two: \"The fox has seven disguises, the tanuki has eight.\"",
+  "sections": [
+   {
+    "titre": "The fox: kitsune",
+    "texte": "You know the white foxes of Inari. Wild foxes, the **kitsune**, are more dangerous. The older they are, the stronger they become, and the more tails they grow, up to **nine**. They lead travellers in circles, light strange fires on the hills, and pay with money that turns into dry **leaves**.\n\nThey also marry humans, and these stories are often tender. In the oldest one, a man marries a girl he met in a field. One day the dog barks at her. She is frightened, and she becomes a fox again before his eyes. \"We have a child,\" he says. \"Come back and sleep here whenever you like.\" So she did. An old book explains the word in this way: **ki-tsu-ne**, \"come and sleep\". It is a pun, not a real origin."
+   },
+   {
+    "titre": "Tamamo-no-Mae",
+    "texte": "The worst fox of all came to the court. **Tamamo-no-Mae** was the most beautiful lady of the palace. She could answer any question, and in the dark a light came from her body. The emperor loved her, and he fell ill.\n\nA diviner found the truth. She was a **fox with nine tails**, and she had already ruined kings in China and India. Warriors hunted her down on the moor of Nasu.\n\nHer spirit entered a rock, the **Sessho-seki**, the \"killing stone\". Everything that touched it died. A Buddhist monk prayed for her, and at last she regretted what she had done.\n\nThe rock exists. It stands near hot springs where poisonous gas comes out of the ground, so the animals really did die there. In **March 2022** it split in two, probably because of rain and frost. On the internet, many people joked that she was free."
+   },
+   {
+    "titre": "The tanuki",
+    "texte": "The **tanuki** is a real animal, a wild cousin of the dog with a black mask, like a raccoon. In stories it is fat, cheerful and not very clever. It drums on its belly in the moonlight. Its statue, with a straw hat and a bottle of sake, stands in front of many restaurants.\n\nIn a famous tale, a temple buys an old **tea kettle**. When they put it on the fire, it grows a head, a tail and four paws: ouch, too hot! A poor tinker takes it home. The tanuki dances on a rope for the public, still half kettle, and they both become rich.\n\nIt can be cruel as well. In the tale of \"Click-clack Mountain\", it kills an old woman, and a rabbit makes it pay."
+   },
+   {
+    "titre": "The cat",
+    "texte": "When a cat grows old, its tail may split in two. It is then a **nekomata**, the most feared kind of **bakeneko**, \"changed cat\". It walks on two legs, talks, wears a napkin on its head and dances. Some eat their mistress and take her place.\n\nWhy cats? Their eyes shine in the dark, and they walk without a sound. Old lamps burned **fish oil**, too. A cat that wanted to lick it stood up on two legs, and its shadow on the wall was enormous.\n\nThere is also a kind cat, the **maneki-neko**, which raises one paw in shop windows. It is calling you in. In Japan you call someone with the palm of the hand turned down, so it is not waving goodbye."
+   }
+  ],
+  "a_retenir": [
+   "Old animals can learn to change their shape; the masters are the fox, the tanuki and the cat.",
+   "The kitsune grows up to nine tails, tricks travellers, and sometimes marries a human.",
+   "Tamamo-no-Mae was a fox at the emperor's court; her spirit entered a rock that really exists.",
+   "The tanuki is a cheerful joker, and an old cat may become a bakeneko that walks and talks."
+  ],
+  "personnages": [
+   "kitsune",
+   "tamamo",
+   "tanuki",
+   "bakeneko",
+   "inari"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What happens to the money of a fox?",
+    "choix": [
+     "It burns your hand",
+     "It becomes gold at dawn",
+     "It flies away",
+     "It turns into leaves"
+    ],
+    "bonne": 3,
+    "explication": "It is one of the usual tricks of wild foxes.",
+    "s": 1
+   },
+   {
+    "q": "Who was Tamamo-no-Mae?",
+    "choix": [
+     "A fox with nine tails at court",
+     "A princess of the moon",
+     "The wife of Susanoo",
+     "A ghost in a well"
+    ],
+    "bonne": 0,
+    "explication": "A diviner found out why the emperor was ill.",
+    "s": 2
+   },
+   {
+    "q": "Why did animals really die near the killing stone?",
+    "choix": [
+     "Hunters hid behind it",
+     "It fell on them",
+     "Poisonous gas comes out of the ground there",
+     "The river was too deep"
+    ],
+    "bonne": 2,
+    "explication": "It stands near hot springs.",
+    "s": 2
+   },
+   {
+    "q": "What does the tanuki turn into in the famous tale?",
+    "choix": [
+     "A bridge",
+     "A tea kettle",
+     "A white horse",
+     "A monk's hat"
+    ],
+    "bonne": 1,
+    "explication": "It then dances on a rope and makes a poor man rich.",
+    "s": 3
+   },
+   {
+    "q": "What does the cat with a raised paw mean?",
+    "choix": [
+     "Come in!",
+     "Goodbye!",
+     "Danger!",
+     "I am hungry!"
+    ],
+    "bonne": 0,
+    "explication": "In Japan, people call someone with the palm turned down.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Kitsune; Tamamo-no-Mae; Bake-danuki; Bakeneko (Wikipedia, checked in 2026)",
+   "A. B. Mitford, Tales of Old Japan (1871)"
+  ]
+ },
+ {
+  "id": "yurei",
+  "chapitre": 6,
+  "titre": "Ghosts with a Reason",
+  "accroche": "White dress, long black hair, no feet. A Japanese ghost always has a reason to be there.",
+  "duree": 6,
+  "avant": "In summer, when the nights are hot, theatres in Japan play **ghost stories**. Fear, people say, sends a cold shiver down your back, and it costs less than ice.\n\nYou already know the yokai, which are strange things. A ghost is different. It is called a **yurei**, a \"faint spirit\", and it was once a person. It has a name, a story, and something it cannot let go.\n\nNot every dead person becomes a yurei. So the first question is: who does, and why?",
+  "sections": [
+   {
+    "titre": "Why some dead people stay",
+    "texte": "When somebody dies, the family holds a ceremony, burns incense and prays. In time the spirit finds peace and joins the ancestors. It comes back every summer for **Obon** as a welcome guest.\n\nBut if the death was violent, if nobody did the ceremony, or if the heart was full of love, anger or worry, the spirit stays. It is tied to the world by a **feeling**.\n\nSo there are gentle ghosts too. The **ubume** died while giving birth. In one tale, a shopkeeper sees a pale woman who comes each night to buy sweets. He follows her to a cemetery, and hears a baby crying under the earth. The mother was feeding it. The child is saved, and she never comes again."
+   },
+   {
+    "titre": "How to recognize one",
+    "texte": "The picture everyone knows was fixed in the 1700s:\n- a **white kimono**, because the dead were dressed in white;\n- long black **hair**, loose, as for a funeral;\n- hands that hang down from the wrists;\n- **no feet**.\n\nPeople tell that the painter **Maruyama Okyo** saw his dead wife, or a woman he loved, at the end of his bed, and that her legs faded into the air. He painted her like that. It is a nice story, but ghosts without feet already existed in some earlier pictures.\n\nA yurei prefers the hours between two and three at night: \"the hour when even the grass and the trees sleep\"."
+   },
+   {
+    "titre": "Okiku and the plates",
+    "texte": "**Okiku** is a servant in the house of a lord. He wants her, and she refuses. So he hides one of the **ten precious plates** that she must look after. \"A plate is missing,\" he says. \"Be mine, and I will forgive you.\" She refuses again. He kills her and throws her into a **well**.\n\nEvery night, a voice comes from the well. It counts: \"One... two... three...\" up to nine. Then a terrible cry.\n\nOne version has an end. A clever friend hides near the well. When the voice says \"nine\", he shouts: \"**Ten!**\" At last the plates are all there. The ghost is at peace, and it is never heard again.\n\nAt **Himeji**, a castle in the west of Japan, visitors still look into Okiku's well."
+   },
+   {
+    "titre": "Oiwa's face",
+    "texte": "The most famous ghost of all is **Oiwa**. She comes from a play written in **1825**, \"The Ghost Story of Yotsuya\".\n\nHer husband, **Iemon**, is a samurai without a master, poor and selfish. A rich neighbour wants him to marry her granddaughter. Oiwa receives a \"medicine\", and it is **poison**. It ruins her face. When she combs her hair, it falls out in handfuls, and she dies in anger.\n\nIemon marries again. On the wedding night he lifts his bride's veil and sees the face of Oiwa. He strikes, and he has killed his new wife. From then on he sees Oiwa everywhere, even in a paper lantern that burns and opens like a mouth.\n\nShe never needs to touch him. He destroys his own life. To this day, actors and film makers visit her shrine in Tokyo before they play her story. Nobody wants to make her angry."
+   }
+  ],
+  "a_retenir": [
+   "A yurei is the ghost of one person, held in the world by a strong feeling or by a missing ceremony.",
+   "It is shown in white, with long loose hair and no feet.",
+   "Okiku counts nine plates in her well; Oiwa haunts the husband who betrayed her.",
+   "Ghosts can also be gentle, like the mother who bought sweets for her baby."
+  ],
+  "personnages": [
+   "yurei",
+   "okiku",
+   "oiwa"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What keeps a yurei in the world?",
+    "choix": [
+     "A magic stone",
+     "A strong feeling or a missing ceremony",
+     "The order of a god",
+     "A full moon"
+    ],
+    "bonne": 1,
+    "explication": "Love, anger or worry can tie a spirit to the living.",
+    "s": 1
+   },
+   {
+    "q": "Why does the pale woman buy sweets each night?",
+    "choix": [
+     "To trick the shopkeeper",
+     "To offer them to a fox",
+     "To feed her baby in the grave",
+     "To break a curse"
+    ],
+    "bonne": 2,
+    "explication": "The child is saved, and she never comes back.",
+    "s": 1
+   },
+   {
+    "q": "Why is the ghost dressed in white?",
+    "choix": [
+     "The dead were dressed in white",
+     "White is the colour of snow",
+     "It hides better at night",
+     "Only nobles became ghosts"
+    ],
+    "bonne": 0,
+    "explication": "Loose hair was also a sign of a funeral.",
+    "s": 2
+   },
+   {
+    "q": "How does Okiku's ghost find peace in one version?",
+    "choix": [
+     "The well is filled with stones",
+     "The lord gives her gold",
+     "A monk breaks the plates",
+     "Somebody shouts \"Ten!\""
+    ],
+    "bonne": 3,
+    "explication": "She was always missing the tenth plate.",
+    "s": 3
+   },
+   {
+    "q": "Where does Oiwa come from?",
+    "choix": [
+     "The Kojiki",
+     "A Chinese book",
+     "A play of 1825",
+     "A true crime of 1900"
+    ],
+    "bonne": 2,
+    "explication": "It is probably the most famous ghost story of Japan.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Yurei; Bancho Sarayashiki; Yotsuya Kaidan (Wikipedia, checked in 2026)",
+   "Lafcadio Hearn, Glimpses of Unfamiliar Japan (1894), for Okiku at Himeji"
+  ]
+ },
+ {
+  "id": "snow-woman",
+  "chapitre": 6,
+  "titre": "The Woman of the Snow",
+  "accroche": "Two woodcutters sleep in a hut during a storm. In the morning one is frozen, and the other has a secret.",
+  "duree": 5,
+  "avant": "This lesson is a story, almost from beginning to end. It was written in English by **Lafcadio Hearn**, a writer who settled in Japan in 1890, married **Koizumi Setsu**, and became a Japanese citizen. She told him old tales, and he turned them into books.\n\n\"**Yuki-onna**\" means \"snow woman\". Stories about her existed in the cold regions at least since the 1400s. Hearn says that a farmer from Musashi, near today's Tokyo, told him this one.\n\nHis book, **Kwaidan**, came out in **1904**. \"Kwaidan\", or \"kaidan\" today, means \"strange story\".",
+  "sections": [
+   {
+    "titre": "The hut by the river",
+    "texte": "**Mosaku** is an old woodcutter. **Minokichi**, his apprentice, is eighteen. One evening a snowstorm catches them at a river. The boatman has gone, so they shelter in his hut. There is no fire. They close the door and lie down under their straw coats.\n\nSnow on his face wakes Minokichi. The door is open. By the light of the snow he sees a **woman all in white**. She bends over Mosaku and blows on him, and her breath is like bright white smoke.\n\nThen she turns to the boy. She comes lower and lower, until her face almost touches his. She is very beautiful, and her eyes frighten him."
+   },
+   {
+    "titre": "The promise",
+    "texte": "\"I wanted to treat you like the other man,\" she whispers. \"But you are so young. I will not hurt you now. If you ever tell **anybody**, even your own mother, what you have seen tonight, I will know it. And then I will kill you.\"\n\nShe goes out into the snow. He calls Mosaku and touches his face in the dark. It is **ice**. The old man is dead.\n\nMinokichi is ill for a long time. He says nothing to anyone."
+   },
+   {
+    "titre": "O-Yuki",
+    "texte": "The next winter he meets a girl on the road. She is tall, slim and very pretty, and her name is **O-Yuki**. \"Yuki\" is a common name, and it also means \"snow\". She is on her way to Edo to look for work. He invites her to rest at his house, and his mother likes her so much that she never leaves.\n\nShe is a perfect wife. They have **ten children**, all beautiful, with very white skin. The villagers notice one strange thing. Other women grow old early from work in the fields. O-Yuki looks as young as on the first day."
+   },
+   {
+    "titre": "One sentence too many",
+    "texte": "One night she is sewing by a paper lamp. He looks at her. \"With the light on your face,\" he says, \"you remind me of something strange. When I was eighteen, I saw a woman as white and as beautiful as you.\"\n\n\"Tell me about her,\" she says, without lifting her eyes.\n\nSo he tells her everything. She throws down her work and stands over him. \"**It was I! It was Yuki!** And I told you that I would kill you if you ever said one word about it. But for those children asleep there, I would kill you this moment. Take very, very good care of them. If they ever have a reason to complain of you, I will treat you as you deserve!\"\n\nHer voice becomes thin, like the crying of the wind. She melts into a bright white mist, rises to the beams of the roof, and trembles away through the smoke hole. She is never seen again.\n\nYou know this rule by now. **Do not look**, said Izanami and Toyotama. **Do not tell**, says the woman of the snow. Each time, love lasts as long as the promise."
+   }
+  ],
+  "a_retenir": [
+   "Yuki-onna is the snow woman of the cold regions of Japan; her breath freezes people to death.",
+   "The most famous version comes from Kwaidan (1904), by Lafcadio Hearn, helped by his wife Setsu.",
+   "She spares young Minokichi if he never tells anyone, then marries him as O-Yuki.",
+   "He tells her the secret; she leaves, but spares him for their children."
+  ],
+  "personnages": [
+   "yuki-onna",
+   "minokichi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Who wrote down this version?",
+    "choix": [
+     "Toriyama Sekien",
+     "Sugawara no Michizane",
+     "Basho",
+     "Lafcadio Hearn"
+    ],
+    "bonne": 3,
+    "explication": "His wife, Koizumi Setsu, told him many old tales.",
+    "s": 1
+   },
+   {
+    "q": "How does the woman kill Mosaku?",
+    "choix": [
+     "With her breath",
+     "With a knife of ice",
+     "With a song",
+     "With poisoned tea"
+    ],
+    "bonne": 0,
+    "explication": "Her breath is like bright white smoke.",
+    "s": 1
+   },
+   {
+    "q": "What does she forbid Minokichi to do?",
+    "choix": [
+     "To cross the river",
+     "To marry",
+     "To tell what he has seen",
+     "To light a fire"
+    ],
+    "bonne": 2,
+    "explication": "Not even his mother may know.",
+    "s": 2
+   },
+   {
+    "q": "What do the villagers find strange about O-Yuki?",
+    "choix": [
+     "She never speaks",
+     "She does not grow old",
+     "She has cold hands",
+     "She hates the snow"
+    ],
+    "bonne": 1,
+    "explication": "After ten children, she looks as young as on the first day.",
+    "s": 3
+   },
+   {
+    "q": "Why does she not kill him at the end?",
+    "choix": [
+     "Because of their children",
+     "Because spring has come",
+     "Because he begs her",
+     "Because a monk arrives"
+    ],
+    "bonne": 0,
+    "explication": "She tells him to take very good care of them.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Lafcadio Hearn, Kwaidan (1904), \"Yuki-Onna\"",
+   "Yuki-onna (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "night-parade",
+  "chapitre": 6,
+  "titre": "The Night Parade of a Hundred Demons",
+  "accroche": "Do not go out tonight. Old umbrellas, broken pots and demons are walking down the street.",
+  "duree": 5,
+  "avant": "In the Heian age, the nobles of the capital looked at a calendar before they went out at night. On some dates, it was better to stay at home. Those were the nights of the **Hyakki Yagyo**, \"the night parade of a hundred demons\".\n\nA hundred, here, means \"a great many\". On those nights all the strange creatures walked through the streets of **Kyoto** together. If you saw them, you could die.\n\nThe idea is more than a thousand years old. But who walks in the parade changed a lot with time, and that is the interesting part.",
+  "sections": [
+   {
+    "titre": "A narrow escape",
+    "texte": "One tale takes place in the 800s. A young nobleman, the son of a minister, goes out at night to see the woman he loves. He sees torches in the distance and hides behind a gate.\n\nIt is not a lord with his servants. They are **oni**, of every shape and size. One of them stops. \"I smell a human.\" It comes closer, reaches for him, and jumps back.\n\nHe does not understand why. The next day his old nurse tells him. She had asked a monk to write a **sacred Buddhist text**, and she had sewn it into the collar of his robe."
+   },
+   {
+    "titre": "The revenge of old things",
+    "texte": "A few centuries later, new creatures join the parade: **tools**. They are the **tsukumogami**, the spirits of things.\n\nAn old picture scroll tells how it began. After a hundred years, it says, a tool receives a soul. So people threw out their old tools before that age, at the big cleaning of the end of the year. One winter the rejected things meet: pots, sandals, umbrellas, lutes. \"We served them for so long, and they throw us into the street like rubbish!\"\n\nThey turn into monsters, steal, eat people and drink, and walk in a parade. In the end, prayers calm them, and they enter a monastery and become wise.\n\nIt is funny, and it is also serious. Take care of your things. Even today, some shrines and temples hold a ceremony for used **needles** or old **dolls**, to thank them before they are burned or put away."
+   },
+   {
+    "titre": "Who walks in the parade?",
+    "texte": "In a famous scroll of the 1500s, kept at a temple of Kyoto, you can recognize a lute that pulls another lute on a rope, a sandal that rides a monster, and a pot with legs. At the end a great red ball, perhaps the **sun**, rises, and they all run away.\n\nHere are three others that you will meet everywhere:\n- **Kasa-obake**: an old paper umbrella with one eye, one leg and a long tongue. It comes from the theatre and from children's games more than from real belief.\n- **Rokurokubi**: a woman whose **neck** grows at night, while she sleeps, and who often does not know it.\n- **Chochin-obake**: an old paper lantern that tears open like a mouth."
+   },
+   {
+    "titre": "Why a parade?",
+    "texte": "Think of a street in the year 1000. There is no light at all. Behind the walls people are ill, and nobody knows why. There are fires, thieves and hungry dogs. The night is a country that does not belong to you.\n\nThe parade gives an order to that fear. It has dates, so you can stay at home. It has a rule: a sacred text protects you. And it ends when the sun comes up.\n\nLater, when the streets were lit, people were less afraid, and they began to buy the parade in picture books."
+   }
+  ],
+  "a_retenir": [
+   "Hyakki Yagyo is the night parade of demons through the streets of old Kyoto.",
+   "On certain dates people stayed at home; a sacred text could protect those who met it.",
+   "Tsukumogami are old tools that receive a soul after a hundred years and are angry at being thrown away.",
+   "In the famous scroll of the 1500s, the parade runs away when the sun rises."
+  ],
+  "personnages": [
+   "tsukumogami",
+   "rokurokubi",
+   "oni",
+   "nurarihyon"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What protects the young nobleman?",
+    "choix": [
+     "His sword",
+     "A sacred text sewn into his robe",
+     "A coin from Ise",
+     "The smell of fish"
+    ],
+    "bonne": 1,
+    "explication": "His old nurse had put it there without telling him.",
+    "s": 1
+   },
+   {
+    "q": "When does a tool receive a soul?",
+    "choix": [
+     "After one winter",
+     "When it is broken",
+     "After a hundred years",
+     "When it is sold"
+    ],
+    "bonne": 2,
+    "explication": "So people threw things out before that age.",
+    "s": 2
+   },
+   {
+    "q": "Why are the old tools angry?",
+    "choix": [
+     "They were thrown away after long service",
+     "They were painted red",
+     "They were never used",
+     "A fox stole them"
+    ],
+    "bonne": 0,
+    "explication": "\"They throw us into the street like rubbish!\"",
+    "s": 2
+   },
+   {
+    "q": "What is strange about a rokurokubi?",
+    "choix": [
+     "She has two tails",
+     "She has no shadow",
+     "She walks backwards",
+     "Her neck grows while she sleeps"
+    ],
+    "bonne": 3,
+    "explication": "Often she does not even know it.",
+    "s": 3
+   },
+   {
+    "q": "What ends the parade?",
+    "choix": [
+     "A storm",
+     "The bell of a temple",
+     "The sunrise",
+     "A song"
+    ],
+    "bonne": 2,
+    "explication": "In the old scroll a great red ball rises, and they all run away.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Hyakki Yagyo; Tsukumogami; Rokurokubi (Wikipedia, checked in 2026)",
+   "Konjaku Monogatari, tales of around 1100 (the young nobleman)"
+  ]
+ },
+ {
+  "id": "hoichi",
+  "chapitre": 6,
+  "titre": "Hoichi the Earless",
+  "accroche": "A blind musician is invited to play for a great lord. Nobody tells him that everyone in the room is dead.",
+  "duree": 6,
+  "avant": "This story also comes from Hearn's **Kwaidan**, but it stands on a real event.\n\nOn the 25th of April **1185**, two families of warriors, the **Taira** and the **Minamoto**, fought at sea, in the strait of **Dan-no-ura**, at the western end of the main island. The Taira were also called the **Heike**. They had ruled the country, and on that day they lost everything.\n\nThe emperor **Antoku** was with them. He was six years old. His grandmother took him in her arms. \"Under the waves there is a capital too,\" she said, and she jumped into the sea.\n\nOn that coast, there are crabs whose shells look like angry faces. People say that they are the dead of the Heike.",
+  "sections": [
+   {
+    "titre": "The visitor in armour",
+    "texte": "Some centuries later, a blind man called **Hoichi** lives in a temple near that beach. He plays the **biwa**, a kind of lute, and sings the story of the Heike. When he comes to the battle, people say, even the demons weep.\n\nOne hot night he is alone. Heavy steps cross the garden. \"**Hoichi!**\" says a deep voice. \"My lord is staying near here, with many nobles. He wants to hear you. Come with me.\"\n\nAn iron hand takes his. He hears armour. They pass a great gate, and then he is in a wide hall, full of the soft sound of silk."
+   },
+   {
+    "titre": "The song of the battle",
+    "texte": "\"Sing the battle of **Dan-no-ura**,\" says a woman's voice, \"for its sadness is the deepest.\"\n\nHe sings. His lute becomes the oars, the arrows, the shouting. When he comes to the child in his grandmother's arms, the whole room gives one long cry, and everyone weeps so wildly that he is afraid.\n\n\"Our lord is pleased,\" says the voice. \"Come back for six more nights. And **tell nobody**.\""
+   },
+   {
+    "titre": "In the rain",
+    "texte": "On the second night, people notice that he is gone. On the third, servants follow him in the rain. They hear the lute in the **cemetery**. Hoichi is sitting alone in front of the tomb of the emperor Antoku, singing with all his strength. Around him, above every grave, burn **the fires of the dead**.\n\nThey carry him home. The priest understands. \"You are in great danger, my friend. If you obey them again, they will tear you to pieces.\" That evening he has to go out. So he and his helper paint a sacred text, the **Heart Sutra**, all over Hoichi's body: his chest, his back, his face, even the soles of his feet.\n\n\"When they call you, do not answer, and do not move.\""
+   },
+   {
+    "titre": "Two ears in the dark",
+    "texte": "The steps come. \"**Hoichi!**\" Silence. \"**Hoichi!**\" The dead warrior cannot see him, because the sacred words hide him.\n\n\"Here is the lute,\" growls the voice. \"But of the player I see only **two ears**. I will take them to my lord, to prove that I obeyed.\"\n\nIron fingers seize his ears and **tear them off**. Hoichi does not cry out.\n\nIn the morning the priest finds him covered in blood, and weeps. His helper had written the text everywhere except on the ears.\n\nThe wounds heal. The dead never call him again. His story travels through the country, people come from far away to hear him, and he becomes rich. From then on he is called **Hoichi the Earless**.\n\nHe gave the drowned family what they needed: someone who remembered them. It cost him a great deal."
+   }
+  ],
+  "a_retenir": [
+   "In 1185 the Taira, or Heike, were destroyed at sea at Dan-no-ura, and the child emperor Antoku drowned.",
+   "The blind musician Hoichi sings their story, night after night, for their ghosts.",
+   "A priest covers him with a sacred text to make him invisible, but forgets the ears.",
+   "The ghost tears off his ears; Hoichi survives and becomes famous."
+  ],
+  "personnages": [
+   "hoichi",
+   "antoku"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What happened at Dan-no-ura in 1185?",
+    "choix": [
+     "The Mongols landed",
+     "The capital burned",
+     "The first shogun died",
+     "The Taira family was destroyed at sea"
+    ],
+    "bonne": 3,
+    "explication": "The child emperor Antoku drowned with them.",
+    "s": 1
+   },
+   {
+    "q": "Why does Hoichi not see who his visitors are?",
+    "choix": [
+     "He is blind",
+     "It is too dark",
+     "They wear masks",
+     "He is asleep"
+    ],
+    "bonne": 0,
+    "explication": "He hears armour, silk and voices, and believes that he is with nobles.",
+    "s": 1
+   },
+   {
+    "q": "Where do the servants find him?",
+    "choix": [
+     "On a ship",
+     "In the palace of a lord",
+     "In front of the tomb of the emperor",
+     "In a tengu's tree"
+    ],
+    "bonne": 2,
+    "explication": "The fires of the dead burn above every grave.",
+    "s": 3
+   },
+   {
+    "q": "Why can the ghost see his ears?",
+    "choix": [
+     "They were shining",
+     "The text was not written on them",
+     "He moved them",
+     "They were too big"
+    ],
+    "bonne": 1,
+    "explication": "The helper had forgotten them.",
+    "s": 4
+   },
+   {
+    "q": "What happens to Hoichi afterwards?",
+    "choix": [
+     "He becomes famous and rich",
+     "He becomes a ghost",
+     "He leaves music",
+     "He goes to war"
+    ],
+    "bonne": 0,
+    "explication": "People come from far away to hear Hoichi the Earless.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Lafcadio Hearn, Kwaidan (1904), \"The Story of Mimi-Nashi-Hoichi\"",
+   "The Tale of the Heike, a long epic of the 1200s"
+  ]
+ },
+ {
+  "id": "raiko",
+  "chapitre": 7,
+  "titre": "Raiko and the King of the Oni",
+  "accroche": "Six warriors climb a mountain dressed as monks. In their bags they carry armour and a very special drink.",
+  "duree": 6,
+  "avant": "The heroes of this last chapter are human beings. Some of them really lived. Others were born in a story. For each one, we tell you which.\n\n**Raiko** really lived. His true name was **Minamoto no Yorimitsu** (Raiko is another way to read the same signs), and he died in **1021**. He was a rich and skilful servant of the great Fujiwara family.\n\nThe monster hunter came later. Three hundred years after his death, storytellers gave him four companions and a list of demons to kill.",
+  "sections": [
+   {
+    "titre": "Four companions",
+    "texte": "They are called the **Four Kings**, like the four guardians of the Buddhist heaven:\n- **Watanabe no Tsuna**, who cut off the arm of an oni (you met him in chapter 5);\n- **Sakata no Kintoki**, who was **Kintaro**, \"the golden boy\", as a child: he lived in the forest and wrestled with bears;\n- **Urabe no Suetake**, a master of the bow;\n- **Usui no Sadamitsu**.\n\nOne more warrior, **Hosho**, often joins them."
+   },
+   {
+    "titre": "The disappeared",
+    "texte": "Around 995, young women begin to disappear in Kyoto. The diviner of the court, **Abe no Seimei**, looks for the truth in his signs. \"The king of the oni has them, on mount **Oe**.\"\n\nHe is called **Shuten-doji**, \"the drunken boy\". He is enormous, his skin is red, and he lives in an iron palace with his band. As his name says, he never stops drinking.\n\nThe emperor sends for Raiko. \"An army will not help you,\" thinks Raiko. \"He would see it coming.\""
+   },
+   {
+    "titre": "The disguise",
+    "texte": "They dress as **yamabushi**, the monks of the mountains, and hide their armour in the boxes on their backs. On the way they meet some old men, who are gods in disguise. They give Raiko a **sake** that is good for humans and poison for demons, and a helmet.\n\nBy a river, a woman is washing clothes covered in blood. She was stolen from the capital, and she shows them the road.\n\nShuten-doji receives the \"monks\" and tests them. He offers them a terrible meal: human flesh. Raiko eats without showing anything. Then he gives his own drink to the demon.\n\nThe king of the oni becomes talkative. He once lived on mount **Hiei**, he says, and the monks drove him away. Then he falls asleep."
+   },
+   {
+    "titre": "The head that bites",
+    "texte": "The warriors put on their armour. The gods hold down the demon's arms and legs, and Raiko cuts off his **head**.\n\nThe head flies into the air and **bites** Raiko's helmet. He was wearing two, one on top of the other. It saves his life.\n\nBefore he dies, the demon shouts: \"Shame on you, monks! There is no lie in the heart of a demon!\"\n\nIt is a strange last word, and people still discuss it. Raiko won by a trick, as Susanoo did with the serpent and Yamato Takeru with the Kumaso. In Japan, a hero may win by being clever. But the story lets the monster say what he thinks of it."
+   },
+   {
+    "titre": "The spider",
+    "texte": "Another time Raiko is ill in bed. Each night a strange boy or monk comes to see him, and each night he feels worse. He takes his sword and strikes. The visitor throws **webs** at him and flees, leaving white blood behind.\n\nThe companions follow the blood to a cave. A gigantic spider is dying there, the **tsuchigumo**, \"the spider of the earth\". They kill it, and Raiko is healed.\n\n\"Tsuchigumo\" is an old word. The Kojiki uses it for **people** who refused to obey the emperor. So a real enemy slowly became a monster. It happens in many mythologies: the winner tells the story."
+   }
+  ],
+  "a_retenir": [
+   "Raiko, or Minamoto no Yorimitsu, really lived (died in 1021), but his fights with demons are legends.",
+   "With his four companions, disguised as monks, he goes to mount Oe to kill Shuten-doji.",
+   "He makes the demon drunk and cuts off his head, which still bites his helmet.",
+   "The giant spider tsuchigumo has a name that was first used for rebels."
+  ],
+  "personnages": [
+   "raiko",
+   "shuten-doji",
+   "watanabe-no-tsuna",
+   "kintaro",
+   "abe-no-seimei",
+   "tsuchigumo"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What is true about Raiko?",
+    "choix": [
+     "He was invented in 1900",
+     "He really lived, but his demons are legends",
+     "He was a god of thunder",
+     "He was the first shogun"
+    ],
+    "bonne": 1,
+    "explication": "He died in 1021; the tales came centuries later.",
+    "s": 1
+   },
+   {
+    "q": "Who discovers where the women are?",
+    "choix": [
+     "Kintaro",
+     "A fox",
+     "Abe no Seimei, the diviner",
+     "The emperor's cook"
+    ],
+    "bonne": 2,
+    "explication": "He reads the truth in his signs.",
+    "s": 2
+   },
+   {
+    "q": "What is special about the sake of the old men?",
+    "choix": [
+     "It is good for humans and poison for demons",
+     "It makes you invisible",
+     "It is made of snow",
+     "It is water"
+    ],
+    "bonne": 0,
+    "explication": "The old men were gods in disguise.",
+    "s": 3
+   },
+   {
+    "q": "What does the demon's head do?",
+    "choix": [
+     "It sings",
+     "It turns to gold",
+     "It asks for water",
+     "It bites Raiko's helmet"
+    ],
+    "bonne": 3,
+    "explication": "He was wearing two helmets, one on top of the other.",
+    "s": 4
+   },
+   {
+    "q": "What did the word \"tsuchigumo\" first mean?",
+    "choix": [
+     "A kind of drink",
+     "A mountain near Kyoto",
+     "People who did not obey the emperor",
+     "A net for fish"
+    ],
+    "bonne": 2,
+    "explication": "The Kojiki uses it for rebels.",
+    "s": 5
+   }
+  ],
+  "sources": [
+   "Shuten-doji; Minamoto no Yorimitsu; Tsuchigumo (Wikipedia, checked in 2026)",
+   "M. Anesaki, Japanese Mythology (1928)",
+   "F. Hadland Davis, Myths and Legends of Japan (1912)"
+  ]
+ },
+ {
+  "id": "yoshitsune",
+  "chapitre": 7,
+  "titre": "Yoshitsune and Benkei",
+  "accroche": "A giant collects swords on a bridge. He needs only one more, and a boy arrives, playing the flute.",
+  "duree": 6,
+  "avant": "**Minamoto no Yoshitsune** is a real man. He was born in **1159** and died in **1189**, at thirty. He was one of the best generals of Japan, and his own brother destroyed him.\n\nJapanese has a word for the love that people feel for a noble loser: **hogan-biiki**, \"taking the side of the Hogan\". Hogan was the title of Yoshitsune.\n\nHistory knows him well for only nine years. The childhood, the tengu and most of what you will read about **Benkei** come from later stories. We tell you where the border is.",
+  "sections": [
+   {
+    "titre": "The boy of mount Kurama",
+    "texte": "In 1160 his father is killed after a failed revolt against the **Taira**, the family you met with Hoichi. The Taira let the baby live. He is sent to a temple on mount **Kurama** to become a monk.\n\nHe learns who his father was, and he does not want to be a monk. At night he trains alone among the trees. According to the legend, **Sojobo**, the king of the **tengu**, comes and teaches him to jump, to turn and to fight.\n\nAt fifteen he runs away to the north, to a powerful lord who protects him."
+   },
+   {
+    "titre": "The bridge",
+    "texte": "**Benkei** is a monk and a giant. He was born, people say, with all his teeth and long hair. He has sworn to take **a thousand swords** from the warriors of Kyoto. He has 999.\n\nOne night, on **Gojo bridge**, a boy comes, dressed like a girl, playing the flute. He has a beautiful sword. Benkei blocks the way and swings his long blade. The boy is no longer there. He is on the rail of the bridge. He is behind him. He throws his **fan** in the giant's face.\n\nBenkei has never lost, and he loses. He kneels. \"From today I am your man.\" He keeps his word until his death."
+   },
+   {
+    "titre": "The war",
+    "texte": "From here on, we are in history. In **1180** the Minamoto rise against the Taira. The chief is **Yoritomo**, Yoshitsune's elder half-brother. They meet for the first time as adults, and they weep.\n\nYoshitsune wins three great battles:\n- at **Ichi-no-Tani**, he is said to have ridden down a cliff so steep that nobody guarded it;\n- at **Yashima**, he crosses the sea in a storm with a handful of men;\n- at **Dan-no-ura**, in 1185, the Taira are destroyed.\n\nHe is twenty-six, and the whole capital loves him. Yoritomo does not. Yoshitsune has accepted titles from the court without asking him. The elder brother gives the order to arrest him."
+   },
+   {
+    "titre": "The gate",
+    "texte": "Yoshitsune flees to the north with a few men, dressed as **yamabushi**. At the gate of **Ataka**, the guards have a description of him. Benkei says that they are collecting gifts for a temple. \"Then read us the list of gifts,\" says the officer.\n\nBenkei unrolls a scroll. It is **blank**. He \"reads\" it aloud, and invents every word. Then a guard looks at the small servant at the back: is it not Yoshitsune? Benkei takes a stick and **beats** his own master. \"Lazy boy! Because of you, we are late!\" No servant would ever do that. The officer understands everything. He is moved, and he lets them pass.\n\nThis scene comes from the theatre. It is one of the most loved in Japan."
+   },
+   {
+    "titre": "The standing death",
+    "texte": "In **1189** the son of the old lord of the north betrays them. Five hundred horsemen attack the house where ten men are defending themselves.\n\nBenkei holds the bridge alone, while Yoshitsune goes inside to end his life. The enemies shoot. Benkei, covered with arrows, does not fall. Nobody dares to come closer. At last a horse passes near him, and he drops to the ground. He had been **dead for a long time, standing**.\n\nThree years later Yoritomo becomes **shogun**. Warriors will rule Japan for almost seven hundred years. But it is Yoshitsune whom people remember in their songs. Some even said that he had escaped. They could not accept that he had lost."
+   }
+  ],
+  "a_retenir": [
+   "Yoshitsune (1159-1189) was a real general of the Minamoto, loved as a noble loser.",
+   "Legend says that the tengu Sojobo trained him, and that he beat Benkei on Gojo bridge.",
+   "He destroyed the Taira in 1185, and then his brother Yoritomo hunted him down.",
+   "Benkei died standing, covered with arrows, to protect his master."
+  ],
+  "personnages": [
+   "yoshitsune",
+   "benkei",
+   "sojobo",
+   "yoritomo"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "What does \"hogan-biiki\" mean?",
+    "choix": [
+     "Fear of tengu",
+     "A way to hold a sword",
+     "Hatred between brothers",
+     "Love for a noble loser"
+    ],
+    "bonne": 3,
+    "explication": "Hogan was the title of Yoshitsune.",
+    "s": 1
+   },
+   {
+    "q": "How many swords does Benkei want to collect?",
+    "choix": [
+     "One thousand",
+     "One hundred",
+     "Eight",
+     "Forty-seven"
+    ],
+    "bonne": 0,
+    "explication": "He had 999 when he met the boy with the flute.",
+    "s": 2
+   },
+   {
+    "q": "Why does Yoritomo turn against his brother?",
+    "choix": [
+     "He lost a battle",
+     "He joined the Taira",
+     "He accepted titles without asking him",
+     "He stole his horse"
+    ],
+    "bonne": 2,
+    "explication": "The victories had also made Yoshitsune very popular.",
+    "s": 3
+   },
+   {
+    "q": "How does Benkei convince the guards?",
+    "choix": [
+     "He pays them with gold",
+     "He beats his own master",
+     "He kills the officer",
+     "He turns into a tengu"
+    ],
+    "bonne": 1,
+    "explication": "No servant would ever dare to do that.",
+    "s": 4
+   },
+   {
+    "q": "What is special about Benkei's death?",
+    "choix": [
+     "He died standing",
+     "He died asleep",
+     "He drowned",
+     "He was killed by a demon"
+    ],
+    "bonne": 0,
+    "explication": "The enemies did not dare to come closer.",
+    "s": 5
+   }
+  ],
+  "sources": [
+   "Minamoto no Yoshitsune; Benkei (Wikipedia, checked in 2026)",
+   "M. Anesaki, Japanese Mythology (1928)",
+   "The noh play \"Ataka\" and the kabuki play \"Kanjincho\" (the gate)"
+  ]
+ },
+ {
+  "id": "kaguya",
+  "chapitre": 7,
+  "titre": "Kaguya, the Princess from the Moon",
+  "accroche": "An old man cuts a shining bamboo. Inside sits a girl as small as a finger, who is not from this world.",
+  "duree": 6,
+  "avant": "This is the oldest tale of Japan that has come down to us as a written story. It is called **The Tale of the Bamboo Cutter**, and it was written around the year **900**. Nobody knows who wrote it.\n\nA century later, a great novel, The Tale of Genji, already called it \"the ancestor of all tales\".\n\nIt is a fairy tale, but look at it closely. It laughs at rich men who lie, and it ends on something very sad and very gentle.",
+  "sections": [
+   {
+    "titre": "The light in the bamboo",
+    "texte": "An old man lives by cutting **bamboo**. One day, one stalk shines. Inside sits a girl, about ten centimetres tall. He and his wife have no children, so they keep her in a basket and raise her.\n\nAfter that, he often finds bamboo stalks full of **gold**. In three months, she grows into a woman. She is so beautiful that the house is full of light, and they call her **Kaguya**, \"the shining one\".\n\nMen come from everywhere. They sit by the fence day and night. In the end five remain, all great lords."
+   },
+   {
+    "titre": "Five impossible gifts",
+    "texte": "\"How can I know if a man is sincere?\" says Kaguya. She does not want to marry at all. So she asks each of them for one thing:\n- the stone **bowl of the Buddha**, from India;\n- a **branch of jewels** from the magic mountain of Horai;\n- the robe of the **fire rat**, which does not burn;\n- the coloured **jewel** from a dragon's neck;\n- the lucky **shell** that swallows keep in their nest.\n\nThe first brings an old bowl from a temple nearby. It does not shine. The second pays six craftsmen to make the branch, and tells a wonderful story of his voyage, until the craftsmen arrive and ask for their money. The third has bought a robe. She puts it in the fire, and it burns.\n\nThe fourth sails out to hunt the dragon, meets a storm, and swears never to come near her again. The fifth falls from a roof with his hand full of something: it is bird droppings. He dies of his fall, and she is sorry."
+   },
+   {
+    "titre": "The emperor",
+    "texte": "Even the **emperor** wants to see her. He comes to the house during a hunt. When he tries to take her with him, she becomes a shadow, and he understands that she is not an ordinary woman.\n\nHe goes home alone. For three years they write **letters** to each other.\n\nThen, in spring, she begins to look at the **moon** and to weep. \"I am not from this world,\" she tells her parents at last. \"I come from the capital of the moon. On the fifteenth night of the eighth month, they will come for me.\""
+   },
+   {
+    "titre": "The robe of feathers",
+    "texte": "The emperor sends two thousand soldiers. They stand on the roof and around the house. At midnight a light comes, brighter than day. People ride down on a cloud, and the soldiers cannot lift their arms. Doors open by themselves.\n\nThey bring her a **robe of feathers**. Whoever puts it on forgets all sorrow and all love for people. \"Wait a little,\" says Kaguya. She writes to her parents, and to the emperor, and leaves him a small jar: the **medicine of long life**.\n\nThen the robe touches her shoulders. She feels nothing more, and she goes up into the sky."
+   },
+   {
+    "titre": "The smoke of mount Fuji",
+    "texte": "\"I will never see her again,\" says the emperor. \"What would I do with a long life?\" He orders his men to carry the letter and the medicine to the mountain that is closest to the sky, and to **burn** them there.\n\nThis is why the mountain is called **Fuji**, says the tale: \"fushi\" means \"without death\". It adds a second joke on the word, about the many soldiers who climbed it. And the smoke, it says, still rises into the clouds. At that time, the volcano was still smoking.\n\nNeither explanation is the real origin of the name. But it is hard to look at the full moon of autumn in Japan without thinking of her."
+   }
+  ],
+  "a_retenir": [
+   "The Tale of the Bamboo Cutter, from around 900, is the oldest written tale of Japan.",
+   "Kaguya is found in a shining bamboo and asks five lords for impossible gifts.",
+   "She must go back to the moon; a robe of feathers makes her forget everyone.",
+   "The emperor burns the medicine of long life on the mountain closest to the sky, mount Fuji."
+  ],
+  "personnages": [
+   "kaguya",
+   "bamboo-cutter"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "Where does the old man find the girl?",
+    "choix": [
+     "In a peach",
+     "In a shining bamboo",
+     "In a boat of reeds",
+     "In a well"
+    ],
+    "bonne": 1,
+    "explication": "She is about ten centimetres tall.",
+    "s": 1
+   },
+   {
+    "q": "How is the second lord found out?",
+    "choix": [
+     "The branch burns",
+     "A dragon speaks",
+     "The craftsmen come to ask for their money",
+     "He forgets his story"
+    ],
+    "bonne": 2,
+    "explication": "They had made the branch of jewels for him.",
+    "s": 2
+   },
+   {
+    "q": "How does she test the robe of the fire rat?",
+    "choix": [
+     "She puts it in the fire",
+     "She washes it",
+     "She gives it to a rat",
+     "She wears it at night"
+    ],
+    "bonne": 0,
+    "explication": "It burns at once, so it is false.",
+    "s": 2
+   },
+   {
+    "q": "What does the robe of feathers do?",
+    "choix": [
+     "It makes her a bird",
+     "It protects her from arrows",
+     "It makes her invisible",
+     "It makes her forget her sorrow and her love"
+    ],
+    "bonne": 3,
+    "explication": "That is why she writes her letters before she puts it on.",
+    "s": 4
+   },
+   {
+    "q": "What does the emperor do with the medicine?",
+    "choix": [
+     "He drinks it",
+     "He gives it to the old man",
+     "He has it burned on a mountain",
+     "He throws it into the sea"
+    ],
+    "bonne": 2,
+    "explication": "Without her, he does not want a long life.",
+    "s": 5
+   }
+  ],
+  "sources": [
+   "The Tale of the Bamboo Cutter (translated by F. V. Dickins)",
+   "The Tale of the Bamboo Cutter (Wikipedia, checked in 2026)"
+  ]
+ },
+ {
+  "id": "urashima",
+  "chapitre": 7,
+  "titre": "Urashima and the Box of Time",
+  "accroche": "He saves a turtle and spends three days under the sea. When he comes home, nobody remembers his name.",
+  "duree": 5,
+  "avant": "Everybody in Japan knows this story from childhood. It is very old: three books of the **700s** already tell it, and one of them is the Nihon Shoki.\n\nIt has changed on the way. We follow the version that children know today, then we go back to the beginning. The differences are worth the trip.\n\nAs you read, think of **Hoori** in chapter 3. He too went to a palace under the sea, married the daughter of its king, and stayed three years. Hoori came back with two jewels. Urashima comes back with a box.",
+  "sections": [
+   {
+    "titre": "The turtle",
+    "texte": "**Urashima Taro** is a young fisherman. On the beach, some children are hurting a small **turtle**. He stops them and puts it back into the sea.\n\nThe next day a great turtle comes to his boat. \"You saved me,\" it says. \"The king of the sea wants to thank you. Climb on my back.\"\n\nThey go down to **Ryugu**, the Palace of the Dragon. The fish greet him. The princess **Otohime** receives him, and there is music, dancing and wonderful food. On each side of the palace there is a different **season**: cherry blossoms in the east, cicadas in the south, red leaves in the west, and snow in the north."
+   },
+   {
+    "titre": "Three days",
+    "texte": "After **three days** he thinks of his old mother. \"I must go home,\" he says.\n\nOtohime is sad. She gives him a box of lacquer, the **tamatebako**. \"Take it, and it will protect you. But **never open it**.\"\n\nThe turtle carries him back. The beach is the same, and the mountain is the same. But he does not know any of the houses, and nobody knows him. \"Urashima Taro?\" says an old man. \"They say that a man of that name went out to sea and never came back. That was **three hundred years** ago.\""
+   },
+   {
+    "titre": "The box",
+    "texte": "He sits on the sand. His mother is dead, his friends are dead, and their children too. He has nothing left but the box. He opens it.\n\nA little white **smoke** comes out. His back bends, his skin wrinkles, his hair turns white. In a moment, he is a very old man.\n\nWhat was in the box? His own **age**. Otohime had locked up the years so that they could not touch him. It is one more forbidden thing in this book of forbidden things: do not look, do not tell, do not open."
+   },
+   {
+    "titre": "The first version",
+    "texte": "In the oldest texts, there are no cruel children. A fisherman of the land of **Tango** catches a turtle with five colours. It turns into a woman, and it is she who chooses him. He does not ride on her back. They go by boat, and not to the bottom of the sea, but to an island where nobody dies.\n\nThere, the first people he meets are seven children and eight children: they are **stars**, the Pleiades and the Hyades.\n\nWhen he opens the box, something beautiful flies away to the sky on the wind. He weeps, and they exchange poems across the sea.\n\nIn a version of later centuries, he becomes a **crane** after the smoke, and she is a turtle. The two animals are said to live for a thousand and ten thousand years. So in the end they are together."
+   }
+  ],
+  "a_retenir": [
+   "The story of Urashima is already found in three books of the 700s.",
+   "He saves a turtle, is welcomed by the princess Otohime, and stays three days under the sea.",
+   "On land, three hundred years have passed; he opens the forbidden box and becomes old.",
+   "In the oldest version, the turtle is the princess herself, and they travel by boat to an island where nobody dies."
+  ],
+  "personnages": [
+   "urashima",
+   "otohime"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "How does Urashima win the thanks of the sea?",
+    "choix": [
+     "He gives back a fish-hook",
+     "He sings on the beach",
+     "He kills a sea monster",
+     "He saves a turtle from children"
+    ],
+    "bonne": 3,
+    "explication": "The next day a great turtle comes to take him to the palace.",
+    "s": 1
+   },
+   {
+    "q": "What is strange about the palace?",
+    "choix": [
+     "Each side has a different season",
+     "It is upside down",
+     "It has no doors",
+     "It is built of ice"
+    ],
+    "bonne": 0,
+    "explication": "Blossoms, cicadas, red leaves and snow can be seen at the same time.",
+    "s": 1
+   },
+   {
+    "q": "How much time has passed on land?",
+    "choix": [
+     "Three days",
+     "Thirty years",
+     "Three hundred years",
+     "Three thousand years"
+    ],
+    "bonne": 2,
+    "explication": "He believed that he had stayed three days.",
+    "s": 2
+   },
+   {
+    "q": "What was in the box?",
+    "choix": [
+     "Gold and jewels",
+     "His own age",
+     "A letter",
+     "A small turtle"
+    ],
+    "bonne": 1,
+    "explication": "The years had been locked up, and they came out as smoke.",
+    "s": 3
+   },
+   {
+    "q": "Who is the turtle in the oldest version?",
+    "choix": [
+     "The princess herself",
+     "The king of the sea",
+     "His dead mother",
+     "A god of luck"
+    ],
+    "bonne": 0,
+    "explication": "She turns into a woman, and it is she who chooses him.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Urashima Taro (Wikipedia, checked in 2026)",
+   "F. Hadland Davis, Myths and Legends of Japan (1912)",
+   "Nihon Shoki, book 14, year 478 (translated by W. G. Aston, 1896)"
+  ]
+ },
+ {
+  "id": "momotaro",
+  "chapitre": 7,
+  "titre": "Momotaro, the Peach Boy",
+  "accroche": "A peach floats down the river, and a boy jumps out. This cheerful story also has a dark page.",
+  "duree": 6,
+  "avant": "\"Long, long ago, in a certain place, there lived an old man and an old woman.\" In Japanese: **mukashi, mukashi**. This is how the tales begin that grandparents tell.\n\n**Momotaro** is the most famous of them. \"Momo\" means \"peach\", and \"Taro\" is a common name for a first son.\n\nIt is a perfect story to end with, because you now have all the keys: the power of peaches, the oni, the animals, and the way a story changes with those who tell it.",
+  "sections": [
+   {
+    "titre": "The peach",
+    "texte": "The old man goes to the mountain to gather wood, and the old woman goes to the river to wash clothes. A huge **peach** comes floating down: don-bura-ko, don-bura-ko.\n\nShe takes it home. When they want to cut it, it opens by itself, and a **boy** jumps out. \"Do not be afraid. Heaven has sent me to be your son.\"\n\nDo you remember the slope of Yomi? Three peaches chased away the army of the dead, and Izanagi asked them to help human beings. A boy born from a peach is the right person to fight demons.\n\nIn the oldest printed versions, from the 1700s, it happens in another way. The old couple **eat** the peach, become young again, and have a child. The boy in the fruit became the usual version in the schools of the 1800s."
+   },
+   {
+    "titre": "Three friends for three dumplings",
+    "texte": "He grows up very strong. \"On the island of **Onigashima** live the oni,\" he says. \"They steal and they hurt people. I will go and stop them.\"\n\nHis mother makes him **kibi-dango**, small balls of millet, \"the best in Japan\". On the road he meets a **dog**. \"What do you have in your bag?\" \"The best dumplings in Japan.\" \"Give me one, and I will go with you.\" Then come a **monkey** and a **pheasant**, and they receive the same.\n\nDogs and monkeys are supposed to hate each other. In Japan, \"like dog and monkey\" is what we would call \"like cat and dog\". So he does more than find soldiers. He makes enemies walk side by side."
+   },
+   {
+    "titre": "The island of the oni",
+    "texte": "They cross the sea. The pheasant flies over the wall and pecks at the eyes of the demons. The monkey climbs over and opens the gate. The dog bites their legs, and Momotaro fights their chief.\n\nThe oni surrender: \"We will never do harm again.\" They give back the **treasure**, a cloak that makes you invisible, gold and coral. The four friends pull it home on a cart, and the old couple live in peace.\n\nSome people link him to **Okayama**, a town in the west that sells excellent peaches and dumplings, and to an old legend about a prince who fought a demon there. The town uses this very well, but scholars do not agree with the idea."
+   },
+   {
+    "titre": "When a story goes to war",
+    "texte": "Everyone in Japan knew Momotaro. In the war of the 1930s and 1940s, the army used him. He became the young Japanese hero, the animals became his soldiers, and the island of the oni was Pearl Harbor. In **1945** came the first long Japanese animated film, and he was its hero.\n\nA writer had seen the danger before. In **1924** **Akutagawa** told the story from the other side. On his island, the oni live in peace, play music and dance. One day a boy arrives with a dog, a monkey and a pheasant. \"What did we do to you?\" asks the last of the demons.\n\nA myth is never finished. The court used the gods to explain the emperors. A temple turned an angry minister into a teacher. An army borrowed a boy from a peach. And now the stories are with you."
+   }
+  ],
+  "a_retenir": [
+   "Momotaro is born from a peach, a fruit that already drove away the dead in the Kojiki.",
+   "With millet dumplings he wins three friends: a dog, a monkey and a pheasant.",
+   "Together they beat the oni of Onigashima and bring back the treasure.",
+   "The army used the tale during the Second World War; in 1924, Akutagawa had already told it from the side of the oni."
+  ],
+  "personnages": [
+   "momotaro",
+   "oni",
+   "izanagi"
+  ],
+  "histoires": [],
+  "quiz": [
+   {
+    "q": "How was the boy born in the oldest printed versions?",
+    "choix": [
+     "He fell from the moon",
+     "The old couple ate the peach and became young",
+     "He came out of a bamboo",
+     "A turtle brought him"
+    ],
+    "bonne": 1,
+    "explication": "The boy inside the fruit became usual in the schools of the 1800s.",
+    "s": 1
+   },
+   {
+    "q": "What does he give to the three animals?",
+    "choix": [
+     "Slices of peach",
+     "Gold coins",
+     "Millet dumplings",
+     "Fresh fish"
+    ],
+    "bonne": 2,
+    "explication": "\"The best in Japan\", made by his mother.",
+    "s": 2
+   },
+   {
+    "q": "Why is it special that the dog and the monkey walk together?",
+    "choix": [
+     "They are supposed to hate each other",
+     "They cannot swim",
+     "They are brothers",
+     "They do not eat millet"
+    ],
+    "bonne": 0,
+    "explication": "\"Like dog and monkey\" means \"like cat and dog\".",
+    "s": 2
+   },
+   {
+    "q": "What does the pheasant do in the attack?",
+    "choix": [
+     "It opens the gate",
+     "It sings them to sleep",
+     "It carries the treasure",
+     "It pecks at the eyes of the demons"
+    ],
+    "bonne": 3,
+    "explication": "The monkey opens the gate, and the dog bites.",
+    "s": 3
+   },
+   {
+    "q": "What did Akutagawa change in 1924?",
+    "choix": [
+     "He made Momotaro a girl",
+     "He moved it to the moon",
+     "He told the story from the side of the oni",
+     "He took out the animals"
+    ],
+    "bonne": 2,
+    "explication": "In his version, the oni lived in peace before the attack.",
+    "s": 4
+   }
+  ],
+  "sources": [
+   "Momotaro (Wikipedia, checked in 2026)",
+   "F. Hadland Davis, Myths and Legends of Japan (1912)"
+  ]
  }
 ]

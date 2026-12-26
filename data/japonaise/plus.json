@@ -59,6 +59,336 @@
    "original": "稲荷",
    "pron": "ee-NAH-ree",
    "sens": "The kami of rice, who also protects merchants. White foxes are the messengers."
+  },
+  {
+   "mot": "Yomi",
+   "original": "黄泉",
+   "pron": "YOH-mee",
+   "sens": "The dark place where the dead go in the Kojiki. It is not a place of punishment, but nobody leaves it after eating its food."
+  },
+  {
+   "mot": "kegare",
+   "original": "穢れ",
+   "pron": "keh-GAH-reh",
+   "sens": "A stain left by death, blood or illness. It is not a sin, and it is washed away with water."
+  },
+  {
+   "mot": "misogi",
+   "original": "禊",
+   "pron": "mee-SOH-gee",
+   "sens": "A bath or a rinse that removes impurity before you approach the kami."
+  },
+  {
+   "mot": "Ise",
+   "original": "伊勢",
+   "pron": "EE-seh",
+   "sens": "The most important shrine of Amaterasu, on the coast south of Nagoya. It is built again every twenty years."
+  },
+  {
+   "mot": "Izumo",
+   "original": "出雲",
+   "pron": "ee-ZOO-moh",
+   "sens": "The region of Susanoo and Okuninushi, now part of Shimane. Its great shrine is one of the oldest in Japan."
+  },
+  {
+   "mot": "sakaki",
+   "original": "榊",
+   "pron": "sah-KAH-kee",
+   "sens": "A small tree with shiny leaves, used in Shinto ceremonies."
+  },
+  {
+   "mot": "Onogoro",
+   "original": "淤能碁呂島",
+   "pron": "oh-noh-goh-ROH",
+   "sens": "The island made of salt that dripped from the spear of Izanagi and Izanami."
+  },
+  {
+   "mot": "Kyushu",
+   "original": "九州",
+   "pron": "KYOO-shoo",
+   "sens": "Many scenes of the early myths take place there. Tsukushi is an old name for it."
+  },
+  {
+   "mot": "sake",
+   "original": "酒",
+   "pron": "sah-KEH",
+   "sens": "A strong drink made from rice. People offer it to the kami, and drink it together at festivals."
+  },
+  {
+   "mot": "Kusanagi",
+   "original": "草薙",
+   "pron": "koo-sah-NAH-gee",
+   "sens": "\"The grass cutter\", one of the three treasures of the emperors. It is said to be kept at the shrine of Atsuta, in Nagoya."
+  },
+  {
+   "mot": "three treasures",
+   "original": "三種の神器",
+   "pron": "SAHN-shoo noh JEEN-gee",
+   "sens": "A mirror, a sword and a curved jewel. They are signs of the power that comes from the sun goddess, and nobody may see them."
+  },
+  {
+   "mot": "wani",
+   "original": "和邇",
+   "pron": "WAH-nee",
+   "sens": "The word later meant \"crocodile\", but in these stories most people think of sharks."
+  },
+  {
+   "mot": "koto",
+   "original": "琴",
+   "pron": "KOH-toh",
+   "sens": "A long wooden instrument with strings, laid on the ground. In the myths, the gods can speak through it."
+  },
+  {
+   "mot": "Tokoyo",
+   "original": "常世",
+   "pron": "toh-koh-YOH",
+   "sens": "A far country where nobody grows old."
+  },
+  {
+   "mot": "amatsukami",
+   "original": "天津神",
+   "pron": "ah-mah-tsoo-KAH-mee",
+   "sens": "The kami who live in the Plain of High Heaven, around Amaterasu."
+  },
+  {
+   "mot": "kunitsukami",
+   "original": "国津神",
+   "pron": "koo-nee-tsoo-KAH-mee",
+   "sens": "The kami who were on the Earth before the child of the sun came down, around Okuninushi."
+  },
+  {
+   "mot": "Yamato",
+   "original": "大和",
+   "pron": "YAH-mah-toh",
+   "sens": "The region around Nara, where the kings who became emperors lived. The word was also used for the whole country."
+  },
+  {
+   "mot": "Miwa",
+   "original": "三輪",
+   "pron": "MEE-wah",
+   "sens": "A mountain near Nara. Its shrine has no main building for the god: people pray towards the mountain."
+  },
+  {
+   "mot": "Suwa",
+   "original": "諏訪",
+   "pron": "SOO-wah",
+   "sens": "A lake in the mountains of central Japan, where Takeminakata took refuge."
+  },
+  {
+   "mot": "emperor",
+   "original": "天皇",
+   "pron": "tehn-NOH",
+   "sens": "In the old books, the emperors descend from the sun goddess. The first ones belong to legend. Today the emperor has no political power."
+  },
+  {
+   "mot": "Takachiho",
+   "original": "高千穂",
+   "pron": "tah-kah-CHEE-hoh",
+   "sens": "The mountain where the grandson of the sun came down. Two places claim to be the right one."
+  },
+  {
+   "mot": "Kumano",
+   "original": "熊野",
+   "pron": "koo-MAH-noh",
+   "sens": "A region of forests south of Osaka, with three great shrines and old roads for pilgrims."
+  },
+  {
+   "mot": "Hayato",
+   "original": "隼人",
+   "pron": "hah-YAH-toh",
+   "sens": "They served as guards and dancers at the court. The Kojiki makes them the children of Hoderi."
+  },
+  {
+   "mot": "Kumaso",
+   "original": "熊襲",
+   "pron": "koo-MAH-soh",
+   "sens": "Rebels of Kyushu in the old books, killed by Yamato Takeru."
+  },
+  {
+   "mot": "mount Fuji",
+   "original": "富士",
+   "pron": "FOO-jee",
+   "sens": "A volcano, sacred for centuries. Its goddess is Konohanasakuya."
+  },
+  {
+   "mot": "shrine",
+   "original": "神社",
+   "pron": "JEEN-jah",
+   "sens": "The place where a kami is honoured, usually behind a torii. A temple is a place of Buddhism."
+  },
+  {
+   "mot": "Buddhism",
+   "original": "仏教",
+   "pron": "book-KYOH",
+   "sens": "It follows the teaching of the Buddha. It reached Japan in the 500s, through China and Korea, and lived side by side with Shinto."
+  },
+  {
+   "mot": "shintai",
+   "original": "神体",
+   "pron": "SHEEN-tah-ee",
+   "sens": "An object, a mountain or a waterfall in which a kami can stay."
+  },
+  {
+   "mot": "komainu",
+   "original": "狛犬",
+   "pron": "koh-mah-EE-noo",
+   "sens": "A pair of stone animals that guard a shrine, one with its mouth open, one with its mouth closed."
+  },
+  {
+   "mot": "onryo",
+   "original": "怨霊",
+   "pron": "OHN-ryoh",
+   "sens": "The spirit of a person who died with a great injustice. People feared it and tried to calm it."
+  },
+  {
+   "mot": "matsuri",
+   "original": "祭り",
+   "pron": "MAH-tsoo-ree",
+   "sens": "A feast in which people serve the kami, often with a procession, music and food."
+  },
+  {
+   "mot": "Setsubun",
+   "original": "節分",
+   "pron": "SEHT-soo-boon",
+   "sens": "The day before spring in the old calendar. People throw beans to chase the demons away."
+  },
+  {
+   "mot": "Tanabata",
+   "original": "七夕",
+   "pron": "tah-nah-BAH-tah",
+   "sens": "The seventh night of the seventh month, when Orihime and Hikoboshi meet."
+  },
+  {
+   "mot": "Obon",
+   "original": "お盆",
+   "pron": "oh-BOHN",
+   "sens": "Three days in summer when the spirits of the family come home."
+  },
+  {
+   "mot": "biwa",
+   "original": "琵琶",
+   "pron": "BEE-wah",
+   "sens": "A string instrument with a short neck, used to sing long stories."
+  },
+  {
+   "mot": "Heian",
+   "original": "平安",
+   "pron": "HEH-ee-ahn",
+   "sens": "The time when the capital was today's Kyoto, and the nobles loved poetry."
+  },
+  {
+   "mot": "Fujiwara",
+   "original": "藤原",
+   "pron": "foo-jee-WAH-rah",
+   "sens": "They ruled Japan for a long time by marrying their daughters to the emperors."
+  },
+  {
+   "mot": "Kyoto",
+   "original": "京都",
+   "pron": "KYOH-toh",
+   "sens": "The emperors lived there from 794 to 1868. Many stories of ghosts and demons happen in its streets."
+  },
+  {
+   "mot": "Kitano",
+   "original": "北野",
+   "pron": "kee-TAH-noh",
+   "sens": "The great shrine built to calm the spirit of Sugawara no Michizane."
+  },
+  {
+   "mot": "yokai",
+   "original": "妖怪",
+   "pron": "YOH-kah-ee",
+   "sens": "Something that people could not explain, once it has a name and a shape: monsters, spirits, magic animals, even walls."
+  },
+  {
+   "mot": "Edo",
+   "original": "江戸",
+   "pron": "EH-doh",
+   "sens": "The city of the shoguns. The Edo age (1603-1868) was a long time of peace."
+  },
+  {
+   "mot": "yamabushi",
+   "original": "山伏",
+   "pron": "yah-mah-BOO-shee",
+   "sens": "They trained in the mountains to gain spiritual power, by walking, fasting and standing under waterfalls."
+  },
+  {
+   "mot": "noh",
+   "original": "能",
+   "pron": "NOH",
+   "sens": "A slow theatre with masks, music and dance, born in the 1300s. Many plays are about ghosts and gods."
+  },
+  {
+   "mot": "hannya",
+   "original": "般若",
+   "pron": "HAHN-nyah",
+   "sens": "A noh mask with horns: a woman whom jealousy has turned into a demon."
+  },
+  {
+   "mot": "sumo",
+   "original": "相撲",
+   "pron": "soo-MOH",
+   "sens": "Two wrestlers try to push each other out of a circle. It began as a ceremony for the kami."
+  },
+  {
+   "mot": "yurei",
+   "original": "幽霊",
+   "pron": "YOO-reh-ee",
+   "sens": "A spirit tied to the world by a strong feeling or a missing ceremony."
+  },
+  {
+   "mot": "kaidan",
+   "original": "怪談",
+   "pron": "kah-ee-DAHN",
+   "sens": "A story of ghosts and wonders. Lafcadio Hearn gave this title to his book of 1904, in an old spelling."
+  },
+  {
+   "mot": "samurai",
+   "original": "侍",
+   "pron": "SAH-moo-rah-ee",
+   "sens": "He served a lord. From the 1100s to 1868, warriors were the leading class of the country."
+  },
+  {
+   "mot": "Heike",
+   "original": "平家",
+   "pron": "HEH-ee-keh",
+   "sens": "They ruled Japan for about twenty years, and were destroyed by the Minamoto in 1185."
+  },
+  {
+   "mot": "Minamoto",
+   "original": "源氏",
+   "pron": "mee-nah-MOH-toh",
+   "sens": "They beat the Taira in 1185, and their chief became the first shogun."
+  },
+  {
+   "mot": "shogun",
+   "original": "将軍",
+   "pron": "SHOH-goon",
+   "sens": "The chief of the warriors, who held the real power while the emperor kept the title."
+  },
+  {
+   "mot": "Lafcadio Hearn",
+   "original": "小泉八雲",
+   "pron": "HURN",
+   "sens": "Born in Greece to an Irish father and a Greek mother, he lived in Japan from 1890 and wrote down its old stories."
+  },
+  {
+   "mot": "Horai",
+   "original": "蓬莱",
+   "pron": "HOH-rah-ee",
+   "sens": "A place in the eastern sea where nobody grows old, taken from Chinese stories."
+  },
+  {
+   "mot": "Ryugu",
+   "original": "竜宮",
+   "pron": "RYOO-goo",
+   "sens": "The palace of the king of the sea."
+  },
+  {
+   "mot": "Onigashima",
+   "original": "鬼ヶ島",
+   "pron": "oh-nee-GAH-shee-mah",
+   "sens": "The island where Momotaro fights the demons."
   }
  ]
 }

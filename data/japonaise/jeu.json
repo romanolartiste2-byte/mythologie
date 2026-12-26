@@ -1,12 +1,33 @@
 {
  "nom": "Japanese",
  "chapitres": {
-  "1": "The Birth of the Islands"
+  "1": "The Birth of the Islands",
+  "2": "The Land of Izumo",
+  "3": "From Heaven to the Emperors",
+  "4": "Kami All Around You",
+  "5": "Yokai",
+  "6": "Ghosts and Night Stories",
+  "7": "Heroes and Tales"
  },
  "groupes": [
   "First god",
   "Island maker",
-  "Harvest god"
+  "Force of nature",
+  "Spirit of the dead",
+  "Noble child",
+  "Heavenly god",
+  "Earthly god",
+  "Family of the sun",
+  "Family of the sea",
+  "Harvest god",
+  "God of luck",
+  "Being of the sky",
+  "Animal kami",
+  "Monster",
+  "Yokai",
+  "Ghost",
+  "Ruler or warrior",
+  "Mortal"
  ],
  "boss": [],
  "textes": {
@@ -25,7 +46,7 @@
   "cartePanneau": "",
   "monde": "",
   "friseIntro": "",
-  "pied": "Based on the Kojiki and the Nihon Shoki",
+  "pied": "Based on the Kojiki, the Nihon Shoki and the old tales of Japan",
   "runesTitre": "",
   "runesIntro": "",
   "ecrireTitre": "",
@@ -33,13 +54,28 @@
   "runesNote": "",
   "finalCond": "",
   "gatesDesc": "",
-  "sources": "<p>The oldest myths of Japan come from two books written for the imperial court. They do not always agree. The app's rule: <strong>when versions differ, follow the Kojiki and say so when the other book tells it differently.</strong></p><h2>Texts used</h2><ul><li><strong>The Kojiki</strong>, \"Record of Ancient Matters\" (712), translated by B. H. Chamberlain (1882).</li><li><strong>The Nihon Shoki</strong>, \"Chronicles of Japan\" (720), translated by W. G. Aston (1896).</li></ul>",
+  "sources": "<p>The oldest myths of Japan come from two books written for the imperial court. They do not always agree. The app's rule: <strong>when versions differ, follow the Kojiki and say so when the other book tells it differently.</strong></p><h2>Texts used</h2><ul><li><strong>The Kojiki</strong>, \"Record of Ancient Matters\" (712), translated by B. H. Chamberlain (1882).</li><li><strong>The Nihon Shoki</strong>, \"Chronicles of Japan\" (720), translated by W. G. Aston (1896).</li><li><strong>The Tale of the Bamboo Cutter</strong> (around 900), translated by F. V. Dickins.</li></ul><h2>Collectors of tales</h2><ul><li><strong>Lafcadio Hearn</strong>, Glimpses of Unfamiliar Japan (1894) and Kwaidan (1904).</li><li><strong>A. B. Mitford</strong>, Tales of Old Japan (1871).</li><li><strong>F. Hadland Davis</strong>, Myths and Legends of Japan (1912).</li><li><strong>M. Anesaki</strong>, Japanese Mythology (1928).</li></ul><p>These books are old. For dates, shrines and what historians think today, we checked the articles of Wikipedia in 2026.</p>",
   "modules": {}
  },
  "carte": {},
  "familles": {
   "First god": "The gods who appear alone at the beginning, then hide.",
-  "Island maker": "The last pair of the Seven Generations, and the parents of Japan.",
-  "Harvest god": "Kami who make the rice grow. Japan lived on rice, so people prayed to them every year."
+  "Island maker": "The last pair of the Seven Generations, the parents of Japan, and their first child.",
+  "Force of nature": "Children of Izanagi and Izanami who are the sea, the mountains or the fire itself.",
+  "Spirit of the dead": "Those who live in Yomi, the dark land of the dead.",
+  "Noble child": "The three great children of Izanagi, born when he washed himself: the sun, the moon and the storm.",
+  "Heavenly god": "The gods of the Plain of High Heaven, the land of the sun goddess.",
+  "Earthly god": "The gods who already lived on the Earth, above all in Izumo, before Heaven sent its own family.",
+  "Family of the sun": "The descendants of Amaterasu, from the grandson sent to Earth to the first emperor.",
+  "Family of the sea": "The king of the sea and his daughters, in their palace under the waves.",
+  "Harvest god": "Kami who make the rice grow. Japan lived on rice, so people prayed to them every year.",
+  "God of luck": "The seven who bring luck in one boat. One comes from Japan, the others from India and China.",
+  "Being of the sky": "Those who come from the stars or from the moon.",
+  "Animal kami": "Animals that speak, help or guide in the old books.",
+  "Monster": "The great beast that a hero must kill.",
+  "Yokai": "Strange creatures of Japan: demons, magic animals, spirits of the river or of the snow.",
+  "Ghost": "Dead people who cannot leave this world, because of a strong feeling.",
+  "Ruler or warrior": "Princes, emperors and samurai. Some really lived, and their sheets say so.",
+  "Mortal": "Ordinary people of the stories. One of them, Tenjin, became a kami after his death."
  }
 }

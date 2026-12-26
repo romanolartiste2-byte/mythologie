@@ -34,7 +34,7 @@ const P = id => byId(D.personnages, id);
 const H = id => byId(D.histoires, id);
 const L = id => byId(D.lecons, id);
 const RUNE_PH = 'ᚱᚢᚦᚨᚠᚲᚷᚹᚺᚾᛁᛃ';
-const ph = seed => { const g = D.runes.length ? D.runes.map(r => r.rune).join('') : MOI().glyphes || RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
+const ph = seed => { const g = MOI().chantier && MOI().prons[seed] ? [...MOI().prons[seed].split('|')[1]][0] : D.runes.length ? D.runes.map(r => r.rune).join('') : MOI().glyphes || RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
 const petit = m => m.petit || m.fichier;
@@ -244,7 +244,7 @@ document.addEventListener('click', e => {
 
 /* ---------- Leçon en étapes ---------- */
 /* Qui est qui : les personnages d'une leçon, rangés par famille */
-const NOMS_GR = { Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals', Ennead: 'The Ennead', Aesir: 'Aesir', Vanir: 'Vanir', Dwarf: 'Dwarves' };
+const NOMS_GR = { Other: 'Others', Primordial: 'Primordials', Hero: 'Heroes', Mortal: 'Mortals', Ennead: 'The Ennead', Aesir: 'Aesir', Vanir: 'Vanir', Dwarf: 'Dwarves', Yokai: 'Yokai', 'Animal kami': 'Animal kami', 'Force of nature': 'Forces of nature', 'Spirit of the dead': 'Spirits of the dead', 'Noble child': 'Noble children', 'Family of the sun': 'Family of the sun', 'Family of the sea': 'Family of the sea', 'God of luck': 'Gods of luck', 'Being of the sky': 'Beings of the sky', 'Ruler or warrior': 'Rulers and warriors' };
 const nomGr = x => NOMS_GR[x] || x + 's';
 function quiEstQui(l) {
   const gr = new Map();
