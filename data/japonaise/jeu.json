@@ -29,7 +29,80 @@
   "Ruler or warrior",
   "Mortal"
  ],
- "boss": [],
+ "boss": [
+  {
+   "id": "izanami",
+   "chapitre": 1,
+   "nom": "Izanami",
+   "sous": "The Queen of Yomi",
+   "perso": "izanami",
+   "titre": "Closer of the Pass",
+   "cri": "I asked for one thing only: do not look at me. A thousand lights go out every day. Will you be one of them?"
+  },
+  {
+   "id": "orochi",
+   "chapitre": 2,
+   "nom": "Yamata no Orochi",
+   "sous": "The Serpent with Eight Heads",
+   "perso": "orochi",
+   "titre": "Serpent Cutter",
+   "cri": "We have eaten seven sisters. Eight heads can ask eight questions. Did you at least bring something to drink?"
+  },
+  {
+   "id": "white-boar-of-ibuki",
+   "chapitre": 3,
+   "nom": "The White Boar of Ibuki",
+   "sous": "The God of the Mountain",
+   "perso": "white-boar-of-ibuki",
+   "titre": "Walker in the Hail",
+   "cri": "You left your sword behind, and you think that I am only a messenger. Say my name wrong once more."
+  },
+  {
+   "id": "tenjin",
+   "chapitre": 4,
+   "nom": "The Angry Tenjin",
+   "sous": "Thunder over the Palace",
+   "perso": "tenjin",
+   "titre": "Calmer of Thunder",
+   "cri": "They took my titles, my house and my plum tree. Speak to me with knowledge, not with excuses."
+  },
+  {
+   "id": "sojobo",
+   "chapitre": 5,
+   "nom": "Sojobo",
+   "sous": "The King of the Tengu",
+   "perso": "sojobo",
+   "titre": "Pupil of Mount Kurama",
+   "cri": "I taught a boy with a wooden sword, and he won a war. Proud people, I leave at the top of a tree. Which one are you?"
+  },
+  {
+   "id": "tomomori",
+   "chapitre": 6,
+   "nom": "Tomomori",
+   "sous": "The General under the Waves",
+   "perso": "tomomori",
+   "titre": "Voice for the Drowned",
+   "cri": "I have seen everything that there was to see. Come with me to the bottom, as I went there."
+  },
+  {
+   "id": "shuten-doji",
+   "chapitre": 7,
+   "nom": "Shuten-doji",
+   "sous": "The King of the Oni",
+   "perso": "shuten-doji",
+   "titre": "Conqueror of Mount Oe",
+   "cri": "Monks, again? The last ones lied to me and poured me a drink. There is no lie in the heart of a demon. Sit down!"
+  },
+  {
+   "id": "tamamo",
+   "chapitre": 0,
+   "nom": "Tamamo-no-Mae",
+   "sous": "Final Gate · The Fox with Nine Tails",
+   "perso": "tamamo",
+   "titre": "Breaker of the Killing Stone",
+   "cri": "I was a queen in India, a queen in China and a lady in Kyoto. Nobody ever asked me a question that I could not answer. Your turn."
+  }
+ ],
  "textes": {
   "sur": "Japanese mythology",
   "h1": "Learn the myths of ancient Japan",
@@ -52,10 +125,19 @@
   "ecrireTitre": "",
   "ecrireIntro": "",
   "runesNote": "",
-  "finalCond": "",
-  "gatesDesc": "",
+  "finalCond": "Defeat Tamamo-no-Mae at the final gate",
+  "gatesDesc": "Boss fights against Orochi, Sojobo, Tamamo and more",
   "sources": "<p>The oldest myths of Japan come from two books written for the imperial court. They do not always agree. The app's rule: <strong>when versions differ, follow the Kojiki and say so when the other book tells it differently.</strong></p><h2>Texts used</h2><ul><li><strong>The Kojiki</strong>, \"Record of Ancient Matters\" (712), translated by B. H. Chamberlain (1882).</li><li><strong>The Nihon Shoki</strong>, \"Chronicles of Japan\" (720), translated by W. G. Aston (1896).</li><li><strong>The Tale of the Bamboo Cutter</strong> (around 900), translated by F. V. Dickins.</li></ul><h2>Collectors of tales</h2><ul><li><strong>Lafcadio Hearn</strong>, Glimpses of Unfamiliar Japan (1894) and Kwaidan (1904).</li><li><strong>A. B. Mitford</strong>, Tales of Old Japan (1871).</li><li><strong>F. Hadland Davis</strong>, Myths and Legends of Japan (1912).</li><li><strong>M. Anesaki</strong>, Japanese Mythology (1928).</li></ul><p>These books are old. For dates, shrines and what historians think today, we checked the articles of Wikipedia in 2026.</p>",
-  "modules": {}
+  "modules": {
+   "parcours": "perso:izanagi",
+   "histoires": "perso:kaguya",
+   "carte": "perso:watatsumi",
+   "personnages": "perso:amaterasu",
+   "qsj": "perso:nurarihyon",
+   "revision": "perso:omoikane",
+   "frise": "perso:jimmu",
+   "jeux": "perso:orochi"
+  }
  },
  "carte": {},
  "familles": {
@@ -77,5 +159,27 @@
   "Ghost": "Dead people who cannot leave this world, because of a strong feeling.",
   "Ruler or warrior": "Princes, emperors and samurai. Some really lived, and their sheets say so.",
   "Mortal": "Ordinary people of the stories. One of them, Tenjin, became a kami after his death."
+ },
+ "tuiles": {
+  "qui-a-dit": "img/kami/hitokotonushi.webp",
+  "ou-est-ce": "img/kami/yatagarasu.webp",
+  "talents": "img/kami/ishikoridome.webp",
+  "boutique": "img/kami/inari.webp",
+  "cartes": "img/kami/ebisu.webp",
+  "reliques": "img/kami/takemikazuchi.webp",
+  "succes": "img/kami/daikoku.webp",
+  "expedition": "img/kami/momotaro.webp",
+  "fin": "img/kami/amaterasu.webp",
+  "defi": "img/kami/susanoo.webp",
+  "duel": "img/kami/yoshitsune.webp",
+  "survie": "img/kami/raiko.webp",
+  "chronologie": "img/kami/urashima.webp",
+  "tour": "img/kami/tengu.webp",
+  "qui": "img/kami/nurarihyon.webp",
+  "glossaire": "img/kami/kuebiko.webp",
+  "arbre": "img/kami/izanagi.webp",
+  "etude": "img/kami/abe-no-seimei.webp",
+  "vitrine": "img/kami/benzaiten.webp",
+  "toutes": "img/kami/okuninushi.webp"
  }
 }

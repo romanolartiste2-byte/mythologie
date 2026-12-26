@@ -720,5 +720,598 @@
    "pron": "NEE-chee-ren",
    "sens": "He taught people to repeat the name of the Lotus Sutra as a prayer. His school still exists."
   }
- ]
+ ],
+ "suites": [
+  {
+   "titre": "The birth of the islands",
+   "lien": "lecon-islands",
+   "etapes": [
+    "Izanagi and Izanami stand on the bridge of Heaven",
+    "They stir the sea with a jewelled spear",
+    "Drops of salt make the first island",
+    "They walk around a great pillar and marry",
+    "The eight islands of Japan are born"
+   ]
+  },
+  {
+   "titre": "Into Yomi and back",
+   "lien": "lecon-yomi",
+   "etapes": [
+    "The birth of the fire god kills Izanami",
+    "Izanagi goes down to the land of the dead",
+    "He breaks a tooth from his comb and makes a light",
+    "He sees her body, and he runs",
+    "He throws three peaches at the army of Yomi",
+    "He closes the way with a great rock"
+   ]
+  },
+  {
+   "titre": "The sun in the cave",
+   "lien": "lecon-rock-cave",
+   "etapes": [
+    "A skinned horse falls into the weaving hall",
+    "Amaterasu closes the door of the cave",
+    "The gods meet on the river bed of Heaven",
+    "They hang a mirror and jewels on a tree",
+    "Uzume dances, and all the gods laugh",
+    "A strong hand pulls the sun out"
+   ]
+  },
+  {
+   "titre": "Eight heads, eight jars",
+   "lien": "lecon-serpent",
+   "etapes": [
+    "Susanoo meets an old couple in tears",
+    "He turns their daughter into a comb",
+    "Eight jars of strong sake are set out",
+    "The serpent drinks and falls asleep",
+    "He cuts it up and finds a sword in its tail"
+   ]
+  },
+  {
+   "titre": "The hare without skin",
+   "lien": "lecon-white-hare",
+   "etapes": [
+    "A hare counts a row of sea beasts to cross the water",
+    "He laughs at them, and they tear off his fur",
+    "The elder brothers tell him to wash in the sea",
+    "Okuninushi tells him to use fresh water and cattails",
+    "The hare says who will win the princess"
+   ]
+  },
+  {
+   "titre": "Heaven asks for the land",
+   "lien": "lecon-giving-the-land",
+   "etapes": [
+    "Heaven sends messengers who never come back",
+    "Takemikazuchi sits on the point of his sword",
+    "The son of Okuninushi agrees and hides",
+    "Another son fights, loses and flees to a lake",
+    "Okuninushi gives up the land for a great shrine"
+   ]
+  },
+  {
+   "titre": "The brothers and the hook",
+   "lien": "lecon-lost-hook",
+   "etapes": [
+    "Two brothers exchange their tools",
+    "The younger one loses the hook of the elder",
+    "He goes down to the palace of the sea god",
+    "He marries the daughter of the sea god",
+    "The hook is found in the throat of a fish",
+    "Two jewels command the tide"
+   ]
+  },
+  {
+   "titre": "The last journey of Yamato Takeru",
+   "lien": "lecon-yamato-takeru",
+   "etapes": [
+    "He kills two chiefs, dressed as a girl",
+    "His aunt gives him a sword and a bag",
+    "He cuts the burning grass around him",
+    "His wife jumps into the sea to calm it",
+    "He meets a white boar on Mount Ibuki",
+    "He dies and becomes a white bird"
+   ]
+  },
+  {
+   "titre": "How Tenjin became a god",
+   "lien": "lecon-tenjin",
+   "etapes": [
+    "Michizane rises to a high office at court",
+    "He is sent far away to Kyushu",
+    "He dies there, far from his plum tree",
+    "Lightning strikes the palace",
+    "The court builds a shrine and prays to him"
+   ]
+  },
+  {
+   "titre": "The bridge of the arm",
+   "lien": "lecon-oni",
+   "etapes": [
+    "An oni attacks Tsuna in the night",
+    "He cuts off its arm",
+    "He locks the arm in a box",
+    "An old woman asks to see it",
+    "She takes the arm and flies away"
+   ]
+  },
+  {
+   "titre": "Hoichi without ears",
+   "lien": "lecon-hoichi",
+   "etapes": [
+    "A blind musician sings of a sea battle",
+    "A samurai calls him to a noble house every night",
+    "He is found alone among the graves",
+    "Holy words are painted on his whole body",
+    "The ghost sees only two ears, and takes them"
+   ]
+  },
+  {
+   "titre": "The oni of Mount Oe",
+   "lien": "lecon-raiko",
+   "etapes": [
+    "Young women disappear from Kyoto",
+    "Raiko and his men dress as mountain monks",
+    "They drink with the king of the oni",
+    "He falls asleep from their special sake",
+    "They cut off his head, and it still bites"
+   ]
+  },
+  {
+   "titre": "The princess of the moon",
+   "lien": "lecon-kaguya",
+   "etapes": [
+    "An old man finds a tiny girl in a bamboo",
+    "Five noble suitors get impossible tasks",
+    "Even the emperor asks for her hand",
+    "She weeps when she looks at the moon",
+    "The people of the moon take her home"
+   ]
+  },
+  {
+   "titre": "Three days under the sea",
+   "lien": "lecon-urashima",
+   "etapes": [
+    "A fisherman saves a turtle",
+    "He is brought to the palace of the sea",
+    "He becomes homesick and receives a box",
+    "In his village nobody knows him any more",
+    "He opens the box and turns old at once"
+   ]
+  },
+  {
+   "titre": "The boy from the peach",
+   "lien": "lecon-momotaro",
+   "etapes": [
+    "A giant peach floats down the river",
+    "A boy jumps out of it",
+    "He sets out with dumplings at his belt",
+    "A dog, a monkey and a pheasant join him",
+    "They beat the oni on their island"
+   ]
+  }
+ ],
+ "ordre": {
+  "moon-and-food": [
+   "The sun sends her brother, the moon, down to the Earth.",
+   "Ukemochi makes a feast with food from her own mouth.",
+   "The moon is disgusted and kills her with his sword.",
+   "The sun is angry, and they live apart from then on.",
+   "Rice, millet and beans are found on the body of the goddess."
+  ],
+  "oath-of-children": [
+   "Susanoo climbs to Heaven to say goodbye.",
+   "His sister waits for him with a bow and arrows.",
+   "They chew a sword and jewels, and children are born.",
+   "Susanoo says that he has won, and goes mad with joy.",
+   "A horse falls through the roof, and the sun hides in a cave."
+  ],
+  "first-trees": [
+   "Susanoo comes down to the Earth after his crimes.",
+   "He sees that there is no wood to build ships.",
+   "He pulls out his hairs, and they become trees.",
+   "He tells each tree what it will be used for.",
+   "His three children sow seeds until the mountains are green."
+  ],
+  "princess-of-koshi": [
+   "Okuninushi travels at night to a princess in the north.",
+   "He sings in front of her closed door until the birds call.",
+   "She answers with a song, and opens the next night.",
+   "At home he is ready to leave his jealous first wife.",
+   "Suseri sings to him with a cup of sake, and he stays."
+  ],
+  "red-thread-miwa": [
+   "A noble stranger visits a girl every night.",
+   "Her parents ask how she can expect a child.",
+   "She sticks a needle and a long thread in his robe.",
+   "The thread leads to the shrine of Mount Miwa.",
+   "Years later, a descendant of the pair ends a great sickness."
+  ],
+  "snake-comb-box": [
+   "Momoso asks to see her husband by daylight.",
+   "He says that he will be in her comb box.",
+   "She opens the box and finds a small snake.",
+   "He is ashamed and walks through the air to his mountain.",
+   "She dies, and people and gods build her tomb."
+  ],
+  "land-pulling": [
+   "Omitsuno finds his land of Izumo too narrow.",
+   "He looks over the sea for land that is left over.",
+   "He cuts off a piece with a wide spade.",
+   "He pulls it home with a rope: “Come, land!”",
+   "After the fourth piece he plants his stick and sighs."
+  ],
+  "friend-mistaken": [
+   "Heaven sends Ame-no-Wakahiko to prepare its conquest.",
+   "He marries on Earth and forgets his mission.",
+   "His own arrow comes back from Heaven and kills him.",
+   "Birds do the work at his funeral.",
+   "A friend who looks just like him destroys the funeral house."
+  ],
+  "spring-and-autumn": [
+   "Autumn bets that his brother cannot win the goddess.",
+   "Their mother weaves clothes out of wisteria.",
+   "The clothes and the bow burst into purple flowers.",
+   "Spring marries the goddess, but Autumn does not pay.",
+   "A curse makes Autumn ill for eight years."
+  ],
+  "sahohime": [
+   "A prince asks his sister to kill the emperor.",
+   "Her tears fall on the face of her sleeping husband.",
+   "The emperor wakes and tells her a strange dream.",
+   "She joins her brother in his fort of rice bales.",
+   "The soldiers save the child, but she stays in the fire."
+  ],
+  "silent-prince": [
+   "A prince grows a long beard and never speaks.",
+   "A swan crosses the sky, and he makes a sound.",
+   "A god speaks to the emperor in a dream.",
+   "The prince prays in Izumo and says his first words.",
+   "He runs away from a wife who is a snake."
+  ],
+  "tajimamori": [
+   "The emperor wants a fruit from the land of Tokoyo.",
+   "Tajimamori travels for ten years and picks it.",
+   "He comes home and hears that the emperor is dead.",
+   "He gives half of the branches to the empress.",
+   "He takes the other half to the grave and dies there."
+  ],
+  "first-sumo": [
+   "Kuehaya shouts that nobody is as strong as he is.",
+   "Nomi no Sukune is called from Izumo and beats him.",
+   "The empress dies, and the emperor asks what to do.",
+   "Potters come from Izumo to work with clay.",
+   "Clay figures stand around the tomb instead of living people."
+  ],
+  "jingu": [
+   "A god promises a rich land through the mouth of the empress.",
+   "The emperor laughs at the god and dies in the dark.",
+   "The empress ties up her hair and leads the ships.",
+   "All the fish carry the fleet over the sea.",
+   "Her son is born when she is back in Japan."
+  ],
+  "red-jewel-wife": [
+   "A ray of the sun touches a sleeping girl.",
+   "She gives birth to a red jewel.",
+   "A prince of Silla gets the stone, and it becomes a woman.",
+   "He grows proud and shouts at his wife.",
+   "She sails to Japan, and he never finds her again."
+  ],
+  "smoke-of-nintoku": [
+   "The emperor sees no smoke above the roofs.",
+   "He stops all taxes for three years.",
+   "Rain falls into his own palace.",
+   "Smoke rises everywhere, and he calls himself rich.",
+   "The people come by themselves to build a new palace."
+  ],
+  "akaiko": [
+   "The emperor meets a girl who is washing clothes.",
+   "He tells her to wait, because he will send for her.",
+   "She waits for eighty years.",
+   "She goes to the palace with a hundred tables of gifts.",
+   "He is ashamed and gives her a song."
+  ],
+  "hidden-princes": [
+   "A prince is shot by his own cousin while hunting.",
+   "His two sons flee and look after cows.",
+   "The two servants must dance at a feast.",
+   "The younger one sings who they really are.",
+   "The governor falls off his seat and weeps."
+  ],
+  "one-word-god": [
+   "The emperor climbs a mountain with a hundred men.",
+   "He sees a group that looks exactly like his own.",
+   "Both sides put arrows on their bows.",
+   "The stranger says his name: he is the god of the mountain.",
+   "The emperor offers him his sword and the clothes of his men."
+  ],
+  "feather-robe": [
+   "A fisherman finds a shining robe on a pine tree.",
+   "A maiden of Heaven asks him to give it back.",
+   "The flowers in her hair wither.",
+   "He asks for a dance before he gives it to her.",
+   "She dances and rises over Mount Fuji."
+  ],
+  "takasago-pines": [
+   "A priest stops at a bay in spring.",
+   "An old couple sweep the needles under a pine.",
+   "They explain that distance does not matter to two hearts.",
+   "They say that they are the spirits of the two pines.",
+   "The priest follows them to Sumiyoshi under the moon."
+  ],
+  "cherry-of-sixteenth": [
+   "A samurai loses all his children and loves only one tree.",
+   "One summer the cherry tree dies.",
+   "His neighbours plant a young tree to comfort him.",
+   "He bows to the dead tree in the snow.",
+   "He gives his life for it, and it blooms in winter."
+  ],
+  "grateful-foxes": [
+   "Three boys catch a fox cub.",
+   "A man buys the cub and lets it go.",
+   "His own son falls ill and needs the liver of a fox.",
+   "A stranger brings a small jar and takes no money.",
+   "The mother fox tells him the truth in a dream."
+  ],
+  "foxes-wedding": [
+   "A young white fox wants to marry.",
+   "The two families exchange presents and polite speeches.",
+   "The bride travels in the rain while the sun shines.",
+   "Little foxes are born, and their grandfather plays with them.",
+   "The whole family goes to thank Inari."
+  ],
+  "benten-dragon": [
+   "A dragon with five heads eats the children of a village.",
+   "An island rises out of the sea, and a goddess comes.",
+   "The dragon asks her to marry him, and she says no.",
+   "He promises to change and keeps his word.",
+   "He grows old and becomes a hill."
+  ],
+  "somin-shorai": [
+   "A traveller asks a rich man for a bed and is sent away.",
+   "The poor brother gives him millet and a seat of straw.",
+   "The guest comes back years later with eight sons.",
+   "The daughter puts on a ring of reeds.",
+   "A sickness kills everyone in the rich house except her."
+  ],
+  "goblins-and-lump": [
+   "A storm drives an old man into a hollow tree.",
+   "A hundred goblins sit down and make a fire.",
+   "He cannot stop himself, and he dances with them.",
+   "They take the lump from his cheek so that he will return.",
+   "His neighbour dances badly and goes home with two lumps."
+  ],
+  "kuzunoha": [
+   "A young man saves a white fox from hunters.",
+   "A woman looks after his wounds and becomes his wife.",
+   "Their son sees the tip of a white tail.",
+   "She writes a poem on the paper door and leaves.",
+   "In the forest she gives the boy a gift."
+  ],
+  "tea-kettle": [
+   "A kettle on the fire grows a head and a tail.",
+   "The monks sell it to a tinker for twenty coins.",
+   "At night he sees it walk on four furry legs.",
+   "It dances on a rope in his theatre.",
+   "The rich tinker brings it back to the temple."
+  ],
+  "click-clack": [
+   "A kind old woman unties a tanuki, and it kills her.",
+   "A hare promises to make it pay.",
+   "The wood on its back burns at Click-Clack Mountain.",
+   "The hare gives it an ointment of hot pepper.",
+   "Its boat of mud breaks up on the lake."
+  ],
+  "nabeshima-cat": [
+   "A big cat kills the lady O Toyo and takes her shape.",
+   "The prince grows pale, and his guards fall asleep.",
+   "A simple soldier is allowed to join the watch.",
+   "He stays awake with a knife in his own leg.",
+   "He goes to her room, and the cat flees over the roof."
+  ],
+  "mujina": [
+   "A merchant hurries up a dark slope.",
+   "He sees a woman who is weeping by the moat.",
+   "She turns round, and she has no face.",
+   "He runs to the lantern of a noodle seller.",
+   "The seller strokes his own face, and it is empty too."
+  ],
+  "boy-who-drew-cats": [
+   "Parents bring their youngest boy to a temple.",
+   "He is sent away because he draws cats everywhere.",
+   "He paints cats on the screens of an empty temple.",
+   "He sleeps in a small cupboard and hears a fight.",
+   "In the morning a giant rat lies dead."
+  ],
+  "rokurokubi": [
+   "A priest follows a woodcutter to his hut.",
+   "He finds five bodies without heads.",
+   "He throws one of the bodies out of the window.",
+   "The flying heads attack him in the garden.",
+   "A judge looks at the neck and believes him."
+  ],
+  "jikininki": [
+   "A priest loses his way and meets an old hermit.",
+   "In the village a man has just died.",
+   "He stays alone with the body and prays.",
+   "A dark Shape comes in and eats the dead man.",
+   "The hermit admits what he is and asks for prayers."
+  ],
+  "peony-lantern": [
+   "Two young people meet once and fall in love.",
+   "He hears that she has died.",
+   "At the festival of the dead she comes with a lantern.",
+   "Holy paper keeps the ghosts out of the house.",
+   "A servant takes one paper away for a hundred pieces of gold."
+  ],
+  "o-tei": [
+   "A dying girl promises to be born again.",
+   "He writes a promise and seals it.",
+   "He marries, and he loses his whole family.",
+   "At a hot spring a girl brings him his supper.",
+   "She says her old name, faints and forgets everything."
+  ],
+  "mandarin-ducks": [
+   "A hungry hunter shoots one of two ducks.",
+   "He takes the bird home and cooks it.",
+   "A weeping woman comes to him in a dream.",
+   "The female duck swims straight towards him.",
+   "She dies before his eyes, and he becomes a priest."
+  ],
+  "mirror-and-bell": [
+   "A woman gives her mirror to make a bell, and regrets it.",
+   "Only one mirror does not melt.",
+   "She leaves a letter that promises riches, and she dies.",
+   "Crowds ring the bell day and night to break it.",
+   "The priests roll the bell into a swamp."
+  ],
+  "diplomacy": [
+   "A man who is about to die promises revenge.",
+   "The samurai asks him for a sign.",
+   "The head jumps up and bites a stone.",
+   "The servants see ghosts everywhere for months.",
+   "The master explains why nothing will happen."
+  ],
+  "milk-cherry": [
+   "A rich couple pray for a child, and a girl is born.",
+   "At fifteen she falls very ill.",
+   "Her nurse prays for twenty-one days.",
+   "The girl is healthy, and the nurse lies dying.",
+   "A cherry tree is planted in the garden of the temple."
+  ],
+  "dead-secret": [
+   "A young mother dies, and her little boy sees her upstairs.",
+   "Her clothes are given to the temple.",
+   "She comes back and looks at the empty chest.",
+   "A priest finds a letter under the paper of a drawer.",
+   "He promises to burn it, and she smiles."
+  ],
+  "futon-of-tottori": [
+   "A guest hears the voices of children in his blanket.",
+   "The innkeeper lies down under it himself.",
+   "He goes from shop to shop to find where it came from.",
+   "He learns how two brothers froze in the snow.",
+   "He gives the blanket to the temple, and it is silent."
+  ],
+  "willow-wife": [
+   "A samurai finds a hut beside three willows in the snow.",
+   "He and the daughter answer each other with poems.",
+   "A lord takes her, then lets the pair marry.",
+   "After five years she cries out: her tree is being cut.",
+   "He comes back and finds three stumps."
+  ],
+  "akinosuke": [
+   "A man falls asleep under his cedar tree.",
+   "A king gives him his daughter as his wife.",
+   "He rules an island for twenty-three years.",
+   "His wife dies, and a ship takes him away.",
+   "He digs under the tree and finds a kingdom of ants."
+  ],
+  "white-butterfly": [
+   "An old man who never married falls ill.",
+   "A white butterfly sits down on his pillow.",
+   "His nephew chases it into the cemetery.",
+   "It disappears at the grave of a girl.",
+   "His mother explains who the girl was."
+  ],
+  "dojoji-bell": [
+   "A young monk promises to come back, and lies.",
+   "She runs after him along the road.",
+   "In the river she becomes a serpent that spits fire.",
+   "The monks hide him under the great bell.",
+   "The serpent winds itself around the bell and burns him."
+  ],
+  "long-sleeves": [
+   "A girl sees a beautiful young man in the crowd.",
+   "She has a robe made like his, and dies of longing.",
+   "The robe is sold again and again, and each girl dies.",
+   "The priest throws the robe into a fire.",
+   "The burning sleeves fly to the roof, and the city burns."
+  ],
+  "bag-of-rice": [
+   "A warrior climbs over a huge serpent on a bridge.",
+   "The Dragon King asks him for help.",
+   "Two balls of fire come down the mountain.",
+   "His last arrow, wet with spittle, kills the centipede.",
+   "He is given a bag of rice that is never empty."
+  ],
+  "golden-boy": [
+   "A woman lives on a mountain with her strong little son.",
+   "He wrestles with the bear and gives out rice cakes.",
+   "He pushes over a tree to make a bridge.",
+   "Raiko sees him and asks his mother for the boy.",
+   "He becomes one of the Four Kings."
+  ],
+  "fan-target": [
+   "A girl in a boat fixes a fan to a pole.",
+   "The general calls a small young archer.",
+   "He rides into the sea and closes his eyes to pray.",
+   "His arrow cuts the fan above the rivet.",
+   "Friends and enemies cheer together."
+  ],
+  "shizuka": [
+   "A dancer flees into the snowy mountains with her lover.",
+   "They part, and she is robbed and caught.",
+   "She must dance before the lord of Kamakura.",
+   "She sings of the man that he is hunting.",
+   "His wife defends her, and he gives her a robe."
+  ],
+  "ghosts-at-sea": [
+   "Yoshitsune comes to a bay to flee by ship.",
+   "Shizuka dances for him one last time.",
+   "The wind rises, and the waves grow as high as houses.",
+   "The dead of the Taira stand on the water.",
+   "Benkei prays until the tide takes the ghost away."
+  ],
+  "benkei-bell": [
+   "Benkei takes down the bell of Miidera at night.",
+   "He carries it over the mountain with a lantern.",
+   "He empties a huge pot of soup.",
+   "The bell sobs that it wants to go home.",
+   "He kicks it down into the valley."
+  ],
+  "forty-seven": [
+   "A young lord draws his sword in the castle and must die.",
+   "His first man drinks and seems to forget his duty.",
+   "On a snowy night his men attack the house.",
+   "They lay the head of the enemy on the grave.",
+   "They wait for their sentence and die with honour."
+  ],
+  "jellyfish": [
+   "The queen of the sea falls ill.",
+   "The jellyfish is sent to fetch a monkey.",
+   "On the way it tells the monkey the whole plan.",
+   "The monkey says that his liver is hanging on a tree.",
+   "The king has the jellyfish beaten until it has no bones."
+  ],
+  "tongue-cut-sparrow": [
+   "A sparrow eats the starch, and the wife cuts out its tongue.",
+   "The old man looks for his bird in the mountains.",
+   "The sparrows give a feast and let him choose a basket.",
+   "He takes the light one and finds gold at home.",
+   "His wife takes the heavy one, and monsters jump out."
+  ],
+  "blossom-old-man": [
+   "A white dog barks and shows where gold lies.",
+   "The neighbour kills the dog.",
+   "A mortar made from the tree turns rice into gold.",
+   "The ashes of the mortar make a dead tree bloom.",
+   "The neighbour throws ashes into the eyes of a prince."
+  ],
+  "ape-and-crab": [
+   "A crab changes her rice cake for a seed.",
+   "The tree grows, but she cannot climb it.",
+   "The monkey throws hard green fruit at her.",
+   "A bee, a chestnut and a mortar hide in his house.",
+   "The mortar jumps down on the monkey."
+  ],
+  "one-inch-boy": [
+   "An old couple pray for a child, even a tiny one.",
+   "He rows to the capital in a rice bowl.",
+   "A minister takes him into his house.",
+   "An oni swallows him, and he fights inside.",
+   "A magic hammer makes him as tall as a man."
+  ]
+ }
 }

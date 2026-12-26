@@ -52,7 +52,7 @@
     "s": 1
    },
    {
-    "q": "What do the first three gods do after they appear?",
+    "q": "What do the first three gods of the Kojiki do after they appear?",
     "choix": [
      "They hide, and nobody sees them",
      "They fight over the sky",
@@ -76,7 +76,7 @@
     "s": 3
    },
    {
-    "q": "How does the Nihon Shoki describe the beginning?",
+    "q": "How does the Nihon Shoki describe the beginning of the world?",
     "choix": [
      "A god cuts the sky with a sword",
      "A bird drops a stone in the sea",
@@ -171,7 +171,7 @@
     "s": 2
    },
    {
-    "q": "How do the older gods find out what went wrong?",
+    "q": "How do the older gods find out what went wrong with the first child of Izanagi and Izanami?",
     "choix": [
      "They use divination",
      "They ask the sea",
@@ -183,7 +183,7 @@
     "s": 3
    },
    {
-    "q": "Which great island of today is missing from the list?",
+    "q": "Which great island of Japan is missing from the eight islands of the myth?",
     "choix": [
      "Honshu",
      "Shikoku",
@@ -265,7 +265,7 @@
     "s": 1
    },
    {
-    "q": "What does Izanagi use as a torch?",
+    "q": "What does Izanagi use as a torch in Yomi?",
     "choix": [
      "A tooth of his comb",
      "A burning arrow",
@@ -301,7 +301,7 @@
     "s": 3
    },
    {
-    "q": "What does Izanagi answer when she promises 1,000 deaths a day?",
+    "q": "What does Izanagi answer when Izanami promises 1,000 deaths a day?",
     "choix": [
      "1,500 births a day",
      "A war against Yomi",
@@ -385,7 +385,7 @@
     "s": 2
    },
    {
-    "q": "Why does Susanoo weep?",
+    "q": "Why does Susanoo weep, instead of ruling the sea?",
     "choix": [
      "He wants to go to his mother's land",
      "He has lost his sword",
@@ -409,7 +409,7 @@
     "s": 4
    },
    {
-    "q": "What do the brother and sister use to make children?",
+    "q": "What do Amaterasu and Susanoo use to make children in their oath?",
     "choix": [
      "Clay and river water",
      "Two peaches",
@@ -470,7 +470,7 @@
   ],
   "quiz": [
    {
-    "q": "Why is Susanoo's first attack so serious?",
+    "q": "Why is it so serious that Susanoo breaks the rice fields of Heaven?",
     "choix": [
      "He burns the shrine of Ise",
      "He steals the moon",
@@ -494,7 +494,7 @@
     "s": 2
    },
    {
-    "q": "Why do the gods laugh?",
+    "q": "Why do the gods laugh in front of the cave of the sun?",
     "choix": [
      "Susanoo falls into the river",
      "The rooster sings badly",
@@ -506,7 +506,7 @@
     "s": 3
    },
    {
-    "q": "What does Amaterasu see when she opens the door?",
+    "q": "What does Amaterasu see when she opens the door of the cave?",
     "choix": [
      "Her brother asking for pardon",
      "Her own face in a mirror",
@@ -518,7 +518,7 @@
     "s": 4
    },
    {
-    "q": "Who pulls her out?",
+    "q": "Who pulls Amaterasu out of the cave?",
     "choix": [
      "Tajikarao, the strongest god",
      "Uzume, the dancer",
@@ -577,7 +577,7 @@
   ],
   "quiz": [
    {
-    "q": "How does Susanoo know that people live up the river?",
+    "q": "In Izumo, how does Susanoo know that people live up the river?",
     "choix": [
      "He hears a drum",
      "He sees chopsticks floating",
@@ -589,7 +589,7 @@
     "s": 1
    },
    {
-    "q": "What does he do with Kushinada before the fight?",
+    "q": "What does Susanoo do with Kushinada before he fights the serpent?",
     "choix": [
      "He hides her in a cave",
      "He sends her to Heaven",
@@ -601,7 +601,7 @@
     "s": 2
    },
    {
-    "q": "How does Susanoo beat the serpent?",
+    "q": "How does Susanoo beat the serpent with eight heads?",
     "choix": [
      "He makes it drunk with sake",
      "He blinds it with a mirror",
@@ -613,7 +613,7 @@
     "s": 3
    },
    {
-    "q": "What is hidden in the tail?",
+    "q": "What is hidden in the tail of the serpent Orochi?",
     "choix": [
      "The jewel of the tides",
      "A golden mirror",
@@ -625,7 +625,7 @@
     "s": 4
    },
    {
-    "q": "What do many people see in the serpent?",
+    "q": "What do many people see in the serpent Orochi today?",
     "choix": [
      "A chain of volcanoes",
      "A foreign army",
@@ -692,7 +692,7 @@
     "s": 1
    },
    {
-    "q": "How did the hare cross the sea?",
+    "q": "How did the white hare cross the sea?",
     "choix": [
      "On the backs of the wani",
      "In a small boat",
@@ -704,7 +704,7 @@
     "s": 2
    },
    {
-    "q": "What heals the hare?",
+    "q": "What heals the white hare?",
     "choix": [
      "Salt water and wind",
      "The song of a princess",
@@ -716,7 +716,7 @@
     "s": 3
    },
    {
-    "q": "What does the hare tell Okuninushi?",
+    "q": "What does the white hare tell Okuninushi?",
     "choix": [
      "He will die at sea",
      "The princess will choose him",
@@ -728,7 +728,7 @@
     "s": 3
    },
    {
-    "q": "What is the \"red boar\" that the brothers send down?",
+    "q": "What is the \"red boar\" that the brothers of Okuninushi send down the mountain?",
     "choix": [
      "A burning rock",
      "A real boar",
@@ -785,7 +785,7 @@
   ],
   "quiz": [
    {
-    "q": "What does Susanoo call the young visitor?",
+    "q": "What does Susanoo call young Okuninushi when he arrives?",
     "choix": [
      "The Thief of the Koto",
      "The Ugly Man of the Reed Plains",
@@ -797,7 +797,7 @@
     "s": 1
    },
    {
-    "q": "How does he survive the snakes?",
+    "q": "How does Okuninushi survive the room of snakes?",
     "choix": [
      "He sings until morning",
      "He puts them to sleep with sake",
@@ -809,7 +809,7 @@
     "s": 2
    },
    {
-    "q": "Who saves him from the fire on the moor?",
+    "q": "Who saves Okuninushi from the fire on the moor?",
     "choix": [
      "A mouse",
      "The white hare",
@@ -821,7 +821,7 @@
     "s": 2
    },
    {
-    "q": "Why can Susanoo not catch them at once?",
+    "q": "Why can Susanoo not catch Okuninushi and Suseri at once?",
     "choix": [
      "He has lost his sword",
      "He is afraid of the sea",
@@ -833,7 +833,7 @@
     "s": 4
    },
    {
-    "q": "What does Susanoo shout at the end?",
+    "q": "What does Susanoo shout when Okuninushi runs away with his daughter?",
     "choix": [
      "A curse on their children",
      "A cry for his mother",
@@ -894,7 +894,7 @@
   ],
   "quiz": [
    {
-    "q": "How does Suseri stop her husband from leaving?",
+    "q": "How does Suseri stop Okuninushi from leaving?",
     "choix": [
      "She hides his horse",
      "She calls her father",
@@ -906,7 +906,7 @@
     "s": 1
    },
    {
-    "q": "Who knows the name of the tiny god?",
+    "q": "Who knows the name of the tiny god Sukunabikona?",
     "choix": [
      "Kuebiko, the scarecrow",
      "The toad",
@@ -918,7 +918,7 @@
     "s": 2
    },
    {
-    "q": "How did Kamimusubi lose this child?",
+    "q": "How did Kamimusubi lose the tiny god Sukunabikona?",
     "choix": [
      "He was stolen by a bird",
      "He was sold for rice",
@@ -930,7 +930,7 @@
     "s": 3
    },
    {
-    "q": "What do the two gods teach people?",
+    "q": "What do Okuninushi and Sukunabikona teach people?",
     "choix": [
      "To make swords",
      "To heal, and to protect their fields",
@@ -1027,7 +1027,7 @@
     "s": 1
    },
    {
-    "q": "Where does Takemikazuchi sit?",
+    "q": "Where does Takemikazuchi sit when he asks for the land?",
     "choix": [
      "On the point of his sword",
      "On the back of a bird",
@@ -1120,7 +1120,7 @@
     "s": 1
    },
    {
-    "q": "Who goes to speak to the stranger at the crossroads?",
+    "q": "Who goes to speak to the stranger at the crossroads of Heaven?",
     "choix": [
      "Uzume",
      "Tajikarao",
@@ -1132,7 +1132,7 @@
     "s": 2
    },
    {
-    "q": "What are the three treasures?",
+    "q": "What are the three treasures of the emperors?",
     "choix": [
      "A cup, a bow and a crown",
      "A bell, a fan and a scroll",
@@ -1156,7 +1156,7 @@
     "s": 4
    },
    {
-    "q": "Why does the sea cucumber have a strange mouth?",
+    "q": "In the Kojiki, why does the sea cucumber have a strange mouth?",
     "choix": [
      "Uzume cut it because it did not answer",
      "It bit a sword",
@@ -1229,7 +1229,7 @@
     "s": 1
    },
    {
-    "q": "What would Iwanaga have given to his children?",
+    "q": "What would Iwanaga have given to the children of Ninigi?",
     "choix": [
      "The gift of flying",
      "Power over fire",
@@ -1241,7 +1241,7 @@
     "s": 2
    },
    {
-    "q": "How does Konohanasakuya prove that she told the truth?",
+    "q": "How does Konohanasakuya prove to Ninigi that she told the truth?",
     "choix": [
      "She gives birth in a burning hall",
      "She walks on the sea",
@@ -1253,7 +1253,7 @@
     "s": 3
    },
    {
-    "q": "Which mountain is hers today?",
+    "q": "Which mountain belongs to Konohanasakuya today?",
     "choix": [
      "Mount Miwa",
      "Takachiho",
@@ -1265,7 +1265,7 @@
     "s": 4
    },
    {
-    "q": "Which flower do people usually see in her name?",
+    "q": "Which flower do people usually see in the name Konohanasakuya?",
     "choix": [
      "The lotus",
      "The iris",
@@ -1323,7 +1323,7 @@
   "histoires": [],
   "quiz": [
    {
-    "q": "Which brother is the hunter?",
+    "q": "Hoori and Hoderi are brothers. Which one is the hunter?",
     "choix": [
      "Hoderi, the elder",
      "Watatsumi",
@@ -1347,7 +1347,7 @@
     "s": 1
    },
    {
-    "q": "Where is the lost hook?",
+    "q": "Where is the lost hook of Hoori in the end?",
     "choix": [
      "In the well of the palace",
      "Under the boat",
@@ -1359,7 +1359,7 @@
     "s": 3
    },
    {
-    "q": "What do the two jewels do?",
+    "q": "What do the two jewels of the sea god do?",
     "choix": [
      "They call the wind and the rain",
      "They make the tide rise and fall",
@@ -1371,7 +1371,7 @@
     "s": 3
    },
    {
-    "q": "What does Hoori see when he looks?",
+    "q": "What does Hoori see when he looks at his wife giving birth?",
     "choix": [
      "A great sea monster",
      "An empty hut",
@@ -1428,7 +1428,7 @@
   "histoires": [],
   "quiz": [
    {
-    "q": "What do historians think of the date 660 BC?",
+    "q": "What do historians think of the date 660 BC for the first emperor?",
     "choix": [
      "It is proved by a tomb",
      "It is a legend, calculated much later",
@@ -1440,7 +1440,7 @@
     "s": 1
    },
    {
-    "q": "What mistake does Itsuse see?",
+    "q": "What mistake does Itsuse, the brother of Jimmu, see?",
     "choix": [
      "They forgot their boats",
      "They ate the food of the dead",
@@ -1476,7 +1476,7 @@
     "s": 3
    },
    {
-    "q": "What blinds the enemy soldiers?",
+    "q": "What blinds the enemies of Jimmu?",
     "choix": [
      "A wall of fire",
      "The mirror of Amaterasu",
@@ -1542,7 +1542,7 @@
   ],
   "quiz": [
    {
-    "q": "Why does the emperor send his son away?",
+    "q": "Why does the emperor send his son Yamato Takeru away?",
     "choix": [
      "He wants to give him land",
      "His son asks for it",
@@ -1554,7 +1554,7 @@
     "s": 1
    },
    {
-    "q": "How does he get close to the Kumaso chiefs?",
+    "q": "How does Yamato Takeru get close to the Kumaso chiefs?",
     "choix": [
      "Dressed as a girl",
      "Hidden in a barrel",
@@ -1578,7 +1578,7 @@
     "s": 3
    },
    {
-    "q": "What mistake does he make on mount Ibuki?",
+    "q": "What mistake does Yamato Takeru make on mount Ibuki?",
     "choix": [
      "He sleeps under a tree",
      "He takes the god for a messenger",
@@ -1590,7 +1590,7 @@
     "s": 4
    },
    {
-    "q": "What comes out of his tomb?",
+    "q": "What comes out of the tomb of Yamato Takeru?",
     "choix": [
      "A white bird",
      "A golden sword",
@@ -1674,7 +1674,7 @@
     "s": 1
    },
    {
-    "q": "What does the straw rope recall?",
+    "q": "What does the straw rope of a shrine recall?",
     "choix": [
      "The rope behind Amaterasu at the cave",
      "The rope that tied the serpent",
@@ -1686,7 +1686,7 @@
     "s": 2
    },
    {
-    "q": "What is the shintai?",
+    "q": "What is the shintai of a shrine?",
     "choix": [
      "The dance of a priest",
      "The money of the visitors",
@@ -1698,7 +1698,7 @@
     "s": 3
    },
    {
-    "q": "What happens at Ise every twenty years?",
+    "q": "What happens at the shrine of Ise every twenty years?",
     "choix": [
      "The emperor changes his name",
      "The forest is cut down",
@@ -1793,7 +1793,7 @@
     "s": 2
    },
    {
-    "q": "What are the white foxes?",
+    "q": "What are the white foxes of Inari?",
     "choix": [
      "The children of Inari",
      "The messengers of Inari",
@@ -1871,7 +1871,7 @@
     "s": 1
    },
    {
-    "q": "What does he say goodbye to before his exile?",
+    "q": "What does Michizane, the future Tenjin, say goodbye to before his exile?",
     "choix": [
      "A white horse",
      "The emperor's daughter",
@@ -1895,7 +1895,7 @@
     "s": 3
    },
    {
-    "q": "What happened in 930?",
+    "q": "What happened at the palace of Kyoto in 930?",
     "choix": [
      "The capital was moved",
      "Michizane came home",
@@ -1907,7 +1907,7 @@
     "s": 3
    },
    {
-    "q": "How did the court deal with the angry spirit?",
+    "q": "How did the court deal with the angry spirit of Michizane?",
     "choix": [
      "It burned his books",
      "It sent an army to Kyushu",
@@ -1971,7 +1971,7 @@
   ],
   "quiz": [
    {
-    "q": "Which of the seven comes from Japan?",
+    "q": "Which of the Seven Gods of Luck comes from Japan?",
     "choix": [
      "Hotei",
      "Bishamon",
@@ -1995,7 +1995,7 @@
     "s": 2
    },
    {
-    "q": "Who is the only woman of the group?",
+    "q": "Who is the only woman of the Seven Gods of Luck?",
     "choix": [
      "Amaterasu",
      "Uzume",
@@ -2308,7 +2308,7 @@
     "s": 1
    },
    {
-    "q": "How can you beat it politely?",
+    "q": "How can you beat a kappa politely?",
     "choix": [
      "Bow, so that it bows back",
      "Sing it a lullaby",
@@ -2320,7 +2320,7 @@
     "s": 3
    },
    {
-    "q": "What does it teach a family to get its arm back?",
+    "q": "What does the kappa teach a family to get its arm back?",
     "choix": [
      "How to breathe under water",
      "How to make swords",
@@ -2531,7 +2531,7 @@
     "s": 3
    },
    {
-    "q": "How does the oni get its arm back?",
+    "q": "How does the oni get its arm back from Tsuna?",
     "choix": [
      "It breaks the wall",
      "It offers gold",
@@ -2644,7 +2644,7 @@
     "s": 2
    },
    {
-    "q": "What does the tanuki turn into in the famous tale?",
+    "q": "What does the tanuki turn into in the tale of the temple Morinji?",
     "choix": [
      "A bridge",
      "A tea kettle",
@@ -2735,7 +2735,7 @@
     "s": 1
    },
    {
-    "q": "Why does the pale woman buy sweets each night?",
+    "q": "In the ghost story, why does the pale woman buy sweets each night?",
     "choix": [
      "To trick the shopkeeper",
      "To offer them to a fox",
@@ -2747,7 +2747,7 @@
     "s": 1
    },
    {
-    "q": "Why is the ghost dressed in white?",
+    "q": "Why is a Japanese ghost dressed in white?",
     "choix": [
      "The dead were dressed in white",
      "White is the colour of snow",
@@ -2771,7 +2771,7 @@
     "s": 3
    },
    {
-    "q": "Where does Oiwa come from?",
+    "q": "Where does the ghost Oiwa come from?",
     "choix": [
      "The Kojiki",
      "A Chinese book",
@@ -2832,7 +2832,7 @@
   ],
   "quiz": [
    {
-    "q": "Who wrote down this version?",
+    "q": "Who wrote down the best known story of the snow woman?",
     "choix": [
      "Toriyama Sekien",
      "Sugawara no Michizane",
@@ -2844,7 +2844,7 @@
     "s": 1
    },
    {
-    "q": "How does the woman kill Mosaku?",
+    "q": "How does the snow woman kill Mosaku?",
     "choix": [
      "With her breath",
      "With a knife of ice",
@@ -2856,7 +2856,7 @@
     "s": 1
    },
    {
-    "q": "What does she forbid Minokichi to do?",
+    "q": "What does the snow woman forbid Minokichi to do?",
     "choix": [
      "To cross the river",
      "To marry",
@@ -2880,7 +2880,7 @@
     "s": 3
    },
    {
-    "q": "Why does she not kill him at the end?",
+    "q": "Why does the snow woman not kill Minokichi at the end?",
     "choix": [
      "Because of their children",
      "Because spring has come",
@@ -2937,7 +2937,7 @@
   "histoires": [],
   "quiz": [
    {
-    "q": "What protects the young nobleman?",
+    "q": "What protects the young nobleman from the night parade of a hundred demons?",
     "choix": [
      "His sword",
      "A sacred text sewn into his robe",
@@ -2961,7 +2961,7 @@
     "s": 2
    },
    {
-    "q": "Why are the old tools angry?",
+    "q": "Why are the old tools that become spirits angry?",
     "choix": [
      "They were thrown away after long service",
      "They were painted red",
@@ -2985,7 +2985,7 @@
     "s": 3
    },
    {
-    "q": "What ends the parade?",
+    "q": "What ends the night parade of a hundred demons?",
     "choix": [
      "A storm",
      "The bell of a temple",
@@ -3064,7 +3064,7 @@
     "s": 1
    },
    {
-    "q": "Where do the servants find him?",
+    "q": "Where do the servants find Hoichi at night?",
     "choix": [
      "On a ship",
      "In the palace of a lord",
@@ -3076,7 +3076,7 @@
     "s": 3
    },
    {
-    "q": "Why can the ghost see his ears?",
+    "q": "Why can the ghost see the ears of Hoichi?",
     "choix": [
      "They were shining",
      "The text was not written on them",
@@ -3166,7 +3166,7 @@
     "s": 1
    },
    {
-    "q": "Who discovers where the women are?",
+    "q": "Who discovers where the stolen women of Kyoto are?",
     "choix": [
      "Kintaro",
      "A fox",
@@ -3178,7 +3178,7 @@
     "s": 2
    },
    {
-    "q": "What is special about the sake of the old men?",
+    "q": "What is special about the sake that three old men give to Raiko?",
     "choix": [
      "It is good for humans and poison for demons",
      "It makes you invisible",
@@ -3190,7 +3190,7 @@
     "s": 3
    },
    {
-    "q": "What does the demon's head do?",
+    "q": "What does the head of Shuten-doji do after it is cut off?",
     "choix": [
      "It sings",
      "It turns to gold",
@@ -3306,7 +3306,7 @@
     "s": 3
    },
    {
-    "q": "How does Benkei convince the guards?",
+    "q": "How does Benkei convince the guards at the barrier?",
     "choix": [
      "He pays them with gold",
      "He beats his own master",
@@ -3378,7 +3378,7 @@
   "histoires": [],
   "quiz": [
    {
-    "q": "Where does the old man find the girl?",
+    "q": "Where does the old man find Kaguya?",
     "choix": [
      "In a peach",
      "In a shining bamboo",
@@ -3390,7 +3390,7 @@
     "s": 1
    },
    {
-    "q": "How is the second lord found out?",
+    "q": "How is the second lord who wants to marry Kaguya found out?",
     "choix": [
      "The branch burns",
      "A dragon speaks",
@@ -3402,7 +3402,7 @@
     "s": 2
    },
    {
-    "q": "How does she test the robe of the fire rat?",
+    "q": "How does Kaguya test the robe of the fire rat?",
     "choix": [
      "She puts it in the fire",
      "She washes it",
@@ -3414,7 +3414,7 @@
     "s": 2
    },
    {
-    "q": "What does the robe of feathers do?",
+    "q": "What does the robe of feathers do to Kaguya?",
     "choix": [
      "It makes her a bird",
      "It protects her from arrows",
@@ -3426,7 +3426,7 @@
     "s": 4
    },
    {
-    "q": "What does the emperor do with the medicine?",
+    "q": "What does the emperor do with the medicine of long life?",
     "choix": [
      "He drinks it",
      "He gives it to the old man",
@@ -3495,7 +3495,7 @@
     "s": 1
    },
    {
-    "q": "What is strange about the palace?",
+    "q": "What is strange about the palace under the sea?",
     "choix": [
      "Each side has a different season",
      "It is upside down",
@@ -3507,7 +3507,7 @@
     "s": 1
    },
    {
-    "q": "How much time has passed on land?",
+    "q": "How much time has passed on land when Urashima comes home?",
     "choix": [
      "Three days",
      "Thirty years",
@@ -3519,7 +3519,7 @@
     "s": 2
    },
    {
-    "q": "What was in the box?",
+    "q": "What was in the box of Urashima?",
     "choix": [
      "Gold and jewels",
      "His own age",
@@ -3531,7 +3531,7 @@
     "s": 3
    },
    {
-    "q": "Who is the turtle in the oldest version?",
+    "q": "Who is the turtle in the oldest version of Urashima?",
     "choix": [
      "The princess herself",
      "The king of the sea",
@@ -3593,7 +3593,7 @@
   ],
   "quiz": [
    {
-    "q": "How was the boy born in the oldest printed versions?",
+    "q": "How was Momotaro born in the oldest printed versions?",
     "choix": [
      "He fell from the moon",
      "The old couple ate the peach and became young",
@@ -3605,7 +3605,7 @@
     "s": 1
    },
    {
-    "q": "What does he give to the three animals?",
+    "q": "What does Momotaro give to the three animals?",
     "choix": [
      "Slices of peach",
      "Gold coins",
@@ -3617,7 +3617,7 @@
     "s": 2
    },
    {
-    "q": "Why is it special that the dog and the monkey walk together?",
+    "q": "Why is it special that the dog and the monkey of Momotaro walk together?",
     "choix": [
      "They are supposed to hate each other",
      "They cannot swim",
@@ -3629,7 +3629,7 @@
     "s": 2
    },
    {
-    "q": "What does the pheasant do in the attack?",
+    "q": "What does the pheasant do in the attack on the island of the oni?",
     "choix": [
      "It opens the gate",
      "It sings them to sleep",
@@ -3641,7 +3641,7 @@
     "s": 3
    },
    {
-    "q": "What did Akutagawa change in 1924?",
+    "q": "What did Akutagawa change in the story of Momotaro in 1924?",
     "choix": [
      "He made Momotaro a girl",
      "He moved it to the moon",
