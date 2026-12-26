@@ -15,14 +15,14 @@ const FX_AIR = {
   or: { c: ['#fff3c0', '#f0c75a', '#c9922e'], n: 16, vx: .008, vy: -.03, b: .012 },
 };
 const FX_DE = {
-  feu: 'sekhmet ammit surt chimera typhon cerberus garm fafnir talos nidhogg kronos erinyes gigantes',
+  feu: 'heavenly-dog sekhmet ammit surt chimera typhon cerberus garm fafnir talos nidhogg kronos erinyes gigantes',
   neige: 'ymir thrym thjazi fenrir skoll-hati utgarda-loki icelands-guardians',
-  mer: 'nun maga undying-serpent jormungand scylla-charybdis lyngbakr hafgufa trojan-sea-monster',
-  brume: 'apophis shezmu hydra medusa python glam mara thanatos lejre-beast thora-serpent grafvitnir-snakes ladon sphinx',
+  mer: 'nun maga undying-serpent jormungand scylla-charybdis lyngbakr hafgufa trojan-sea-monster umibozu jewel-dragon wani ningyo',
+  brume: 'apophis shezmu hydra medusa python glam mara thanatos lejre-beast thora-serpent grafvitnir-snakes ladon sphinx nue tsuchigumo skeleton-of-soma eight-thunders',
 };
 const airDe = id => Object.keys(FX_DE).find(k => FX_DE[k].split(' ').includes(id.replace('-reborn', ''))) || 'or';
 /* Souplesse : les serpents ondulent, les bêtes un peu, les géants de pierre presque pas */
-const SOUPLE = { jormungand: 2.6, python: 2.6, hydra: 2.4, ladon: 2.4, medusa: 1.2, typhon: 1.1, 'grafvitnir-snakes': 2.6, 'thora-serpent': 2.4, 'trojan-sea-monster': 2.2, 'scylla-charybdis': 1.6, fafnir: 1.4, 'nidhogg-reborn': 1.5, lyngbakr: .8, chimera: .9, cerberus: .8, erinyes: .8, 'icelands-guardians': .6, thjazi: .8, harpies: .8, talos: .15, mokkurkalfi: .2, hafgufa: .3, njord: .25, hermes: .25, thoth: .25, inari: .25, apophis: 2.6, 'undying-serpent': 2.6, maga: 1.1, nun: 1.2, 'serpent-of-the-ka': 2.4, 'winged-snakes': 1.6, 'many-faced-serpent': 2, 'gate-serpent-flame-face': 2.2, nehebkau: .8, 'long-necked-beasts': 1, 'great-cat-of-heliopolis': .6, 'gengen-wer': .4, 'tutu-of-kellis': .5, set: .5, shezmu: .4 };
+const SOUPLE = { nue: .6, 'giant-centipede': 1.1, tsuchigumo: .7, nurikabe: .15, umibozu: 1, namazu: .8, 'skeleton-of-soma': .3, mikaboshi: .3, 'heavenly-dog': 1.2, 'jewel-dragon': 2.2, wani: 1.5, 'eight-thunders': .5, 'room-of-snakes': 1.8, ningyo: 1.2, jormungand: 2.6, python: 2.6, hydra: 2.4, ladon: 2.4, medusa: 1.2, typhon: 1.1, 'grafvitnir-snakes': 2.6, 'thora-serpent': 2.4, 'trojan-sea-monster': 2.2, 'scylla-charybdis': 1.6, fafnir: 1.4, 'nidhogg-reborn': 1.5, lyngbakr: .8, chimera: .9, cerberus: .8, erinyes: .8, 'icelands-guardians': .6, thjazi: .8, harpies: .8, talos: .15, mokkurkalfi: .2, hafgufa: .3, njord: .25, hermes: .25, thoth: .25, inari: .25, apophis: 2.6, 'undying-serpent': 2.6, maga: 1.1, nun: 1.2, 'serpent-of-the-ka': 2.4, 'winged-snakes': 1.6, 'many-faced-serpent': 2, 'gate-serpent-flame-face': 2.2, nehebkau: .8, 'long-necked-beasts': 1, 'great-cat-of-heliopolis': .6, 'gengen-wer': .4, 'tutu-of-kellis': .5, set: .5, shezmu: .4 };
 
 const GL_V = `attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x,1.-a.y);gl_Position=vec4(a*2.-1.,0.,1.);}`;
 const GL_F = `precision highp float;varying vec2 v;uniform sampler2D x;uniform vec2 T,A,O,C,K;uniform float t,m,s,e,h,z,cl;
