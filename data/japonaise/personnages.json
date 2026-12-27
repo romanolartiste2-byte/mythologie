@@ -965,8 +965,8 @@
   "role": "The son of Amaterasu, who sent his own son in his place",
   "resume": "**Oshihomimi** was born from the jewels of **Amaterasu**, during her contest with Susanoo. The goddess decided that he would rule the Earth.\n\nHe went as far as the Floating Bridge of Heaven, looked down, and found the land very noisy. Later, when all was ready, he asked to send his newborn son **Ninigi** instead. Through him, the emperors claimed to descend from the sun.",
   "attributs": [],
-  "pere": "amaterasu",
-  "mere": null,
+  "pere": null,
+  "mere": "amaterasu",
   "conjoints": [],
   "enfants": [
    "ninigi"
