@@ -152,6 +152,7 @@ h2.orn::after,.chapitre h2::after{content:"";flex:1;height:1px;background:linear
 .banniere>*{grid-area:1/1}
 .ban-img{border-radius:0}
 .ban-img img{width:100%;height:min(70vh,560px);object-fit:cover;border-radius:0}
+.ban-img.entiere{position:relative;overflow:hidden;isolation:isolate}.ban-img.entiere::before{content:'';position:absolute;inset:-40px;z-index:-1;background:var(--im) center/cover;filter:blur(22px) brightness(.45) saturate(1.1)}.ban-img.entiere img{object-fit:contain;object-position:50% 0}
 .banniere:not(.nue)::after{content:"";grid-area:1/1;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(var(--fdrgb),.5) 0%,rgba(var(--fdrgb),0) 20%,rgba(var(--fdrgb),.15) 34%,rgba(var(--fdrgb),.88) 64%,var(--bg) 100%)}
 .ban-txt{position:relative;z-index:1;align-self:end;padding:24px 24px 6px;pointer-events:none}
 .ban-txt a{pointer-events:auto}

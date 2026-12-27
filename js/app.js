@@ -49,17 +49,19 @@ const TEINTES = {
 };
 const teinte = m => { if (!m.nb) return ''; m.t ??= Object.keys(TEINTES).find(t => TEINTES[t].split(' ').some(id => D.medias.images[id] === m)) || 'or'; return ` class="nb t-${m.t}"`; };
 function thumb(key) { if (key === 'boutique') return tuile(key); const m = media(key), k = !m && MOI().chantier && String(key).startsWith('perso:') && key.slice(6); if (k && k !== MARCHAND().perso && MOI().chantier.portraits.includes(k)) return `<img class="px" src="img/kami/${esc(k)}.webp" alt="" loading="lazy" decoding="async">`; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>` : ph(key); }
+const leg = m => D.medias.legende ? `${esc(m.alt)} · ` : ''; // titres de livres peu parlants : on dit d'abord ce que montre l'image
 function figure(key, cls = '') {
   const m = media(key); if (!m) return '';
   return `<figure class="${cls}"><button class="zoom" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 860px"` : ''} alt="${esc(m.alt || m.titre)}" loading="lazy" decoding="async"${teinte(m)}${m.largeur ? ` width="${esc(m.largeur)}" height="${esc(m.hauteur)}"` : ''}></button>
-  <figcaption>${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, ${esc(m.ou || 'Wikimedia Commons')}</a></figcaption></figure>`;
+  <figcaption>${leg(m)}${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, ${esc(m.ou || 'Wikimedia Commons')}</a></figcaption></figure>`;
 }
 function banniere(key, tete) {
   const m = media(key);
   if (!m) return `<header class="banniere nue"><div class="ban-txt">${tete}</div></header>`;
-  return `<header class="banniere"><button class="zoom ban-img" data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"${teinte(m)}></button>
+  const ent = D.medias.legende && m.largeur < m.hauteur * 1.25; // image en hauteur : montrée entière sur un fond flou
+  return `<header class="banniere"><button class="zoom ban-img${ent ? ' entiere' : ''}"${ent ? ` style="--im:url('${esc(new URL(petit(m), document.baseURI).href)}')"` : ''} data-zoom="${esc(m.fichier)}" data-alt="${esc(m.alt || m.titre)}" aria-label="Enlarge image: ${esc(m.titre)}"><img src="${esc(petit(m))}"${m.petit ? ` srcset="${esc(m.petit)} 800w, ${esc(m.fichier)} ${esc(m.largeur || 1920)}w" sizes="(max-width: 900px) 100vw, 1100px"` : ''} alt="${esc(m.alt || m.titre)}" decoding="async"${teinte(m)}></button>
   <div class="ban-txt">${tete}</div></header>
-  <p class="credit">${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, ${esc(m.ou || 'Wikimedia Commons')}</a> · tap the image to enlarge</p>`;
+  <p class="credit">${leg(m)}${esc(m.titre)}${m.auteur && !m.titre.includes(m.auteur.split(' ').pop()) ? ' · ' + esc(m.auteur) : ''} · <a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(m.licence)}, ${esc(m.ou || 'Wikimedia Commons')}</a> · tap the image to enlarge</p>`;
 }
 const SVG = d => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICO = { wiki: SVG('<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>'), texte: SVG('<path d="M6 3h11l3 3v15H6z"/><path d="M9 9h8M9 13h8M9 17h5"/>'), musee: SVG('<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-6 10 6z"/>'), article: SVG('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>') };
@@ -561,7 +563,7 @@ function vPerso(id) {
     ${f.conjoints.length ? `<span class="lab">${f.conjoints.length > 1 ? 'Partners' : 'Partner'}: on the right</span>` : ''}
     ${f.enfants.length ? `<span class="fl">│</span><span class="lab">Children</span><div class="rang">${f.enfants.map(x => node(x)).join('')}</div>` : ''}</div>` : '';
   return `<a class="retour" href="#personnages">← Gods and creatures</a>
-  <div class="fiche"><div>${figure('perso:' + p.id) || grandPx(p.id, 'Pixel art drawn for this app. An original design.') || ph(p.id)}</div><div>
+  <div class="fiche"><div>${figure('perso:' + p.id) || grandPx(p.id, 'Pixel art drawn for this app. An original design.') || ph(p.id)}${media('art:' + p.id) ? `<h3>In old art</h3>${figure('art:' + p.id)}` : ''}</div><div>
     <div class="av-tete">${avatarVif(p.id, 'grand')}<div><p class="meta">${esc(p.groupe)}</p><h1>${esc(p.nom)}</h1>${pronHTML(p)}</div></div>
     ${p.autres_noms?.length ? `<p class="meta">Also known as: ${p.autres_noms.map(esc).join(', ')}</p>` : ''}
     <p><strong>${esc(p.role)}</strong></p>${resumeP(p)}
