@@ -1047,3 +1047,7 @@ html:is([data-mytho=grecque],[data-mytho=japonaise]) .btn:not(.sec){color:#fff8e
 [data-mytho] :is(h2.orn,.chapitre h2)::after{height:10px;background:var(--frise) 0 0/var(--frise-l) 10px repeat-x;-webkit-mask:linear-gradient(90deg,#000 30%,transparent);mask:linear-gradient(90deg,#000 30%,transparent)}
 
 img:where(.blanc){filter:brightness(.74)}
+
+/* Sagas : le visage reste visible au-dessus du titre */
+.sagas .carte{min-height:340px}.sagas .carte>img{height:68%;object-position:50% 12%}.sagas .carte::before{background:linear-gradient(180deg,rgba(var(--fdrgb),0) 38%,rgba(var(--fdrgb),1) 68%)}
+@media (max-width:760px){.sagas .carte{min-height:290px}.sagas .carte>img{height:60%}.sagas .carte::before{background:linear-gradient(180deg,rgba(var(--fdrgb),0) 34%,rgba(var(--fdrgb),1) 60%)}}

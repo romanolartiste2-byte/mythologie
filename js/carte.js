@@ -284,7 +284,7 @@ function nuage(c) {
 
 /* ----- Épopées : suivre un héros, deviner ses choix ----- */
 function vEpopees() {
-  return `<a class="retour" href="#jeux">← Games</a><h1>Sagas</h1><p>Walk beside a hero, place after place. At each stop, guess what they do. The story never changes, but good guesses win their favour.</p><div class="grille">${D.epopees.map(q => { const s = S.epo[q.id], r = S.epoRun?.id === q.id; return `<a class="carte" href="#epopee-${q.id}">${thumb(q.img)}<div><h3>${esc(q.nom)}</h3><p>${esc(q.sous)}</p><span class="badge">${r ? `In progress · ${S.epoRun.i + 1}/${q.e.length}` : s ? `Best: ${s}/${q.e.length}` : `${q.e.length} steps`}</span></div></a>`; }).join('')}</div>`;
+  return `<a class="retour" href="#jeux">← Games</a><h1>Sagas</h1><p>Walk beside a hero, place after place. At each stop, guess what they do. The story never changes, but good guesses win their favour.</p><div class="grille sagas">${D.epopees.map(q => { const s = S.epo[q.id], r = S.epoRun?.id === q.id; return `<a class="carte" href="#epopee-${q.id}">${thumb(q.img)}<div><h3>${esc(q.nom)}</h3><p>${esc(q.sous)}</p><span class="badge">${r ? `In progress · ${S.epoRun.i + 1}/${q.e.length}` : s ? `Best: ${s}/${q.e.length}` : `${q.e.length} steps`}</span></div></a>`; }).join('')}</div>`;
 }
 function debutQ(c) {
   const q = c.q; c.v = { id: q.id, c: MOI().trace, e: q.e.map(e => ({ ...e, xy: lieuDe(c.p, e.l).xy })) }; c.pos = 0; tracer(c, c.v); tri(c);

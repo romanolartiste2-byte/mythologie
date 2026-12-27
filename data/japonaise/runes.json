@@ -1,1 +1,236 @@
-[]
+[
+ {
+  "rune": "天",
+  "nom": "heaven",
+  "son": "ten, ama",
+  "sens": "The high plain where the gods live is Takama-ga-hara. Its first sign is this one."
+ },
+ {
+  "rune": "島",
+  "nom": "island",
+  "son": "shima",
+  "sens": "A bird on a mountain. Japan was born as eight great islands."
+ },
+ {
+  "rune": "泉",
+  "nom": "spring",
+  "son": "izumi",
+  "sens": "Yomi, the land of the dead, is written with the signs for \"yellow\" and \"spring\"."
+ },
+ {
+  "rune": "日",
+  "nom": "sun, day",
+  "son": "hi, nichi",
+  "sens": "First sign of Nihon, the Japanese name of Japan: \"the origin of the sun\"."
+ },
+ {
+  "rune": "鏡",
+  "nom": "mirror",
+  "son": "kagami",
+  "sens": "The mirror of Amaterasu is one of the three treasures of the emperors."
+ },
+ {
+  "rune": "蛇",
+  "nom": "snake",
+  "son": "hebi, orochi",
+  "sens": "The left part means insects and small crawling animals. Orochi would disagree with \"small\"."
+ },
+ {
+  "rune": "兎",
+  "nom": "hare",
+  "son": "usagi",
+  "sens": "Two long ears at the top, and a small tail."
+ },
+ {
+  "rune": "根",
+  "nom": "root",
+  "son": "ne",
+  "sens": "Susanoo rules Ne-no-Kuni, the Land of Roots."
+ },
+ {
+  "rune": "国",
+  "nom": "country",
+  "son": "kuni",
+  "sens": "A treasure inside a border. The master of the land is Okuninushi."
+ },
+ {
+  "rune": "剣",
+  "nom": "sword",
+  "son": "tsurugi, ken",
+  "sens": "The straight sword with two edges, as in the oldest stories."
+ },
+ {
+  "rune": "孫",
+  "nom": "grandchild",
+  "son": "mago",
+  "sens": "Ninigi is the grandchild of the sun."
+ },
+ {
+  "rune": "花",
+  "nom": "flower",
+  "son": "hana",
+  "sens": "In Japan, when people say only \"the flower\", they often mean the cherry."
+ },
+ {
+  "rune": "海",
+  "nom": "sea",
+  "son": "umi",
+  "sens": "The three small strokes on the left are drops of water."
+ },
+ {
+  "rune": "烏",
+  "nom": "crow",
+  "son": "karasu",
+  "sens": "The sign for \"bird\" without one stroke: on a black bird, you cannot see the eye."
+ },
+ {
+  "rune": "旅",
+  "nom": "journey",
+  "son": "tabi",
+  "sens": "People who walk behind a flag."
+ },
+ {
+  "rune": "神",
+  "nom": "god",
+  "son": "kami, shin",
+  "sens": "First sign of Shinto, \"the way of the kami\"."
+ },
+ {
+  "rune": "狐",
+  "nom": "fox",
+  "son": "kitsune",
+  "sens": "The left part means a wild animal or a dog."
+ },
+ {
+  "rune": "雷",
+  "nom": "thunder",
+  "son": "kaminari",
+  "sens": "Rain above a rice field."
+ },
+ {
+  "rune": "福",
+  "nom": "good luck",
+  "son": "fuku",
+  "sens": "The seven gods in the boat are the Shichifukujin, the seven gods of good luck."
+ },
+ {
+  "rune": "祭",
+  "nom": "festival",
+  "son": "matsuri",
+  "sens": "A hand puts meat on an altar."
+ },
+ {
+  "rune": "妖",
+  "nom": "strange, bewitching",
+  "son": "yo",
+  "sens": "First sign of yokai."
+ },
+ {
+  "rune": "河",
+  "nom": "river",
+  "son": "kawa",
+  "sens": "First sign of kappa, \"the child of the river\"."
+ },
+ {
+  "rune": "山",
+  "nom": "mountain",
+  "son": "yama",
+  "sens": "Three peaks. One of the easiest signs, and the home of the tengu."
+ },
+ {
+  "rune": "鬼",
+  "nom": "demon",
+  "son": "oni",
+  "sens": "A figure with a great head. In China, the same sign means a ghost."
+ },
+ {
+  "rune": "猫",
+  "nom": "cat",
+  "son": "neko",
+  "sens": "The left part means an animal. The right part sounds like \"meow\" in Chinese."
+ },
+ {
+  "rune": "霊",
+  "nom": "spirit",
+  "son": "rei",
+  "sens": "Last sign of yurei, a ghost."
+ },
+ {
+  "rune": "雪",
+  "nom": "snow",
+  "son": "yuki",
+  "sens": "Rain, and a hand that can hold it."
+ },
+ {
+  "rune": "夜",
+  "nom": "night",
+  "son": "yoru",
+  "sens": "First sign of yako, \"to go by night\". The hundred demons do that."
+ },
+ {
+  "rune": "耳",
+  "nom": "ear",
+  "son": "mimi",
+  "sens": "A drawing of an ear. Hoichi forgot to cover his with the holy text."
+ },
+ {
+  "rune": "酒",
+  "nom": "rice wine",
+  "son": "sake",
+  "sens": "Drops of water beside a jar."
+ },
+ {
+  "rune": "橋",
+  "nom": "bridge",
+  "son": "hashi",
+  "sens": "The left part is a tree, because the first bridges were made of wood."
+ },
+ {
+  "rune": "月",
+  "nom": "moon, month",
+  "son": "tsuki",
+  "sens": "A crescent. Kaguya comes from there."
+ },
+ {
+  "rune": "亀",
+  "nom": "turtle",
+  "son": "kame",
+  "sens": "The shell is in the middle, and the tail is at the bottom."
+ },
+ {
+  "rune": "桃",
+  "nom": "peach",
+  "son": "momo",
+  "sens": "First sign of Momotaro. Peaches also drove the demons of Yomi away."
+ },
+ {
+  "rune": "話",
+  "nom": "story",
+  "son": "hanashi",
+  "sens": "Words, and a tongue to say them."
+ },
+ {
+  "rune": "道",
+  "nom": "way, road",
+  "son": "michi, to",
+  "sens": "Last sign of Shinto, \"the way of the kami\"."
+ },
+ {
+  "rune": "人",
+  "nom": "person",
+  "son": "hito",
+  "sens": "Somebody who walks. Two strokes are enough."
+ },
+ {
+  "rune": "心",
+  "nom": "heart, mind",
+  "son": "kokoro",
+  "sens": "In Japanese, one word for what you feel and what you think."
+ },
+ {
+  "rune": "力",
+  "nom": "strength",
+  "son": "chikara",
+  "sens": "Perhaps a drawing of a plough, and of the arm that pushes it."
+ }
+]

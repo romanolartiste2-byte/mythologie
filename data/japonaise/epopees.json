@@ -1,1 +1,674 @@
-[]
+[
+ {
+  "id": "okuninushi",
+  "nom": "Okuninushi: from bag carrier to master",
+  "sous": "Eighty brothers, one hare, one scary old god",
+  "p": "japan",
+  "img": "perso:okuninushi",
+  "intro": "You walk behind **Okuninushi**, the \"Master of the Great Land\". Nobody calls him that yet. For now he is just one brother in a very large family of gods, the one who carries the bags. All of them are going to the land of **Inaba**, to ask for the hand of a princess called **Yakami**. The story comes from the Kojiki, the oldest book of Japan, written in 712.",
+  "fin": "Okuninushi steps back behind the curtain of the world, and the family of the sun comes down to rule. But he keeps his great house at Izumo. People still go there today to ask him for a good marriage, and small stone hares watch them arrive.",
+  "source": "Kojiki, book 1, sections 21 to 28 and 32 (translated by B. H. Chamberlain, 1882)",
+  "e": [
+   {
+    "l": "inaba",
+    "titre": "The hare on the beach",
+    "t": "A hare without any fur lies on the sand and cries. He tricked the wani, sea monsters that were probably sharks, and one of them took his skin. Then your eighty brothers told him to bathe in the sea and lie down in the wind. Now it hurts even more.",
+    "q": "What does Okuninushi tell him to do?",
+    "c": [
+     "Wash in fresh water, then roll in cattail powder",
+     "Bathe in the sea again, but longer",
+     "Go back and apologise to the sharks"
+    ],
+    "r": "Cattails are tall river plants with brown heads, and their yellow powder was a real medicine. The fur grows back. The hare makes a promise: the princess will choose the one with the bag."
+   },
+   {
+    "l": "inaba",
+    "titre": "Eighty proposals",
+    "t": "The eighty brothers stand in front of Yakami in their best clothes. Each one is sure that he will win.",
+    "q": "What does she answer?",
+    "c": [
+     "She will marry the one who carries the bags",
+     "She will marry the best singer",
+     "She needs eighty days to think"
+    ],
+    "r": "The hare was right. The brothers do not take it well. In old Japanese, \"eighty\" often just means \"a great many\", but that is still a great many angry brothers."
+   },
+   {
+    "l": "daisen",
+    "titre": "The red boar",
+    "t": "On the road home you stop at Mount Tema, near the great Mount Daisen. \"There is a red boar on this mountain,\" say the brothers. \"We will chase it down. You catch it, or we kill you.\"",
+    "q": "What comes down the slope?",
+    "c": [
+     "A rock, heated until it is red",
+     "A real boar, painted red",
+     "The eldest brother in a fur coat"
+    ],
+    "r": "He catches it, and it burns him to death. His mother runs to Heaven for help, and two shell goddesses are sent, Cockle and Clam. Their medicine brings him back. The brothers then crush him inside a split tree, and his mother saves him a second time."
+   },
+   {
+    "l": "kumano",
+    "titre": "Arrows in the forest",
+    "t": "His mother sends him far away, to the land of Ki, the country of forests that includes Kumano. The brothers find him even here. Their arrows are already on the string.",
+    "q": "How does he escape?",
+    "c": [
+     "He slips through the fork of a tree and is gone",
+     "He hides in his own bag",
+     "He turns into a hare"
+    ],
+    "r": "Now he needs a place where they will not follow. \"Go to Susanoo,\" says a voice. The old text does not make clear if it is his mother or his host in Ki. Susanoo is the god of storms, and his own ancestor."
+   },
+   {
+    "l": "yomi",
+    "titre": "The guest room",
+    "t": "This slope is the door to the world below. The map stops here, but the road goes on, down to the Land of Roots. Suseri, the daughter of Susanoo, falls in love at the door. Her father gives the guest a bed in a room full of snakes.",
+    "q": "What does Suseri give her husband?",
+    "c": [
+     "A scarf to wave three times",
+     "A flute that makes snakes dance",
+     "A very long spoon, so that he can feed them from far away"
+    ],
+    "r": "The snakes become quiet, and he sleeps well. The next night it is centipedes and wasps, and there is a second scarf. It is a house with a lot of scarves."
+   },
+   {
+    "l": "yomi",
+    "titre": "The burning moor",
+    "t": "Susanoo shoots an arrow into a wide moor and sends him to look for it. Then he sets fire to the grass, all around. A mouse comes to Okuninushi.",
+    "q": "What does the mouse say?",
+    "c": [
+     "\"Inside it is hollow, outside it is narrow\"",
+     "\"Follow my tail, and do not look back until you can see the sea\"",
+     "\"Mice first\""
+    ],
+    "r": "He stamps on the ground, falls into a hole, and the fire passes over him. The mouse even brings the arrow. Her children bring its feathers in their mouths."
+   },
+   {
+    "l": "yomi",
+    "titre": "The old god's hair",
+    "t": "Susanoo lies down in his great hall and orders the young man to pick the lice from his hair. They are not lice. They are centipedes. Suseri quietly gives her husband some berries and some red clay. He chews them and spits.",
+    "q": "What does Susanoo believe?",
+    "c": [
+     "That he is biting the centipedes to death",
+     "That he is spitting blood and will soon be dead",
+     "That he does not like the cooking"
+    ],
+    "r": "The old god is touched. In his heart he begins to like this boy, and he falls asleep. That is a mistake."
+   },
+   {
+    "l": "yomi",
+    "titre": "The escape",
+    "t": "Okuninushi ties Susanoo's hair to the beams of the house. He blocks the door with an enormous rock. He takes his wife on his back, with the sword, the bow and the koto, a long instrument with strings.",
+    "q": "What wakes Susanoo?",
+    "c": [
+     "The sound of the koto when it touches a tree",
+     "A centipede in his ear",
+     "The mouse, who has changed sides"
+    ],
+    "r": "The whole earth rings. Susanoo jumps up and pulls down his own house, but he must free his hair first. He runs as far as this slope and shouts: beat your brothers, become the Master of the Great Land, make my daughter your first wife, you rascal! It is a blessing, more or less."
+   },
+   {
+    "l": "koshi",
+    "titre": "The closed door",
+    "t": "He has beaten his brothers and begun to make the land. He has also begun to look at other princesses. He rides to far Koshi, in the north, and sings all night in front of the door of the wise Nunakawa. It stays closed.",
+    "q": "What makes him angry?",
+    "c": [
+     "The birds, because they announce the morning",
+     "The princess, because she sings better than he does",
+     "The neighbours, who ask him to sing something else"
+    ],
+    "r": "He would like to beat the birds until they stop. From behind the door she asks him in a song to spare them. She opens the next night."
+   },
+   {
+    "l": "izumo",
+    "titre": "One foot in the stirrup",
+    "t": "Back at home in Izumo, Suseri is jealous and unhappy. He has had enough. He has one hand on the saddle and one foot in the stirrup.",
+    "q": "What stops him?",
+    "c": [
+     "She brings him a cup of sake and sings to him",
+     "She has tied his hair to the horse",
+     "Her father arrives with snakes"
+    ],
+    "r": "Sake is rice wine. \"You are a man,\" she sings, \"and you have a wife on every beach. I have no man but you.\" He gets down, and they drink with their arms around each other's necks."
+   },
+   {
+    "l": "mihocape",
+    "titre": "The smallest visitor",
+    "t": "At Cape Miho a tiny god arrives on the waves, in a boat made from a pod. You ask for his name. He says nothing. The toad knows who will know.",
+    "q": "Who can tell his name?",
+    "c": [
+     "The scarecrow in the rice fields",
+     "The oldest fisherman of the cape",
+     "The white hare"
+    ],
+    "r": "The scarecrow is called Kuebiko. He cannot walk, but he knows everything under the sky. The tiny god is Sukunabikona. Together they make the land, and the Nihon Shoki, the second oldest book, adds that they teach people to heal and to protect the fields."
+   },
+   {
+    "l": "miwa",
+    "titre": "A light on the sea",
+    "t": "One day Sukunabikona leaves for Tokoyo, the land beyond the sea where nobody grows old. \"How can I do this alone?\" says Okuninushi. Then a light comes over the water, with a god in it. He offers to help.",
+    "q": "What does he want in return?",
+    "c": [
+     "To be worshipped on a mountain in Yamato",
+     "Half of the land, the good half",
+     "A boat made from a bigger pod"
+    ],
+    "r": "Yamato is the land around Nara, and the mountain is Miwa. The people who pray there still turn to the mountain itself. The Nihon Shoki says that this god was the lucky side of Okuninushi's own soul. He had asked himself for help, and he said yes."
+   },
+   {
+    "l": "izumo",
+    "titre": "The price of a country",
+    "t": "The land is finished, and Heaven wants it. The god of thunder, Takemikazuchi, sits on the point of his sword in the sea near Izumo and asks for an answer. One son of Okuninushi says yes. Another one tries to fight, and runs away as far as Lake Suwa.",
+    "q": "What does Okuninushi ask for?",
+    "c": [
+     "A house with pillars as high as Heaven",
+     "Seven days to pack his bags",
+     "The sword on which the god of thunder is sitting"
+    ],
+    "r": "This is the great shrine of Izumo. It is a good ending for someone who began with the luggage of eighty other people."
+   }
+  ]
+ },
+ {
+  "id": "jimmu",
+  "nom": "Jimmu: the march to the east",
+  "sous": "Four brothers leave, one arrives",
+  "p": "japan",
+  "img": "perso:jimmu",
+  "intro": "You take an oar beside **Jimmu**, the youngest of four brothers. The goddess of the sun, **Amaterasu**, is the ancestor of their family. They live on the island of Kyushu, in the south-west, and they are about to leave it. This is a legend, told in the two oldest books of Japan, the Kojiki and the Nihon Shoki. When they do not agree, you will hear both.",
+  "fin": "Jimmu rules from his palace at Kashihara, and tradition calls him the first emperor of Japan. The old books give the date of 660 BC. Historians do not believe it: it was calculated many centuries later. But every year, on the 11th of February, the whole country has a day off because of him.",
+  "source": "Kojiki, book 2, sections 44 to 51 (translated by B. H. Chamberlain, 1882); Nihon Shoki, book 3 (translated by W. G. Aston, 1896)",
+  "e": [
+   {
+    "l": "takachiho",
+    "titre": "The family meeting",
+    "t": "The palace of Takachiho, on Kyushu. The family of the sun has lived here since Ninigi, the grandson of Amaterasu, came down from Heaven. That was more than 1,792,470 years ago, says the Nihon Shoki, which likes to be exact. The brothers hold a meeting.",
+    "q": "Why do they want to leave?",
+    "c": [
+     "To find a better place to rule from",
+     "The volcano has destroyed the palace",
+     "They must find a lost fish hook"
+    ],
+    "r": "\"Let us go east,\" they say. The Nihon Shoki adds that an old god of the sea has told them about a fair land there, with blue mountains all around it. The one with the lost hook was their grandfather."
+   },
+   {
+    "l": "iyo",
+    "titre": "The man on the water",
+    "t": "In the fast sea between Kyushu and the land of Iyo, a stranger comes towards the ships. He is fishing, and he waves his arms like wings.",
+    "q": "What is he sitting on, in the Kojiki?",
+    "c": [
+     "The back of a turtle",
+     "A floating door",
+     "Two sharks, who are not happy about it"
+    ],
+    "r": "\"Do you know the way by sea?\" \"I know it well.\" They hold out a pole to him and pull him on board, and he becomes their pilot. In the Nihon Shoki he has an ordinary boat. The Kojiki puts this meeting later, after the stop in Kibi."
+   },
+   {
+    "l": "kibitsu",
+    "titre": "A short stop",
+    "t": "The ships reach Kibi, on the Inland Sea. The brothers build a palace, repair the ships and collect food.",
+    "q": "How long do they stay here, in the Kojiki?",
+    "c": [
+     "Eight years",
+     "Eight days",
+     "Until the first snow, because rice does not travel well in the cold"
+    ],
+    "r": "They had already spent a year in one place and seven in another. The Nihon Shoki is in more of a hurry, and says three years. Nobody can say that this conquest was rushed."
+   },
+   {
+    "l": "sumiyoshi",
+    "titre": "The first battle",
+    "t": "They land near today's Osaka and march towards the mountains in the east. The chief Nagasunehiko is waiting with his army. An arrow hits Itsuse, the eldest brother, and the attack fails.",
+    "q": "What did they do wrong?",
+    "c": [
+     "They fought facing the sun",
+     "They attacked on a holy day",
+     "They left their shields in the ships"
+    ],
+    "r": "They are children of the sun, and they had the sun in their eyes. The Kojiki gives this idea to Itsuse, the Nihon Shoki to Jimmu. The plan is now to go around, and attack with the sun behind them."
+   },
+   {
+    "l": "sakai",
+    "titre": "The wounded brother",
+    "t": "The ships go south along the coast. Itsuse washes the blood from his hand in the sea. The Kojiki says that this gave the bay its old name, Chinu, because \"chi\" means blood. The wound gets worse.",
+    "q": "What makes him most angry?",
+    "c": [
+     "He will die without taking revenge on his enemy",
+     "His little brother will be famous",
+     "Salt water hurts"
+    ],
+    "r": "He dies like a warrior, with a great shout, and is buried in the land of Ki, further south. Jimmu does not forget it. He will still be singing about it in his last battle."
+   },
+   {
+    "l": "nachi",
+    "titre": "The storm",
+    "t": "The fleet goes around the south coast, near Nachi. A terrible storm begins. The two other brothers are furious: their mother is a daughter of the sea god, so why does the sea attack them?",
+    "q": "What do they do, in the Nihon Shoki?",
+    "c": [
+     "They walk into the sea and leave the story",
+     "They throw gold into the waves",
+     "They write a letter to their mother"
+    ],
+    "r": "One jumps in with his sword and becomes a god. The other walks away on the waves to the land where nobody grows old. Of the four brothers, Jimmu is now the only one left."
+   },
+   {
+    "l": "kumano",
+    "titre": "The bear",
+    "t": "In the mountains of Kumano a great bear comes out of the forest, and is gone again. It was no ordinary bear.",
+    "q": "What happens to the army?",
+    "c": [
+     "Everyone falls down, fast asleep",
+     "Everyone runs back to the ships",
+     "Half of the men begin to growl, and have to be tied to trees"
+    ],
+    "r": "A man called Takakuraji arrives with a sword. Takemikazuchi, the god of thunder, has dropped it through the roof of his storehouse. Jimmu wakes up. \"How long I have slept!\" he says, and the wild gods of the mountain fall down, cut, before anyone strikes them."
+   },
+   {
+    "l": "kumano",
+    "titre": "The guide",
+    "t": "There is no path. The army walks in circles between the rocks. Then a giant crow comes down from the sky: Yatagarasu.",
+    "q": "How does Jimmu know that he can trust it, in the Nihon Shoki?",
+    "c": [
+     "Amaterasu told him about it in a dream",
+     "It has three legs",
+     "It speaks with his brother's voice"
+    ],
+    "r": "\"I will send you a crow,\" she had said. \"Follow it.\" Neither of the two old books says that it has three legs. That idea came from China."
+   },
+   {
+    "l": "yoshino",
+    "titre": "The shining well",
+    "t": "The crow leads you to Yoshino. In front of you a well begins to shine, and a man climbs out of it. He is polite, and says that he is a god of this land.",
+    "q": "What is strange about him?",
+    "c": [
+     "He has a tail",
+     "He has no shadow",
+     "He is completely dry, and very proud of it"
+    ],
+    "r": "A little further on, another man pushes two rocks apart and steps out. He has a tail too. They are the ancestors of the people of Yoshino. The books do not explain the tails, and Jimmu does not ask."
+   },
+   {
+    "l": "miwa",
+    "titre": "The kind invitation",
+    "t": "In Uda, in the hills just east of Mount Miwa, a chief called Ukashi the Elder has built a fine new hall for you. His younger brother comes in secret with a warning: there is a deadly trap inside.",
+    "q": "What do Jimmu's men do?",
+    "c": [
+     "They make the builder go in first",
+     "They burn down the hall in the night",
+     "They send in the crow"
+    ],
+    "r": "\"Show us how you will serve our lord!\" they shout, with their swords out. He steps in, and his own machine kills him. The younger brother gives a feast for the whole army. In the Nihon Shoki there is beef."
+   },
+   {
+    "l": "kashihara",
+    "titre": "Clay from the holy hill",
+    "t": "A god tells Jimmu in a dream to make holy plates from the clay of Mount Kagu. The hill is close to Kashihara, and the enemy army is standing on the road. Two men have to get through.",
+    "q": "How do they do it, in the Nihon Shoki?",
+    "c": [
+     "Dressed as an old man and an old woman",
+     "At night, covered with leaves",
+     "As sellers of plates"
+    ],
+    "r": "The enemy soldiers laugh at the ugly old couple and step aside to let them pass. One of the two \"old people\" is the pilot from the sea, and the other is the younger brother from Uda. They come back with the clay."
+   },
+   {
+    "l": "kashihara",
+    "titre": "The golden bird",
+    "t": "The last battle, against the man who killed Itsuse. You attack again and again, and you cannot win. The sky turns dark, and hail falls. Then, in the Nihon Shoki, a golden kite comes down. A kite is a bird of prey.",
+    "q": "Where does it land?",
+    "c": [
+     "On the tip of Jimmu's bow",
+     "On the head of Nagasunehiko",
+     "In a tree, where it goes to sleep"
+    ],
+    "r": "It shines like lightning, and the enemy cannot see. Nagasunehiko still does not give up: he already serves another lord from Heaven, Nigihayahi. In the end it is this lord who kills him, and joins Jimmu."
+   },
+   {
+    "l": "miwa",
+    "titre": "Seven girls on the moor",
+    "t": "Jimmu has his land. Now he looks for a queen. Seven girls are walking on a moor near Mount Miwa. He chooses the one in front, Isukeyori. People say that she is the child of a god.",
+    "q": "Who is her father, in the Kojiki?",
+    "c": [
+     "The god of Mount Miwa",
+     "The god of thunder",
+     "The giant crow"
+    ],
+    "r": "He is Omononushi, and he once visited her mother in the shape of a red arrow. The Nihon Shoki names another god, a son of Okuninushi. Either way, the family of the sun marries into the family of the old gods of the land."
+   }
+  ]
+ },
+ {
+  "id": "yamato-takeru",
+  "nom": "Yamato Takeru: the long way home",
+  "sous": "He wins every war and loses his father",
+  "p": "japan",
+  "img": "perso:yamato-takeru",
+  "intro": "You follow a prince of about sixteen. His name is **Ousu**, and he is the son of the emperor **Keiko**. An enemy will soon give him a better name: **Yamato Takeru**, \"the Brave One of Yamato\". He is strong, clever and frightening, and the person who fears him most is his own father. Two old books tell his life, the Kojiki and the Nihon Shoki, and they do not always agree.",
+  "fin": "His wives and children build a tomb for him on the moor. Then a great white bird rises from it and flies away towards the sea. They run after it, over sharp cut bamboo, crying and singing. In the Nihon Shoki the coffin is opened: there is nothing in it but clothes. The bird is still the only one in this story who can go where it likes.",
+  "source": "Kojiki, book 2, sections 79 to 90 (translated by B. H. Chamberlain, 1882); Nihon Shoki, book 7 (translated by W. G. Aston, 1896)",
+  "e": [
+   {
+    "l": "miwa",
+    "titre": "The empty place at dinner",
+    "t": "The emperor's palace stands near Mount Miwa, in Yamato. The elder brother of Ousu no longer comes to meals. \"Go and teach him manners,\" says the emperor. Five days later the place is still empty.",
+    "q": "What has Ousu done, in the Kojiki?",
+    "c": [
+     "He has killed him",
+     "He has forgotten to go",
+     "He has moved into his room"
+    ],
+    "r": "He tells it quite calmly: he caught him in the morning, crushed him, pulled off his arms and legs, and threw him away in a mat. In the Nihon Shoki this brother lives, and later hides in the grass to avoid a war."
+   },
+   {
+    "l": "ise",
+    "titre": "A present from his aunt",
+    "t": "The emperor is afraid of his son. He sends him to the far west, to kill two rebel chiefs, the Kumaso brothers. First the boy asks for help from his aunt Yamatohime, the priestess of the sun at Ise.",
+    "q": "What does she give him?",
+    "c": [
+     "Some of her own clothes",
+     "A letter that asks the rebels to stop",
+     "A white horse that has already been in the west and knows the way"
+    ],
+    "r": "It looks like a strange present for a warrior. He takes it, hides a short sword, and goes. He already has a plan."
+   },
+   {
+    "l": "udo",
+    "titre": "The girl at the feast",
+    "t": "The Kumaso live in the south of Kyushu. They have a new house and a feast to celebrate it. Ousu lets down his hair, puts on his aunt's clothes and goes in with the women. The two chiefs seat this lovely girl between them. Then the girl pulls out a sword.",
+    "q": "The second chief is dying. What does he ask for?",
+    "c": [
+     "To give his killer a new name",
+     "A last cup of rice wine, from the hands of the pretty girl",
+     "To know where he bought the dress"
+    ],
+    "r": "\"We were the strongest in the west,\" he says. \"But in Yamato there is someone stronger.\" So he calls him Yamato Takeru. In the Nihon Shoki there is only one chief, but he gives the same name."
+   },
+   {
+    "l": "orochi",
+    "titre": "A swim with a friend",
+    "t": "On the way home he stops in Izumo, on the river Hi. A famous fighter lives here. Yamato Takeru becomes his friend, and they go swimming together. He gets out of the water first.",
+    "q": "How does he win the fight?",
+    "c": [
+     "He has exchanged their swords, and his own is made of wood",
+     "He hides the man's clothes",
+     "He holds him under the water"
+    ],
+    "r": "\"Let us cross swords,\" he says. The other man pulls, and his sword has no blade. Then Yamato Takeru makes up a song that laughs at him. This is in the Kojiki. The Nihon Shoki tells the same trick about two other men."
+   },
+   {
+    "l": "ise",
+    "titre": "No army",
+    "t": "He comes home as a winner. His father at once sends him off again, to the east this time, and without an army. On the way he goes to see his aunt at Ise, and he cries.",
+    "q": "What does he tell her, in the Kojiki?",
+    "c": [
+     "That his father wants him to die",
+     "That he would rather be a priest",
+     "That he has torn her clothes"
+    ],
+    "r": "She gives him the sword from the tail of the great serpent, and a small bag: \"Open it if you are in danger.\" In the Nihon Shoki he is not sad at all. He offers to go, and his father praises him."
+   },
+   {
+    "l": "miho",
+    "titre": "Fire in the grass",
+    "t": "On the coast of Suruga, near the pines of Miho, a lord tells him to go into a wide moor. There is a dangerous god in the middle, he says. It is a lie, and now the grass is burning on every side. In the bag there is a fire-striker, a tool for making sparks.",
+    "q": "What does he do?",
+    "c": [
+     "He cuts the grass around him and lights a second fire",
+     "He digs a hole and waits for a mouse",
+     "He makes smoke signals to his aunt"
+    ],
+    "r": "His fire pushes the other one back. The sword is now called Kusanagi, \"the grass cutter\". The Kojiki puts the moor a little further east, in Sagami. In the Nihon Shoki the lie is about deer, not about a god. The mouse belongs to another story."
+   },
+   {
+    "l": "kamakura",
+    "titre": "A little water",
+    "t": "South of Kamakura he must cross the mouth of a great bay. On the other side he can see the land. He looks at the water and says something very stupid.",
+    "q": "What does he say, in the Nihon Shoki?",
+    "c": [
+     "That one could jump over it",
+     "That the sea god must be on holiday",
+     "That he has seen more water in his bath"
+    ],
+    "r": "In the middle of the bay a storm stops the ship. The sea god has heard him, or that is what his wife Ototachibana thinks. \"I will go into the sea in place of the prince,\" she says."
+   },
+   {
+    "l": "kamakura",
+    "titre": "The song on the waves",
+    "t": "Mats of reeds, skins and silk are laid on the water. Ototachibana sits down on them. The waves become calm, and the ship can go on. She sings.",
+    "q": "What does she sing about, in the Kojiki?",
+    "c": [
+     "The day of the fire, when he called to her",
+     "A house by the sea, for the two of them",
+     "Men who talk too much"
+    ],
+    "r": "\"You, who stood in the middle of the flames, and asked for me.\" Seven days later her comb comes back to the beach. They build a tomb for it, because there is nothing else to bury."
+   },
+   {
+    "l": "ashigara",
+    "titre": "The white deer",
+    "t": "He has made peace in the east, and turns back. At the foot of the Ashigara pass he is eating his lunch. The god of the mountain comes and stands in front of him as a white deer.",
+    "q": "With what does he kill it?",
+    "c": [
+     "A piece of wild garlic from his lunch",
+     "The sword Kusanagi",
+     "A very old rice ball"
+    ],
+    "r": "He hits it in the eye. Then he climbs to the top, looks back and sighs three times: \"Azuma ha ya\", \"Ah, my wife!\" The old books say that this is why eastern Japan is called Azuma. The Nihon Shoki puts the deer and the sigh on other mountains."
+   },
+   {
+    "l": "fuji",
+    "titre": "Nine nights, ten days",
+    "t": "He stops at Sakaori, in the land of Kai, north of Mount Fuji. In the evening he makes half a poem: \"Since I passed Tsukuba, how many nights have I slept?\" His men look at their feet. Nobody can finish it.",
+    "q": "Who gives the answer?",
+    "c": [
+     "The old man who looks after the fire",
+     "The general, on his fingers",
+     "A white bird"
+    ],
+    "r": "\"Nights, there are nine. Days, there are ten.\" The prince is delighted. In the Kojiki he makes the old man governor of the east. Later poets saw here the beginning of their game of making one poem together."
+   },
+   {
+    "l": "ibuki",
+    "titre": "The white boar",
+    "t": "He is nearly home. He has married the princess Miyazu, and has left Kusanagi beside her bed. \"I will catch the god of Mount Ibuki with my bare hands,\" he says. On the slope he meets a white boar, as big as a bull.",
+    "q": "What does he think?",
+    "c": [
+     "It is only a messenger, and can wait",
+     "It is a good dinner for the whole village",
+     "It is his brother, back at last"
+    ],
+    "r": "\"I will kill it on the way down,\" he says out loud. It was the god himself, and he sends a storm of ice. In the Nihon Shoki it is a great snake, and the prince steps over it. He makes the same mistake with both."
+   },
+   {
+    "l": "nobono",
+    "titre": "The pine tree",
+    "t": "He is ill, and his legs will not carry him. On the coast of Ise, before the moor of Nobo, he comes to a single pine tree. Under it lies a sword that he forgot there on the way out. Nobody has taken it.",
+    "q": "What does he tell the tree?",
+    "c": [
+     "If you were a man, I would give you a sword and clothes",
+     "If you were a horse, I would be home",
+     "If you were my father, I would run"
+    ],
+    "r": "He calls the tree \"my brother\" in the Kojiki. He once had a real brother, and we know how that went. This is perhaps the kindest thing that he says in the whole story."
+   },
+   {
+    "l": "nobono",
+    "titre": "The last song",
+    "t": "On the moor of Nobo he can go no further. He sings about Yamato, his home, the most beautiful of lands, behind its green mountains like a fence. A cloud is coming from that side. Then he sings one last time.",
+    "q": "What is his very last song about, in the Kojiki?",
+    "c": [
+     "The sword that he left beside the bed",
+     "The brother whom he killed at the beginning",
+     "His father, who never sent the army"
+    ],
+    "r": "\"The sword that I left at the bed of the girl, that sword!\" And he dies. In the Nihon Shoki he is thirty years old. He sends a message to his father, and the emperor cannot eat or sleep for grief. It is a little late."
+   }
+  ]
+ },
+ {
+  "id": "yoshitsune",
+  "nom": "Yoshitsune and Benkei: to the last bridge",
+  "sous": "A boy, a giant and an ungrateful brother",
+  "p": "japan",
+  "img": "perso:yoshitsune",
+  "intro": "You travel with two men. **Yoshitsune** (1159-1189) is a real general of the **Minamoto** family. **Benkei**, the giant monk, is little more than a name in the old records, and almost everything about him is legend. The war is told in the Tale of the Heike, the great epic of the 1200s, which adds colours of its own. The youth and the escape come mostly from the **Gikeiki**, a book written about two hundred years after his death. At each stop you will hear what kind of story it is.",
+  "fin": "Yoshitsune's head travelled to his brother in a black box, in rice wine, so that nobody could doubt it. People doubted it all the same. They said that he had escaped, further north, over the sea. Japanese has a word for the love of a noble loser, hogan-biiki, and it comes from his title. Three years later his brother became shogun, the ruler of all the warriors. But the songs are about Yoshitsune.",
+  "source": "The Tale of the Heike, books 9, 11 and 12 (translated by A. L. Sadler); Gikeiki, books 1, 3, 5, 7 and 8; the noh play Ataka; Minamoto no Yoshitsune and Benkei (Wikipedia, checked in 2026)",
+  "e": [
+   {
+    "l": "kurama",
+    "titre": "The boy who did not want to be a monk",
+    "t": "Legend. His father lost a war against the Taira family and was killed. The boy lives in a temple on Mount Kurama, and he is supposed to study. At night he goes out alone with a sword and fights the trees.",
+    "q": "What does he call the two biggest trees, in the Gikeiki?",
+    "c": [
+     "The names of the Taira chief and his son",
+     "Mother and Father",
+     "Thunder and Lightning"
+    ],
+    "r": "One is Kiyomori, lord of the Taira, and the other is his eldest son. Then he cuts at them. Later stories give him a better teacher: Sojobo, king of the tengu, the winged spirits of the mountain."
+   },
+   {
+    "l": "kyoto",
+    "titre": "The bridge",
+    "t": "Legend. Benkei has sworn to take a thousand swords from the warriors of Kyoto. He has 999. On Gojo bridge a boy comes along, playing the flute, with a very fine sword. The giant swings his long blade with all his strength.",
+    "q": "Where is the boy now?",
+    "c": [
+     "On the rail of the bridge",
+     "In the river, still playing",
+     "Behind a priest, who is not amused"
+    ],
+    "r": "He jumps, he turns, he throws his fan, and Benkei loses for the first time in his life. \"I am your man,\" he says. The older Gikeiki has no fight on the bridge: they meet in a street, and finish it the next night at the temple of Kiyomizu."
+   },
+   {
+    "l": "takasago",
+    "titre": "The cliff",
+    "t": "History, with some help from the poets. It is 1184, and the Minamoto are at war with the Taira. The enemy camp is at Ichi-no-Tani, on the coast east of Takasago, under a cliff. An old hunter says that no horse can go down there.",
+    "q": "What does Yoshitsune ask him?",
+    "c": [
+     "If deer go down there",
+     "If he wants to go first",
+     "If the enemy ever climbs up"
+    ],
+    "r": "Deer do. \"Then a horse can do it too,\" he says. He sends down some horses without riders. Some fall, and three arrive on their feet. Then he rides over the edge in front of his men. Historians are not sure that he really did it."
+   },
+   {
+    "l": "sumiyoshi",
+    "titre": "The quarrel about the oars",
+    "t": "The Tale of the Heike. February 1185, on the coast near Osaka. The Taira are now at Yashima, across the sea. An officer called Kajiwara wants extra oars at the front of the ships, so that they can also go backwards.",
+    "q": "What does Yoshitsune think of this?",
+    "c": [
+     "It is a way to prepare to run away",
+     "It is clever, but there is no wood",
+     "It is clever, but only on lakes"
+    ],
+    "r": "Everybody tries not to laugh, and Kajiwara never forgives him. That night Yoshitsune leaves in a storm with only five ships out of two hundred. They cross in about six hours instead of three days."
+   },
+   {
+    "l": "yashima",
+    "titre": "The bow in the water",
+    "t": "The Tale of the Heike. At Yashima he rides into the sea and fights between the ships. His bow falls into the water. Enemy hooks are reaching for his neck, and he leans down again and again to get it back.",
+    "q": "Why does he risk his life for it?",
+    "c": [
+     "It is a weak bow, and he is ashamed of it",
+     "It was a present from his brother",
+     "It is made of gold"
+    ],
+    "r": "If it were a giant's bow, he explains, they could keep it. But he does not want them to laugh: \"So this is the bow of their great general!\" His old warriors shake their heads, and then they are rather proud of him."
+   },
+   {
+    "l": "dannoura",
+    "titre": "The lord who could not decide",
+    "t": "The Tale of the Heike. The last battle is coming, at sea, at Dan-no-ura. The priest who rules Kumano has two hundred ships. He owes a lot to the Taira, but the Minamoto are winning. Their flag is white, and the flag of the Taira is red.",
+    "q": "How does he choose his side?",
+    "c": [
+     "White roosters fight red roosters",
+     "He asks both sides for money, and waits",
+     "He picks a bean with his eyes closed"
+    ],
+    "r": "Seven white birds against seven red ones, in front of the shrine. All the red ones run away. His ships join Yoshitsune, and the Taira are destroyed. Their emperor, a small boy, goes down into the sea with his grandmother."
+   },
+   {
+    "l": "kyoto",
+    "titre": "The oath",
+    "t": "The Tale of the Heike. Yoshitsune is the hero of the capital, and his elder brother Yoritomo does not like it. He sends a monk called Tosabo to Kyoto. Tosabo swears seven times, in writing, that he is only a pilgrim. That night the streets are full of soldiers.",
+    "q": "Who understands that something is wrong?",
+    "c": [
+     "Shizuka, the dancer whom he loves",
+     "Benkei, who never believes a monk",
+     "His horse, which refuses to eat"
+    ],
+    "r": "She sends a maid to look, and throws the armour over his shoulders while he runs out. The attack fails. Tosabo came to murder him, on the orders of his brother. It is time to leave the city."
+   },
+   {
+    "l": "sumiyoshi",
+    "titre": "The wind",
+    "t": "The Tale of the Heike. In the autumn of 1185 they take ship to flee to the west. A violent wind throws them back onto the beach of Sumiyoshi. The ships are scattered.",
+    "q": "Who sent this wind, according to the people?",
+    "c": [
+     "The angry dead of the Taira",
+     "The sea god, who remembers the noise of the war",
+     "Kajiwara, from the front and from the back"
+    ],
+    "r": "A noh play, the old theatre of masks, later made a scene of it. The drowned Taira stand on the water with their general Tomomori in front. A sword is no use against ghosts, so Benkei takes his prayer beads."
+   },
+   {
+    "l": "yoshino",
+    "titre": "Footprints in the snow",
+    "t": "The Gikeiki. They hide in the snow of Yoshino. Women may not go further up the holy mountain, so he and Shizuka say goodbye. Then the armed monks of the place find him. One of his men, Sato Tadanobu, has an idea.",
+    "q": "How does he save his master?",
+    "c": [
+     "He puts on his armour and pretends to be him",
+     "He walks backwards in the snow",
+     "He asks the monks to teach him to pray"
+    ],
+    "r": "He stays behind alone and shouts that he is Yoshitsune, while the real one gets away. Shizuka is caught and taken to Yoritomo. The chronicles say that she danced before him, and sang about her love for his enemy."
+   },
+   {
+    "l": "ataka",
+    "titre": "The gate",
+    "t": "From the theatre: the noh play Ataka. They are walking to the north, dressed as mountain monks who collect gifts for a temple. The officer at the gate has a warning about false monks. \"Then read me your list of gifts,\" he says. There is no list.",
+    "q": "What does Benkei do?",
+    "c": [
+     "He reads one aloud from another scroll",
+     "He eats it, and says that it was a holy list",
+     "He says that the rain has washed it away"
+    ],
+    "r": "He invents every word. In a later play of the kabuki theatre the scroll is completely blank. Then a guard looks hard at the smallest servant, and Benkei beats his own master with a stick, as no real servant would dare. In the older Gikeiki he beats him with a fan, at a river crossing."
+   },
+   {
+    "l": "hiraizumi",
+    "titre": "The old lord",
+    "t": "History. In Hiraizumi, in the far north, the rich lord Hidehira protected Yoshitsune when he was young. He opens his house to him again. But in 1187 the old man is dying, and he calls his sons.",
+    "q": "What does he ask them to do?",
+    "c": [
+     "To follow Yoshitsune",
+     "To send Yoshitsune back to his brother",
+     "To share the gold equally"
+    ],
+    "r": "Yoritomo sends one threat after another. The son who rules now, Yasuhira, holds out for some time. Then he breaks his word, and comes with five hundred horsemen."
+   },
+   {
+    "l": "hiraizumi",
+    "titre": "The last page",
+    "t": "The Gikeiki. It is 1189. About ten men defend the house. Benkei comes in, covered in blood, to say goodbye. They promise to wait for each other in the next life. He asks how much time his master needs.",
+    "q": "What is Yoshitsune doing?",
+    "c": [
+     "He is reading a holy book, and wants to finish it",
+     "He is writing to his brother",
+     "He is playing the flute, as on the bridge"
+    ],
+    "r": "It is the Lotus Sutra, one of the most loved books of Buddhism. When he has finished he will take his own life, so that no enemy can do it. Benkei goes back to the door, to buy him the time for the last pages."
+   },
+   {
+    "l": "hiraizumi",
+    "titre": "The man who did not fall",
+    "t": "Legend, and the most famous of all. Benkei stands alone with his long blade. In most tellings he is on a bridge. Arrows cover him from head to foot. He does not move, and nobody dares to come near him. At last a horseman rides past, very close.",
+    "q": "What happens?",
+    "c": [
+     "He falls: he has been dead for some time",
+     "He sneezes, and three hundred men run away",
+     "He takes the horse and rides away"
+    ],
+    "r": "He had died on his feet and gone on guarding the way. He once took swords from everybody in Kyoto. In the end he kept only one thing, his promise to a boy with a flute."
+   }
+  ]
+ }
+]

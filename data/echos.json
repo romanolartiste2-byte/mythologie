@@ -646,5 +646,455 @@
     "lien": "Two ways to make human beings from simple material. Khnum shapes each person from clay on his wheel, and three gods turn two pieces of wood found on the shore into Ask and Embla.",
     "diff": "Odin and his companions do it once, for the first couple. Khnum never stops: each new baby comes from his wheel, together with its ka. No ancient author compares them: this is a modern comparison.",
     "source": "Esna temple hymns; Divine birth reliefs of Deir el-Bahri; Voluspa 17-18; Prose Edda (Gylfaginning 9)"
+  },
+  {
+    "id": "izanagi-orpheus",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Izanagi",
+        "perso": "izanagi"
+      },
+      {
+        "m": "grecque",
+        "nom": "Orpheus",
+        "perso": "orpheus"
+      }
+    ],
+    "lien": "A husband goes down to the land of the dead to bring back his wife. There is one rule: do not look. Both men look.",
+    "diff": "Eurydice fades away without a word of anger. Izanami is rotting, furious and very fast: she chases Izanagi to the exit, and he closes it with a great rock. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Virgil, Georgics 4; Ovid, Metamorphoses 10"
+  },
+  {
+    "id": "izanami-persephone",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Izanami",
+        "perso": "izanami"
+      },
+      {
+        "m": "grecque",
+        "nom": "Persephone",
+        "perso": "persephone"
+      }
+    ],
+    "lien": "Both have eaten the food of the dead, and because of that they cannot simply go home.",
+    "diff": "Persephone ate only pomegranate seeds, so she spends a part of each year above the ground. Izanami ate at the hearth of Yomi, and she never comes back at all. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Homeric Hymn to Demeter"
+  },
+  {
+    "id": "susanoo-perseus",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Susanoo",
+        "perso": "susanoo"
+      },
+      {
+        "m": "grecque",
+        "nom": "Perseus",
+        "perso": "perseus"
+      }
+    ],
+    "lien": "A traveller finds a girl who will be eaten by a monster from the water. He asks to marry her first, and then he kills it.",
+    "diff": "Perseus fights from the air, with the help of gifts from the gods. Susanoo is a god himself, and he uses eight tubs of strong drink. He turns the girl into a comb and wears her in his hair during the fight. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Apollodorus, Library 2.4"
+  },
+  {
+    "id": "orochi-hydra",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Yamata no Orochi",
+        "perso": "orochi"
+      },
+      {
+        "m": "grecque",
+        "nom": "The Hydra",
+        "perso": "hydra"
+      }
+    ],
+    "lien": "A giant snake with many heads, killed by a hero with a plan and not only with strength.",
+    "diff": "The heads of the Hydra grow back, so Heracles needs fire and a helper. The eight heads of Orochi do not grow back. They are drunk and asleep, and there is a famous sword in the tail. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Apollodorus, Library 2.5"
+  },
+  {
+    "id": "amaterasu-demeter",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Amaterasu",
+        "perso": "amaterasu"
+      },
+      {
+        "m": "grecque",
+        "nom": "Demeter",
+        "perso": "demeter"
+      }
+    ],
+    "lien": "A great goddess is hurt and turns away, and the whole world suffers. A joke changes everything: Uzume makes the gods laugh, and Iambe makes Demeter smile.",
+    "diff": "Demeter takes the harvest away because she has lost her daughter. Amaterasu takes the light away because of the violence of her brother. She comes out because she is curious, not because her pain is over. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Homeric Hymn to Demeter"
+  },
+  {
+    "id": "iwanaga-pandora",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Iwanaga",
+        "perso": "iwanaga"
+      },
+      {
+        "m": "grecque",
+        "nom": "Pandora",
+        "perso": "pandora"
+      }
+    ],
+    "lien": "Two stories about one marriage that explain why human life is as it is.",
+    "diff": "Pandora arrives with a jar, and sickness and hard work come out of it. Iwanaga is sent home because she is not beautiful. With her goes the long life of the rocks, and people now fade like flowers. Here the mistake is the man's. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Hesiod, Works and Days"
+  },
+  {
+    "id": "somin-baucis",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Somin Shorai",
+        "perso": "somin-shorai-man"
+      },
+      {
+        "m": "grecque",
+        "nom": "Baucis and Philemon",
+        "perso": "baucis-philemon"
+      }
+    ],
+    "lien": "A god travels in disguise and asks for a bed. The rich say no. Poor people open the door, and they are saved when punishment comes.",
+    "diff": "In Greece the danger is a flood, and the old couple become two trees. In Japan it is a sickness, and the family is protected by a ring of straw. People still go through such rings at shrines in summer. No ancient author compares them: this is a modern comparison.",
+    "source": "Fudoki of Bingo (fragment); Ovid, Metamorphoses 8"
+  },
+  {
+    "id": "miwa-eros",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "The god of Mount Miwa",
+        "perso": "miwa-god"
+      },
+      {
+        "m": "grecque",
+        "nom": "Eros",
+        "perso": "eros"
+      }
+    ],
+    "lien": "A husband comes only at night, and his wife does not know who he is. In the end she wants to see him.",
+    "diff": "Psyche finds a beautiful young god, loses him and wins him back. The princess Momoso finds a small snake and cries out. The god is ashamed and goes back to his mountain for good. No ancient author compares them: this is a modern comparison.",
+    "source": "Nihon Shoki, book 5; Apuleius, Metamorphoses 4-6"
+  },
+  {
+    "id": "orochi-jormungand",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Yamata no Orochi",
+        "perso": "orochi"
+      },
+      {
+        "m": "nordique",
+        "nom": "Jormungand",
+        "perso": "jormungand"
+      }
+    ],
+    "lien": "Two snakes of a size that is hard to imagine. One lies around the whole world, and the other covers eight valleys. A storm god fights each of them.",
+    "diff": "Susanoo kills Orochi at the start of the story and wins a wife and a sword. Thor will meet Jormungand at the very end of the world. He kills it, takes nine steps and dies of its poison. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Voluspa; Prose Edda (Gylfaginning)"
+  },
+  {
+    "id": "izanami-hel",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Izanami",
+        "perso": "izanami"
+      },
+      {
+        "m": "nordique",
+        "nom": "Hel",
+        "perso": "hel"
+      }
+    ],
+    "lien": "Both are ladies of the dead, and their bodies show it: Hel is half dark like a dead person, and Izanami is rotting.",
+    "diff": "Hel was sent below by Odin and simply keeps what she receives. Izanami was a mother and a maker of islands first. She becomes the great goddess of Yomi after her own death, and she promises to take a thousand people each day. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Prose Edda (Gylfaginning 34)"
+  },
+  {
+    "id": "susanoo-thor",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Susanoo",
+        "perso": "susanoo"
+      },
+      {
+        "m": "nordique",
+        "nom": "Thor",
+        "perso": "thor"
+      }
+    ],
+    "lien": "Loud, strong and hungry gods of storm. When there is a giant snake, you call one of them.",
+    "diff": "Thor protects the home of the gods. Susanoo destroys it: he breaks the rice fields of his sister and is thrown out of Heaven. He becomes a hero only after his punishment. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Prose Edda (Gylfaginning)"
+  },
+  {
+    "id": "maiden-volund",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "The Celestial Maiden",
+        "perso": "celestial-maiden"
+      },
+      {
+        "m": "nordique",
+        "nom": "The swan wives of Volund",
+        "perso": "volund"
+      }
+    ],
+    "lien": "Women who can fly put down their feathers beside the water, and men find them there.",
+    "diff": "The Norse women stay nine winters with Volund and his brothers, and then they fly away. In the noh play Hagoromo, the fisherman gives the robe back on the same day, and she dances for him as a thank you. No ancient author compares them: this is a modern comparison.",
+    "source": "Noh play Hagoromo; Fudoki of Omi (fragment); Volundarkvida"
+  },
+  {
+    "id": "bridge-bifrost",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "The Floating Bridge of Heaven",
+        "perso": "izanagi"
+      },
+      {
+        "m": "nordique",
+        "nom": "Bifrost",
+        "perso": "heimdall"
+      }
+    ],
+    "lien": "A bridge joins the sky and the world below, and gods stand on it.",
+    "diff": "Bifrost has a guard, Heimdall, and it will break at Ragnarok. The bridge of Izanagi and Izanami is a place to work: from there they stir the sea with a spear and make the first island. No old text says what it looks like. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Prose Edda (Gylfaginning)"
+  },
+  {
+    "id": "yatagarasu-ravens",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Yatagarasu",
+        "perso": "yatagarasu"
+      },
+      {
+        "m": "nordique",
+        "nom": "Huginn and Muninn",
+        "perso": "huginn-muninn"
+      }
+    ],
+    "lien": "Large black birds that know the way and work for the most important person in the story.",
+    "diff": "The ravens of Odin fly over the world and come back with news. Yatagarasu does the opposite: Heaven sends the great crow down to lead Jimmu through the mountains. The three legs come from later tradition, not from the oldest books. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 2; Nihon Shoki, book 3; Grimnismal 20"
+  },
+  {
+    "id": "kagutsuchi-surt",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Kagutsuchi",
+        "perso": "kagutsuchi"
+      },
+      {
+        "m": "nordique",
+        "nom": "Surt",
+        "perso": "surt"
+      }
+    ],
+    "lien": "Fire that brings death to the gods.",
+    "diff": "Surt is old and waits for the last day, when he will burn the world. Kagutsuchi is a newborn child. His birth burns his mother, and his father kills him in his grief. New gods are born from his blood. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Voluspa; Prose Edda (Gylfaginning)"
+  },
+  {
+    "id": "watatsumi-aegir",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Watatsumi",
+        "perso": "watatsumi"
+      },
+      {
+        "m": "nordique",
+        "nom": "Aegir",
+        "perso": "aegir"
+      }
+    ],
+    "lien": "Two lords of the sea who receive guests in a hall under the water.",
+    "diff": "Aegir is known for his beer and his feasts for the gods. Watatsumi gives his guest a daughter to marry and two jewels that command the tides, and he finds the lost hook in the mouth of a fish. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Lokasenna; Prose Edda (Skaldskaparmal)"
+  },
+  {
+    "id": "tajimamori-idunn",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Tajimamori",
+        "perso": "tajimamori"
+      },
+      {
+        "m": "nordique",
+        "nom": "Idunn",
+        "perso": "idunn"
+      }
+    ],
+    "lien": "A fruit from far away stands against old age and death.",
+    "diff": "Idunn has her apples close at hand, and the gods eat them to stay young. Tajimamori needs ten years to bring his fruit home, and the emperor has already died. This is a story about loyalty that comes too late. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 2; Nihon Shoki, book 6; Prose Edda (Skaldskaparmal)"
+  },
+  {
+    "id": "amaterasu-ra",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Amaterasu",
+        "perso": "amaterasu"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "Ra",
+        "perso": "ra"
+      }
+    ],
+    "lien": "The sun is a great god, and the ruler of the country is said to come from its family.",
+    "diff": "Ra travels in a boat and must fight a serpent every night. Amaterasu does not travel in the old stories: she weaves, she grows rice, and she hides only once. She is a goddess, and Ra is a god. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, books 1-2; Book of the Dead; royal titles \"Son of Ra\""
+  },
+  {
+    "id": "tsukuyomi-khonsu",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Tsukuyomi",
+        "perso": "tsukuyomi"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "Khonsu",
+        "perso": "khonsu"
+      }
+    ],
+    "lien": "Both are the moon, and both are usually seen as male. For a reader of Greek myths, this is a surprise.",
+    "diff": "Khonsu heals the sick and has a great temple at Karnak. Tsukuyomi has only one real story. He kills the goddess of food because her dinner disgusts him, and since then the sun does not want to see him. No ancient author compares them: this is a modern comparison.",
+    "source": "Nihon Shoki, book 1; Bentresh stela"
+  },
+  {
+    "id": "uzume-hathor",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Uzume",
+        "perso": "uzume"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "Hathor",
+        "perso": "hathor"
+      }
+    ],
+    "lien": "The sun is offended and stays away. A goddess shows her body, somebody laughs, and the day can go on.",
+    "diff": "Hathor does it alone in front of her father Ra, who is angry about an insult. Uzume dances on a tub in front of eight million gods, and it is their laughter that makes the sun open the door. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; The Contendings of Horus and Set"
+  },
+  {
+    "id": "tenjin-imhotep",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Tenjin",
+        "perso": "tenjin"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "Imhotep",
+        "perso": "imhotep"
+      }
+    ],
+    "lien": "Two real men, learned officials of a king, who became gods after their death.",
+    "diff": "Imhotep was admired from the start, and people prayed to him for health. Michizane died in exile, and people were afraid of him: they built a shrine to calm his anger. Only later did he become the friend of students. No ancient author compares them: this is a modern comparison.",
+    "source": "Kitano Tenjin engi; statue base of Djoser; Ptolemaic temples"
+  },
+  {
+    "id": "orochi-apophis",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Yamata no Orochi",
+        "perso": "orochi"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "Apophis",
+        "perso": "apophis"
+      }
+    ],
+    "lien": "A giant snake that somebody has to stop.",
+    "diff": "Apophis cannot die: he attacks the boat of the sun again every night. Orochi came once a year for a daughter of the same family, and he is killed once and for all. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Book of Overthrowing Apophis"
+  },
+  {
+    "id": "onogoro-mound",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Onogoro, the first island",
+        "perso": "izanagi"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "The first mound",
+        "perso": "atum"
+      }
+    ],
+    "lien": "At the beginning there is only water. Then a first piece of land comes out of it, and a god can stand there and create.",
+    "diff": "The Egyptian mound rises by itself, and Atum is alone on it. Onogoro is made from drops of salt that fall from a spear, and it takes two gods, a pillar and a wedding to continue. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Pyramid Texts 600"
+  },
+  {
+    "id": "susanoo-set",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Susanoo",
+        "perso": "susanoo"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "Set",
+        "perso": "set"
+      }
+    ],
+    "lien": "Violent gods of storm who bring trouble into their own family. Yet both of them use their strength against a giant snake.",
+    "diff": "Set murders his brother for the throne and fights for it for eighty years. Susanoo does not want a throne. He weeps for his mother, breaks things, and finally settles in Izumo with a wife and a poem. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Contendings of Horus and Set; Book of the Dead 108"
+  },
+  {
+    "id": "izanami-osiris",
+    "p": [
+      {
+        "m": "japonaise",
+        "nom": "Izanami",
+        "perso": "izanami"
+      },
+      {
+        "m": "egyptienne",
+        "nom": "Osiris",
+        "perso": "osiris"
+      }
+    ],
+    "lien": "They die, and then they rule the land of the dead. Each of them had a partner who came to look for them.",
+    "diff": "Isis brings Osiris back for a short time, and he becomes a hope for everyone who dies. Izanagi runs away from Izanami. Yomi is dark and unclean, and the old books promise nothing good there. No ancient author compares them: this is a modern comparison.",
+    "source": "Kojiki, book 1; Plutarch, On Isis and Osiris"
   }
 ]
