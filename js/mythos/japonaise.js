@@ -1,5 +1,5 @@
 /* Mythologie japonaise, en chantier : les réglages encore absents sont repris de l'Égypte. */
-mythologie('japonaise', { ...REG.egyptienne, nom: 'Japanese', sigle: '神', glyphes: '神天島日月海山火水風', glossaire: 'Japanese vowels are clear and regular: a as in father, i as in machine, u as in rule, e as in bed, o as in more.', 
+mythologie('japonaise', { ...REG.egyptienne, nom: 'Japanese', son: { fx: 'j', mus: 'jap-', fond: 'yomi', foyer: 'foyer', lieu: 1 }, sigle: '神', glyphes: '神天島日月海山火水風', glossaire: 'Japanese vowels are clear and regular: a as in father, i as in machine, u as in rule, e as in bed, o as in more.', 
   monnaie: { nom: 'Mon', ico: '◎', jeton: 'mon' }, eclat: { nom: 'Magatama', ico: '◈', jeton: 'magatama' },
   nomsArticles: { pomme: 'Golden Fruit of Tokoyo', source: 'Water of the Sea Palace', bouclier: 'Scarf of Suseri', marteau: 'Little Fox, the Blade', hydromel: 'Sake of Mount Miwa', fil: 'Thread of Miwa' },
   bourse: 'Inari hangs them on a string of mon',
