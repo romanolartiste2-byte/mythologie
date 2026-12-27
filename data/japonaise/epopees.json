@@ -174,7 +174,7 @@
   "p": "japan",
   "img": "perso:jimmu",
   "intro": "You take an oar beside **Jimmu**, the youngest of four brothers. The goddess of the sun, **Amaterasu**, is the ancestor of their family. They live on the island of Kyushu, in the south-west, and they are about to leave it. This is a legend, told in the two oldest books of Japan, the Kojiki and the Nihon Shoki. When they do not agree, you will hear both.",
-  "fin": "Jimmu rules from his palace at Kashihara, and tradition calls him the first emperor of Japan. The old books give the date of 660 BC. Historians do not believe it: it was calculated many centuries later. But every year, on the 11th of February, the whole country has a day off because of him.",
+  "fin": "Jimmu rules from his palace at Kashihara, and tradition calls him the first emperor of Japan. The Nihon Shoki gives the date of 660 BC. Historians do not believe it: it was calculated many centuries later. But every year, on the 11th of February, the whole country has a day off because of him.",
   "source": "Kojiki, book 2, sections 44 to 51 (translated by B. H. Chamberlain, 1882); Nihon Shoki, book 3 (translated by W. G. Aston, 1896)",
   "e": [
    {
@@ -415,7 +415,7 @@
      "He digs a hole and waits for a mouse",
      "He makes smoke signals to his aunt"
     ],
-    "r": "His fire pushes the other one back. The sword is now called Kusanagi, \"the grass cutter\". The Kojiki puts the moor a little further east, in Sagami. In the Nihon Shoki the lie is about deer, not about a god. The mouse belongs to another story."
+    "r": "His fire pushes the other one back. In the Nihon Shoki the sword gets its name here: Kusanagi, \"the grass cutter\". The Kojiki puts the moor a little further east, in Sagami. In the Nihon Shoki the lie is about deer, not about a god. The mouse belongs to another story."
    },
    {
     "l": "kamakura",
@@ -643,13 +643,13 @@
      "To send Yoshitsune back to his brother",
      "To share the gold equally"
     ],
-    "r": "Yoritomo sends one threat after another. The son who rules now, Yasuhira, holds out for some time. Then he breaks his word, and comes with five hundred horsemen."
+    "r": "Yoritomo sends one threat after another. The son who rules now, Yasuhira, holds out for some time. Then he breaks his word, and comes with several hundred horsemen."
    },
    {
     "l": "hiraizumi",
     "titre": "The last page",
-    "t": "The Gikeiki. It is 1189. About ten men defend the house. Benkei comes in, covered in blood, to say goodbye. They promise to wait for each other in the next life. He asks how much time his master needs.",
-    "q": "What is Yoshitsune doing?",
+    "t": "The Gikeiki. It is 1189. About ten men defend the house. Benkei comes in, covered in blood, to say goodbye. They promise to wait for each other in the next life. He asks his master what he is doing.",
+    "q": "What is the answer?",
     "c": [
      "He is reading a holy book, and wants to finish it",
      "He is writing to his brother",

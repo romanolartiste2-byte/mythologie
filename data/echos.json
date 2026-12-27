@@ -662,7 +662,7 @@
       }
     ],
     "lien": "A husband goes down to the land of the dead to bring back his wife. There is one rule: do not look. Both men look.",
-    "diff": "Eurydice fades away without a word of anger. Izanami is rotting, furious and very fast: she chases Izanagi to the exit, and he closes it with a great rock. No ancient author compares them: this is a modern comparison.",
+    "diff": "Eurydice says goodbye and fades away. Izanami is rotting, furious and very fast: she chases Izanagi to the exit, and he closes it with a great rock. No ancient author compares them: this is a modern comparison.",
     "source": "Kojiki, book 1; Virgil, Georgics 4; Ovid, Metamorphoses 10"
   },
   {
@@ -697,7 +697,7 @@
         "perso": "perseus"
       }
     ],
-    "lien": "A traveller finds a girl who will be eaten by a monster from the water. He asks to marry her first, and then he kills it.",
+    "lien": "A traveller finds a girl who will be eaten by a monster. He asks to marry her first, and then he kills it.",
     "diff": "Perseus fights from the air, with the help of gifts from the gods. Susanoo is a god himself, and he uses eight tubs of strong drink. He turns the girl into a comb and wears her in his hair during the fight. No ancient author compares them: this is a modern comparison.",
     "source": "Kojiki, book 1; Apollodorus, Library 2.4"
   },
@@ -753,7 +753,7 @@
     ],
     "lien": "Two stories about one marriage that explain why human life is as it is.",
     "diff": "Pandora arrives with a jar, and sickness and hard work come out of it. Iwanaga is sent home because she is not beautiful. With her goes the long life of the rocks, and people now fade like flowers. Here the mistake is the man's. No ancient author compares them: this is a modern comparison.",
-    "source": "Kojiki, book 1; Hesiod, Works and Days"
+    "source": "Kojiki, book 1; Nihon Shoki, book 2; Hesiod, Works and Days"
   },
   {
     "id": "somin-baucis",
@@ -770,7 +770,7 @@
       }
     ],
     "lien": "A god travels in disguise and asks for a bed. The rich say no. Poor people open the door, and they are saved when punishment comes.",
-    "diff": "In Greece the danger is a flood, and the old couple become two trees. In Japan it is a sickness, and the family is protected by a ring of straw. People still go through such rings at shrines in summer. No ancient author compares them: this is a modern comparison.",
+    "diff": "In Greece the danger is a flood, and the old couple become two trees. In Japan it is a sickness, and the family is protected by a ring of reeds. People still go through such rings at shrines in summer. No ancient author compares them: this is a modern comparison.",
     "source": "Fudoki of Bingo (fragment); Ovid, Metamorphoses 8"
   },
   {
@@ -855,12 +855,12 @@
       },
       {
         "m": "nordique",
-        "nom": "The swan wives of Volund",
+        "nom": "Volund and the swan women",
         "perso": "volund"
       }
     ],
     "lien": "Women who can fly put down their feathers beside the water, and men find them there.",
-    "diff": "The Norse women stay nine winters with Volund and his brothers, and then they fly away. In the noh play Hagoromo, the fisherman gives the robe back on the same day, and she dances for him as a thank you. No ancient author compares them: this is a modern comparison.",
+    "diff": "The Norse women stay seven winters with Volund and his brothers. In the ninth, they fly away. In the noh play Hagoromo, the fisherman gives the robe back on the same day, and she dances for him as a thank you. No ancient author compares them: this is a modern comparison.",
     "source": "Noh play Hagoromo; Fudoki of Omi (fragment); Volundarkvida"
   },
   {
@@ -931,7 +931,7 @@
         "perso": "aegir"
       }
     ],
-    "lien": "Two lords of the sea who receive guests in a hall under the water.",
+    "lien": "Two lords of the sea who receive guests in their halls.",
     "diff": "Aegir is known for his beer and his feasts for the gods. Watatsumi gives his guest a daughter to marry and two jewels that command the tides, and he finds the lost hook in the mouth of a fish. No ancient author compares them: this is a modern comparison.",
     "source": "Kojiki, book 1; Lokasenna; Prose Edda (Skaldskaparmal)"
   },
