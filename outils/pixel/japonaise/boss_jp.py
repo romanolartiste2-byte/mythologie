@@ -268,3 +268,4 @@ def nui_d(s,f):
         s.forme(F([(-9,-9),(-2,-13),(4,-19),(8,-19),(8,-11),(4,-5),(-4,-4)]),'os',6,amb=2.9);s.forme(F([(3,-18),(5,-24),(10,-24),(11,-19),(8,-15)]),'os',4,amb=3.2);s.forme(F([(4,-23),(5,-27),(7,-25),(8,-28),(10,-25),(11,-23)]),'laque',2,lisse=False,amb=3.4);s.meche(*F([(10,-21.6),(13,-21.4),(15,-20)]),2.8,.8,'or',4);s.meche(*F([(10,-19),(11,-16),(10,-14)]),2.6,1,'laque',3.6);s.px(*zip(F([(8.4,-22)])[0]),R['noir'][0],2);[s.ligne(F([(a,-5),(a,0),(a+3,0)]),R['or'][4]) for a in(-1,2)];s.meche(*F([(-5,-10),(0,-6),(4,-9)]),4,1,'os',2.2)
 B_JP={'izanami':(iza_f,iza,iza_d),'orochi':(oro_f,oro,oro_d),'white-boar-of-ibuki':(san_f,san,san_d),'tenjin':(ten_f,ten,ten_d),'sojobo':(soj_f,soj,soj_d),'tomomori':(tom_f,tom,tom_d),'shuten-doji':(shu_f,shu,shu_d),'tamamo':(tam_f,tam,tam_d),'endless-night':(nui_f,nui,nui_d)}
 if __name__=='__main__': monter({k:B_JP[k] for k in sys.argv[2:] or B_JP},sys.argv[1],4)
+from enfer_jp import E_JP;B_JP.update(E_JP)

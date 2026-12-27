@@ -42,8 +42,8 @@
    {
     "q": "Which of these can be a kami?",
     "choix": [
-     "Only the gods of the sky",
-     "Only dead emperors",
+     "Only the gods who live in the sky",
+     "Only emperors who are dead",
      "A goddess, a mountain or a wolf",
      "Only a priest of a shrine"
     ],
@@ -55,8 +55,8 @@
     "q": "What do the first three gods of the Kojiki do after they appear?",
     "choix": [
      "They hide, and nobody sees them",
-     "They fight over the sky",
-     "They build the first shrine",
+     "They fight over the high sky",
+     "They build the first shrine of Japan",
      "They have eight children"
     ],
     "bonne": 0,
@@ -66,9 +66,9 @@
    {
     "q": "What does the young Earth look like in the Kojiki?",
     "choix": [
-     "A burning mountain",
+     "A burning mountain in an empty sea",
      "Floating oil, drifting like a jellyfish",
-     "A flat field of ice",
+     "A flat field of ice under the stars",
      "A giant turtle asleep"
     ],
     "bonne": 1,
@@ -78,8 +78,8 @@
    {
     "q": "How does the Nihon Shoki describe the beginning of the world?",
     "choix": [
-     "A god cuts the sky with a sword",
-     "A bird drops a stone in the sea",
+     "A god cuts the dark sky in two with his sword",
+     "A bird drops a stone into the empty sea",
      "The sun gives birth to the land",
      "One mass like an egg, whose light part rises"
     ],
@@ -161,7 +161,7 @@
    {
     "q": "What happens to the first child, Hiruko?",
     "choix": [
-     "He becomes the first emperor",
+     "He grows up and becomes the first emperor",
      "He hides in a cave",
      "He is sent away in a boat of reeds",
      "He turns into a bird"
@@ -197,8 +197,8 @@
    {
     "q": "How does Izanami die?",
     "choix": [
-     "Bitten by a snake",
-     "Drowned in the salt sea",
+     "Bitten by a snake in the high grass",
+     "Drowned while she makes the last island",
      "Burned at the birth of the god of fire",
      "Struck by lightning"
     ],
@@ -279,8 +279,8 @@
    {
     "q": "Why is Izanami angry?",
     "choix": [
-     "He came without a gift",
-     "He killed the god of fire",
+     "He came to see her without bringing any gift",
+     "He killed the god of fire with his long sword",
      "He looked at her, although she asked him not to",
      "He ate the food of the dead"
     ],
@@ -375,7 +375,7 @@
    {
     "q": "Why do the sun and the moon live apart, in the Nihon Shoki?",
     "choix": [
-     "Tsukuyomi stole the necklace",
+     "Tsukuyomi stole the necklace of the sun",
      "They lost a race in the sky",
      "Tsukuyomi killed a goddess of food",
      "Susanoo put a sea between them"
@@ -388,7 +388,7 @@
     "q": "Why does Susanoo weep, instead of ruling the sea?",
     "choix": [
      "He wants to go to his mother's land",
-     "He has lost his sword",
+     "He has lost his sword in the waves",
      "He is afraid of the sea",
      "He wants to be the sun"
     ],
@@ -399,8 +399,8 @@
    {
     "q": "How does Amaterasu get ready to meet her brother?",
     "choix": [
-     "She cooks a feast",
-     "She hides in a cave",
+     "She cooks a great feast for him",
+     "She closes the door of her cave",
      "She asks her father for help",
      "She arms herself like a warrior"
     ],
@@ -411,7 +411,7 @@
    {
     "q": "What do Amaterasu and Susanoo use to make children in their oath?",
     "choix": [
-     "Clay and river water",
+     "Clay and water from the river",
      "Two peaches",
      "His sword and her jewels",
      "Feathers and rice"
@@ -472,8 +472,8 @@
    {
     "q": "Why is it so serious that Susanoo breaks the rice fields of Heaven?",
     "choix": [
-     "He burns the shrine of Ise",
-     "He steals the moon",
+     "He burns the great shrine of the sun at Ise",
+     "Without the fields the gods cannot go home",
      "He breaks the Floating Bridge",
      "Japan lives on rice, and he ruins the fields"
     ],
@@ -496,7 +496,7 @@
    {
     "q": "Why do the gods laugh in front of the cave of the sun?",
     "choix": [
-     "Susanoo falls into the river",
+     "Susanoo slips and falls into the river",
      "The rooster sings badly",
      "Uzume dances on an upside-down tub",
      "The mirror makes them ugly"
@@ -521,8 +521,8 @@
     "q": "Who pulls Amaterasu out of the cave?",
     "choix": [
      "Tajikarao, the strongest god",
-     "Uzume, the dancer",
-     "Susanoo, her brother",
+     "Uzume, the goddess who dances",
+     "Her brother Susanoo, who is sorry",
      "A rooster"
     ],
     "bonne": 0,
@@ -579,7 +579,7 @@
    {
     "q": "In Izumo, how does Susanoo know that people live up the river?",
     "choix": [
-     "He hears a drum",
+     "He hears a drum in the night",
      "He sees chopsticks floating",
      "He smells smoke",
      "A bird tells him"
@@ -591,7 +591,7 @@
    {
     "q": "What does Susanoo do with Kushinada before he fights the serpent?",
     "choix": [
-     "He hides her in a cave",
+     "He hides her in a deep cave",
      "He sends her to Heaven",
      "He turns her into a comb",
      "He gives her his sword"
@@ -604,8 +604,8 @@
     "q": "How does Susanoo beat the serpent with eight heads?",
     "choix": [
      "He makes it drunk with sake",
-     "He blinds it with a mirror",
-     "He burns the forest",
+     "He blinds it with a bronze mirror",
+     "He burns the forest around it",
      "He asks eight gods to help"
     ],
     "bonne": 0,
@@ -627,8 +627,8 @@
    {
     "q": "What do many people see in the serpent Orochi today?",
     "choix": [
-     "A chain of volcanoes",
-     "A foreign army",
+     "A chain of old volcanoes",
+     "An army from across the sea",
      "A river that floods the fields",
      "The Milky Way"
     ],
@@ -695,7 +695,7 @@
     "q": "How did the white hare cross the sea?",
     "choix": [
      "On the backs of the wani",
-     "In a small boat",
+     "In a small boat made of bark",
      "On a floating tree",
      "On the wings of a bird"
     ],
@@ -706,8 +706,8 @@
    {
     "q": "What heals the white hare?",
     "choix": [
-     "Salt water and wind",
-     "The song of a princess",
+     "Salt water and the wind of the mountain",
+     "The song that a princess sings to it",
      "Fresh water and the powder of cattails",
      "A magic peach"
     ],
@@ -787,7 +787,7 @@
    {
     "q": "What does Susanoo call young Okuninushi when he arrives?",
     "choix": [
-     "The Thief of the Koto",
+     "The Thief of the Koto and the Bow",
      "The Ugly Man of the Reed Plains",
      "The Master of Snakes",
      "The Son of the Sun"
@@ -799,7 +799,7 @@
    {
     "q": "How does Okuninushi survive the room of snakes?",
     "choix": [
-     "He sings until morning",
+     "He sings to the snakes until the morning",
      "He puts them to sleep with sake",
      "Suseri gives him a scarf to wave",
      "He burns the room"
@@ -823,7 +823,7 @@
    {
     "q": "Why can Susanoo not catch Okuninushi and Suseri at once?",
     "choix": [
-     "He has lost his sword",
+     "His horse has run away in the night",
      "He is afraid of the sea",
      "He is turned to stone",
      "His hair is tied to the beams"
@@ -896,7 +896,7 @@
    {
     "q": "How does Suseri stop Okuninushi from leaving?",
     "choix": [
-     "She hides his horse",
+     "She hides his horse in the forest",
      "She calls her father",
      "She locks the gate",
      "She sings to him and offers a cup"
@@ -909,7 +909,7 @@
     "q": "Who knows the name of the tiny god Sukunabikona?",
     "choix": [
      "Kuebiko, the scarecrow",
-     "The toad",
+     "The old toad in the grass",
      "The god of the sea",
      "Suseri"
     ],
@@ -920,7 +920,7 @@
    {
     "q": "How did Kamimusubi lose the tiny god Sukunabikona?",
     "choix": [
-     "He was stolen by a bird",
+     "A bird took him from the nest",
      "He was sold for rice",
      "He slipped between his fingers",
      "He ran after the moon"
@@ -932,7 +932,7 @@
    {
     "q": "What do Okuninushi and Sukunabikona teach people?",
     "choix": [
-     "To make swords",
+     "To make swords, and to win their wars",
      "To heal, and to protect their fields",
      "To read the stars",
      "To build ships"
@@ -945,9 +945,9 @@
     "q": "What is special about the shrine of Miwa?",
     "choix": [
      "People pray to the mountain itself",
-     "It stands under the sea",
+     "It stands on red pillars in the sea",
      "It is built of iron",
-     "It is moved every year"
+     "It is moved to a new place every year"
     ],
     "bonne": 0,
     "explication": "The mountain is sacred, so there is no main building for the god.",
@@ -1005,7 +1005,7 @@
    {
     "q": "What are the kunitsukami?",
     "choix": [
-     "The gods of Heaven",
+     "The gods of high Heaven",
      "The gods of the land",
      "The dead warriors",
      "The priests of Ise"
@@ -1017,7 +1017,7 @@
    {
     "q": "How does Ame-no-Wakahiko die?",
     "choix": [
-     "He drowns in the sea",
+     "He drowns on the way back to Heaven",
      "A pheasant blinds him",
      "His own arrow is thrown back at him",
      "Okuninushi poisons him"
@@ -1041,8 +1041,8 @@
    {
     "q": "What happens to Takeminakata?",
     "choix": [
-     "He dies on the beach",
-     "He becomes a rock",
+     "He dies on the beach, under a great rock",
+     "He goes back to Heaven and says he is sorry",
      "He marries Amaterasu",
      "He flees to Suwa and promises to stay there"
     ],
@@ -1110,8 +1110,8 @@
    {
     "q": "Why is Ninigi sent instead of his father?",
     "choix": [
-     "His father died",
-     "He won a race",
+     "His father died on the way down from Heaven",
+     "He won a race against all his brothers",
      "His father was thrown out of Heaven",
      "He was born while his father was getting ready"
     ],
@@ -1134,7 +1134,7 @@
    {
     "q": "What are the three treasures of the emperors?",
     "choix": [
-     "A cup, a bow and a crown",
+     "A bow, a crown and a cup of gold",
      "A bell, a fan and a scroll",
      "A mirror, a jewel and a sword",
      "A comb, a peach and a rope"
@@ -1159,7 +1159,7 @@
     "q": "In the Kojiki, why does the sea cucumber have a strange mouth?",
     "choix": [
      "Uzume cut it because it did not answer",
-     "It bit a sword",
+     "It bit the sword of Sarutahiko and broke it",
      "Sarutahiko stepped on it",
      "It ate a hot stone"
     ],
@@ -1219,7 +1219,7 @@
    {
     "q": "Why does Ninigi send Iwanaga back?",
     "choix": [
-     "She refuses to speak",
+     "She refuses to speak to him",
      "He finds her ugly and is afraid",
      "She is already married",
      "She insults the sun"
@@ -1232,7 +1232,7 @@
     "q": "What would Iwanaga have given to the children of Ninigi?",
     "choix": [
      "The gift of flying",
-     "Power over fire",
+     "The power to walk through fire",
      "A life as long as the rocks",
      "A great army"
     ],
@@ -1244,7 +1244,7 @@
     "q": "How does Konohanasakuya prove to Ninigi that she told the truth?",
     "choix": [
      "She gives birth in a burning hall",
-     "She walks on the sea",
+     "She walks on the sea in front of him",
      "She calls the sun as a witness",
      "She drinks poison"
     ],
@@ -1338,7 +1338,7 @@
     "q": "What does Hoori offer in place of the lost hook?",
     "choix": [
      "Hooks made from his own sword",
-     "A boat full of fish",
+     "A boat full of fish from the deep sea",
      "His bow and arrows",
      "A jewel from his neck"
     ],
@@ -1349,7 +1349,7 @@
    {
     "q": "Where is the lost hook of Hoori in the end?",
     "choix": [
-     "In the well of the palace",
+     "In the deep well of the sea palace",
      "Under the boat",
      "In the throat of a sea bream",
      "In the hair of the sea god"
@@ -1361,7 +1361,7 @@
    {
     "q": "What do the two jewels of the sea god do?",
     "choix": [
-     "They call the wind and the rain",
+     "They call the wind and the heavy rain",
      "They make the tide rise and fall",
      "They open the gate of Heaven",
      "They turn men into fish"
@@ -1375,7 +1375,7 @@
     "choix": [
      "A great sea monster",
      "An empty hut",
-     "A shining goddess",
+     "A shining goddess of light",
      "His brother"
     ],
     "bonne": 0,
@@ -1430,10 +1430,10 @@
    {
     "q": "What do historians think of the date 660 BC for the first emperor?",
     "choix": [
-     "It is proved by a tomb",
+     "It is proved by a tomb and its writing",
      "It is a legend, calculated much later",
      "It is the date of the Kojiki",
-     "It comes from Chinese witnesses"
+     "It comes from people who saw him in China"
     ],
     "bonne": 1,
     "explication": "There was no kingdom of that size in Japan at that time.",
@@ -1455,7 +1455,7 @@
     "q": "How does the sword reach Takakuraji?",
     "choix": [
      "Through the roof of his storehouse",
-     "In the mouth of a bear",
+     "In the mouth of a great black bear",
      "On the sea",
      "In a basket of rice"
     ],
@@ -1478,8 +1478,8 @@
    {
     "q": "What blinds the enemies of Jimmu?",
     "choix": [
-     "A wall of fire",
-     "The mirror of Amaterasu",
+     "A wall of fire around the camp",
+     "The light of the mirror of Amaterasu",
      "A golden bird on Jimmu's bow",
      "A storm of sand"
     ],
@@ -1544,7 +1544,7 @@
    {
     "q": "Why does the emperor send his son Yamato Takeru away?",
     "choix": [
-     "He wants to give him land",
+     "He wants to give him new land",
      "His son asks for it",
      "A priest demands it",
      "He is afraid of his violence"
@@ -1568,8 +1568,8 @@
    {
     "q": "Why is the sword called \"the grass cutter\"?",
     "choix": [
-     "It was found in a meadow",
-     "It is thin like a leaf",
+     "It was found by a farmer in a wet meadow",
+     "It is as thin and as green as a leaf of grass",
      "He cut burning grass with it to save his life",
      "Farmers used it"
     ],
@@ -1580,7 +1580,7 @@
    {
     "q": "What mistake does Yamato Takeru make on mount Ibuki?",
     "choix": [
-     "He sleeps under a tree",
+     "He sleeps under a holy tree",
      "He takes the god for a messenger",
      "He drinks from a spring",
      "He kills a crow"
@@ -1652,7 +1652,7 @@
    {
     "q": "What does a torii mark?",
     "choix": [
-     "The tomb of an emperor",
+     "The tomb of an emperor and his family",
      "The entrance to the place of a kami",
      "The road to the sea",
      "The house of a samurai"
@@ -1677,7 +1677,7 @@
     "q": "What does the straw rope of a shrine recall?",
     "choix": [
      "The rope behind Amaterasu at the cave",
-     "The rope that tied the serpent",
+     "The rope that Susanoo tied on the serpent",
      "The net of a fisherman",
      "The hair of Susanoo"
     ],
@@ -1688,7 +1688,7 @@
    {
     "q": "What is the shintai of a shrine?",
     "choix": [
-     "The dance of a priest",
+     "The dance that the priest does at night",
      "The money of the visitors",
      "The song of the bell",
      "An object in which the kami can stay"
@@ -1760,7 +1760,7 @@
     "q": "Why was the kami of rice also the kami of money?",
     "choix": [
      "Rice was made of gold",
-     "Merchants grew all the rice",
+     "Merchants grew the best rice",
      "Coins had the shape of rice",
      "People counted wealth in rice"
     ],
@@ -1795,7 +1795,7 @@
    {
     "q": "What are the white foxes of Inari?",
     "choix": [
-     "The children of Inari",
+     "The lost children of Inari",
      "The messengers of Inari",
      "The enemies of Inari",
      "Inari in disguise"
@@ -1808,7 +1808,7 @@
     "q": "How is Inari shown?",
     "choix": [
      "As a young goddess or as an old man",
-     "Always as a fox",
+     "Always as a white fox with a key",
      "Only as a warrior",
      "Never in pictures"
     ],
@@ -1861,9 +1861,9 @@
    {
     "q": "What is special about Tenjin?",
     "choix": [
-     "He is older than Amaterasu",
+     "He is much older than Amaterasu herself",
      "He was a real man before he was a kami",
-     "He is a fox",
+     "He lost all of his shrines in a fire",
      "He never had a shrine"
     ],
     "bonne": 1,
@@ -1886,8 +1886,8 @@
     "q": "What is an onryo?",
     "choix": [
      "The ghost of a person who died with a great injustice",
-     "A god of the sea",
-     "A priest of the court",
+     "A god of the sea who sends storms to the ships",
+     "A priest who prays for the dead of the court",
      "A kind of thunder"
     ],
     "bonne": 0,
@@ -1897,7 +1897,7 @@
    {
     "q": "What happened at the palace of Kyoto in 930?",
     "choix": [
-     "The capital was moved",
+     "The capital was moved to Nara",
      "Michizane came home",
      "The Fujiwara lost a war",
      "Lightning struck the palace"
@@ -2009,7 +2009,7 @@
    {
     "q": "Who was Hotei?",
     "choix": [
-     "The Buddha himself",
+     "The Buddha himself, as an old man",
      "Probably a real Chinese monk",
      "A Japanese emperor",
      "A god of thunder"
@@ -2022,7 +2022,7 @@
     "q": "What do people put under their pillow at New Year?",
     "choix": [
      "A picture of the treasure ship",
-     "A coin from Ise",
+     "A gold coin from the shrine of Ise",
      "A dry sea bream",
      "A letter to the emperor"
     ],
@@ -2079,7 +2079,7 @@
    {
     "q": "Why do families put pine and bamboo at the door?",
     "choix": [
-     "To keep the snow out",
+     "So that the snow of the north stays outside",
      "So that the kami of the year finds the way",
      "To honour the emperor",
      "To feed the oxen"
@@ -2115,7 +2115,7 @@
    {
     "q": "What happens if it rains at Tanabata?",
     "choix": [
-     "They meet on the Earth",
+     "They meet on the Earth instead",
      "The oxen fly",
      "The wishes burn",
      "They cannot meet that year"
@@ -2199,7 +2199,7 @@
     "choix": [
      "The ghost of one dead person",
      "A god of a mountain",
-     "An animal that talks",
+     "An old animal that learned to talk",
      "A priest"
     ],
     "bonne": 0,
@@ -2209,8 +2209,8 @@
    {
     "q": "What did Toriyama Sekien do?",
     "choix": [
-     "He killed a famous demon",
-     "He built a shrine for ghosts",
+     "He killed a famous demon with a brush",
+     "He built a shrine for all the ghosts",
      "He drew yokai in a book, one by one",
      "He forbade scary stories"
     ],
@@ -2221,7 +2221,7 @@
    {
     "q": "In the game of the hundred candles, what happens after each story?",
     "choix": [
-     "One bean is eaten",
+     "One bean is eaten by all",
      "One candle is put out",
      "One door is opened",
      "One bell is rung"
@@ -2236,7 +2236,7 @@
      "The family will be ruined",
      "The house is clean",
      "Spring is coming",
-     "A child will be born"
+     "A child will be born there soon"
     ],
     "bonne": 0,
     "explication": "While the child stays, the house is lucky.",
@@ -2286,7 +2286,7 @@
    {
     "q": "Where is the strength of the kappa?",
     "choix": [
-     "In its shell",
+     "In the hard shell on its back",
      "In the water on its head",
      "In its beak",
      "In its tail"
@@ -2312,7 +2312,7 @@
     "choix": [
      "Bow, so that it bows back",
      "Sing it a lullaby",
-     "Offer it tea",
+     "Offer it a cup of hot tea",
      "Tell it your name"
     ],
     "bonne": 0,
@@ -2335,7 +2335,7 @@
     "q": "How does the kappa near Matsue sign its promise?",
     "choix": [
      "With its own blood",
-     "With a drawing of a fish",
+     "With a drawing of a small fish",
      "With its hand dipped in ink",
      "With the name of the horse"
     ],
@@ -2404,7 +2404,7 @@
     "q": "What does the great tengu carry?",
     "choix": [
      "A fan of feathers",
-     "A bag of rice",
+     "A bag full of white rice",
      "A fishing rod",
      "A mirror"
     ],
@@ -2427,10 +2427,10 @@
    {
     "q": "What did people say when a lost child came back confused?",
     "choix": [
-     "He was bitten by a kappa",
+     "He was bitten by a kappa in the river",
      "He was hidden by the tengu",
-     "He had seen the sun",
-     "He was a ghost"
+     "He was a ghost",
+     "He had looked at the sun for too long"
     ],
     "bonne": 1,
     "explication": "The boy Torakichi became famous for such a story around 1820.",
@@ -2497,9 +2497,9 @@
    {
     "q": "What did \"oni\" mean at first, according to an old dictionary?",
     "choix": [
-     "Something red",
-     "Something hidden",
      "A strong man",
+     "Something hidden",
+     "Something red and strong",
      "A mountain"
     ],
     "bonne": 1,
@@ -2523,8 +2523,8 @@
     "choix": [
      "A woman turned into a demon by jealousy",
      "A laughing god of luck",
-     "A hungry fox",
-     "An old warrior"
+     "A fox that is hungry and very old",
+     "A warrior who died far away from his home"
     ],
     "bonne": 0,
     "explication": "Her mouth is angry and sad at the same time.",
@@ -2533,8 +2533,8 @@
    {
     "q": "How does the oni get its arm back from Tsuna?",
     "choix": [
-     "It breaks the wall",
-     "It offers gold",
+     "It breaks the wall of the house in a storm",
+     "It offers a chest of gold",
      "It waits a hundred years",
      "It takes the shape of Tsuna's aunt"
     ],
@@ -2545,10 +2545,10 @@
    {
     "q": "Why do some families called Watanabe not throw beans?",
     "choix": [
-     "They are friends of the oni",
+     "They are old friends of the oni of Kyoto",
      "They cannot eat beans",
      "The demons already fear their name",
-     "The emperor forbade it"
+     "The emperor told them not to do it"
     ],
     "bonne": 2,
     "explication": "It comes from the legend of Watanabe no Tsuna.",
@@ -2623,7 +2623,7 @@
     "q": "Who was Tamamo-no-Mae?",
     "choix": [
      "A fox with nine tails at court",
-     "A princess of the moon",
+     "A princess who came down from the moon",
      "The wife of Susanoo",
      "A ghost in a well"
     ],
@@ -2634,7 +2634,7 @@
    {
     "q": "Why did animals really die near the killing stone?",
     "choix": [
-     "Hunters hid behind it",
+     "Hunters hid behind it and shot at them at night",
      "It fell on them",
      "Poisonous gas comes out of the ground there",
      "The river was too deep"
@@ -2725,7 +2725,7 @@
    {
     "q": "What keeps a yurei in the world?",
     "choix": [
-     "A magic stone",
+     "A magic stone that lies on the grave",
      "A strong feeling or a missing ceremony",
      "The order of a god",
      "A full moon"
@@ -2737,7 +2737,7 @@
    {
     "q": "In the ghost story, why does the pale woman buy sweets each night?",
     "choix": [
-     "To trick the shopkeeper",
+     "To pay back a debt to the shopkeeper",
      "To offer them to a fox",
      "To feed her baby in the grave",
      "To break a curse"
@@ -2750,7 +2750,7 @@
     "q": "Why is a Japanese ghost dressed in white?",
     "choix": [
      "The dead were dressed in white",
-     "White is the colour of snow",
+     "White is the colour of the moon",
      "It hides better at night",
      "Only nobles became ghosts"
     ],
@@ -2858,7 +2858,7 @@
    {
     "q": "What does the snow woman forbid Minokichi to do?",
     "choix": [
-     "To cross the river",
+     "To go back to the river at night",
      "To marry",
      "To tell what he has seen",
      "To light a fire"
@@ -2870,7 +2870,7 @@
    {
     "q": "What do the villagers find strange about O-Yuki?",
     "choix": [
-     "She never speaks",
+     "She never speaks to them",
      "She does not grow old",
      "She has cold hands",
      "She hates the snow"
@@ -2884,7 +2884,7 @@
     "choix": [
      "Because of their children",
      "Because spring has come",
-     "Because he begs her",
+     "Because he asks her to forgive him",
      "Because a monk arrives"
     ],
     "bonne": 0,
@@ -2939,9 +2939,9 @@
    {
     "q": "What protects the young nobleman from the night parade of a hundred demons?",
     "choix": [
-     "His sword",
+     "The long sword of his grandfather, under his seat",
      "A sacred text sewn into his robe",
-     "A coin from Ise",
+     "A gold coin from the shrine of Ise",
      "The smell of fish"
     ],
     "bonne": 1,
@@ -2954,7 +2954,7 @@
      "After one winter",
      "When it is broken",
      "After a hundred years",
-     "When it is sold"
+     "When its owner dies"
     ],
     "bonne": 2,
     "explication": "So people threw things out before that age.",
@@ -2964,9 +2964,9 @@
     "q": "Why are the old tools that become spirits angry?",
     "choix": [
      "They were thrown away after long service",
-     "They were painted red",
+     "They were painted red by a bad craftsman",
      "They were never used",
-     "A fox stole them"
+     "A fox stole them from their house"
     ],
     "bonne": 0,
     "explication": "\"They throw us into the street like rubbish!\"",
@@ -2975,7 +2975,7 @@
    {
     "q": "What is strange about a rokurokubi?",
     "choix": [
-     "She has two tails",
+     "She has two tails under her robe",
      "She has no shadow",
      "She walks backwards",
      "Her neck grows while she sleeps"
@@ -3042,9 +3042,9 @@
    {
     "q": "What happened at Dan-no-ura in 1185?",
     "choix": [
-     "The Mongols landed",
+     "The Mongols landed with a great fleet",
      "The capital burned",
-     "The first shogun died",
+     "The first shogun died in his boat",
      "The Taira family was destroyed at sea"
     ],
     "bonne": 3,
@@ -3066,7 +3066,7 @@
    {
     "q": "Where do the servants find Hoichi at night?",
     "choix": [
-     "On a ship",
+     "On a ship, far out on the dark sea",
      "In the palace of a lord",
      "In front of the tomb of the emperor",
      "In a tengu's tree"
@@ -3080,7 +3080,7 @@
     "choix": [
      "They were shining",
      "The text was not written on them",
-     "He moved them",
+     "The rain had washed the text away",
      "They were too big"
     ],
     "bonne": 1,
@@ -3093,7 +3093,7 @@
      "He becomes famous and rich",
      "He becomes a ghost",
      "He leaves music",
-     "He goes to war"
+     "He goes to war for the Taira"
     ],
     "bonne": 0,
     "explication": "People come from far away to hear Hoichi the Earless.",
@@ -3156,7 +3156,7 @@
    {
     "q": "What is true about Raiko?",
     "choix": [
-     "He was invented in 1900",
+     "He was invented for a play in about 1900",
      "He really lived, but his demons are legends",
      "He was a god of thunder",
      "He was the first shogun"
@@ -3168,7 +3168,7 @@
    {
     "q": "Who discovers where the stolen women of Kyoto are?",
     "choix": [
-     "Kintaro",
+     "Kintaro, the boy with the axe",
      "A fox",
      "Abe no Seimei, the diviner",
      "The emperor's cook"
@@ -3181,9 +3181,9 @@
     "q": "What is special about the sake that three old men give to Raiko?",
     "choix": [
      "It is good for humans and poison for demons",
-     "It makes you invisible",
+     "It makes the person who drinks it invisible",
      "It is made of snow",
-     "It is water"
+     "It gives the strength of a hundred men"
     ],
     "bonne": 0,
     "explication": "The old men were gods in disguise.",
@@ -3194,7 +3194,7 @@
     "choix": [
      "It sings",
      "It turns to gold",
-     "It asks for water",
+     "It asks Raiko for water",
      "It bites Raiko's helmet"
     ],
     "bonne": 3,
@@ -3204,7 +3204,7 @@
    {
     "q": "What did the word \"tsuchigumo\" first mean?",
     "choix": [
-     "A kind of drink",
+     "A strong drink of the mountain people",
      "A mountain near Kyoto",
      "People who did not obey the emperor",
      "A net for fish"
@@ -3296,7 +3296,7 @@
    {
     "q": "Why does Yoritomo turn against his brother?",
     "choix": [
-     "He lost a battle",
+     "He lost a great battle at sea",
      "He joined the Taira",
      "He accepted titles without asking him",
      "He stole his horse"
@@ -3308,7 +3308,7 @@
    {
     "q": "How does Benkei convince the guards at the barrier?",
     "choix": [
-     "He pays them with gold",
+     "He pays them with gold coins",
      "He beats his own master",
      "He kills the officer",
      "He turns into a tengu"
@@ -3392,10 +3392,10 @@
    {
     "q": "How is the second lord who wants to marry Kaguya found out?",
     "choix": [
-     "The branch burns",
+     "His golden branch burns in front of everyone",
      "A dragon speaks",
      "The craftsmen come to ask for their money",
-     "He forgets his story"
+     "He forgets his own story twice"
     ],
     "bonne": 2,
     "explication": "They had made the branch of jewels for him.",
@@ -3405,7 +3405,7 @@
     "q": "How does Kaguya test the robe of the fire rat?",
     "choix": [
      "She puts it in the fire",
-     "She washes it",
+     "She washes it in the river",
      "She gives it to a rat",
      "She wears it at night"
     ],
@@ -3417,8 +3417,8 @@
     "q": "What does the robe of feathers do to Kaguya?",
     "choix": [
      "It makes her a bird",
-     "It protects her from arrows",
-     "It makes her invisible",
+     "It protects her from the arrows of the guards",
+     "It makes her invisible to the old man",
      "It makes her forget her sorrow and her love"
     ],
     "bonne": 3,
@@ -3429,7 +3429,7 @@
     "q": "What does the emperor do with the medicine of long life?",
     "choix": [
      "He drinks it",
-     "He gives it to the old man",
+     "He gives it to the old man and his wife",
      "He has it burned on a mountain",
      "He throws it into the sea"
     ],
@@ -3485,7 +3485,7 @@
    {
     "q": "How does Urashima win the thanks of the sea?",
     "choix": [
-     "He gives back a fish-hook",
+     "He gives a lost fish-hook back",
      "He sings on the beach",
      "He kills a sea monster",
      "He saves a turtle from children"
@@ -3498,7 +3498,7 @@
     "q": "What is strange about the palace under the sea?",
     "choix": [
      "Each side has a different season",
-     "It is upside down",
+     "It hangs upside down in the water",
      "It has no doors",
      "It is built of ice"
     ],
@@ -3534,7 +3534,7 @@
     "q": "Who is the turtle in the oldest version of Urashima?",
     "choix": [
      "The princess herself",
-     "The king of the sea",
+     "The old king of the sea",
      "His dead mother",
      "A god of luck"
     ],
@@ -3595,10 +3595,10 @@
    {
     "q": "How was Momotaro born in the oldest printed versions?",
     "choix": [
-     "He fell from the moon",
+     "He came down from the moon on a rope of silver",
      "The old couple ate the peach and became young",
      "He came out of a bamboo",
-     "A turtle brought him"
+     "A turtle brought him on its back one morning"
     ],
     "bonne": 1,
     "explication": "The boy inside the fruit became usual in the schools of the 1800s.",
@@ -3621,7 +3621,7 @@
     "choix": [
      "They are supposed to hate each other",
      "They cannot swim",
-     "They are brothers",
+     "They are brothers from the same small village",
      "They do not eat millet"
     ],
     "bonne": 0,
@@ -3631,7 +3631,7 @@
    {
     "q": "What does the pheasant do in the attack on the island of the oni?",
     "choix": [
-     "It opens the gate",
+     "It opens the gate from the inside at night",
      "It sings them to sleep",
      "It carries the treasure",
      "It pecks at the eyes of the demons"
@@ -3643,7 +3643,7 @@
    {
     "q": "What did Akutagawa change in the story of Momotaro in 1924?",
     "choix": [
-     "He made Momotaro a girl",
+     "He made Momotaro a girl who hates fighting",
      "He moved it to the moon",
      "He told the story from the side of the oni",
      "He took out the animals"
@@ -3804,7 +3804,7 @@
    {
     "q": "What is a bodhisattva?",
     "choix": [
-     "A priest who guards a red gate",
+     "A priest who guards the red gate of a shrine",
      "A demon who has become good",
      "A being who stays to help all the others",
      "A king of the old capital"
@@ -3830,7 +3830,7 @@
     "choix": [
      "They were invented by the emperor",
      "They are local forms of the buddhas",
-     "They are enemies of the monks",
+     "They are the enemies of all monks",
      "They died when the monks came"
     ],
     "bonne": 1,
@@ -3910,7 +3910,7 @@
    {
     "q": "What does the name Kannon mean?",
     "choix": [
-     "The queen of the golden mountain",
+     "The one who lives on the golden mountain",
      "The light in the west",
      "The mother of the thousand gods",
      "The one who hears the sounds of the world"
@@ -3993,7 +3993,7 @@
    },
    {
     "titre": "Six roads",
-    "texte": "After the judgement you are born again, on one of the **Six Paths**:\n- the world of the **gods**, long and pleasant, but it ends too;\n- the world of **human beings**, where you can learn;\n- the world of the **fighting spirits**, who are always at war;\n- the world of the **animals**;\n- the world of the **hungry ghosts**, whose food turns to fire;\n- the **hells**, with their oni, their boiling pots and their mountain of swords.\n\nNone of them lasts for ever. That is important. Even the deepest hell has a way out, though it can take a very long time. The aim of Buddhism is to leave the wheel altogether.\n\nAnd there was at least one man with a season ticket. **Ono no Takamura**, a real poet and official of the 800s, worked at court by day. At night, people said, he climbed down a **well** in Kyoto and helped King Enma as a secretary."
+    "texte": "After the judgement you are born again, on one of the **Six Paths**:\n- the world of the **gods**, long and pleasant, but it ends too;\n- the world of **human beings**, where you can learn;\n- the world of the **fighting spirits**, who are always at war;\n- the world of the **animals**;\n- the world of the **hungry ghosts**, whose food turns to fire;\n- the **hells**, with their oni, their boiling pots and their mountain of swords.\n\nAt the gate of the hells stand two famous guards, **Ox-Head** and **Horse-Face**. In Japanese they are called **Gozu** and **Mezu**. They have the bodies of strong men and the heads of animals.\n\nNone of them lasts for ever. That is important. Even the deepest hell has a way out, though it can take a very long time. The aim of Buddhism is to leave the wheel altogether.\n\nAnd there was at least one man with a season ticket. **Ono no Takamura**, a real poet and official of the 800s, worked at court by day. At night, people said, he climbed down a **well** in Kyoto and helped King Enma as a secretary."
    },
    {
     "titre": "Why Obon exists",
@@ -4017,7 +4017,7 @@
    {
     "q": "What does Datsueba do at the river?",
     "choix": [
-     "She sings the children to sleep",
+     "She sings to the children at night",
      "She takes the clothes of the dead",
      "She sells tickets for the bridge",
      "She rows the boat"
@@ -4030,7 +4030,7 @@
     "q": "What does King Enma's mirror show?",
     "choix": [
      "The whole life of the dead person",
-     "The face of the next emperor",
+     "The face of the next emperor of Japan",
      "The way back home",
      "Only the good deeds"
     ],
@@ -4068,7 +4068,7 @@
      "It shows that summer is over",
      "It is a cow for a slow way back",
      "It keeps the mosquitoes away",
-     "It is a present for King Enma"
+     "It is a present for the horse of King Enma"
     ],
     "bonne": 1,
     "explication": "The cucumber is a horse, so that the dead come home quickly.",
@@ -4080,6 +4080,7 @@
    "Nihon Shoki, book 22, year 606 (translated by W. G. Aston, 1896)",
    "Konjaku Monogatari, book 20, story 45 (Ono no Takamura)",
    "Lafcadio Hearn, Glimpses of Unfamiliar Japan (1894)",
+   "Ox-Head and Horse-Face, Gozu and Mezu (Wikipedia, checked in 2026)",
    "Sanzu River; Bon Festival (Wikipedia, checked in 2026)"
   ]
  },
@@ -4127,7 +4128,7 @@
     "q": "Why was En no Gyoja sent away in 699?",
     "choix": [
      "He was accused of using magic",
-     "He had burned a temple",
+     "He had burned a temple in the capital",
      "He had killed a minister",
      "He refused to pay taxes"
     ],

@@ -95,6 +95,16 @@
    "cri": "Monks, again? The last ones lied to me and poured me a drink. There is no lie in the heart of a demon. Sit down!"
   },
   {
+   "id": "ox-head-and-horse-face",
+   "chapitre": 8,
+   "nom": "Ox-Head and Horse-Face",
+   "sous": "The Guards at the Gate of Hell",
+   "perso": "ox-head-and-horse-face",
+   "image": "lecon:judges-of-the-dead",
+   "titre": "Walker Through the Iron Gate",
+   "cri": "Name? Age? Bad deeds? No, do not tell us, the mirror knows. You are not on our list yet. So why do you knock?"
+  },
+  {
    "id": "tamamo",
    "chapitre": 0,
    "nom": "Tamamo-no-Mae",

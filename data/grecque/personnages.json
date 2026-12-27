@@ -1169,7 +1169,9 @@
       "hephaestus",
       "ares"
     ],
-    "enfants": [],
+    "enfants": [
+      "harmonia"
+    ],
     "monde": "olympus",
     "indices": [
       "She was born from foam on the sea.",
