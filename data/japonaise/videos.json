@@ -1,1 +1,814 @@
-{}
+{
+ "lecon:heaven-and-earth": [
+  {
+   "id": "ATnFsFRnRsI",
+   "titre": "Shinto Creation Myth: Izanami and Izanagi | History of Japan 1",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "qlKeVY_FsVg",
+   "titre": "What is Shinto?",
+   "chaine": "ReligionForBreakfast",
+   "langue": "en"
+  }
+ ],
+ "lecon:islands": [
+  {
+   "id": "BGPo-TvgiGc",
+   "titre": "Izanami and Izanagi - Underworld Blues - Japanese - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  },
+  {
+   "id": "JyZQXFylxsg",
+   "titre": "The Izanagi & Izanami - The Japanese Creation Myth (Japanese Mythology Explained)",
+   "chaine": "Mythology & Fiction Explained",
+   "langue": "en"
+  }
+ ],
+ "lecon:yomi": [
+  {
+   "id": "BGPo-TvgiGc",
+   "titre": "Izanami and Izanagi - Underworld Blues - Japanese - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  },
+  {
+   "id": "N1QksqU5ZaQ",
+   "titre": "Izanagi and Izanami: The Creation of the World (Fixed) - Japanese Mythology - See U in History",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:three-children": [
+  {
+   "id": "MEqgg9uuqfY",
+   "titre": "Izanagi and Izanami: The Origin of Amaterasu, Susanoo and Tsukuyomi - Japanese Mythology",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  },
+  {
+   "id": "YH9UYz608Ik",
+   "titre": "Tsukuyomi and Amaterasu - The Creation of Day and Night - Japanese Mythology - See U in History",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:rock-cave": [
+  {
+   "id": "NFyJGXicgPY",
+   "titre": "Miscellaneous Myths: Amaterasu and the Cave",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  },
+  {
+   "id": "0QJg16IST5o",
+   "titre": "Amaterasu and Susanoo: The Myth of the Cave and the Fight against the Dragon - Japanese Mythology",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:serpent": [
+  {
+   "id": "2cu1lHkSG80",
+   "titre": "Miscellaneous Myths: Kusanagi No Tsurugi",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  },
+  {
+   "id": "0QJg16IST5o",
+   "titre": "Amaterasu and Susanoo: The Myth of the Cave and the Fight against the Dragon - Japanese Mythology",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:white-hare": [
+  {
+   "id": "M53mGySTDN4",
+   "titre": "The Hare of Inaba - Japanese Myth - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  }
+ ],
+ "lecon:trials": [
+  {
+   "id": "gPnSgEfmvUo",
+   "titre": "Ōkuninushi's Tale - Japanese Myth - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  }
+ ],
+ "lecon:making-the-land": [
+  {
+   "id": "gPnSgEfmvUo",
+   "titre": "Ōkuninushi's Tale - Japanese Myth - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  }
+ ],
+ "lecon:giving-the-land": [
+  {
+   "id": "rIrQO6UtuK4",
+   "titre": "Amaterasu Tames the Earth (and where the Japanese people came from) | Japanese Mythology",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "lecon:grandson": [
+  {
+   "id": "dmfVxaEPkxI",
+   "titre": "The 3 Sacred Treasures in Japan - the Imperial Regalia",
+   "chaine": "The Japanalyst",
+   "langue": "en"
+  },
+  {
+   "id": "RvmUta-Z3i4",
+   "titre": "Japan's most sacred Shinto shrine is rebuilt every 20 years",
+   "chaine": "Associated Press",
+   "langue": "en"
+  }
+ ],
+ "lecon:blossom-and-rock": [
+  {
+   "id": "0nwpdIYA214",
+   "titre": "Japanese Mythology: The Godly Ancestors of Jimmu, the First Japanese Emperor",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "lecon:lost-hook": [
+  {
+   "id": "0nwpdIYA214",
+   "titre": "Japanese Mythology: The Godly Ancestors of Jimmu, the First Japanese Emperor",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "6XhQTHRWBv0",
+   "titre": "The Happy Hunter and the Skillful Fisher (Japanese Fairy Tales, chapter 13, read aloud)",
+   "chaine": "Enchanted Audiobook Library",
+   "langue": "en"
+  }
+ ],
+ "lecon:jimmu": [
+  {
+   "id": "lnwBLNBz3RY",
+   "titre": "Japan's Legendary First Emperor: The Chosen One Who Almost Failed | Jimmu 1",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "zj5hUYgTeTE",
+   "titre": "Emperor Jimmu's BRUTAL Struggle to Create Japan | Jimmu 2",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "lecon:yamato-takeru": [
+  {
+   "id": "2cu1lHkSG80",
+   "titre": "Miscellaneous Myths: Kusanagi No Tsurugi",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  },
+  {
+   "id": "W52qrVgoeHU",
+   "titre": "The Story of Prince Yamato Take (Japanese Fairy Tales, chapter 18, read aloud)",
+   "chaine": "Enchanted Audiobook Library",
+   "langue": "en"
+  }
+ ],
+ "lecon:shrine-gate": [
+  {
+   "id": "qlKeVY_FsVg",
+   "titre": "What is Shinto?",
+   "chaine": "ReligionForBreakfast",
+   "langue": "en"
+  },
+  {
+   "id": "bz6J_MjFpao",
+   "titre": "MUST WATCH Before Visiting a Shinto Shrine in Japan",
+   "chaine": "Let's ask Shogo | Your Japanese Friend in Kyoto",
+   "langue": "en"
+  },
+  {
+   "id": "iuZHotjtrJs",
+   "titre": "Shinto in Everyday Japanese Life",
+   "chaine": "Life Where I'm From",
+   "langue": "en"
+  }
+ ],
+ "lecon:fox-messengers": [
+  {
+   "id": "VuzheFHctt8",
+   "titre": "Why foxes became divine messengers in Shointoism",
+   "chaine": "Kyota Ko",
+   "langue": "en"
+  },
+  {
+   "id": "VaF2Nir0dks",
+   "titre": "History of Kitsune Yokai: Many-Tailed Fox Demons!",
+   "chaine": "Tofugu",
+   "langue": "en"
+  }
+ ],
+ "lecon:tenjin": [
+  {
+   "id": "O1DVtSyvHzs",
+   "titre": "How to Become a God in Classical Japan",
+   "chaine": "Kings and Things",
+   "langue": "en"
+  },
+  {
+   "id": "r3G6h_QYkeI",
+   "titre": "Michizane and Tenjin: The Illustrated Version",
+   "chaine": "University of Michigan Center for Japanese Studies",
+   "langue": "en"
+  }
+ ],
+ "lecon:seven-gods": [
+  {
+   "id": "5pXY57HIXa4",
+   "titre": "The 7 Lucky Gods in Japan from Hinduism, Buddhism, Taoism, Shintoism...",
+   "chaine": "The Japanalyst",
+   "langue": "en"
+  },
+  {
+   "id": "JQ4V7p7hBuE",
+   "titre": "The 7 Lucky Gods of Japan (Seven Santas??)",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "lecon:festivals": [
+  {
+   "id": "n_fA1Ifl8KA",
+   "titre": "Festival - Tanabata",
+   "chaine": "TheJapanSociety",
+   "langue": "en"
+  },
+  {
+   "id": "GovtY2k4Jq4",
+   "titre": "Japanese Folktale: A Demon's Curse Created One of Japan's Biggest Festivals",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "-5JqaVdIIcU",
+   "titre": "What You Need To Know About Obon - Inside Japan",
+   "chaine": "Inside Japan",
+   "langue": "en"
+  },
+  {
+   "id": "dQG42ZKiu84",
+   "titre": "What is Setsubun - INSIDE JAPAN",
+   "chaine": "Inside Japan",
+   "langue": "en"
+  }
+ ],
+ "lecon:yokai": [
+  {
+   "id": "ZxBQ2DxAiXc",
+   "titre": "Japanese Folk Tales: Yokai and Ghosts",
+   "chaine": "Villanova University",
+   "langue": "en"
+  },
+  {
+   "id": "X9uJWsangXQ",
+   "titre": "The World of Yōkai - Mysterious Spirit Allies",
+   "chaine": "Japan Video Topics - English",
+   "langue": "en"
+  }
+ ],
+ "lecon:kappa": [
+  {
+   "id": "6OZL31PgDvU",
+   "titre": "The Kappa: Hold onto Your Butts! - Japanese Myth - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  },
+  {
+   "id": "Ubp1qdEf3-k",
+   "titre": "Yōkai Files: Kappa - The River Monsters of Japanese Folklore",
+   "chaine": "JAPANquickies",
+   "langue": "en"
+  }
+ ],
+ "lecon:tengu": [
+  {
+   "id": "xYq0w9VOE58",
+   "titre": "Tengu: The Bird Demons Of Japanese Mythology - (Japanese Mythology & Folklore Explained)",
+   "chaine": "Mythology & Fiction Explained",
+   "langue": "en"
+  },
+  {
+   "id": "ZBxWrK3kQoY",
+   "titre": "Tengu: The Supernatural Spirit of Japanese Folklore - Japanese Mythology - See U in History",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "lecon:oni": [
+  {
+   "id": "GHJswuzP4ok",
+   "titre": "Japan's Oni. Demonic, Cannibalistic, and a Totally Great Hosts? - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  },
+  {
+   "id": "B_u3I65lvWQ",
+   "titre": "Oni - The Traditional Japanese Demon - The Story of Shuten Dōji (Japanese Folklore Explained)",
+   "chaine": "Mythology & Fiction Explained",
+   "langue": "en"
+  }
+ ],
+ "lecon:shape-shifters": [
+  {
+   "id": "dALZLB_W8Lc",
+   "titre": "The Japanese myth of the trickster raccoon - Iseult Gillespie",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  },
+  {
+   "id": "DENU39-2Hqg",
+   "titre": "What Everyone Gets Wrong About This Japanese Fox Monster",
+   "chaine": "Storied",
+   "langue": "en"
+  }
+ ],
+ "lecon:yurei": [
+  {
+   "id": "UTCkKQvJ98o",
+   "titre": "Yurei - The Terrifying Ghosts of Japan",
+   "chaine": "Let's Talk Religion",
+   "langue": "en"
+  },
+  {
+   "id": "uuFkkXdIMmM",
+   "titre": "Clare Pollard Talks About the Supernatural in Past and Present Japanese Art",
+   "chaine": "derbymuseums",
+   "langue": "en"
+  }
+ ],
+ "lecon:snow-woman": [
+  {
+   "id": "RVB8MJ2Q3TE",
+   "titre": "Fables and Folktales: Yuki-Onna",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  },
+  {
+   "id": "EREuuG50SOQ",
+   "titre": "Yuki-onna, the Snow Woman - Japanese Ghost Stories",
+   "chaine": "Jake Doubleyoo",
+   "langue": "en"
+  }
+ ],
+ "lecon:night-parade": [
+  {
+   "id": "lIouEKd74MM",
+   "titre": "Hyakki Yagyō (The Night Parade of 100 Demons)",
+   "chaine": "Museum of International Folk Art",
+   "langue": "en"
+  },
+  {
+   "id": "yPnnvQNP9yg",
+   "titre": "BSANZ 2020: Fiona McConnell: Toriyama Sekien's Night Procession of 100 Demons",
+   "chaine": "Bibliographical Society of Australia & New Zealand",
+   "langue": "en"
+  }
+ ],
+ "lecon:hoichi": [
+  {
+   "id": "9DbQ0mlgBvg",
+   "titre": "Hoichi The Earless - Japanese Ghost Stories",
+   "chaine": "Jake Doubleyoo",
+   "langue": "en"
+  },
+  {
+   "id": "8vUvc7DQX4o",
+   "titre": "1 Lafcadio Hearn Kwaidan The Story of Mimi-nashi Hoichi [English Original]",
+   "chaine": "The Japanese Page",
+   "langue": "en"
+  },
+  {
+   "id": "oYF-8k5Rz_8",
+   "titre": "The Story of the Heikegani Crab",
+   "chaine": "The Spurlock Museum of World Cultures",
+   "langue": "en"
+  }
+ ],
+ "lecon:raiko": [
+  {
+   "id": "aAH_3YXhJkM",
+   "titre": "Yokai Explained: Tsuchigumo, the Giant Spider",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "B_u3I65lvWQ",
+   "titre": "Oni - The Traditional Japanese Demon - The Story of Shuten Dōji (Japanese Folklore Explained)",
+   "chaine": "Mythology & Fiction Explained",
+   "langue": "en"
+  }
+ ],
+ "lecon:yoshitsune": [
+  {
+   "id": "SbajWMqLvFk",
+   "titre": "The Genpei War | FULL DOCUMENTARY",
+   "chaine": "The Shogunate",
+   "langue": "en"
+  },
+  {
+   "id": "vjFTaJzxnM4",
+   "titre": "The Legend of Benkei - Japan's Greatest Warrior Monk",
+   "chaine": "The Shogunate",
+   "langue": "en"
+  }
+ ],
+ "lecon:kaguya": [
+  {
+   "id": "gFRKC4linP4",
+   "titre": "Moon Princess Kaguya - Bamboo & Heart Break - Japanese Mythology - Extra Mythology",
+   "chaine": "Extra History",
+   "langue": "en"
+  },
+  {
+   "id": "nbZV2cUcTNY",
+   "titre": "Japanese Folktales: Tale of the Bamboo Cutter (Kaguya hime is Sailor Moon??)",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "lecon:urashima": [
+  {
+   "id": "KAma-_bjyfU",
+   "titre": "Fables and Folktales: Urashima-Tarō",
+   "chaine": "Overly Sarcastic Productions",
+   "langue": "en"
+  },
+  {
+   "id": "mj_vkfADZZU",
+   "titre": "Urashima Taro, a 1300-Year-Old Japanese Folktale (An Ancient Time Traveler)",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "lecon:momotaro": [
+  {
+   "id": "yTt4cwVVKSY",
+   "titre": "Momotaro, the Peach Boy (a cute tale used for war propaganda?) | Japanese Folktales",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "LN88CliyzEY",
+   "titre": "Folktales & Bedtime Stories: Peach Boy (in English)",
+   "chaine": "Japanese Song Academy",
+   "langue": "en"
+  }
+ ],
+ "histoire:moon-and-food": [
+  {
+   "id": "YH9UYz608Ik",
+   "titre": "Tsukuyomi and Amaterasu - The Creation of Day and Night - Japanese Mythology - See U in History",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "histoire:oath-of-children": [
+  {
+   "id": "htyHPh1KSvQ",
+   "titre": "Amaterasu vs Susanoo (When the Sun Disappeared) | Japanese Mythology",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "histoire:first-sumo": [
+  {
+   "id": "Q9Vt6NGBVBc",
+   "titre": "What is sumo, and why is it so popular? - Lee Thompson",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  }
+ ],
+ "histoire:smoke-of-nintoku": [
+  {
+   "id": "ZkUIMRTEe-k",
+   "titre": "Japan's mysterious 'keyhole' tombs - BBC REEL",
+   "chaine": "BBC Global",
+   "langue": "en"
+  }
+ ],
+ "histoire:feather-robe": [
+  {
+   "id": "9N999NMeuts",
+   "titre": "Japanese Noh Hagoromo (English subtitles)",
+   "chaine": "観世九皐会・矢来能楽堂【公式】",
+   "langue": "en"
+  }
+ ],
+ "histoire:takasago-pines": [
+  {
+   "id": "rFmsUk9wVsM",
+   "titre": "Hiroshi Sugimoto \"Noh Climax - Takasago\"",
+   "chaine": "Japan Foundation国際交流基金",
+   "langue": "en"
+  },
+  {
+   "id": "VG7Qu3gpX-M",
+   "titre": "Takasago, a full Japanese Noh play",
+   "chaine": "Minakata Kunio",
+   "langue": "ja"
+  }
+ ],
+ "histoire:grateful-foxes": [
+  {
+   "id": "VaF2Nir0dks",
+   "titre": "History of Kitsune Yokai: Many-Tailed Fox Demons!",
+   "chaine": "Tofugu",
+   "langue": "en"
+  }
+ ],
+ "histoire:somin-shorai": [
+  {
+   "id": "5uz6wZObVps",
+   "titre": "Gion Matsuri: Yasaka Shrine Events (Omukae chochin/Hanagasa junko/Kankousai)",
+   "chaine": "Discover Kyoto",
+   "langue": "en"
+  }
+ ],
+ "histoire:goblins-and-lump": [
+  {
+   "id": "F39ibqtIJSw",
+   "titre": "OLD MAN WITH THE LUMP (ENGLISH) Animation of Japanese Traditional Stories",
+   "chaine": "ボンボンアカデミー",
+   "langue": "en"
+  }
+ ],
+ "histoire:kuzunoha": [
+  {
+   "id": "bISDjR2W1gc",
+   "titre": "Life of Medieval Japanese Wizards (Onmyoji)",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "histoire:tea-kettle": [
+  {
+   "id": "54LuAi30B-I",
+   "titre": "The Magic Tea Kettle (Bunbuku Chagama)",
+   "chaine": "Asian Art Museum",
+   "langue": "en"
+  }
+ ],
+ "histoire:click-clack": [
+  {
+   "id": "p55cSqpdINg",
+   "titre": "Kachi-kachi Yama ( Old story of Japan )",
+   "chaine": "MienaYomigatariena",
+   "langue": "ja"
+  }
+ ],
+ "histoire:nabeshima-cat": [
+  {
+   "id": "IuUJ9BJGRm4",
+   "titre": "7 Cat Yokai That Will TERRIFY You (Adorably) | Yokai Explained",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "bLiQ2Ptzq2Y",
+   "titre": "Nekomata - The Fascinating Two-Tailed Cat of Japanese Mythology",
+   "chaine": "See U in History / Mythology",
+   "langue": "en"
+  }
+ ],
+ "histoire:boy-who-drew-cats": [
+  {
+   "id": "vJHfFpOcj5c",
+   "titre": "The Boy Who Drew Cats by LAFCADIO HEARN Audiobook - Emma Joyce",
+   "chaine": "CBGP Literature",
+   "langue": "en"
+  }
+ ],
+ "histoire:jikininki": [
+  {
+   "id": "IM6RYGYAUDo",
+   "titre": "7 Lafcadio Hearn's Kwaidan Story: Jikininki [English Story]",
+   "chaine": "The Japanese Page",
+   "langue": "en"
+  }
+ ],
+ "histoire:peony-lantern": [
+  {
+   "id": "7_gsS0l1h8I",
+   "titre": "The Peony Lantern Ghost Story",
+   "chaine": "Linfamy",
+   "langue": "en"
+  }
+ ],
+ "histoire:o-tei": [
+  {
+   "id": "-qx1P2uYwDA",
+   "titre": "3 Lafcadio Hearn Kwaidan The Story of Otei [English Original]",
+   "chaine": "The Japanese Page",
+   "langue": "en"
+  }
+ ],
+ "histoire:mandarin-ducks": [
+  {
+   "id": "TPK_lgxbQ9M",
+   "titre": "2 Lafcadio Hearn Kwaidan The Story of Oshidori [English Original]",
+   "chaine": "The Japanese Page",
+   "langue": "en"
+  }
+ ],
+ "histoire:mirror-and-bell": [
+  {
+   "id": "5jSK112AAZM",
+   "titre": "Lafcadio Hearn, Kwaidan: Of a Mirror and a Bell",
+   "chaine": "The Japanese Page",
+   "langue": "en"
+  }
+ ],
+ "histoire:diplomacy": [
+  {
+   "id": "XfyQ6uVx_-g",
+   "titre": "Lafcadio Hearn, Kwaidan: Diplomacy",
+   "chaine": "The Japanese Page",
+   "langue": "en"
+  },
+  {
+   "id": "LzkRxJ7KL14",
+   "titre": "2 \"Anti-Ghost Stories\" from Japan",
+   "chaine": "Jake Doubleyoo",
+   "langue": "en"
+  }
+ ],
+ "histoire:milk-cherry": [
+  {
+   "id": "UBkMDCCZo3A",
+   "titre": "4 Lafcadio Hearn Kwaidan Ubazakura - The Wet Nurse's Cherry Tree [English Original]",
+   "chaine": "The Japanese Page",
+   "langue": "en"
+  }
+ ],
+ "histoire:akinosuke": [
+  {
+   "id": "G3QO1oGtlu8",
+   "titre": "A Dream Inside a Dream | The Coziest Japanese Tale for Grown Ups",
+   "chaine": "Get Sleepy",
+   "langue": "en"
+  }
+ ],
+ "histoire:dojoji-bell": [
+  {
+   "id": "iFzo9NPovDo",
+   "titre": "The Spirit of Kabuki Dance: Kyoganoko Musume Dojoji",
+   "chaine": "Japan Cultural Expo 日本博",
+   "langue": "en"
+  },
+  {
+   "id": "doa4Q6zzkwA",
+   "titre": "The Maiden at Dōjō-ji Temple, Part 1: Entrance & Travel Dance",
+   "chaine": "Kabuki In-Depth",
+   "langue": "en"
+  }
+ ],
+ "histoire:long-sleeves": [
+  {
+   "id": "kbSJQFWbGq4",
+   "titre": "The Great Fire of Meireki | The Edo Period Episode 6",
+   "chaine": "The Shogunate",
+   "langue": "en"
+  }
+ ],
+ "histoire:bag-of-rice": [
+  {
+   "id": "lKS6291wXD0",
+   "titre": "My Lord Bag of Rice (Japanese Fairy Tales, chapter 1, read aloud)",
+   "chaine": "Enchanted Audiobook Library",
+   "langue": "en"
+  }
+ ],
+ "histoire:golden-boy": [
+  {
+   "id": "qasxJqFSZfU",
+   "titre": "KINTARO (ENGLISH) Animation of Japanese Traditional Stories",
+   "chaine": "ボンボンアカデミー",
+   "langue": "en"
+  },
+  {
+   "id": "H53HaNxlcFQ",
+   "titre": "Kintaro, The Golden Boy - Tales from Japanese Mythology",
+   "chaine": "Loreology",
+   "langue": "en"
+  }
+ ],
+ "histoire:fan-target": [
+  {
+   "id": "YE1MwI69ooU",
+   "titre": "Tale of the Heike",
+   "chaine": "Asian Art Museum",
+   "langue": "en"
+  }
+ ],
+ "histoire:shizuka": [
+  {
+   "id": "t3aOABNeCEo",
+   "titre": "Shizuka Gozen - Traditional Japanese Dance",
+   "chaine": "Ronin Dave",
+   "langue": "en"
+  }
+ ],
+ "histoire:ghosts-at-sea": [
+  {
+   "id": "rNiIB1IkMFs",
+   "titre": "Noh Funabenkei [with commentary in English]",
+   "chaine": "Noh Open Course Ware [Doshisha univesity]",
+   "langue": "en"
+  },
+  {
+   "id": "KUqwTo7km1I",
+   "titre": "The Vengeful Ghost and the Beautiful Dancer - Funa Benkei EXPLAINED (1885)",
+   "chaine": "Kabuki In-Depth",
+   "langue": "en"
+  }
+ ],
+ "histoire:benkei-bell": [
+  {
+   "id": "vjFTaJzxnM4",
+   "titre": "The Legend of Benkei - Japan's Greatest Warrior Monk",
+   "chaine": "The Shogunate",
+   "langue": "en"
+  }
+ ],
+ "histoire:forty-seven": [
+  {
+   "id": "ilQKTIu2V1E",
+   "titre": "The true story behind the legend of the 47 Rōnin - Adam Clulow",
+   "chaine": "TED-Ed",
+   "langue": "en"
+  },
+  {
+   "id": "vyC9tiaQwSc",
+   "titre": "The Tale of the 47 Loyal Retainers EXPLAINED - Part 1 - Kanadehon Chūshingura (1748)",
+   "chaine": "Kabuki In-Depth",
+   "langue": "en"
+  }
+ ],
+ "histoire:jellyfish": [
+  {
+   "id": "2PT5EGBE0m0",
+   "titre": "The Jelly Fish and the Monkey (Japanese Fairy Tales, chapter 15, read aloud)",
+   "chaine": "Enchanted Audiobook Library",
+   "langue": "en"
+  }
+ ],
+ "histoire:tongue-cut-sparrow": [
+  {
+   "id": "VtXzVPsojE4",
+   "titre": "THE TONGUELESS SPARROW (ENGLISH) Animation of Japanese Traditional Stories",
+   "chaine": "ボンボンアカデミー",
+   "langue": "en"
+  }
+ ],
+ "histoire:blossom-old-man": [
+  {
+   "id": "kbZs3Z4ARzw",
+   "titre": "OLD MAN FLOWER (ENGLISH) Animation of Japanese Traditional Stories",
+   "chaine": "ボンボンアカデミー",
+   "langue": "en"
+  },
+  {
+   "id": "-5DhmBA4IH0",
+   "titre": "The Old Man Who Made Withered Trees to Flower (Japanese Fairy Tales, chapter 14, read aloud)",
+   "chaine": "Enchanted Audiobook Library",
+   "langue": "en"
+  }
+ ],
+ "histoire:ape-and-crab": [
+  {
+   "id": "whapOCWOFSQ",
+   "titre": "THE STORY OF THE MONKEY AND THE CRAB (ENGLISH) Animation of Japanese Traditional Stories",
+   "chaine": "ボンボンアカデミー",
+   "langue": "en"
+  },
+  {
+   "id": "J8_SaMokyt4",
+   "titre": "The Quarrel of the Monkey and the Crab (Japanese Fairy Tales, chapter 16, read aloud)",
+   "chaine": "Enchanted Audiobook Library",
+   "langue": "en"
+  }
+ ],
+ "histoire:one-inch-boy": [
+  {
+   "id": "4l2sBFkFxv4",
+   "titre": "INCH BOY (ENGLISH) Animation of Japanese Traditional Stories",
+   "chaine": "ボンボンアカデミー",
+   "langue": "en"
+  }
+ ]
+}

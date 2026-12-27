@@ -77,12 +77,12 @@ function fiction(item) {
 }
 const PLAY = '<svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="37" fill="#a3221b"/><path d="M30 23 L56 38 L30 53 Z" fill="#fff"/></svg>';
 // Chaînes tenues par un universitaire, un musée ou un théâtre. Toutes les autres portent l'étiquette « vulgarisation ».
-const CHAINES_PRO = new Set(['Jackson Crawford', 'JORVIK Viking Centre', 'The Fitzwilliam Museum', 'National Theatre']);
+const CHAINES_PRO = new Set(['Jackson Crawford', 'JORVIK Viking Centre', 'The Fitzwilliam Museum', 'National Theatre', 'The British Museum', 'Harvard Museum of the Ancient Near East', 'Penn Museum', 'Carlos Museum', 'Getty Museum', 'The Met', 'The Egypt Centre', 'NationalMuseumsScotland', 'Putnam Museum', 'Smarthistory', 'ARCENational', "DSAAM - Università Ca' Foscari Venezia", 'Asian Art Museum', 'University of Michigan Center for Japanese Studies', 'Villanova University', 'Museum of International Folk Art', 'The Spurlock Museum of World Cultures', 'derbymuseums', 'Bibliographical Society of Australia & New Zealand', 'Noh Open Course Ware [Doshisha univesity]', '観世九皐会・矢来能楽堂【公式】', 'Japan Foundation国際交流基金', 'Japan Cultural Expo 日本博', 'TheJapanSociety']);
 const VULG = '<span class="vulg">For a general audience</span>';
 function videos(key) {
   return (D.videos[key] || []).map(v => `<div class="video">
     <button class="play" data-yt="${esc(v.id)}" aria-label="Play video: ${esc(v.titre)}">${PLAY}<span>${esc(v.titre)}</span></button>
-    <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a>${CHAINES_PRO.has(v.chaine) ? '' : `<br>${VULG} If it differs from the text here, trust the text.`}</p></div>`).join('');
+    <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish',ja:'Japanese'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a>${CHAINES_PRO.has(v.chaine) ? '' : `<br>${VULG} If it differs from the text here, trust the text.`}</p></div>`).join('');
 }
 // Petit portrait en pixel art : un par personnage (img/avatars). Les tableaux restent sur les cartes et les profils.
 const sansPortrait = id => !!MOI().chantier && D.personnages.some(p => p.id === id) && !MOI().chantier.portraits.includes(id); // pas encore dessiné
