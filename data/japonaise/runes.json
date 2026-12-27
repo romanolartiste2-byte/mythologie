@@ -204,6 +204,36 @@
   "sens": "First sign of Momotaro. Peaches also drove the demons of Yomi away."
  },
  {
+  "rune": "仏",
+  "nom": "buddha",
+  "son": "hotoke, butsu",
+  "sens": "The left part is a person. Many families also call their own dead \"hotoke\"."
+ },
+ {
+  "rune": "寺",
+  "nom": "temple",
+  "son": "tera, ji",
+  "sens": "Last sign of many temple names: Todaiji, Zenkoji, Shitennoji."
+ },
+ {
+  "rune": "石",
+  "nom": "stone",
+  "son": "ishi",
+  "sens": "A cliff, and a block of stone below it. The children at the river build towers of them."
+ },
+ {
+  "rune": "王",
+  "nom": "king",
+  "son": "o",
+  "sens": "First, there was perhaps a drawing of an axe, the sign of power. King Enma wears it on his cap."
+ },
+ {
+  "rune": "僧",
+  "nom": "monk",
+  "son": "so",
+  "sens": "The left part is a person. The right part only gives the sound."
+ },
+ {
   "rune": "話",
   "nom": "story",
   "son": "hanashi",

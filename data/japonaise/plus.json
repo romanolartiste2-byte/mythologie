@@ -460,13 +460,13 @@
    "mot": "Zeami",
    "original": "世阿弥",
    "pron": "zeh-AH-mee",
-   "sens": "He lived from about 1363 to 1443."
+   "sens": "The great actor and writer of the noh theatre. He lived from about 1363 to 1443."
   },
   {
    "mot": "Enoshima",
    "original": "江島",
    "pron": "eh-noh-SHEE-mah",
-   "sens": "The legend says that it rose from the sea when Benzaiten came."
+   "sens": "A small island near Kamakura. The legend says that it rose from the sea when Benzaiten came."
   },
   {
    "mot": "Kamakura",
@@ -514,7 +514,7 @@
    "mot": "Fudo",
    "original": "不動",
    "pron": "foo-DOH",
-   "sens": "\"The immovable one\". He has a sword, a rope and flames behind him, and he fights evil."
+   "sens": "A fierce guardian of Buddhism, \"the immovable one\". He has a sword, a rope and flames behind him, and he fights evil."
   },
   {
    "mot": "Kannon",
@@ -544,7 +544,7 @@
    "mot": "Kumano",
    "original": "熊野",
    "pron": "koo-MAH-noh",
-   "sens": "Pilgrims have walked there for more than a thousand years."
+   "sens": "A holy region of mountains and shrines south of Nara. Pilgrims have walked there for more than a thousand years."
   },
   {
    "mot": "furisode",
@@ -556,13 +556,13 @@
    "mot": "ronin",
    "original": "浪人",
    "pron": "ROH-neen",
-   "sens": "The word means \"man of the waves\"."
+   "sens": "A samurai without a master. The word means \"man of the waves\"."
   },
   {
    "mot": "seppuku",
    "original": "切腹",
    "pron": "sep-POO-koo",
-   "sens": "It was a punishment with honour, or a way to keep one's honour."
+   "sens": "Suicide by cutting the belly, for samurai. It was a punishment with honour, or a way to keep one's honour."
   },
   {
    "mot": "Tale of the Heike",
@@ -598,13 +598,13 @@
    "mot": "Tokugawa",
    "original": "徳川",
    "pron": "toh-koo-GAH-wah",
-   "sens": "They ruled Japan from Edo from 1603 to 1868, a long time of peace."
+   "sens": "The last family of shoguns. They ruled Japan from Edo from 1603 to 1868, a long time of peace."
   },
   {
    "mot": "Hojo Masako",
    "original": "北条政子",
    "pron": "hoh-joh MAH-sah-koh",
-   "sens": "After his death she held the power for years. People called her the \"nun shogun\"."
+   "sens": "The wife of Minamoto no Yoritomo, the first shogun of Kamakura. After his death she held the power for years. People called her the \"nun shogun\"."
   },
   {
    "mot": "Omi",
@@ -719,6 +719,234 @@
    "original": "日蓮",
    "pron": "NEE-chee-ren",
    "sens": "He taught people to repeat the name of the Lotus Sutra as a prayer. His school still exists."
+  },
+  {
+   "mot": "sutra",
+   "original": "経",
+   "pron": "SOO-trah",
+   "sens": "A holy book of Buddhism. Many of them came from India and were translated in China."
+  },
+  {
+   "mot": "bodhisattva",
+   "original": "菩薩",
+   "pron": "boh-dee-SAHT-vah",
+   "sens": "A being who could leave this world of suffering, but stays to help all the others first. In Japanese: bosatsu."
+  },
+  {
+   "mot": "karma",
+   "original": "業",
+   "pron": "KAR-mah",
+   "sens": "\"Action\". What a person does comes back to him, in this life or in a later one."
+  },
+  {
+   "mot": "honji suijaku",
+   "original": "本地垂迹",
+   "pron": "HOHN-jee soo-ee-JAH-koo",
+   "sens": "\"Original ground and trace\". The idea that a kami is the local form of a buddha."
+  },
+  {
+   "mot": "jinguji",
+   "original": "神宮寺",
+   "pron": "jeen-GOO-jee",
+   "sens": "A Buddhist temple built beside a shrine, where monks read holy books for the kami."
+  },
+  {
+   "mot": "Amida",
+   "original": "阿弥陀",
+   "pron": "ah-MEE-dah",
+   "sens": "The buddha of the Pure Land in the west, who receives the dead that call his name."
+  },
+  {
+   "mot": "Dainichi",
+   "original": "大日",
+   "pron": "dah-ee-NEE-chee",
+   "sens": "\"Great Sun\", the buddha of light, whose body is the whole universe. People saw him behind Amaterasu."
+  },
+  {
+   "mot": "Miroku",
+   "original": "弥勒",
+   "pron": "MEE-roh-koo",
+   "sens": "The buddha of the future. He will come after an endless time."
+  },
+  {
+   "mot": "Jizo",
+   "original": "地蔵",
+   "pron": "jee-ZOH",
+   "sens": "He looks like a simple monk and helps children, travellers and the dead. His statues often wear a red bib."
+  },
+  {
+   "mot": "Sai no Kawara",
+   "original": "賽の河原",
+   "pron": "SAH-ee noh kah-WAH-rah",
+   "sens": "The stony bank of the river of the dead, where children pile up stones and Jizo protects them."
+  },
+  {
+   "mot": "Enma",
+   "original": "閻魔",
+   "pron": "EHN-mah",
+   "sens": "The most famous of the ten judges of the dead. His mirror shows a whole life. In India he was Yama."
+  },
+  {
+   "mot": "Ten Kings",
+   "original": "十王",
+   "pron": "joo-OH",
+   "sens": "Ten judges who look at the life of a dead person, one after the other. The idea grew in China."
+  },
+  {
+   "mot": "Sanzu",
+   "original": "三途の川",
+   "pron": "SAHN-zoo",
+   "sens": "\"Three crossings\". The dead cross it over a bridge, through shallow water or through deep water."
+  },
+  {
+   "mot": "Datsueba",
+   "original": "奪衣婆",
+   "pron": "dah-tsoo-EH-bah",
+   "sens": "\"The old woman who takes the clothes\". She waits at the river Sanzu and weighs the faults of the dead."
+  },
+  {
+   "mot": "Six Paths",
+   "original": "六道",
+   "pron": "roh-koo-DOH",
+   "sens": "Gods, human beings, fighting spirits, animals, hungry ghosts and hells. One can be born again in each of them."
+  },
+  {
+   "mot": "hungry ghost",
+   "original": "餓鬼",
+   "pron": "GAH-kee",
+   "sens": "A being who is always hungry and can never eat. Greedy people are born again like this."
+  },
+  {
+   "mot": "Mokuren",
+   "original": "目連",
+   "pron": "moh-koo-REHN",
+   "sens": "A pupil of the Buddha with great powers. He saved his dead mother, and Obon comes from his story."
+  },
+  {
+   "mot": "Paekche",
+   "original": "百済",
+   "pron": "PEHK-cheh",
+   "sens": "An old kingdom in the south-west of Korea. Its king sent the first statue of the Buddha to Japan."
+  },
+  {
+   "mot": "Soga",
+   "original": "蘇我",
+   "pron": "SOH-gah",
+   "sens": "A powerful family at court in the 500s and 600s. They supported Buddhism."
+  },
+  {
+   "mot": "Mononobe",
+   "original": "物部",
+   "pron": "moh-noh-NOH-beh",
+   "sens": "An old family of warriors who defended the worship of the kami. They lost the war of 587."
+  },
+  {
+   "mot": "Prince Shotoku",
+   "original": "聖徳太子",
+   "pron": "SHOH-toh-koo",
+   "sens": "He lived from 574 to 622, helped his aunt, the empress Suiko, to rule, and supported Buddhism."
+  },
+  {
+   "mot": "Shitennoji",
+   "original": "四天王寺",
+   "pron": "shee-TEHN-noh-jee",
+   "sens": "The temple of the Four Heavenly Kings in Osaka, promised by prince Shotoku during a battle."
+  },
+  {
+   "mot": "Zenkoji",
+   "original": "善光寺",
+   "pron": "ZEHN-koh-jee",
+   "sens": "A great temple in Nagano. Its statue is hidden, and nobody may see it."
+  },
+  {
+   "mot": "Todaiji",
+   "original": "東大寺",
+   "pron": "toh-DAH-ee-jee",
+   "sens": "The temple of the Great Buddha in Nara, built in the 740s and 750s."
+  },
+  {
+   "mot": "Usa",
+   "original": "宇佐",
+   "pron": "OO-sah",
+   "sens": "A place on Kyushu, the first home of the god Hachiman."
+  },
+  {
+   "mot": "Hasedera",
+   "original": "長谷寺",
+   "pron": "hah-seh-DEH-rah",
+   "sens": "A temple in the hills east of Nara, famous for its tall Kannon with eleven faces."
+  },
+  {
+   "mot": "Kukai",
+   "original": "空海",
+   "pron": "KOO-kah-ee",
+   "sens": "A monk who lived from 774 to 835. He brought the Shingon school from China and founded Mount Koya."
+  },
+  {
+   "mot": "Shingon",
+   "original": "真言",
+   "pron": "SHEEN-gohn",
+   "sens": "\"True word\". A school of Buddhism that works with sacred sounds, gestures and pictures."
+  },
+  {
+   "mot": "Mount Koya",
+   "original": "高野山",
+   "pron": "KOH-yah",
+   "sens": "A high plain south of Nara with more than a hundred temples. Kukai founded the first one in 816."
+  },
+  {
+   "mot": "vajra",
+   "original": "金剛杵",
+   "pron": "VAHJ-rah",
+   "sens": "A short bar of bronze with points, used in prayer. The word means \"thunderbolt\" and \"diamond\"."
+  },
+  {
+   "mot": "En no Gyoja",
+   "original": "役行者",
+   "pron": "EHN noh GYOH-jah",
+   "sens": "He lived in the 600s on Mount Katsuragi. The mountain monks see him as their founder."
+  },
+  {
+   "mot": "ascetic",
+   "original": "行者",
+   "pron": "ah-SEH-tik",
+   "sens": "A person who lives with almost nothing, in order to train the spirit."
+  },
+  {
+   "mot": "Shugendo",
+   "original": "修験道",
+   "pron": "shoo-GEHN-doh",
+   "sens": "The way of the yamabushi. It mixes Buddhism, the kami and old customs of the mountains."
+  },
+  {
+   "mot": "Shikoku",
+   "original": "四国",
+   "pron": "shee-KOH-koo",
+   "sens": "The smallest of the four main islands of Japan. Pilgrims walk there to eighty-eight temples."
+  },
+  {
+   "mot": "Konjaku Monogatari",
+   "original": "今昔物語集",
+   "pron": "kohn-JAH-koo moh-noh-gah-TAH-ree",
+   "sens": "\"Tales of times now past\", more than a thousand stories from India, China and Japan, collected about 1120."
+  },
+  {
+   "mot": "Uji Shui Monogatari",
+   "original": "宇治拾遺物語",
+   "pron": "OO-jee SHOO-ee moh-noh-gah-TAH-ree",
+   "sens": "A collection of almost two hundred stories, holy and funny ones, from the early 1200s."
+  },
+  {
+   "mot": "Shoku Nihongi",
+   "original": "続日本紀",
+   "pron": "SHOH-koo nee-HOHN-ghee",
+   "sens": "The court history that follows the Nihon Shoki. It covers the years 697 to 791."
+  },
+  {
+   "mot": "Nihon Ryoiki",
+   "original": "日本霊異記",
+   "pron": "nee-HOHN ryoh-EE-kee",
+   "sens": "The first collection of Buddhist tales in Japan, from about 800."
   }
  ],
  "suites": [
@@ -1312,6 +1540,41 @@
    "A minister takes him into his house.",
    "An oni swallows him, and he fights inside.",
    "A magic hammer makes him as tall as a man."
+  ],
+  "canal-statue": [
+   "The statue from Korea lies in the mud of a canal.",
+   "A poor man hears a voice that calls his name.",
+   "He carries the statue on his back all day.",
+   "At night the statue carries him.",
+   "He puts it on his rice mortar at home."
+  ],
+  "god-visits-buddha": [
+   "An emperor wants to build a giant buddha of bronze.",
+   "The metal cracks, and there is no gold.",
+   "A god in the west promises to help.",
+   "The god travels to Nara over clean roads.",
+   "His priestess enters the temple in a purple chair."
+  ],
+  "straw-millionaire-tale": [
+   "A poor man prays to Kannon for three weeks.",
+   "He falls at the gate and holds a straw in his hand.",
+   "A child gets the straw, and he gets three oranges.",
+   "He buys a dead horse, and it wakes up.",
+   "He receives rice fields and a house."
+  ],
+  "mokuren-mother": [
+   "Mokuren looks for his dead mother through all the worlds.",
+   "He finds her among the hungry ghosts.",
+   "The rice in her hand turns to burning coals.",
+   "The Buddha tells him to give a feast to all the monks.",
+   "His mother is free, and people say that he danced."
+  ],
+  "vajra-in-the-tree": [
+   "A monk throws a holy object from China towards Japan.",
+   "Ten years later he meets a hunter with two dogs.",
+   "The lord of the mountain gives him his land.",
+   "He finds the object in the fork of a tree.",
+   "He builds his monastery there and thanks the kami."
   ]
  }
 }

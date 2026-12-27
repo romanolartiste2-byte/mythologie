@@ -34,7 +34,7 @@ const P = id => byId(D.personnages, id);
 const H = id => byId(D.histoires, id);
 const L = id => byId(D.lecons, id);
 const RUNE_PH = 'ᚱᚢᚦᚨᚠᚲᚷᚹᚺᚾᛁᛃ';
-const ph = seed => { const g = MOI().chantier && MOI().prons[String(seed).split(':').pop()] ? [...MOI().prons[String(seed).split(':').pop()].split('|')[1]][0] : D.runes.length ? D.runes.map(r => r.rune).join('') : MOI().glyphes || RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
+const ph = seed => { const g = MOI().kami && MOI().prons[String(seed).split(':').pop()] ? [...MOI().prons[String(seed).split(':').pop()].split('|')[1]][0] : D.runes.length ? D.runes.map(r => r.rune).join('') : MOI().glyphes || RUNE_PH; return `<div class="ph" aria-hidden="true">${[...g][[...String(seed)].reduce((a, c) => a + c.charCodeAt(0), 0) % [...g].length]}</div>`; };
 
 function media(key) { const id = D.medias.liens?.[key]; return id ? D.medias.images?.[id] : null; }
 const petit = m => m.petit || m.fichier;
@@ -48,7 +48,7 @@ const TEINTES = {
   aube: 'freyja-cats frey-lovesick2 skirnir-gerd thor-bride2 gudrun-sigurd-bier-gehrts sif-dollman2 frigg-fulla'
 };
 const teinte = m => { if (!m.nb) return ''; m.t ??= Object.keys(TEINTES).find(t => TEINTES[t].split(' ').some(id => D.medias.images[id] === m)) || 'or'; return ` class="nb t-${m.t}"`; };
-function thumb(key) { if (key === 'boutique') return tuile(key); const m = media(key), k = !m && MOI().chantier && String(key).startsWith('perso:') && key.slice(6); if (k && k !== MARCHAND().perso && MOI().chantier.portraits.includes(k)) return `<img class="px" src="img/kami/${esc(k)}.webp" alt="" loading="lazy" decoding="async">`; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>` : ph(key); }
+function thumb(key) { if (key === 'boutique') return tuile(key); const m = media(key), k = !m && MOI().kami && String(key).startsWith('perso:') && key.slice(6); if (k && k !== MARCHAND().perso && MOI().kami.includes(k)) return `<img class="px" src="img/kami/${esc(k)}.webp" alt="" loading="lazy" decoding="async">`; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}>` : ph(key); }
 const leg = m => D.medias.legende ? `${esc(m.alt)} · ` : ''; // titres de livres peu parlants : on dit d'abord ce que montre l'image
 function figure(key, cls = '') {
   const m = media(key); if (!m) return '';
@@ -87,9 +87,9 @@ function videos(key) {
     <p class="vmeta">${esc(v.chaine)}${v.langue && v.langue !== 'en' ? ' · in ' + ({fr:'French',de:'German',no:'Norwegian',is:'Icelandic',sv:'Swedish',ja:'Japanese'}[v.langue] || v.langue) : ''} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a>${CHAINES_PRO.has(v.chaine) ? '' : `<br>${VULG} If it differs from the text here, trust the text.`}</p></div>`).join('');
 }
 // Petit portrait en pixel art : un par personnage (img/avatars). Les tableaux restent sur les cartes et les profils.
-const sansPortrait = id => !!MOI().chantier && D.personnages.some(p => p.id === id) && !MOI().chantier.portraits.includes(id); // pas encore dessiné
+const sansPortrait = id => !!MOI().kami && D.personnages.some(p => p.id === id) && !MOI().kami.includes(id); // pas encore dessiné
 const avatar = (id, c = '') => sansPortrait(id) ? '' : `<img class="av-px ${c}" src="img/avatars/${esc(id)}.webp" width="168" height="168" alt="" loading="lazy" decoding="async">`;
-const grandPx = (id, leg = '') => MOI().chantier?.portraits.includes(id) && id !== MARCHAND().perso ? `${leg && '<figure>'}<img class="kami-px" src="img/kami/${esc(id)}.webp" width="640" height="640" alt="${leg && 'Pixel art portrait of ' + esc(P(id).nom)}" loading="lazy" decoding="async">${leg && `<figcaption>${leg}</figcaption></figure>`}` : ''; // grand portrait, tant qu'il n'y a pas d'image ancienne
+const grandPx = (id, leg = '') => MOI().kami?.includes(id) && id !== MARCHAND().perso ? `${leg && '<figure>'}<img class="kami-px" src="img/kami/${esc(id)}.webp" width="640" height="640" alt="${leg && 'Pixel art portrait of ' + esc(P(id).nom)}" loading="lazy" decoding="async">${leg && `<figcaption>${leg}</figcaption></figure>`}` : ''; // grand portrait, tant qu'il n'y a pas d'image ancienne
 const chipP = id => { const p = P(id); return p ? `<a class="chip" href="#perso-${esc(p.id)}">${avatar(p.id)}${esc(p.nom)}</a>` : ''; };
 const tuile = h => { if (h === 'boutique') return `<img class="px" src="${MARCHAND().img.replace('.webp', '-t.webp')}" alt="" loading="lazy" decoding="async">`; const v = D.jeu.tuiles?.[h]; if (v?.startsWith('img/')) return `<img class="px" src="${esc(v)}" alt="" loading="lazy" decoding="async">`; const m = D.medias.images[v]; return m ? `<img src="${esc(petit(m))}" alt="" loading="lazy" decoding="async"${teinte(m)}${m.hauteur > m.largeur ? ' style="object-position:50% 20%"' : ''}>` : ph(h); };
 const carteH = h => `<a class="carte" href="#histoire-${esc(h.id)}">${thumb('histoire:' + h.id)}<div><h3>${esc(h.titre)}</h3><p>${esc(h.accroche)}</p>${S.histoires[h.id] ? `<span class="badge">Read${S.hq?.[h.id] ? ` · ${S.hq[h.id]}/3` : ''}${S.hql?.[h.id] ? ` · full ${S.hql[h.id]}/3` : ''}</span>` : `<span class="badge" style="color:var(--mute)">${esc(recitLong(h.id)?.t || h.temps || 2)} min</span>`}</div></a>`;

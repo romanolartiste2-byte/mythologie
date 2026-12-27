@@ -137,15 +137,15 @@
   "id": "buddhism",
   "titre": "In the 500s: the Buddha arrives",
   "texte": "Monks, books and statues come from Korea and China. Buddhism is a religion that began in India. It does not replace the kami. For more than a thousand years, people in Japan pray to both, often in the same place.",
-  "lecon": "seven-gods",
+  "lecon": "buddhas-arrive",
   "plus": {
-   "0": "lecon-seven-gods#2"
+   "0": "lecon-buddhas-arrive#1"
   }
  },
  {
   "id": "books",
   "titre": "712 and 720: the myths are written down",
-  "texte": "The court orders two books: the **Kojiki**, \"Record of Ancient Matters\", and the **Nihon Shoki**, \"Chronicles of Japan\". Everything you have read so far on this page comes from them. They also had a purpose: to show that the emperors come from the sun.",
+  "texte": "The court orders two books: the **Kojiki**, \"Record of Ancient Matters\", and the **Nihon Shoki**, \"Chronicles of Japan\". Most of the stories higher up on this page come from them. They also had a purpose: to show that the emperors come from the sun.",
   "lecon": "heaven-and-earth",
   "plus": {
    "0": "lecon-grandson#3"
@@ -163,7 +163,7 @@
  {
   "id": "tenjin",
   "titre": "930: lightning on the palace",
-  "texte": "The scholar **Michizane** has died in exile in 903. Then lightning strikes the palace and kills his enemies. The court is terrified, and makes him a god. This is **Tenjin**. Students still pray to him before exams.",
+  "texte": "The scholar **Michizane** has died in exile in 903. Then lightning strikes the palace and kills some of the people who worked against him. The court is terrified, and makes him a god. This is **Tenjin**. Students still pray to him before exams.",
   "lecon": "tenjin",
   "plus": {
    "0": "lecon-tenjin#3"
