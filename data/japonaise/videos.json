@@ -810,5 +810,77 @@
    "chaine": "ボンボンアカデミー",
    "langue": "en"
   }
+ ],
+ "lecon:buddhas-arrive": [
+  {
+   "id": "0sc1vERt-h4",
+   "titre": "How Did Buddhism Take Hold in Japan? | History of Japan 26",
+   "chaine": "Linfamy",
+   "langue": "en"
+  },
+  {
+   "id": "6-DhDpEOZ5Y",
+   "titre": "Japan to 1868: The Kofun Period & the Introduction of Buddhism",
+   "chaine": "The Historian's Craft",
+   "langue": "en"
+  }
+ ],
+ "lecon:two-faces": [
+  {
+   "id": "vBVCmmyqnqY",
+   "titre": "Beyond Japan Ep. #32: Mixed Religions - Buddhism, Shinto & Honji Suijaku with Professor Mark Teeuwen",
+   "chaine": "Centre for Japanese Studies, UEA",
+   "langue": "en"
+  },
+  {
+   "id": "P_gT8jQNP1k",
+   "titre": "Destroyed Buddha Statues - Why Japan Tried to Exclude Buddhism（廃仏毀釈）",
+   "chaine": "The Japanalyst",
+   "langue": "en"
+  }
+ ],
+ "lecon:kannon-and-jizo": [
+  {
+   "id": "MTggwJPKhqk",
+   "titre": "Jizō Bosatsu — a connection to the divine",
+   "chaine": "Smarthistory",
+   "langue": "en"
+  },
+  {
+   "id": "FHFYe8Iip-Y",
+   "titre": "Celebrating the New Year in Japan: Jizo",
+   "chaine": "Asian Art Museum",
+   "langue": "en"
+  }
+ ],
+ "lecon:judges-of-the-dead": [
+  {
+   "id": "TKBXtryjPJs",
+   "titre": "Enma; Jizō; Datsueba (audio tour stop 206)",
+   "chaine": "Asian Art Museum",
+   "langue": "en"
+  },
+  {
+   "id": "qirv9fsHIQY",
+   "titre": "「あの世の探検―地獄の十王勢ぞろい」冥界の王を描いた十王図の見どころを担当学芸員が解説！　静嘉堂＠丸の内で9月24日まで",
+   "chaine": "美術展ナビ",
+   "langue": "ja"
+  }
+ ],
+ "lecon:wonder-monks": [
+  {
+   "id": "mRPZVAYm3Wo",
+   "titre": "Kobo Daishi: The Spiritual Trailblazer of Japan",
+   "chaine": "Akitsushima Channel: Interesting facts about Japan",
+   "langue": "en"
+  }
+ ],
+ "histoire:straw-millionaire-tale": [
+  {
+   "id": "nMTZTY9VHcg",
+   "titre": "Warashibe Choja: The Straw Millionaire",
+   "chaine": "Tales from Japan",
+   "langue": "en"
+  }
  ]
 }

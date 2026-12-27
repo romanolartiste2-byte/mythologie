@@ -1051,3 +1051,6 @@ img:where(.blanc){filter:brightness(.74)}
 /* Sagas : le visage reste visible au-dessus du titre */
 .sagas .carte{min-height:340px}.sagas .carte>img{height:68%;object-position:50% 12%}.sagas .carte::before{background:linear-gradient(180deg,rgba(var(--fdrgb),0) 38%,rgba(var(--fdrgb),1) 68%)}
 @media (max-width:760px){.sagas .carte{min-height:290px}.sagas .carte>img{height:60%}.sagas .carte::before{background:linear-gradient(180deg,rgba(var(--fdrgb),0) 34%,rgba(var(--fdrgb),1) 60%)}}
+
+/* deuxième image d'une leçon, à côté du passage qu'elle montre */
+.passage img{max-height:min(62vh,560px);width:auto;max-width:100%;margin:0 auto;object-fit:contain}.passage .zoom{text-align:center}

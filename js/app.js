@@ -79,7 +79,7 @@ function fiction(item) {
 }
 const PLAY = '<svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="37" fill="#a3221b"/><path d="M30 23 L56 38 L30 53 Z" fill="#fff"/></svg>';
 // Chaînes tenues par un universitaire, un musée ou un théâtre. Toutes les autres portent l'étiquette « vulgarisation ».
-const CHAINES_PRO = new Set(['Jackson Crawford', 'JORVIK Viking Centre', 'The Fitzwilliam Museum', 'National Theatre', 'The British Museum', 'Harvard Museum of the Ancient Near East', 'Penn Museum', 'Carlos Museum', 'Getty Museum', 'The Met', 'The Egypt Centre', 'NationalMuseumsScotland', 'Putnam Museum', 'Smarthistory', 'ARCENational', "DSAAM - Università Ca' Foscari Venezia", 'Asian Art Museum', 'University of Michigan Center for Japanese Studies', 'Villanova University', 'Museum of International Folk Art', 'The Spurlock Museum of World Cultures', 'derbymuseums', 'Bibliographical Society of Australia & New Zealand', 'Noh Open Course Ware [Doshisha univesity]', '観世九皐会・矢来能楽堂【公式】', 'Japan Foundation国際交流基金', 'Japan Cultural Expo 日本博', 'TheJapanSociety']);
+const CHAINES_PRO = new Set(['Jackson Crawford', 'JORVIK Viking Centre', 'The Fitzwilliam Museum', 'National Theatre', 'The British Museum', 'Harvard Museum of the Ancient Near East', 'Penn Museum', 'Carlos Museum', 'Getty Museum', 'The Met', 'The Egypt Centre', 'NationalMuseumsScotland', 'Putnam Museum', 'Smarthistory', 'ARCENational', "DSAAM - Università Ca' Foscari Venezia", 'Asian Art Museum', 'Centre for Japanese Studies, UEA', 'University of Michigan Center for Japanese Studies', 'Villanova University', 'Museum of International Folk Art', 'The Spurlock Museum of World Cultures', 'derbymuseums', 'Bibliographical Society of Australia & New Zealand', 'Noh Open Course Ware [Doshisha univesity]', '観世九皐会・矢来能楽堂【公式】', 'Japan Foundation国際交流基金', 'Japan Cultural Expo 日本博', 'TheJapanSociety']);
 const VULG = '<span class="vulg">For a general audience</span>';
 function videos(key) {
   return (D.videos[key] || []).map(v => `<div class="video">
@@ -284,7 +284,7 @@ function carteLecon() {
   if (k.t === 'intro') h = `${figure('lecon:' + l.id, 'hero')}<p class="meta">${esc(D.jeu.chapitres?.[l.chapitre] || '')} · Lesson ${D.lecons.indexOf(l) + 1}</p><h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p><p class="meta">${c.length - 2} cards · ${LE.total} questions · up to ${60 + LE.total * 5} XP</p>${suite('Start')}<p><a class="meta" href="#article-${esc(l.id)}">Prefer to read it as an article?</a></p>`;
   else if (k.t === 'avant') h = `<p class="sur">Before you start</p><div class="para">${fmt(l.avant)}</div>${suite()}`;
   else if (k.t === 'qui') h = `<p class="sur">Who is who</p>${quiEstQui(l)}${suite()}`;
-  else if (k.t === 'texte') h = `${k.h ? `<p class="sur">${esc(k.h)}</p>` : ''}<div class="para">${fmt(k.p)}</div>${k.video ? videos('lecon:' + l.id) : ''}${suite()}`;
+  else if (k.t === 'texte') h = `${k.h ? `<p class="sur">${esc(k.h)}</p>` : ''}<div class="para">${fmt(k.p)}</div>${k.h ? figure(`lecon2:${l.id}:${k.k - 1}`, 'passage') : ''}${k.video ? videos('lecon:' + l.id) : ''}${suite()}`;
   else if (k.t === 'q') { LE.ord = shuffle(k.q.choix.map((_, j) => j)); h = `<p class="sur">Question</p><p class="q">${inl(k.q.q)}</p><div class="choix">${LE.ord.map(j => `<button data-k="${j}">${esc(k.q.choix[j])}</button>`).join('')}</div><div id="jlExp"></div>`; }
   else if (k.t === 'retenir') h = `<p class="sur">Key points</p><ul class="retenir">${l.a_retenir.map(x => `<li>${inl(x)}</li>`).join('')}</ul>${suite()}`;
   else if (k.t === 'fin') {
@@ -456,7 +456,7 @@ function vLecon(id) {
     <p class="meta">${esc(CHAPITRES[l.chapitre] || '')} · lesson ${i + 1} of ${D.lecons.length} · ${esc(l.duree || 5)} min</p>
     <h1>${esc(l.titre)}</h1><p class="accroche">${esc(l.accroche)}</p>`)}
     ${l.avant ? `<div class="encadre"><h3>Before you start</h3>${fmt(l.avant)}</div>` : ''}${l.personnages?.length > 1 ? `<details class="encadre"><summary><b>Who is who</b></summary>${quiEstQui(l)}</details>` : ''}
-    ${secs.map((s, k) => `<section><h2>${esc(s.titre)}</h2>${fmt(s.texte)}</section>${k === 0 ? videos('lecon:' + l.id) : ''}`).join('')}
+    ${secs.map((s, k) => `<section><h2>${esc(s.titre)}</h2>${fmt(s.texte)}${figure(`lecon2:${l.id}:${k}`, 'passage')}</section>${k === 0 ? videos('lecon:' + l.id) : ''}`).join('')}
     ${l.a_retenir?.length ? `<div class="encadre"><h3>Key points</h3><ul>${l.a_retenir.map(x => `<li>${inl(x)}</li>`).join('')}</ul></div>` : ''}
     ${l.personnages?.length ? `<h3>Characters</h3><div class="chips">${l.personnages.map(chipP).join('')}</div>` : ''}
     ${l.histoires?.length ? `<h2>Related stories</h2><div class="grille">${l.histoires.map(H).filter(Boolean).map(carteH).join('')}</div>` : ''}

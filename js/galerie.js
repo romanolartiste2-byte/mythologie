@@ -1,9 +1,9 @@
 /* ---------- Galerie des tableaux et jeu « Who is it? » ---------- */
 S.tableaux ??= { best: 0, n: 0 };
 const GA = { q: '', a: '', t: '' };
-const LIEN_IMG = { lecon: k => L(k) && ['lecon-' + k, 'Lesson: ' + L(k).titre], histoire: k => H(k) && ['histoire-' + k, 'Story: ' + H(k).titre], perso: k => P(k) && ['perso-' + k, P(k).nom], art: k => LIEN_IMG.perso(k), monde: k => byId(D.mondes, k) && ['carte', byId(D.mondes, k).nom] };
+const LIEN_IMG = { lecon: k => L(k) && ['lecon-' + k, 'Lesson: ' + L(k).titre], lecon2: k => LIEN_IMG.lecon(k.split(':')[0]), histoire: k => H(k) && ['histoire-' + k, 'Story: ' + H(k).titre], perso: k => P(k) && ['perso-' + k, P(k).nom], art: k => LIEN_IMG.perso(k), monde: k => byId(D.mondes, k) && ['carte', byId(D.mondes, k).nom] };
 function oeuvres() { // chaque image une seule fois, avec tout ce qu'elle illustre
-  const s = {}; Object.entries(D.medias.liens).forEach(([k, id]) => { const [t, ...r] = k.split(':'), l = LIEN_IMG[t]?.(r.join(':')); if (l) (s[id] ||= []).push([t === 'art' ? 'perso' : t, ...l]); });
+  const s = {}; Object.entries(D.medias.liens).forEach(([k, id]) => { const [t, ...r] = k.split(':'), l = LIEN_IMG[t]?.(r.join(':')); if (l) (s[id] ||= []).push([{ art: 'perso', lecon2: 'lecon' }[t] || t, ...l]); });
   return Object.entries(D.medias.images).filter(([id]) => s[id]).map(([id, m]) => ({ id, m, s: s[id] }));
 }
 const artiste = m => m.auteur.replace(/\s*\(.*$/, '').replace(/\.$/, '').trim();
